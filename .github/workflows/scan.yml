@@ -1,0 +1,78 @@
+name: scan
+
+# Each run loops for ~27 minutes: a full sweep of every board, then a fast pass over
+# the tiered ("hot") companies every ~3 minutes. Runs chain back-to-back, so priority
+# companies are re-checked every few minutes around the clock.
+on:
+  schedule:
+    - cron: "4,34 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NOTIFY_ISSUES: "1"   # set to "0" to stop GitHub-issue notifications
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan loop
+        run: |
+          git config user.name "intern-scan-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh label create immediate --color D93F0B --description "Priority posting detected" 2>/dev/null || true
+          gh label create digest --color 0E8A16 --description "Scheduled digest" 2>/dev/null || true
+
+          push() {
+            git add -A alerts.csv excluded_citizenship.csv digests docs state data
+            git diff --cached --quiet && return 0
+            git commit -q -m "$1"
+            for n in 1 2 3; do
+              git pull -q --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push -q && return 0
+              sleep 5
+            done
+            echo "::warning::push failed"
+          }
+          notify() {
+            [ "$NOTIFY_ISSUES" = "1" ] || return 0
+            for kind in immediate digest; do
+              f="out/notify_${kind}.md"
+              [ -f "$f" ] || continue
+              title="$(head -n 1 "$f")"
+              tail -n +2 "$f" > out/body.md
+              gh issue create --title "$title" --body-file out/body.md --label "$kind" >/dev/null || true
+            done
+          }
+
+          END=$((SECONDS + 27*60))
+          i=0
+          while [ $SECONDS -lt $END ]; do
+            START=$SECONDS
+            if [ $((i % 5)) -eq 0 ]; then MODE=""; else MODE="--hot"; fi
+            python3 -m scan.main $MODE > out.log 2>&1 || { tail -n 30 out.log; echo "::warning::scan pass failed"; }
+            tail -n 25 out.log
+            if [ "$(cat out/changed 2>/dev/null)" = "1" ]; then
+              push "alerts: $(date -u +%FT%TZ)"
+              notify
+            fi
+            i=$((i + 1))
+            # hot passes are spaced ~3 minutes apart
+            EL=$((SECONDS - START)); [ $EL -lt 180 ] && sleep $((180 - EL)) || true
+          done
+          push "state: $(date -u +%FT%TZ)"
+
+          # tidy: close notification issues older than 2 days
+          if [ "$NOTIFY_ISSUES" = "1" ]; then
+            CUT=$(date -u -d '2 days ago' +%F)
+            gh issue list --state open --search "created:<$CUT" --json number --jq '.[].number' --limit 100 \
+              | xargs -r -n1 gh issue close >/dev/null || true
+          fi

@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intern Scan</title><style>
+:root{--bg:#f7f7f5;--fg:#1c1c1a;--mut:#6b6b66;--card:#fff;--line:#e3e3de;--acc:#0b63ce;--hot:#c2410c;--ok:#15803d}
+@media(prefers-color-scheme:dark){:root{--bg:#141413;--fg:#ececea;--mut:#9a9a94;--card:#1e1e1c;--line:#32322f;--acc:#6aa9ff;--hot:#fb923c;--ok:#4ade80}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:980px;margin:0 auto;padding:20px 16px 60px}h1{font-size:22px;margin:0 0 4px}h2{font-size:16px;margin:28px 0 8px}
+.sub{color:var(--mut);font-size:13px}.bar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.bar input,.bar select{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}
+.bar input{flex:1;min-width:160px}.j{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:6px 0}
+.j a{color:var(--acc);font-weight:600;text-decoration:none}.j a:hover{text-decoration:underline}.m{color:var(--mut);font-size:13px;margin-top:2px}
+.t{display:inline-block;font-size:11px;padding:1px 6px;border-radius:10px;border:1px solid var(--line);margin-right:4px}
+.hot{color:var(--hot);border-color:var(--hot)}.ok{color:var(--ok);border-color:var(--ok)}.age{float:right;color:var(--mut);font-size:12px}
+</style></head><body><main><h1>Intern Scan</h1>
+<div class="sub" id="meta"></div>
+<div class="bar"><input id="q" placeholder="Filter by company, title, location…">
+<select id="win"><option value="3">Last 3h</option><option value="12" selected>Last 12h</option><option value="24">Last 24h</option><option value="96">Last 4 days</option></select>
+<select id="cat"><option value="">All categories</option></select>
+<select id="pri"><option value="">All priorities</option><option>IMMEDIATE</option><option>DIGEST</option></select></div>
+<div id="list"></div></main><script>
+const DATA=[{"role_title": "Undergraduate Cyber Security Initiatives Intern", "company": "Sandia National Laboratories", "posted_at": "2026-11-29 16:06 ET", "link": "https://go.vansh.nyc/1M9", "detected_at": "2026-11-29 18:33 ET", "priority": "IMMEDIATE", "group": 1, "tier": "B", "category": "SWE", "location": "Albuquerque, NM", "dc_area": "", "eligibility": "UNVERIFIED (description not available)", "level": "", "score": 92, "source": "aggregator", "id": "agg:a42ecd3c-c07c-4594-931a-e6a3f8078de3", "_ts": 1795995225}, {"role_title": "Intern, XR Team (Winter/Spring 2027)", "company": "Rivet Industries", "posted_at": "2026-11-29 11:59 ET", "link": "https://jobs.ashbyhq.com/rivet/79f78265-b0ef-4945-89be-82adbeb6ccdf", "detected_at": "2026-11-29 18:33 ET", "priority": "DIGEST", "group": 3, "tier": "-", "category": "General", "location": "Bellevue, WA", "dc_area": "", "eligibility": "US_PERSON_OK (U.S. Person)", "level": "", "score": 33, "source": "ashby", "id": "ab:rivet:79f78265-b0ef-4945-89be-82adbeb6ccdf", "_ts": 1795995225}, {"role_title": "Lucera – 2027 Summer Internship", "company": "Cantor Fitzgerald", "posted_at": "2026-11-28", "link": "https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/250629", "detected_at": "2026-11-29 18:33 ET", "priority": "DIGEST", "group": 3, "tier": "-", "category": "General", "location": "New York, NY, United States", "dc_area": "", "eligibility": "OK", "level": "", "score": 33, "source": "oracle", "id": "or:hdow:CX_1003:250629", "_ts": 1795995225}, {"role_title": "Summer 2027 Intern", "company": "Brown & Brown Insurance", "posted_at": "2026-11-29 18:33 ET (first seen)", "link": "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Sandy-Springs-Atlanta-GA-USA/Summer-2027-Intern_R26_0000003354", "detected_at": "2026-11-29 18:33 ET", "priority": "DIGEST", "group": 3, "tier": "-", "category": "General", "location": "Sandy Springs (\"Atlanta\"), GA, USA", "dc_area": "", "eligibility": "OK", "level": "", "score": 33, "source": "workday", "id": "wd:bbinsurance:careers:R26_0000003354", "_ts": 1795995225}], GROUPS={"0": "Group 0 · Reach (A+ to B+)", "1": "Group 1 · Prestigious / high-signal (B to C)", "2": "Group 2 · C- tier (consulting, defense subs, IT services)", "3": "Group 3 · Smaller / lesser-known companies", "4": "Group 4 · Big-name non-tech companies with software teams"}, ORDER=[1,0,2,3,4], NOW=1795995946, STATS={"boards": 821, "ok": 816, "failed": 5, "jobs": 65767, "interns": 3064, "new_alerts": 0, "immediate": 0, "excluded_citizen_only": 0, "ran_at": "2026-11-29 18:45 ET", "duration_s": 42.3, "tracked_intern_postings": 8979};
+const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+$('meta').textContent=`Last scan ${STATS.ran_at} · ${STATS.ok}/${STATS.boards} boards OK · ${STATS.tracked_intern_postings} intern postings tracked · raw data: alerts.csv`;
+[...new Set(DATA.map(r=>r.category))].sort().forEach(c=>{const o=document.createElement('option');o.textContent=c;$('cat').appendChild(o)});
+function age(ts){const m=Math.max(0,Math.round((Date.now()/1000-ts)/60));return m<60?m+'m ago':m<1440?(m/60).toFixed(1)+'h ago':Math.round(m/1440)+'d ago'}
+function draw(){const q=$('q').value.toLowerCase(),w=+$('win').value*3600,c=$('cat').value,p=$('pri').value,now=Date.now()/1000;
+ const rows=DATA.filter(r=>now-r._ts<w&&(!c||r.category===c)&&(!p||r.priority===p)&&(!q||(r.company+' '+r.role_title+' '+r.location).toLowerCase().includes(q)));
+ let h='';for(const g of ORDER){let rs=rows.filter(r=>r.group===g).sort((a,b)=>b._ts-a._ts||b.score-a.score);if(!rs.length)continue;
+  h+=`<h2>${esc(GROUPS[g])} — ${rs.length}</h2>`;for(const r of rs){const e=r.eligibility.split(' ')[0];
+  h+=`<div class="j"><span class="age">${age(r._ts)}</span><a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.role_title)}</a> — ${esc(r.company)}
+  <div class="m">${r.priority==='IMMEDIATE'?'<span class="t hot">priority</span>':''}${r.tier!=='-'?`<span class="t">${esc(r.tier)}</span>`:''}<span class="t">${esc(r.category)}</span>${r.level?`<span class="t">${esc(r.level)}</span>`:''}${r.dc_area?`<span class="t ok">${esc(r.dc_area)} area</span>`:''}${e==='US_PERSON_OK'?'<span class="t ok">US Person · PR ok</span>':e==='UNVERIFIED'?'<span class="t">eligibility unverified</span>':''}
+  ${esc(r.location||'location n/a')} · posted ${esc(r.posted_at)}</div></div>`}}
+ $('list').innerHTML=h||'<p class="sub">Nothing in this window yet.</p>'}
+['q','win','cat','pri'].forEach(i=>$(i).addEventListener('input',draw));draw();
+</script></body></html>
