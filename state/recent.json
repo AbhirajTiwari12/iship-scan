@@ -891,5 +891,43 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1117071",
 "_ts": 1796026577
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-11-30 03:19 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NC---Charlotte/Pharmacy-Intern_R1117094",
+"detected_at": "2026-11-30 03:19 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "NC - Charlotte | 00490 - CVS Albany, L.L.C. | NJ - Lawrenceville | NY - Staten Island | NY - Seaford | MI - Holt | FL - Wauchula | PA - Doylestown | 01940 - CVS",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 53,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1117094",
+"_ts": 1796026757
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-11-30 03:19 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Chillicothe/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1117091-1",
+"detected_at": "2026-11-30 03:19 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "OH - Chillicothe | TX - Cameron | TX - Laredo | NY - Fishkill | TX - Del Rio",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1117091",
+"_ts": 1796026757
 }
 ]
