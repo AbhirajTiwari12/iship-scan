@@ -5740,7 +5740,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
-"greenhouse:andurilindustries": 2,
+"eightfold:explore.jobs.netflix.net|netflix.com": 1,
 "greenhouse:taketwo": 1,
 "greenhouse:tanium": 1,
 "greenhouse:tastylive": 6,
@@ -5769,24 +5769,22 @@
 "workday:redfin|wd1|redfin_careers": 12,
 "workday:vhr-otsuka|wd1|RecorExternal": 10
 },
-"last_digest": 1796072864,
+"last_digest": 1796077814,
 "last_run": {
-"boards": 5728,
-"duration_s": 343.1,
+"boards": 922,
+"duration_s": 50.2,
 "errors": {
-"0": 1,
-"403": 1,
-"429": 5
+"429": 1
 },
-"excluded_citizen_only": 2,
-"failed": 7,
-"immediate": 1,
-"interns": 11041,
-"jobs": 239245,
-"new_alerts": 4,
-"ok": 5721,
-"ran_at": "2026-11-30 17:24 ET",
-"tracked_intern_postings": 12670
+"excluded_citizen_only": 0,
+"failed": 1,
+"immediate": 0,
+"interns": 3518,
+"jobs": 67857,
+"new_alerts": 1,
+"ok": 921,
+"ran_at": "2026-11-30 17:30 ET",
+"tracked_intern_postings": 12672
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5936,7 +5934,7 @@
 "cushman and wakefield|eic": 1796058348,
 "cvs health|foreign grad international pharmacy": 1796028399,
 "cvs health|grad pharmacy": 1796075084,
-"cvs health|pharmacy": 1796077467,
+"cvs health|pharmacy": 1796077814,
 "cybernetic labs|engineer software": 1796076870,
 "dairyland power cooperative|engineering software": 1796053358,
 "dairynet|engineering software": 1796067225,
