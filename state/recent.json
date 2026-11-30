@@ -9460,5 +9460,24 @@
 "source": "oracle",
 "id": "or:ejta:CX_2001:11036",
 "_ts": 1796082606
+},
+{
+"role_title": "AI Software Engineer Intern",
+"company": "Solidigm",
+"posted_at": "2026-11-30 18:50 ET",
+"link": "https://jobs.smartrecruiters.com/Solidigm/744000164417609",
+"detected_at": "2026-11-30 18:53 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "San Jose, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:Solidigm:744000164417609",
+"_ts": 1796082796
 }
 ]
