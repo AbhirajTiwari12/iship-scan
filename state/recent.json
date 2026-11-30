@@ -473,5 +473,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-travelers-external-R-53886",
 "_ts": 1796019413
+},
+{
+"role_title": "Woodstock Information Technology Intern NY 12498",
+"company": "AMETEK",
+"posted_at": "2026-11-27",
+"link": "https://zapply.jobs/l/d/successfactors-ametek-1444572800?s=gh-internships-2027",
+"detected_at": "2026-11-30 01:34 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Woodstock, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1444572800",
+"_ts": 1796020494
+},
+{
+"role_title": "Montvale Engineering Intern Coining Montvale NJ 07645",
+"company": "AMETEK",
+"posted_at": "2026-11-27",
+"link": "https://zapply.jobs/l/d/successfactors-ametek-1444773000?s=gh-internships-2027",
+"detected_at": "2026-11-30 01:34 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Montvale, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1444773000",
+"_ts": 1796020494
 }
 ]
