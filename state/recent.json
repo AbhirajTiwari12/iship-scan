@@ -8510,5 +8510,24 @@
 "source": "workday",
 "id": "wd:ucar:UCAR_Careers:REQ-2026-254",
 "_ts": 1796076870
+},
+{
+"role_title": "HPC/AI System Admin HW/SW Service Engineer Intern",
+"company": "HPE (University)",
+"posted_at": "2026-11-30 17:21 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213404?s=gh-internships-2027",
+"detected_at": "2026-11-30 17:21 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "All, Tennessee, United States...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213404",
+"_ts": 1796077278
 }
 ]
