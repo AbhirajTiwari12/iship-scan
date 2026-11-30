@@ -5764,17 +5764,17 @@
 "last_digest": 1796007701,
 "last_run": {
 "boards": 924,
-"duration_s": 56.2,
+"duration_s": 43.8,
 "errors": {},
 "excluded_citizen_only": 0,
 "failed": 0,
 "immediate": 0,
 "interns": 3554,
-"jobs": 68032,
+"jobs": 68031,
 "new_alerts": 2,
 "ok": 924,
-"ran_at": "2026-11-30 03:43 ET",
-"tracked_intern_postings": 11547
+"ran_at": "2026-11-30 03:46 ET",
+"tracked_intern_postings": 11596
 },
 "sigs": {
 "ametek|07645 coining engineering montvale nj": 1796020494,
@@ -5793,8 +5793,8 @@
 "cantor fitzgerald|lucera": 1795995225,
 "centene|analytics marketing undergraduate": 1796012290,
 "crane|quality": 1796015148,
-"cvs health|foreign grad international pharmacy": 1796028220,
-"cvs health|pharmacy": 1796028220,
+"cvs health|foreign grad international pharmacy": 1796028399,
+"cvs health|pharmacy": 1796028399,
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "general dynamics mission systems|design electrical engineer hardware": 1795999879,
 "globalfoundries|advanced engineering equipment manufacturing process": 1795999879,
