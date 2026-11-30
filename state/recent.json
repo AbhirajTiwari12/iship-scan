@@ -340,5 +340,43 @@
 "source": "workday",
 "id": "wd:centene:Centene_External:1667808",
 "_ts": 1796012290
+},
+{
+"role_title": "Intern, Mechanical Design Engineer",
+"company": "Rockwell Automation",
+"posted_at": "2026-11-29 23:59 ET (first seen)",
+"link": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/East-Setauket-New-York-United-States/Summer-Intern--Mechanical-Engineer_R26-8671",
+"detected_at": "2026-11-29 23:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "East Setauket, New York, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:rockwellautomation:External-Rockwell-Automation-Early-Careers:R26-8671",
+"_ts": 1796014788
+},
+{
+"role_title": "Data Science Leadership Development Program (DSLDP) Intern",
+"company": "Travelers",
+"posted_at": "2026-11-29 23:59 ET (first seen)",
+"link": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1",
+"detected_at": "2026-11-29 23:59 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:travelers:External:R-53886",
+"_ts": 1796014788
 }
 ]
