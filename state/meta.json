@@ -5739,7 +5739,6 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"microsoft:microsoft": 4,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 6,
@@ -5747,7 +5746,7 @@
 "workday:globalhr|wd5|Private_Posting_No_TMP": 22,
 "workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 22,
-"workday:liveramp|wd5|LiveRampCareers": 9,
+"workday:liveramp|wd5|LiveRampCareers": 10,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 6,
 "workday:mii|wd5|MiTek": 10,
 "workday:montrose|wd1|meg": 6,
@@ -5759,19 +5758,17 @@
 "last_digest": 1796007701,
 "last_run": {
 "boards": 924,
-"duration_s": 51.3,
-"errors": {
-"429": 1
-},
+"duration_s": 49.8,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 1,
+"failed": 0,
 "immediate": 0,
-"interns": 3503,
-"jobs": 67988,
-"new_alerts": 1,
-"ok": 923,
-"ran_at": "2026-11-30 06:47 ET",
-"tracked_intern_postings": 11728
+"interns": 3522,
+"jobs": 68011,
+"new_alerts": 0,
+"ok": 924,
+"ran_at": "2026-11-30 06:59 ET",
+"tracked_intern_postings": 11737
 },
 "sigs": {
 "airbus|discover i installation systems": 1796036506,
