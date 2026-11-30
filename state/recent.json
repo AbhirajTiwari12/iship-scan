@@ -986,5 +986,43 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1117120",
 "_ts": 1796026937
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-11-30 03:25 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Mokena/Pharmacy-Intern_R1117144",
+"detected_at": "2026-11-30 03:25 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "IL - Mokena | CT - Hamden | 17714 - German Dobson CVS, L.L.C. | 01940 - CVS Albany, L.L.C. | PA - Lansdale | FL - Sebring | PA - Allentown | MA - Worcester | FL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1117144",
+"_ts": 1796027117
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-11-30 03:25 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/TX---Kyle/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1117139",
+"detected_at": "2026-11-30 03:25 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "TX - Kyle | IN - Indianapolis",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1117139",
+"_ts": 1796027117
 }
 ]
