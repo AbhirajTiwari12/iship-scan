@@ -1708,5 +1708,24 @@
 "source": "smartrecruiters",
 "id": "sr:Wavestone1:744000164296350",
 "_ts": 1796044785
+},
+{
+"role_title": "Solution Area Specialists INTERN",
+"company": "Microsoft",
+"posted_at": "2026-11-30 08:29 ET (first seen)",
+"link": "https://zapply.jobs/l/d/microsoft-200069057?s=gh-internships-2027",
+"detected_at": "2026-11-30 08:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/microsoft-200069057",
+"_ts": 1796045370
 }
 ]
