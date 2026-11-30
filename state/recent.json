@@ -5223,5 +5223,24 @@
 "source": "oracle",
 "id": "or:ibqbjb:Honeywell:160034",
 "_ts": 1796061002
+},
+{
+"role_title": "2027 Business Systems Engineer Intern - AES",
+"company": "Anduril",
+"posted_at": "2026-11-30 12:54 ET",
+"link": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
+"detected_at": "2026-11-30 12:56 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A-",
+"category": "SWE",
+"location": "Costa Mesa, California, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 102,
+"source": "greenhouse",
+"id": "gh:andurilindustries:5275848007",
+"_ts": 1796061362
 }
 ]
