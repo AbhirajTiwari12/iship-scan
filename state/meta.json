@@ -5753,8 +5753,6 @@
 "greenhouse:teletrackingtechnologiesinc": 1,
 "greenhouse:tenet3": 1,
 "greenhouse:tenon": 1,
-"greenhouse:tenstorrent": 1,
-"greenhouse:tenstorrentuniversity": 1,
 "greenhouse:terranorbitalcorporation": 1,
 "greenhouse:testlio": 1,
 "greenhouse:textnowinc": 1,
@@ -5779,21 +5777,18 @@
 },
 "last_digest": 1796007701,
 "last_run": {
-"boards": 5736,
-"duration_s": 330.8,
-"errors": {
-"403": 1,
-"429": 22
-},
+"boards": 924,
+"duration_s": 40.8,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 23,
+"failed": 0,
 "immediate": 0,
-"interns": 11124,
-"jobs": 241373,
-"new_alerts": 1,
-"ok": 5713,
-"ran_at": "2026-11-30 04:25 ET",
-"tracked_intern_postings": 11672
+"interns": 3553,
+"jobs": 68024,
+"new_alerts": 0,
+"ok": 924,
+"ran_at": "2026-11-30 04:33 ET",
+"tracked_intern_postings": 11673
 },
 "sigs": {
 "ametek|07645 coining engineering montvale nj": 1796020494,
