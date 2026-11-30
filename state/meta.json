@@ -5739,6 +5739,8 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
+"greenhouse:andurilindustries": 1,
+"greenhouse:spacex": 1,
 "greenhouse:taketwo": 1,
 "greenhouse:tanium": 6,
 "greenhouse:tastylive": 6,
@@ -5762,7 +5764,7 @@
 "workday:freight|wd108|FXF_External_Career_Site": 6,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 22,
-"workday:gtsgbu|wd3|Careers": 13,
+"workday:gtsgbu|wd3|Careers": 14,
 "workday:hargreaveslansdown|wd3|hargreaveslansdown": 2,
 "workday:lendingclub|wd1|external": 22,
 "workday:liveramp|wd5|LiveRampCareers": 10,
@@ -5779,17 +5781,18 @@
 "boards": 925,
 "duration_s": 69.8,
 "errors": {
+"0": 2,
 "403": 1
 },
 "excluded_citizen_only": 1,
-"failed": 1,
-"immediate": 4,
-"interns": 3465,
-"jobs": 67953,
-"new_alerts": 5,
-"ok": 924,
-"ran_at": "2026-11-30 12:28 ET",
-"tracked_intern_postings": 12164
+"failed": 3,
+"immediate": 0,
+"interns": 3409,
+"jobs": 62420,
+"new_alerts": 0,
+"ok": 922,
+"ran_at": "2026-11-30 12:31 ET",
+"tracked_intern_postings": 12168
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5969,6 +5972,7 @@
 "njm insurance|i t technical workday": 1796052261,
 "njm insurance|it technical workday": 1796055385,
 "northrop grumman|computer systems": 1796049988,
+"northrop grumman|critical development skills": 1796059864,
 "northwell health|executive healthcare island staten": 1796058348,
 "nucor|engineer software": 1796025610,
 "nvidia|engineer infrastructure software test": 1796058959,
