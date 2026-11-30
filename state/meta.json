@@ -5761,19 +5761,19 @@
 "workday:redfin|wd1|redfin_careers": 12,
 "workday:vhr-otsuka|wd1|RecorExternal": 10
 },
-"last_digest": 1796050952,
+"last_digest": 1796056326,
 "last_run": {
 "boards": 924,
-"duration_s": 53.7,
+"duration_s": 54.2,
 "errors": {},
-"excluded_citizen_only": 1,
+"excluded_citizen_only": 0,
 "failed": 0,
 "immediate": 0,
-"interns": 3444,
-"jobs": 67948,
+"interns": 3443,
+"jobs": 67947,
 "new_alerts": 0,
 "ok": 924,
-"ran_at": "2026-11-30 11:29 ET",
+"ran_at": "2026-11-30 11:32 ET",
 "tracked_intern_postings": 12050
 },
 "sigs": {
