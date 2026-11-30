@@ -5763,20 +5763,18 @@
 },
 "last_digest": 1796050952,
 "last_run": {
-"boards": 5730,
-"duration_s": 393.5,
-"errors": {
-"401": 1
-},
-"excluded_citizen_only": 1,
-"failed": 1,
+"boards": 924,
+"duration_s": 56.1,
+"errors": {},
+"excluded_citizen_only": 0,
+"failed": 0,
 "immediate": 0,
-"interns": 11026,
-"jobs": 242054,
-"new_alerts": 6,
-"ok": 5729,
-"ran_at": "2026-11-30 10:14 ET",
-"tracked_intern_postings": 11926
+"interns": 3433,
+"jobs": 67971,
+"new_alerts": 0,
+"ok": 924,
+"ran_at": "2026-11-30 10:21 ET",
+"tracked_intern_postings": 11927
 },
 "sigs": {
 "accor|6 excellence f global m months recruitment x": 1796048823,
