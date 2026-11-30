@@ -8947,5 +8947,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:33f14b29-62aa-4900-8200-b7d0db2e9ea6",
 "_ts": 1796080880
+},
+{
+"role_title": "Health & Safety Intern",
+"company": "Daimler Truck",
+"posted_at": "2026-11-30 18:30 ET (first seen)",
+"link": "https://dtna.wd5.myworkdayjobs.com/dtna_external/job/Portland-OR-US/Health---Safety-Intern_DT-20194",
+"detected_at": "2026-11-30 18:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Portland, OR US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:dtna:dtna_external:DT-20194",
+"_ts": 1796081454
 }
 ]
