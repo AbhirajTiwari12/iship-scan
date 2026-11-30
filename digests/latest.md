@@ -1,8 +1,31 @@
-# Internship digest — Sun Nov 29, 06:45 PM ET
+# Internship digest — Sun Nov 29, 07:51 PM ET
 
-**0 new** since the last digest · 4 more from the past 12h still worth applying to.
+**8 new** since the last digest · 4 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 1 · Prestigious / high-signal (B to C) — 2 new
+
+- **Micron Technology** — [Intern - Product Development AI](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871)  
+  Boise, ID - Main Site · posted 2026-11-29 19:51 ET (first seen) · C+ · AI/ML
+- **GlobalFoundries** — [Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604585)  
+  USA - New York - Malta · posted 2026-11-29 19:51 ET (first seen) · B- · Other Eng
+
+## Group 0 · Reach (A+ to B+) — 2 new
+
+- **Apple** — [RF/Analog IC design (Internship or Working Student)](https://www.dreamworkhq.com/job/3b2c9647-2118-495d-b0b9-edec08b5f2ad?utm_source=github&utm_campaign=gh-tech-internships)  
+  Munich, Bavaria-Bayern, 80335, United States · posted 2026-11-28 21:38 ET · A · Hardware/Chips
+- **Meta** — [Research Scientist Intern - PyTorch On-Device - PhD](https://www.metacareers.com/jobs/1446699654285629)  
+  Menlo Park, CA · posted 2026-11-29 18:46 ET · A- · AI/ML · PhD · ❔ eligibility unverified
+
+## Group 3 · Smaller / lesser-known companies — 4 new
+
+- **BetaNXT** — [Intern - Cloud &Technology Infrastructure](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=624270)  
+  Cary, NC · posted 2026-11-28 · SWE · ❔ eligibility unverified
+- **BetaNXT** — [Intern, Product Management](https://www.dreamworkhq.com/job/8c14053b-e0ce-4e84-b4f0-e336466f0d62?utm_source=github&utm_campaign=gh-tech-internships)  
+  New York, NY, US · posted 2026-11-28 21:34 ET · General
+- **BetaNXT** — [Intern, Product Engineering](https://www.dreamworkhq.com/job/963cdecf-5393-4c79-80ee-2ebf5127447c?utm_source=github&utm_campaign=gh-tech-internships)  
+  Cary, NC, US · posted 2026-11-28 21:38 ET · Other Eng
+- **Global Infrastructure** — [Intern Mechanical Engineering Designer](https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--TX--Irving---5601-Executive-Drive/Intern-Mechanical-Engineering-Designer_6825)  
+  US | TX | Irving - 5601 Executive Drive · posted 2026-11-29 19:02 ET (first seen) · Other Eng
 
 ---
 ## Still fresh (detected in the last 12 hours)
