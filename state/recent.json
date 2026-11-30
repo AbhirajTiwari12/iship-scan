@@ -321,5 +321,24 @@
 "source": "workday",
 "id": "wd:trimble:TrimbleCareers:R58214",
 "_ts": 1796011246
+},
+{
+"role_title": "Marketing Analytics Undergraduate Summer Intern",
+"company": "Centene",
+"posted_at": "2026-11-29 23:18 ET (first seen)",
+"link": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808",
+"detected_at": "2026-11-29 23:18 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Remote-IL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:centene:Centene_External:1667808",
+"_ts": 1796012290
 }
 ]
