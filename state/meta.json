@@ -5766,17 +5766,17 @@
 "last_digest": 1796072864,
 "last_run": {
 "boards": 922,
-"duration_s": 54.9,
+"duration_s": 53.0,
 "errors": {},
 "excluded_citizen_only": 0,
 "failed": 0,
-"immediate": 1,
-"interns": 3529,
-"jobs": 67859,
+"immediate": 0,
+"interns": 3530,
+"jobs": 67863,
 "new_alerts": 1,
 "ok": 922,
-"ran_at": "2026-11-30 16:35 ET",
-"tracked_intern_postings": 12578
+"ran_at": "2026-11-30 16:38 ET",
+"tracked_intern_postings": 12579
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6047,6 +6047,7 @@
 "national laboratory of the rockies|analysis infrastructure semester undergraduate vehicle": 1796058348,
 "nightwing intelligence solutions|cyber engineering": 1796057257,
 "nightwing|cyber engineering": 1796058959,
+"nike|community converse graduate impact social": 1796074724,
 "nissan|ca clara research santa": 1796056506,
 "njm insurance|i t technical workday": 1796052261,
 "njm insurance|it technical workday": 1796055385,
