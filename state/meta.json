@@ -5747,6 +5747,7 @@
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
 "greenhouse:xai": 6,
+"microsoft:microsoft": 1,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 11,
 "workday:boarshead|wd1|BHC": 10,
@@ -5767,20 +5768,20 @@
 },
 "last_digest": 1796077814,
 "last_run": {
-"boards": 5730,
-"duration_s": 354.3,
+"boards": 922,
+"duration_s": 53.0,
 "errors": {
-"403": 1
+"429": 1
 },
-"excluded_citizen_only": 3,
+"excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 0,
-"interns": 11106,
-"jobs": 242128,
-"new_alerts": 1,
-"ok": 5729,
-"ran_at": "2026-11-30 17:54 ET",
-"tracked_intern_postings": 12705
+"immediate": 1,
+"interns": 3499,
+"jobs": 67829,
+"new_alerts": 2,
+"ok": 921,
+"ran_at": "2026-11-30 18:00 ET",
+"tracked_intern_postings": 12719
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5795,6 +5796,7 @@
 "accor|6 excellence f global m months recruitment x": 1796048823,
 "acosta|": 1796063363,
 "activision blizzard|engineering reliability site": 1796066328,
+"aecom|aecom construction tishman": 1796079625,
 "aecom|engineering": 1796050557,
 "aerospace|data engineer grad": 1796076870,
 "aerospace|mechanical systems undergraduate": 1796060044,
@@ -6073,6 +6075,7 @@
 "national information solutions cooperative|analyst application financials software sql technical": 1796072381,
 "national interstate insurance|hosting it": 1796062823,
 "national laboratory of the rockies|analysis infrastructure semester undergraduate vehicle": 1796058348,
+"netic|engineer software": 1796079625,
 "nightwing intelligence solutions|cyber engineering": 1796057257,
 "nightwing|cyber engineering": 1796058959,
 "nike|community converse graduate impact social": 1796074724,
