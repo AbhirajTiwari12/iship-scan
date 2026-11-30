@@ -5747,12 +5747,11 @@
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
 "greenhouse:xai": 6,
-"microsoft:microsoft": 1,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 11,
 "workday:boarshead|wd1|BHC": 10,
 "workday:freight|wd108|FXF_External_Career_Site": 6,
-"workday:gensler|wd1|genslercareers": 6,
+"workday:gensler|wd1|genslercareers": 7,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 22,
 "workday:gtsgbu|wd3|Careers": 21,
 "workday:hargreaveslansdown|wd3|hargreaveslansdown": 6,
@@ -5768,20 +5767,20 @@
 },
 "last_digest": 1796077814,
 "last_run": {
-"boards": 922,
-"duration_s": 53.0,
+"boards": 5730,
+"duration_s": 351.2,
 "errors": {
-"429": 1
+"401": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 1,
-"interns": 3499,
-"jobs": 67829,
-"new_alerts": 2,
-"ok": 921,
-"ran_at": "2026-11-30 18:00 ET",
-"tracked_intern_postings": 12719
+"immediate": 2,
+"interns": 11115,
+"jobs": 242121,
+"new_alerts": 7,
+"ok": 5729,
+"ran_at": "2026-11-30 18:12 ET",
+"tracked_intern_postings": 12735
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5848,7 +5847,7 @@
 "bank of montreal|10 analyst weeks": 1796051673,
 "bank of montreal|analyst data regulatory": 1796054615,
 "bank of montreal|analyst global markets new technical york": 1796068858,
-"bank of montreal|analyst global markets new york": 1796060659,
+"bank of montreal|analyst global markets new york": 1796080345,
 "barclays|analyst apprenticeship data degree knutsford operations programme science": 1796053358,
 "barclays|analyst apprenticeship degree knutsford programme technology": 1796054434,
 "barclays|analyst knutsford programme technology": 1796054434,
@@ -6000,6 +5999,7 @@
 "ijm|philanthropy": 1796075264,
 "iko|engineering reliability": 1796065580,
 "imeg|acoustic audiovisual consultant indianapolis": 1796048238,
+"imeg|civil dallas engineering tx": 1796080345,
 "imeg|columbus engineering mechanical oh": 1796075264,
 "infrastructure|buildings engineering": 1796070038,
 "infrastructure|designer engineering mechanical": 1795996962,
@@ -6036,6 +6036,7 @@
 "labcorp|associate excellence process": 1796067225,
 "labcorp|microbiology": 1796064866,
 "lattice semiconductor|engineering product": 1796070038,
+"legrand|engineering quality": 1796080345,
 "leidos|design mechanical": 1796072381,
 "leidos|disaster it recovery specialist": 1796072381,
 "lexisnexis risk solutions|insurance management product": 1796050557,
@@ -6054,6 +6055,8 @@
 "mariner finance|developer net": 1796077993,
 "marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
+"marvell|ai applied ml ms research scientist": 1796080345,
+"member solutions|engineer software": 1796080345,
 "menasha|application": 1796049988,
 "meta|device on phd pytorch research scientist": 1795996962,
 "meta|metrology optical phd research scientist": 1796058959,
@@ -6225,6 +6228,8 @@
 "wpp media|associate client facing functions media program": 1796061722,
 "wpp media|associate corporate functions program": 1796061722,
 "wsp|civil engineering": 1796067225,
-"zeiss|data f m science x": 1796035985
+"zebra technologies|ai gen management product": 1796080345,
+"zeiss|data f m science x": 1796035985,
+"zurn elkay water solutions|engineering industrial": 1796080345
 }
 }
