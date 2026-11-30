@@ -6230,5 +6230,43 @@
 "source": "workday",
 "id": "wd:iko:iko_careers:REQ-14290",
 "_ts": 1796065580
+},
+{
+"role_title": "Cybersecurity Internship",
+"company": "AT&T",
+"posted_at": "2026-11-30 14:12 ET (first seen)",
+"link": "https://att.wd1.myworkdayjobs.com/attcollege/job/Middletown-New-Jersey/Cybersecurity-Internship_R-128917",
+"detected_at": "2026-11-30 14:12 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:att:attcollege:R-128917",
+"_ts": 1796065968
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-11-30 14:12 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/IA---West-Des-Moines/Pharmacy-Intern_R1117905",
+"detected_at": "2026-11-30 14:12 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "IA - West Des Moines",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1117905",
+"_ts": 1796065968
 }
 ]
