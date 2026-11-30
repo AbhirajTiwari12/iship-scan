@@ -5741,10 +5741,8 @@
 "fails": {
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
-"workday:bdx|wd1|EXTERNAL_CAREER_SITE_USA": 1,
 "workday:boarshead|wd1|BHC": 6,
 "workday:cinemark|wd1|cinemark": 1,
-"workday:clorox|wd1|Clorox": 1,
 "workday:dairynet|wd1|DPCcareers": 1,
 "workday:envista|wd1|envistacareers": 1,
 "workday:eosenergystorage|wd1|eos": 1,
@@ -5765,20 +5763,18 @@
 },
 "last_digest": 1796007701,
 "last_run": {
-"boards": 5735,
-"duration_s": 356.5,
-"errors": {
-"429": 8
-},
+"boards": 924,
+"duration_s": 56.2,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 8,
+"failed": 0,
 "immediate": 0,
-"interns": 11150,
-"jobs": 242083,
+"interns": 3554,
+"jobs": 68032,
 "new_alerts": 2,
-"ok": 5727,
-"ran_at": "2026-11-30 03:37 ET",
-"tracked_intern_postings": 11493
+"ok": 924,
+"ran_at": "2026-11-30 03:43 ET",
+"tracked_intern_postings": 11547
 },
 "sigs": {
 "ametek|07645 coining engineering montvale nj": 1796020494,
@@ -5797,8 +5793,8 @@
 "cantor fitzgerald|lucera": 1795995225,
 "centene|analytics marketing undergraduate": 1796012290,
 "crane|quality": 1796015148,
-"cvs health|foreign grad international pharmacy": 1796027861,
-"cvs health|pharmacy": 1796027861,
+"cvs health|foreign grad international pharmacy": 1796028220,
+"cvs health|pharmacy": 1796028220,
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "general dynamics mission systems|design electrical engineer hardware": 1795999879,
 "globalfoundries|advanced engineering equipment manufacturing process": 1795999879,

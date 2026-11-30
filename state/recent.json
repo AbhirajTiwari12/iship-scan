@@ -1138,5 +1138,43 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1117264",
 "_ts": 1796027861
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-11-30 03:43 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NJ---Mullica-Hill/Pharmacy-Intern_R1117287",
+"detected_at": "2026-11-30 03:43 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "NJ - Mullica Hill | IN - Bloomington | WI - Oshkosh | IN - New Albany | IN - Carmel | IN - Indianapolis | MI - Grosse Pointe | MD - Baltimore | MI - Monroe | 17",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 53,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1117287",
+"_ts": 1796028220
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-11-30 03:43 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Decatur/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1117288",
+"detected_at": "2026-11-30 03:43 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "IL - Decatur | MD - Frederick",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1117288",
+"_ts": 1796028220
 }
 ]
