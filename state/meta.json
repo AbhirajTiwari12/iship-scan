@@ -5740,7 +5740,6 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
-"greenhouse:spacex": 1,
 "greenhouse:tastylive": 6,
 "greenhouse:tastytrade": 6,
 "greenhouse:tatari": 6,
@@ -5766,20 +5765,18 @@
 },
 "last_digest": 1796067034,
 "last_run": {
-"boards": 5727,
-"duration_s": 371.1,
-"errors": {
-"0": 1
-},
+"boards": 922,
+"duration_s": 62.6,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 1,
-"immediate": 1,
-"interns": 11031,
-"jobs": 238711,
-"new_alerts": 6,
-"ok": 5726,
-"ran_at": "2026-11-30 15:20 ET",
-"tracked_intern_postings": 12458
+"failed": 0,
+"immediate": 0,
+"interns": 3508,
+"jobs": 67766,
+"new_alerts": 1,
+"ok": 922,
+"ran_at": "2026-11-30 15:26 ET",
+"tracked_intern_postings": 12460
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5802,7 +5799,7 @@
 "airbus|dt f mair2027 methods stress": 1796048238,
 "airbus|mair2027 methods stress": 1796048238,
 "airgas|process weld": 1796058959,
-"albertsons|pharmacy student": 1796068667,
+"albertsons|pharmacy student": 1796070413,
 "allstate insurance|allstate foundation": 1796056686,
 "allstate|allstate foundation": 1796069678,
 "amentum|hls visualization": 1796064866,
