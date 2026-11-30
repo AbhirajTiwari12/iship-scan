@@ -6344,5 +6344,24 @@
 "source": "workday",
 "id": "wd:centerstone:centerstonecareers:JR-033980",
 "_ts": 1796066689
+},
+{
+"role_title": "Product/Test Engineering Intern",
+"company": "Texas Instruments",
+"posted_at": "2026-11-30",
+"link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019774",
+"detected_at": "2026-11-30 14:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Dallas, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "oracle",
+"id": "or:edbz:CX:25019774",
+"_ts": 1796067034
 }
 ]
