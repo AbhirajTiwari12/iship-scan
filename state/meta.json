@@ -5740,7 +5740,6 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
-"eightfold:explore.jobs.netflix.net|netflix.com": 1,
 "greenhouse:taketwo": 1,
 "greenhouse:tanium": 1,
 "greenhouse:tastylive": 6,
@@ -5772,19 +5771,17 @@
 "last_digest": 1796077814,
 "last_run": {
 "boards": 922,
-"duration_s": 50.2,
-"errors": {
-"429": 1
-},
+"duration_s": 45.4,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 1,
-"immediate": 0,
-"interns": 3518,
-"jobs": 67857,
-"new_alerts": 1,
-"ok": 921,
-"ran_at": "2026-11-30 17:30 ET",
-"tracked_intern_postings": 12672
+"failed": 0,
+"immediate": 1,
+"interns": 3521,
+"jobs": 67859,
+"new_alerts": 2,
+"ok": 922,
+"ran_at": "2026-11-30 17:33 ET",
+"tracked_intern_postings": 12674
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6021,6 +6018,7 @@
 "kion|engineering mechanical": 1796049988,
 "kla|ai analytics engineering robotics": 1796073224,
 "kla|engineering mechanical": 1796055578,
+"kla|engineering quality software": 1796077993,
 "kone|agreement ai automation business f kone m services solutions student": 1796029456,
 "kraft heinz|analytical labs": 1796053358,
 "kroger|chain engineering supply": 1796058348,
@@ -6046,6 +6044,7 @@
 "live nation|social": 1796029654,
 "loblaw companies|pharmacy": 1796077467,
 "louis dreyfus|change organisational": 1796034886,
+"mariner finance|developer net": 1796077993,
 "marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
 "menasha|application": 1796049988,

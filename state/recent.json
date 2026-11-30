@@ -8624,5 +8624,43 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1118213",
 "_ts": 1796077814
+},
+{
+"role_title": "Software Quality Engineering Intern",
+"company": "KLA",
+"posted_at": "2026-11-30 17:33 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Quality-Engineering-Intern_2642233-1",
+"detected_at": "2026-11-30 17:33 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Milpitas, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:kla:UR:2642233",
+"_ts": 1796077993
+},
+{
+"role_title": ".NET Developer Intern",
+"company": "Mariner Finance",
+"posted_at": "2026-11-30",
+"link": "https://careers-marinerfinance.icims.com/jobs/2644/.net-developer-intern/job",
+"detected_at": "2026-11-30 17:33 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Nottingham, MD",
+"dc_area": "VA/MD",
+"eligibility": "OK",
+"level": "",
+"score": 46,
+"source": "feed:applyguy",
+"id": "fd:applyguy:5555f886-56cf-4b7f-95f8-f089a18c6c18",
+"_ts": 1796077993
 }
 ]
