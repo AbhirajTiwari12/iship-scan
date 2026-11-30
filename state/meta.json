@@ -5739,6 +5739,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
+"greenhouse:spacex": 1,
 "greenhouse:tanium": 6,
 "greenhouse:tastylive": 6,
 "greenhouse:tastytrade": 6,
@@ -5763,20 +5764,20 @@
 },
 "last_digest": 1796050952,
 "last_run": {
-"boards": 5730,
-"duration_s": 407.2,
+"boards": 924,
+"duration_s": 67.7,
 "errors": {
-"401": 1
+"0": 1
 },
-"excluded_citizen_only": 0,
+"excluded_citizen_only": 1,
 "failed": 1,
-"immediate": 2,
-"interns": 11043,
-"jobs": 242059,
-"new_alerts": 7,
-"ok": 5729,
-"ran_at": "2026-11-30 11:09 ET",
-"tracked_intern_postings": 12033
+"immediate": 0,
+"interns": 3427,
+"jobs": 64998,
+"new_alerts": 1,
+"ok": 923,
+"ran_at": "2026-11-30 11:16 ET",
+"tracked_intern_postings": 12037
 },
 "sigs": {
 "accor|6 excellence f global m months recruitment x": 1796048823,
@@ -5828,6 +5829,7 @@
 "broadridge|broadridge business program": 1796005186,
 "broadridge|broadridge program technology": 1796005186,
 "brown and brown insurance|": 1795995225,
+"caci|cleared engineer software": 1796055385,
 "caci|engineering": 1796051673,
 "cantor fitzgerald|cantor development program technology": 1796049988,
 "cantor fitzgerald|lucera": 1795995225,
@@ -5911,6 +5913,7 @@
 "mitre|futures tech": 1796022707,
 "national indemnity|underwriting uno": 1796018689,
 "njm insurance|i t technical workday": 1796052261,
+"njm insurance|it technical workday": 1796055385,
 "northrop grumman|computer systems": 1796049988,
 "nucor|engineer software": 1796025610,
 "pennsylvania state university|escort facility maintenance": 1795995546,
