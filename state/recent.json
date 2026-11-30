@@ -5413,5 +5413,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:e1faefe0-14b3-4390-aff0-e9726b26449f",
 "_ts": 1796061722
+},
+{
+"role_title": "2027 Summer Intern, PhD, Research, Multimodal LLM",
+"company": "Waymo",
+"posted_at": "2026-11-30 13:04 ET",
+"link": "https://careers.withwaymo.com/jobs?gh_jid=8418200",
+"detected_at": "2026-11-30 13:08 ET",
+"priority": "DIGEST",
+"group": 0,
+"tier": "A-",
+"category": "AI/ML",
+"location": "Mountain View, CA, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 87,
+"source": "greenhouse",
+"id": "gh:waymo:8418200",
+"_ts": 1796062104
 }
 ]
