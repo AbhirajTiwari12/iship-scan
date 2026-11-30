@@ -5740,6 +5740,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
+"greenhouse:andurilindustries": 1,
 "greenhouse:tastylive": 6,
 "greenhouse:tastytrade": 6,
 "greenhouse:tatari": 6,
@@ -5765,18 +5766,20 @@
 },
 "last_digest": 1796067034,
 "last_run": {
-"boards": 5727,
-"duration_s": 457.7,
-"errors": {},
+"boards": 922,
+"duration_s": 65.9,
+"errors": {
+"0": 1
+},
 "excluded_citizen_only": 0,
-"failed": 0,
-"immediate": 0,
-"interns": 11054,
-"jobs": 241753,
-"new_alerts": 3,
-"ok": 5727,
-"ran_at": "2026-11-30 15:00 ET",
-"tracked_intern_postings": 12430
+"failed": 1,
+"immediate": 1,
+"interns": 3467,
+"jobs": 65114,
+"new_alerts": 1,
+"ok": 921,
+"ran_at": "2026-11-30 15:11 ET",
+"tracked_intern_postings": 12432
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5954,6 +5957,7 @@
 "intercontinental exchange|engineering program software": 1796050363,
 "intermountain healthcare|analyst data": 1796056686,
 "intuitive surgical|ai engineer ml": 1796065389,
+"intuitive|ai engineer ml": 1796069498,
 "iqvia|": 1796022707,
 "jabil|cirt cybersecurity incident response": 1796057257,
 "jabil|ehs": 1796066689,
