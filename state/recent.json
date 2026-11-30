@@ -264,5 +264,43 @@
 "source": "smartrecruiters",
 "id": "sr:Solidigm:744000164215339",
 "_ts": 1796003473
+},
+{
+"role_title": "Broadridge Summer 2027 Technology Internship Program",
+"company": "Broadridge",
+"posted_at": "2026-11-29 21:19 ET (first seen)",
+"link": "https://broadridge.wd5.myworkdayjobs.com/careers/job/New-York-NY/Broadridge-Summer-2027-Technology-Internship-Program_JR1085773",
+"detected_at": "2026-11-29 21:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:broadridge:careers:JR1085773",
+"_ts": 1796005186
+},
+{
+"role_title": "Broadridge Summer 2027 Business Internship Program",
+"company": "Broadridge",
+"posted_at": "2026-11-29 21:19 ET (first seen)",
+"link": "https://broadridge.wd5.myworkdayjobs.com/careers/job/New-York-NY/Broadridge-Summer-2027-Business-Internship-Program_JR1085772",
+"detected_at": "2026-11-29 21:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:broadridge:careers:JR1085772",
+"_ts": 1796005186
 }
 ]
