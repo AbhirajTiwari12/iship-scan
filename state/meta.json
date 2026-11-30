@@ -5739,7 +5739,6 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"greenhouse:attentive": 1,
 "greenhouse:clinicalarchitecture": 1,
 "greenhouse:tanium": 3,
 "greenhouse:tastytrade": 3,
@@ -5770,19 +5769,17 @@
 },
 "last_digest": 1796007701,
 "last_run": {
-"boards": 5735,
-"duration_s": 409.5,
-"errors": {
-"429": 13
-},
-"excluded_citizen_only": 1,
-"failed": 13,
+"boards": 924,
+"duration_s": 57.2,
+"errors": {},
+"excluded_citizen_only": 0,
+"failed": 0,
 "immediate": 0,
-"interns": 11085,
-"jobs": 241870,
-"new_alerts": 6,
-"ok": 5722,
-"ran_at": "2026-11-30 03:00 ET",
+"interns": 3470,
+"jobs": 68019,
+"new_alerts": 0,
+"ok": 924,
+"ran_at": "2026-11-30 03:07 ET",
 "tracked_intern_postings": 11059
 },
 "sigs": {
