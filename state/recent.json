@@ -74,5 +74,43 @@
 "source": "workday",
 "id": "wd:bbinsurance:careers:R26_0000003354",
 "_ts": 1795995225
+},
+{
+"role_title": "Research Scientist Intern - PyTorch On-Device - PhD",
+"company": "Meta",
+"posted_at": "2026-11-29 18:46 ET",
+"link": "https://www.metacareers.com/jobs/1446699654285629",
+"detected_at": "2026-11-29 19:02 ET",
+"priority": "DIGEST",
+"group": 0,
+"tier": "A-",
+"category": "AI/ML",
+"location": "Menlo Park, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "PhD",
+"score": 85,
+"source": "aggregator",
+"id": "agg:b71d0248-c58c-4ea6-ac3f-a086a68eec41",
+"_ts": 1795996962
+},
+{
+"role_title": "Intern Mechanical Engineering Designer",
+"company": "Global Infrastructure",
+"posted_at": "2026-11-29 19:02 ET (first seen)",
+"link": "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--TX--Irving---5601-Executive-Drive/Intern-Mechanical-Engineering-Designer_6825",
+"detected_at": "2026-11-29 19:02 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "US | TX | Irving - 5601 Executive Drive",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:gi:Global_Infrastructure:6825",
+"_ts": 1795996962
 }
 ]
