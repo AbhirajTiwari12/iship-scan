@@ -226,5 +226,24 @@
 "source": "feed:dreamwork",
 "id": "fd:dreamwork:963cdecf-5393-4c79-80ee-2ebf5127447c",
 "_ts": 1795999879
+},
+{
+"role_title": "Intern - Product Development AI",
+"company": "Micron",
+"posted_at": "2026-11-28",
+"link": "https://zapply.jobs/l/d/eightfold-micron-45389641?s=gh-internships-2027",
+"detected_at": "2026-11-29 20:32 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Boise, Idaho, United States of...",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/eightfold-micron-45389641",
+"_ts": 1796002373
 }
 ]
