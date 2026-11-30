@@ -815,5 +815,43 @@
 "source": "workday",
 "id": "wd:livenation:LNExternalSite:JR-94484",
 "_ts": 1796025610
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-11-30 03:10 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MD---Upper-Marlboro/Pharmacy-Intern_R1117047",
+"detected_at": "2026-11-30 03:10 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MD - Upper Marlboro | WA - Spokane | MD - Baltimore | WV - Bluefield | NY - Hempstead | NJ - West Caldwell | PA - Bryn Mawr | OH - Marion | SC - Greenwood | NC ",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 53,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1117047",
+"_ts": 1796026212
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-11-30 03:10 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NJ---Secaucus/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1117046",
+"detected_at": "2026-11-30 03:10 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "NJ - Secaucus | TX - Harker Heights | CA - Santa Barbara | TX - Brownwood | IN - Indianapolis",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1117046",
+"_ts": 1796026212
 }
 ]
