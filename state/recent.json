@@ -1252,5 +1252,43 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1117345",
 "_ts": 1796028759
+},
+{
+"role_title": "VM Intern",
+"company": "Chanel",
+"posted_at": "2026-11-30 03:55 ET (first seen)",
+"link": "https://cc.wd3.myworkdayjobs.com/ChanelCareers/job/Genve/VM-Intern_JOBREQ00119280",
+"detected_at": "2026-11-30 03:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Genève",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:cc:ChanelCareers:JOBREQ00119280",
+"_ts": 1796028939
+},
+{
+"role_title": "Project Intern",
+"company": "Vantive",
+"posted_at": "2026-11-30 03:55 ET (first seen)",
+"link": "https://vantive.wd108.myworkdayjobs.com/Vantive/job/Petaling-Jaya-Selangor/Project-Intern_JR-199362",
+"detected_at": "2026-11-30 03:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Petaling Jaya, Selangor",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:vantive:Vantive:JR - 199362",
+"_ts": 1796028939
 }
 ]
