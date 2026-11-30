@@ -9,22 +9,30 @@ Finds brand-new US technical internship postings by polling **company career sys
 
 ## How it works
 
-1. `data/companies.json` holds ~4,400 career boards. For each one the scanner calls the hiring
-   system's own public API: Greenhouse, Lever, Ashby, Workday, SmartRecruiters, Workable, Rippling,
-   Oracle Recruiting Cloud, plus custom scrapers for Amazon, Microsoft, Apple, Google and Netflix.
-2. Every posting whose title looks like an internship/co-op is compared with `state/seen.json`.
-   Anything never seen before is new. Old reqs that just got re-listed are dropped using the
-   ATS's own posted date.
-3. New postings are filtered lightly (US location, not clearly non-technical), the job description
-   is fetched and checked for citizenship/clearance language, and the row is appended to `alerts.csv`.
-4. A community-dataset safety net (SimplifyJobs + vanshb03 `listings.json`) covers companies whose
-   sites block bots (Meta, Tesla, TikTok, Citadel, AMD, Qualcomm...). It is only used when the
-   direct scan didn't already catch the posting.
+Three layers, fastest first:
+
+1. **Direct polling of company hiring systems** (`data/companies.json`, ~5,700 boards): Greenhouse,
+   Lever, Ashby, Workday, SmartRecruiters, Workable, Rippling, Oracle Recruiting Cloud, iCIMS, Breezy,
+   plus custom scrapers for Amazon, Microsoft, Apple, Google and Netflix. This is the same raw data
+   job boards scrape, read at the source.
+2. **Secondary feeds** (`data/feeds.json`): a dozen independent open-source scrapers and curated lists
+   (SimplifyJobs, vanshb03, speedyapply, zapply, quant-scraper, dreamwork, TrakkerHQ hardware,
+   LogicodeHQ hardware, zshah101, ApplyGuy, TheoXiong7). They catch companies whose own sites block
+   bots (Meta, Tesla, TikTok, Citadel, AMD, Qualcomm...). Anything the direct scan already caught is
+   de-duplicated. Add a feed by appending one JSON entry.
+3. **Board discovery** (`refresh-companies`, weekly): mines every feed's links for boards we don't
+   poll yet, imports a public 5,500-company ATS directory, and probes Greenhouse/Ashby/Lever for
+   tier-list companies and YC startups that are hiring. Once discovered, a company is polled directly.
+
+Every posting whose title looks like an internship/co-op is compared with `state/seen.json`; anything
+never seen before is new. Re-listed old reqs are dropped using the ATS's own posted date. New postings
+are filtered lightly (US location, not clearly non-technical), the description is checked for
+citizenship/clearance language, and the row is appended to `alerts.csv`.
 
 ### Cadence
 The `scan` workflow starts every 30 minutes and loops for ~27 minutes: one **full sweep**
-(all boards, ~4 min) followed by a **hot pass** every ~3 minutes over the tiered companies
-(~800 boards, ~45 s). So Group 0/1/2/4 companies are re-checked every ~3 minutes and everything
+(all boards, ~6 min) followed by a **hot pass** every ~3 minutes over the tiered companies
+(~1,000 boards, ~1 min). So Group 0/1/2/4 companies are re-checked every ~3 minutes and everything
 else every ~15 minutes.
 
 ### Alerts

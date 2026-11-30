@@ -174,6 +174,50 @@ def rippling(c):
     return out
 
 
+# --------------------------------------------------------------------- iCIMS
+_IC_CARD = re.compile(r'href="(https://[^"]+/jobs/(\d+)/[^"]*?/job)[^"]*"[^>]*>\s*(?:<span[^>]*>[^<]*</span>\s*)?<h3[^>]*>\s*([^<]+)', re.S)
+_IC_DATE = re.compile(r'title="(\d{1,2}/\d{1,2}/\d{4} \d{1,2}:\d{2} [AP]M)"')
+_IC_LOC = re.compile(r'(?:Job )?Locations?\s*</span>\s*(?:</dt>\s*<dd[^>]*>\s*)?<span[^>]*>\s*([^<]+)', re.S)
+
+
+def icims(c):
+    host = c["token"]
+    out = []
+    for page in (0, 1):
+        t = fetch_text(f"https://{host}/jobs/search?ss=1&searchKeyword=intern&in_iframe=1&pr={page}", timeout=25)
+        cards = t.split("iCIMS_JobCardItem")[1:]
+        for card in cards:
+            m = _IC_CARD.search(card)
+            if not m:
+                continue
+            d = _IC_DATE.search(card)
+            ts = None
+            if d:
+                try:  # iCIMS shows local time without a zone; treat as US Eastern-ish, day precision
+                    ts = datetime.strptime(d.group(1), "%m/%d/%Y %I:%M %p").replace(tzinfo=timezone.utc).timestamp() + 5 * 3600
+                except Exception:
+                    ts = None
+            loc = _IC_LOC.search(card)
+            out.append(job(f"ic:{host.split('.')[0]}:{m.group(2)}", html.unescape(m.group(3)), c["name"], m.group(1),
+                           re.sub(r"\s+", " ", html.unescape(loc.group(1))).replace("US-", "US, ") if loc else "",
+                           ts, "day", detail=("html", m.group(1) + "?in_iframe=1")))
+        if len(cards) < 20:
+            break
+    return out
+
+
+# -------------------------------------------------------------------- Breezy
+def breezy(c):
+    t = c["token"]
+    out = []
+    for j in fetch_json(f"https://{t}.breezy.hr/json"):
+        l = j.get("location") or {}
+        loc = ", ".join(x for x in [l.get("city"), (l.get("state") or {}).get("id"), (l.get("country") or {}).get("name")] if x)
+        out.append(job(f"bz:{t}:{j.get('id')}", j.get("name"), c["name"], j.get("url"), loc,
+                       _iso(j.get("published_date")), hint=(j.get("type") or {}).get("name"), detail=("html", j.get("url"))))
+    return out
+
+
 # -------------------------------------------------------------- Oracle Cloud
 def oracle(c):
     host, site = c["token"].split("|")
@@ -290,25 +334,7 @@ def google(c):
     return out
 
 
-# --------------------------------------- Community datasets (safety net only)
-AGG_URLS = {
-    "simplify-repo": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/.github/scripts/listings.json",
-    "vansh-repo": "https://raw.githubusercontent.com/vanshb03/Summer2027-Internships/dev/.github/scripts/listings.json",
-}
-
-
-def aggregator(c):
-    """Covers companies whose career sites block bots (Meta, Tesla, TikTok...). Only recent rows."""
-    d = fetch_json(AGG_URLS[c["token"]], timeout=90)
-    cutoff = time.time() - 3 * 86400
-    out = []
-    for j in d:
-        ts = int(j.get("date_posted") or 0)
-        if ts < cutoff or not j.get("active", True) or not j.get("is_visible", True):
-            continue
-        out.append(job(f"agg:{j.get('id')}", j.get("title"), (j.get("company_name") or "").strip(),
-                       j.get("url"), " | ".join(j.get("locations") or []), ts, hint="Intern"))
-    return out
+from .feeds import feed  # community/secondary feeds (safety net)
 
 
 FETCHERS = {
@@ -316,7 +342,7 @@ FETCHERS = {
     "workday": workday, "workdaysite": workday, "smartrecruiters": smartrecruiters,
     "workable": workable, "rippling": rippling, "oracle": oracle,
     "eightfold": eightfold, "amazon": amazon, "microsoft": microsoft, "apple": apple, "google": google,
-    "aggregator": aggregator,
+    "icims": icims, "breezy": breezy, "feed": feed,
 }
 
 
@@ -334,6 +360,8 @@ def fetch_detail(j):
         return "", None
     kind, arg = d
     try:
+        if kind == "html":
+            return _strip(re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", fetch_text(arg, timeout=20), flags=re.S)), None
         if kind == "greenhouse":
             r = fetch_json(f"https://boards-api.greenhouse.io/v1/boards/{arg.split('/')[0]}/jobs/{arg.split('/')[1]}")
             return _strip(html.unescape(r.get("content") or "")), None

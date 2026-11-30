@@ -26,18 +26,9 @@ ALERT_COLS = ["role_title", "company", "posted_at", "link", "detected_at", "prio
 # 10 digests a day (Eastern time)
 DIGEST_SLOTS = ["07:00", "08:30", "10:00", "11:30", "13:00", "14:30", "16:00", "17:30", "19:30", "22:00"]
 
-SPECIALS = [
-    {"name": "Amazon", "ats": "amazon", "token": "amazon"},
-    {"name": "Microsoft", "ats": "microsoft", "token": "microsoft"},
-    {"name": "Apple", "ats": "apple", "token": "apple"},
-    {"name": "Google", "ats": "google", "token": "google"},
-    {"name": "Netflix", "ats": "eightfold", "token": "explore.jobs.netflix.net|netflix.com"},
-    {"name": "(community dataset)", "ats": "aggregator", "token": "simplify-repo"},
-    {"name": "(community dataset)", "ats": "aggregator", "token": "vansh-repo"},
-]
 # max simultaneous requests per backend so we stay polite and un-throttled
-LIMITS = {"greenhouse": 12, "ashby": 10, "lever": 6, "lever_eu": 2, "smartrecruiters": 6, "workable": 3,
-          "rippling": 4, "oracle": 8, "workday": 7, "workdaysite": 3}
+LIMITS = {"greenhouse": 7, "ashby": 10, "lever": 6, "lever_eu": 2, "smartrecruiters": 6, "workable": 3,
+          "rippling": 4, "oracle": 8, "icims": 6, "breezy": 3, "feed": 6, "workday": 7, "workdaysite": 3}
 _sems = {}
 _sem_lock = threading.Lock()
 
@@ -100,12 +91,13 @@ def main():
     a = ap.parse_args()
 
     now = time.time()
-    companies = load_json(P("data", "companies.json"), []) + SPECIALS
+    companies = load_json(P("data", "companies.json"), [])
+    companies += [{"name": "(feed)", "ats": "feed", "token": f["id"], "feed": f} for f in load_json(P("data", "feeds.json"), [])]
     if a.only:
         keep = set(a.only.split(","))
         companies = [c for c in companies if c["ats"] in keep]
     if a.hot:
-        companies = [c for c in companies if c["ats"] in ("amazon", "microsoft", "apple", "google", "eightfold", "aggregator") or tier_of(c["name"])]
+        companies = [c for c in companies if c["ats"] in ("amazon", "microsoft", "apple", "google", "eightfold", "feed") or tier_of(c["name"])]
     seen = load_json(P("state", "seen.json"), {})
     meta = load_json(P("state", "meta.json"), {})
     boards = meta.setdefault("boards", {})      # board key -> first successful scan ts
@@ -165,9 +157,9 @@ def main():
 
     # ---------------------------------------- de-dupe + merge multi-location
     merged = {}
-    for j in sorted(candidates, key=lambda j: j["ats"] == "aggregator"):
+    for j in sorted(candidates, key=lambda j: j["ats"] == "feed"):
         sg = title_sig(j["company"], j["title"])
-        if j["ats"] == "aggregator" and (sg in merged or now - sigs.get(sg, 0) < 21 * 86400):
+        if j["ats"] == "feed" and (sg in merged or now - sigs.get(sg, 0) < 21 * 86400):
             continue  # we already caught it straight from the company
         if sg in merged:
             m = merged[sg]
@@ -210,7 +202,7 @@ def main():
                "detected_at": fmt_et(now), "priority": priority, "group": grp, "tier": tier or "-",
                "category": j["category"], "location": j["location"][:160], "dc_area": dc,
                "eligibility": j["elig"] + (f" ({j['elig_note']})" if j["elig_note"] and j["elig"] != "OK" else ""),
-               "level": lvl, "score": score, "source": j["ats"], "id": j["key"], "_ts": int(now)}
+               "level": lvl, "score": score, "source": ("feed:" + j["feed"]) if j.get("feed") else j["ats"], "id": j["key"], "_ts": int(now)}
         sigs[j["sig"]] = int(now)
         (excluded if j["elig"] == "CITIZEN_ONLY" else rows).append(row)
     rows.sort(key=lambda r: -r["score"])

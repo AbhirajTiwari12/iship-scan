@@ -124,7 +124,7 @@ _FOREIGN = re.compile(
     r"Frankfurt|France|Paris|Netherlands|Amsterdam|Eindhoven|Belgium|Switzerland|Zurich|Zürich|Geneva|Austria|Vienna, A|Spain|Madrid|"
     r"Barcelona|Portugal|Lisbon|Italy|Milan|Rome|Sweden|Stockholm|Norway|Oslo|Denmark|Copenhagen|Finland|Helsinki|Poland|Warsaw|"
     r"Krakow|Kraków|Wroclaw|Gdansk|Czech|Czechia|Brno|Prague|Romania|Bucharest|Hungary|Budapest|Bulgaria|Sofia|Serbia|Greece|Athens|Turkey|Istanbul|"
-    r"Israel|Tel Aviv|Haifa|UAE|Dubai|Abu Dhabi|Saudi|Riyadh|Qatar|Egypt|Cairo|South Africa|Nigeria|Kenya|India|Bangalore|Bengaluru|"
+    r"Israel|Tel Aviv|Haifa|Kiryat Gat|Petah Tikva|Jerusalem|Herzliya|Yokneam|Bavaria|Bayern|Working Student|Werkstudent|UAE|Dubai|Abu Dhabi|Saudi|Riyadh|Qatar|Egypt|Cairo|South Africa|Nigeria|Kenya|India|Bangalore|Bengaluru|"
     r"Hyderabad|Pune|Chennai|Mumbai|Gurgaon|Gurugram|Noida|Delhi|China|Beijing|Shanghai|Shenzhen|Hangzhou|Guangzhou|Chengdu|"
     r"Hong Kong|Taiwan|Taipei|Hsinchu|Japan|Tokyo|Osaka|Korea|Seoul|Singapore|Malaysia|Penang|Kuala Lumpur|Thailand|Bangkok|"
     r"Vietnam|Hanoi|Ho Chi Minh|Philippines|Manila|Indonesia|Jakarta|Australia|Sydney|Melbourne|Brisbane|New Zealand|Auckland|"
