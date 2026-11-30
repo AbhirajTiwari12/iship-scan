@@ -8928,5 +8928,24 @@
 "source": "workday",
 "id": "wd:elkay:Elkay_External:REQ-020075",
 "_ts": 1796080345
+},
+{
+"role_title": "Software Engineer - Intern",
+"company": "Talentmanagementsolution",
+"posted_at": "2026-11-30",
+"link": "https://talentmanagementsolution.wd3.myworkdayjobs.com/jonassoftwareusa/job/Remote---USA/Software-Engineer---Intern_R55584",
+"detected_at": "2026-11-30 18:21 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Remote, U.S.",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:33f14b29-62aa-4900-8200-b7d0db2e9ea6",
+"_ts": 1796080880
 }
 ]
