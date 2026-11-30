@@ -5793,5 +5793,24 @@
 "source": "workday",
 "id": "wd:rgare:Careers:J28705",
 "_ts": 1796063363
+},
+{
+"role_title": "Blizzard 2027 Summer Internships - Site Reliability Engineering",
+"company": "Blizzard Entertainment",
+"posted_at": "2026-11-30 13:35 ET (first seen)",
+"link": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Site-Reliability-Engineering_R028427",
+"detected_at": "2026-11-30 13:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "Irvine - Blizzard - Blizzard Way",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "workday",
+"id": "wd:xboxgaming:Blizzard_External_Careers:R028427",
+"_ts": 1796063749
 }
 ]
