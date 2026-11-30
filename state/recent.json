@@ -2829,5 +2829,43 @@
 "source": "workday",
 "id": "wd:vrtx:vertex_intern:REQ-31422",
 "_ts": 1796051312
+},
+{
+"role_title": "Leadership and Organizational Effectiveness Intern",
+"company": "Ameren",
+"posted_at": "2026-11-30 10:11 ET (first seen)",
+"link": "https://ameren.wd1.myworkdayjobs.com/collegiate/job/St-Louis-MO/Leadership-and-Organizational-Effectiveness-Intern_034086",
+"detected_at": "2026-11-30 10:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "St. Louis, MO",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ameren:collegiate:034086",
+"_ts": 1796051493
+},
+{
+"role_title": "Summer Intern 2027, Pathobiology, Preclinical Safety Assessment",
+"company": "Vertex Pharmaceuticals",
+"posted_at": "2026-11-30 10:11 ET (first seen)",
+"link": "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Pathobiology--Preclinical-Safety-Assessment_REQ-31422-1",
+"detected_at": "2026-11-30 10:11 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Boston, MA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:vrtx:vertex_careers:REQ-31422",
+"_ts": 1796051493
 }
 ]
