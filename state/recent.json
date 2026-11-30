@@ -7560,5 +7560,24 @@
 "source": "icims",
 "id": "ic:careers-dewberry:17890",
 "_ts": 1796072381
+},
+{
+"role_title": "Intern (Bachelor's) - Materials Management",
+"company": "Honeywell",
+"posted_at": "2026-11-30",
+"link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159971",
+"detected_at": "2026-11-30 16:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Juarez, CHH, Mexico",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "oracle",
+"id": "or:ibqbjb:Honeywell:159971",
+"_ts": 1796072864
 }
 ]
