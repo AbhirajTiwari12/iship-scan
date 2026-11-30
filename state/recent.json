@@ -5584,5 +5584,43 @@
 "source": "workday",
 "id": "wd:roberthalf:ProtivitiNA:JR-258879",
 "_ts": 1796062643
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Trimble",
+"posted_at": "2026-11-30 13:20 ET (first seen)",
+"link": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---NH-Portsmouth/Software-Engineering-Intern_R57965",
+"detected_at": "2026-11-30 13:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "US - NH, Portsmouth",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:trimble:TrimbleCareers:R57965",
+"_ts": 1796062823
+},
+{
+"role_title": "IT Hosting Intern - Summer 2027",
+"company": "National Interstate Insurance",
+"posted_at": "2026-11-30 13:20 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-gaig-gaig-external-R9956?s=gh-internships-2027",
+"detected_at": "2026-11-30 13:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Cincinnati, OH",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-gaig-gaig-external-R9956",
+"_ts": 1796062823
 }
 ]
