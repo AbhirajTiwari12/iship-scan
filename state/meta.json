@@ -5783,19 +5783,19 @@
 "last_digest": 1796050952,
 "last_run": {
 "boards": 924,
-"duration_s": 58.5,
+"duration_s": 56.9,
 "errors": {
 "429": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
 "immediate": 0,
-"interns": 3398,
-"jobs": 67947,
-"new_alerts": 0,
+"interns": 3399,
+"jobs": 67946,
+"new_alerts": 2,
 "ok": 923,
-"ran_at": "2026-11-30 10:02 ET",
-"tracked_intern_postings": 11900
+"ran_at": "2026-11-30 10:08 ET",
+"tracked_intern_postings": 11904
 },
 "sigs": {
 "accor|6 excellence f global m months recruitment x": 1796048823,
@@ -5842,7 +5842,7 @@
 "clarios|services tech": 1796050557,
 "crane|quality": 1796015148,
 "cvs health|foreign grad international pharmacy": 1796028399,
-"cvs health|grad pharmacy": 1796048238,
+"cvs health|grad pharmacy": 1796051312,
 "cvs health|pharmacy": 1796045965,
 "draper|electronics manufacturing microelectronics packaging technician": 1796048823,
 "ecolab|": 1796049808,
@@ -5930,6 +5930,7 @@
 "trimedx|biomedical engineering": 1796050557,
 "vantive|project": 1796028939,
 "verdantas|civil engineer": 1796049988,
+"vertex pharmaceuticals|assessment pathobiology preclinical safety": 1796051312,
 "walmart|grad hrly pharmacy": 1796048823,
 "wavestone|3 6 consultant cybersecurity from months to": 1796044785,
 "zeiss|data f m science x": 1796035985
