@@ -5746,7 +5746,7 @@
 "greenhouse:tatari": 3,
 "greenhouse:taxreliefadvocates": 3,
 "greenhouse:taxrise": 3,
-"microsoft:microsoft": 1,
+"microsoft:microsoft": 2,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 9,
 "workday:boarshead|wd1|BHC": 6,
@@ -5765,24 +5765,23 @@
 },
 "last_digest": 1796040138,
 "last_run": {
-"boards": 5737,
-"duration_s": 347.1,
+"boards": 924,
+"duration_s": 47.2,
 "errors": {
-"403": 1,
-"422": 1,
-"429": 8
+"429": 1
 },
 "excluded_citizen_only": 0,
-"failed": 10,
+"failed": 1,
 "immediate": 1,
-"interns": 11070,
-"jobs": 242077,
+"interns": 3470,
+"jobs": 67996,
 "new_alerts": 1,
-"ok": 5727,
-"ran_at": "2026-11-30 07:30 ET",
-"tracked_intern_postings": 11752
+"ok": 923,
+"ran_at": "2026-11-30 07:36 ET",
+"tracked_intern_postings": 11753
 },
 "sigs": {
+"airbus|1 a350 discover i line production s19 support": 1796042179,
 "airbus|analytics data discover i sa": 1796041828,
 "airbus|discover i installation systems": 1796036506,
 "ametek|07645 coining engineering montvale nj": 1796020494,
