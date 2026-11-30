@@ -5754,8 +5754,6 @@
 "greenhouse:teletrackingtechnologiesinc": 1,
 "greenhouse:tenet3": 1,
 "greenhouse:tenon": 1,
-"greenhouse:tenstorrent": 1,
-"greenhouse:tenstorrentuniversity": 1,
 "greenhouse:terranorbitalcorporation": 1,
 "greenhouse:testlio": 1,
 "greenhouse:textnowinc": 1,
@@ -5765,6 +5763,7 @@
 "greenhouse:themjcos": 1,
 "greenhouse:themuseumofscience": 1,
 "greenhouse:tmc": 1,
+"microsoft:microsoft": 1,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 11,
 "workday:boarshead|wd1|BHC": 6,
@@ -5781,23 +5780,22 @@
 "workday:redfin|wd1|redfin_careers": 12,
 "workday:vhr-otsuka|wd1|RecorExternal": 10
 },
-"last_digest": 1796045785,
+"last_digest": 1796050952,
 "last_run": {
-"boards": 5731,
-"duration_s": 390.5,
+"boards": 924,
+"duration_s": 58.5,
 "errors": {
-"403": 1,
-"429": 21
+"429": 1
 },
 "excluded_citizen_only": 0,
-"failed": 22,
-"immediate": 1,
-"interns": 10996,
-"jobs": 241246,
-"new_alerts": 6,
-"ok": 5709,
-"ran_at": "2026-11-30 09:55 ET",
-"tracked_intern_postings": 11899
+"failed": 1,
+"immediate": 0,
+"interns": 3398,
+"jobs": 67947,
+"new_alerts": 0,
+"ok": 923,
+"ran_at": "2026-11-30 10:02 ET",
+"tracked_intern_postings": 11900
 },
 "sigs": {
 "accor|6 excellence f global m months recruitment x": 1796048823,
