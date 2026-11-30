@@ -9455,6 +9455,11 @@
 "token": "sharpelectronics"
 },
 {
+"name": "SHEIN",
+"ats": "greenhouse",
+"token": "shein"
+},
+{
 "name": "Shields Health Solutions",
 "ats": "greenhouse",
 "token": "shieldshealthsolutions"
@@ -10053,6 +10058,11 @@
 "name": "think-cell",
 "ats": "greenhouse",
 "token": "think-cell"
+},
+{
+"name": "Third Bridge Group",
+"ats": "greenhouse",
+"token": "thirdbridge"
 },
 {
 "name": "Tines",
