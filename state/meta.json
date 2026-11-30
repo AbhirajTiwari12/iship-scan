@@ -5739,20 +5739,22 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"microsoft:microsoft": 1,
+"greenhouse:taketwo": 1,
+"greenhouse:tanium": 1,
+"greenhouse:tastylive": 1,
+"greenhouse:tastytrade": 1,
+"greenhouse:tatari": 1,
+"greenhouse:taxreliefadvocates": 1,
+"greenhouse:taxrise": 1,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
+"workday:baltimorecity|wd1|External": 1,
 "workday:boarshead|wd1|BHC": 6,
-"workday:conagrabrands|wd1|Careers_US": 1,
-"workday:coorstek|wd1|CoorsTekCareers": 1,
-"workday:fenwick|wd1|Fenwick_External_Careers": 1,
-"workday:fhlbtopeka|wd1|FHLBT": 1,
-"workday:fmr|wd1|fidelitycareers": 1,
-"workday:fmr|wd1|targeted": 1,
+"workday:entrust|wd1|entrustcareers": 1,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 6,
 "workday:gtsgbu|wd3|Careers": 6,
-"workday:lendingclub|wd1|external": 12,
+"workday:lendingclub|wd1|external": 19,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 6,
 "workday:mii|wd5|MiTek": 6,
@@ -5760,25 +5762,24 @@
 "workday:ncino|wd5|nCinoCareers": 6,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 6,
 "workday:redfin|wd1|redfin_careers": 12,
-"workday:vhr-otsuka|wd1|RecorExternal": 8
+"workday:vhr-otsuka|wd1|RecorExternal": 9
 },
 "last_digest": 1795999879,
 "last_run": {
-"boards": 5737,
-"duration_s": 333.6,
+"boards": 925,
+"duration_s": 43.2,
 "errors": {
-"422": 2,
-"429": 7
+"422": 1
 },
 "excluded_citizen_only": 0,
-"failed": 9,
-"immediate": 2,
-"interns": 11088,
-"jobs": 242439,
-"new_alerts": 2,
-"ok": 5728,
-"ran_at": "2026-11-29 21:19 ET",
-"tracked_intern_postings": 10833
+"failed": 1,
+"immediate": 0,
+"interns": 3456,
+"jobs": 68037,
+"new_alerts": 0,
+"ok": 924,
+"ran_at": "2026-11-29 21:46 ET",
+"tracked_intern_postings": 10837
 },
 "sigs": {
 "apple|analog design ic or rf student working": 1795999879,
