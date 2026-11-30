@@ -6610,5 +6610,43 @@
 "source": "workday",
 "id": "wd:signetjewelers:SignetCorporateCareers:REQ_84732",
 "_ts": 1796068129
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "Loblaw Companies",
+"posted_at": "2026-11-30 14:51 ET (first seen)",
+"link": "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/1100-Princess-St-Kingston-ON/Pharmacy-Intern_R2000661013",
+"detected_at": "2026-11-30 14:51 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "1100 Princess St, Kingston, ON | 30 Kingston Rd W, Ajax, ON",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:myview:paradox_careers:R2000661013",
+"_ts": 1796068309
+},
+{
+"role_title": "Chemical Engineering Spring Co-op",
+"company": "Chemours",
+"posted_at": "2026-11-30 14:51 ET (first seen)",
+"link": "https://chemours.wd103.myworkdayjobs.com/Chemours/job/US---WV---Belle/Chemical-Engineering-Spring-Co-op_JR15291",
+"detected_at": "2026-11-30 14:51 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "US - WV - Belle",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:chemours:Chemours:JR15291",
+"_ts": 1796068309
 }
 ]
