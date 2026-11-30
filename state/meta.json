@@ -4428,7 +4428,6 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"microsoft:microsoft": 2,
 "workday:23andme|wd5|23": 4,
 "workday:amplify|wd1|Amplify_Careers": 4,
 "workday:boarshead|wd1|BHC": 4,
@@ -4442,27 +4441,24 @@
 "workday:montrose|wd1|meg": 4,
 "workday:ncino|wd5|nCinoCareers": 4,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 6,
-"workday:redfin|wd1|redfin_careers": 7,
+"workday:redfin|wd1|redfin_careers": 10,
 "workday:vhr-otsuka|wd1|RecorExternal": 4
 },
 "last_digest": 1795995946,
 "last_run": {
-"boards": 4437,
-"duration_s": 263.4,
+"boards": 817,
+"duration_s": 36.1,
 "errors": {
-"401": 2,
-"403": 7,
-"422": 2,
-"429": 1
+"403": 1
 },
 "excluded_citizen_only": 0,
-"failed": 12,
+"failed": 1,
 "immediate": 0,
-"interns": 9190,
-"jobs": 207668,
-"new_alerts": 2,
-"ok": 4425,
-"ran_at": "2026-11-29 19:02 ET",
+"interns": 3055,
+"jobs": 65753,
+"new_alerts": 0,
+"ok": 816,
+"ran_at": "2026-11-29 19:13 ET",
 "tracked_intern_postings": 8981
 },
 "sigs": {
