@@ -5739,12 +5739,27 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"icims:careers-here.icims.com": 1,
-"icims:careers-hexagonpositioning.icims.com": 1,
-"icims:careers-highmarkres.icims.com": 1,
-"icims:careers-humanscale.icims.com": 1,
-"icims:careers-i2gsystems.icims.com": 1,
-"icims:careers-ideagenuk.icims.com": 1,
+"greenhouse:taketwo": 1,
+"greenhouse:tanium": 1,
+"greenhouse:tastylive": 1,
+"greenhouse:tastytrade": 1,
+"greenhouse:tatari": 1,
+"greenhouse:taxreliefadvocates": 1,
+"greenhouse:taxrise": 1,
+"greenhouse:tebra": 1,
+"greenhouse:technergetics": 1,
+"greenhouse:tecovas": 1,
+"greenhouse:tegnainc": 1,
+"greenhouse:teletrackingtechnologiesinc": 1,
+"greenhouse:tenet3": 1,
+"greenhouse:tenon": 1,
+"greenhouse:tenstorrent": 1,
+"greenhouse:tenstorrentuniversity": 1,
+"greenhouse:terranorbitalcorporation": 1,
+"greenhouse:testlio": 1,
+"greenhouse:textnowinc": 1,
+"greenhouse:thealleninstitute": 1,
+"greenhouse:thebrattlegroup": 1,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 6,
@@ -5764,24 +5779,25 @@
 "last_digest": 1796007701,
 "last_run": {
 "boards": 5735,
-"duration_s": 376.6,
+"duration_s": 337.6,
 "errors": {
-"0": 6
+"429": 21
 },
 "excluded_citizen_only": 0,
-"failed": 6,
+"failed": 21,
 "immediate": 0,
-"interns": 11124,
-"jobs": 242262,
-"new_alerts": 1,
-"ok": 5729,
-"ran_at": "2026-11-30 05:34 ET",
-"tracked_intern_postings": 11692
+"interns": 11102,
+"jobs": 241390,
+"new_alerts": 2,
+"ok": 5714,
+"ran_at": "2026-11-30 05:53 ET",
+"tracked_intern_postings": 11699
 },
 "sigs": {
 "ametek|07645 coining engineering montvale nj": 1796020494,
 "ametek|12498 information ny technology woodstock": 1796020494,
 "apple|analog design ic or rf student working": 1795999879,
+"baker hughes|d engineering f m": 1796035985,
 "betanxt|cloud infrastructure technology": 1795999879,
 "betanxt|engineering product": 1795999879,
 "betanxt|management product": 1795999879,
@@ -5840,6 +5856,7 @@
 "travelers|data development leadership program science": 1796023757,
 "trimble|engineer software": 1796023757,
 "trimble|engineering software": 1796011246,
-"vantive|project": 1796028939
+"vantive|project": 1796028939,
+"zeiss|data f m science x": 1796035985
 }
 }

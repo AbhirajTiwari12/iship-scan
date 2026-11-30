@@ -1461,5 +1461,43 @@
 "source": "smartrecruiters",
 "id": "sr:LouisDreyfusCompany:744000164266535",
 "_ts": 1796034886
+},
+{
+"role_title": "Internship Data Science (f/m/x)",
+"company": "Zeiss",
+"posted_at": "2026-11-30 05:53 ET (first seen)",
+"link": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Internship-Data-Science--f-m-x-_JR_1055629-2",
+"detected_at": "2026-11-30 05:53 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Oberkochen",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:zeissgroup:External:JR_1055629",
+"_ts": 1796035985
+},
+{
+"role_title": "Intern – Engineering – 2026 (M/F/D)",
+"company": "Baker Hughes",
+"posted_at": "2026-11-30 05:53 ET (first seen)",
+"link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Emerging-Talent---Engineering-Internship-2026-Opportunities--Florence-_R162949",
+"detected_at": "2026-11-30 05:53 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:bakerhughes:BakerHughes:R162949",
+"_ts": 1796035985
 }
 ]
