@@ -3589,5 +3589,43 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1117564",
 "_ts": 1796054254
+},
+{
+"role_title": "2027 Technology Analyst Degree Apprenticeship Programme Knutsford",
+"company": "Barclays",
+"posted_at": "2026-11-30 11:00 ET (first seen)",
+"link": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/XMLNAME-2027-Technology-Analyst-Degree-Apprenticeship-Programme-Knutsford_JR-0000129131",
+"detected_at": "2026-11-30 11:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Knutsford, Radbroke Hall",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:barclays:External_Career_Site_Barclays:JR-0000129131",
+"_ts": 1796054434
+},
+{
+"role_title": "2027 Technology Analyst Summer Internship Programme Knutsford",
+"company": "Barclays",
+"posted_at": "2026-11-30 11:00 ET (first seen)",
+"link": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Knutsford-Radbroke-Hall/XMLNAME-2027-Technology-Analyst-Summer-Internship-Programme-Knutsford_JR-0000129510",
+"detected_at": "2026-11-30 11:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Knutsford, Radbroke Hall",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:barclays:External_Career_Site_Barclays:JR-0000129510",
+"_ts": 1796054434
 }
 ]

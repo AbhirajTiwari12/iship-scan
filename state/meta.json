@@ -5744,6 +5744,7 @@
 "greenhouse:tastytrade": 6,
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
+"microsoft:microsoft": 1,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 11,
 "workday:boarshead|wd1|BHC": 6,
@@ -5764,17 +5765,19 @@
 "last_digest": 1796050952,
 "last_run": {
 "boards": 924,
-"duration_s": 55.1,
-"errors": {},
+"duration_s": 67.3,
+"errors": {
+"429": 1
+},
 "excluded_citizen_only": 0,
-"failed": 0,
+"failed": 1,
 "immediate": 2,
-"interns": 3427,
-"jobs": 67941,
-"new_alerts": 3,
-"ok": 924,
-"ran_at": "2026-11-30 10:57 ET",
-"tracked_intern_postings": 11988
+"interns": 3405,
+"jobs": 67909,
+"new_alerts": 2,
+"ok": 923,
+"ran_at": "2026-11-30 11:00 ET",
+"tracked_intern_postings": 11995
 },
 "sigs": {
 "accor|6 excellence f global m months recruitment x": 1796048823,
@@ -5801,6 +5804,8 @@
 "bank of montreal|10 analyst data regulatory weeks": 1796038342,
 "bank of montreal|10 analyst weeks": 1796051673,
 "barclays|analyst apprenticeship data degree knutsford operations programme science": 1796053358,
+"barclays|analyst apprenticeship degree knutsford programme technology": 1796054434,
+"barclays|analyst knutsford programme technology": 1796054434,
 "barclays|analyst northampton programme technology": 1796054254,
 "barclays|apprenticeship developer glasgow graduate programme technology": 1796053909,
 "barclays|developer northampton programme technology": 1796054254,
