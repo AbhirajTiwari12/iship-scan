@@ -4273,5 +4273,24 @@
 "source": "workday",
 "id": "wd:jabil:Jabil_Careers:J2473107",
 "_ts": 1796057257
+},
+{
+"role_title": "Intern Bachelos Adv Manufacturing",
+"company": "Honeywell",
+"posted_at": "2026-11-30",
+"link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159966",
+"detected_at": "2026-11-30 11:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Juarez, CHH, Mexico",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "oracle",
+"id": "or:ibqbjb:Honeywell:159966",
+"_ts": 1796057808
 }
 ]
