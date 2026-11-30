@@ -5739,8 +5739,15 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
+"greenhouse:taketwo": 1,
+"greenhouse:tanium": 1,
+"greenhouse:tastylive": 1,
+"greenhouse:tastytrade": 1,
+"greenhouse:tatari": 1,
+"greenhouse:taxreliefadvocates": 1,
+"greenhouse:taxrise": 1,
 "workday:23andme|wd5|23": 10,
-"workday:amplify|wd1|Amplify_Careers": 6,
+"workday:amplify|wd1|Amplify_Careers": 7,
 "workday:boarshead|wd1|BHC": 6,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 22,
@@ -5749,26 +5756,30 @@
 "workday:liveramp|wd5|LiveRampCareers": 10,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 6,
 "workday:mii|wd5|MiTek": 10,
-"workday:montrose|wd1|meg": 6,
+"workday:montrose|wd1|meg": 7,
 "workday:ncino|wd5|nCinoCareers": 6,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 6,
 "workday:redfin|wd1|redfin_careers": 12,
 "workday:vhr-otsuka|wd1|RecorExternal": 10
 },
-"last_digest": 1796007701,
+"last_digest": 1796040138,
 "last_run": {
-"boards": 924,
-"duration_s": 49.8,
-"errors": {},
+"boards": 5737,
+"duration_s": 406.3,
+"errors": {
+"403": 1,
+"422": 1,
+"429": 7
+},
 "excluded_citizen_only": 0,
-"failed": 0,
+"failed": 9,
 "immediate": 0,
-"interns": 3522,
-"jobs": 68011,
+"interns": 11124,
+"jobs": 241958,
 "new_alerts": 0,
-"ok": 924,
-"ran_at": "2026-11-30 06:59 ET",
-"tracked_intern_postings": 11737
+"ok": 5728,
+"ran_at": "2026-11-30 07:02 ET",
+"tracked_intern_postings": 11741
 },
 "sigs": {
 "airbus|discover i installation systems": 1796036506,
