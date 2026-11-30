@@ -853,5 +853,43 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1117046",
 "_ts": 1796026212
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-11-30 03:16 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NJ---Hoboken/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1117070",
+"detected_at": "2026-11-30 03:16 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "NJ - Hoboken | TX - Edinburg | IN - Indianapolis",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1117070",
+"_ts": 1796026577
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-11-30 03:16 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MA---Uxbridge/Pharmacy-Intern_R1117071",
+"detected_at": "2026-11-30 03:16 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MA - Uxbridge | PA - Collegeville | NJ - Plainsboro | NC - Durham | FL - Winter Haven | PA - Allentown | NJ - Hazlet | FL - Tamarac | FL - Lakeland | PA - MacUn",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1117071",
+"_ts": 1796026577
 }
 ]
