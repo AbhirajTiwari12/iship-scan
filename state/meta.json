@@ -5778,17 +5778,17 @@
 "last_digest": 1796067034,
 "last_run": {
 "boards": 922,
-"duration_s": 55.9,
+"duration_s": 57.7,
 "errors": {},
 "excluded_citizen_only": 0,
 "failed": 0,
 "immediate": 1,
-"interns": 3503,
-"jobs": 67765,
-"new_alerts": 2,
+"interns": 3508,
+"jobs": 67790,
+"new_alerts": 1,
 "ok": 922,
-"ran_at": "2026-11-30 15:36 ET",
-"tracked_intern_postings": 12473
+"ran_at": "2026-11-30 15:45 ET",
+"tracked_intern_postings": 12482
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5948,6 +5948,7 @@
 "ge appliances|design industrial long year": 1796048238,
 "ge appliances|design interaction long year": 1796048238,
 "ge healthcare|devices engineering medical student systems worker": 1796046325,
+"ge healthcare|latam technical training": 1796071552,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "general dynamics mission systems|december engineering may mechanical": 1796059684,
 "general dynamics mission systems|design electrical engineer hardware": 1795999879,
