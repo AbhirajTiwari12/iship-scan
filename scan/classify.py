@@ -137,9 +137,14 @@ def is_us(location):
     """True unless the location is clearly and only outside the US. Unknown/blank => keep."""
     if not location:
         return True
+    foreign = _FOREIGN.search(location)
     if _US_STRICT.search(location):
+        # "Munich, Bavaria, United States" (bad feed data): a foreign place whose only US evidence
+        # is the bare country name is treated as foreign
+        if foreign and not _US_STRICT.search(re.sub(r"\b(United States( of America)?|USA|U\.S\.A?\.?|US)\b", " ", location)):
+            return False
         return True
-    if _FOREIGN.search(location):
+    if foreign:
         return False
     return True
 
