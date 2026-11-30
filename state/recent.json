@@ -8681,5 +8681,43 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1118219",
 "_ts": 1796078173
+},
+{
+"role_title": "2028 Summer Intern",
+"company": "Ares Management",
+"posted_at": "2026-11-30 17:42 ET (first seen)",
+"link": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/XMLNAME-2028-Summer-Intern_R8842",
+"detected_at": "2026-11-30 17:42 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:aresmgmt:External:R8842",
+"_ts": 1796078533
+},
+{
+"role_title": "Field Service Representative -Apprentice/Intern",
+"company": "Veolia Environnement SA",
+"posted_at": "2026-11-30 17:42 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164401893?s=gh-internships-2027",
+"detected_at": "2026-11-30 17:42 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Trevose, PA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164401893",
+"_ts": 1796078533
 }
 ]
