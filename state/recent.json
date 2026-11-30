@@ -6021,5 +6021,24 @@
 "source": "workday",
 "id": "wd:conehealth:cone_health-careers:JR157943",
 "_ts": 1796065046
+},
+{
+"role_title": "AI/ML Engineer Intern",
+"company": "Intuitive Surgical",
+"posted_at": "2026-11-30 14:01 ET",
+"link": "https://jobs.smartrecruiters.com/Intuitive/744000164381059",
+"detected_at": "2026-11-30 14:03 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Sunnyvale, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "smartrecruiters",
+"id": "sr:Intuitive:744000164381059",
+"_ts": 1796065389
 }
 ]
