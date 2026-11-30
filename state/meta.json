@@ -5739,7 +5739,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 1,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 2,
 "greenhouse:tanium": 2,
 "greenhouse:tastylive": 6,
 "greenhouse:tastytrade": 6,
@@ -5754,7 +5754,6 @@
 "greenhouse:tenet3": 3,
 "greenhouse:tenon": 3,
 "greenhouse:xai": 6,
-"microsoft:microsoft": 2,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 11,
 "workday:boarshead|wd1|BHC": 6,
@@ -5782,20 +5781,19 @@
 "last_digest": 1796061722,
 "last_run": {
 "boards": 923,
-"duration_s": 50.1,
+"duration_s": 49.1,
 "errors": {
-"404": 1,
-"429": 1
+"404": 1
 },
-"excluded_citizen_only": 0,
-"failed": 2,
-"immediate": 1,
-"interns": 3478,
-"jobs": 67664,
-"new_alerts": 1,
-"ok": 921,
-"ran_at": "2026-11-30 14:18 ET",
-"tracked_intern_postings": 12354
+"excluded_citizen_only": 1,
+"failed": 1,
+"immediate": 0,
+"interns": 3502,
+"jobs": 67691,
+"new_alerts": 0,
+"ok": 922,
+"ran_at": "2026-11-30 14:21 ET",
+"tracked_intern_postings": 12356
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5882,6 +5880,7 @@
 "broadridge|broadridge program technology": 1796005186,
 "brown and brown insurance|": 1795995225,
 "caci|cleared engineer software": 1796055385,
+"caci|development engineer software": 1796066508,
 "caci|engineering": 1796051673,
 "caci|engineering rf systems": 1796056146,
 "cadence design systems|ai associate marketing transformation": 1796058959,
