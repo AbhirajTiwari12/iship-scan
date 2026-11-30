@@ -302,5 +302,24 @@
 "source": "workday",
 "id": "wd:broadridge:careers:JR1085772",
 "_ts": 1796005186
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Trimble",
+"posted_at": "2026-11-29 23:00 ET (first seen)",
+"link": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214",
+"detected_at": "2026-11-29 23:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "US - OR, Lake Oswego",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:trimble:TrimbleCareers:R58214",
+"_ts": 1796011246
 }
 ]
