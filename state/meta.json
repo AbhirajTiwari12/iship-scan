@@ -5739,6 +5739,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
+"greenhouse:andurilindustries": 1,
 "greenhouse:tanium": 6,
 "greenhouse:tastylive": 6,
 "greenhouse:tastytrade": 6,
@@ -5763,20 +5764,20 @@
 },
 "last_digest": 1796050952,
 "last_run": {
-"boards": 5730,
-"duration_s": 356.6,
+"boards": 924,
+"duration_s": 67.7,
 "errors": {
-"401": 1
+"0": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 4,
-"interns": 11012,
-"jobs": 242045,
-"new_alerts": 11,
-"ok": 5729,
-"ran_at": "2026-11-30 10:42 ET",
-"tracked_intern_postings": 11960
+"immediate": 2,
+"interns": 3382,
+"jobs": 65370,
+"new_alerts": 2,
+"ok": 923,
+"ran_at": "2026-11-30 10:48 ET",
+"tracked_intern_postings": 11965
 },
 "sigs": {
 "accor|6 excellence f global m months recruitment x": 1796048823,
@@ -5844,11 +5845,13 @@
 "eaton|engineer environmental": 1796052818,
 "eaton|engineer manufacturing mechanical": 1796053358,
 "ecolab|": 1796049808,
+"emerson electric|advanced engineering manufacturing": 1796053718,
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "fortrea|clinical portugal research": 1796030704,
 "four seasons|at formentor four housekeeping mallorca resort season seasons": 1796047092,
 "four seasons|it": 1796034231,
 "freese and nichols|mechanical part plumbing time": 1796049988,
+"ge aerospace|full high hire manufacturing path school time to": 1796053718,
 "ge appliances|design industrial long year": 1796048238,
 "ge appliances|design interaction long year": 1796048238,
 "ge healthcare|devices engineering medical student systems worker": 1796046325,

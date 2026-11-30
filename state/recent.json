@@ -3342,5 +3342,43 @@
 "source": "icims",
 "id": "ic:careers-enfra:11041",
 "_ts": 1796053358
+},
+{
+"role_title": "Advanced Manufacturing Engineering Co-op - Spring 2027",
+"company": "Emerson Electric",
+"posted_at": "2026-11-30",
+"link": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014747",
+"detected_at": "2026-11-30 10:48 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Elyria, OH, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "oracle",
+"id": "or:hdjq:CX_1:26014747",
+"_ts": 1796053718
+},
+{
+"role_title": "High School Manufacturing Co-op – Path to Full-Time Hire",
+"company": "GE Aerospace",
+"posted_at": "2026-11-30 10:48 ET (first seen)",
+"link": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Jacksonville/High-School-Manufacturing-Co-op---Path-to-Full-Time-Hire_R5043917-1",
+"detected_at": "2026-11-30 10:48 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Jacksonville",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:geaerospace:ge_externalsite:R5043917",
+"_ts": 1796053718
 }
 ]
