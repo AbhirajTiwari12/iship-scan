@@ -5766,17 +5766,17 @@
 "last_digest": 1796072864,
 "last_run": {
 "boards": 922,
-"duration_s": 97.5,
+"duration_s": 52.9,
 "errors": {},
 "excluded_citizen_only": 0,
 "failed": 0,
 "immediate": 1,
 "interns": 3534,
-"jobs": 67851,
+"jobs": 67849,
 "new_alerts": 1,
 "ok": 922,
-"ran_at": "2026-11-30 16:07 ET",
-"tracked_intern_postings": 12525
+"ran_at": "2026-11-30 16:10 ET",
+"tracked_intern_postings": 12528
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5977,6 +5977,7 @@
 "iqvia|": 1796022707,
 "jabil|cirt cybersecurity incident response": 1796057257,
 "jabil|ehs": 1796066689,
+"jabil|engineering product test verification": 1796073044,
 "jefferson health|": 1796060659,
 "jll|leasing pa pittsburgh": 1796058168,
 "johns hopkins applied physics laboratory|analyst applications bmc2 engineer isrt": 1796052998,
