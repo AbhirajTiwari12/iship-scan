@@ -7788,5 +7788,43 @@
 "source": "greenhouse",
 "id": "gh:patientpointinviteonly:4758455005",
 "_ts": 1796073584
+},
+{
+"role_title": "Intern Bachelors Software Engineer",
+"company": "Honeywell",
+"posted_at": "2026-11-30",
+"link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158336",
+"detected_at": "2026-11-30 16:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Des Moines, IA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "oracle",
+"id": "or:ibqbjb:Honeywell:158336",
+"_ts": 1796073983
+},
+{
+"role_title": "Pharmacy Intern - Grad",
+"company": "CVS Health",
+"posted_at": "2026-11-30 16:26 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/VA---Alexandria/Pharmacy-Intern---Grad_R1118128-1",
+"detected_at": "2026-11-30 16:26 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "VA - Alexandria",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 53,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1118128",
+"_ts": 1796073983
 }
 ]
