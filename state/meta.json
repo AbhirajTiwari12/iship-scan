@@ -5745,6 +5745,7 @@
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
 "greenhouse:xai": 6,
+"oracle:eeho.fa.us2.oraclecloud.com|CX_45001": 1,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 11,
 "workday:boarshead|wd1|BHC": 6,
@@ -5766,17 +5767,19 @@
 "last_digest": 1796072864,
 "last_run": {
 "boards": 922,
-"duration_s": 53.0,
-"errors": {},
+"duration_s": 74.9,
+"errors": {
+"502": 1
+},
 "excluded_citizen_only": 0,
-"failed": 0,
+"failed": 1,
 "immediate": 0,
-"interns": 3530,
-"jobs": 67863,
+"interns": 3527,
+"jobs": 67776,
 "new_alerts": 1,
-"ok": 922,
-"ran_at": "2026-11-30 16:38 ET",
-"tracked_intern_postings": 12579
+"ok": 921,
+"ran_at": "2026-11-30 16:44 ET",
+"tracked_intern_postings": 12582
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5922,7 +5925,7 @@
 "crowe|improvement performance": 1796067589,
 "cushman and wakefield|eic": 1796058348,
 "cvs health|foreign grad international pharmacy": 1796028399,
-"cvs health|grad pharmacy": 1796073983,
+"cvs health|grad pharmacy": 1796075084,
 "cvs health|pharmacy": 1796065968,
 "dairyland power cooperative|engineering software": 1796053358,
 "dairynet|engineering software": 1796067225,

@@ -7997,5 +7997,24 @@
 "source": "workday",
 "id": "wd:nike:nke:R-95789",
 "_ts": 1796074724
+},
+{
+"role_title": "Pharmacy Intern - Grad",
+"company": "CVS Health",
+"posted_at": "2026-11-30 16:44 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/09591---Garfield-Beach-CVS-LLC/Pharmacy-Intern---Grad_R0996795",
+"detected_at": "2026-11-30 16:44 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "09591 - Garfield Beach CVS, L.L.C.",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R0996795",
+"_ts": 1796075084
 }
 ]
