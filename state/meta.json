@@ -5739,7 +5739,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 10,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
 "greenhouse:tastylive": 6,
 "greenhouse:tastytrade": 6,
 "greenhouse:tatari": 6,
@@ -5751,7 +5751,6 @@
 "workday:boarshead|wd1|BHC": 6,
 "workday:clarioclinical|wd1|clarioclinical_careers": 1,
 "workday:dallascollege|wd1|Dallas_College_Careers": 1,
-"workday:danaher|wd1|DanaherJobs": 1,
 "workday:envista|wd1|envistacareers": 1,
 "workday:equinix|wd1|External": 1,
 "workday:freight|wd108|FXF_External_Career_Site": 6,
@@ -5772,21 +5771,20 @@
 },
 "last_digest": 1796067034,
 "last_run": {
-"boards": 5728,
-"duration_s": 355.4,
+"boards": 923,
+"duration_s": 64.1,
 "errors": {
-"404": 1,
-"429": 7
+"404": 1
 },
 "excluded_citizen_only": 0,
-"failed": 8,
-"immediate": 0,
-"interns": 11088,
-"jobs": 241527,
-"new_alerts": 2,
-"ok": 5720,
-"ran_at": "2026-11-30 14:51 ET",
-"tracked_intern_postings": 12412
+"failed": 1,
+"immediate": 2,
+"interns": 3525,
+"jobs": 67724,
+"new_alerts": 3,
+"ok": 922,
+"ran_at": "2026-11-30 14:57 ET",
+"tracked_intern_postings": 12415
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5809,6 +5807,7 @@
 "airbus|dt f mair2027 methods stress": 1796048238,
 "airbus|mair2027 methods stress": 1796048238,
 "airgas|process weld": 1796058959,
+"albertsons|pharmacy student": 1796068667,
 "allstate insurance|allstate foundation": 1796056686,
 "amentum|hls visualization": 1796064866,
 "ameren|effectiveness leadership organizational": 1796051493,
@@ -5824,6 +5823,7 @@
 "arkansas blue cross|developer employee federal program": 1796062294,
 "arkbluecross|developer employee federal program": 1796065580,
 "asml|duv end to": 1796058959,
+"asml|engineer industrial mechanical": 1796068667,
 "at and t|cybersecurity": 1796065968,
 "atalanta|design": 1796051673,
 "atkinsrealis|engineering its systems": 1796051673,
@@ -5923,6 +5923,7 @@
 "ecolab|": 1796049808,
 "emerson electric|advanced engineering manufacturing": 1796053718,
 "epic games|ai programmer": 1796058959,
+"equifax|engineer process": 1796068667,
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "expedia|career college discovery north program seattle": 1796058348,
 "faith technologies|commissioning support": 1796054974,
