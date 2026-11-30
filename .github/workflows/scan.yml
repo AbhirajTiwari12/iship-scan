@@ -1,7 +1,8 @@
 name: scan
 
 # Each run loops for ~27 minutes: a full sweep of every board, then a fast pass over
-# the tiered ("hot") companies every ~3 minutes. Runs chain back-to-back, so priority
+# the tiered ("hot") companies every ~3 minutes. Each run starts the next one when it ends
+# (the cron is only a backup), so priority
 # companies are re-checked every few minutes around the clock.
 on:
   schedule:
@@ -15,6 +16,7 @@ concurrency:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 jobs:
   scan:
@@ -69,6 +71,9 @@ jobs:
             EL=$((SECONDS - START)); [ $EL -lt 180 ] && sleep $((180 - EL)) || true
           done
           push "state: $(date -u +%FT%TZ)"
+
+          # chain straight into the next run so coverage doesn't depend on GitHub's cron being on time
+          gh workflow run scan.yml --ref "${GITHUB_REF_NAME}" || true
 
           # tidy: close notification issues older than 2 days
           if [ "$NOTIFY_ISSUES" = "1" ]; then
