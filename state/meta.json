@@ -5746,6 +5746,7 @@
 "greenhouse:tatari": 1,
 "greenhouse:taxreliefadvocates": 1,
 "greenhouse:taxrise": 1,
+"microsoft:microsoft": 1,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 11,
 "workday:boarshead|wd1|BHC": 6,
@@ -5762,22 +5763,21 @@
 "workday:redfin|wd1|redfin_careers": 12,
 "workday:vhr-otsuka|wd1|RecorExternal": 10
 },
-"last_digest": 1796040138,
+"last_digest": 1796045785,
 "last_run": {
-"boards": 5737,
-"duration_s": 411.2,
+"boards": 924,
+"duration_s": 51.1,
 "errors": {
-"403": 2,
-"429": 7
+"429": 1
 },
 "excluded_citizen_only": 0,
-"failed": 9,
-"immediate": 1,
-"interns": 11041,
-"jobs": 242100,
-"new_alerts": 1,
-"ok": 5728,
-"ran_at": "2026-11-30 08:29 ET",
+"failed": 1,
+"immediate": 0,
+"interns": 3406,
+"jobs": 67982,
+"new_alerts": 0,
+"ok": 923,
+"ran_at": "2026-11-30 08:36 ET",
 "tracked_intern_postings": 11777
 },
 "sigs": {
