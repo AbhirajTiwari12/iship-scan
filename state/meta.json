@@ -5744,6 +5744,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
 "ashby:cursor": 22,
+"greenhouse:andurilindustries": 1,
 "greenhouse:nflcareers": 3,
 "greenhouse:taketwo": 6,
 "greenhouse:tanium": 6,
@@ -5791,17 +5792,19 @@
 "last_digest": 1796142977,
 "last_run": {
 "boards": 920,
-"duration_s": 60.9,
-"errors": {},
+"duration_s": 68.0,
+"errors": {
+"0": 1
+},
 "excluded_citizen_only": 0,
-"failed": 0,
-"immediate": 0,
-"interns": 3820,
-"jobs": 68159,
-"new_alerts": 1,
-"ok": 920,
-"ran_at": "2026-12-01 11:43 ET",
-"tracked_intern_postings": 13926
+"failed": 1,
+"immediate": 1,
+"interns": 3763,
+"jobs": 65566,
+"new_alerts": 3,
+"ok": 919,
+"ran_at": "2026-12-01 11:46 ET",
+"tracked_intern_postings": 13930
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6019,9 +6022,9 @@
 "curtiss wright|engineering systems": 1796140004,
 "cushman and wakefield|eic": 1796058348,
 "cvs health|analytics consulting corporate services undergraduate": 1796135632,
-"cvs health|foreign grad international pharmacy": 1796143382,
+"cvs health|foreign grad international pharmacy": 1796143562,
 "cvs health|grad pharmacy": 1796075084,
-"cvs health|pharmacy": 1796142977,
+"cvs health|pharmacy": 1796143562,
 "cybernetic labs|engineer software": 1796076870,
 "daimler truck|health safety": 1796081454,
 "dairyland power cooperative|engineer software": 1796081814,
@@ -6254,6 +6257,7 @@
 "michael kors|capri corporate holdings information program technology": 1796137861,
 "micron technology|ai development product": 1795999879,
 "micron technology|architecture generation hbm next": 1796141278,
+"micron technology|asic validation": 1796143562,
 "micron technology|design engineer hbm layout": 1796076870,
 "micron technology|engineer hbm verification": 1796076870,
 "micron|ai development product": 1796002373,
