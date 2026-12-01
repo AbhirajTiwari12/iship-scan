@@ -5743,7 +5743,6 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
 "ashby:cursor": 22,
-"greenhouse:tailscale": 1,
 "greenhouse:taketwo": 1,
 "greenhouse:tanium": 6,
 "greenhouse:tastylive": 6,
@@ -5758,8 +5757,6 @@
 "greenhouse:teletrackingtechnologiesinc": 6,
 "greenhouse:tenet3": 6,
 "greenhouse:tenon": 6,
-"greenhouse:tenstorrent": 1,
-"greenhouse:tenstorrentuniversity": 1,
 "greenhouse:terranorbitalcorporation": 1,
 "greenhouse:testlio": 1,
 "greenhouse:textnowinc": 1,
@@ -5773,7 +5770,7 @@
 "workday:boarshead|wd1|BHC": 10,
 "workday:freight|wd108|FXF_External_Career_Site": 6,
 "workday:gensler|wd1|genslercareers": 10,
-"workday:globalhr|wd5|Private_Posting_No_TMP": 23,
+"workday:globalhr|wd5|Private_Posting_No_TMP": 24,
 "workday:gtsgbu|wd3|Careers": 21,
 "workday:hargreaveslansdown|wd3|hargreaveslansdown": 6,
 "workday:lendingclub|wd1|external": 38,
@@ -5788,21 +5785,20 @@
 },
 "last_digest": 1796094132,
 "last_run": {
-"boards": 5723,
-"duration_s": 393.2,
+"boards": 922,
+"duration_s": 52.1,
 "errors": {
-"403": 1,
-"429": 14
+"403": 1
 },
 "excluded_citizen_only": 0,
-"failed": 15,
-"immediate": 2,
-"interns": 11223,
-"jobs": 241288,
-"new_alerts": 3,
-"ok": 5708,
-"ran_at": "2026-11-30 22:02 ET",
-"tracked_intern_postings": 12999
+"failed": 1,
+"immediate": 0,
+"interns": 3651,
+"jobs": 67985,
+"new_alerts": 0,
+"ok": 921,
+"ran_at": "2026-11-30 22:08 ET",
+"tracked_intern_postings": 13001
 },
 "sigs": {
 "abbott|engineering": 1796056686,
