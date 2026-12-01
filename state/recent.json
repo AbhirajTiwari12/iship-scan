@@ -10619,5 +10619,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-nrel-nlr-R14563",
 "_ts": 1796095288
+},
+{
+"role_title": "Research Scientist Intern - Multimodal Agentic Post-Training",
+"company": "Meta",
+"posted_at": "2026-11-30 22:00 ET",
+"link": "https://www.metacareers.com/jobs/4748097332169551",
+"detected_at": "2026-11-30 22:30 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A-",
+"category": "AI/ML",
+"location": "Menlo Park, CA | NYC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 100,
+"source": "feed:simplify",
+"id": "fd:simplify:764cf40b-f340-4e08-b750-522b43d29670",
+"_ts": 1796095828
+},
+{
+"role_title": "Decision Science Intern, Summer 2027",
+"company": "GoFundMe",
+"posted_at": "2026-11-30 22:21 ET",
+"link": "https://job-boards.greenhouse.io/gofundme/jobs/8380488",
+"detected_at": "2026-11-30 22:30 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "San Francisco, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "greenhouse",
+"id": "gh:gofundme:8380488",
+"_ts": 1796095828
 }
 ]
