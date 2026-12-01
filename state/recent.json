@@ -20081,5 +20081,24 @@
 "source": "workday",
 "id": "wd:keybank:External_Career_Site:R-42822",
 "_ts": 1796158872
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 16:04 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MD---Baltimore/Pharmacy-Intern_R1119212-1",
+"detected_at": "2026-12-01 16:04 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MD - Baltimore",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 53,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1119212",
+"_ts": 1796159052
 }
 ]
