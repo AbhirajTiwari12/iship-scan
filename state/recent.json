@@ -10391,5 +10391,24 @@
 "source": "workday",
 "id": "wd:nrel:NLR:R14563",
 "_ts": 1796090737
+},
+{
+"role_title": "Digital Twin Development Intern",
+"company": "Idaho National Laboratory",
+"posted_at": "2026-11-29 19:00 ET",
+"link": "https://go.vansh.nyc/1Nf",
+"detected_at": "2026-11-30 21:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Idaho Falls, ID",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:vansh",
+"id": "fd:vansh:bc9aa39d-365e-498d-89a7-ed2cc205b774",
+"_ts": 1796091281
 }
 ]
