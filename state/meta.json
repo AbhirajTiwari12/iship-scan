@@ -5746,7 +5746,6 @@
 "ashby:cursor": 22,
 "greenhouse:nflcareers": 1,
 "greenhouse:pokemoncareers": 1,
-"greenhouse:public": 1,
 "greenhouse:taketwo": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tastylive": 6,
@@ -5761,8 +5760,6 @@
 "greenhouse:teletrackingtechnologiesinc": 10,
 "greenhouse:tenet3": 6,
 "greenhouse:tenon": 6,
-"greenhouse:tenstorrent": 1,
-"greenhouse:tenstorrentuniversity": 1,
 "greenhouse:terranorbitalcorporation": 6,
 "greenhouse:testlio": 1,
 "greenhouse:textnowinc": 1,
@@ -5775,7 +5772,6 @@
 "greenhouse:thenuclearcompany": 1,
 "greenhouse:thepharmacyhub": 1,
 "greenhouse:thesciongroupllc": 1,
-"greenhouse:thetradedesk": 1,
 "greenhouse:theweathercompany": 1,
 "greenhouse:tmc": 1,
 "greenhouse:xai": 6,
@@ -5799,19 +5795,19 @@
 },
 "last_digest": 1796094132,
 "last_run": {
-"boards": 5719,
-"duration_s": 364.2,
+"boards": 921,
+"duration_s": 46.4,
 "errors": {
-"429": 21
+"429": 1
 },
 "excluded_citizen_only": 0,
-"failed": 21,
+"failed": 1,
 "immediate": 0,
-"interns": 11361,
-"jobs": 240762,
-"new_alerts": 4,
-"ok": 5698,
-"ran_at": "2026-12-01 05:09 ET",
+"interns": 3755,
+"jobs": 68063,
+"new_alerts": 0,
+"ok": 920,
+"ran_at": "2026-12-01 05:19 ET",
 "tracked_intern_postings": 13370
 },
 "sigs": {
