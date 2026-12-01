@@ -21791,5 +21791,43 @@
 "source": "workday",
 "id": "wd:jabil:Jabil_Careers:J2471223",
 "_ts": 1796165568
+},
+{
+"role_title": "2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication",
+"company": "Samsung Research America Internship",
+"posted_at": "2026-12-01 17:55 ET (first seen)",
+"link": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8962812002?s=gh-internships-2027",
+"detected_at": "2026-12-01 17:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "6105 Tennyson Pkwy, Suite 300,...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8962812002",
+"_ts": 1796165748
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Simonsfoundation",
+"posted_at": "2026-12-01",
+"link": "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210",
+"detected_at": "2026-12-01 17:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York City, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:4f7f8bfe-e6f0-4b1b-a639-0e6cc3af1c54",
+"_ts": 1796165748
 }
 ]

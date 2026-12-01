@@ -5744,6 +5744,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 24,
 "ashby:cursor": 22,
+"greenhouse:spacex": 1,
 "greenhouse:taketwo": 6,
 "greenhouse:tastylive": 6,
 "greenhouse:tastytrade": 6,
@@ -5767,7 +5768,6 @@
 "oracle:fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com|CX_2001": 6,
 "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": 6,
 "oracle:hdhl.fa.us6.oraclecloud.com|CX_1": 1,
-"oracle:ibqbjb.fa.ocs.oraclecloud.com|Honeywell": 3,
 "workday:23andme|wd5|23": 14,
 "workday:amplify|wd1|Amplify_Careers": 15,
 "workday:boarshead|wd1|BHC": 14,
@@ -5794,19 +5794,19 @@
 "last_digest": 1796164282,
 "last_run": {
 "boards": 918,
-"duration_s": 47.2,
+"duration_s": 66.7,
 "errors": {
-"502": 1
+"0": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 2,
-"interns": 3803,
-"jobs": 68100,
+"immediate": 0,
+"interns": 3806,
+"jobs": 64927,
 "new_alerts": 2,
 "ok": 917,
-"ran_at": "2026-12-01 17:52 ET",
-"tracked_intern_postings": 14721
+"ran_at": "2026-12-01 17:55 ET",
+"tracked_intern_postings": 14723
 },
 "sigs": {
 "7 eleven|merchandising": 1796162785,
@@ -6603,6 +6603,7 @@
 "saint leo university|center fws student wellness worker": 1796151086,
 "sallie mae|analytics": 1796056506,
 "sallie mae|engineering software": 1796088915,
+"samsung research internship|6g ai algorithm communication design wireless": 1796165748,
 "samsung research|6g ai algorithm communication design wireless": 1796161493,
 "sandia national laboratories|cyber initiatives security undergraduate": 1795995225,
 "sanofi|accelerating ai by cambridge doctoral fellow identification impurity lcms level low ma post tools with": 1796049808,
@@ -6655,6 +6656,7 @@
 "simons foundation|engineer software": 1796161684,
 "simons foundation|fellowship pivot program": 1796100942,
 "simons foundation|reporting science transmitter": 1796100942,
+"simonsfoundation|engineer software": 1796165748,
 "simpson strong tie|continuous improvement": 1796162785,
 "skydio|autonomy engineer hq infrastructure systems tools": 1796145616,
 "snorkel ai|ai human research systems": 1796090197,
