@@ -20404,5 +20404,43 @@
 "source": "workday",
 "id": "wd:tranetechnologies:trane_technologies_careers:JR-18168",
 "_ts": 1796159412
+},
+{
+"role_title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
+"company": "Netflix",
+"posted_at": "2026-11-29",
+"link": "https://explore.jobs.netflix.net/careers/job/790319819644",
+"detected_at": "2026-12-01 16:16 ET",
+"priority": "DIGEST",
+"group": 0,
+"tier": "B+",
+"category": "AI/ML",
+"location": "Los Gatos, California, United States of America | Los Angeles, California, United States of America | New York, New York, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "PhD",
+"score": 81,
+"source": "eightfold",
+"id": "ef:netflix.com:790319819644",
+"_ts": 1796159789
+},
+{
+"role_title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
+"company": "Netflix",
+"posted_at": "2026-11-29",
+"link": "https://explore.jobs.netflix.net/careers/job/790319819645",
+"detected_at": "2026-12-01 16:16 ET",
+"priority": "DIGEST",
+"group": 0,
+"tier": "B+",
+"category": "AI/ML",
+"location": "Los Gatos, California, United States of America | Los Angeles, California, United States of America | New York, New York, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "PhD",
+"score": 81,
+"source": "eightfold",
+"id": "ef:netflix.com:790319819645",
+"_ts": 1796159789
 }
 ]
