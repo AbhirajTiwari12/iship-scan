@@ -5770,7 +5770,7 @@
 "greenhouse:thenewyorktimes": 1,
 "greenhouse:thenuclearcompany": 1,
 "greenhouse:tmc": 1,
-"greenhouse:xai": 20,
+"greenhouse:xai": 21,
 "microsoft:microsoft": 6,
 "workday:23andme|wd5|23": 14,
 "workday:amplify|wd1|Amplify_Careers": 15,
@@ -5786,27 +5786,27 @@
 "workday:marmon|wd501|Marmon_MSIP_Internships": 14,
 "workday:montrose|wd1|meg": 15,
 "workday:ncino|wd5|nCinoCareers": 14,
-"workday:ngc|wd1|northrop_grumman_restricted_site": 34,
+"workday:ngc|wd1|northrop_grumman_restricted_site": 35,
 "workday:redfin|wd1|redfin_careers": 27,
 "workday:vhr-otsuka|wd1|RecorExternal": 14
 },
 "last_digest": 1796131843,
 "last_run": {
 "boards": 922,
-"duration_s": 45.9,
+"duration_s": 48.0,
 "errors": {
 "403": 1,
 "404": 1
 },
 "excluded_citizen_only": 0,
 "failed": 2,
-"immediate": 0,
-"interns": 3795,
-"jobs": 68129,
-"new_alerts": 2,
+"immediate": 1,
+"interns": 3796,
+"jobs": 68132,
+"new_alerts": 1,
 "ok": 920,
-"ran_at": "2026-12-01 09:56 ET",
-"tracked_intern_postings": 13656
+"ran_at": "2026-12-01 09:59 ET",
+"tracked_intern_postings": 13657
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6285,6 +6285,7 @@
 "nvidia|design physical vlsi": 1796098761,
 "nvidia|engineer infrastructure software test": 1796058959,
 "ohio state university|assistant branding environmental signage sp student wayfinding": 1796136203,
+"oshkosh|product safety training": 1796137146,
 "paccar|1 advanced automated controls diagnostics vehicle": 1796081814,
 "paccar|advanced automated controls diagnostics vehicle": 1796081814,
 "paccar|electrical engineering validation": 1796081814,

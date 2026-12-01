@@ -13792,5 +13792,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-240523",
 "_ts": 1796136965
+},
+{
+"role_title": "Product Safety Training Intern",
+"company": "Oshkosh",
+"posted_at": "2026-12-01 09:59 ET (first seen)",
+"link": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/McConnellsburg-Pennsylvania-United-States/Training-Intern_R49494",
+"detected_at": "2026-12-01 09:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "McConnellsburg, Pennsylvania, United States",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:oshkoshcorporation:Oshkosh:R49494",
+"_ts": 1796137146
 }
 ]
