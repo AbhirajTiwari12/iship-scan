@@ -19853,5 +19853,24 @@
 "source": "workday",
 "id": "wd:stvinc:stv:JR6006",
 "_ts": 1796157647
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 15:46 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Aberdeen/Pharmacy-Intern_R1119171",
+"detected_at": "2026-12-01 15:46 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MD - Aberdeen",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1119171",
+"_ts": 1796157961
 }
 ]
