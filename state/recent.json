@@ -13754,5 +13754,43 @@
 "source": "workday",
 "id": "wd:osu:OSUCareers:R160511",
 "_ts": 1796136203
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 09:56 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Chicago/Pharmacy-Intern_R1059388",
+"detected_at": "2026-12-01 09:56 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "IL - Chicago",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1059388",
+"_ts": 1796136965
+},
+{
+"role_title": "Pharmacy/Pharmacist Student/Intern",
+"company": "Kroger",
+"posted_at": "2026-12-01 09:56 ET (first seen)",
+"link": "https://zapply.jobs/l/d/oracle-kroger-240523?s=gh-internships-2027",
+"detected_at": "2026-12-01 09:56 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Noblesville, IN, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-240523",
+"_ts": 1796136965
 }
 ]
