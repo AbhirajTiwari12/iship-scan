@@ -5777,6 +5777,7 @@
 "greenhouse:thinkacademyus": 1,
 "greenhouse:tmc": 1,
 "greenhouse:xai": 6,
+"microsoft:microsoft": 1,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 11,
 "workday:boarshead|wd1|BHC": 10,
@@ -5797,17 +5798,19 @@
 "last_digest": 1796094132,
 "last_run": {
 "boards": 921,
-"duration_s": 46.6,
-"errors": {},
+"duration_s": 47.4,
+"errors": {
+"429": 1
+},
 "excluded_citizen_only": 0,
-"failed": 0,
-"immediate": 6,
-"interns": 3712,
-"jobs": 67994,
-"new_alerts": 6,
-"ok": 921,
-"ran_at": "2026-12-01 03:09 ET",
-"tracked_intern_postings": 13264
+"failed": 1,
+"immediate": 1,
+"interns": 3687,
+"jobs": 67968,
+"new_alerts": 1,
+"ok": 920,
+"ran_at": "2026-12-01 03:15 ET",
+"tracked_intern_postings": 13269
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6163,6 +6166,7 @@
 "microsoft|backend cloud distributed engineer opportunities redmond software students university": 1796112596,
 "microsoft|design opportunities product students university": 1796112596,
 "microsoft|engineer fullstack opportunities product services software students university web": 1796112596,
+"microsoft|engineer fullstack product services software web": 1796112956,
 "microsoft|engineer opportunities students university ux": 1796112596,
 "microsoft|opportunities research students university ux": 1796112596,
 "minitab|digital marketing": 1796071732,
