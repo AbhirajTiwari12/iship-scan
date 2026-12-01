@@ -19112,5 +19112,24 @@
 "source": "workday",
 "id": "wd:cranecompany:Careers:JR103013",
 "_ts": 1796154911
+},
+{
+"role_title": "Seedling Foundry Intern, Human-Scale Mobility",
+"company": "Toyota Research Institute",
+"posted_at": "2026-12-01 14:58 ET",
+"link": "https://jobs.lever.co/tri/ffaf099f-9456-44bb-aa0a-bbacc003e704",
+"detected_at": "2026-12-01 15:02 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Los Altos, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "lever",
+"id": "lv:tri:ffaf099f-9456-44bb-aa0a-bbacc003e704",
+"_ts": 1796155361
 }
 ]
