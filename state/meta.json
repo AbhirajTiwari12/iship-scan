@@ -5743,8 +5743,6 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
 "ashby:cursor": 22,
-"greenhouse:taboola": 1,
-"greenhouse:tailscale": 1,
 "greenhouse:tanium": 6,
 "greenhouse:tastylive": 6,
 "greenhouse:tastytrade": 6,
@@ -5758,8 +5756,6 @@
 "greenhouse:teletrackingtechnologiesinc": 6,
 "greenhouse:tenet3": 6,
 "greenhouse:tenon": 6,
-"greenhouse:tenstorrent": 1,
-"greenhouse:tenstorrentuniversity": 1,
 "greenhouse:terranorbitalcorporation": 2,
 "greenhouse:testlio": 2,
 "greenhouse:textnowinc": 2,
@@ -5771,7 +5767,7 @@
 "workday:boarshead|wd1|BHC": 10,
 "workday:freight|wd108|FXF_External_Career_Site": 6,
 "workday:gensler|wd1|genslercareers": 10,
-"workday:globalhr|wd5|Private_Posting_No_TMP": 25,
+"workday:globalhr|wd5|Private_Posting_No_TMP": 26,
 "workday:gtsgbu|wd3|Careers": 21,
 "workday:hargreaveslansdown|wd3|hargreaveslansdown": 6,
 "workday:lendingclub|wd1|external": 38,
@@ -5786,21 +5782,20 @@
 },
 "last_digest": 1796094132,
 "last_run": {
-"boards": 5723,
-"duration_s": 381.0,
+"boards": 922,
+"duration_s": 51.2,
 "errors": {
-"403": 1,
-"429": 12
+"403": 1
 },
 "excluded_citizen_only": 0,
-"failed": 13,
-"immediate": 0,
-"interns": 11218,
-"jobs": 241313,
+"failed": 1,
+"immediate": 1,
+"interns": 3654,
+"jobs": 67981,
 "new_alerts": 1,
-"ok": 5710,
-"ran_at": "2026-11-30 22:12 ET",
-"tracked_intern_postings": 13006
+"ok": 921,
+"ran_at": "2026-11-30 22:18 ET",
+"tracked_intern_postings": 13008
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6165,6 +6160,7 @@
 "nucor|engineer software": 1796025610,
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
+"nvidia|analog circuit designer mixed rdss signal": 1796095108,
 "nvidia|engineer infrastructure software test": 1796058959,
 "paccar|1 advanced automated controls diagnostics vehicle": 1796081814,
 "paccar|advanced automated controls diagnostics vehicle": 1796081814,
