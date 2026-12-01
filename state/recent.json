@@ -19872,5 +19872,43 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1119171",
 "_ts": 1796157961
+},
+{
+"role_title": "Welding Co-op – Earn While You Learn!",
+"company": "Oshkosh",
+"posted_at": "2026-12-01 15:49 ET (first seen)",
+"link": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Murfreesboro-Tennessee-United-States/Welding-Co-op---Earn-While-You-Learn-_R52395",
+"detected_at": "2026-12-01 15:49 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Murfreesboro, Tennessee, United States",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:oshkoshcorporation:Oshkosh:R52395",
+"_ts": 1796158141
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 15:49 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MD---Bel-Air/Pharmacy-Intern_R1119177",
+"detected_at": "2026-12-01 15:49 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MD - Bel Air",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1119177",
+"_ts": 1796158141
 }
 ]
