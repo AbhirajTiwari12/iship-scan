@@ -5778,19 +5778,17 @@
 },
 "last_digest": 1796094132,
 "last_run": {
-"boards": 5720,
-"duration_s": 355.8,
-"errors": {
-"401": 1
-},
+"boards": 921,
+"duration_s": 49.3,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 1,
+"failed": 0,
 "immediate": 0,
-"interns": 11406,
-"jobs": 241708,
-"new_alerts": 1,
-"ok": 5719,
-"ran_at": "2026-12-01 03:47 ET",
+"interns": 3756,
+"jobs": 68058,
+"new_alerts": 0,
+"ok": 921,
+"ran_at": "2026-12-01 03:53 ET",
 "tracked_intern_postings": 13300
 },
 "sigs": {
