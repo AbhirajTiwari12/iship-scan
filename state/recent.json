@@ -9479,5 +9479,43 @@
 "source": "smartrecruiters",
 "id": "sr:Solidigm:744000164417609",
 "_ts": 1796082796
+},
+{
+"role_title": "Global Markets Technical Summer Analyst 2028 Internship - New York",
+"company": "BMO",
+"posted_at": "2026-11-30 19:01 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-bmo-external-R260032926?s=gh-internships-2027",
+"detected_at": "2026-11-30 19:01 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York, NY, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-bmo-external-R260032926",
+"_ts": 1796083318
+},
+{
+"role_title": "Global Markets Summer Analyst 2028 Internship - New York",
+"company": "BMO",
+"posted_at": "2026-11-30 19:01 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-bmo-external-R260032927?s=gh-internships-2027",
+"detected_at": "2026-11-30 19:01 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "New York, NY, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-bmo-external-R260032927",
+"_ts": 1796083318
 }
 ]
