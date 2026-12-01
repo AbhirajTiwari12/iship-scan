@@ -10543,5 +10543,24 @@
 "source": "workday",
 "id": "wd:racetrac:ssc:R10021044",
 "_ts": 1796094132
+},
+{
+"role_title": "Student Worker - Central Sourcing and Execution",
+"company": "LEGO",
+"posted_at": "2026-11-30 22:12 ET (first seen)",
+"link": "https://lego.wd103.myworkdayjobs.com/LEGO_External/job/Jiaxing/Student-Worker---Central-Sourcing-and-Execution_0000040495",
+"detected_at": "2026-11-30 22:12 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:lego:LEGO_External:Jiaxing",
+"_ts": 1796094725
 }
 ]
