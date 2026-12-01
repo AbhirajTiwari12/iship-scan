@@ -16053,5 +16053,24 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1118817",
 "_ts": 1796145616
+},
+{
+"role_title": "Research Internship —  Frontier Benchmarks & Environments",
+"company": "Snorkel AI",
+"posted_at": "2026-12-01 12:20 ET",
+"link": "https://job-boards.greenhouse.io/snorkelai/jobs/6275583004",
+"detected_at": "2026-12-01 12:23 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Other Eng",
+"location": "San Francisco, CA (Hybrid)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 88,
+"source": "greenhouse",
+"id": "gh:snorkelai:6275583004",
+"_ts": 1796145796
 }
 ]
