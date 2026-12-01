@@ -5744,7 +5744,6 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
 "ashby:cursor": 22,
-"greenhouse:andurilindustries": 1,
 "greenhouse:nflcareers": 1,
 "greenhouse:pokemoncareers": 1,
 "greenhouse:taketwo": 6,
@@ -5773,6 +5772,7 @@
 "greenhouse:thenuclearcompany": 1,
 "greenhouse:thepharmacyhub": 1,
 "greenhouse:tmc": 1,
+"greenhouse:udemy": 1,
 "greenhouse:xai": 21,
 "microsoft:microsoft": 6,
 "workday:23andme|wd5|23": 14,
@@ -5798,19 +5798,19 @@
 "last_digest": 1796148187,
 "last_run": {
 "boards": 920,
-"duration_s": 69.0,
+"duration_s": 53.7,
 "errors": {
-"0": 1
+"404": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
 "immediate": 1,
-"interns": 3768,
-"jobs": 65555,
-"new_alerts": 2,
+"interns": 3809,
+"jobs": 68177,
+"new_alerts": 3,
 "ok": 919,
-"ran_at": "2026-12-01 13:39 ET",
-"tracked_intern_postings": 14235
+"ran_at": "2026-12-01 13:42 ET",
+"tracked_intern_postings": 14240
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6052,9 +6052,9 @@
 "curtiss wright|engineering systems": 1796140004,
 "cushman and wakefield|eic": 1796058348,
 "cvs health|analytics consulting corporate services undergraduate": 1796135632,
-"cvs health|foreign grad international pharmacy": 1796150366,
+"cvs health|foreign grad international pharmacy": 1796150547,
 "cvs health|grad pharmacy": 1796075084,
-"cvs health|pharmacy": 1796147996,
+"cvs health|pharmacy": 1796150547,
 "cybernetic labs|engineer software": 1796076870,
 "daikin applied|introduction new technology": 1796145976,
 "daimler truck|health safety": 1796081454,
@@ -6514,6 +6514,7 @@
 "sargent and lundy|engineer grid line transmission": 1796048238,
 "sargent and lundy|engineering mechanical nuclear": 1796047092,
 "sba communications|": 1796133823,
+"schweitzer engineering laboratories|application engineering": 1796150547,
 "scor|data science": 1796053358,
 "seattle sounders fc|educational fc performance reign": 1796076870,
 "seaworldentertainment|it technician": 1796084464,
