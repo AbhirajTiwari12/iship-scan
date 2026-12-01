@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 13,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 14,
 "ashby:cursor": 22,
 "greenhouse:taketwo": 6,
 "greenhouse:tastylive": 6,
@@ -5784,19 +5784,19 @@
 "last_digest": 1796148187,
 "last_run": {
 "boards": 920,
-"duration_s": 56.6,
+"duration_s": 58.8,
 "errors": {
 "404": 1
 },
-"excluded_citizen_only": 0,
+"excluded_citizen_only": 1,
 "failed": 1,
-"immediate": 0,
-"interns": 3800,
-"jobs": 68189,
-"new_alerts": 1,
+"immediate": 1,
+"interns": 3805,
+"jobs": 68193,
+"new_alerts": 3,
 "ok": 919,
-"ran_at": "2026-12-01 14:08 ET",
-"tracked_intern_postings": 14293
+"ran_at": "2026-12-01 14:11 ET",
+"tracked_intern_postings": 14303
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5948,6 +5948,7 @@
 "bmo|analyst global markets new york": 1796083318,
 "boeing|all business conversion entry functions level program to": 1796049628,
 "boeing|boeing digital idt information paid program s security technology": 1796137861,
+"boeing|conversion engineering program to": 1796152309,
 "bosch|ai automation creative diablo tools": 1796058959,
 "bosch|ai automation design diablo digital tools": 1796060044,
 "bosch|ai automation diablo digital marketing tools": 1796057257,
@@ -6041,7 +6042,7 @@
 "cvs health|analytics consulting corporate services undergraduate": 1796135632,
 "cvs health|foreign grad international pharmacy": 1796151521,
 "cvs health|grad pharmacy": 1796151086,
-"cvs health|pharmacy": 1796152129,
+"cvs health|pharmacy": 1796152309,
 "cybernetic labs|engineer software": 1796076870,
 "daikin applied|introduction new technology": 1796145976,
 "daimler truck|health safety": 1796081454,
@@ -6269,6 +6270,7 @@
 "lockheed martin|networking test": 1796122194,
 "louis dreyfus|change organisational": 1796034886,
 "lowe s|litigation undergraduate": 1796138890,
+"lucid motors|infrastructure it": 1796152309,
 "mariner finance|developer net": 1796077993,
 "marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
@@ -6580,6 +6582,7 @@
 "toyota research institute|manipulation mobile robotics": 1796061542,
 "tranetechnologies|analyst business systems": 1796151521,
 "travelers companies|data development dsldp leadership program science": 1796019413,
+"travelers|bi business development insurance professional program underwriting updp": 1796152309,
 "travelers|data development dsldp leadership program science": 1796014788,
 "travelers|data development leadership program science": 1796023757,
 "trimble|electrical engineer": 1796083678,
