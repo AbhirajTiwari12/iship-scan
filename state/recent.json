@@ -17896,5 +17896,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164619639",
 "_ts": 1796150726
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-01 13:48 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/External/job/La-Jolla-California-United-States-of-America/Intern_JR046819-1",
+"detected_at": "2026-12-01 13:48 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "La Jolla, California, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:External:JR046819",
+"_ts": 1796150906
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 13:48 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NJ---Brigantine/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1118943",
+"detected_at": "2026-12-01 13:48 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "NJ - Brigantine | FL - Miami",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1118943",
+"_ts": 1796150906
 }
 ]
