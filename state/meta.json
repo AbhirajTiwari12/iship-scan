@@ -5742,7 +5742,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
-"ashby:cursor": 10,
+"ashby:cursor": 11,
 "greenhouse:tanium": 6,
 "greenhouse:tastylive": 6,
 "greenhouse:tastytrade": 6,
@@ -5755,7 +5755,6 @@
 "greenhouse:tenet3": 6,
 "greenhouse:tenon": 6,
 "greenhouse:xai": 6,
-"microsoft:microsoft": 7,
 "workday:23andme|wd5|23": 10,
 "workday:amplify|wd1|Amplify_Careers": 11,
 "workday:boarshead|wd1|BHC": 10,
@@ -5764,7 +5763,7 @@
 "workday:globalhr|wd5|Private_Posting_No_TMP": 22,
 "workday:gtsgbu|wd3|Careers": 21,
 "workday:hargreaveslansdown|wd3|hargreaveslansdown": 6,
-"workday:lendingclub|wd1|external": 26,
+"workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 10,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 10,
 "workday:mii|wd5|MiTek": 10,
@@ -5776,22 +5775,21 @@
 },
 "last_digest": 1796085071,
 "last_run": {
-"boards": 5724,
-"duration_s": 345.1,
+"boards": 923,
+"duration_s": 46.4,
 "errors": {
 "404": 1,
-"422": 2,
-"429": 1
+"422": 1
 },
 "excluded_citizen_only": 0,
-"failed": 4,
+"failed": 2,
 "immediate": 1,
-"interns": 11246,
-"jobs": 241719,
+"interns": 3705,
+"jobs": 68014,
 "new_alerts": 1,
-"ok": 5720,
-"ran_at": "2026-11-30 21:14 ET",
-"tracked_intern_postings": 12971
+"ok": 921,
+"ran_at": "2026-11-30 21:20 ET",
+"tracked_intern_postings": 12978
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6164,6 +6162,7 @@
 "persona ai|applications welding": 1796056686,
 "philips|": 1796026937,
 "philips|advanced engineer manufacturing mn plymouth": 1796082174,
+"philips|apprentice d r": 1796091630,
 "ppm|ppm": 1796070038,
 "pricewaterhousecoopers pwc|limassol nicosia programme": 1795995225,
 "protiviti|charlotte consulting technology": 1796062643,
