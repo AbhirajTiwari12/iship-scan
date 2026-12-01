@@ -14115,5 +14115,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/eightfold-eaton-687240045136",
 "_ts": 1796138710
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 10:28 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/FL---Lynn-Haven/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1118635-1",
+"detected_at": "2026-12-01 10:28 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "FL - Lynn Haven",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1118635",
+"_ts": 1796138890
+},
+{
+"role_title": "Litigation Intern - Undergraduate Internship – Summer 2027",
+"company": "Lowe's",
+"posted_at": "2026-12-01 10:28 ET (first seen)",
+"link": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Mooresville-NC-SSC-1999/Litigation-Intern---Undergraduate-Internship---Summer-2027_JR-02722665",
+"detected_at": "2026-12-01 10:28 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Mooresville, NC (SSC) 1999",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:lowes:LWS_External_CS:JR-02722665",
+"_ts": 1796138890
 }
 ]
