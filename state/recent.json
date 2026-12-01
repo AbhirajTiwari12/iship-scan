@@ -10011,5 +10011,24 @@
 "source": "workday",
 "id": "wd:gevernova:vernova_externalsite:R5059861",
 "_ts": 1796085611
+},
+{
+"role_title": "Service Engineer Intern",
+"company": "Fortive",
+"posted_at": "2026-12-01",
+"link": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11064",
+"detected_at": "2026-11-30 19:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Everett, WA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "oracle",
+"id": "or:ejta:CX_2001:11064",
+"_ts": 1796086006
 }
 ]
