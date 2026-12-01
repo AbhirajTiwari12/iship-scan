@@ -21487,5 +21487,24 @@
 "source": "workday",
 "id": "wd:clarios:clarioscareers:WD51516",
 "_ts": 1796163367
+},
+{
+"role_title": "Intern - ID1 ATE PH PROCESS",
+"company": "Micron Technology",
+"posted_at": "2026-12-01 17:22 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---ID1-ATE-PH-PROCESS_JR117487",
+"detected_at": "2026-12-01 17:22 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Boise, ID - Main Site",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:micron:External:JR117487",
+"_ts": 1796163742
 }
 ]
