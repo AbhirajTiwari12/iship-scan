@@ -18238,5 +18238,43 @@
 "source": "workday",
 "id": "wd:tranetechnologies:trane_technologies_careers:JR-13688",
 "_ts": 1796151521
+},
+{
+"role_title": "IT Systems Administrator Co-Op",
+"company": "Tenstorrent",
+"posted_at": "2026-12-01 14:01 ET",
+"link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5273589007",
+"detected_at": "2026-12-01 14:05 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "SWE",
+"location": "Santa Clara, California, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 98,
+"source": "greenhouse",
+"id": "gh:tenstorrentuniversity:5273589007",
+"_ts": 1796151949
+},
+{
+"role_title": "Design Internship",
+"company": "Morningstar",
+"posted_at": "2026-12-01 14:05 ET (first seen)",
+"link": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Chicago/Design-Internship_REQ-059440",
+"detected_at": "2026-12-01 14:05 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Chicago",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:morningstar:Morningstar:REQ-059440",
+"_ts": 1796151949
 }
 ]

@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 12,
 "ashby:cursor": 22,
 "greenhouse:taketwo": 6,
 "greenhouse:tastylive": 6,
@@ -5761,7 +5761,7 @@
 "greenhouse:testlio": 6,
 "greenhouse:textnowinc": 6,
 "greenhouse:thealleninstitute": 6,
-"greenhouse:udemy": 5,
+"greenhouse:udemy": 6,
 "greenhouse:xai": 21,
 "microsoft:microsoft": 6,
 "workday:23andme|wd5|23": 14,
@@ -5783,20 +5783,20 @@
 },
 "last_digest": 1796148187,
 "last_run": {
-"boards": 5715,
-"duration_s": 424.9,
+"boards": 921,
+"duration_s": 58.6,
 "errors": {
-"404": 1
+"404": 2
 },
 "excluded_citizen_only": 0,
-"failed": 1,
-"immediate": 1,
-"interns": 11469,
-"jobs": 242084,
-"new_alerts": 5,
-"ok": 5714,
-"ran_at": "2026-12-01 13:58 ET",
-"tracked_intern_postings": 14287
+"failed": 2,
+"immediate": 2,
+"interns": 3809,
+"jobs": 68199,
+"new_alerts": 2,
+"ok": 919,
+"ran_at": "2026-12-01 14:05 ET",
+"tracked_intern_postings": 14290
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6324,6 +6324,7 @@
 "moog|electrical engineering": 1796067589,
 "moog|engineering manufacturing": 1796142977,
 "morgan stanley|": 1796150906,
+"morningstar|design": 1796151949,
 "msig|cyber underwriting": 1796149432,
 "nascar|nascar next program": 1796140724,
 "national indemnity|underwriting uno": 1796018689,
@@ -6558,6 +6559,7 @@
 "talentmanagementsolution|engineer software": 1796080880,
 "target|center distribution manager midlothian operation regional starting tx": 1796143742,
 "tc energy|gas operations": 1796148187,
+"tenstorrent|administrator it systems": 1796151949,
 "texas a and m university system|i student worker": 1796060044,
 "texas instruments|ai edge engineer systems": 1796083678,
 "texas instruments|ai edge engineering systems": 1796063947,
