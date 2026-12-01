@@ -11208,5 +11208,24 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1113892",
 "_ts": 1796104858
+},
+{
+"role_title": "Intern Engineering & Technology 2027 Opportunities",
+"company": "Baker Hughes",
+"posted_at": "2026-12-01 01:04 ET (first seen)",
+"link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IN-Maharashtra-Pune-7th-Floor-Tower-1--2-Phoenix-Millenium-Towers-S-No-132-23-Pune-Bangalore-Highway/Emerging-Talent--Engineering---Technology-Intern--India--2027-Opportunities_R164188",
+"detected_at": "2026-12-01 01:04 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:bakerhughes:BakerHughes:R164188",
+"_ts": 1796105048
 }
 ]
