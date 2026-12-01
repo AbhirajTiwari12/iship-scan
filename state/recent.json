@@ -11854,5 +11854,24 @@
 "source": "workday",
 "id": "wd:zeissgroup:External:JR_1052328",
 "_ts": 1796114850
+},
+{
+"role_title": "Compiler Engineer Graduate Intern",
+"company": "Intel",
+"posted_at": "2026-12-01 03:56 ET (first seen)",
+"link": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520",
+"detected_at": "2026-12-01 03:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "US, California, Folsom",
+"dc_area": "",
+"eligibility": "OK",
+"level": "MS",
+"score": 89,
+"source": "workday",
+"id": "wd:intel:External:JR0287520",
+"_ts": 1796115399
 }
 ]
