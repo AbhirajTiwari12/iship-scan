@@ -13070,5 +13070,24 @@
 "source": "workday",
 "id": "wd:ing:icsgblcor:REQ-10125503",
 "_ts": 1796132735
+},
+{
+"role_title": "2027 Summer Intern DS Manufacturing Swiftwater PA",
+"company": "Sanofi",
+"posted_at": "2026-12-01 08:57 ET (first seen)",
+"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-DS-Manufacturing-Swiftwater-PA_R2865200",
+"detected_at": "2026-12-01 08:57 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Swiftwater, PA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (green card)",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:sanofi:SanofiCareers:R2865200",
+"_ts": 1796133464
 }
 ]
