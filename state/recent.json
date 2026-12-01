@@ -12101,5 +12101,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/eightfold-eaton-687240044729",
 "_ts": 1796121462
+},
+{
+"role_title": "[PhD Data Scientist Intern \\[Summer 2027\\]](https://swejoblists.com/jobs/phd-data-scientist-intern-summer-2027-zoox-51658?utm_source=github&utm_medium=readme&utm_campaign=internships)",
+"company": "Zoox",
+"posted_at": "2026-11-30",
+"link": "https://swejoblists.com/jobs/phd-data-scientist-intern-summer-2027-zoox-51658?utm_source=github&utm_medium=readme&utm_campaign=internships",
+"detected_at": "2026-12-01 05:40 ET",
+"priority": "DIGEST",
+"group": 0,
+"tier": "B+",
+"category": "AI/ML",
+"location": "Foster City, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 83,
+"source": "feed:theoxiong",
+"id": "fd:theoxiong:https://swejoblists.com/jobs/phd-data-scientist-intern-summer-2027-zoox-51658",
+"_ts": 1796121641
+},
+{
+"role_title": "Technical Sales Internship",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-01 05:36 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000164525060",
+"detected_at": "2026-12-01 05:40 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Torino, Piemonte, IT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000164525060",
+"_ts": 1796121641
 }
 ]
