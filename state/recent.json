@@ -12880,5 +12880,24 @@
 "source": "workday",
 "id": "wd:asml:asmlext1:J-00358240",
 "_ts": 1796130713
+},
+{
+"role_title": "Scientific Research Intern",
+"company": "BioAgilytix",
+"posted_at": "2026-12-01 08:13 ET",
+"link": "https://jobs.lever.co/bioagilytix/15cf94be-093e-49a6-ad47-e5aea261829e",
+"detected_at": "2026-12-01 08:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "San Diego, CA | Boston, MA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "lever",
+"id": "lv:bioagilytix:15cf94be-093e-49a6-ad47-e5aea261829e",
+"_ts": 1796131086
 }
 ]
