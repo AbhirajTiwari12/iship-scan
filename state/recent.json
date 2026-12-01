@@ -14077,5 +14077,24 @@
 "source": "icims",
 "id": "ic:careers-cecinc:7020",
 "_ts": 1796137861
+},
+{
+"role_title": "Manufacturing Project Specialist Intern (Summer 2027)",
+"company": "RTX",
+"posted_at": "2026-12-01 10:22 ET (first seen)",
+"link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-119--400-Collins-Rd-NE--BLDG-119/Manufacturing-Project-Specialist-Intern--Summer-2027-_01879288",
+"detected_at": "2026-12-01 10:22 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "US-IA-CEDAR RAPIDS-119 ~ 400 Collins Rd NE ~ BLDG 119",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:globalhr:rec_rtx_ext_gateway:01879288",
+"_ts": 1796138530
 }
 ]

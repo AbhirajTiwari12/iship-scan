@@ -5744,9 +5744,9 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
 "ashby:cursor": 22,
+"greenhouse:andurilindustries": 1,
 "greenhouse:nflcareers": 3,
 "greenhouse:pokemoncareers": 2,
-"greenhouse:tailscale": 2,
 "greenhouse:taketwo": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tastylive": 6,
@@ -5761,8 +5761,6 @@
 "greenhouse:teletrackingtechnologiesinc": 10,
 "greenhouse:tenet3": 6,
 "greenhouse:tenon": 6,
-"greenhouse:tenstorrent": 2,
-"greenhouse:tenstorrentuniversity": 2,
 "greenhouse:terranorbitalcorporation": 8,
 "greenhouse:testlio": 3,
 "greenhouse:textnowinc": 3,
@@ -5775,7 +5773,6 @@
 "greenhouse:thenuclearcompany": 3,
 "greenhouse:thepharmacyhub": 2,
 "greenhouse:thesciongroupllc": 2,
-"greenhouse:thetradedesk": 2,
 "greenhouse:theweathercompany": 1,
 "greenhouse:thgingenuity": 1,
 "greenhouse:tmc": 3,
@@ -5801,20 +5798,20 @@
 },
 "last_digest": 1796137326,
 "last_run": {
-"boards": 5718,
-"duration_s": 483.8,
+"boards": 920,
+"duration_s": 67.4,
 "errors": {
-"429": 22
+"0": 1
 },
 "excluded_citizen_only": 0,
-"failed": 22,
-"immediate": 2,
-"interns": 11398,
-"jobs": 240748,
-"new_alerts": 9,
-"ok": 5696,
-"ran_at": "2026-12-01 10:11 ET",
-"tracked_intern_postings": 13686
+"failed": 1,
+"immediate": 1,
+"interns": 3746,
+"jobs": 65526,
+"new_alerts": 1,
+"ok": 919,
+"ran_at": "2026-12-01 10:22 ET",
+"tracked_intern_postings": 13691
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6383,6 +6380,7 @@
 "rtx|engineer software": 1796083678,
 "rtx|engineering manufacturing": 1796134482,
 "rtx|engineering software": 1796067225,
+"rtx|manufacturing project specialist": 1796138530,
 "ryan companies|engineer jan safety": 1796048823,
 "s and t bank|analytics banking commercial": 1796048238,
 "s and t bank|analytics banking consumer": 1796048238,
