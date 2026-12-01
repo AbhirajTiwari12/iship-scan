@@ -14837,5 +14837,43 @@
 "source": "workday",
 "id": "wd:nascar:NASCAR:JR14326",
 "_ts": 1796140724
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 11:04 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MN---Hastings/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1028583",
+"detected_at": "2026-12-01 11:04 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MN - Hastings | MN - Lakeville | MN - Apple Valley | MN - Farmington",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1028583",
+"_ts": 1796141086
+},
+{
+"role_title": "Intern – Field Engineering – 2027",
+"company": "Baker Hughes",
+"posted_at": "2026-12-01 11:04 ET (first seen)",
+"link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/KE-Nairobi-Nairobi-The-Address-Building-off-Waiyaki-Way/Intern---Field-Engineering---2027_R171501",
+"detected_at": "2026-12-01 11:04 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "KE-Nairobi-Nairobi-The Address Building, off Waiyaki Way",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:bakerhughes:BakerHughes:R171501",
+"_ts": 1796141086
 }
 ]
