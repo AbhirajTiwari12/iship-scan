@@ -5744,7 +5744,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
 "ashby:cursor": 22,
-"greenhouse:andurilindustries": 2,
+"greenhouse:andurilindustries": 3,
 "greenhouse:taketwo": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tastylive": 6,
@@ -5771,7 +5771,7 @@
 "workday:freight|wd108|FXF_External_Career_Site": 10,
 "workday:gensler|wd1|genslercareers": 10,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 37,
-"workday:gtsgbu|wd3|Careers": 31,
+"workday:gtsgbu|wd3|Careers": 32,
 "workday:hargreaveslansdown|wd3|hargreaveslansdown": 10,
 "workday:lendingclub|wd1|external": 38,
 "workday:liveramp|wd5|LiveRampCareers": 14,
@@ -5785,7 +5785,7 @@
 "last_digest": 1796142977,
 "last_run": {
 "boards": 921,
-"duration_s": 67.3,
+"duration_s": 77.8,
 "errors": {
 "0": 1,
 "403": 1
@@ -5793,12 +5793,12 @@
 "excluded_citizen_only": 0,
 "failed": 2,
 "immediate": 0,
-"interns": 3775,
-"jobs": 65559,
-"new_alerts": 1,
+"interns": 3773,
+"jobs": 65553,
+"new_alerts": 2,
 "ok": 919,
-"ran_at": "2026-12-01 12:44 ET",
-"tracked_intern_postings": 14102
+"ran_at": "2026-12-01 12:47 ET",
+"tracked_intern_postings": 14109
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5836,7 +5836,7 @@
 "airbus|dt f mair2027 methods stress": 1796048238,
 "airbus|mair2027 methods stress": 1796048238,
 "airgas|process weld": 1796058959,
-"albertsons|graduate pharmacy": 1796147058,
+"albertsons|graduate pharmacy": 1796147238,
 "albertsons|pharmacy student": 1796146428,
 "alexion|development product upstream vector viral": 1796139070,
 "alfa laval|automation engineer hss": 1796137326,
@@ -6523,6 +6523,7 @@
 "thermo fisher scientific|development software": 1795995503,
 "thomson reuters|applied research": 1796133823,
 "thornton tomasetti|ai computer vision": 1796073404,
+"thornton tomasetti|bridge engineer": 1796147238,
 "thrivent|associate engineer junior software": 1796056686,
 "tiaa|credit energy infrastructure": 1796073584,
 "tihinsurance|crc": 1796076870,

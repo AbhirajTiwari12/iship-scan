@@ -16699,5 +16699,43 @@
 "source": "oracle",
 "id": "or:eofd:CX_1001:798922",
 "_ts": 1796147058
+},
+{
+"role_title": "Pharmacy Graduate Intern",
+"company": "Albertsons",
+"posted_at": "2026-12-01",
+"link": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/798925",
+"detected_at": "2026-12-01 12:47 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Abilene, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "MS",
+"score": 41,
+"source": "oracle",
+"id": "or:eofd:CX_1001:798925",
+"_ts": 1796147238
+},
+{
+"role_title": "Bridge Engineer Intern",
+"company": "Thornton Tomasetti",
+"posted_at": "2026-12-01 12:47 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7468?s=gh-internships-2027",
+"detected_at": "2026-12-01 12:47 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "New York, NY, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7468",
+"_ts": 1796147238
 }
 ]
