@@ -20043,5 +20043,43 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1119193",
 "_ts": 1796158692
+},
+{
+"role_title": "Manufacturing Engineering Co-Op",
+"company": "Johnson Controls",
+"posted_at": "2026-12-01 16:01 ET (first seen)",
+"link": "https://jci.wd5.myworkdayjobs.com/JCI/job/Burlington-Massachusetts-United-States-of-America/Manufacturing-Engineering-Co-Op_EB00075406",
+"detected_at": "2026-12-01 16:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Burlington-Massachusetts-United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:jci:JCI:EB00075406",
+"_ts": 1796158872
+},
+{
+"role_title": "2027 Summer Research & Insights Internship - Cleveland, OH",
+"company": "KeyBank",
+"posted_at": "2026-12-01 16:01 ET (first seen)",
+"link": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Brooklyn-OH/XMLNAME-2027-Summer-Marketing-Analytics-Internship---Cleveland_R-42822",
+"detected_at": "2026-12-01 16:01 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Brooklyn, OH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:keybank:External_Career_Site:R-42822",
+"_ts": 1796158872
 }
 ]
