@@ -17782,5 +17782,43 @@
 "source": "icims",
 "id": "ic:careers-cecinc:6986",
 "_ts": 1796149863
+},
+{
+"role_title": "Coordinator, Internship Program Experience",
+"company": "NBCUniversal",
+"posted_at": "2026-12-01 13:36 ET",
+"link": "https://jobs.smartrecruiters.com/NBCUniversal3/744000164631069",
+"detected_at": "2026-12-01 13:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "New York, NEW YORK, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "smartrecruiters",
+"id": "sr:NBCUniversal3:744000164631069",
+"_ts": 1796150366
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 13:39 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/FL---Miami-Lakes/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1118932",
+"detected_at": "2026-12-01 13:39 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "FL - Miami Lakes",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1118932",
+"_ts": 1796150366
 }
 ]
