@@ -9973,5 +9973,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:1cf474d8-d2d8-4839-81b9-f5ee419d48e4",
 "_ts": 1796085251
+},
+{
+"role_title": "Product Marketing Engineer Intern",
+"company": "Monolithic Power Systems",
+"posted_at": "2026-11-30 19:40 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-monolithicpower-mps-careers-R-1965?s=gh-internships-2027",
+"detected_at": "2026-11-30 19:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-monolithicpower-mps-careers-R-1965",
+"_ts": 1796085611
+},
+{
+"role_title": "GE Vernova Advanced Research Fellow Intern - Materials Coating & Modeling - Summer 2027",
+"company": "GE Vernova",
+"posted_at": "2026-11-30 19:40 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Niskayuna/GE-Vernova-Advanced-Research-Fellow-Intern---Materials-Coating---Modeling---Summer-2027_R5059861-2",
+"detected_at": "2026-11-30 19:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Niskayuna",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:R5059861",
+"_ts": 1796085611
 }
 ]
