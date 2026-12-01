@@ -11189,5 +11189,24 @@
 "source": "workday",
 "id": "wd:nvidia:NVIDIAExternalCareerSite:JR2029332",
 "_ts": 1796102885
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 01:00 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Marianna/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1113892-1",
+"detected_at": "2026-12-01 01:00 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "FL - Marianna",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1113892",
+"_ts": 1796104858
 }
 ]
