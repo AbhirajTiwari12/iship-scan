@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 20,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 21,
 "ashby:cursor": 22,
 "greenhouse:nflcareers": 2,
 "greenhouse:pokemoncareers": 1,
@@ -5808,19 +5808,19 @@
 "last_digest": 1796153599,
 "last_run": {
 "boards": 920,
-"duration_s": 46.7,
+"duration_s": 48.2,
 "errors": {
 "404": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 1,
-"interns": 3786,
-"jobs": 68166,
-"new_alerts": 1,
+"immediate": 0,
+"interns": 3790,
+"jobs": 68163,
+"new_alerts": 2,
 "ok": 919,
-"ran_at": "2026-12-01 14:39 ET",
-"tracked_intern_postings": 14350
+"ran_at": "2026-12-01 14:42 ET",
+"tracked_intern_postings": 14353
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6067,7 +6067,7 @@
 "cvs health|analytics consulting corporate services undergraduate": 1796135632,
 "cvs health|foreign grad international pharmacy": 1796152669,
 "cvs health|grad pharmacy": 1796151086,
-"cvs health|pharmacy": 1796153599,
+"cvs health|pharmacy": 1796154138,
 "cybernetic labs|engineer software": 1796076870,
 "daikin applied|introduction new technology": 1796145976,
 "daimler truck|health safety": 1796081454,
@@ -6589,6 +6589,7 @@
 "state street|analytics centralized enterprise management modeling operations risk": 1796139070,
 "state street|analytics centralized enterprise management modeling operations risk state street": 1796133823,
 "state street|engineer full jan june software time": 1796130354,
+"statestreet|engineer full jan june software time": 1796154138,
 "stbancorp|management product systems": 1796061722,
 "stifel|1919 investment team": 1796149432,
 "stv|engineering mechanical": 1796053909,
