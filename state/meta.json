@@ -5760,8 +5760,6 @@
 "greenhouse:teletrackingtechnologiesinc": 10,
 "greenhouse:tenet3": 6,
 "greenhouse:tenon": 6,
-"greenhouse:tenstorrent": 1,
-"greenhouse:tenstorrentuniversity": 1,
 "greenhouse:terranorbitalcorporation": 6,
 "greenhouse:testlio": 1,
 "greenhouse:textnowinc": 1,
@@ -5793,21 +5791,18 @@
 },
 "last_digest": 1796126533,
 "last_run": {
-"boards": 5720,
-"duration_s": 394.7,
-"errors": {
-"403": 2,
-"429": 14
-},
+"boards": 921,
+"duration_s": 49.8,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 16,
+"failed": 0,
 "immediate": 0,
-"interns": 11439,
-"jobs": 241352,
+"interns": 3819,
+"jobs": 68149,
 "new_alerts": 1,
-"ok": 5704,
-"ran_at": "2026-12-01 08:18 ET",
-"tracked_intern_postings": 13532
+"ok": 921,
+"ran_at": "2026-12-01 08:27 ET",
+"tracked_intern_postings": 13535
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5846,6 +5841,7 @@
 "amazon|developer engineer software": 1796081814,
 "amentum|blast debris": 1796079268,
 "amentum|hls visualization": 1796064866,
+"amentum|protection systems thermal tps": 1796131662,
 "ameren|effectiveness leadership organizational": 1796051493,
 "american electric power|areas columbus nearby oh technology": 1796074175,
 "american electric power|electrical engineering": 1796071732,
