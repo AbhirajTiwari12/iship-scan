@@ -5759,8 +5759,7 @@
 "greenhouse:tenet3": 6,
 "greenhouse:tenon": 6,
 "greenhouse:terranorbitalcorporation": 6,
-"greenhouse:xai": 8,
-"microsoft:microsoft": 2,
+"greenhouse:xai": 9,
 "workday:23andme|wd5|23": 14,
 "workday:amplify|wd1|Amplify_Careers": 15,
 "workday:boarshead|wd1|BHC": 10,
@@ -5774,28 +5773,27 @@
 "workday:marmon|wd501|Marmon_MSIP_Internships": 14,
 "workday:montrose|wd1|meg": 15,
 "workday:ncino|wd5|nCinoCareers": 14,
-"workday:ngc|wd1|northrop_grumman_restricted_site": 22,
+"workday:ngc|wd1|northrop_grumman_restricted_site": 23,
 "workday:redfin|wd1|redfin_careers": 27,
 "workday:vhr-otsuka|wd1|RecorExternal": 14
 },
 "last_digest": 1796131843,
 "last_run": {
-"boards": 5720,
-"duration_s": 464.6,
+"boards": 923,
+"duration_s": 47.7,
 "errors": {
 "403": 1,
-"404": 1,
-"429": 1
+"404": 1
 },
 "excluded_citizen_only": 0,
-"failed": 3,
-"immediate": 4,
-"interns": 11442,
-"jobs": 241837,
-"new_alerts": 8,
-"ok": 5717,
-"ran_at": "2026-12-01 09:03 ET",
-"tracked_intern_postings": 13569
+"failed": 2,
+"immediate": 0,
+"interns": 3816,
+"jobs": 68146,
+"new_alerts": 0,
+"ok": 921,
+"ran_at": "2026-12-01 09:11 ET",
+"tracked_intern_postings": 13570
 },
 "sigs": {
 "abbott|engineering": 1796056686,
