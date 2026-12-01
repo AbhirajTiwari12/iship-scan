@@ -19131,5 +19131,43 @@
 "source": "lever",
 "id": "lv:tri:ffaf099f-9456-44bb-aa0a-bbacc003e704",
 "_ts": 1796155361
+},
+{
+"role_title": "Market Access Summer Intern",
+"company": "Danaher",
+"posted_at": "2026-12-01 15:05 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1322329?s=gh-internships-2027",
+"detected_at": "2026-12-01 15:05 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Raleigh, North Carolina, United...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1322329",
+"_ts": 1796155541
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 15:05 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/OH---Powell/Pharmacy-Intern_R1119089",
+"detected_at": "2026-12-01 15:05 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "OH - Powell | MD - Havre De Grace",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1119089",
+"_ts": 1796155541
 }
 ]
