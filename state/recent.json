@@ -12519,5 +12519,24 @@
 "source": "feed:trakker-hardware",
 "id": "fd:trakker-hardware:18697093",
 "_ts": 1796122194
+},
+{
+"role_title": "Vendor Management Intern",
+"company": "Circle K",
+"posted_at": "2026-12-01 06:01 ET (first seen)",
+"link": "https://circlek.wd3.myworkdayjobs.com/circlekstorejobs/job/Support-Office-Warszawa-BC/Vendor-Management-Intern_R640025-1",
+"detected_at": "2026-12-01 06:01 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Support Office Warszawa BC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:circlek:circlekstorejobs:R640025",
+"_ts": 1796122863
 }
 ]
