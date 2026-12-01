@@ -15160,5 +15160,43 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1028664",
 "_ts": 1796141936
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 11:21 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MN---Burnsville/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1028682",
+"detected_at": "2026-12-01 11:21 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MN - Burnsville | FL - Orlando",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1028682",
+"_ts": 1796142116
+},
+{
+"role_title": "Summer 2027 Intern - IT Software Engineer",
+"company": "West Bend",
+"posted_at": "2026-12-01",
+"link": "https://careers-thesilverlining.icims.com/jobs/3752/summer-2027-intern---it-software-engineer/job",
+"detected_at": "2026-12-01 11:21 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "West Bend, WI",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:applyguy",
+"id": "fd:applyguy:b52a4522-8274-4eac-bd48-69f4d632f979",
+"_ts": 1796142116
 }
 ]
