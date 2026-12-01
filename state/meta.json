@@ -5744,7 +5744,6 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
 "ashby:cursor": 22,
-"greenhouse:tailscale": 1,
 "greenhouse:taketwo": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tastylive": 3,
@@ -5759,8 +5758,6 @@
 "greenhouse:teletrackingtechnologiesinc": 10,
 "greenhouse:tenet3": 6,
 "greenhouse:tenon": 6,
-"greenhouse:tenstorrent": 1,
-"greenhouse:tenstorrentuniversity": 1,
 "greenhouse:terranorbitalcorporation": 6,
 "greenhouse:testlio": 2,
 "greenhouse:textnowinc": 2,
@@ -5795,22 +5792,18 @@
 },
 "last_digest": 1796126533,
 "last_run": {
-"boards": 5724,
-"duration_s": 419.8,
-"errors": {
-"403": 1,
-"422": 1,
-"429": 20
-},
+"boards": 921,
+"duration_s": 47.5,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 22,
-"immediate": 2,
-"interns": 11474,
-"jobs": 241308,
-"new_alerts": 4,
-"ok": 5702,
-"ran_at": "2026-12-01 07:08 ET",
-"tracked_intern_postings": 13491
+"failed": 0,
+"immediate": 0,
+"interns": 3838,
+"jobs": 68156,
+"new_alerts": 0,
+"ok": 921,
+"ran_at": "2026-12-01 07:15 ET",
+"tracked_intern_postings": 13493
 },
 "sigs": {
 "abbott|engineering": 1796056686,
