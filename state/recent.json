@@ -11911,5 +11911,24 @@
 "source": "smartrecruiters",
 "id": "sr:Sia:744000164509019",
 "_ts": 1796117126
+},
+{
+"role_title": "Robotics & Automation Internship",
+"company": "NCR Atleos",
+"posted_at": "2026-12-01 04:37 ET (first seen)",
+"link": "https://ncratleos.wd1.myworkdayjobs.com/ext_non_usalteos/job/DUNDEE-GBR/Robotics---Automation-Internship_R1155213",
+"detected_at": "2026-12-01 04:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "DUNDEE, GBR",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:ncratleos:ext_non_usalteos:R1155213",
+"_ts": 1796117839
 }
 ]

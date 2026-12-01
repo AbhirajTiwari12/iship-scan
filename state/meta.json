@@ -5744,7 +5744,6 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
 "ashby:cursor": 22,
-"greenhouse:tailscale": 1,
 "greenhouse:taketwo": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tastylive": 6,
@@ -5759,8 +5758,6 @@
 "greenhouse:teletrackingtechnologiesinc": 10,
 "greenhouse:tenet3": 6,
 "greenhouse:tenon": 6,
-"greenhouse:tenstorrent": 1,
-"greenhouse:tenstorrentuniversity": 1,
 "greenhouse:terranorbitalcorporation": 6,
 "greenhouse:testlio": 2,
 "greenhouse:textnowinc": 2,
@@ -5785,21 +5782,18 @@
 },
 "last_digest": 1796094132,
 "last_run": {
-"boards": 5720,
-"duration_s": 351.5,
-"errors": {
-"403": 1,
-"429": 7
-},
+"boards": 921,
+"duration_s": 46.1,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 8,
-"immediate": 0,
-"interns": 11412,
-"jobs": 241434,
+"failed": 0,
+"immediate": 1,
+"interns": 3785,
+"jobs": 68094,
 "new_alerts": 1,
-"ok": 5712,
-"ran_at": "2026-12-01 04:25 ET",
-"tracked_intern_postings": 13332
+"ok": 921,
+"ran_at": "2026-12-01 04:37 ET",
+"tracked_intern_postings": 13335
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6176,6 +6170,7 @@
 "national laboratory of the rockies|5g cyber graduate research security undergraduate": 1796092350,
 "national laboratory of the rockies|analysis infrastructure semester undergraduate vehicle": 1796058348,
 "national laboratory of the rockies|cybersecurity graduate ml si student": 1796090737,
+"ncr atleos|automation robotics": 1796117839,
 "netic|engineer software": 1796079625,
 "nightwing intelligence solutions|cyber engineer": 1796081814,
 "nightwing intelligence solutions|cyber engineering": 1796057257,
