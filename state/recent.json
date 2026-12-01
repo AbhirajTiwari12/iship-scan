@@ -12633,5 +12633,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:661026a5-6eaa-4940-b86f-d31b43f67146",
 "_ts": 1796125052
+},
+{
+"role_title": "Business Operations & Analytics Intern - Summer 2027 (Durham, NC)",
+"company": "Fortrea",
+"posted_at": "2026-12-01 06:49 ET (first seen)",
+"link": "https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Durham/Business-Operations---Analytics-Intern---Summer-2027--Durham--NC-_267080",
+"detected_at": "2026-12-01 06:49 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Durham",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:fortrea:Fortrea:267080",
+"_ts": 1796125796
 }
 ]
