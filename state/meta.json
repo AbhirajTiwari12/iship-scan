@@ -5763,6 +5763,7 @@
 "greenhouse:textnowinc": 2,
 "greenhouse:thealleninstitute": 2,
 "greenhouse:xai": 6,
+"microsoft:microsoft": 1,
 "workday:23andme|wd5|23": 14,
 "workday:amplify|wd1|Amplify_Careers": 11,
 "workday:boarshead|wd1|BHC": 10,
@@ -5783,17 +5784,19 @@
 "last_digest": 1796094132,
 "last_run": {
 "boards": 921,
-"duration_s": 62.1,
-"errors": {},
+"duration_s": 46.6,
+"errors": {
+"429": 1
+},
 "excluded_citizen_only": 0,
-"failed": 0,
-"immediate": 2,
-"interns": 3788,
-"jobs": 68095,
-"new_alerts": 2,
-"ok": 921,
-"ran_at": "2026-12-01 05:28 ET",
-"tracked_intern_postings": 13380
+"failed": 1,
+"immediate": 1,
+"interns": 3762,
+"jobs": 68070,
+"new_alerts": 1,
+"ok": 920,
+"ran_at": "2026-12-01 05:37 ET",
+"tracked_intern_postings": 13383
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5987,6 +5990,7 @@
 "draftkings|data engineer": 1796068129,
 "draper|electronics manufacturing microelectronics packaging technician": 1796048823,
 "draper|gnc space": 1796055578,
+"eaton|air design engineer product refueling to": 1796121462,
 "eaton|chain quality": 1796053358,
 "eaton|engineer environmental": 1796052818,
 "eaton|engineer manufacturing mechanical": 1796053358,
