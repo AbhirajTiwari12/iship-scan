@@ -11930,5 +11930,24 @@
 "source": "workday",
 "id": "wd:ncratleos:ext_non_usalteos:R1155213",
 "_ts": 1796117839
+},
+{
+"role_title": "Building Surveying Intern - Manchester (July 2027 Start)",
+"company": "Jones Lang LaSalle (JLL)",
+"posted_at": "2026-12-01 04:43 ET (first seen)",
+"link": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Greater-Manchester-GBR/Building-Surveying-Intern---Manchester--July-2027-Start-_REQ535035",
+"detected_at": "2026-12-01 04:43 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Greater Manchester, GBR",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:jll:jllcareers:REQ535035",
+"_ts": 1796118199
 }
 ]
