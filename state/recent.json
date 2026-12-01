@@ -12044,5 +12044,43 @@
 "source": "workday",
 "id": "wd:jll:jllcareers:REQ535036",
 "_ts": 1796119799
+},
+{
+"role_title": "Services Internship",
+"company": "GE Vernova",
+"posted_at": "2026-12-01 05:28 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Remote/Services-Internship_R5058537-1",
+"detected_at": "2026-12-01 05:28 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Remote",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:gevernova:only_confidential_executive_recruiting:R5058537",
+"_ts": 1796120921
+},
+{
+"role_title": "Services Internship - Engineering-1",
+"company": "GE Vernova",
+"posted_at": "2026-12-01 05:28 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Remote/Services-Internship---Engineering-1_R5058534-1",
+"detected_at": "2026-12-01 05:28 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Remote",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:gevernova:only_confidential_executive_recruiting:R5058534",
+"_ts": 1796120921
 }
 ]
