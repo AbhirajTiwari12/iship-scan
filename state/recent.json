@@ -15787,5 +15787,43 @@
 "source": "rippling",
 "id": "rp:bound:f489575d-5484-4c43-9b6d-a9dce9b29bcd",
 "_ts": 1796144102
+},
+{
+"role_title": "Servicing Intern - Summer 2027",
+"company": "Rocket Mortgage",
+"posted_at": "2026-12-01 12:02 ET (first seen)",
+"link": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Servicing-Intern---Summer-2027_R-085084",
+"detected_at": "2026-12-01 12:02 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Detroit, MI",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:quickenloans:rocket_careers:R-085084",
+"_ts": 1796144546
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 12:02 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Mason/Pharmacy-Intern_R1118792-1",
+"detected_at": "2026-12-01 12:02 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "OH - Mason",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1118792",
+"_ts": 1796144546
 }
 ]
