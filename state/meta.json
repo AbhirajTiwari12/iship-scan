@@ -5760,7 +5760,6 @@
 "greenhouse:tenon": 6,
 "greenhouse:terranorbitalcorporation": 6,
 "greenhouse:xai": 6,
-"microsoft:microsoft": 3,
 "workday:23andme|wd5|23": 14,
 "workday:amplify|wd1|Amplify_Careers": 15,
 "workday:boarshead|wd1|BHC": 10,
@@ -5780,20 +5779,17 @@
 },
 "last_digest": 1796131843,
 "last_run": {
-"boards": 5720,
-"duration_s": 334.0,
-"errors": {
-"403": 2,
-"429": 1
-},
+"boards": 921,
+"duration_s": 49.9,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 3,
-"immediate": 2,
-"interns": 11446,
-"jobs": 241847,
-"new_alerts": 3,
-"ok": 5717,
-"ran_at": "2026-12-01 08:36 ET",
+"failed": 0,
+"immediate": 0,
+"interns": 3817,
+"jobs": 68154,
+"new_alerts": 0,
+"ok": 921,
+"ran_at": "2026-12-01 08:42 ET",
 "tracked_intern_postings": 13544
 },
 "sigs": {
