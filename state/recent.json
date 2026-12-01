@@ -20613,5 +20613,43 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1119263",
 "_ts": 1796160537
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 16:31 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Willoughby/Pharmacy-Intern_R1119268",
+"detected_at": "2026-12-01 16:31 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "OH - Willoughby",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1119268",
+"_ts": 1796160717
+},
+{
+"role_title": "Business Insurance Underwriting Professional Development Program (BI UPDP) Internship",
+"company": "The Travelers Companies",
+"posted_at": "2026-12-01 16:31 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-travelers-external-R-53146?s=gh-internships-2027",
+"detected_at": "2026-12-01 16:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "TX - Richardson",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-travelers-external-R-53146",
+"_ts": 1796160717
 }
 ]
