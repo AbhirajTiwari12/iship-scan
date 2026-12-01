@@ -11246,5 +11246,43 @@
 "source": "oracle",
 "id": "or:fa-etyr-saasfaprod1:CX_2:4440",
 "_ts": 1796106182
+},
+{
+"role_title": "ACOLSL-intern",
+"company": "Airbus",
+"posted_at": "2026-12-01 02:31 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin---FAL-TJ-WC/ACOLSL-intern_JR10455886",
+"detected_at": "2026-12-01 02:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tianjin - FAL TJ WC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10455886",
+"_ts": 1796110275
+},
+{
+"role_title": "Data and Technology Assistant Intern",
+"company": "Portland State University Foundation",
+"posted_at": "2026-12-01 02:17 ET",
+"link": "https://psuf.bamboohr.com/careers/46/",
+"detected_at": "2026-12-01 02:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Portland, OR",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:dbdcd245-9d63-4800-9c5f-53b51808e606",
+"_ts": 1796110275
 }
 ]
