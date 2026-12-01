@@ -5744,6 +5744,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 24,
 "ashby:cursor": 22,
+"greenhouse:spacex": 1,
 "greenhouse:taketwo": 6,
 "greenhouse:tastylive": 6,
 "greenhouse:tastytrade": 6,
@@ -5782,18 +5783,20 @@
 },
 "last_digest": 1796153599,
 "last_run": {
-"boards": 5715,
-"duration_s": 359.3,
-"errors": {},
+"boards": 919,
+"duration_s": 66.6,
+"errors": {
+"0": 1
+},
 "excluded_citizen_only": 0,
-"failed": 0,
-"immediate": 2,
-"interns": 11497,
-"jobs": 242191,
-"new_alerts": 5,
-"ok": 5715,
-"ran_at": "2026-12-01 15:22 ET",
-"tracked_intern_postings": 14458
+"failed": 1,
+"immediate": 0,
+"interns": 3818,
+"jobs": 64942,
+"new_alerts": 1,
+"ok": 918,
+"ran_at": "2026-12-01 15:31 ET",
+"tracked_intern_postings": 14460
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6046,7 +6049,7 @@
 "curtiss wright|engineering systems": 1796140004,
 "cushman and wakefield|eic": 1796058348,
 "cvs health|analytics consulting corporate services undergraduate": 1796135632,
-"cvs health|foreign grad international pharmacy": 1796154911,
+"cvs health|foreign grad international pharmacy": 1796157106,
 "cvs health|grad pharmacy": 1796151086,
 "cvs health|pharmacy": 1796156563,
 "cybernetic labs|engineer software": 1796076870,

@@ -19549,5 +19549,24 @@
 "source": "workday",
 "id": "wd:charlottenc:citgov:JR104995",
 "_ts": 1796156563
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 15:31 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/GA---Dawsonville/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1119056",
+"detected_at": "2026-12-01 15:31 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "GA - Dawsonville",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1119056",
+"_ts": 1796157106
 }
 ]
