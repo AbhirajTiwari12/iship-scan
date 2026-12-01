@@ -10923,5 +10923,24 @@
 "source": "workday",
 "id": "wd:simonsfoundation:simonsfoundationcareers:R0002202",
 "_ts": 1796100942
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 00:01 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/FL---Tallahassee/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1113900",
+"detected_at": "2026-12-01 00:01 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "FL - Tallahassee | FL - Tampa | FL - Saint Petersburg | FL - Clearwater | FL - Seminole | 03703 - Holiday CVS, L.L.C. | FL - Sun City Center | FL - Bradenton | ",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1113900",
+"_ts": 1796101272
 }
 ]
