@@ -21734,5 +21734,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:3d2fddc0-0b94-4713-aeab-2b3627046966",
 "_ts": 1796165016
+},
+{
+"role_title": "Supply Chain & Data Analytics - Analyst Co-op",
+"company": "Bose",
+"posted_at": "2026-12-01 17:49 ET (first seen)",
+"link": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-GA---Atlanta/Supply-Chain---Data-Analytics---Analyst-Co-op_R29368",
+"detected_at": "2026-12-01 17:49 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "US, GA - Atlanta",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:boseallaboutme:Bose_Careers:R29368",
+"_ts": 1796165388
 }
 ]
