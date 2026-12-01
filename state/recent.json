@@ -11949,5 +11949,24 @@
 "source": "workday",
 "id": "wd:jll:jllcareers:REQ535035",
 "_ts": 1796118199
+},
+{
+"role_title": "Building Surveying Intern - Bristol (July 2027 Start)",
+"company": "Jones Lang LaSalle (JLL)",
+"posted_at": "2026-12-01 04:52 ET (first seen)",
+"link": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Bristol-GBR/Building-Surveying-Intern---Bristol--July-2027-Start-_REQ535009",
+"detected_at": "2026-12-01 04:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Bristol, GBR",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:jll:jllcareers:REQ535009",
+"_ts": 1796118768
 }
 ]
