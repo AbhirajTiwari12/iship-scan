@@ -20100,5 +20100,43 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1119212",
 "_ts": 1796159052
+},
+{
+"role_title": "Analytical Chemistry & Biomedical Optical Sensing Intern",
+"company": "Analog Devices",
+"posted_at": "2026-12-01 16:07 ET (first seen)",
+"link": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Analytical-Chemistry---Biomedical-Optical-Sensing-Intern_R269547",
+"detected_at": "2026-12-01 16:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "US, MA, Boston",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (Permanent Resident)",
+"level": "",
+"score": 79,
+"source": "workday",
+"id": "wd:analogdevices:External:R269547",
+"_ts": 1796159232
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 16:07 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MD---Ellicott-City/Pharmacy-Intern_R1119215",
+"detected_at": "2026-12-01 16:07 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MD - Ellicott City",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1119215",
+"_ts": 1796159232
 }
 ]
