@@ -16680,5 +16680,24 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1118843",
 "_ts": 1796146878
+},
+{
+"role_title": "Pharmacy Graduate Intern",
+"company": "Albertsons",
+"posted_at": "2026-12-01",
+"link": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/798922",
+"detected_at": "2026-12-01 12:44 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Brownwood, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "MS",
+"score": 41,
+"source": "oracle",
+"id": "or:eofd:CX_1001:798922",
+"_ts": 1796147058
 }
 ]
