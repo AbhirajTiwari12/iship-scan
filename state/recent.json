@@ -12614,5 +12614,24 @@
 "source": "workday",
 "id": "wd:sanofi:SanofiCareers:R2879353",
 "_ts": 1796124872
+},
+{
+"role_title": "UX Engineer Intern",
+"company": "Microsoft",
+"posted_at": "2026-12-01 06:01 ET",
+"link": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+"detected_at": "2026-12-01 06:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Redmond, WA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "feed:simplify",
+"id": "fd:simplify:661026a5-6eaa-4940-b86f-d31b43f67146",
+"_ts": 1796125052
 }
 ]
