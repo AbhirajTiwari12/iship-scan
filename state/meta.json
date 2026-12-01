@@ -5744,6 +5744,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
 "ashby:cursor": 22,
+"greenhouse:andurilindustries": 1,
 "greenhouse:nflcareers": 1,
 "greenhouse:pokemoncareers": 1,
 "greenhouse:taketwo": 6,
@@ -5797,17 +5798,19 @@
 "last_digest": 1796148187,
 "last_run": {
 "boards": 920,
-"duration_s": 49.1,
-"errors": {},
+"duration_s": 67.4,
+"errors": {
+"0": 1
+},
 "excluded_citizen_only": 0,
-"failed": 0,
-"immediate": 0,
-"interns": 3798,
-"jobs": 68181,
+"failed": 1,
+"immediate": 1,
+"interns": 3759,
+"jobs": 65556,
 "new_alerts": 1,
-"ok": 920,
-"ran_at": "2026-12-01 13:14 ET",
-"tracked_intern_postings": 14171
+"ok": 919,
+"ran_at": "2026-12-01 13:17 ET",
+"tracked_intern_postings": 14172
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6319,7 +6322,7 @@
 "moog|design engineering": 1796144753,
 "moog|electrical engineering": 1796067589,
 "moog|engineering manufacturing": 1796142977,
-"morgan stanley|": 1796141278,
+"morgan stanley|": 1796149072,
 "nascar|nascar next program": 1796140724,
 "national indemnity|underwriting uno": 1796018689,
 "national information solutions cooperative nisc|analyst application financials software sql technical": 1796081814,

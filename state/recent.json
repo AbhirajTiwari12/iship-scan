@@ -17307,5 +17307,24 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1118895",
 "_ts": 1796148892
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-01 13:17 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/La-Jolla-California-United-States-of-America/Intern_JR046819",
+"detected_at": "2026-12-01 13:17 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "La Jolla, California, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR046819",
+"_ts": 1796149072
 }
 ]
