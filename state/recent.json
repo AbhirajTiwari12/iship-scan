@@ -14628,5 +14628,43 @@
 "source": "oracle",
 "id": "or:ejwl:CX:26157036",
 "_ts": 1796140184
+},
+{
+"role_title": "Facility Assessment Intern",
+"company": "Fortive",
+"posted_at": "2026-12-01",
+"link": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11326",
+"detected_at": "2026-12-01 10:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Remote, Canada",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "oracle",
+"id": "or:ejta:CX_2001:11326",
+"_ts": 1796140364
+},
+{
+"role_title": "Intern – Engineering – 2027 (M/F/D)",
+"company": "Baker Hughes",
+"posted_at": "2026-12-01 10:52 ET (first seen)",
+"link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Engineering---2027--M-F-D-_R170297",
+"detected_at": "2026-12-01 10:52 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:bakerhughes:BakerHughes:R170297",
+"_ts": 1796140364
 }
 ]
