@@ -5762,7 +5762,6 @@
 "workday:23andme|wd5|23": 14,
 "workday:amplify|wd1|Amplify_Careers": 11,
 "workday:boarshead|wd1|BHC": 10,
-"workday:cadence|wd1|OpenEye_Careers": 1,
 "workday:clearesult|wd1|CLEAResult_External_Careers": 1,
 "workday:dairynet|wd1|DPCcareers": 1,
 "workday:dallascollege|wd1|Dallas_College_Careers": 1,
@@ -5785,20 +5784,18 @@
 },
 "last_digest": 1796094132,
 "last_run": {
-"boards": 5719,
-"duration_s": 361.3,
-"errors": {
-"429": 7
-},
+"boards": 921,
+"duration_s": 60.6,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 7,
-"immediate": 0,
-"interns": 11438,
-"jobs": 241607,
-"new_alerts": 2,
-"ok": 5712,
-"ran_at": "2026-12-01 05:40 ET",
-"tracked_intern_postings": 13393
+"failed": 0,
+"immediate": 1,
+"interns": 3794,
+"jobs": 68104,
+"new_alerts": 1,
+"ok": 921,
+"ran_at": "2026-12-01 05:46 ET",
+"tracked_intern_postings": 13394
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5946,6 +5943,7 @@
 "caresource|data monitoring program": 1796072381,
 "caresource|engineer program software": 1796072381,
 "caresource|engineer software": 1796081814,
+"caterpillar|engineering": 1796122004,
 "caterpillar|graduates students": 1796041635,
 "caterpillar|information technology": 1796067225,
 "centene|administration health public undergraduate": 1796060659,

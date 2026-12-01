@@ -12139,5 +12139,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000164525060",
 "_ts": 1796121641
+},
+{
+"role_title": "Engineering Intern",
+"company": "Caterpillar Inc.",
+"posted_at": "2026-12-01 05:46 ET (first seen)",
+"link": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Tianjin-Tianjin/Engineering-Intern_R0000407240-1",
+"detected_at": "2026-12-01 05:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Tianjin, Tianjin",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:cat:CaterpillarCareers:R0000407240",
+"_ts": 1796122004
 }
 ]
