@@ -5744,7 +5744,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 24,
 "ashby:cursor": 22,
-"greenhouse:andurilindustries": 2,
+"greenhouse:andurilindustries": 3,
 "greenhouse:interwellhealth": 1,
 "greenhouse:simpletechnologysolutions": 1,
 "greenhouse:speechmatics": 1,
@@ -5775,7 +5775,6 @@
 "oracle:fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com|nfcu": 6,
 "oracle:fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com|CX_2001": 4,
 "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": 4,
-"oracle:ibqbjb.fa.ocs.oraclecloud.com|Honeywell": 4,
 "workday:23andme|wd5|23": 14,
 "workday:amplify|wd1|Amplify_Careers": 15,
 "workday:boarshead|wd1|BHC": 12,
@@ -5797,19 +5796,19 @@
 "last_digest": 1796158872,
 "last_run": {
 "boards": 918,
-"duration_s": 67.5,
+"duration_s": 70.1,
 "errors": {
-"0": 2
+"0": 1
 },
-"excluded_citizen_only": 1,
-"failed": 2,
+"excluded_citizen_only": 0,
+"failed": 1,
 "immediate": 1,
-"interns": 3736,
-"jobs": 65468,
-"new_alerts": 1,
-"ok": 916,
-"ran_at": "2026-12-01 17:22 ET",
-"tracked_intern_postings": 14686
+"interns": 3766,
+"jobs": 65567,
+"new_alerts": 2,
+"ok": 917,
+"ran_at": "2026-12-01 17:25 ET",
+"tracked_intern_postings": 14688
 },
 "sigs": {
 "7 eleven|merchandising": 1796162785,
@@ -6115,6 +6114,7 @@
 "egis|transportation": 1796133823,
 "emergent|experience patient": 1796081814,
 "emerson electric|advanced engineering manufacturing": 1796053718,
+"emerson electric|engineering": 1796163922,
 "emerson electric|environmental health safety": 1796135632,
 "enact mortgage insurance|engineering software": 1796141278,
 "enfos|engineer software": 1796152669,
@@ -6530,6 +6530,7 @@
 "rbi|fl miami program rbi undergraduate": 1796147598,
 "red bull|commerce international q": 1796046505,
 "regions bank|data digital etp operations technology": 1796065046,
+"republic services|": 1796163922,
 "rescue committee irc|case management resettlement spring2027": 1796134482,
 "rga reinsurance|underwriting": 1796063363,
 "richemont|02 collection product": 1796122194,

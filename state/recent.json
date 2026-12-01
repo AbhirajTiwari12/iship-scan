@@ -21506,5 +21506,43 @@
 "source": "workday",
 "id": "wd:micron:External:JR117487",
 "_ts": 1796163742
+},
+{
+"role_title": "Engineering Co-op",
+"company": "Emerson Electric",
+"posted_at": "2026-12-01",
+"link": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012734",
+"detected_at": "2026-12-01 17:25 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Louisville, KY, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "oracle",
+"id": "or:hdjq:CX_1:26012734",
+"_ts": 1796163922
+},
+{
+"role_title": "Intern",
+"company": "Republic Services",
+"posted_at": "2026-12-01 17:25 ET (first seen)",
+"link": "https://republic.wd5.myworkdayjobs.com/Republic/job/Remote---USA/Intern_R-188732",
+"detected_at": "2026-12-01 17:25 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Remote - USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:republic:Republic:R-188732",
+"_ts": 1796163922
 }
 ]
