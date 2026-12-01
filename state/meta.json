@@ -5760,7 +5760,7 @@
 "greenhouse:tenon": 6,
 "greenhouse:terranorbitalcorporation": 6,
 "greenhouse:xai": 6,
-"microsoft:microsoft": 1,
+"microsoft:microsoft": 2,
 "workday:23andme|wd5|23": 14,
 "workday:amplify|wd1|Amplify_Careers": 15,
 "workday:boarshead|wd1|BHC": 10,
@@ -5781,19 +5781,19 @@
 "last_digest": 1796126533,
 "last_run": {
 "boards": 921,
-"duration_s": 49.1,
+"duration_s": 45.1,
 "errors": {
 "429": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 1,
-"interns": 3809,
-"jobs": 68114,
-"new_alerts": 1,
+"immediate": 0,
+"interns": 3807,
+"jobs": 68116,
+"new_alerts": 0,
 "ok": 920,
-"ran_at": "2026-12-01 08:11 ET",
-"tracked_intern_postings": 13522
+"ran_at": "2026-12-01 08:14 ET",
+"tracked_intern_postings": 13525
 },
 "sigs": {
 "abbott|engineering": 1796056686,
