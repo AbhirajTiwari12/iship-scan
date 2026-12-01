@@ -21753,5 +21753,43 @@
 "source": "workday",
 "id": "wd:boseallaboutme:Bose_Careers:R29368",
 "_ts": 1796165388
+},
+{
+"role_title": "Data Science Intern",
+"company": "Tencent",
+"posted_at": "2026-12-01 17:52 ET (first seen)",
+"link": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Data-Science-Intern_R108213",
+"detected_at": "2026-12-01 17:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "US-California-Palo Alto",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "workday",
+"id": "wd:tencent:Tencent_Careers:R108213",
+"_ts": 1796165568
+},
+{
+"role_title": "Manufacturing Engineer Intern",
+"company": "Jabil",
+"posted_at": "2026-12-01 17:52 ET (first seen)",
+"link": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Manufacturing-Engineer-Intern_J2471223",
+"detected_at": "2026-12-01 17:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "St. Petersburg/Tampa, FL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:jabil:Jabil_Careers:J2471223",
+"_ts": 1796165568
 }
 ]

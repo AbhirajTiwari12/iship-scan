@@ -5767,7 +5767,7 @@
 "oracle:fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com|CX_2001": 6,
 "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": 6,
 "oracle:hdhl.fa.us6.oraclecloud.com|CX_1": 1,
-"oracle:ibqbjb.fa.ocs.oraclecloud.com|Honeywell": 2,
+"oracle:ibqbjb.fa.ocs.oraclecloud.com|Honeywell": 3,
 "workday:23andme|wd5|23": 14,
 "workday:amplify|wd1|Amplify_Careers": 15,
 "workday:boarshead|wd1|BHC": 14,
@@ -5794,19 +5794,19 @@
 "last_digest": 1796164282,
 "last_run": {
 "boards": 918,
-"duration_s": 60.8,
+"duration_s": 47.2,
 "errors": {
 "502": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 1,
+"immediate": 2,
 "interns": 3803,
-"jobs": 68101,
-"new_alerts": 1,
+"jobs": 68100,
+"new_alerts": 2,
 "ok": 917,
-"ran_at": "2026-12-01 17:49 ET",
-"tracked_intern_postings": 14718
+"ran_at": "2026-12-01 17:52 ET",
+"tracked_intern_postings": 14721
 },
 "sigs": {
 "7 eleven|merchandising": 1796162785,
@@ -6260,6 +6260,7 @@
 "iqvia|digital real tech world": 1796099832,
 "jabil|cirt cybersecurity incident response": 1796057257,
 "jabil|ehs": 1796066689,
+"jabil|engineer manufacturing": 1796165568,
 "jabil|engineering product test verification": 1796073044,
 "jefferson health|": 1796060659,
 "jll|birmingham building july start surveying": 1796126893,
@@ -6690,6 +6691,7 @@
 "talentmanagementsolution|engineer software": 1796080880,
 "target|center distribution manager midlothian operation regional starting tx": 1796143742,
 "tc energy|gas operations": 1796148187,
+"tencent|data science": 1796165568,
 "tenstorrent|administrator it systems": 1796151949,
 "texas a and m university system|i student worker": 1796060044,
 "texas instruments|ai edge engineer systems": 1796083678,
