@@ -5767,7 +5767,7 @@
 "workday:boarshead|wd1|BHC": 10,
 "workday:freight|wd108|FXF_External_Career_Site": 6,
 "workday:gensler|wd1|genslercareers": 10,
-"workday:globalhr|wd5|Private_Posting_No_TMP": 26,
+"workday:globalhr|wd5|Private_Posting_No_TMP": 27,
 "workday:gtsgbu|wd3|Careers": 21,
 "workday:hargreaveslansdown|wd3|hargreaveslansdown": 6,
 "workday:lendingclub|wd1|external": 38,
@@ -5783,19 +5783,19 @@
 "last_digest": 1796094132,
 "last_run": {
 "boards": 922,
-"duration_s": 51.2,
+"duration_s": 48.6,
 "errors": {
 "403": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 1,
-"interns": 3654,
-"jobs": 67981,
-"new_alerts": 1,
+"immediate": 2,
+"interns": 3656,
+"jobs": 67985,
+"new_alerts": 2,
 "ok": 921,
-"ran_at": "2026-11-30 22:18 ET",
-"tracked_intern_postings": 13008
+"ran_at": "2026-11-30 22:21 ET",
+"tracked_intern_postings": 13011
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -5917,6 +5917,7 @@
 "broadridge|broadridge business program": 1796005186,
 "broadridge|broadridge program technology": 1796005186,
 "brown and brown insurance|": 1795995225,
+"bytedance|cis engineer software": 1796095288,
 "c h robinson|": 1796073584,
 "caci|cleared engineer software": 1796055385,
 "caci|development engineer software": 1796066508,
@@ -6157,6 +6158,7 @@
 "northwell health|executive healthcare island staten": 1796058348,
 "nrel|analysis infrastructure semester undergraduate vehicle": 1796062294,
 "nrel|analysis infrastructure undergraduate vehicle": 1796060659,
+"nrel|cybersecurity graduate ml si student": 1796095288,
 "nucor|engineer software": 1796025610,
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,

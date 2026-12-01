@@ -10581,5 +10581,43 @@
 "source": "workday",
 "id": "wd:nvidia:NVIDIAExternalCareerSite:JR2030365",
 "_ts": 1796095108
+},
+{
+"role_title": "Software Engineer Intern, CIS",
+"company": "ByteDance",
+"posted_at": "2026-11-30 22:08 ET",
+"link": "https://go.vansh.nyc/1Nj",
+"detected_at": "2026-11-30 22:21 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "feed:vansh",
+"id": "fd:vansh:6edf7c31-0afc-4a7f-917a-1207d7e68fe9",
+"_ts": 1796095288
+},
+{
+"role_title": "Graduate Student Intern (Winter / Spring) - SI/ML for Cybersecurity",
+"company": "NREL",
+"posted_at": "2026-11-30 22:21 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-nrel-nlr-R14563?s=gh-internships-2027",
+"detected_at": "2026-11-30 22:21 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "Golden, CO",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "MS",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-nrel-nlr-R14563",
+"_ts": 1796095288
 }
 ]
