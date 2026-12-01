@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 14,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 15,
 "ashby:cursor": 22,
 "greenhouse:taketwo": 6,
 "greenhouse:tastylive": 6,
@@ -5784,19 +5784,19 @@
 "last_digest": 1796148187,
 "last_run": {
 "boards": 920,
-"duration_s": 58.8,
+"duration_s": 61.4,
 "errors": {
 "404": 1
 },
-"excluded_citizen_only": 1,
+"excluded_citizen_only": 0,
 "failed": 1,
 "immediate": 1,
-"interns": 3805,
-"jobs": 68193,
-"new_alerts": 3,
+"interns": 3814,
+"jobs": 68203,
+"new_alerts": 2,
 "ok": 919,
-"ran_at": "2026-12-01 14:11 ET",
-"tracked_intern_postings": 14303
+"ran_at": "2026-12-01 14:14 ET",
+"tracked_intern_postings": 14309
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6040,7 +6040,7 @@
 "curtiss wright|engineering systems": 1796140004,
 "cushman and wakefield|eic": 1796058348,
 "cvs health|analytics consulting corporate services undergraduate": 1796135632,
-"cvs health|foreign grad international pharmacy": 1796151521,
+"cvs health|foreign grad international pharmacy": 1796152489,
 "cvs health|grad pharmacy": 1796151086,
 "cvs health|pharmacy": 1796152309,
 "cybernetic labs|engineer software": 1796076870,
@@ -6518,6 +6518,7 @@
 "seaworldentertainment|it technician": 1796084464,
 "semtech|engineering test": 1796091810,
 "sharkninja|ai analytics applied": 1796140724,
+"shield ai|5815 engineering software": 1796152489,
 "sia partners|advisory ai cio consultant data final year": 1796116412,
 "sia partners|banking consultant final year": 1796117126,
 "sia partners|consultant final management year": 1796132735,

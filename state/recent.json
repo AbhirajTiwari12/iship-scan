@@ -18352,5 +18352,43 @@
 "source": "workday",
 "id": "wd:travelers:External:R-53146",
 "_ts": 1796152309
+},
+{
+"role_title": "2027 Summer Intern - Software Engineering - 5815",
+"company": "Shield AI",
+"posted_at": "2026-12-01 14:14 ET (first seen)",
+"link": "https://zapply.jobs/l/d/ashby-shield-f96617c2-a120-4b3b-844d-790fcda42503?s=gh-internships-2027",
+"detected_at": "2026-12-01 14:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "Dallas, TX, US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 92,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/ashby-shield-f96617c2-a120-4b3b-844d-790fcda42503",
+"_ts": 1796152489
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 14:14 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/GA---Atlanta/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1118994",
+"detected_at": "2026-12-01 14:14 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "GA - Atlanta",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1118994",
+"_ts": 1796152489
 }
 ]
