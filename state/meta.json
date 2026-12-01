@@ -5801,17 +5801,17 @@
 "last_digest": 1796137326,
 "last_run": {
 "boards": 920,
-"duration_s": 48.1,
+"duration_s": 49.9,
 "errors": {},
 "excluded_citizen_only": 0,
 "failed": 0,
-"immediate": 1,
-"interns": 3806,
-"jobs": 68125,
-"new_alerts": 2,
+"immediate": 0,
+"interns": 3803,
+"jobs": 68122,
+"new_alerts": 1,
 "ok": 920,
-"ran_at": "2026-12-01 10:52 ET",
-"tracked_intern_postings": 13759
+"ran_at": "2026-12-01 10:55 ET",
+"tracked_intern_postings": 13762
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6026,7 +6026,7 @@
 "curtiss wright|engineering systems": 1796140004,
 "cushman and wakefield|eic": 1796058348,
 "cvs health|analytics consulting corporate services undergraduate": 1796135632,
-"cvs health|foreign grad international pharmacy": 1796140004,
+"cvs health|foreign grad international pharmacy": 1796140544,
 "cvs health|grad pharmacy": 1796075084,
 "cvs health|pharmacy": 1796136965,
 "cybernetic labs|engineer software": 1796076870,

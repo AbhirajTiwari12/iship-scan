@@ -14666,5 +14666,24 @@
 "source": "workday",
 "id": "wd:bakerhughes:BakerHughes:R170297",
 "_ts": 1796140364
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 10:55 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/FL---Palm-Beach-Gardens/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1118680",
+"detected_at": "2026-12-01 10:55 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "FL - Palm Beach Gardens",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1118680",
+"_ts": 1796140544
 }
 ]
