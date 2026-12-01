@@ -9802,5 +9802,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:e8b66aa6-0da6-4d02-8a3d-7db0358873cb",
 "_ts": 1796083678
+},
+{
+"role_title": "2027 Summer Intern - Research and Development - Driving Simulation, Automated Driving-Enabled...",
+"company": "General Motors",
+"posted_at": "2026-11-30 19:10 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621733?s=gh-internships-2027",
+"detected_at": "2026-11-30 19:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Warren, Michigan, United States...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621733",
+"_ts": 1796083858
 }
 ]
