@@ -5778,17 +5778,17 @@
 "last_digest": 1796094132,
 "last_run": {
 "boards": 921,
-"duration_s": 52.4,
+"duration_s": 51.8,
 "errors": {},
 "excluded_citizen_only": 0,
 "failed": 0,
-"immediate": 2,
-"interns": 3677,
-"jobs": 67959,
-"new_alerts": 2,
+"immediate": 0,
+"interns": 3678,
+"jobs": 67960,
+"new_alerts": 0,
 "ok": 921,
-"ran_at": "2026-12-01 00:28 ET",
-"tracked_intern_postings": 13126
+"ran_at": "2026-12-01 00:31 ET",
+"tracked_intern_postings": 13127
 },
 "sigs": {
 "abbott|engineering": 1796056686,
