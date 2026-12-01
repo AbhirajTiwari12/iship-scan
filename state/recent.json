@@ -13526,5 +13526,43 @@
 "source": "workday",
 "id": "wd:pae:amentum_careers:R0176150",
 "_ts": 1796135272
+},
+{
+"role_title": "2027 CUNY Sophomore Internship Program - Technology - Software Engineering - New York",
+"company": "BlackRock",
+"posted_at": "2026-12-01 09:30 ET (first seen)",
+"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Early_Careers_Program/job/New-York-NY/XMLNAME-2027-CUNY-Sophomore-Internship-Program---Technology---Software-Engineering---New-York_R267339",
+"detected_at": "2026-12-01 09:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:blackrock:BlackRock_Early_Careers_Program:R267339",
+"_ts": 1796135452
+},
+{
+"role_title": "2027 Summer Intern DS Manufacturing Swiftwater PA",
+"company": "Sanofi",
+"posted_at": "2026-12-01 09:30 ET (first seen)",
+"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-DS-Manufacturing-Swiftwater-PA_R2865202",
+"detected_at": "2026-12-01 09:30 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Swiftwater, PA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (green card)",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:sanofi:SanofiCareers:R2865202",
+"_ts": 1796135452
 }
 ]
