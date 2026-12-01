@@ -5772,7 +5772,7 @@
 "greenhouse:thenuclearcompany": 1,
 "greenhouse:thepharmacyhub": 1,
 "greenhouse:tmc": 1,
-"greenhouse:udemy": 1,
+"greenhouse:udemy": 2,
 "greenhouse:xai": 21,
 "microsoft:microsoft": 6,
 "workday:23andme|wd5|23": 14,
@@ -5798,19 +5798,19 @@
 "last_digest": 1796148187,
 "last_run": {
 "boards": 920,
-"duration_s": 53.7,
+"duration_s": 52.8,
 "errors": {
 "404": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 1,
+"immediate": 0,
 "interns": 3809,
-"jobs": 68177,
-"new_alerts": 3,
+"jobs": 68175,
+"new_alerts": 1,
 "ok": 919,
-"ran_at": "2026-12-01 13:42 ET",
-"tracked_intern_postings": 14240
+"ran_at": "2026-12-01 13:45 ET",
+"tracked_intern_postings": 14242
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6615,6 +6615,7 @@
 "vcu health|ct prn radiology student worker": 1796063363,
 "veolia environnement|apprentice field representative service": 1796078533,
 "veolia environnement|engineer mechanical": 1796069678,
+"veolia environnement|field service technologies water": 1796150726,
 "veolia|apprentice field representative service": 1796075264,
 "veolia|competitive intelligence market": 1796070038,
 "veolia|engineer mechanical": 1796065580,

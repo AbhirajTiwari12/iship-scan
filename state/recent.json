@@ -17877,5 +17877,24 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1118937",
 "_ts": 1796150547
+},
+{
+"role_title": "Field Service Intern-Water Technologies",
+"company": "Veolia Environnement SA",
+"posted_at": "2026-12-01 13:45 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164619639?s=gh-internships-2027",
+"detected_at": "2026-12-01 13:45 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Houston, TX",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164619639",
+"_ts": 1796150726
 }
 ]
