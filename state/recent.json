@@ -13355,5 +13355,43 @@
 "source": "workday",
 "id": "wd:imeg:Imeg_Careers:R-16463",
 "_ts": 1796134482
+},
+{
+"role_title": "Intern, Spatial AI",
+"company": "Wayve",
+"posted_at": "2026-12-01 09:20 ET",
+"link": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
+"detected_at": "2026-12-01 09:21 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "AI/ML",
+"location": "Vancouver, Canada | Sunnyvale, California USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 98,
+"source": "ashby",
+"id": "ab:wayve:4647155f-9251-4dd8-90e7-66acf43da25d",
+"_ts": 1796134912
+},
+{
+"role_title": "2027 Summer Intern DS Manufacturing Swiftwater PA",
+"company": "Sanofi",
+"posted_at": "2026-12-01 09:21 ET (first seen)",
+"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-DS-Manufacturing-Swiftwater-PA_R2865208",
+"detected_at": "2026-12-01 09:21 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Swiftwater, PA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (green card)",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:sanofi:SanofiCareers:R2865208",
+"_ts": 1796134912
 }
 ]
