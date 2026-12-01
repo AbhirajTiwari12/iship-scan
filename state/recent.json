@@ -11797,5 +11797,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:9de35d6e-69f0-45fb-998b-8da1d5d3c553",
 "_ts": 1796112956
+},
+{
+"role_title": "Internship - Internal Venturing (f/m/x)",
+"company": "Zeiss",
+"posted_at": "2026-12-01 03:28 ET (first seen)",
+"link": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Internship---Internal-Venturing--f-m-x-_JR_1054693",
+"detected_at": "2026-12-01 03:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Oberkochen",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:zeissgroup:External:JR_1054693",
+"_ts": 1796113737
 }
 ]
