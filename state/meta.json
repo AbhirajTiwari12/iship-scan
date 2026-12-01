@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 18,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 20,
 "ashby:cursor": 22,
 "greenhouse:nflcareers": 2,
 "greenhouse:pokemoncareers": 1,
@@ -5808,19 +5808,19 @@
 "last_digest": 1796153599,
 "last_run": {
 "boards": 920,
-"duration_s": 47.9,
+"duration_s": 46.7,
 "errors": {
 "404": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 0,
-"interns": 3787,
-"jobs": 68179,
-"new_alerts": 3,
+"immediate": 1,
+"interns": 3786,
+"jobs": 68166,
+"new_alerts": 1,
 "ok": 919,
-"ran_at": "2026-12-01 14:33 ET",
-"tracked_intern_postings": 14347
+"ran_at": "2026-12-01 14:39 ET",
+"tracked_intern_postings": 14350
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6601,6 +6601,7 @@
 "texas instruments|ai edge engineer systems": 1796083678,
 "texas instruments|ai edge engineering systems": 1796063947,
 "texas instruments|design digital engineering verification": 1796153155,
+"texas instruments|engineering kilby labs learning machine research": 1796153958,
 "texas instruments|engineering phd test": 1796068858,
 "texas instruments|engineering product test": 1796067034,
 "thermo fisher scientific|development software": 1795995503,
