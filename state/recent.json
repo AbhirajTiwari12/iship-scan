@@ -10657,5 +10657,24 @@
 "source": "greenhouse",
 "id": "gh:gofundme:8380488",
 "_ts": 1796095828
+},
+{
+"role_title": "Auto Parts Merchandising Analyst Intern",
+"company": "AutoNation",
+"posted_at": "2026-11-30 22:58 ET (first seen)",
+"link": "https://autonation.wd5.myworkdayjobs.com/Careers/job/AutoNation-Headquarters/Auto-Parts-Merchandising-Analyst-Intern_JR2026153031",
+"detected_at": "2026-11-30 22:58 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "AutoNation Headquarters",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:autonation:Careers:JR2026153031",
+"_ts": 1796097497
 }
 ]
