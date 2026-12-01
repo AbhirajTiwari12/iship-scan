@@ -20594,5 +20594,24 @@
 "source": "workday",
 "id": "wd:centene:Centene_External:1667743",
 "_ts": 1796160357
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 16:28 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/OH---Strongsville/Pharmacy-Intern_R1119263-1",
+"detected_at": "2026-12-01 16:28 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "OH - Strongsville | GA - Lawrenceville",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1119263",
+"_ts": 1796160537
 }
 ]

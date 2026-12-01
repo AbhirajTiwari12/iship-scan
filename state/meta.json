@@ -5744,7 +5744,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 24,
 "ashby:cursor": 22,
-"greenhouse:andurilindustries": 2,
+"greenhouse:andurilindustries": 3,
 "greenhouse:taketwo": 6,
 "greenhouse:tastylive": 6,
 "greenhouse:tastytrade": 6,
@@ -5766,7 +5766,6 @@
 "workday:23andme|wd5|23": 14,
 "workday:amplify|wd1|Amplify_Careers": 15,
 "workday:boarshead|wd1|BHC": 10,
-"workday:elevancehealth|wd1|ELV-ET": 2,
 "workday:freight|wd108|FXF_External_Career_Site": 10,
 "workday:gensler|wd1|genslercareers": 10,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 37,
@@ -5786,18 +5785,17 @@
 "boards": 919,
 "duration_s": 68.6,
 "errors": {
-"0": 1,
-"429": 1
+"0": 1
 },
 "excluded_citizen_only": 0,
-"failed": 2,
-"immediate": 2,
-"interns": 3812,
-"jobs": 65608,
-"new_alerts": 3,
-"ok": 917,
-"ran_at": "2026-12-01 16:25 ET",
-"tracked_intern_postings": 14598
+"failed": 1,
+"immediate": 0,
+"interns": 3817,
+"jobs": 65620,
+"new_alerts": 1,
+"ok": 918,
+"ran_at": "2026-12-01 16:28 ET",
+"tracked_intern_postings": 14604
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6062,7 +6060,7 @@
 "cvs health|analytics consulting corporate services undergraduate": 1796135632,
 "cvs health|foreign grad international pharmacy": 1796158331,
 "cvs health|grad pharmacy": 1796151086,
-"cvs health|pharmacy": 1796159980,
+"cvs health|pharmacy": 1796160537,
 "cybernetic labs|engineer software": 1796076870,
 "daikin applied|introduction new technology": 1796145976,
 "daimler truck|health safety": 1796081454,
