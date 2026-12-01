@@ -5744,7 +5744,6 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 11,
 "ashby:cursor": 22,
-"greenhouse:andurilindustries": 1,
 "greenhouse:nflcareers": 3,
 "greenhouse:pokemoncareers": 2,
 "greenhouse:taketwo": 6,
@@ -5799,19 +5798,17 @@
 "last_digest": 1796137326,
 "last_run": {
 "boards": 920,
-"duration_s": 67.4,
-"errors": {
-"0": 1
-},
+"duration_s": 46.7,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 1,
+"failed": 0,
 "immediate": 1,
-"interns": 3746,
-"jobs": 65526,
+"interns": 3787,
+"jobs": 68118,
 "new_alerts": 1,
-"ok": 919,
-"ran_at": "2026-12-01 10:22 ET",
-"tracked_intern_postings": 13691
+"ok": 920,
+"ran_at": "2026-12-01 10:25 ET",
+"tracked_intern_postings": 13695
 },
 "sigs": {
 "abbott|engineering": 1796056686,
@@ -6036,6 +6033,7 @@
 "draper|gnc space": 1796055578,
 "eaton|air design engineer product refueling to": 1796121462,
 "eaton|chain quality": 1796053358,
+"eaton|coolers design engineer nitrogen product": 1796138710,
 "eaton|engineer environmental": 1796052818,
 "eaton|engineer manufacturing mechanical": 1796053358,
 "ecolab|": 1796049808,
