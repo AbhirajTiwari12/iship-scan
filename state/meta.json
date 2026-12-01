@@ -5759,7 +5759,7 @@
 "greenhouse:tenet3": 6,
 "greenhouse:tenon": 6,
 "greenhouse:terranorbitalcorporation": 6,
-"greenhouse:xai": 15,
+"greenhouse:xai": 16,
 "microsoft:microsoft": 6,
 "workday:23andme|wd5|23": 14,
 "workday:amplify|wd1|Amplify_Careers": 15,
@@ -5775,28 +5775,27 @@
 "workday:montrose|wd1|meg": 15,
 "workday:nabancard|wd1|nab": 1,
 "workday:ncino|wd5|nCinoCareers": 14,
-"workday:ngc|wd1|northrop_grumman_restricted_site": 29,
+"workday:ngc|wd1|northrop_grumman_restricted_site": 30,
 "workday:redfin|wd1|redfin_careers": 27,
 "workday:vhr-otsuka|wd1|RecorExternal": 14
 },
 "last_digest": 1796131843,
 "last_run": {
-"boards": 5720,
-"duration_s": 377.0,
+"boards": 922,
+"duration_s": 47.2,
 "errors": {
 "403": 1,
-"404": 1,
-"429": 2
+"404": 1
 },
 "excluded_citizen_only": 0,
-"failed": 4,
-"immediate": 2,
-"interns": 11453,
-"jobs": 241835,
-"new_alerts": 7,
-"ok": 5716,
-"ran_at": "2026-12-01 09:33 ET",
-"tracked_intern_postings": 13626
+"failed": 2,
+"immediate": 0,
+"interns": 3799,
+"jobs": 68135,
+"new_alerts": 0,
+"ok": 920,
+"ran_at": "2026-12-01 09:40 ET",
+"tracked_intern_postings": 13628
 },
 "sigs": {
 "abbott|engineering": 1796056686,
