@@ -15122,5 +15122,43 @@
 "source": "oracle",
 "id": "or:fa-esgu-saasfaprod1:CX_1:24623",
 "_ts": 1796141278
+},
+{
+"role_title": "Manufacturing Electrical Engineering Co-Op (Spring/Summer 2027)",
+"company": "RTX",
+"posted_at": "2026-12-01 11:18 ET (first seen)",
+"link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-109--400-Collins-Rd-NE--BLDG-109/Manufacturing-Electrical-Engineering-Co-Op--Spring-Summer-2027-_01871448",
+"detected_at": "2026-12-01 11:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "EE/ECE",
+"location": "US-IA-CEDAR RAPIDS-109 ~ 400 Collins Rd NE ~ BLDG 109",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:globalhr:rec_rtx_ext_gateway:01871448",
+"_ts": 1796141936
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-01 11:18 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MN---Edina/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1028664-1",
+"detected_at": "2026-12-01 11:18 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MN - Edina | FL - Cocoa Beach",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1028664",
+"_ts": 1796141936
 }
 ]
