@@ -24679,5 +24679,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:93f819bd-78fe-4578-b67f-256a0670daaa",
 "_ts": 1796198855
+},
+{
+"role_title": "Student Assistant, Alumni Outreach",
+"company": "Arizona State University",
+"posted_at": "2026-12-02 03:13 ET (first seen)",
+"link": "https://asuep.wd5.myworkdayjobs.com/ASUEP/job/Tempe-AZ/Student-Assistant--Alumni-Outreach_R1592-1",
+"detected_at": "2026-12-02 03:13 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "ASU Enterprise Partners Outreach Hub",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "workday",
+"id": "wd:asuep:ASUEP:Posted 16 Days Ago",
+"_ts": 1796199215
 }
 ]
