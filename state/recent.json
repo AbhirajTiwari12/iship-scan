@@ -27396,5 +27396,24 @@
 "source": "workday",
 "id": "wd:micron:External:JR118889",
 "_ts": 1796232525
+},
+{
+"role_title": "Field Service Representative -Intern",
+"company": "Veolia Environnement SA",
+"posted_at": "2026-12-02 12:34 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164837212?s=gh-internships-2027",
+"detected_at": "2026-12-02 12:34 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Atlanta, GA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164837212",
+"_ts": 1796232885
 }
 ]
