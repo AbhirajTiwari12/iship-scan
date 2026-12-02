@@ -26256,5 +26256,43 @@
 "source": "smartrecruiters",
 "id": "sr:AECOM2:744000164809729",
 "_ts": 1796222439
+},
+{
+"role_title": "Intern - Applications, AI and Machine Learning (Spring 2027) (ET26075)",
+"company": "TMEIC Corporation Americas",
+"posted_at": "2026-12-02",
+"link": "https://apply.workable.com/j/6FDBF2FD32",
+"detected_at": "2026-12-02 09:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Roanoke, Virginia, United States",
+"dc_area": "VA/MD",
+"eligibility": "OK",
+"level": "",
+"score": 46,
+"source": "workable",
+"id": "wk:tmeic-corporation-americas:6FDBF2FD32",
+"_ts": 1796223159
+},
+{
+"role_title": "Build Team Intern (Winter/Spring 2027)",
+"company": "Formlabsinternships",
+"posted_at": "2026-12-02 09:44 ET",
+"link": "https://job-boards.greenhouse.io/formlabsinternships/jobs/8437911",
+"detected_at": "2026-12-02 09:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Somerville, MA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "greenhouse",
+"id": "gh:formlabsinternships:8437911",
+"_ts": 1796223159
 }
 ]
