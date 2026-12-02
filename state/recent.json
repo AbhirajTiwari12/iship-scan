@@ -27814,5 +27814,24 @@
 "source": "workday",
 "id": "wd:modernatx:M_tx:Toronto - Canada",
 "_ts": 1796235883
+},
+{
+"role_title": "Telecom Intern",
+"company": "Trimble",
+"posted_at": "2026-12-02 13:30 ET (first seen)",
+"link": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Telecom-Intern_R58202-1",
+"detected_at": "2026-12-02 13:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "EE/ECE",
+"location": "US - CO, Westminster",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:trimble:TrimbleCareers:R58202",
+"_ts": 1796236243
 }
 ]
