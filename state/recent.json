@@ -25971,5 +25971,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1454432100",
 "_ts": 1796210988
+},
+{
+"role_title": "Software Engineer - Intern",
+"company": "Informa Group",
+"posted_at": "2026-12-02 07:00 ET",
+"link": "https://jobs.smartrecruiters.com/InformaGroupPlc/744000164781609",
+"detected_at": "2026-12-02 06:59 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Bengaluru, Karnataka, IN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:InformaGroupPlc:744000164781609",
+"_ts": 1796212778
 }
 ]
