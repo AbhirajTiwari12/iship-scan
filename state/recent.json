@@ -27605,5 +27605,24 @@
 "source": "smartrecruiters",
 "id": "sr:VeoliaEnvironnementSA:744000164854277",
 "_ts": 1796233808
+},
+{
+"role_title": "AI Research Intern",
+"company": "Bosch Group",
+"posted_at": "2026-12-02 13:03 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-BoschGroup-744000164843655?s=gh-internships-2027",
+"detected_at": "2026-12-02 13:03 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Pittsburgh, PA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-BoschGroup-744000164843655",
+"_ts": 1796234599
 }
 ]
