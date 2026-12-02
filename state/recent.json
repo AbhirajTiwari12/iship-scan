@@ -29068,5 +29068,24 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017201316",
 "_ts": 1796246386
+},
+{
+"role_title": "(USA) Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-02 16:22 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Wauseon-OH/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2694085",
+"detected_at": "2026-12-02 16:22 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Wauseon, OH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2694085",
+"_ts": 1796246566
 }
 ]
