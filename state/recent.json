@@ -24204,5 +24204,24 @@
 "source": "workday",
 "id": "wd:globalhr:rec_rtx_ext_gateway:01887651",
 "_ts": 1796187752
+},
+{
+"role_title": "Power Delivery Engineering Intern",
+"company": "Leidos",
+"posted_at": "2026-12-02 00:05 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-leidos-external-R-00195917?s=gh-internships-2027",
+"detected_at": "2026-12-02 00:05 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Pittsburgh, PA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-leidos-external-R-00195917",
+"_ts": 1796187932
 }
 ]
