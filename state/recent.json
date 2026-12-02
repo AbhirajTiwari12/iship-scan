@@ -28251,5 +28251,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000164865035",
 "_ts": 1796240011
+},
+{
+"role_title": "2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern",
+"company": "AbbVie",
+"posted_at": "2026-12-02 14:45 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017196926",
+"detected_at": "2026-12-02 14:43 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Embedded/Firmware",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017196926",
+"_ts": 1796240628
+},
+{
+"role_title": "Mechanical Engineering Coop",
+"company": "ZOLL Medical Corporation",
+"posted_at": "2026-12-02 14:43 ET (first seen)",
+"link": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Pittsburgh-PA/Mechanical-Engineering-Coop_R20996",
+"detected_at": "2026-12-02 14:43 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Pittsburgh, PA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:zoll:ZOLLMedicalCorp:R20996",
+"_ts": 1796240628
 }
 ]
