@@ -28555,5 +28555,24 @@
 "source": "oracle",
 "id": "or:fa-euwp-saasfaprod1:CX_1:396761",
 "_ts": 1796243170
+},
+{
+"role_title": "HTM - Intern - Rochester",
+"company": "Mayo Clinic",
+"posted_at": "2026-12-02",
+"link": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396753",
+"detected_at": "2026-12-02 15:29 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Rochester, MN, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:fa-euwp-saasfaprod1:CX_1:396753",
+"_ts": 1796243350
 }
 ]
