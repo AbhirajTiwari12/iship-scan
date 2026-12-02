@@ -26522,5 +26522,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:46f334fc-c4fd-46ce-87c9-867983a2397f",
 "_ts": 1796225524
+},
+{
+"role_title": "Intern - Research & Development",
+"company": "General Atomics",
+"posted_at": "2026-12-02 10:44 ET (first seen)",
+"link": "https://zapply.jobs/l/d/brassring-general-atomics-5238167?s=gh-internships-2027",
+"detected_at": "2026-12-02 10:44 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Poway, California",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/brassring-general-atomics-5238167",
+"_ts": 1796226271
 }
 ]
