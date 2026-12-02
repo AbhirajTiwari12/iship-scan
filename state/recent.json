@@ -23615,5 +23615,43 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017174976",
 "_ts": 1796173909
+},
+{
+"role_title": "Intern, eCommerce – NA HOKA",
+"company": "Deckers Brands",
+"posted_at": "2026-12-01 20:40 ET (first seen)",
+"link": "https://deckers.wd5.myworkdayjobs.com/Deckers/job/US---California-Remote/Intern--eCommerce---NA-HOKA_22221",
+"detected_at": "2026-12-01 20:40 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "11 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:deckers:Deckers:22221",
+"_ts": 1796175612
+},
+{
+"role_title": "Global Engineering Sustainability Intern",
+"company": "Lamb Weston",
+"posted_at": "2026-12-01 20:40 ET (first seen)",
+"link": "https://lambweston.wd1.myworkdayjobs.com/lamb_external/job/Kennewick-WA-USA-Kennewick-Office/Global-Engineering-Sustainability-Intern_Req-272291",
+"detected_at": "2026-12-01 20:40 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Kennewick, WA, USA (Kennewick Office)",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "workday",
+"id": "wd:lambweston:lamb_external:Req-272291",
+"_ts": 1796175612
 }
 ]
