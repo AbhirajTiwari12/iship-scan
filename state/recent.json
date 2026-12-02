@@ -30113,5 +30113,24 @@
 "source": "smartrecruiters",
 "id": "sr:VeoliaEnvironnementSA:744000164912755",
 "_ts": 1796253918
+},
+{
+"role_title": "2027 June Co-op - Electrical Engineering, Hardware Test - 6382",
+"company": "Shield AI",
+"posted_at": "2026-12-02 18:27 ET",
+"link": "https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef",
+"detected_at": "2026-12-02 18:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Hardware/Chips",
+"location": "Seattle, WA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "ashby",
+"id": "ab:shield:0f594320-1dba-406e-93c9-97c8396297ef",
+"_ts": 1796254272
 }
 ]
