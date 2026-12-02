@@ -24147,5 +24147,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-kla-search-2643570",
 "_ts": 1796185524
+},
+{
+"role_title": "Software Engineer Data & AI PhD (Intern) - United States",
+"company": "Cisco",
+"posted_at": "2026-12-01 23:31 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-cisco-cisco-careers-2025611?s=gh-internships-2027",
+"detected_at": "2026-12-01 23:31 ET",
+"priority": "DIGEST",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "San Jose California US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "PhD",
+"score": 67,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2025611",
+"_ts": 1796185884
+},
+{
+"role_title": "Antenna Hardware Engineer PhD (Intern) - United States",
+"company": "Cisco",
+"posted_at": "2026-12-01 23:31 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033167?s=gh-internships-2027",
+"detected_at": "2026-12-01 23:31 ET",
+"priority": "DIGEST",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "San Jose California US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "PhD",
+"score": 67,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033167",
+"_ts": 1796185884
 }
 ]
