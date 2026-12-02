@@ -24090,5 +24090,43 @@
 "source": "workday",
 "id": "wd:insulet:insuletcareers:REQ-2026-18170",
 "_ts": 1796182490
+},
+{
+"role_title": "Development Engineer Intern",
+"company": "Celestica",
+"posted_at": "2026-12-01 23:07 ET",
+"link": "https://go.vansh.nyc/1OM",
+"detected_at": "2026-12-01 23:06 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Austin, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "feed:vansh",
+"id": "fd:vansh:35806521-a7d7-4bb0-8850-5de6019b2d8a",
+"_ts": 1796184367
+},
+{
+"role_title": "Information/Cybersecurity Intern, ADC/RSD",
+"company": "Bank of China USA",
+"posted_at": "2026-12-01 23:07 ET",
+"link": "https://go.vansh.nyc/1ON",
+"detected_at": "2026-12-01 23:06 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:vansh",
+"id": "fd:vansh:a7c33588-8541-4449-a818-4c45d4c8ed4d",
+"_ts": 1796184367
 }
 ]
