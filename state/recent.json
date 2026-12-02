@@ -26104,5 +26104,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:5460bc2a-41a1-42e7-8fed-db398827c948",
 "_ts": 1796216814
+},
+{
+"role_title": "Software Engineer - Undergraduate Placement 2027",
+"company": "MBDA",
+"posted_at": "2026-12-02 08:25 ET (first seen)",
+"link": "https://mbda.wd3.myworkdayjobs.com/MBDA-UK/job/Stevenage/Software-Engineer---Undergraduate-Placement-2027_R37757",
+"detected_at": "2026-12-02 08:25 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Stevenage",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:mbda:MBDA-UK:R37757",
+"_ts": 1796217902
+},
+{
+"role_title": "Civil Engineering Intern - Community Development (Summer 2027)",
+"company": "Stantec",
+"posted_at": "2026-12-02",
+"link": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009068",
+"detected_at": "2026-12-02 08:25 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Honolulu, HI, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:hdhl:CX_1:1009068",
+"_ts": 1796217902
 }
 ]
