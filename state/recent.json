@@ -27985,5 +27985,24 @@
 "source": "oracle",
 "id": "or:edbz:CX:25016337",
 "_ts": 1796237605
+},
+{
+"role_title": "Intern- Computational Pathology and AI",
+"company": "Mayo Clinic",
+"posted_at": "2026-12-02",
+"link": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396828",
+"detected_at": "2026-12-02 13:56 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "Rochester, MN, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "oracle",
+"id": "or:fa-euwp-saasfaprod1:CX_1:396828",
+"_ts": 1796237785
 }
 ]
