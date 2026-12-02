@@ -26237,5 +26237,24 @@
 "source": "workday",
 "id": "wd:symbotic:Symbotic:R7964",
 "_ts": 1796222090
+},
+{
+"role_title": "Highway Engineering Intern",
+"company": "AECOM",
+"posted_at": "2026-12-02 09:38 ET",
+"link": "https://jobs.smartrecruiters.com/AECOM2/744000164809729",
+"detected_at": "2026-12-02 09:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Roanoke, VA, US",
+"dc_area": "VA/MD",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "smartrecruiters",
+"id": "sr:AECOM2:744000164809729",
+"_ts": 1796222439
 }
 ]
