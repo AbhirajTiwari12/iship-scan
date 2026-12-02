@@ -25534,5 +25534,43 @@
 "source": "feed:dreamwork",
 "id": "fd:dreamwork:ed3edeab-52e4-4248-87d4-021e2d8564bd",
 "_ts": 1796202102
+},
+{
+"role_title": "Data Science Co-op, NLP & GenAI",
+"company": "Bose",
+"posted_at": "2026-12-01 19:00 ET",
+"link": "https://go.vansh.nyc/1Pc",
+"detected_at": "2026-12-02 04:13 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Framingham, MA | Atlanta, GA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:vansh",
+"id": "fd:vansh:2dd928eb-19f0-4d8e-bdd9-3139c28ca2f2",
+"_ts": 1796202818
+},
+{
+"role_title": "Business Intelligence Intern",
+"company": "Vibrantz Technologies",
+"posted_at": "2026-12-01 19:00 ET",
+"link": "https://go.vansh.nyc/1Pb",
+"detected_at": "2026-12-02 04:13 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Houston, TX",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:vansh",
+"id": "fd:vansh:a404aa1c-53b3-41d0-ad72-609713d3b37a",
+"_ts": 1796202818
 }
 ]
