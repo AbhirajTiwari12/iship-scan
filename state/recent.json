@@ -28118,5 +28118,24 @@
 "source": "workday",
 "id": "wd:jll:jllcareers:REQ552765",
 "_ts": 1796238325
+},
+{
+"role_title": "Substation Engineer Intern - Grid (Summer 2027)",
+"company": "Sargent & Lundy",
+"posted_at": "2026-12-02 14:14 ET (first seen)",
+"link": "https://careers-sargentlundy.icims.com/jobs/27582/substation-engineer-intern---grid-%28summer-2027%29/job",
+"detected_at": "2026-12-02 14:14 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "icims",
+"id": "ic:careers-sargentlundy:27582",
+"_ts": 1796238853
 }
 ]
