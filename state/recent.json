@@ -24242,5 +24242,43 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000164721839",
 "_ts": 1796188112
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-02 00:20 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Simsbury/Pharmacy-Intern_R1119451",
+"detected_at": "2026-12-02 00:20 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "CT - Simsbury",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1119451",
+"_ts": 1796188840
+},
+{
+"role_title": "Internship",
+"company": "Four Seasons",
+"posted_at": "2026-12-02 00:20 ET (first seen)",
+"link": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Langkawi/Internship_REQ10394103",
+"detected_at": "2026-12-02 00:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Four Seasons Langkawi",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "workday",
+"id": "wd:fourseasons:search:REQ10394103",
+"_ts": 1796188840
 }
 ]
