@@ -23786,5 +23786,43 @@
 "source": "microsoft",
 "id": "msft:1970393557050154",
 "_ts": 1796177219
+},
+{
+"role_title": "Industrial Engineer Co-op (Spring/Summer 2027)",
+"company": "RTX",
+"posted_at": "2026-12-01 21:10 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01887651?s=gh-internships-2027",
+"detected_at": "2026-12-01 21:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "NC-WILSON",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01887651",
+"_ts": 1796177459
+},
+{
+"role_title": "Engineering Intern Summer 2027 - HSC",
+"company": "Howmet Aerospace",
+"posted_at": "2026-12-02",
+"link": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120814",
+"detected_at": "2026-12-01 21:10 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Hampton, VA, United States",
+"dc_area": "VA/MD",
+"eligibility": "OK",
+"level": "",
+"score": 36,
+"source": "oracle",
+"id": "or:fa-exty-saasfaprod1:CX_1:120814",
+"_ts": 1796177459
 }
 ]
