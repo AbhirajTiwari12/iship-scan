@@ -26199,5 +26199,24 @@
 "source": "oracle",
 "id": "or:fa-evmr-saasfaprod1:CX_1:42004",
 "_ts": 1796220981
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-02 09:25 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Manning/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1119671",
+"detected_at": "2026-12-02 09:25 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "SC - Manning",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1119671",
+"_ts": 1796221521
 }
 ]
