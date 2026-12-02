@@ -5744,7 +5744,6 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 24,
 "ashby:cursor": 30,
-"greenhouse:tailscale": 1,
 "greenhouse:taketwo": 1,
 "greenhouse:tanium": 1,
 "greenhouse:tastylive": 1,
@@ -5760,7 +5759,7 @@
 "greenhouse:tenet3": 1,
 "greenhouse:udemy": 16,
 "greenhouse:xai": 36,
-"microsoft:microsoft": 2,
+"microsoft:microsoft": 3,
 "oracle:fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com|CX_2001": 6,
 "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": 6,
 "oracle:iawmqy.fa.ocs.oraclecloud.com|careers": 6,
@@ -6994,7 +6993,6 @@
 "workday:qbe|wd3|qbe-careers": 6,
 "workday:qtsdatacenters|wd5|qts": 8,
 "workday:qualifacts|wd5|Qualifacts_External_Careers": 6,
-"workday:quickenloans|wd5|rocket_careers": 1,
 "workday:qvc|wd5|QRG": 6,
 "workday:r1rcm|wd1|R1RCM": 6,
 "workday:racetrac|wd5|ssc": 6,
@@ -7420,20 +7418,20 @@
 },
 "last_digest": 1796223662,
 "last_run": {
-"boards": 4093,
-"duration_s": 322.9,
+"boards": 528,
+"duration_s": 39.0,
 "errors": {
-"429": 16
+"429": 1
 },
-"excluded_citizen_only": 0,
-"failed": 16,
+"excluded_citizen_only": 2,
+"failed": 1,
 "immediate": 0,
-"interns": 9184,
-"jobs": 185886,
-"new_alerts": 3,
-"ok": 4077,
-"ran_at": "2026-12-02 10:04 ET",
-"tracked_intern_postings": 15508
+"interns": 3510,
+"jobs": 54719,
+"new_alerts": 0,
+"ok": 527,
+"ran_at": "2026-12-02 10:09 ET",
+"tracked_intern_postings": 15510
 },
 "sigs": {
 "7 eleven|merchandising": 1796162785,
@@ -7867,7 +7865,9 @@
 "general dynamics information technology|enterprise gdit it program": 1796161077,
 "general dynamics mission systems|december engineering may mechanical": 1796059684,
 "general dynamics mission systems|design electrical engineer hardware": 1795999879,
+"general dynamics mission systems|engineer mechanical": 1796224178,
 "general dynamics mission systems|engineering": 1796218396,
+"general dynamics mission systems|engineering manufacturing": 1796224178,
 "general motors|automated development driving enabled research simulation": 1796083858,
 "general motors|automated development driving enabled research simulation vehicles": 1796063947,
 "genworth financial|engineering software": 1796141278,
