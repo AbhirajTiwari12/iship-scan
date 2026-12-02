@@ -29600,5 +29600,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-nike-nke-R-97433",
 "_ts": 1796249301
+},
+{
+"role_title": "Front End Engineering Team Intern",
+"company": "Diamond Foundry",
+"posted_at": "2026-12-02",
+"link": "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85",
+"detected_at": "2026-12-02 17:21 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Bay Area, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:applyguy",
+"id": "fd:applyguy:7b3b8e4c-7af1-4b5e-adbe-baabc52a5b55",
+"_ts": 1796250094
 }
 ]
