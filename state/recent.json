@@ -24603,5 +24603,43 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000164734959",
 "_ts": 1796198115
+},
+{
+"role_title": "Software Intern",
+"company": "Caterpillar Inc.",
+"posted_at": "2026-12-02 03:01 ET (first seen)",
+"link": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Software-Intern_R0000407583",
+"detected_at": "2026-12-02 03:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Wuxi, Jiangsu",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:cat:CaterpillarCareers:R0000407583",
+"_ts": 1796198495
+},
+{
+"role_title": "Recruitment Intern",
+"company": "Caterpillar Inc.",
+"posted_at": "2026-12-02 03:01 ET (first seen)",
+"link": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Wuxi-Jiangsu/Recruitment-Intern_R0000400862",
+"detected_at": "2026-12-02 03:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Wuxi, Jiangsu",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "workday",
+"id": "wd:cat:CaterpillarCareers:R0000400862",
+"_ts": 1796198495
 }
 ]
