@@ -28289,5 +28289,24 @@
 "source": "workday",
 "id": "wd:zoll:ZOLLMedicalCorp:R20996",
 "_ts": 1796240628
+},
+{
+"role_title": "2027 AIMS Biologics Analytical Research & Development Intern",
+"company": "AbbVie",
+"posted_at": "2026-12-02 14:49 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017196804",
+"detected_at": "2026-12-02 14:50 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017196804",
+"_ts": 1796241026
 }
 ]
