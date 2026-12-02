@@ -5759,7 +5759,7 @@
 "greenhouse:tenet3": 1,
 "greenhouse:udemy": 16,
 "greenhouse:xai": 36,
-"microsoft:microsoft": 3,
+"microsoft:microsoft": 5,
 "oracle:fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com|CX_2001": 6,
 "oracle:fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": 6,
 "oracle:iawmqy.fa.ocs.oraclecloud.com|careers": 6,
@@ -7419,19 +7419,19 @@
 "last_digest": 1796223662,
 "last_run": {
 "boards": 528,
-"duration_s": 39.0,
+"duration_s": 33.8,
 "errors": {
 "429": 1
 },
-"excluded_citizen_only": 2,
+"excluded_citizen_only": 1,
 "failed": 1,
 "immediate": 0,
-"interns": 3510,
-"jobs": 54719,
+"interns": 3505,
+"jobs": 54715,
 "new_alerts": 0,
 "ok": 527,
-"ran_at": "2026-12-02 10:09 ET",
-"tracked_intern_postings": 15510
+"ran_at": "2026-12-02 10:15 ET",
+"tracked_intern_postings": 15512
 },
 "sigs": {
 "7 eleven|merchandising": 1796162785,
@@ -7863,6 +7863,7 @@
 "genentech|medicine translational": 1796084464,
 "general atlantic|analyst class wavebreak": 1796073584,
 "general dynamics information technology|enterprise gdit it program": 1796161077,
+"general dynamics mission systems|asset data enterprise management quality software": 1796224538,
 "general dynamics mission systems|december engineering may mechanical": 1796059684,
 "general dynamics mission systems|design electrical engineer hardware": 1795999879,
 "general dynamics mission systems|engineer mechanical": 1796224178,
