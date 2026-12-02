@@ -24185,5 +24185,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2033167",
 "_ts": 1796185884
+},
+{
+"role_title": "Industrial Engineer Co-op (Spring/Summer 2027)",
+"company": "RTX",
+"posted_at": "2026-12-02 00:02 ET (first seen)",
+"link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-NC-WILSON-4200--4200-Airport-Dr--BLDG-4200/Industrial-Engineer-Co-op--Spring-Summer-2027-_01887651",
+"detected_at": "2026-12-02 00:02 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "US-NC-WILSON-4200 ~ 4200 Airport Dr ~ BLDG 4200",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:globalhr:rec_rtx_ext_gateway:01887651",
+"_ts": 1796187752
 }
 ]
