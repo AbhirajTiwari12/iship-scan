@@ -24223,5 +24223,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-leidos-external-R-00195917",
 "_ts": 1796187932
+},
+{
+"role_title": "[Internship] IT Operations & Low-code Developer Intern",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-01 23:50 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000164721839",
+"detected_at": "2026-12-02 00:08 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Thành phố Hồ Chí Minh, VN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000164721839",
+"_ts": 1796188112
 }
 ]
