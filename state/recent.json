@@ -24755,5 +24755,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:0a5b72b7-724f-4cb2-aa77-b7e6655b7903",
 "_ts": 1796200361
+},
+{
+"role_title": "Applications Engineer - Intern",
+"company": "Lockheed Martin",
+"posted_at": "2026-12-02 03:41 ET (first seen)",
+"link": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996478059724?s=gh-internships-2027",
+"detected_at": "2026-12-02 03:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Marietta, GA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/eightfold-lockheedmartin-996478059724",
+"_ts": 1796200901
 }
 ]
