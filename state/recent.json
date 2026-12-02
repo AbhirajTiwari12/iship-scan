@@ -27795,5 +27795,24 @@
 "source": "workday",
 "id": "wd:racetrac:ssc:R10021034",
 "_ts": 1796235446
+},
+{
+"role_title": "Intern, Operational Excellence",
+"company": "Moderna",
+"posted_at": "2026-12-02 13:24 ET (first seen)",
+"link": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Operational-Excellence_R20124",
+"detected_at": "2026-12-02 13:24 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:modernatx:M_tx:Toronto - Canada",
+"_ts": 1796235883
 }
 ]
