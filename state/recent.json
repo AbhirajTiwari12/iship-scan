@@ -26864,5 +26864,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01868898",
 "_ts": 1796229344
+},
+{
+"role_title": "Hardware Engineer Intern",
+"company": "Rivet Industries",
+"posted_at": "2026-12-01 19:00 ET",
+"link": "https://jobs.ashbyhq.com/rivet/cf3e621b-a071-40d1-8956-cef7b500b735/application?embed=true",
+"detected_at": "2026-12-02 11:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "San Jose, CA | Bellevue, WA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:e67b12cb-e904-45dd-a5da-cc577ef9c6fd",
+"_ts": 1796229524
 }
 ]
