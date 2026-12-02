@@ -28308,5 +28308,24 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017196804",
 "_ts": 1796241026
+},
+{
+"role_title": "Mechanical Engineering Intern",
+"company": "AECOM",
+"posted_at": "2026-12-02 14:56 ET",
+"link": "https://jobs.smartrecruiters.com/AECOM2/744000164877759",
+"detected_at": "2026-12-02 14:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Hunt Valley, MD, US",
+"dc_area": "VA/MD",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "smartrecruiters",
+"id": "sr:AECOM2:744000164877759",
+"_ts": 1796241567
 }
 ]
