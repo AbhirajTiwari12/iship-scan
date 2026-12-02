@@ -26218,5 +26218,24 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1119671",
 "_ts": 1796221521
+},
+{
+"role_title": "Intern- Robot Perception",
+"company": "Symbotic",
+"posted_at": "2026-12-02 09:34 ET (first seen)",
+"link": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Robot-Perception_R7964",
+"detected_at": "2026-12-02 09:34 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "USA Wilmington,  MA - HQ",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:symbotic:Symbotic:R7964",
+"_ts": 1796222090
 }
 ]
