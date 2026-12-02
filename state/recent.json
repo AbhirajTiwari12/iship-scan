@@ -28916,5 +28916,24 @@
 "source": "oracle",
 "id": "or:eedu:CX_1003:202605734",
 "_ts": 1796244098
+},
+{
+"role_title": "Opto-Electronic Subsystems Summer Intern",
+"company": "Nokia",
+"posted_at": "2026-12-02",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42179",
+"detected_at": "2026-12-02 15:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "EE/ECE",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:42179",
+"_ts": 1796244417
 }
 ]
