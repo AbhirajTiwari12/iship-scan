@@ -27833,5 +27833,43 @@
 "source": "workday",
 "id": "wd:trimble:TrimbleCareers:R58202",
 "_ts": 1796236243
+},
+{
+"role_title": "Senior Intern",
+"company": "Expeditors",
+"posted_at": "2026-12-02 13:32 ET",
+"link": "https://jobs.smartrecruiters.com/Expeditors/744000164865479",
+"detected_at": "2026-12-02 13:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Chesapeake, VA, US",
+"dc_area": "VA/MD",
+"eligibility": "OK",
+"level": "",
+"score": 39,
+"source": "smartrecruiters",
+"id": "sr:Expeditors:744000164865479",
+"_ts": 1796236603
+},
+{
+"role_title": "Field Engineering Intern",
+"company": "Veolia",
+"posted_at": "2026-12-02 13:30 ET",
+"link": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164865035",
+"detected_at": "2026-12-02 13:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Warren, PA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:VeoliaEnvironnementSA:744000164865035",
+"_ts": 1796236603
 }
 ]
