@@ -29999,5 +29999,24 @@
 "source": "workday",
 "id": "wd:cbrands:CBI_External_Careers:R-41818",
 "_ts": 1796252460
+},
+{
+"role_title": "Ambulatory Operations Summer Intern",
+"company": "Atlantic Health System",
+"posted_at": "2026-12-02",
+"link": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34909",
+"detected_at": "2026-12-02 18:07 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Rockaway, NJ, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:erqh:CX_1001:34909",
+"_ts": 1796252831
 }
 ]
