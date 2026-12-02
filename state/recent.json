@@ -27035,5 +27035,24 @@
 "source": "icims",
 "id": "ic:careers-cecinc:7054",
 "_ts": 1796230471
+},
+{
+"role_title": "PhD Co-op, Spatial and Multimodal Biomarker AI",
+"company": "Bristol Myers Squibb",
+"posted_at": "2026-12-02 12:03 ET (first seen)",
+"link": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/PhD-Co-op--Spatial-and-Multimodal-Biomarker-AI_R1609074",
+"detected_at": "2026-12-02 12:03 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "Cambridge Crossing - MA - US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 33,
+"source": "workday",
+"id": "wd:bristolmyerssquibb:bms:R1609074",
+"_ts": 1796231005
 }
 ]
