@@ -26180,5 +26180,24 @@
 "source": "workable",
 "id": "wk:innovaccer-analytics:6397F9D7BF",
 "_ts": 1796220357
+},
+{
+"role_title": "Engineering Support Co-op",
+"company": "Nokia",
+"posted_at": "2026-12-02",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42004",
+"detected_at": "2026-12-02 09:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:42004",
+"_ts": 1796220981
 }
 ]
