@@ -28935,5 +28935,43 @@
 "source": "oracle",
 "id": "or:fa-evmr-saasfaprod1:CX_1:42179",
 "_ts": 1796244417
+},
+{
+"role_title": "J&J Manufacturing Co-op Spring 2027",
+"company": "Johnson & Johnson",
+"posted_at": "2026-12-02 15:58 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-jj-jj-R-098715?s=gh-internships-2027",
+"detected_at": "2026-12-02 15:58 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "San Angelo, Texas, United...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-jj-jj-R-098715",
+"_ts": 1796245137
+},
+{
+"role_title": "Summer 2027 Corporate Internship",
+"company": "ICD",
+"posted_at": "2026-12-02 15:58 ET (first seen)",
+"link": "https://zapply.jobs/l/d/oracle-icd-301909?s=gh-internships-2027",
+"detected_at": "2026-12-02 15:58 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "New York, NY, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/oracle-icd-301909",
+"_ts": 1796245137
 }
 ]
