@@ -26541,5 +26541,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/brassring-general-atomics-5238167",
 "_ts": 1796226271
+},
+{
+"role_title": "Hardware Engineering Intern - Digital",
+"company": "Emerson Electric",
+"posted_at": "2026-12-02",
+"link": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008993",
+"detected_at": "2026-12-02 10:47 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "Austin, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "oracle",
+"id": "or:hdjq:CX_1:26008993",
+"_ts": 1796226451
 }
 ]
