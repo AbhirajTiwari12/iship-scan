@@ -25705,5 +25705,24 @@
 "source": "workday",
 "id": "wd:centene:Centene_External:1667772",
 "_ts": 1796205715
+},
+{
+"role_title": "Internship Group Controlling",
+"company": "Keenfinity",
+"posted_at": "2026-12-02 05:12 ET",
+"link": "https://jobs.smartrecruiters.com/Keenfinity/744000164761769",
+"detected_at": "2026-12-02 05:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "München, BY, DE",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:Keenfinity:744000164761769",
+"_ts": 1796206503
 }
 ]
