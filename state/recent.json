@@ -25895,5 +25895,43 @@
 "source": "workday",
 "id": "wd:nvent:nVent:R23514",
 "_ts": 1796209196
+},
+{
+"role_title": "BITS INTERN PUNE 2027",
+"company": "Deutsche Bank",
+"posted_at": "2026-12-02 06:20 ET (first seen)",
+"link": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITS-INTERN-PUNE-2027_R0457915",
+"detected_at": "2026-12-02 06:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:db:DBWebsite:R0457915",
+"_ts": 1796210448
+},
+{
+"role_title": "BITS INTERN BANGALORE 2027",
+"company": "Deutsche Bank",
+"posted_at": "2026-12-02 06:20 ET (first seen)",
+"link": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bangalore-Velankani-ISC/BITS-INTERN-BANGALORE-2027_R0457706",
+"detected_at": "2026-12-02 06:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "workday",
+"id": "wd:db:DBWebsite:R0457706",
+"_ts": 1796210448
 }
 ]
