@@ -26617,5 +26617,24 @@
 "source": "icims",
 "id": "ic:careers-enfra:11031",
 "_ts": 1796226631
+},
+{
+"role_title": "Intern-Engineering (HPS)",
+"company": "Microchip Technology",
+"posted_at": "2026-12-02 10:59 ET (first seen)",
+"link": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--HPS-_R4958-26",
+"detected_at": "2026-12-02 10:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "AZ - Chandler",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "workdaysite",
+"id": "wd:microchiphr:External:R4958-26",
+"_ts": 1796227173
 }
 ]
