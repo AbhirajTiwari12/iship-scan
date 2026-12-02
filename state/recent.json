@@ -25876,5 +25876,24 @@
 "source": "feed:speedyapply",
 "id": "fd:speedyapply:wd501.myworkdayjobs.com/en-US/modmed12/job/Boca-Raton-FL/Software-Engineering-Intern_R5148",
 "_ts": 1796207605
+},
+{
+"role_title": "Buyer - Intern",
+"company": "nVent",
+"posted_at": "2026-12-02 05:59 ET (first seen)",
+"link": "https://nvent.wd5.myworkdayjobs.com/nVent/job/Prejmer-RO/Buyer---Intern_R23514",
+"detected_at": "2026-12-02 05:59 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Prejmer, RO",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:nvent:nVent:R23514",
+"_ts": 1796209196
 }
 ]
