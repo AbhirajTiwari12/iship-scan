@@ -29733,5 +29733,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-globusmedical-gmed-careers-JR108269",
 "_ts": 1796251037
+},
+{
+"role_title": "Software Engineering Intern - Applications (May/June - December 2027)",
+"company": "Rivian and Volkswagen Group Technologies",
+"posted_at": "2026-12-02 17:40 ET",
+"link": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4",
+"detected_at": "2026-12-02 17:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "Irvine, California | Palo Alto, California",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "ashby",
+"id": "ab:rivianvw.tech:046d2458-3f89-4745-ab71-1f9936788fd4",
+"_ts": 1796251427
 }
 ]
