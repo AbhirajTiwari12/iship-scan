@@ -28403,5 +28403,43 @@
 "source": "smartrecruiters",
 "id": "sr:VeoliaEnvironnementSA:744000164877834",
 "_ts": 1796241747
+},
+{
+"role_title": "Software Engineer Intern -  Enterprise Product & Pricing Platforms",
+"company": "Staples",
+"posted_at": "2026-12-02",
+"link": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151",
+"detected_at": "2026-12-02 15:10 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Framingham, MA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "oracle",
+"id": "or:fa-exhh-saasfaprod1:StaplesInc:78151",
+"_ts": 1796242230
+},
+{
+"role_title": "PREMIER Software Development Internship",
+"company": "Firstpremier",
+"posted_at": "2026-12-02",
+"link": "https://firstpremier.wd503.myworkdayjobs.com/premier_careers/job/Sioux-Falls-SD/PREMIER-Software-Development-Internship_R-557-1",
+"detected_at": "2026-12-02 15:10 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Sioux Falls, SD",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:1ee66ced-07ff-414a-bfca-c5aa08b2d1e2",
+"_ts": 1796242230
 }
 ]
