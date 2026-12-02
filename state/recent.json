@@ -29030,5 +29030,43 @@
 "source": "lever",
 "id": "lv:dga:c7264d81-a636-41a6-8822-2fdbf1738ecf",
 "_ts": 1796245817
+},
+{
+"role_title": "Intern, IT Computer Science - Data Analytics",
+"company": "Moog",
+"posted_at": "2026-12-02 16:19 ET (first seen)",
+"link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--IT-Computer-Science---Data-Analytics_R-26-21766",
+"detected_at": "2026-12-02 16:19 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "SWE",
+"location": "Buffalo, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 62,
+"source": "workday",
+"id": "wd:moog:moog_external_career_site:R-26-21766",
+"_ts": 1796246386
+},
+{
+"role_title": "2027 Genomic Medicine Intern (PhD)",
+"company": "AbbVie",
+"posted_at": "2026-12-02 16:17 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017201316",
+"detected_at": "2026-12-02 16:19 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 26,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017201316",
+"_ts": 1796246386
 }
 ]
