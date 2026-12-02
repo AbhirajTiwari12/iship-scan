@@ -29087,5 +29087,24 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2694085",
 "_ts": 1796246566
+},
+{
+"role_title": "Summer Internship Program 2027 - Product Management Intern",
+"company": "Intercontinental Exchange",
+"posted_at": "2026-12-02 16:25 ET (first seen)",
+"link": "https://careers-ice.icims.com/jobs/14065/summer-internship-program-2027---product-management-intern/job",
+"detected_at": "2026-12-02 16:25 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "US, GA-Atlanta",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "icims",
+"id": "ic:careers-ice:14065",
+"_ts": 1796246746
 }
 ]
