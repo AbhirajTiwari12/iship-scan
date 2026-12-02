@@ -27358,5 +27358,43 @@
 "source": "feed:trakker-hardware",
 "id": "fd:trakker-hardware:18706525",
 "_ts": 1796232149
+},
+{
+"role_title": "Intern -  AI Engineer Platform",
+"company": "Micron Technology",
+"posted_at": "2026-12-02 12:28 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern----AI-Engineer-Platform_JR115934",
+"detected_at": "2026-12-02 12:28 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Boise, ID - Main Site",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:micron:External:JR115934",
+"_ts": 1796232525
+},
+{
+"role_title": "Intern - Sales Operations AI",
+"company": "Micron Technology",
+"posted_at": "2026-12-02 12:28 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Sales-Operations-AI_JR118889",
+"detected_at": "2026-12-02 12:28 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Boise, ID - Main Site",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:micron:External:JR118889",
+"_ts": 1796232525
 }
 ]
