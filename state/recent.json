@@ -29904,5 +29904,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-hntb-hntb-careers-R-32618",
 "_ts": 1796251788
+},
+{
+"role_title": "Presales Systems Engineer Intern (Summer 2027 Internship)",
+"company": "Motorola Solutions",
+"posted_at": "2026-12-02 17:52 ET (first seen)",
+"link": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/San-Diego-CA/Presales-Systems-Engineer-Intern--Summer-2027-Internship-_R71130",
+"detected_at": "2026-12-02 17:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "San Diego, CA, More...",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:motorolasolutions:careers:San Diego, CA (CA159)",
+"_ts": 1796251967
 }
 ]
