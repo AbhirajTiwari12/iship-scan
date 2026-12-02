@@ -24128,5 +24128,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:a7c33588-8541-4449-a818-4c45d4c8ed4d",
 "_ts": 1796184367
+},
+{
+"role_title": "Product Development Engineer Intern",
+"company": "KLA",
+"posted_at": "2026-12-01 23:25 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-kla-search-2643570?s=gh-internships-2027",
+"detected_at": "2026-12-01 23:25 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Milpitas, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-kla-search-2643570",
+"_ts": 1796185524
 }
 ]
