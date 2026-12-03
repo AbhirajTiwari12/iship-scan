@@ -32526,5 +32526,24 @@
 "source": "workday",
 "id": "wd:mtb:Campus:R92627",
 "_ts": 1796270595
+},
+{
+"role_title": "Trace Analysis Intern",
+"company": "AstraZeneca",
+"posted_at": "2026-12-02 23:06 ET (first seen)",
+"link": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Durham---NC/Trace-Analysis-Intern_R-265650",
+"detected_at": "2026-12-02 23:06 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "US - Durham - NC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:astrazeneca:Careers:R-265650",
+"_ts": 1796270775
 }
 ]
