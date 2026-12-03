@@ -5754,7 +5754,7 @@
 "greenhouse:xai": 50,
 "workday:gen|wd1|careers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 2,
-"workday:gtsgbu|wd3|Careers": 6,
+"workday:gtsgbu|wd3|Careers": 7,
 "workday:lendingclub|wd1|external": 4,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 8,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 2
@@ -5762,24 +5762,25 @@
 "fails_v": 2,
 "last_digest": 1796315526,
 "last_run": {
-"boards": 923,
-"duration_s": 200.6,
+"boards": 924,
+"duration_s": 195.4,
 "errors": {
-"0": 47,
-"429": 334
+"0": 55,
+"403": 1,
+"429": 327
 },
 "excluded_citizen_only": 0,
-"failed": 381,
+"failed": 383,
 "immediate": 1,
-"interns": 3859,
-"jobs": 55511,
+"interns": 3697,
+"jobs": 52764,
 "new_alerts": 1,
-"ok": 542,
-"ran_at": "2026-12-03 11:58 ET",
-"throttled": 381,
+"ok": 541,
+"ran_at": "2026-12-03 12:01 ET",
+"throttled": 382,
 "top_boards": 406,
-"top_ok": 358,
-"tracked_intern_postings": 16763
+"top_ok": 353,
+"tracked_intern_postings": 16764
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6196,6 +6197,7 @@
 "crane|engineering quality": 1796154911,
 "crane|quality": 1796015148,
 "crowdstrike|ai launch research": 1796053358,
+"crowdstrike|engineering falcon guardian product": 1796317311,
 "crowe|improvement performance": 1796067589,
 "curtiss wright|engineer systems": 1796169894,
 "curtiss wright|engineering systems": 1796140004,

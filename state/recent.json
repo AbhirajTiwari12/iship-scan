@@ -36098,5 +36098,24 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers:2603865",
 "_ts": 1796317106
+},
+{
+"role_title": "Product Engineering Intern - Falcon Guardian",
+"company": "Crowdstrike",
+"posted_at": "2026-12-03 12:01 ET (first seen)",
+"link": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Falcon-Guardian_R30622",
+"detected_at": "2026-12-03 12:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:crowdstrike:crowdstrikecareers:R30622",
+"_ts": 1796317311
 }
 ]
