@@ -36136,5 +36136,43 @@
 "source": "smartrecruiters",
 "id": "sr:WesternDigital:744000165094193",
 "_ts": 1796317701
+},
+{
+"role_title": "6-month Internship in Antibody Development (m/f/d)",
+"company": "Roche",
+"posted_at": "2026-12-03 12:11 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Penzberg/XMLNAME-6-month-Internship-in-Antibody-Development--m-f-d-_202611-130542-1",
+"detected_at": "2026-12-03 12:11 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Penzberg",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:roche:roche-ext:202611-130542",
+"_ts": 1796317893
+},
+{
+"role_title": "Driver Apprentice-City",
+"company": "FedEx Freight",
+"posted_at": "2026-12-03 12:11 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFMEDMedford/Driver-Apprentice-City_RC6715",
+"detected_at": "2026-12-03 12:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFMED/Medford",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC6715",
+"_ts": 1796317893
 }
 ]
