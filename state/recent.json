@@ -31975,5 +31975,24 @@
 "source": "oracle",
 "id": "or:fa-evmr-saasfaprod1:CX_1:41022",
 "_ts": 1796263830
+},
+{
+"role_title": "ECC Design Engineering Intern",
+"company": "SK hynix memory solutions America Inc.",
+"posted_at": "2026-12-02 19:52 ET",
+"link": "https://go.vansh.nyc/1PL",
+"detected_at": "2026-12-02 21:13 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "feed:vansh",
+"id": "fd:vansh:3d1ecee8-50dc-40be-b13f-e38be25e3774",
+"_ts": 1796264010
 }
 ]
