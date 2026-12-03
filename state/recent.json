@@ -31994,5 +31994,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:3d1ecee8-50dc-40be-b13f-e38be25e3774",
 "_ts": 1796264010
+},
+{
+"role_title": "Internship - Experimental Physics & Measurement Development, Droplet Generator",
+"company": "ASML",
+"posted_at": "2026-12-02 21:16 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358235?s=gh-internships-2027",
+"detected_at": "2026-12-02 21:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "San Diego, CA, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358235",
+"_ts": 1796264190
 }
 ]
