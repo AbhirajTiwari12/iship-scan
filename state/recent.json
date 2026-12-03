@@ -32963,5 +32963,43 @@
 "source": "workday",
 "id": "wd:kla:search:2643705",
 "_ts": 1796277689
+},
+{
+"role_title": "Transportation Strategy Engineering Intern",
+"company": "Daimler Truck",
+"posted_at": "2026-12-03 01:19 ET (first seen)",
+"link": "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Fort-Mill-SC-US/Transportation-Strategy-Engineering-Intern_DT-20937-1",
+"detected_at": "2026-12-03 01:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Fort Mill, SC US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "workday",
+"id": "wd:dtna:dtna_affiliate:DT-20937",
+"_ts": 1796278753
+},
+{
+"role_title": "Intern - Service - 2027 (M/F/D)",
+"company": "Baker Hughes",
+"posted_at": "2026-12-03 01:19 ET (first seen)",
+"link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/IT-FI-FLORENCE-VIA-FELICE-MATTEUCCI-2/Intern---Service---2027--M-F-D-_R173964",
+"detected_at": "2026-12-03 01:19 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "IT-FI-FLORENCE-VIA FELICE MATTEUCCI 2",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:bakerhughes:BakerHughes:R173964",
+"_ts": 1796278753
 }
 ]
