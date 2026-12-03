@@ -32640,5 +32640,43 @@
 "source": "workday",
 "id": "wd:swib:ext:R-001335",
 "_ts": 1796273164
+},
+{
+"role_title": "Internship '27:  - Customer Development - Category & Account Management",
+"company": "Unilever",
+"posted_at": "2026-12-02 23:54 ET (first seen)",
+"link": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Rotterdam---Hofplein-19/Internship--27-----Customer-Development---Category---Account-Management_R-1189150",
+"detected_at": "2026-12-02 23:54 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Rotterdam - Hofplein 19",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:unilever:Unilever_Experienced_Professionals:R-1189150",
+"_ts": 1796273662
+},
+{
+"role_title": "Internship '27: Customer Development",
+"company": "Unilever",
+"posted_at": "2026-12-02 23:54 ET (first seen)",
+"link": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Rotterdam---Hofplein-19/Internship--27--Customer-Development_R-1189152",
+"detected_at": "2026-12-02 23:54 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Rotterdam - Hofplein 19",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:unilever:Unilever_Experienced_Professionals:R-1189152",
+"_ts": 1796273662
 }
 ]
