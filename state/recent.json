@@ -40924,5 +40924,43 @@
 "source": "feed:trakker-hardware",
 "id": "fd:trakker-hardware:18709055",
 "_ts": 1796333562
+},
+{
+"role_title": "2027 Summer Internship (US) - Electrical Engineer",
+"company": "Zebra Technologies",
+"posted_at": "2026-12-03 16:41 ET (first seen)",
+"link": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Electrical-Engineer_JR103658",
+"detected_at": "2026-12-03 16:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "EE/ECE",
+"location": "Holtsville, New York",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:zebra:Zebra_careers:JR103658",
+"_ts": 1796334115
+},
+{
+"role_title": "Software Engineer Intern - 2027 Summer",
+"company": "Sonatype",
+"posted_at": "2026-12-03",
+"link": "https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb",
+"detected_at": "2026-12-03 16:41 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Atlanta, GA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:applyguy",
+"id": "fd:applyguy:f1a4505e-675e-4128-9fec-6c65a7a4d70d",
+"_ts": 1796334115
 }
 ]

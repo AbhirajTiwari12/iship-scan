@@ -5771,23 +5771,23 @@
 "last_digest": 1796331934,
 "last_run": {
 "boards": 919,
-"duration_s": 212.6,
+"duration_s": 193.1,
 "errors": {
-"0": 69,
-"429": 314
+"0": 55,
+"429": 318
 },
 "excluded_citizen_only": 0,
-"failed": 383,
-"immediate": 4,
-"interns": 3801,
-"jobs": 55041,
-"new_alerts": 4,
-"ok": 536,
-"ran_at": "2026-12-03 16:32 ET",
-"throttled": 383,
+"failed": 373,
+"immediate": 1,
+"interns": 3831,
+"jobs": 55567,
+"new_alerts": 2,
+"ok": 546,
+"ran_at": "2026-12-03 16:41 ET",
+"throttled": 373,
 "top_boards": 406,
-"top_ok": 355,
-"tracked_intern_postings": 17422
+"top_ok": 359,
+"tracked_intern_postings": 17424
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7402,6 +7402,7 @@
 "solidigm|competitive intelligence undergraduate": 1796161077,
 "solidigm|engineer process": 1796003473,
 "somnigroup|analytics market": 1796169894,
+"sonatype|engineer software": 1796334115,
 "sonoco|high launch plugs reels school sonoco tiger": 1796151086,
 "sony music entertainment internship program|angeles design los onsite production": 1796305108,
 "sony music entertainment internship program|design new onsite production york": 1796305108,
@@ -7704,6 +7705,7 @@
 "zachry|electrical": 1796310881,
 "zebra technologies|ai gen management product": 1796080345,
 "zebra technologies|computing engineer mobile wlan": 1796332622,
+"zebra technologies|electrical engineer": 1796334115,
 "zebra|ai gen management product": 1796084464,
 "zeiss|cfd effects f m simulation triboelectric x": 1796319553,
 "zeiss|data f m science x": 1796035985,
@@ -7723,5 +7725,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 62
+"sweep_n": 63
 }
