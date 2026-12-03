@@ -5747,7 +5747,6 @@
 "ashby:limble": 6,
 "greenhouse:apolloio": 6,
 "greenhouse:shein": 10,
-"greenhouse:tanium": 6,
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
 "greenhouse:udemy": 31,
@@ -5771,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796320865,
 "last_run": {
-"boards": 919,
-"duration_s": 205.3,
+"boards": 5076,
+"duration_s": 429.9,
 "errors": {
-"0": 47,
-"429": 328
+"0": 32,
+"429": 1099
 },
 "excluded_citizen_only": 0,
-"failed": 375,
-"immediate": 0,
-"interns": 3813,
-"jobs": 55569,
-"new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-03 13:01 ET",
-"throttled": 375,
+"failed": 1131,
+"immediate": 1,
+"interns": 9141,
+"jobs": 178970,
+"new_alerts": 3,
+"ok": 3945,
+"ran_at": "2026-12-03 13:08 ET",
+"throttled": 1131,
 "top_boards": 406,
-"top_ok": 363,
-"tracked_intern_postings": 17073
+"top_ok": 366,
+"tracked_intern_postings": 17079
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6116,6 +6115,7 @@
 "caresource|engineer software": 1796081814,
 "caresource|markets products program": 1796154911,
 "cariad|contract data engineer i vla": 1796320191,
+"cariad|contract engineer i infrastructure optimization triage vla": 1796321285,
 "carlisle companies|analytical d r semester": 1796234959,
 "carpenter technology|engineering process": 1796139546,
 "casey s|analyst grc it": 1796305108,
@@ -6962,6 +6962,7 @@
 "ohio state university|assistant radiology student": 1796145976,
 "olsson|environmental sciences student": 1796234959,
 "opensesame|ai": 1796166108,
+"oracle|conversion engineer full nashville oci software time tn undergrad": 1796321285,
 "oshkosh|analytics chain data round supply year": 1796318833,
 "oshkosh|earn learn welding while you": 1796158141,
 "oshkosh|product safety training": 1796137146,
@@ -7505,6 +7506,7 @@
 "veolia environnement|field service technologies water": 1796150726,
 "veolia|apprentice field representative service": 1796075264,
 "veolia|competitive intelligence market": 1796152669,
+"veolia|customer fulfillment": 1796321285,
 "veolia|engineer mechanical": 1796065580,
 "veolia|engineering field": 1796253918,
 "veolia|engineering process": 1796149432,
@@ -7612,5 +7614,5 @@
 "zurn elkay water solutions|cad designer drafter": 1796319553,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 47
+"sweep_n": 48
 }
