@@ -38929,5 +38929,24 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017228406",
 "_ts": 1796325346
+},
+{
+"role_title": "Hardware Engineer I (Intern) - United States",
+"company": "Cisco",
+"posted_at": "2026-12-03 14:22 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024535?s=gh-internships-2027",
+"detected_at": "2026-12-03 14:22 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "San Jose California US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024535",
+"_ts": 1796325722
 }
 ]
