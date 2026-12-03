@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796326302,
 "last_run": {
-"boards": 919,
-"duration_s": 174.8,
+"boards": 4886,
+"duration_s": 322.6,
 "errors": {
-"0": 52,
-"429": 303
+"0": 25,
+"429": 934
 },
 "excluded_citizen_only": 0,
-"failed": 355,
-"immediate": 0,
-"interns": 3873,
-"jobs": 56107,
-"new_alerts": 0,
-"ok": 564,
-"ran_at": "2026-12-03 15:37 ET",
-"throttled": 355,
+"failed": 959,
+"immediate": 1,
+"interns": 9119,
+"jobs": 181213,
+"new_alerts": 4,
+"ok": 3927,
+"ran_at": "2026-12-03 15:41 ET",
+"throttled": 959,
 "top_boards": 406,
-"top_ok": 368,
-"tracked_intern_postings": 17216
+"top_ok": 372,
+"tracked_intern_postings": 17230
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5861,7 +5861,7 @@
 "airgas|process weld": 1796058959,
 "aj bell|apprenticeship degree development software": 1796312640,
 "albertsons|graduate pharmacy": 1796148187,
-"albertsons|pharmacy student": 1796153599,
+"albertsons|pharmacy student": 1796330466,
 "alexion|development product upstream vector viral": 1796139070,
 "alfa laval spiral|automation engineer hss": 1796305108,
 "alfa laval|ai digital engineering market support transformation": 1796324767,
@@ -5966,6 +5966,7 @@
 "atlantic health system|behavioral externship graduate health level": 1796144753,
 "atlantic health system|consumer insights transformation": 1796328203,
 "atlantic health system|coordinator digital project transformation": 1796316126,
+"atlantic health system|education excellence service": 1796330466,
 "atlas sp|aspire origination": 1796048238,
 "atomic semi|automation engineering software": 1796259702,
 "atomic semi|chip design engineering rust software tools": 1796259702,
@@ -6637,6 +6638,7 @@
 "jones lang lasalle jll|july manchester quantity start surveying": 1796123222,
 "jones lang lasalle jll|leasing pa pittsburgh": 1796053909,
 "jp morgan chase|analytics associate fast focused program solutions team": 1796328203,
+"jpmorgan chase|analytics associate fast focused program solutions team": 1796330466,
 "justice mission|design": 1796202102,
 "justice mission|design innovation": 1796202102,
 "kearney and|group technology": 1796054615,
@@ -6795,6 +6797,7 @@
 "meta|device on phd pytorch research scientist": 1795996962,
 "meta|metrology optical phd research scientist": 1796058959,
 "meta|metrology optical research scientist": 1796081814,
+"metron|applied computing electrical engineering technical": 1796330466,
 "metropolitan transportation authority|analytics data emerging management product talent": 1796202102,
 "michael baker|a fp": 1796157647,
 "michael baker|bridge engineering": 1796233808,
@@ -7652,5 +7655,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 58
+"sweep_n": 59
 }
