@@ -32925,5 +32925,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202611-130716",
 "_ts": 1796275368
+},
+{
+"role_title": "Visiting Associate (New York)",
+"company": "Prior Labs",
+"posted_at": "2026-12-03 00:15 ET",
+"link": "https://jobs.ashbyhq.com/prior-labs/9fe868c5-c134-47d1-88ff-3f42ddb972b3",
+"detected_at": "2026-12-03 00:25 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "New York",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "ashby",
+"id": "ab:prior-labs:9fe868c5-c134-47d1-88ff-3f42ddb972b3",
+"_ts": 1796275559
 }
 ]
