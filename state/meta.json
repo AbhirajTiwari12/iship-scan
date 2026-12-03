@@ -5745,13 +5745,13 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 38,
 "ashby:cursor": 45,
 "ashby:limble": 6,
-"greenhouse:apolloio": 1,
+"greenhouse:apolloio": 2,
 "greenhouse:shein": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
 "greenhouse:udemy": 31,
-"greenhouse:xai": 36,
+"greenhouse:xai": 37,
 "workday:gen|wd1|careers": 4,
 "workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 4,
@@ -5761,24 +5761,25 @@
 "fails_v": 2,
 "last_digest": 1796304764,
 "last_run": {
-"boards": 924,
-"duration_s": 188.1,
+"boards": 4892,
+"duration_s": 485.0,
 "errors": {
-"0": 56,
-"429": 345
+"0": 66,
+"404": 2,
+"429": 948
 },
 "excluded_citizen_only": 0,
-"failed": 401,
+"failed": 1016,
 "immediate": 0,
-"interns": 3746,
-"jobs": 52284,
-"new_alerts": 0,
-"ok": 523,
-"ran_at": "2026-12-03 08:57 ET",
-"throttled": 401,
-"top_boards": 406,
-"top_ok": 355,
-"tracked_intern_postings": 16579
+"interns": 8955,
+"jobs": 179829,
+"new_alerts": 1,
+"ok": 3876,
+"ran_at": "2026-12-03 09:00 ET",
+"throttled": 1014,
+"top_boards": 407,
+"top_ok": 330,
+"tracked_intern_postings": 16582
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7024,6 +7025,7 @@
 "roche|12 6 biorepository months rotkreuz": 1796205715,
 "roche|12 commercialization consumer months rotkreuz team": 1796205715,
 "roche|acid d development f gene m nucleic sciences technical therapy": 1796292100,
+"roche|antibody bioconjugation conjugates d expression f m master novel oligonucleotide s strategies thesis": 1796306428,
 "roche|computational csi definition diagnostic informatics lab pathology product rds roche science solution": 1796292100,
 "roche|computational science": 1796088915,
 "roche|definition multiple product teams": 1796266751,
@@ -7454,5 +7456,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 30
+"sweep_n": 31
 }
