@@ -33856,5 +33856,24 @@
 "source": "workday",
 "id": "wd:bmo:Privileged:R260033218",
 "_ts": 1796299568
+},
+{
+"role_title": "PR and Digital Communications Intern - Bvlgari Hotel Milano",
+"company": "Marriott International",
+"posted_at": "2026-12-03",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158165",
+"detected_at": "2026-12-03 07:15 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Milano, MI, Italy",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "oracle",
+"id": "or:ejwl:CX:26158165",
+"_ts": 1796300131
 }
 ]

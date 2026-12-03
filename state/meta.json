@@ -5760,24 +5760,24 @@
 "fails_v": 2,
 "last_digest": 1796299375,
 "last_run": {
-"boards": 4891,
-"duration_s": 355.6,
+"boards": 924,
+"duration_s": 197.0,
 "errors": {
-"0": 51,
-"429": 865
+"0": 74,
+"429": 340
 },
 "excluded_citizen_only": 0,
-"failed": 916,
+"failed": 414,
 "immediate": 0,
-"interns": 9055,
-"jobs": 181953,
-"new_alerts": 3,
-"ok": 3975,
-"ran_at": "2026-12-03 07:06 ET",
-"throttled": 916,
+"interns": 3624,
+"jobs": 54363,
+"new_alerts": 1,
+"ok": 510,
+"ran_at": "2026-12-03 07:15 ET",
+"throttled": 414,
 "top_boards": 406,
-"top_ok": 343,
-"tracked_intern_postings": 16406
+"top_ok": 334,
+"tracked_intern_postings": 16407
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6631,6 +6631,7 @@
 "marriott|aruba b carlton f ritz": 1796039241,
 "marriott|b f": 1796134482,
 "marriott|beverage food": 1796140184,
+"marriott|bvlgari communications digital hotel milano pr": 1796300131,
 "marriott|cala university": 1796234959,
 "marriott|progressive university": 1796153599,
 "marshberry|analyst data": 1796085251,
