@@ -5760,24 +5760,24 @@
 "fails_v": 2,
 "last_digest": 1796299375,
 "last_run": {
-"boards": 924,
-"duration_s": 176.5,
+"boards": 4891,
+"duration_s": 355.6,
 "errors": {
-"0": 48,
-"429": 331
+"0": 51,
+"429": 865
 },
 "excluded_citizen_only": 0,
-"failed": 379,
+"failed": 916,
 "immediate": 0,
-"interns": 3696,
-"jobs": 55504,
-"new_alerts": 0,
-"ok": 545,
-"ran_at": "2026-12-03 07:02 ET",
-"throttled": 379,
+"interns": 9055,
+"jobs": 181953,
+"new_alerts": 3,
+"ok": 3975,
+"ran_at": "2026-12-03 07:06 ET",
+"throttled": 916,
 "top_boards": 406,
-"top_ok": 365,
-"tracked_intern_postings": 16401
+"top_ok": 343,
+"tracked_intern_postings": 16406
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5968,6 +5968,8 @@
 "bank of montreal|10 ai weeks": 1796051673,
 "bank of montreal|10 analyst data regulatory weeks": 1796038342,
 "bank of montreal|10 analyst weeks": 1796051673,
+"bank of montreal|4 associate banking months personal": 1796299568,
+"bank of montreal|4 client conseiller hiver la le mois re stage victoriaville": 1796299568,
 "bank of montreal|4 engineer months software": 1796163367,
 "bank of montreal|analyst data regulatory": 1796054615,
 "bank of montreal|analyst global markets new technical york": 1796068858,
@@ -6206,6 +6208,7 @@
 "democratic governors association|research": 1796248580,
 "deutsche bank|bangalore bits": 1796210448,
 "deutsche bank|bits pune": 1796210448,
+"dewberry|analyst gis": 1796299568,
 "dewberry|civil engineering site": 1796072381,
 "diablo tools|ai automation creative diablo tools": 1796202102,
 "diablo tools|ai automation design diablo digital tools": 1796202102,
@@ -7381,5 +7384,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 22
+"sweep_n": 23
 }
