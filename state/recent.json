@@ -31956,5 +31956,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-cranecompany-careers-JR103011",
 "_ts": 1796263393
+},
+{
+"role_title": "Wi-Fi Research Co-op",
+"company": "Nokia",
+"posted_at": "2026-12-03",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41022",
+"detected_at": "2026-12-02 21:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:41022",
+"_ts": 1796263830
 }
 ]
