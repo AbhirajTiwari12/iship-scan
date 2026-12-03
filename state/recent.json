@@ -33400,5 +33400,43 @@
 "source": "workday",
 "id": "wd:rollsroyce:Intern_Graduate:JR6164327",
 "_ts": 1796282917
+},
+{
+"role_title": "Intern of equipment",
+"company": "Philips",
+"posted_at": "2026-12-03 02:31 ET (first seen)",
+"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Suzhou/Intern-of-equipment_596154",
+"detected_at": "2026-12-03 02:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Suzhou",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:philips:jobs-and-careers:596154",
+"_ts": 1796283117
+},
+{
+"role_title": "RA Intern at  CT Suzhou",
+"company": "Philips",
+"posted_at": "2026-12-03 02:31 ET (first seen)",
+"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Suzhou/RA-Intern-at--CT-Suzhou_596104",
+"detected_at": "2026-12-03 02:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Suzhou",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:philips:jobs-and-careers:596104",
+"_ts": 1796283117
 }
 ]
