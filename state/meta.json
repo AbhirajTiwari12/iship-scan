@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796331934,
 "last_run": {
-"boards": 919,
-"duration_s": 177.8,
+"boards": 5076,
+"duration_s": 357.4,
 "errors": {
-"0": 52,
-"429": 315
+"0": 26,
+"429": 1086
 },
 "excluded_citizen_only": 0,
-"failed": 367,
-"immediate": 1,
-"interns": 3850,
-"jobs": 55788,
-"new_alerts": 1,
-"ok": 552,
-"ran_at": "2026-12-03 16:45 ET",
-"throttled": 367,
+"failed": 1112,
+"immediate": 0,
+"interns": 9222,
+"jobs": 182234,
+"new_alerts": 4,
+"ok": 3964,
+"ran_at": "2026-12-03 16:54 ET",
+"throttled": 1112,
 "top_boards": 406,
-"top_ok": 365,
-"tracked_intern_postings": 17425
+"top_ok": 368,
+"tracked_intern_postings": 17432
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5928,6 +5928,10 @@
 "arch capital|it originations portal": 1796319553,
 "arch capital|operations security": 1796051673,
 "archgroup|digital management product": 1796260971,
+"arconic|electrical engineer": 1796334854,
+"arconic|engineer industrial": 1796334854,
+"arconic|engineer mechanical": 1796334854,
+"arconic|environmental health safety": 1796334854,
 "ardmore roderick|2612220jci02 design mep": 1796305108,
 "ares management|": 1796078533,
 "arizona state university|alumni assistant outreach student": 1796199215,
@@ -7726,5 +7730,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 63
+"sweep_n": 64
 }
