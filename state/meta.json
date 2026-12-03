@@ -5763,24 +5763,23 @@
 "last_digest": 1796310107,
 "last_run": {
 "boards": 924,
-"duration_s": 211.5,
+"duration_s": 186.3,
 "errors": {
-"0": 357,
-"403": 1,
-"429": 40
+"0": 59,
+"429": 309
 },
-"excluded_citizen_only": 0,
-"failed": 398,
-"immediate": 1,
-"interns": 2319,
-"jobs": 52698,
-"new_alerts": 1,
-"ok": 526,
-"ran_at": "2026-12-03 10:37 ET",
-"throttled": 397,
+"excluded_citizen_only": 1,
+"failed": 368,
+"immediate": 0,
+"interns": 3914,
+"jobs": 56046,
+"new_alerts": 0,
+"ok": 556,
+"ran_at": "2026-12-03 10:40 ET",
+"throttled": 368,
 "top_boards": 406,
-"top_ok": 381,
-"tracked_intern_postings": 16682
+"top_ok": 362,
+"tracked_intern_postings": 16684
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6355,6 +6354,7 @@
 "genentech|medicine translational": 1796084464,
 "general atlantic|analyst class wavebreak": 1796073584,
 "general atomics|development research": 1796226271,
+"general dynamics information technology|development software": 1796312451,
 "general dynamics information technology|enterprise gdit it program": 1796161077,
 "general dynamics mission systems|analytics data engineering": 1796267502,
 "general dynamics mission systems|asset data enterprise management quality software": 1796224538,
