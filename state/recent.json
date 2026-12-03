@@ -40373,5 +40373,43 @@
 "source": "workday",
 "id": "wd:nvent:nVent:R24845",
 "_ts": 1796331585
+},
+{
+"role_title": "Manufacturing Engineering Intern (Summer 2027)",
+"company": "RTX",
+"posted_at": "2026-12-03 16:05 ET (first seen)",
+"link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MN-BURNSVILLE-WEST--14300-Judicial-Rd--WEST-BLDG/Manufacturing-Engineering-Intern--Summer-2027-_01870591",
+"detected_at": "2026-12-03 16:05 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "US-MN-BURNSVILLE-WEST ~ 14300 Judicial Rd ~ WEST BLDG",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:globalhr:rec_rtx_ext_gateway:01870591",
+"_ts": 1796331934
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-03 16:05 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MD---Laurel/Pharmacy-Intern_R1121743",
+"detected_at": "2026-12-03 16:05 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MD - Laurel",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1121743",
+"_ts": 1796331934
 }
 ]
