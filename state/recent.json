@@ -38549,5 +38549,43 @@
 "source": "smartrecruiters",
 "id": "sr:VeoliaEnvironnementSA:744000165103429",
 "_ts": 1796321285
+},
+{
+"role_title": "Production Summer Intern",
+"company": "Trimble",
+"posted_at": "2026-12-03 13:18 ET (first seen)",
+"link": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Production-Summer-Intern_R58185",
+"detected_at": "2026-12-03 13:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 80,
+"source": "workday",
+"id": "wd:trimble:TrimbleCareers:R58185",
+"_ts": 1796321924
+},
+{
+"role_title": "Research Intern",
+"company": "Fred Hutchinson Cancer Center",
+"posted_at": "2026-12-03 13:18 ET (first seen)",
+"link": "https://careers-fhcrc.icims.com/jobs/32764/research-intern/job",
+"detected_at": "2026-12-03 13:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "US, WA-Seattle",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "icims",
+"id": "ic:careers-fhcrc:32764",
+"_ts": 1796321924
 }
 ]
