@@ -38682,5 +38682,43 @@
 "source": "oracle",
 "id": "or:emit:CX_2001:94617",
 "_ts": 1796323072
+},
+{
+"role_title": "Earth System Modeling and Data Analyst Intern",
+"company": "Los Alamos National Laboratory",
+"posted_at": "2026-12-03 13:07 ET",
+"link": "https://go.vansh.nyc/1Rw",
+"detected_at": "2026-12-03 13:44 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "United States",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (Permanent Resident)",
+"level": "",
+"score": 71,
+"source": "feed:vansh",
+"id": "fd:vansh:642fb1aa-e246-400c-bdfe-bcdb32c9f365",
+"_ts": 1796323440
+},
+{
+"role_title": "Engineer I Intern, VLA Data",
+"company": "CARIAD",
+"posted_at": "2026-12-03 12:46 ET",
+"link": "https://go.vansh.nyc/1Rx",
+"detected_at": "2026-12-03 13:44 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Mountain View, CA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 30,
+"source": "feed:vansh",
+"id": "fd:vansh:3ba8125e-0393-479c-ad7a-269b541fd8bc",
+"_ts": 1796323440
 }
 ]
