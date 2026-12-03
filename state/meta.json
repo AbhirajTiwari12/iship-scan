@@ -5754,7 +5754,7 @@
 "greenhouse:xai": 50,
 "workday:gen|wd1|careers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 2,
-"workday:gtsgbu|wd3|Careers": 9,
+"workday:gtsgbu|wd3|Careers": 10,
 "workday:lendingclub|wd1|external": 4,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 8,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 2
@@ -5762,26 +5762,25 @@
 "fails_v": 2,
 "last_digest": 1796315526,
 "last_run": {
-"boards": 5081,
-"duration_s": 395.1,
+"boards": 924,
+"duration_s": 185.6,
 "errors": {
-"0": 30,
+"0": 56,
 "403": 1,
-"404": 1,
-"429": 1069
+"429": 329
 },
 "excluded_citizen_only": 0,
-"failed": 1101,
-"immediate": 0,
-"interns": 9209,
-"jobs": 182407,
-"new_alerts": 2,
-"ok": 3980,
-"ran_at": "2026-12-03 12:11 ET",
-"throttled": 1099,
+"failed": 386,
+"immediate": 1,
+"interns": 3819,
+"jobs": 55157,
+"new_alerts": 1,
+"ok": 538,
+"ran_at": "2026-12-03 12:18 ET",
+"throttled": 385,
 "top_boards": 406,
-"top_ok": 367,
-"tracked_intern_postings": 16772
+"top_ok": 361,
+"tracked_intern_postings": 16775
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6454,6 +6453,7 @@
 "icd|corporate": 1796245137,
 "icf|california energy engineer southern": 1796313057,
 "iconiq capital|ai engineering": 1796054974,
+"idaho national laboratory|ai computational science si": 1796318293,
 "idaho national laboratory|development digital twin": 1796091281,
 "iec|analytics cuny data modeling new program sophomore technology york": 1796305108,
 "iec|cuny engineering new program software sophomore technology york": 1796305108,

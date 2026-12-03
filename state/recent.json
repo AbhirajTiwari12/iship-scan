@@ -36174,5 +36174,24 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC6715",
 "_ts": 1796317893
+},
+{
+"role_title": "Computational Science and AI/SI Intern",
+"company": "Idaho National Laboratory",
+"posted_at": "2026-12-02 19:00 ET",
+"link": "https://go.vansh.nyc/1Rs",
+"detected_at": "2026-12-03 12:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "Idaho Falls, ID",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:vansh",
+"id": "fd:vansh:501200c7-e139-4d30-ba9f-ed502d5e0f90",
+"_ts": 1796318293
 }
 ]
