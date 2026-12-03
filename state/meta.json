@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796326302,
 "last_run": {
-"boards": 919,
-"duration_s": 196.6,
+"boards": 5076,
+"duration_s": 425.5,
 "errors": {
-"0": 82,
-"429": 272
+"0": 15,
+"429": 1087
 },
 "excluded_citizen_only": 0,
-"failed": 354,
+"failed": 1102,
 "immediate": 1,
-"interns": 3788,
-"jobs": 55711,
-"new_alerts": 1,
-"ok": 565,
-"ran_at": "2026-12-03 15:27 ET",
-"throttled": 354,
+"interns": 9240,
+"jobs": 182558,
+"new_alerts": 3,
+"ok": 3974,
+"ran_at": "2026-12-03 15:30 ET",
+"throttled": 1102,
 "top_boards": 406,
-"top_ok": 383,
-"tracked_intern_postings": 17211
+"top_ok": 385,
+"tracked_intern_postings": 17216
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6215,6 +6215,7 @@
 "coloplast|design instructional": 1796202102,
 "commence|analyst data health": 1796202102,
 "commerce bank|data science": 1796243530,
+"community health systems|advanced cardiac prn student therapy": 1796329843,
 "cone health|pharmacy student": 1796065046,
 "connectprep|analyst data": 1796324584,
 "conning and|analyst data investment": 1796202102,
@@ -7365,6 +7366,7 @@
 "stantec|civil community development engineering": 1796217902,
 "stantec|civil engineering transportation": 1796228343,
 "stantec|civil engineering water": 1796327039,
+"stantec|electrical engineering water": 1796329843,
 "staples|ai chain data supply": 1796056686,
 "staples|engineer enterprise platforms pricing product software": 1796242230,
 "star dental partners|1st float ft line med msl pool rn service shift": 1796149432,
@@ -7562,6 +7564,7 @@
 "vertiv|engineering software": 1796329048,
 "vibrantz technologies|business intelligence": 1796202818,
 "visa|analytics consulting mba": 1796100942,
+"visa|ashburn associate cybersecurity engineer va": 1796329843,
 "visa|austin engineer systems tx": 1796067769,
 "visa|engineering network security": 1796148187,
 "vizient|commit program purchased services": 1796058959,
@@ -7649,5 +7652,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 57
+"sweep_n": 58
 }
