@@ -41133,5 +41133,43 @@
 "source": "workday",
 "id": "wd:motorolasolutions:careers:Schaumburg, IL (IL01)",
 "_ts": 1796336195
+},
+{
+"role_title": "Environmental Intern (Summer 2027)",
+"company": "Stantec",
+"posted_at": "2026-12-03",
+"link": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009181",
+"detected_at": "2026-12-03 17:23 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Farmington Hills, MI, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:hdhl:CX_1:1009181",
+"_ts": 1796336590
+},
+{
+"role_title": "Product Innovation Undergraduate Intern",
+"company": "PNC Financial Services",
+"posted_at": "2026-12-03 17:23 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-pnc-external-R243459?s=gh-internships-2027",
+"detected_at": "2026-12-03 17:23 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "PA Pittsburgh 15222",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-pnc-external-R243459",
+"_ts": 1796336590
 }
 ]
