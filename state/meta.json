@@ -5753,7 +5753,7 @@
 "greenhouse:xai": 36,
 "workday:gen|wd1|careers": 3,
 "workday:gtsgbu|wd3|Careers": 6,
-"workday:lendingclub|wd1|external": 3,
+"workday:lendingclub|wd1|external": 4,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 6,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 1
 },
@@ -5761,23 +5761,23 @@
 "last_digest": 1796299375,
 "last_run": {
 "boards": 924,
-"duration_s": 194.5,
+"duration_s": 209.5,
 "errors": {
-"0": 77,
-"429": 333
+"0": 65,
+"429": 329
 },
 "excluded_citizen_only": 0,
-"failed": 410,
-"immediate": 0,
-"interns": 3734,
-"jobs": 54563,
-"new_alerts": 0,
-"ok": 514,
-"ran_at": "2026-12-03 07:30 ET",
-"throttled": 410,
+"failed": 394,
+"immediate": 1,
+"interns": 3670,
+"jobs": 54894,
+"new_alerts": 1,
+"ok": 530,
+"ran_at": "2026-12-03 07:59 ET",
+"throttled": 394,
 "top_boards": 406,
-"top_ok": 336,
-"tracked_intern_postings": 16408
+"top_ok": 348,
+"tracked_intern_postings": 16410
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6356,6 +6356,7 @@
 "globalfoundries|advanced dec engineering manufacturing may": 1796259702,
 "globalfoundries|advanced engineering equipment manufacturing process": 1796259702,
 "globalfoundries|circuit design master or phd s": 1796259702,
+"globalfoundries|engineering integration photonics process silicon": 1796302744,
 "globus medical|electrical engineering": 1796251037,
 "globus medical|engineer project": 1796154318,
 "globus medical|engineering mechanical": 1796251037,
@@ -7386,5 +7387,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 24
+"sweep_n": 26
 }
