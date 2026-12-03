@@ -32,6 +32,27 @@ LIMITS = {"greenhouse": 7, "ashby": 10, "lever": 6, "lever_eu": 2, "smartrecruit
 _sems = {}
 _sem_lock = threading.Lock()
 
+# "Top tech" = tiers A+ to B- (~400 companies). Their boards are fetched first, get a second try
+# when throttled, and are never benched for rate limiting.
+TOP_TIERS = ("A+", "A", "A-", "B+", "B", "B-")
+MID_TIERS = ("C+", "C", "C-")
+BIG_CUSTOM = ("amazon", "microsoft", "apple", "google", "eightfold")
+THROTTLED = (429, 503, 0)   # rate limited / overloaded / timeout: says nothing about the board itself
+_cool = {}                  # workday data center -> time until which we back off after a 429
+_strikes = {}               # workday data center -> 429s this pass; past _TRIP we stop asking it
+_TRIP = 25
+_deadline = [float("inf")]  # boards not started by then are skipped (not counted as failures)
+
+
+def rank(c):
+    """0 = top tech, 1 = C tiers + feeds, 2 = big non-tech, 3 = everyone else."""
+    if c["ats"] in BIG_CUSTOM:
+        return 0
+    if c["ats"] == "feed":
+        return 1
+    t = tier_of(c["name"])
+    return 0 if t in TOP_TIERS else 1 if t in MID_TIERS else 2 if t == "G4" else 3
+
 
 def _sem(c):
     k = c["ats"]
@@ -65,11 +86,23 @@ def fmt_et(ts, precision="exact"):
 
 
 def run_board(c):
+    dc = c["token"].split("|")[1] if c["ats"] in ("workday", "workdaysite") else None
     with _sem(c):
+        if time.time() > _deadline[0]:
+            return c, [], 0, 0.0
+        if dc and _strikes.get(dc, 0) >= _TRIP:
+            return c, [], 429, 0.0  # this data center is throttling us hard: skip it for the rest of the pass
+        if dc and _cool.get(dc, 0) > time.time():
+            time.sleep(_cool[dc] - time.time())
         t0 = time.time()
         try:
+            if dc:
+                return c, FETCHERS[c["ats"]](c, pages=c.get("_pages", 2)), None, time.time() - t0
             return c, FETCHERS[c["ats"]](c), None, time.time() - t0
         except HttpError as e:
+            if dc and e.code == 429:
+                _cool[dc] = time.time() + 8  # let this Workday data center breathe
+                _strikes[dc] = _strikes.get(dc, 0) + 1
             return c, [], e.code, time.time() - t0
         except Exception as e:
             return c, [], f"{type(e).__name__}: {str(e)[:80]}", time.time() - t0
@@ -104,27 +137,56 @@ def main():
     fails = meta.setdefault("fails", {})        # board key -> consecutive failures
     sigs = meta.setdefault("sigs", {})          # company|title signature -> ts alerted
     first_ever = not boards
+    if meta.get("fails_v") != 2:
+        # older runs counted Workday 429s as failures and benched ~1,700 healthy boards: forgive them
+        fails = meta["fails"] = {k: v for k, v in fails.items() if not k.startswith(("workday:", "workdaysite:"))}
+        meta["fails_v"] = 2
     # boards that keep failing (private/blocked) are only retried once a day
     hour = int(now // 3600)
     companies = [c for c in companies
                  if fails.get(f"{c['ats']}:{c['token']}", 0) < 6 or (sum(map(ord, c["token"])) + hour) % 24 == 0]
+    # Workday throttles hard, so spend its budget on the companies that matter: tiered boards get
+    # 2 pages (40 newest reqs) every pass; untiered ones get 1 page on every other full sweep.
+    if not a.hot and not a.only:
+        meta["sweep_n"] = meta.get("sweep_n", 0) + 1
+    for c in companies:
+        if c["ats"] in ("workday", "workdaysite"):
+            c["_pages"] = 2 if rank(c) < 3 else 1
+    companies = [c for c in companies if not (c["ats"] in ("workday", "workdaysite") and rank(c) == 3
+                                              and (sum(map(ord, c["token"])) + meta.get("sweep_n", 0)) % 2)]
+    companies.sort(key=rank)  # the pool runs FIFO: top tech goes first
 
     # ------------------------------------------------------------ fetch all
-    candidates, stats = [], {"boards": len(companies), "ok": 0, "failed": 0, "jobs": 0, "interns": 0}
+    candidates, stats = [], {"boards": len(companies), "ok": 0, "failed": 0, "jobs": 0, "interns": 0,
+                             "top_boards": sum(1 for c in companies if rank(c) == 0), "top_ok": 0, "throttled": 0}
     errors, dead = {}, []
+    # hot passes run every ~3 min, full sweeps every ~15: never let throttling stretch a pass past that
+    _deadline[0] = now + (110 if a.hot else 600)
     with ThreadPoolExecutor(a.workers) as ex:
-        futs = [ex.submit(run_board, c) for c in companies]
-        for f in as_completed(futs):
-            c, jobs, err, dt = f.result()
+        results = [f.result() for f in as_completed([ex.submit(run_board, c) for c in companies])]
+        # top-tech boards that were throttled get a second, gentler try once the burst is over
+        retry = {id(c) for c, _, err, _ in results if err in THROTTLED and rank(c) == 0}
+        if retry:
+            time.sleep(10)
+            _strikes.clear()
+            _deadline[0] = time.time() + 40
+            with ThreadPoolExecutor(4) as ex2:
+                again = list(ex2.map(run_board, [c for c, _, _, _ in results if id(c) in retry]))
+            results = [r for r in results if id(r[0]) not in retry] + again
+        for c, jobs, err, dt in results:
             bk = f"{c['ats']}:{c['token']}"
             if err is not None:
                 stats["failed"] += 1
-                fails[bk] = fails.get(bk, 0) + 1
+                if err in THROTTLED:
+                    stats["throttled"] += 1
+                else:
+                    fails[bk] = fails.get(bk, 0) + 1
                 errors[str(err)] = errors.get(str(err), 0) + 1
                 if err in (404, 400, 410, 422):
                     dead.append(bk)
                 continue
             stats["ok"] += 1
+            stats["top_ok"] += rank(c) == 0
             fails.pop(bk, None)
             baseline = bk not in boards
             boards.setdefault(bk, int(now))

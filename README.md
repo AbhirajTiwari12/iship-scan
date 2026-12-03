@@ -81,5 +81,11 @@ No dependencies beyond Python 3.9+.
 
 ## Maintenance
 - `refresh-companies` workflow (weekly) mines new boards and probes for tiered companies without one.
-- Boards that fail 6 times in a row are retried only once a day.
+- Boards that fail 6 times in a row are retried only once a day. Rate limiting (HTTP 429/503) and
+  timeouts don't count as failures, so throttled boards are never benched.
+- **Top tech first:** boards of tier A+ to B− companies (~400 boards, plus Amazon/Microsoft/Apple/Google)
+  are fetched first in every pass and get a second try if throttled. The page header shows how many of
+  them scanned OK. Workday throttles hardest, so tiered Workday boards get 2 pages per pass, untiered ones
+  1 page every other full sweep, and a Workday data center that keeps returning 429 is skipped for the
+  rest of the pass. Hot passes stop starting new boards after ~2 minutes.
 - Turn off issue notifications by setting `NOTIFY_ISSUES: "0"` in `.github/workflows/scan.yml`.

@@ -104,7 +104,7 @@ h2.trk{font-size:18px;margin:34px 0 4px;padding-bottom:4px;border-bottom:2px sol
 <div id="list"></div></main><script>
 const DATA=__DATA__, GROUPS=__GROUPS__, TRACKS=__TRACKS__, ORDER=[1,0,2,3,4], NOW=__NOW__, STATS=__STATS__;
 const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-$('meta').textContent=`Last scan ${STATS.ran_at} · ${STATS.ok}/${STATS.boards} boards OK · ${STATS.tracked_intern_postings} intern postings tracked · raw data: alerts.csv`;
+$('meta').textContent=`Last scan ${STATS.ran_at} · ${STATS.ok}/${STATS.boards} boards OK${STATS.top_boards?` · top-tech boards ${STATS.top_ok}/${STATS.top_boards} OK`:''} · ${STATS.tracked_intern_postings} intern postings tracked · raw data: alerts.csv`;
 [...new Set(DATA.map(r=>r.category))].sort().forEach(c=>{const o=document.createElement('option');o.textContent=c;$('cat').appendChild(o)});
 function age(ts){const m=Math.max(0,Math.round((Date.now()/1000-ts)/60));return m<60?m+'m ago':m<1440?(m/60).toFixed(1)+'h ago':Math.round(m/1440)+'d ago'}
 const IDEAL=['B+','B','B-','C+','C','C-'], REACH=['A+','A','A-'];
