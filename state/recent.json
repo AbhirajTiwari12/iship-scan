@@ -38986,5 +38986,24 @@
 "source": "oracle",
 "id": "or:hdhl:CX_1:1007441",
 "_ts": 1796327039
+},
+{
+"role_title": "Pharmacy/Pharmacist Graduate Intern",
+"company": "Kroger",
+"posted_at": "2026-12-03 14:53 ET (first seen)",
+"link": "https://zapply.jobs/l/d/oracle-kroger-259109?s=gh-internships-2027",
+"detected_at": "2026-12-03 14:53 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Fishers, IN, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "MS",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-259109",
+"_ts": 1796327609
 }
 ]

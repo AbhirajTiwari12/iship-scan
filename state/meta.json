@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 50,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 51,
 "ashby:cursor": 45,
 "ashby:limble": 10,
 "greenhouse:apolloio": 6,
@@ -5771,24 +5771,24 @@
 "last_digest": 1796326302,
 "last_run": {
 "boards": 920,
-"duration_s": 191.6,
+"duration_s": 197.1,
 "errors": {
-"0": 319,
+"0": 48,
 "404": 1,
-"429": 105
+"429": 328
 },
-"excluded_citizen_only": 1,
-"failed": 425,
+"excluded_citizen_only": 0,
+"failed": 377,
 "immediate": 0,
-"interns": 2170,
-"jobs": 51518,
-"new_alerts": 0,
-"ok": 495,
-"ran_at": "2026-12-03 14:50 ET",
-"throttled": 424,
+"interns": 3838,
+"jobs": 55510,
+"new_alerts": 1,
+"ok": 543,
+"ran_at": "2026-12-03 14:53 ET",
+"throttled": 376,
 "top_boards": 406,
-"top_ok": 359,
-"tracked_intern_postings": 17182
+"top_ok": 365,
+"tracked_intern_postings": 17185
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6658,6 +6658,7 @@
 "kraft heinz|analytical labs": 1796053358,
 "kraft heinz|d r technologist": 1796279464,
 "kroger|chain engineering supply": 1796058348,
+"kroger|graduate pharmacist pharmacy": 1796327609,
 "kroger|pharmacist pharmacy student": 1796136965,
 "kroger|pharmacy pharmcst": 1796099832,
 "kroll|acquisitions junior mergers": 1796050557,
