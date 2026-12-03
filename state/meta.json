@@ -5758,24 +5758,23 @@
 "last_digest": 1796267142,
 "last_run": {
 "boards": 925,
-"duration_s": 213.9,
+"duration_s": 180.9,
 "errors": {
-"0": 59,
-"403": 1,
-"429": 321
+"0": 385,
+"429": 44
 },
 "excluded_citizen_only": 0,
-"failed": 381,
+"failed": 429,
 "immediate": 1,
-"interns": 3599,
-"jobs": 55265,
+"interns": 2235,
+"jobs": 51721,
 "new_alerts": 1,
-"ok": 544,
-"ran_at": "2026-12-03 02:01 ET",
-"throttled": 380,
+"ok": 496,
+"ran_at": "2026-12-03 02:08 ET",
+"throttled": 429,
 "top_boards": 406,
-"top_ok": 366,
-"tracked_intern_postings": 16311
+"top_ok": 363,
+"tracked_intern_postings": 16313
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7109,7 +7108,7 @@
 "solidigm|engineer process": 1796003473,
 "somnigroup|analytics market": 1796169894,
 "sonoco|high launch plugs reels school sonoco tiger": 1796151086,
-"sony|ai content creation generative on protective research": 1796254462,
+"sony|ai content creation generative on protective research": 1796281725,
 "space dynamics laboratory|optical quantum technician": 1796083678,
 "splc|data development integrity systems": 1796083678,
 "ss and c|operations": 1796071732,
