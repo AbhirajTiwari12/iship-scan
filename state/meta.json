@@ -5762,24 +5762,24 @@
 "fails_v": 2,
 "last_digest": 1796315526,
 "last_run": {
-"boards": 4889,
-"duration_s": 367.3,
+"boards": 923,
+"duration_s": 200.6,
 "errors": {
-"0": 37,
-"429": 898
+"0": 47,
+"429": 334
 },
 "excluded_citizen_only": 0,
-"failed": 935,
+"failed": 381,
 "immediate": 1,
-"interns": 9191,
-"jobs": 179094,
-"new_alerts": 2,
-"ok": 3954,
-"ran_at": "2026-12-03 11:52 ET",
-"throttled": 935,
+"interns": 3859,
+"jobs": 55511,
+"new_alerts": 1,
+"ok": 542,
+"ran_at": "2026-12-03 11:58 ET",
+"throttled": 381,
 "top_boards": 406,
-"top_ok": 357,
-"tracked_intern_postings": 16759
+"top_ok": 358,
+"tracked_intern_postings": 16763
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6691,7 +6691,7 @@
 "mars|food greenville mars mississippi quality safety": 1796146428,
 "marvell|ai applied ml ms research scientist": 1796080345,
 "marvell|bs design digital ic": 1796283542,
-"marvell|bs design hardware verification": 1796316735,
+"marvell|bs design hardware verification": 1796317106,
 "marvell|bs reliability": 1796141278,
 "mastercard|city customer delivery mexico product": 1796280751,
 "mayo clinic|ai computational pathology": 1796237785,
