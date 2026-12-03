@@ -35357,5 +35357,24 @@
 "source": "feed:theoxiong",
 "id": "fd:theoxiong:https://swejoblists.com/jobs/ecc-design-engineering-intern-sk-hynix-memory-solution-51935",
 "_ts": 1796309775
+},
+{
+"role_title": "Data Engineering Intern",
+"company": "Shure",
+"posted_at": "2026-12-03 10:07 ET",
+"link": "https://go.vansh.nyc/1Rm",
+"detected_at": "2026-12-03 10:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Niles, IL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "feed:vansh",
+"id": "fd:vansh:b21b8b21-b908-4fd9-a9b0-bee7b5280c83",
+"_ts": 1796310701
 }
 ]

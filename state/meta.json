@@ -5762,23 +5762,23 @@
 "last_digest": 1796310107,
 "last_run": {
 "boards": 924,
-"duration_s": 201.9,
+"duration_s": 178.6,
 "errors": {
-"0": 85,
-"429": 340
+"0": 79,
+"429": 338
 },
 "excluded_citizen_only": 0,
-"failed": 425,
+"failed": 417,
 "immediate": 0,
-"interns": 3730,
-"jobs": 51467,
-"new_alerts": 0,
-"ok": 499,
-"ran_at": "2026-12-03 10:01 ET",
-"throttled": 425,
+"interns": 3858,
+"jobs": 54578,
+"new_alerts": 1,
+"ok": 507,
+"ran_at": "2026-12-03 10:11 ET",
+"throttled": 417,
 "top_boards": 406,
-"top_ok": 336,
-"tracked_intern_postings": 16649
+"top_ok": 334,
+"tracked_intern_postings": 16653
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7153,6 +7153,7 @@
 "shield ai|6342 engineering hardware software test": 1796232149,
 "shield ai|6382 electrical engineering hardware june test": 1796254272,
 "shield ai|electrical engineering hardware test": 1796269078,
+"shure|data engineering": 1796310701,
 "sia partners|advisory ai cio consultant data final year": 1796116412,
 "sia partners|banking consultant final year": 1796117126,
 "sia partners|consultant final management year": 1796132735,
