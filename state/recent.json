@@ -32583,5 +32583,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/sr-SmithsGroup2-744000164946949",
 "_ts": 1796271315
+},
+{
+"role_title": "R&D Technologist Intern",
+"company": "Kraft Heinz",
+"posted_at": "2026-12-02 23:25 ET (first seen)",
+"link": "https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers/job/Nijmegen/R-D-Technologist-Intern_R-109006-1",
+"detected_at": "2026-12-02 23:25 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Nijmegen",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:heinz:KraftHeinz_Careers:R-109006",
+"_ts": 1796271936
 }
 ]
