@@ -39024,5 +39024,24 @@
 "source": "workday",
 "id": "wd:ms:private:JR046032",
 "_ts": 1796327808
+},
+{
+"role_title": "Mechanical Engineering Intern",
+"company": "Curtiss-Wright Corporation",
+"posted_at": "2026-12-03 14:59 ET (first seen)",
+"link": "https://curtisswright.wd1.myworkdayjobs.com/cw_external_career_site/job/US-NY-East-Farmingdale-TR/Mechanical-Engineering-Intern_JR14453",
+"detected_at": "2026-12-03 14:59 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Other Eng",
+"location": "US-NY-East Farmingdale (TR)",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 50,
+"source": "workday",
+"id": "wd:curtisswright:cw_external_career_site:JR14453",
+"_ts": 1796327996
 }
 ]

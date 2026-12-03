@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 52,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
 "ashby:cursor": 45,
 "ashby:limble": 10,
 "greenhouse:apolloio": 6,
@@ -5771,24 +5771,24 @@
 "last_digest": 1796326302,
 "last_run": {
 "boards": 920,
-"duration_s": 183.8,
+"duration_s": 205.0,
 "errors": {
-"0": 326,
+"0": 327,
 "404": 1,
-"429": 112
+"429": 100
 },
 "excluded_citizen_only": 0,
-"failed": 439,
-"immediate": 1,
-"interns": 2180,
-"jobs": 51211,
+"failed": 428,
+"immediate": 0,
+"interns": 2247,
+"jobs": 51546,
 "new_alerts": 1,
-"ok": 481,
-"ran_at": "2026-12-03 14:56 ET",
-"throttled": 438,
+"ok": 492,
+"ran_at": "2026-12-03 14:59 ET",
+"throttled": 427,
 "top_boards": 406,
-"top_ok": 353,
-"tracked_intern_postings": 17186
+"top_ok": 351,
+"tracked_intern_postings": 17187
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6232,6 +6232,7 @@
 "crowdstrike|engineering falcon guardian product": 1796317311,
 "crowe|improvement performance": 1796067589,
 "curtiss wright|engineer systems": 1796169894,
+"curtiss wright|engineering mechanical": 1796327996,
 "curtiss wright|engineering systems": 1796140004,
 "cushman and wakefield|": 1796162245,
 "cushman and wakefield|eic": 1796058348,
