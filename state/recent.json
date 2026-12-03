@@ -41114,5 +41114,24 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2727295",
 "_ts": 1796335427
+},
+{
+"role_title": "Data Scientist Intern (Summer 2027 Internship Program)",
+"company": "Motorola Solutions",
+"posted_at": "2026-12-03 17:16 ET (first seen)",
+"link": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Schaumburg-IL/Data-Scientist-Intern--Summer-2027-Internship-Program-_R71024",
+"detected_at": "2026-12-03 17:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Schaumburg, IL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:motorolasolutions:careers:Schaumburg, IL (IL01)",
+"_ts": 1796336195
 }
 ]

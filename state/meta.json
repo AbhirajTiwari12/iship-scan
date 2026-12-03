@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796331934,
 "last_run": {
-"boards": 4886,
-"duration_s": 392.8,
+"boards": 919,
+"duration_s": 193.4,
 "errors": {
-"0": 32,
-"429": 907
+"0": 312,
+"429": 110
 },
 "excluded_citizen_only": 0,
-"failed": 939,
-"immediate": 2,
-"interns": 9045,
-"jobs": 181802,
-"new_alerts": 3,
-"ok": 3947,
-"ran_at": "2026-12-03 17:03 ET",
-"throttled": 939,
+"failed": 422,
+"immediate": 1,
+"interns": 2200,
+"jobs": 51726,
+"new_alerts": 1,
+"ok": 497,
+"ran_at": "2026-12-03 17:16 ET",
+"throttled": 422,
 "top_boards": 406,
-"top_ok": 363,
-"tracked_intern_postings": 17435
+"top_ok": 366,
+"tracked_intern_postings": 17441
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6928,6 +6928,7 @@
 "moss and associates|conversion ii safety technician": 1796154318,
 "motorola solutions|analyst program soc": 1796161077,
 "motorola solutions|chicago cyber hybrid security": 1796258097,
+"motorola solutions|data program scientist": 1796336195,
 "motorola solutions|engineer presales systems": 1796251967,
 "motorola|analyst program soc": 1796161077,
 "motorola|analyst soc": 1796165016,
