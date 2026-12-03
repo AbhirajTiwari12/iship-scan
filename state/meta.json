@@ -5762,24 +5762,24 @@
 "fails_v": 2,
 "last_digest": 1796310107,
 "last_run": {
-"boards": 5080,
-"duration_s": 411.9,
+"boards": 924,
+"duration_s": 196.7,
 "errors": {
-"0": 13,
-"429": 1082
+"0": 318,
+"429": 86
 },
 "excluded_citizen_only": 0,
-"failed": 1095,
-"immediate": 1,
-"interns": 9272,
-"jobs": 182726,
-"new_alerts": 3,
-"ok": 3985,
-"ran_at": "2026-12-03 10:44 ET",
-"throttled": 1095,
+"failed": 404,
+"immediate": 0,
+"interns": 2275,
+"jobs": 52415,
+"new_alerts": 1,
+"ok": 520,
+"ran_at": "2026-12-03 10:50 ET",
+"throttled": 404,
 "top_boards": 406,
-"top_ok": 385,
-"tracked_intern_postings": 16695
+"top_ok": 379,
+"tracked_intern_postings": 16697
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6444,7 +6444,7 @@
 "hyundai|design hdca integrated solutions": 1796232149,
 "icapital network|investments pre technology": 1796307701,
 "icd|corporate": 1796245137,
-"icf|california energy engineer southern": 1796258097,
+"icf|california energy engineer southern": 1796313057,
 "iconiq capital|ai engineering": 1796054974,
 "idaho national laboratory|development digital twin": 1796091281,
 "iec|analytics cuny data modeling new program sophomore technology york": 1796305108,
