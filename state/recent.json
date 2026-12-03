@@ -32317,5 +32317,43 @@
 "source": "workday",
 "id": "wd:hpe:jobsathpe:1216636",
 "_ts": 1796267323
+},
+{
+"role_title": "Student Worker (Recs- Tennis)",
+"company": "Texas A&M International University",
+"posted_at": "2026-12-02 22:17 ET (first seen)",
+"link": "https://tamus.wd1.myworkdayjobs.com/TAMIU_Student_Employment/job/Laredo-TX/Student-Worker--Recs--Tennis-_R-099266",
+"detected_at": "2026-12-02 22:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Laredo, TX",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "workday",
+"id": "wd:tamus:TAMIU_Student_Employment:R-099266",
+"_ts": 1796267862
+},
+{
+"role_title": "Engineering Co-op",
+"company": "Synthomer",
+"posted_at": "2026-12-02 22:17 ET (first seen)",
+"link": "https://synthomer.wd3.myworkdayjobs.com/synthomercareers/job/US-OH-Mogadore-Pilot-Plant/Engineering-Co-op_R7481",
+"detected_at": "2026-12-02 22:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "US OH Mogadore Pilot Plant",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:synthomer:synthomercareers:R7481",
+"_ts": 1796267862
 }
 ]
