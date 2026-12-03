@@ -5754,7 +5754,7 @@
 "greenhouse:xai": 50,
 "workday:gen|wd1|careers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 2,
-"workday:gtsgbu|wd3|Careers": 7,
+"workday:gtsgbu|wd3|Careers": 8,
 "workday:lendingclub|wd1|external": 4,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 8,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 2
@@ -5763,24 +5763,24 @@
 "last_digest": 1796315526,
 "last_run": {
 "boards": 924,
-"duration_s": 195.4,
+"duration_s": 188.0,
 "errors": {
-"0": 55,
+"0": 50,
 "403": 1,
-"429": 327
+"429": 331
 },
 "excluded_citizen_only": 0,
-"failed": 383,
+"failed": 382,
 "immediate": 1,
-"interns": 3697,
-"jobs": 52764,
+"interns": 3832,
+"jobs": 55388,
 "new_alerts": 1,
-"ok": 541,
-"ran_at": "2026-12-03 12:01 ET",
-"throttled": 382,
+"ok": 542,
+"ran_at": "2026-12-03 12:08 ET",
+"throttled": 381,
 "top_boards": 406,
-"top_ok": 353,
-"tracked_intern_postings": 16764
+"top_ok": 364,
+"tracked_intern_postings": 16769
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7458,6 +7458,7 @@
 "western alliance|business columbus escrow oh services technology": 1796142476,
 "western alliance|cre houston residential tx": 1796241747,
 "western and southern financial|artificial developer full intelligence year": 1796149863,
+"western digital|engineer film material processes scientist thin": 1796317701,
 "westfield|data science": 1796305108,
 "wexinc|engineer software": 1796061722,
 "wex|engineer software": 1796058348,

@@ -36117,5 +36117,24 @@
 "source": "workday",
 "id": "wd:crowdstrike:crowdstrikecareers:R30622",
 "_ts": 1796317311
+},
+{
+"role_title": "Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer",
+"company": "Western Digital",
+"posted_at": "2026-12-03 12:06 ET",
+"link": "https://jobs.smartrecruiters.com/WesternDigital/744000165094193",
+"detected_at": "2026-12-03 12:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Fremont, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "smartrecruiters",
+"id": "sr:WesternDigital:744000165094193",
+"_ts": 1796317701
 }
 ]
