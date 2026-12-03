@@ -33457,5 +33457,24 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers2:2604827",
 "_ts": 1796283542
+},
+{
+"role_title": "[SO] IT Security Governance Intern",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-03 02:31 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000164965819",
+"detected_at": "2026-12-03 02:42 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Thành phố Hồ Chí Minh, Hồ Chí Minh, VN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000164965819",
+"_ts": 1796283754
 }
 ]

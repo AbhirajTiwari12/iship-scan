@@ -5744,7 +5744,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 38,
 "ashby:cursor": 45,
-"ashby:limble": 2,
+"ashby:limble": 3,
 "greenhouse:shein": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tatari": 6,
@@ -5759,25 +5759,25 @@
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
-"boards": 925,
-"duration_s": 207.7,
+"boards": 5083,
+"duration_s": 346.4,
 "errors": {
-"0": 60,
-"422": 1,
-"429": 338
+"0": 40,
+"404": 1,
+"429": 1134
 },
 "excluded_citizen_only": 0,
-"failed": 399,
-"immediate": 1,
-"interns": 3585,
-"jobs": 54734,
+"failed": 1175,
+"immediate": 0,
+"interns": 8869,
+"jobs": 180526,
 "new_alerts": 1,
-"ok": 526,
-"ran_at": "2026-12-03 02:39 ET",
-"throttled": 398,
+"ok": 3908,
+"ran_at": "2026-12-03 02:42 ET",
+"throttled": 1174,
 "top_boards": 406,
 "top_ok": 355,
-"tracked_intern_postings": 16333
+"tracked_intern_postings": 16334
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6948,6 +6948,7 @@
 "robert bosch venture capital|d diversity equity f global governance inclusion m recruiting": 1796130354,
 "robert bosch venture capital|data engineer": 1796198115,
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
+"robert bosch venture capital|governance it security so": 1796283754,
 "robert bosch venture capital|painter": 1796046505,
 "robert bosch venture capital|sales technical": 1796121641,
 "robinhood|affairs external": 1796112416,
@@ -7367,5 +7368,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 3
+"sweep_n": 4
 }
