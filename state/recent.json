@@ -32279,5 +32279,24 @@
 "source": "workday",
 "id": "wd:phinia:PHINIA_Careers:R2026-0876",
 "_ts": 1796266751
+},
+{
+"role_title": "EID Intern/ Engineering",
+"company": "GE Healthcare",
+"posted_at": "2026-12-02 22:05 ET (first seen)",
+"link": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Ciudad-Juarez/EID-Intern--Engineering_R4050362-1",
+"detected_at": "2026-12-02 22:05 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Ciudad Juarez",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "workday",
+"id": "wd:gehc:GEHC_ExternalSite:R4050362",
+"_ts": 1796267142
 }
 ]
