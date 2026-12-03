@@ -5745,13 +5745,13 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 38,
 "ashby:cursor": 45,
 "ashby:limble": 6,
-"greenhouse:apolloio": 2,
+"greenhouse:apolloio": 3,
 "greenhouse:shein": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
 "greenhouse:udemy": 31,
-"greenhouse:xai": 37,
+"greenhouse:xai": 42,
 "workday:gen|wd1|careers": 4,
 "workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 4,
@@ -5761,25 +5761,25 @@
 "fails_v": 2,
 "last_digest": 1796304764,
 "last_run": {
-"boards": 4892,
-"duration_s": 485.0,
+"boards": 5082,
+"duration_s": 382.8,
 "errors": {
-"0": 66,
+"0": 65,
 "404": 2,
-"429": 948
+"429": 1153
 },
 "excluded_citizen_only": 0,
-"failed": 1016,
+"failed": 1220,
 "immediate": 0,
-"interns": 8955,
-"jobs": 179829,
+"interns": 8989,
+"jobs": 179424,
 "new_alerts": 1,
-"ok": 3876,
-"ran_at": "2026-12-03 09:00 ET",
-"throttled": 1014,
+"ok": 3862,
+"ran_at": "2026-12-03 09:21 ET",
+"throttled": 1218,
 "top_boards": 407,
-"top_ok": 330,
-"tracked_intern_postings": 16582
+"top_ok": 328,
+"tracked_intern_postings": 16587
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6436,6 +6436,7 @@
 "hy vee|design instructional": 1796305108,
 "hyundai motor|prototype ux": 1796256397,
 "hyundai|design hdca integrated solutions": 1796232149,
+"icapital network|investments pre technology": 1796307701,
 "icd|corporate": 1796245137,
 "icf|california energy engineer southern": 1796258097,
 "iconiq capital|ai engineering": 1796054974,
@@ -7456,5 +7457,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 31
+"sweep_n": 32
 }
