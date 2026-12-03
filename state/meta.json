@@ -5744,7 +5744,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 38,
 "ashby:cursor": 45,
-"ashby:limble": 4,
+"ashby:limble": 5,
 "greenhouse:shein": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tatari": 6,
@@ -5760,23 +5760,23 @@
 "last_digest": 1796267142,
 "last_run": {
 "boards": 924,
-"duration_s": 207.7,
+"duration_s": 191.0,
 "errors": {
-"0": 85,
-"429": 344
+"0": 90,
+"429": 342
 },
 "excluded_citizen_only": 0,
-"failed": 429,
+"failed": 432,
 "immediate": 0,
-"interns": 3511,
-"jobs": 53838,
+"interns": 3546,
+"jobs": 53692,
 "new_alerts": 1,
-"ok": 495,
-"ran_at": "2026-12-03 03:03 ET",
-"throttled": 429,
+"ok": 492,
+"ran_at": "2026-12-03 03:15 ET",
+"throttled": 432,
 "top_boards": 406,
-"top_ok": 328,
-"tracked_intern_postings": 16338
+"top_ok": 329,
+"tracked_intern_postings": 16349
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6871,6 +6871,7 @@
 "pricewaterhousecoopers pwc|assurance midwest": 1796145976,
 "pricewaterhousecoopers pwc|data engineering local salt state tax": 1796144753,
 "pricewaterhousecoopers pwc|limassol nicosia programme": 1795995225,
+"pricewaterhousecoopers|data engineering local salt state tax": 1796285743,
 "prime controls|engineering": 1796153155,
 "primient|environmental health safety": 1796154318,
 "prior labs|associate new visiting york": 1796275559,
@@ -7368,5 +7369,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 5
+"sweep_n": 6
 }
