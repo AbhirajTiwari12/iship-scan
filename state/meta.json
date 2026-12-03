@@ -5744,7 +5744,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 38,
 "ashby:cursor": 45,
-"ashby:limble": 3,
+"ashby:limble": 4,
 "greenhouse:shein": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tatari": 6,
@@ -5752,32 +5752,31 @@
 "greenhouse:udemy": 31,
 "greenhouse:xai": 36,
 "workday:gen|wd1|careers": 1,
-"workday:gtsgbu|wd3|Careers": 5,
+"workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 1,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 2
 },
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
-"boards": 925,
-"duration_s": 199.8,
+"boards": 924,
+"duration_s": 207.7,
 "errors": {
-"0": 52,
-"403": 1,
-"429": 334
+"0": 85,
+"429": 344
 },
 "excluded_citizen_only": 0,
-"failed": 387,
+"failed": 429,
 "immediate": 0,
-"interns": 3644,
-"jobs": 55218,
-"new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-03 02:48 ET",
-"throttled": 386,
+"interns": 3511,
+"jobs": 53838,
+"new_alerts": 1,
+"ok": 495,
+"ran_at": "2026-12-03 03:03 ET",
+"throttled": 429,
 "top_boards": 406,
-"top_ok": 356,
-"tracked_intern_postings": 16335
+"top_ok": 328,
+"tracked_intern_postings": 16338
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6322,6 +6321,7 @@
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|services": 1796120921,
 "genentech|ai aidd discovery drug": 1796275368,
+"genentech|ai discovery drug": 1796285000,
 "genentech|bioanalytical sciences": 1796275368,
 "genentech|discovery molecule pharmaceutics synthetic": 1796275368,
 "genentech|medicine translational": 1796084464,
@@ -7368,5 +7368,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 4
+"sweep_n": 5
 }
