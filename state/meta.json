@@ -5754,29 +5754,29 @@
 "workday:gen|wd1|careers": 2,
 "workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 1,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 4
+"workday:marmon|wd501|Marmon_MSIP_Internships": 5
 },
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
 "boards": 924,
-"duration_s": 192.9,
+"duration_s": 188.5,
 "errors": {
-"0": 80,
-"429": 339
+"0": 54,
+"429": 317
 },
 "excluded_citizen_only": 0,
-"failed": 419,
+"failed": 371,
 "immediate": 0,
-"interns": 3584,
-"jobs": 54254,
-"new_alerts": 0,
-"ok": 505,
-"ran_at": "2026-12-03 04:11 ET",
-"throttled": 419,
+"interns": 3739,
+"jobs": 55676,
+"new_alerts": 1,
+"ok": 553,
+"ran_at": "2026-12-03 04:20 ET",
+"throttled": 371,
 "top_boards": 406,
-"top_ok": 335,
-"tracked_intern_postings": 16359
+"top_ok": 371,
+"tracked_intern_postings": 16363
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5930,6 +5930,7 @@
 "astrazeneca|she": 1796248580,
 "at and t|cybersecurity": 1796065968,
 "atalanta|design": 1796051673,
+"atalanta|phd researcher software understanding": 1796289638,
 "ati|design engineering": 1796202102,
 "atkinsrealis|emergency management resilience": 1796139070,
 "atkinsrealis|engineering its systems": 1796051673,
@@ -7369,5 +7370,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 10
+"sweep_n": 11
 }

@@ -33571,5 +33571,24 @@
 "source": "workday",
 "id": "wd:roche:ROG-A2O-GENE:202611-130716",
 "_ts": 1796285946
+},
+{
+"role_title": "Software Understanding Researcher (PhD Internship)",
+"company": "Atalanta",
+"posted_at": "2026-12-03",
+"link": "https://jobs.ashbyhq.com/atalanta/c65215c6-9f9e-4521-895a-0a00f73d3e9b",
+"detected_at": "2026-12-03 04:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Washington, DC",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "PhD",
+"score": 35,
+"source": "feed:applyguy",
+"id": "fd:applyguy:1fdd634c-d975-482f-a4e9-7e9cdea23afc",
+"_ts": 1796289638
 }
 ]
