@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796337160,
 "last_run": {
-"boards": 919,
-"duration_s": 176.6,
+"boards": 5076,
+"duration_s": 331.3,
 "errors": {
-"0": 60,
-"429": 333
+"0": 39,
+"429": 1123
 },
 "excluded_citizen_only": 0,
-"failed": 393,
-"immediate": 1,
-"interns": 3773,
-"jobs": 54857,
+"failed": 1162,
+"immediate": 0,
+"interns": 9074,
+"jobs": 180763,
 "new_alerts": 1,
-"ok": 526,
-"ran_at": "2026-12-03 17:41 ET",
-"throttled": 393,
+"ok": 3914,
+"ran_at": "2026-12-03 17:50 ET",
+"throttled": 1162,
 "top_boards": 406,
-"top_ok": 351,
-"tracked_intern_postings": 17452
+"top_ok": 357,
+"tracked_intern_postings": 17460
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5872,6 +5872,7 @@
 "allstate insurance|allstate foundation": 1796056686,
 "allstate|allstate foundation": 1796069678,
 "allstate|allstate solutions technology": 1796319013,
+"amazon com services|admin engineer robotics system": 1796338225,
 "amazon|admin engineer robotics system": 1796337675,
 "amazon|developer engineer software": 1796081814,
 "amcor|building engineering systems": 1796159980,
@@ -7737,5 +7738,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 67
+"sweep_n": 68
 }

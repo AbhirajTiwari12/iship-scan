@@ -41209,5 +41209,24 @@
 "source": "amazon",
 "id": "amzn:10620592",
 "_ts": 1796337675
+},
+{
+"role_title": "Robotics - System Admin Engineer Intern 2027",
+"company": "Amazon.com Services LLC",
+"posted_at": "2026-12-03 17:50 ET (first seen)",
+"link": "https://zapply.jobs/l/d/amazon-711be6eb-d795-4ab7-b6a7-c6ac0082ff03?s=gh-internships-2027",
+"detected_at": "2026-12-03 17:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Austin, TX",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/amazon-711be6eb-d795-4ab7-b6a7-c6ac0082ff03",
+"_ts": 1796338225
 }
 ]
