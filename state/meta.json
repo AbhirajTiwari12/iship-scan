@@ -5744,7 +5744,8 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 38,
 "ashby:cursor": 45,
-"greenhouse:shein": 4,
+"ashby:limble": 1,
+"greenhouse:shein": 5,
 "greenhouse:tanium": 6,
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
@@ -5757,24 +5758,25 @@
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
-"boards": 925,
-"duration_s": 180.9,
+"boards": 5084,
+"duration_s": 387.4,
 "errors": {
-"0": 385,
-"429": 44
+"0": 41,
+"404": 2,
+"429": 1095
 },
-"excluded_citizen_only": 0,
-"failed": 429,
-"immediate": 1,
-"interns": 2235,
-"jobs": 51721,
-"new_alerts": 1,
-"ok": 496,
-"ran_at": "2026-12-03 02:08 ET",
-"throttled": 429,
+"excluded_citizen_only": 1,
+"failed": 1138,
+"immediate": 2,
+"interns": 8994,
+"jobs": 181638,
+"new_alerts": 5,
+"ok": 3946,
+"ran_at": "2026-12-03 02:11 ET",
+"throttled": 1136,
 "top_boards": 406,
-"top_ok": 363,
-"tracked_intern_postings": 16313
+"top_ok": 360,
+"tracked_intern_postings": 16322
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6264,7 +6266,7 @@
 "federal home loan bank of indianapolis|analytics engineer": 1796141278,
 "federal reserve system|c generalist p": 1796146428,
 "fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1796201448,
+"fedex freight|apprentice city driver": 1796281910,
 "fedex freight|apprentice driver road": 1796201448,
 "first premier bank|development premier software": 1796224899,
 "first premier bank|development software": 1796225524,
@@ -6811,7 +6813,7 @@
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
 "nvidia|ai engineer inference software systems": 1796254462,
-"nvidia|ai engineering inference software systems": 1796281100,
+"nvidia|ai engineering inference software systems": 1796281910,
 "nvidia|analog circuit designer mixed rdss signal": 1796095108,
 "nvidia|automotive developer drive management nvidia relationship": 1796102885,
 "nvidia|business innovation operations services software": 1796102885,
@@ -6830,6 +6832,8 @@
 "paccar|advanced automated controls diagnostics vehicle": 1796081814,
 "paccar|electrical engineering validation": 1796081814,
 "pae|dod engineering skillbridge software": 1796165016,
+"palantir|deployed engineer forward government software": 1796281910,
+"palantir|engineer infrastructure production software": 1796281910,
 "parsons|computer robotics vision": 1796149252,
 "parsons|engineer structural": 1796270955,
 "parsons|engineering planning traffic transportation": 1796075264,
@@ -7167,7 +7171,8 @@
 "tesla|engineering manufacturing test": 1796169894,
 "texas a and m university system|i student worker": 1796060044,
 "texas a and m university|recs student tennis worker": 1796267862,
-"texas capital bank|technology": 1796254462,
+"texas capital bank|analyst class ib": 1796281910,
+"texas capital bank|technology": 1796281910,
 "texas instruments|ai edge engineer systems": 1796083678,
 "texas instruments|ai edge engineering systems": 1796063947,
 "texas instruments|design digital engineering verification": 1796153155,
@@ -7358,5 +7363,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 1
+"sweep_n": 2
 }
