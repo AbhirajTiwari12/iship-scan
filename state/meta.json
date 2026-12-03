@@ -5762,24 +5762,24 @@
 "fails_v": 2,
 "last_digest": 1796310107,
 "last_run": {
-"boards": 924,
-"duration_s": 186.3,
+"boards": 5080,
+"duration_s": 411.9,
 "errors": {
-"0": 59,
-"429": 309
+"0": 13,
+"429": 1082
 },
-"excluded_citizen_only": 1,
-"failed": 368,
-"immediate": 0,
-"interns": 3914,
-"jobs": 56046,
-"new_alerts": 0,
-"ok": 556,
-"ran_at": "2026-12-03 10:40 ET",
-"throttled": 368,
+"excluded_citizen_only": 0,
+"failed": 1095,
+"immediate": 1,
+"interns": 9272,
+"jobs": 182726,
+"new_alerts": 3,
+"ok": 3985,
+"ran_at": "2026-12-03 10:44 ET",
+"throttled": 1095,
 "top_boards": 406,
-"top_ok": 362,
-"tracked_intern_postings": 16684
+"top_ok": 385,
+"tracked_intern_postings": 16695
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5849,6 +5849,7 @@
 "airbus|mair2027 methods stress": 1796048238,
 "aires|application it support": 1796202102,
 "airgas|process weld": 1796058959,
+"aj bell|apprenticeship degree development software": 1796312640,
 "albertsons|graduate pharmacy": 1796148187,
 "albertsons|pharmacy student": 1796153599,
 "alexion|development product upstream vector viral": 1796139070,
@@ -5870,6 +5871,7 @@
 "ameren|effectiveness leadership organizational": 1796051493,
 "american cancer society cancer action network|education health outreach prevention project public student tobacco viva": 1796248580,
 "american electric power|areas columbus nearby oh technology": 1796074175,
+"american electric power|design experience user": 1796312640,
 "american electric power|electrical engineering": 1796071732,
 "american electric power|engineering": 1796159980,
 "american electric power|forester utility": 1796074175,
@@ -7389,6 +7391,7 @@
 "veradigm|management payerpath product": 1796171972,
 "veradigm|management product": 1796169894,
 "verdantas|civil engineer": 1796049988,
+"verdantas|construction inspection": 1796312640,
 "verdantas|design engineer mechanical": 1796145976,
 "verition|technology": 1796195790,
 "verizon communications|ai care consumer customer group ops retail transformation verizon": 1796137861,
@@ -7475,5 +7478,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 37
+"sweep_n": 38
 }
