@@ -5752,32 +5752,32 @@
 "greenhouse:udemy": 31,
 "greenhouse:xai": 36,
 "workday:gen|wd1|careers": 1,
-"workday:gtsgbu|wd3|Careers": 4,
+"workday:gtsgbu|wd3|Careers": 5,
 "workday:lendingclub|wd1|external": 1,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 2
 },
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
-"boards": 5083,
-"duration_s": 346.4,
+"boards": 925,
+"duration_s": 199.8,
 "errors": {
-"0": 40,
-"404": 1,
-"429": 1134
+"0": 52,
+"403": 1,
+"429": 334
 },
 "excluded_citizen_only": 0,
-"failed": 1175,
+"failed": 387,
 "immediate": 0,
-"interns": 8869,
-"jobs": 180526,
-"new_alerts": 1,
-"ok": 3908,
-"ran_at": "2026-12-03 02:42 ET",
-"throttled": 1174,
+"interns": 3644,
+"jobs": 55218,
+"new_alerts": 0,
+"ok": 538,
+"ran_at": "2026-12-03 02:48 ET",
+"throttled": 386,
 "top_boards": 406,
-"top_ok": 355,
-"tracked_intern_postings": 16334
+"top_ok": 356,
+"tracked_intern_postings": 16335
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
