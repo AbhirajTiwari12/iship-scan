@@ -221,7 +221,7 @@ def main():
         append_csv(P("excluded_citizenship.csv"), excluded)
 
     recent = load_json(P("state", "recent.json"), [])
-    recent = [r for r in recent if now - r["_ts"] < 4 * 86400] + rows
+    recent = [r for r in recent if now - r["_ts"] < 14 * 86400] + rows  # page offers up to 14 days
     save_json(P("state", "recent.json"), recent, indent=0)
 
     # ------------------------------------------------------------- digests

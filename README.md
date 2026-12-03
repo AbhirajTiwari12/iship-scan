@@ -58,6 +58,13 @@ first saw the posting (marked "first seen").
 
 Edit `data/tiers.json` to move companies between tiers. Unlisted companies land in Group 3.
 
+### "By track" tab
+The live page has a second tab (`#track`) that sorts postings by career track instead of group:
+SWE / AI · FPGA / ASIC / Silicon · Embedded / Hardware · Systems · Other (title-based, see
+`track()` in `scan/classify.py`). Inside each track, the **ideal firms (B+ to C−)** come first, one
+heading per tier and highlighted, then Reach (A+ to A−), big non-tech, and unranked companies (folded).
+The "Ideal firms only" toggle hides everything else. The page keeps 14 days of postings.
+
 ### Eligibility (permanent resident)
 Descriptions are scanned for work-authorization language:
 - `CITIZEN_ONLY` (citizenship required / security clearance) → **not alerted**, logged to `excluded_citizenship.csv`

@@ -90,6 +90,50 @@ def categorize(title):
     return "General"  # ambiguous title ("2027 Summer Intern") — keep, don't over-filter
 
 
+# ------------------------------------------------------------------- tracks
+# Coarser career-track buckets for the "By track" tab. First match wins, so the most specific
+# (silicon) goes first and the catch-all SWE/AI bucket goes last.
+TRACKS = ["SWE / AI", "FPGA / ASIC / Silicon", "Embedded / Hardware", "Systems", "Other"]
+_TRACK_RX = [
+    ("FPGA / ASIC / Silicon", r"\b(asic|vlsi|rtl|fpga|soc|socs|silicon|chips?|cpu|gpu\s+(arch\w*|design|hardware)|"
+                              r"digital\s+(design|ic|circuit|logic|verification)|design\s+verification|dv\b|physical\s+design|"
+                              r"analog|mixed[- ]signal|ic\s+design|circuit\s+design|semiconductor|dft|cad\s+eng\w*|eda|"
+                              r"logic\s+design|computer\s+architect\w*|(cpu|gpu|hardware|soc|silicon)\s+architect\w*|"
+                              r"architecture\s+modeling|hardware\s+design|hardware\s+verification|memory\s+design|rfic|"
+                              r"photonics?|post[- ]silicon|pre[- ]silicon|emulation|static\s+timing|sta\b|"
+                              r"process\s+(engineer\w*|integration)|device\s+engineer\w*|wafer|lithograph\w*|"
+                              r"yield|packaging\s+engineer\w*|tape[- ]?out|verilog|systemverilog|uvm|hls)\b"),
+    ("Embedded / Hardware", r"\b(embedded|firmware|pcb|pcba|board\s+(design|level|bring[- ]?up)|hardware|electrical|electronics?|"
+                            r"ece\b|ee\b|sensors?|sensing|robotics?|mechatronics?|controls?|avionics|gnc|dsp|"
+                            r"signal\s+processing|rf\b|antenna|radar|lidar|power\s+electronics|power\s+systems?|battery|"
+                            r"motor|iot|microcontroller|mcu|bsp|test\s+engineer\w*|validation|instrumentation|"
+                            r"electromechanical|wireless|optical|optics|camera|imaging|haptics?)\b"),
+    ("Systems", r"\b(systems?\s+software|kernel|operating\s+systems?|os\b|linux|drivers?|low[- ]level|"
+                r"distributed\s+systems?|infrastructure|infra\b|platform|cloud|devops|sre\b|site\s+reliability|"
+                r"network(ing|s)?|storage|compilers?|performance|hpc|high[- ]performance|runtime|virtualization|"
+                r"databases?|systems?\s+engineer\w*|systems?\s+intern|systems\b|reliability\s+engineer\w*|"
+                r"production\s+engineer\w*|security\s+engineer\w*|cyber\s*security|security)\b"),
+    ("SWE / AI", r"\b(software|swe\b|sde\b|sdet|developer|programmer|full[- ]?stack|back[- ]?end|front[- ]?end|web|"
+                 r"mobile|ios|android|machine\s+learning|deep\s+learning|ml\b|ai\b|a\.i\.|artificial\s+intelligence|"
+                 r"nlp|llm|computer\s+vision|perception|autonomy|research\s+(scientist|engineer)|applied\s+scien\w*|"
+                 r"data\s+scien\w*|data\s+engineer\w*|genai|generative|reinforcement|mle\b|agents?|"
+                 r"computer\s+scien\w*|coding|application|api|quant\w*|algo\w*|graphics|game|"
+                 r"product\s+engineer\w*|sw\b)\b"),
+]
+_TRACK_RX = [(n, re.compile(p, re.I)) for n, p in _TRACK_RX]
+_CAT_TRACK = {"Hardware/Chips": "FPGA / ASIC / Silicon", "Embedded/Firmware": "Embedded / Hardware",
+              "EE/ECE": "Embedded / Hardware", "SWE": "SWE / AI", "AI/ML": "SWE / AI", "Quant": "SWE / AI"}
+
+
+def track(title, category=""):
+    """Map a posting to one of TRACKS by title, falling back to its category."""
+    t = title or ""
+    for name, rx in _TRACK_RX:
+        if rx.search(t):
+            return name
+    return _CAT_TRACK.get(category, "Other")
+
+
 def level(title):
     t = title.lower()
     if re.search(r"\b(ph\.?d|doctoral)\b", t):

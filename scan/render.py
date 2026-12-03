@@ -3,6 +3,7 @@ import csv, html, json, os
 from datetime import datetime
 from zoneinfo import ZoneInfo
 from .tiers import GROUP_NAME
+from .classify import track, TRACKS
 
 ET = ZoneInfo("America/New_York")
 ORDER = [1, 0, 2, 3, 4]   # Group 1 first: it's the main target
@@ -77,8 +78,8 @@ def write_digest(root, now, fresh, still, fmt_et):
 
 _PAGE = """<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Intern Scan</title><style>
-:root{--bg:#f7f7f5;--fg:#1c1c1a;--mut:#6b6b66;--card:#fff;--line:#e3e3de;--acc:#0b63ce;--hot:#c2410c;--ok:#15803d}
-@media(prefers-color-scheme:dark){:root{--bg:#141413;--fg:#ececea;--mut:#9a9a94;--card:#1e1e1c;--line:#32322f;--acc:#6aa9ff;--hot:#fb923c;--ok:#4ade80}}
+:root{--bg:#f7f7f5;--fg:#1c1c1a;--mut:#6b6b66;--card:#fff;--line:#e3e3de;--acc:#0b63ce;--hot:#c2410c;--ok:#15803d;--ideal:#7c3aed}
+@media(prefers-color-scheme:dark){:root{--bg:#141413;--fg:#ececea;--mut:#9a9a94;--card:#1e1e1c;--line:#32322f;--acc:#6aa9ff;--hot:#fb923c;--ok:#4ade80;--ideal:#c4a5ff}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 system-ui,-apple-system,Segoe UI,sans-serif}
 main{max-width:980px;margin:0 auto;padding:20px 16px 60px}h1{font-size:22px;margin:0 0 4px}h2{font-size:16px;margin:28px 0 8px}
 .sub{color:var(--mut);font-size:13px}.bar{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
@@ -87,35 +88,66 @@ main{max-width:980px;margin:0 auto;padding:20px 16px 60px}h1{font-size:22px;marg
 .j a{color:var(--acc);font-weight:600;text-decoration:none}.j a:hover{text-decoration:underline}.m{color:var(--mut);font-size:13px;margin-top:2px}
 .t{display:inline-block;font-size:11px;padding:1px 6px;border-radius:10px;border:1px solid var(--line);margin-right:4px}
 .hot{color:var(--hot);border-color:var(--hot)}.ok{color:var(--ok);border-color:var(--ok)}.age{float:right;color:var(--mut);font-size:12px}
+.tabs{display:flex;gap:4px;margin:14px 0 0;border-bottom:1px solid var(--line)}.tabs button{font:inherit;font-weight:600;background:none;border:0;border-bottom:2px solid transparent;color:var(--mut);padding:8px 12px;cursor:pointer;margin-bottom:-1px}.tabs button.on{color:var(--fg);border-bottom-color:var(--acc)}
+.chk{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--fg)}.only-track{display:none}body.track .only-track{display:flex}.bar .chk input{flex:none;min-width:0;margin:0}
+.sum{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 4px}.sum a{flex:1;min-width:150px;text-decoration:none;color:var(--fg);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 10px}.sum b{display:block;font-size:13px}.sum span{font-size:12px;color:var(--mut)}.sum .n{color:var(--ideal);font-weight:700}
+h2.trk{font-size:18px;margin:34px 0 4px;padding-bottom:4px;border-bottom:2px solid var(--line)}h3{font-size:14px;margin:16px 0 4px}h3.band{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:18px 0 2px}h3.band.ideal{color:var(--ideal)}h4{font-size:13px;margin:10px 0 2px;color:var(--mut)}
+.j.ideal{border-left:4px solid var(--ideal)}.t.idl{color:var(--ideal);border-color:var(--ideal);font-weight:600}details>summary{cursor:pointer;color:var(--mut);font-size:13px;margin:12px 0 4px}
 </style></head><body><main><h1>Intern Scan</h1>
 <div class="sub" id="meta"></div>
+<div class="tabs"><button id="tab-latest" data-v="latest">Latest</button><button id="tab-track" data-v="track">By track</button></div>
 <div class="bar"><input id="q" placeholder="Filter by company, title, location…">
-<select id="win"><option value="3">Last 3h</option><option value="12" selected>Last 12h</option><option value="24">Last 24h</option><option value="96">Last 4 days</option></select>
+<select id="win"><option value="3">Last 3h</option><option value="12" selected>Last 12h</option><option value="24">Last 24h</option><option value="96">Last 4 days</option><option value="168">Last 7 days</option><option value="336">Last 14 days</option></select>
 <select id="cat"><option value="">All categories</option></select>
-<select id="pri"><option value="">All priorities</option><option>IMMEDIATE</option><option>DIGEST</option></select></div>
+<select id="pri"><option value="">All priorities</option><option>IMMEDIATE</option><option>DIGEST</option></select>
+<label class="chk only-track"><input type="checkbox" id="ideal"> Ideal firms only (B+ to C&minus;)</label></div>
 <div id="list"></div></main><script>
-const DATA=__DATA__, GROUPS=__GROUPS__, ORDER=[1,0,2,3,4], NOW=__NOW__, STATS=__STATS__;
+const DATA=__DATA__, GROUPS=__GROUPS__, TRACKS=__TRACKS__, ORDER=[1,0,2,3,4], NOW=__NOW__, STATS=__STATS__;
 const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 $('meta').textContent=`Last scan ${STATS.ran_at} · ${STATS.ok}/${STATS.boards} boards OK · ${STATS.tracked_intern_postings} intern postings tracked · raw data: alerts.csv`;
 [...new Set(DATA.map(r=>r.category))].sort().forEach(c=>{const o=document.createElement('option');o.textContent=c;$('cat').appendChild(o)});
 function age(ts){const m=Math.max(0,Math.round((Date.now()/1000-ts)/60));return m<60?m+'m ago':m<1440?(m/60).toFixed(1)+'h ago':Math.round(m/1440)+'d ago'}
-function draw(){const q=$('q').value.toLowerCase(),w=+$('win').value*3600,c=$('cat').value,p=$('pri').value,now=Date.now()/1000;
+const IDEAL=['B+','B','B-','C+','C','C-'], REACH=['A+','A','A-'];
+const BANDS=[{k:'ideal',name:'★ Ideal firms · B+ to C−',tiers:IDEAL},{k:'reach',name:'Reach · A+ to A−',tiers:REACH},
+ {k:'g4',name:'Big non-tech companies',tiers:['G4']},{k:'unr',name:'Unranked companies',tiers:['-'],fold:true}];
+const isIdeal=r=>IDEAL.includes(r.tier), slug=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'-');
+function card(r){const e=r.eligibility.split(' ')[0],id=isIdeal(r);
+ return `<div class="j${id?' ideal':''}"><span class="age">${age(r._ts)}</span><a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.role_title)}</a> — ${esc(r.company)}
+  <div class="m">${id?'<span class="t idl">ideal</span>':''}${r.priority==='IMMEDIATE'?'<span class="t hot">priority</span>':''}${r.tier!=='-'?`<span class="t">${esc(r.tier)}</span>`:''}<span class="t">${esc(r.category)}</span>${r.level?`<span class="t">${esc(r.level)}</span>`:''}${r.dc_area?`<span class="t ok">${esc(r.dc_area)} area</span>`:''}${e==='US_PERSON_OK'?'<span class="t ok">US Person · PR ok</span>':e==='UNVERIFIED'?'<span class="t">eligibility unverified</span>':''}
+  ${esc(r.location||'location n/a')} · posted ${esc(r.posted_at)}</div></div>`}
+function view(){return location.hash==='#track'?'track':'latest'}
+function draw(){const v=view(),q=$('q').value.toLowerCase(),w=+$('win').value*3600,c=$('cat').value,p=$('pri').value,io=$('ideal').checked,now=Date.now()/1000;
+ document.body.className=v;$('tab-latest').className=v==='latest'?'on':'';$('tab-track').className=v==='track'?'on':'';
  const rows=DATA.filter(r=>now-r._ts<w&&(!c||r.category===c)&&(!p||r.priority===p)&&(!q||(r.company+' '+r.role_title+' '+r.location).toLowerCase().includes(q)));
- let h='';for(const g of ORDER){let rs=rows.filter(r=>r.group===g).sort((a,b)=>b._ts-a._ts||b.score-a.score);if(!rs.length)continue;
-  h+=`<h2>${esc(GROUPS[g])} — ${rs.length}</h2>`;for(const r of rs){const e=r.eligibility.split(' ')[0];
-  h+=`<div class="j"><span class="age">${age(r._ts)}</span><a href="${esc(r.link)}" target="_blank" rel="noopener">${esc(r.role_title)}</a> — ${esc(r.company)}
-  <div class="m">${r.priority==='IMMEDIATE'?'<span class="t hot">priority</span>':''}${r.tier!=='-'?`<span class="t">${esc(r.tier)}</span>`:''}<span class="t">${esc(r.category)}</span>${r.level?`<span class="t">${esc(r.level)}</span>`:''}${r.dc_area?`<span class="t ok">${esc(r.dc_area)} area</span>`:''}${e==='US_PERSON_OK'?'<span class="t ok">US Person · PR ok</span>':e==='UNVERIFIED'?'<span class="t">eligibility unverified</span>':''}
-  ${esc(r.location||'location n/a')} · posted ${esc(r.posted_at)}</div></div>`}}
- $('list').innerHTML=h||'<p class="sub">Nothing in this window yet.</p>'}
-['q','win','cat','pri'].forEach(i=>$(i).addEventListener('input',draw));draw();
+ let h='';
+ if(v==='latest'){for(const g of ORDER){let rs=rows.filter(r=>r.group===g).sort((a,b)=>b._ts-a._ts||b.score-a.score);if(!rs.length)continue;
+  h+=`<h2>${esc(GROUPS[g])} — ${rs.length}</h2>`+rs.map(card).join('')}}
+ else{const rs0=io?rows.filter(isIdeal):rows;
+  h+='<div class="sum">'+TRACKS.map(t=>{const a=rs0.filter(r=>r.track===t);return `<a href="#track" data-jump="${slug(t)}"><b>${esc(t)}</b><span><span class="n">${a.filter(isIdeal).length} ideal</span> · ${a.length} total</span></a>`}).join('')+'</div>';
+  for(const t of TRACKS){const a=rs0.filter(r=>r.track===t);
+   h+=`<h2 class="trk" id="trk-${slug(t)}">${esc(t)} — ${a.length}</h2>`;
+   if(!a.length){h+='<p class="sub">Nothing in this window.</p>';continue}
+   for(const b of BANDS){const ba=a.filter(r=>b.tiers.includes(r.tier));if(!ba.length)continue;
+    let inner='';
+    for(const tr of b.tiers){const ts=ba.filter(r=>r.tier===tr).sort((x,y)=>y._ts-x._ts||y.score-x.score);if(!ts.length)continue;
+     inner+=(b.tiers.length>1?`<h4>Tier ${esc(tr)} — ${ts.length}</h4>`:'')+ts.map(card).join('')}
+    const head=`${esc(b.name)} — ${ba.length}`;
+    h+=b.fold?`<details><summary>${head}</summary>${inner}</details>`:`<h3 class="band${b.k==='ideal'?' ideal':''}">${head}</h3>${inner}`}}}
+ $('list').innerHTML=h||'<p class="sub">Nothing in this window yet.</p>';
+ document.querySelectorAll('[data-jump]').forEach(a=>a.onclick=e=>{e.preventDefault();$('trk-'+a.dataset.jump).scrollIntoView({behavior:'smooth'})})}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{history.replaceState(null,'',b.dataset.v==='track'?'#track':location.pathname);draw()});
+window.addEventListener('hashchange',draw);
+['q','win','cat','pri','ideal'].forEach(i=>$(i).addEventListener('input',draw));draw();
 </script></body></html>"""
 
 
 def write_site(root, now, recent, stats, fmt_et):
     os.makedirs(os.path.join(root, "docs"), exist_ok=True)
     data = sorted(recent, key=lambda r: -r["_ts"])
+    for r in data:
+        r["track"] = track(r["role_title"], r.get("category", ""))
     js = lambda o: json.dumps(o, ensure_ascii=False).replace("</", "<\\/")
-    page = (_PAGE.replace("__DATA__", js(data)).replace("__GROUPS__", js({str(k): v for k, v in GROUP_NAME.items()}))
+    page = (_PAGE.replace("__DATA__", js(data)).replace("__GROUPS__", js({str(k): v for k, v in GROUP_NAME.items()})).replace("__TRACKS__", js(TRACKS))
             .replace("__NOW__", str(int(now))).replace("__STATS__", js({k: v for k, v in stats.items() if k != "errors"})))
     with open(os.path.join(root, "docs", "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
