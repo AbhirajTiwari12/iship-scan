@@ -5762,25 +5762,24 @@
 "fails_v": 2,
 "last_digest": 1796310107,
 "last_run": {
-"boards": 924,
-"duration_s": 210.9,
+"boards": 5079,
+"duration_s": 449.7,
 "errors": {
-"0": 47,
-"403": 1,
-"429": 312
+"0": 33,
+"429": 1099
 },
-"excluded_citizen_only": 1,
-"failed": 360,
-"immediate": 1,
-"interns": 3941,
-"jobs": 56165,
-"new_alerts": 4,
-"ok": 564,
-"ran_at": "2026-12-03 11:04 ET",
-"throttled": 359,
+"excluded_citizen_only": 0,
+"failed": 1132,
+"immediate": 0,
+"interns": 9153,
+"jobs": 178669,
+"new_alerts": 3,
+"ok": 3947,
+"ran_at": "2026-12-03 11:14 ET",
+"throttled": 1132,
 "top_boards": 406,
-"top_ok": 373,
-"tracked_intern_postings": 16722
+"top_ok": 366,
+"tracked_intern_postings": 16728
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6756,7 +6755,9 @@
 "minitab|digital marketing": 1796071732,
 "minnesota childrens museum|costume design props": 1796305108,
 "minnesota twins|analytics business strategy": 1796202102,
+"mission critical|continuous improvement": 1796314465,
 "mission critical|electrical engineering": 1796154318,
+"mission critical|engineering": 1796314465,
 "mission critical|quality": 1796233808,
 "mitre|analytics data economic research": 1796075264,
 "mitre|cyber engineer operations": 1796022707,
@@ -7195,7 +7196,7 @@
 "simons foundation|reporting science transmitter": 1796100942,
 "simonsfoundation|engineer software": 1796165748,
 "simpson strong tie|continuous improvement": 1796162785,
-"sinclair|news": 1796313270,
+"sinclair|news": 1796314465,
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
 "sk hynix|design ecc engineering": 1796259186,
@@ -7485,5 +7486,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 39
+"sweep_n": 40
 }
