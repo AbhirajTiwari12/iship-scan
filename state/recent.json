@@ -32944,5 +32944,24 @@
 "source": "ashby",
 "id": "ab:prior-labs:9fe868c5-c134-47d1-88ff-3f42ddb972b3",
 "_ts": 1796275559
+},
+{
+"role_title": "Internship Field Service Engineer",
+"company": "KLA Corporation",
+"posted_at": "2026-12-03 01:01 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/search/job/Boise-ID/Internship-Field-Service-Engineer_2643705",
+"detected_at": "2026-12-03 01:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Boise, ID",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:kla:search:2643705",
+"_ts": 1796277689
 }
 ]
