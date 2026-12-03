@@ -5771,23 +5771,23 @@
 "last_digest": 1796331934,
 "last_run": {
 "boards": 919,
-"duration_s": 193.1,
+"duration_s": 177.8,
 "errors": {
-"0": 55,
-"429": 318
+"0": 52,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 373,
+"failed": 367,
 "immediate": 1,
-"interns": 3831,
-"jobs": 55567,
-"new_alerts": 2,
-"ok": 546,
-"ran_at": "2026-12-03 16:41 ET",
-"throttled": 373,
+"interns": 3850,
+"jobs": 55788,
+"new_alerts": 1,
+"ok": 552,
+"ran_at": "2026-12-03 16:45 ET",
+"throttled": 367,
 "top_boards": 406,
-"top_ok": 359,
-"tracked_intern_postings": 17424
+"top_ok": 365,
+"tracked_intern_postings": 17425
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6461,6 +6461,7 @@
 "globalfoundries|advanced dec engineering manufacturing may": 1796259702,
 "globalfoundries|advanced engineering equipment manufacturing process": 1796259702,
 "globalfoundries|circuit design master or phd s": 1796259702,
+"globalfoundries|device engineering photonics silicon": 1796334312,
 "globalfoundries|engineering integration photonics process silicon": 1796302744,
 "globus medical|electrical engineering": 1796319553,
 "globus medical|engineer project": 1796154318,
