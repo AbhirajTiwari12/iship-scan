@@ -31177,5 +31177,24 @@
 "source": "workday",
 "id": "wd:dtna:dtna_external:DT-20937",
 "_ts": 1796256978
+},
+{
+"role_title": "Software Engineering Intern - Connected Systems (May/June - December 2027)",
+"company": "Rivian and Volkswagen Group Technologies",
+"posted_at": "2026-12-02 19:21 ET",
+"link": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6",
+"detected_at": "2026-12-02 19:25 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "Irvine, California | Palo Alto, California",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "ashby",
+"id": "ab:rivianvw.tech:220a440e-5298-4450-a00d-a4fb6391c1d6",
+"_ts": 1796257518
 }
 ]
