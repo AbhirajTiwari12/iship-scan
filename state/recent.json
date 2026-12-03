@@ -39518,5 +39518,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:3d462fcd-c71a-47cc-b386-0814e00d1636",
 "_ts": 1796330995
+},
+{
+"role_title": "Manufacturing Engineering Undergraduate Intern",
+"company": "Intel",
+"posted_at": "2026-12-03 15:53 ET (first seen)",
+"link": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Manufacturing-Engineering-Undergraduate-Intern_JR0287160",
+"detected_at": "2026-12-03 15:53 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "4 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:intel:External:JR0287160",
+"_ts": 1796331194
 }
 ]
