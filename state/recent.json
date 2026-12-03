@@ -33229,5 +33229,24 @@
 "source": "workday",
 "id": "wd:ameren:collegiate:034623",
 "_ts": 1796281100
+},
+{
+"role_title": "Actuation Mechanical Engineer Intern",
+"company": "Boston Dynamics",
+"posted_at": "2026-12-03 02:01 ET (first seen)",
+"link": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Actuation-Mechanical-Engineer-Intern_R3446",
+"detected_at": "2026-12-03 02:01 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Other Eng",
+"location": "Waltham Office (POST)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 88,
+"source": "workday",
+"id": "wd:bostondynamics:Boston_Dynamics:R3446",
+"_ts": 1796281315
 }
 ]

@@ -5751,30 +5751,31 @@
 "greenhouse:udemy": 31,
 "greenhouse:xai": 36,
 "workday:gen|wd1|careers": 1,
+"workday:gtsgbu|wd3|Careers": 1,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 1
 },
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
 "boards": 925,
-"duration_s": 210.0,
+"duration_s": 213.9,
 "errors": {
-"0": 44,
+"0": 59,
 "403": 1,
-"429": 317
+"429": 321
 },
 "excluded_citizen_only": 0,
-"failed": 362,
-"immediate": 5,
-"interns": 3706,
-"jobs": 55935,
-"new_alerts": 5,
-"ok": 563,
-"ran_at": "2026-12-03 01:58 ET",
-"throttled": 361,
+"failed": 381,
+"immediate": 1,
+"interns": 3599,
+"jobs": 55265,
+"new_alerts": 1,
+"ok": 544,
+"ran_at": "2026-12-03 02:01 ET",
+"throttled": 380,
 "top_boards": 406,
-"top_ok": 374,
-"tracked_intern_postings": 16309
+"top_ok": 366,
+"tracked_intern_postings": 16311
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6025,6 +6026,7 @@
 "bosch|painter": 1796049988,
 "bose|analyst analytics chain data supply": 1796165388,
 "bose|data genai nlp science": 1796202818,
+"boston dynamics|actuation engineer mechanical": 1796281315,
 "boston dynamics|electrical engineer": 1796239291,
 "boston dynamics|engineer manipulation mechanical": 1796239291,
 "boston dynamics|manager program technical": 1796239291,
