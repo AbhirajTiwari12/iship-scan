@@ -40734,5 +40734,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:33f23b81-fa5c-453b-afc8-a627ef11b06a",
 "_ts": 1796332622
+},
+{
+"role_title": "Research Intern - AI for Digital Fabrication: Models, Materials and Machines",
+"company": "Microsoft",
+"posted_at": "2026-12-03 16:09 ET",
+"link": "https://apply.careers.microsoft.com/careers/job/1970393557114605",
+"detected_at": "2026-12-03 16:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "United States, Washington, Redmond",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "microsoft",
+"id": "msft:1970393557114605",
+"_ts": 1796332802
 }
 ]

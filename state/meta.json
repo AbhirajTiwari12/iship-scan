@@ -5771,22 +5771,22 @@
 "last_digest": 1796331934,
 "last_run": {
 "boards": 919,
-"duration_s": 76.6,
+"duration_s": 66.4,
 "errors": {
-"429": 1
+"429": 6
 },
 "excluded_citizen_only": 0,
-"failed": 1,
+"failed": 6,
 "immediate": 1,
-"interns": 4714,
-"jobs": 68903,
-"new_alerts": 2,
-"ok": 918,
-"ran_at": "2026-12-03 16:17 ET",
-"throttled": 1,
+"interns": 4711,
+"jobs": 68703,
+"new_alerts": 1,
+"ok": 913,
+"ran_at": "2026-12-03 16:20 ET",
+"throttled": 6,
 "top_boards": 406,
 "top_ok": 406,
-"tracked_intern_postings": 17388
+"tracked_intern_postings": 17389
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6854,6 +6854,7 @@
 "micron|engineer hbm verification": 1796122194,
 "microsoft|agility crypto hardware research root trust": 1796177219,
 "microsoft|ai assisted design hardware research security": 1796177219,
+"microsoft|ai digital fabrication machines materials models research": 1796332802,
 "microsoft|ai engineer llm ml opportunities redmond software students university": 1796112596,
 "microsoft|applied opportunities phd science turing": 1796177219,
 "microsoft|applied opportunities scientist turing": 1796177219,
