@@ -5754,30 +5754,31 @@
 "workday:gen|wd1|careers": 4,
 "workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 4,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 7,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 8,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 2
 },
 "fails_v": 2,
-"last_digest": 1796299375,
+"last_digest": 1796304764,
 "last_run": {
-"boards": 924,
-"duration_s": 181.8,
+"boards": 4892,
+"duration_s": 338.3,
 "errors": {
-"0": 337,
-"429": 92
+"0": 31,
+"403": 1,
+"429": 952
 },
 "excluded_citizen_only": 0,
-"failed": 429,
+"failed": 984,
 "immediate": 0,
-"interns": 2229,
-"jobs": 51660,
-"new_alerts": 0,
-"ok": 495,
-"ran_at": "2026-12-03 08:29 ET",
-"throttled": 429,
+"interns": 8947,
+"jobs": 180811,
+"new_alerts": 1,
+"ok": 3908,
+"ran_at": "2026-12-03 08:32 ET",
+"throttled": 983,
 "top_boards": 406,
-"top_ok": 364,
-"tracked_intern_postings": 16419
+"top_ok": 362,
+"tracked_intern_postings": 16420
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6327,6 +6328,7 @@
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|services": 1796120921,
+"genentech|ai aibt biology systems translation": 1796304764,
 "genentech|ai aidd discovery drug": 1796285946,
 "genentech|ai discovery drug": 1796285000,
 "genentech|bioanalytical sciences": 1796285946,
@@ -7389,5 +7391,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 28
+"sweep_n": 29
 }

@@ -33951,5 +33951,24 @@
 "source": "smartrecruiters",
 "id": "sr:Eurofins:744000165039364",
 "_ts": 1796304179
+},
+{
+"role_title": "2027 Summer Intern - Systems Biology | AI for Biology Translation (AIBT)",
+"company": "Genentech",
+"posted_at": "2026-12-03 08:32 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Systems-Biology---AI-for-Biology-Translation--AIBT-_202611-130688",
+"detected_at": "2026-12-03 08:32 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "South San Francisco",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202611-130688",
+"_ts": 1796304764
 }
 ]
