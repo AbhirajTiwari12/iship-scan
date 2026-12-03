@@ -5763,23 +5763,23 @@
 "last_digest": 1796315526,
 "last_run": {
 "boards": 923,
-"duration_s": 200.3,
+"duration_s": 199.9,
 "errors": {
-"0": 52,
-"429": 328
+"0": 58,
+"429": 323
 },
 "excluded_citizen_only": 0,
-"failed": 380,
+"failed": 381,
 "immediate": 1,
-"interns": 3967,
-"jobs": 55561,
+"interns": 3865,
+"jobs": 55540,
 "new_alerts": 1,
-"ok": 543,
-"ran_at": "2026-12-03 11:32 ET",
-"throttled": 380,
+"ok": 542,
+"ran_at": "2026-12-03 11:38 ET",
+"throttled": 381,
 "top_boards": 406,
-"top_ok": 362,
-"tracked_intern_postings": 16740
+"top_ok": 357,
+"tracked_intern_postings": 16741
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5815,6 +5815,7 @@
 "advanced energy|engineer firmware": 1796258097,
 "aecom|aecom construction tishman": 1796079625,
 "aecom|civil engineering": 1796231957,
+"aecom|civil engineering ii": 1796315922,
 "aecom|civil engineering remediation": 1796238325,
 "aecom|consulting services": 1796228343,
 "aecom|engineering": 1796050557,
