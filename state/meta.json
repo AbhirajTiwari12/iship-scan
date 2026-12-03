@@ -5742,9 +5742,9 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 46,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 47,
 "ashby:cursor": 45,
-"ashby:limble": 8,
+"ashby:limble": 9,
 "greenhouse:apolloio": 6,
 "greenhouse:shein": 10,
 "greenhouse:tatari": 6,
@@ -5770,25 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796326302,
 "last_run": {
-"boards": 920,
-"duration_s": 183.4,
+"boards": 5078,
+"duration_s": 339.1,
 "errors": {
-"0": 55,
-"404": 1,
-"429": 326
+"0": 54,
+"404": 2,
+"429": 1134
 },
 "excluded_citizen_only": 0,
-"failed": 382,
+"failed": 1190,
 "immediate": 0,
-"interns": 3849,
-"jobs": 55274,
-"new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-03 14:31 ET",
-"throttled": 381,
+"interns": 9108,
+"jobs": 180087,
+"new_alerts": 1,
+"ok": 3888,
+"ran_at": "2026-12-03 14:34 ET",
+"throttled": 1188,
 "top_boards": 406,
-"top_ok": 356,
-"tracked_intern_postings": 17174
+"top_ok": 340,
+"tracked_intern_postings": 17175
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6018,6 +6018,7 @@
 "becton dickinson|d new r": 1796162605,
 "becton dickinson|d r": 1796162605,
 "berkshire grey|software": 1796071732,
+"berkshire hathaway energy|clifton engineering ks": 1796326490,
 "berkshire hathaway energy|ks pipeline sublette technician": 1796056686,
 "berkshire hathaway energy|midlands pipeline technician tx": 1796058348,
 "berkshiregrey|software": 1796069858,
@@ -7634,5 +7635,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 53
+"sweep_n": 54
 }

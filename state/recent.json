@@ -38948,5 +38948,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024535",
 "_ts": 1796325722
+},
+{
+"role_title": "Intern - Engineering (Clifton, KS)",
+"company": "Berkshire Hathaway Energy",
+"posted_at": "2026-12-03",
+"link": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006163",
+"detected_at": "2026-12-03 14:34 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Clifton, KS, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "oracle",
+"id": "or:fa-essf-saasfaprod1:CX_1:10006163",
+"_ts": 1796326490
 }
 ]
