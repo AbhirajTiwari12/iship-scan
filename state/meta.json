@@ -5761,24 +5761,24 @@
 "fails_v": 2,
 "last_digest": 1796310107,
 "last_run": {
-"boards": 924,
-"duration_s": 178.6,
+"boards": 5080,
+"duration_s": 389.1,
 "errors": {
-"0": 79,
-"429": 338
+"0": 60,
+"429": 1130
 },
 "excluded_citizen_only": 0,
-"failed": 417,
-"immediate": 0,
-"interns": 3858,
-"jobs": 54578,
-"new_alerts": 1,
-"ok": 507,
-"ran_at": "2026-12-03 10:11 ET",
-"throttled": 417,
+"failed": 1190,
+"immediate": 1,
+"interns": 9164,
+"jobs": 180203,
+"new_alerts": 2,
+"ok": 3890,
+"ran_at": "2026-12-03 10:14 ET",
+"throttled": 1190,
 "top_boards": 406,
-"top_ok": 334,
-"tracked_intern_postings": 16653
+"top_ok": 335,
+"tracked_intern_postings": 16660
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6657,6 +6657,7 @@
 "lucid motors|infrastructure it": 1796152309,
 "m and t bank|technology": 1796270595,
 "magna|ai learning machine student vision": 1796159980,
+"magna|hse student term": 1796310881,
 "mainehealth|business transformation": 1796305108,
 "mainehealth|collaboration it systems": 1796305108,
 "mainehealth|it privacy security": 1796305108,
@@ -7450,6 +7451,7 @@
 "yazaki|design engineer general product": 1796202102,
 "yazaki|ei engineer software": 1796305108,
 "zachry|civil engineer": 1796248580,
+"zachry|electrical": 1796310881,
 "zebra technologies|ai gen management product": 1796080345,
 "zebra|ai gen management product": 1796084464,
 "zeiss|data f m science x": 1796035985,
@@ -7465,5 +7467,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 35
+"sweep_n": 36
 }
