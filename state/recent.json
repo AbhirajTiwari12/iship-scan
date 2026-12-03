@@ -35908,5 +35908,24 @@
 "source": "workday",
 "id": "wd:applied:applied:JR105908",
 "_ts": 1796314932
+},
+{
+"role_title": "Computer Systems Analyst Intern",
+"company": "Northrop Grumman",
+"posted_at": "2026-12-02 19:00 ET",
+"link": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887",
+"detected_at": "2026-12-03 11:32 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Linthicum Heights, MD",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 84,
+"source": "feed:simplify",
+"id": "fd:simplify:6ca248a0-0aef-43d6-b39a-2a3fef4b3775",
+"_ts": 1796315526
 }
 ]
