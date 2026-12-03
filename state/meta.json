@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 51,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 52,
 "ashby:cursor": 45,
 "ashby:limble": 10,
 "greenhouse:apolloio": 6,
@@ -5771,24 +5771,24 @@
 "last_digest": 1796326302,
 "last_run": {
 "boards": 920,
-"duration_s": 197.1,
+"duration_s": 183.8,
 "errors": {
-"0": 48,
+"0": 326,
 "404": 1,
-"429": 328
+"429": 112
 },
 "excluded_citizen_only": 0,
-"failed": 377,
-"immediate": 0,
-"interns": 3838,
-"jobs": 55510,
+"failed": 439,
+"immediate": 1,
+"interns": 2180,
+"jobs": 51211,
 "new_alerts": 1,
-"ok": 543,
-"ran_at": "2026-12-03 14:53 ET",
-"throttled": 376,
+"ok": 481,
+"ran_at": "2026-12-03 14:56 ET",
+"throttled": 438,
 "top_boards": 406,
-"top_ok": 365,
-"tracked_intern_postings": 17185
+"top_ok": 353,
+"tracked_intern_postings": 17186
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6864,7 +6864,7 @@
 "moog|electrical engineering": 1796067589,
 "moog|engineering manufacturing": 1796142977,
 "moog|manufacturing": 1796154318,
-"morgan stanley|": 1796312042,
+"morgan stanley|": 1796327808,
 "morningstar|": 1796156081,
 "morningstar|design": 1796151949,
 "morningstar|design link partner": 1796156563,

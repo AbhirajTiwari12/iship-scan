@@ -39005,5 +39005,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-259109",
 "_ts": 1796327609
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-03 14:56 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Atlanta-Georgia-United-States-of-America/Intern_JR046032",
+"detected_at": "2026-12-03 14:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Atlanta, Georgia, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR046032",
+"_ts": 1796327808
 }
 ]
