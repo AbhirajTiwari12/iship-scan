@@ -32621,5 +32621,24 @@
 "source": "workday",
 "id": "wd:fau:FAU:REQ23060",
 "_ts": 1796272127
+},
+{
+"role_title": "Structured Products Intern",
+"company": "State of Wisconsin Investment Board",
+"posted_at": "2026-12-02 23:46 ET (first seen)",
+"link": "https://swib.wd12.myworkdayjobs.com/ext/job/Madison-Wisconsin/Structured-Products-Intern_R-001335",
+"detected_at": "2026-12-02 23:46 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Madison Wisconsin",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:swib:ext:R-001335",
+"_ts": 1796273164
 }
 ]
