@@ -31861,5 +31861,24 @@
 "source": "workday",
 "id": "wd:psu:PSU_Staff:REQ_0000066565",
 "_ts": 1796261633
+},
+{
+"role_title": "HSE Engineering Intern Bachelor's",
+"company": "Honeywell",
+"posted_at": "2026-12-03",
+"link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/161022",
+"detected_at": "2026-12-02 20:42 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Northford, CT, United States",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 68,
+"source": "oracle",
+"id": "or:ibqbjb:Honeywell:161022",
+"_ts": 1796262149
 }
 ]
