@@ -5762,24 +5762,24 @@
 "fails_v": 2,
 "last_digest": 1796310107,
 "last_run": {
-"boards": 924,
-"duration_s": 196.7,
+"boards": 4890,
+"duration_s": 378.5,
 "errors": {
-"0": 318,
-"429": 86
+"0": 23,
+"429": 909
 },
 "excluded_citizen_only": 0,
-"failed": 404,
+"failed": 932,
 "immediate": 0,
-"interns": 2275,
-"jobs": 52415,
+"interns": 9146,
+"jobs": 182101,
 "new_alerts": 1,
-"ok": 520,
-"ran_at": "2026-12-03 10:50 ET",
-"throttled": 404,
+"ok": 3958,
+"ran_at": "2026-12-03 10:54 ET",
+"throttled": 932,
 "top_boards": 406,
-"top_ok": 379,
-"tracked_intern_postings": 16697
+"top_ok": 375,
+"tracked_intern_postings": 16704
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7191,6 +7191,7 @@
 "simons foundation|reporting science transmitter": 1796100942,
 "simonsfoundation|engineer software": 1796165748,
 "simpson strong tie|continuous improvement": 1796162785,
+"sinclair|news": 1796313270,
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
 "sk hynix|design ecc engineering": 1796259186,
@@ -7478,5 +7479,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 38
+"sweep_n": 39
 }
