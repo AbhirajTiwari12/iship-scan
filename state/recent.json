@@ -31728,5 +31728,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:4c095307-b6db-429b-92d6-a2f3f17677b8",
 "_ts": 1796260431
+},
+{
+"role_title": "Intern Bachelor's Health, Safety & Environment Specialist",
+"company": "Honeywell",
+"posted_at": "2026-12-03",
+"link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160509",
+"detected_at": "2026-12-02 20:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Freeport, IL, United States",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 71,
+"source": "oracle",
+"id": "or:ibqbjb:Honeywell:160509",
+"_ts": 1796260791
 }
 ]
