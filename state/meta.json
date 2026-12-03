@@ -5759,24 +5759,24 @@
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
-"boards": 4891,
-"duration_s": 299.2,
+"boards": 924,
+"duration_s": 189.6,
 "errors": {
-"0": 33,
-"429": 934
+"0": 64,
+"429": 323
 },
 "excluded_citizen_only": 0,
-"failed": 967,
-"immediate": 1,
-"interns": 9003,
-"jobs": 181221,
+"failed": 387,
+"immediate": 0,
+"interns": 3701,
+"jobs": 55445,
 "new_alerts": 1,
-"ok": 3924,
-"ran_at": "2026-12-03 05:40 ET",
-"throttled": 967,
+"ok": 537,
+"ran_at": "2026-12-03 05:51 ET",
+"throttled": 387,
 "top_boards": 406,
-"top_ok": 363,
-"tracked_intern_postings": 16381
+"top_ok": 348,
+"tracked_intern_postings": 16383
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6619,6 +6619,7 @@
 "lucid motors|infrastructure it": 1796152309,
 "m and t bank|technology": 1796270595,
 "magna|ai learning machine student vision": 1796159980,
+"manulife|engineering operations security software": 1796295103,
 "mariner finance|developer net": 1796077993,
 "marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
