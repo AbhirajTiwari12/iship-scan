@@ -5759,26 +5759,25 @@
 "workday:ngc|wd1|northrop_grumman_restricted_site": 2
 },
 "fails_v": 2,
-"last_digest": 1796304764,
+"last_digest": 1796310107,
 "last_run": {
-"boards": 4892,
-"duration_s": 329.1,
+"boards": 924,
+"duration_s": 201.9,
 "errors": {
-"0": 55,
-"404": 2,
-"429": 943
+"0": 85,
+"429": 340
 },
 "excluded_citizen_only": 0,
-"failed": 1000,
-"immediate": 4,
-"interns": 9084,
-"jobs": 180154,
-"new_alerts": 5,
-"ok": 3892,
-"ran_at": "2026-12-03 09:56 ET",
-"throttled": 998,
-"top_boards": 407,
-"top_ok": 346,
+"failed": 425,
+"immediate": 0,
+"interns": 3730,
+"jobs": 51467,
+"new_alerts": 0,
+"ok": 499,
+"ran_at": "2026-12-03 10:01 ET",
+"throttled": 425,
+"top_boards": 406,
+"top_ok": 336,
 "tracked_intern_postings": 16649
 },
 "sigs": {
