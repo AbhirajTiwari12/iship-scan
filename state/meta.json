@@ -5745,13 +5745,13 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 38,
 "ashby:cursor": 45,
 "ashby:limble": 6,
-"greenhouse:apolloio": 3,
+"greenhouse:apolloio": 5,
 "greenhouse:shein": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
 "greenhouse:udemy": 31,
-"greenhouse:xai": 42,
+"greenhouse:xai": 48,
 "workday:gen|wd1|careers": 4,
 "workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 4,
@@ -5762,24 +5762,24 @@
 "last_digest": 1796304764,
 "last_run": {
 "boards": 5082,
-"duration_s": 382.8,
+"duration_s": 330.5,
 "errors": {
-"0": 65,
+"0": 43,
 "404": 2,
-"429": 1153
+"429": 1140
 },
 "excluded_citizen_only": 0,
-"failed": 1220,
+"failed": 1185,
 "immediate": 0,
-"interns": 8989,
-"jobs": 179424,
-"new_alerts": 1,
-"ok": 3862,
-"ran_at": "2026-12-03 09:21 ET",
-"throttled": 1218,
+"interns": 9041,
+"jobs": 180449,
+"new_alerts": 3,
+"ok": 3897,
+"ran_at": "2026-12-03 09:47 ET",
+"throttled": 1183,
 "top_boards": 407,
-"top_ok": 328,
-"tracked_intern_postings": 16587
+"top_ok": 353,
+"tracked_intern_postings": 16595
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6244,6 +6244,7 @@
 "eaton|engineer manufacturing mechanical": 1796053358,
 "ecolab|": 1796049808,
 "ecolab|planning tamheer": 1796279464,
+"egis|architect designer junior or": 1796309230,
 "egis|transportation": 1796133823,
 "eli lilly and|ai data discovery phd science": 1796202102,
 "eli lilly and|analytics customer data engineering insights": 1796216814,
@@ -6288,8 +6289,8 @@
 "federal home loan bank of indianapolis|analytics engineer": 1796141278,
 "federal reserve system|c generalist p": 1796146428,
 "fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1796281910,
-"fedex freight|apprentice driver road": 1796201448,
+"fedex freight|apprentice city driver": 1796309230,
+"fedex freight|apprentice driver road": 1796309230,
 "first premier bank|development premier software": 1796224899,
 "first premier bank|development software": 1796225524,
 "firstpremier|development premier software": 1796242230,
@@ -7457,5 +7458,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 32
+"sweep_n": 34
 }
