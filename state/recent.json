@@ -33362,5 +33362,24 @@
 "source": "workday",
 "id": "wd:texascapitalbank:Careers:JR106367",
 "_ts": 1796281910
+},
+{
+"role_title": "GE Aerospace Research - 2027 Internship:  Electric Machines and Systems",
+"company": "GE Aerospace",
+"posted_at": "2026-12-03 02:18 ET (first seen)",
+"link": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Electric-Machines-and-Systems_R5044049-1",
+"detected_at": "2026-12-03 02:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Niskayuna",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:geaerospace:ge_externalsite:R5044049",
+"_ts": 1796282302
 }
 ]
