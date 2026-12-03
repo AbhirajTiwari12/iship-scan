@@ -38473,5 +38473,24 @@
 "source": "workday",
 "id": "wd:ttc:Toro_External_Careers:JR17636",
 "_ts": 1796320191
+},
+{
+"role_title": "2027 Summer Intern - Systems Engineer - Instrument Development",
+"company": "Roche",
+"posted_at": "2026-12-03 12:54 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Systems-Engineer---Instrument-Development_202611-128398",
+"detected_at": "2026-12-03 12:54 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Tucson",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:roche:roche-ext:202611-128398",
+"_ts": 1796320476
 }
 ]
