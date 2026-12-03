@@ -36022,5 +36022,24 @@
 "source": "oracle",
 "id": "or:edyy:CX_2002:17720",
 "_ts": 1796316126
+},
+{
+"role_title": "Supply Chain Data Analytics Intern (Year Round)",
+"company": "Oshkosh Corporation",
+"posted_at": "2026-12-03 11:48 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49907?s=gh-internships-2027",
+"detected_at": "2026-12-03 11:48 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Greenville, Wisconsin, United...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49907",
+"_ts": 1796316533
 }
 ]

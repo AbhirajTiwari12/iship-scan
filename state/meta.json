@@ -5762,24 +5762,24 @@
 "fails_v": 2,
 "last_digest": 1796315526,
 "last_run": {
-"boards": 5079,
-"duration_s": 404.9,
+"boards": 923,
+"duration_s": 186.0,
 "errors": {
-"0": 38,
-"429": 1107
+"0": 60,
+"429": 323
 },
 "excluded_citizen_only": 0,
-"failed": 1145,
-"immediate": 0,
-"interns": 9144,
-"jobs": 178643,
-"new_alerts": 4,
-"ok": 3934,
-"ran_at": "2026-12-03 11:42 ET",
-"throttled": 1145,
+"failed": 383,
+"immediate": 1,
+"interns": 3851,
+"jobs": 55322,
+"new_alerts": 1,
+"ok": 540,
+"ran_at": "2026-12-03 11:48 ET",
+"throttled": 383,
 "top_boards": 406,
-"top_ok": 359,
-"tracked_intern_postings": 16750
+"top_ok": 355,
+"tracked_intern_postings": 16752
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6899,6 +6899,7 @@
 "ohio state university|assistant radiology student": 1796145976,
 "olsson|environmental sciences student": 1796234959,
 "opensesame|ai": 1796166108,
+"oshkosh|analytics chain data round supply year": 1796316533,
 "oshkosh|earn learn welding while you": 1796158141,
 "oshkosh|product safety training": 1796137146,
 "osttra|design index": 1796305108,
