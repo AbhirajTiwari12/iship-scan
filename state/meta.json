@@ -5758,26 +5758,26 @@
 "workday:ngc|wd1|northrop_grumman_restricted_site": 1
 },
 "fails_v": 2,
-"last_digest": 1796267142,
+"last_digest": 1796299375,
 "last_run": {
-"boards": 4891,
-"duration_s": 367.0,
+"boards": 924,
+"duration_s": 176.5,
 "errors": {
-"0": 26,
-"429": 930
+"0": 48,
+"429": 331
 },
 "excluded_citizen_only": 0,
-"failed": 956,
+"failed": 379,
 "immediate": 0,
-"interns": 9044,
-"jobs": 181590,
-"new_alerts": 1,
-"ok": 3935,
-"ran_at": "2026-12-03 06:38 ET",
-"throttled": 956,
+"interns": 3696,
+"jobs": 55504,
+"new_alerts": 0,
+"ok": 545,
+"ran_at": "2026-12-03 07:02 ET",
+"throttled": 379,
 "top_boards": 406,
-"top_ok": 368,
-"tracked_intern_postings": 16397
+"top_ok": 365,
+"tracked_intern_postings": 16401
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7381,5 +7381,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 21
+"sweep_n": 22
 }
