@@ -5753,6 +5753,7 @@
 "greenhouse:udemy": 31,
 "greenhouse:xai": 50,
 "workday:gen|wd1|careers": 4,
+"workday:globalhr|wd5|Private_Posting_No_TMP": 2,
 "workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 4,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 8,
@@ -5762,23 +5763,23 @@
 "last_digest": 1796310107,
 "last_run": {
 "boards": 924,
-"duration_s": 194.0,
+"duration_s": 189.0,
 "errors": {
-"0": 71,
-"429": 345
+"0": 48,
+"429": 332
 },
 "excluded_citizen_only": 0,
-"failed": 416,
-"immediate": 4,
-"interns": 3808,
-"jobs": 54368,
-"new_alerts": 4,
-"ok": 508,
-"ran_at": "2026-12-03 10:21 ET",
-"throttled": 416,
+"failed": 380,
+"immediate": 1,
+"interns": 3877,
+"jobs": 55650,
+"new_alerts": 2,
+"ok": 544,
+"ran_at": "2026-12-03 10:34 ET",
+"throttled": 380,
 "top_boards": 406,
-"top_ok": 342,
-"tracked_intern_postings": 16667
+"top_ok": 369,
+"tracked_intern_postings": 16680
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6291,6 +6292,7 @@
 "fedex freight|apprentice b class driver": 1796201448,
 "fedex freight|apprentice city driver": 1796309230,
 "fedex freight|apprentice driver road": 1796309230,
+"first citizens bancshares|management model risk validation": 1796312042,
 "first premier bank|development premier software": 1796224899,
 "first premier bank|development software": 1796225524,
 "firstpremier|development premier software": 1796242230,
@@ -6773,7 +6775,7 @@
 "moog|electrical engineering": 1796067589,
 "moog|engineering manufacturing": 1796142977,
 "moog|manufacturing": 1796154318,
-"morgan stanley|": 1796274146,
+"morgan stanley|": 1796312042,
 "morningstar|": 1796156081,
 "morningstar|design": 1796151949,
 "morningstar|design link partner": 1796156563,
@@ -7471,5 +7473,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 36
+"sweep_n": 37
 }

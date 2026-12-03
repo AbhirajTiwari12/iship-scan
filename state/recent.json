@@ -35490,5 +35490,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084544",
 "_ts": 1796311273
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-03 10:34 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Intern_JR047228",
+"detected_at": "2026-12-03 10:34 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "New York, New York, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR047228",
+"_ts": 1796312042
+},
+{
+"role_title": "Model Risk/Validation Intern - Model Risk Management/Validation",
+"company": "First Citizens BancShares",
+"posted_at": "2026-12-03 10:12 ET",
+"link": "https://firstcitizens.jibeapply.com/jobs/39890?icims=1&lang=en-us",
+"detected_at": "2026-12-03 10:34 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "Raleigh, NC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:50ffe965-96b7-4a4c-b170-a66ceb47abda",
+"_ts": 1796312042
 }
 ]
