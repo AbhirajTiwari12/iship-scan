@@ -38872,5 +38872,24 @@
 "source": "workday",
 "id": "wd:alfalaval:Alfa_Laval_jobs:JR0049836",
 "_ts": 1796324767
+},
+{
+"role_title": "Product Management Intern (Richardson, TX)",
+"company": "Honeywell",
+"posted_at": "2026-12-03",
+"link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518",
+"detected_at": "2026-12-03 14:12 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Richardson, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "oracle",
+"id": "or:ibqbjb:Honeywell:160518",
+"_ts": 1796325152
 }
 ]
