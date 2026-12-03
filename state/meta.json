@@ -5762,24 +5762,24 @@
 "fails_v": 2,
 "last_digest": 1796315526,
 "last_run": {
-"boards": 923,
-"duration_s": 199.9,
+"boards": 5079,
+"duration_s": 404.9,
 "errors": {
-"0": 58,
-"429": 323
+"0": 38,
+"429": 1107
 },
 "excluded_citizen_only": 0,
-"failed": 381,
-"immediate": 1,
-"interns": 3865,
-"jobs": 55540,
-"new_alerts": 1,
-"ok": 542,
-"ran_at": "2026-12-03 11:38 ET",
-"throttled": 381,
+"failed": 1145,
+"immediate": 0,
+"interns": 9144,
+"jobs": 178643,
+"new_alerts": 4,
+"ok": 3934,
+"ran_at": "2026-12-03 11:42 ET",
+"throttled": 1145,
 "top_boards": 406,
-"top_ok": 357,
-"tracked_intern_postings": 16741
+"top_ok": 359,
+"tracked_intern_postings": 16750
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5947,6 +5947,7 @@
 "atlantic health system|ambulatory operations": 1796252831,
 "atlantic health system|autism center child development": 1796166108,
 "atlantic health system|behavioral externship graduate health level": 1796144753,
+"atlantic health system|coordinator digital project transformation": 1796316126,
 "atlas sp|aspire origination": 1796048238,
 "atomic semi|automation engineering software": 1796259702,
 "atomic semi|chip design engineering rust software tools": 1796259702,
@@ -6588,6 +6589,7 @@
 "kla|engineering mechanical": 1796055578,
 "kla|engineering quality software": 1796077993,
 "kla|research scientist": 1796141278,
+"kleinfelder|resources water": 1796316126,
 "koch industries|digital molex": 1796180967,
 "kone|agreement ai automation business f kone m services solutions student": 1796029456,
 "kqed|journalism visual": 1796305108,
@@ -6613,6 +6615,7 @@
 "lattice semiconductor|engineering product": 1796070038,
 "lawrence livermore national laboratory llnl|atmospheric earth energy graduate": 1796149252,
 "lawrence livermore national laboratory llnl|atmospheric earth energy undergraduate": 1796149252,
+"lazard|ai engineer": 1796316126,
 "lego|central execution sourcing student worker": 1796094725,
 "legrand|engineering quality": 1796080345,
 "leidos|ai engineering software": 1796166684,
@@ -7201,7 +7204,7 @@
 "simons foundation|reporting science transmitter": 1796100942,
 "simonsfoundation|engineer software": 1796165748,
 "simpson strong tie|continuous improvement": 1796162785,
-"sinclair|news": 1796314465,
+"sinclair|news": 1796316126,
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
 "sk hynix|design ecc engineering": 1796259186,
@@ -7492,5 +7495,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 41
+"sweep_n": 42
 }
