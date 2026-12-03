@@ -5771,23 +5771,23 @@
 "last_digest": 1796337160,
 "last_run": {
 "boards": 919,
-"duration_s": 213.7,
+"duration_s": 187.3,
 "errors": {
 "0": 62,
-"429": 309
+"429": 330
 },
 "excluded_citizen_only": 0,
-"failed": 371,
-"immediate": 2,
-"interns": 3820,
-"jobs": 55273,
-"new_alerts": 3,
-"ok": 548,
-"ran_at": "2026-12-03 18:44 ET",
-"throttled": 371,
+"failed": 392,
+"immediate": 4,
+"interns": 3847,
+"jobs": 54960,
+"new_alerts": 4,
+"ok": 527,
+"ran_at": "2026-12-03 18:54 ET",
+"throttled": 392,
 "top_boards": 406,
-"top_ok": 369,
-"tracked_intern_postings": 17526
+"top_ok": 352,
+"tracked_intern_postings": 17535
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7044,10 +7044,13 @@
 "nrel|analysis graduate grid integration mining vehicle": 1796252147,
 "nrel|analysis infrastructure semester undergraduate vehicle": 1796062294,
 "nrel|analysis infrastructure undergraduate vehicle": 1796060659,
+"nrel|biology graduate molecular post round undergraduate year": 1796342045,
 "nrel|centers data graduate ibrs power protection study system": 1796263393,
 "nrel|centers data graduate impact integration large on power systems": 1796263393,
+"nrel|chiral hybrid round semiconductors undergraduate year": 1796342045,
 "nrel|cybersecurity graduate ml si student": 1796095288,
 "nrel|engineering mechanical undergraduate": 1796162785,
+"nrel|graduate hardware hil loop modeling real round simulation time year": 1796342045,
 "nucor|1 automation controls engineering level nsmem": 1796122194,
 "nucor|engineer software": 1796025610,
 "nvent|buyer": 1796209196,
@@ -7478,6 +7481,7 @@
 "statestreet|engineer full jan june software time": 1796154138,
 "stbancorp|management product systems": 1796061722,
 "stifel|1919 investment team": 1796149432,
+"stryker|city columbia d engineer r": 1796342045,
 "stryker|d engineering r": 1796331405,
 "stv|civil engineering": 1796157647,
 "stv|engineering mechanical": 1796053909,
@@ -7766,5 +7770,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 71
+"sweep_n": 72
 }
