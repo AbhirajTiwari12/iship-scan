@@ -5771,23 +5771,23 @@
 "last_digest": 1796326302,
 "last_run": {
 "boards": 919,
-"duration_s": 198.0,
+"duration_s": 195.2,
 "errors": {
-"0": 43,
-"429": 320
+"0": 61,
+"429": 328
 },
 "excluded_citizen_only": 0,
-"failed": 363,
-"immediate": 3,
-"interns": 3888,
-"jobs": 55892,
-"new_alerts": 3,
-"ok": 556,
-"ran_at": "2026-12-03 15:46 ET",
-"throttled": 363,
+"failed": 389,
+"immediate": 1,
+"interns": 3814,
+"jobs": 55111,
+"new_alerts": 2,
+"ok": 530,
+"ran_at": "2026-12-03 15:49 ET",
+"throttled": 389,
 "top_boards": 406,
-"top_ok": 372,
-"tracked_intern_postings": 17233
+"top_ok": 355,
+"tracked_intern_postings": 17236
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6386,6 +6386,7 @@
 "gd ais|developer network": 1796228343,
 "gd information technology|enterprise gdit it program": 1796305108,
 "gdit|administrator boundary enclave jmsc p": 1796258097,
+"gdit|development software": 1796330995,
 "ge aerospace|6 additive engineering manufacturing months production": 1796318833,
 "ge aerospace|aerospace electric ge machines research systems": 1796282302,
 "ge aerospace|aerospace enterprise ge optimization research": 1796142977,
@@ -7007,6 +7008,7 @@
 "pae|dod engineering skillbridge software": 1796165016,
 "palantir|deployed engineer forward government software": 1796281910,
 "palantir|engineer infrastructure production software": 1796281910,
+"panduit|management product": 1796330995,
 "parsons|computer robotics vision": 1796149252,
 "parsons|engineer structural": 1796270955,
 "parsons|engineering planning traffic transportation": 1796075264,

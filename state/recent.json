@@ -39480,5 +39480,43 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers2:2605558",
 "_ts": 1796330793
+},
+{
+"role_title": "Summer 2027 Software Development Internship",
+"company": "GDIT",
+"posted_at": "2026-12-03",
+"link": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Falls-Church/Summer-2027-Software-Development-Internship--_RQ225215-1",
+"detected_at": "2026-12-03 15:49 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Falls Church, VA",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 88,
+"source": "feed:applyguy",
+"id": "fd:applyguy:8ac23c33-fb8c-4d73-a6cc-4e0f03579e59",
+"_ts": 1796330995
+},
+{
+"role_title": "Product Management Intern",
+"company": "Panduit",
+"posted_at": "2026-12-03",
+"link": "https://panduit.wd1.myworkdayjobs.com/interncoop/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438",
+"detected_at": "2026-12-03 15:49 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Tinley Park WHQ, IL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:applyguy",
+"id": "fd:applyguy:3d462fcd-c71a-47cc-b386-0814e00d1636",
+"_ts": 1796330995
 }
 ]
