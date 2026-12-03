@@ -5745,6 +5745,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 38,
 "ashby:cursor": 45,
 "ashby:limble": 6,
+"greenhouse:apolloio": 1,
 "greenhouse:shein": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tatari": 6,
@@ -5760,24 +5761,25 @@
 "fails_v": 2,
 "last_digest": 1796304764,
 "last_run": {
-"boards": 924,
-"duration_s": 197.6,
+"boards": 5081,
+"duration_s": 332.6,
 "errors": {
-"0": 54,
-"429": 329
+"0": 56,
+"404": 1,
+"429": 1134
 },
-"excluded_citizen_only": 2,
-"failed": 383,
-"immediate": 5,
-"interns": 3859,
-"jobs": 55425,
-"new_alerts": 57,
-"ok": 541,
-"ran_at": "2026-12-03 08:38 ET",
-"throttled": 383,
+"excluded_citizen_only": 0,
+"failed": 1191,
+"immediate": 4,
+"interns": 9047,
+"jobs": 177728,
+"new_alerts": 4,
+"ok": 3890,
+"ran_at": "2026-12-03 08:51 ET",
+"throttled": 1190,
 "top_boards": 406,
-"top_ok": 360,
-"tracked_intern_postings": 16552
+"top_ok": 338,
+"tracked_intern_postings": 16577
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6482,8 +6484,10 @@
 "intel|compiler engineer graduate": 1796115399,
 "intel|design gpu integration student worker": 1796232149,
 "intel|development engineering graduate product": 1796149432,
+"intel|development gpu software student worker": 1796305887,
 "intel|engineering fabrication ocotillo process technology undergraduate": 1796203197,
 "intel|engineering industrial manufacturing": 1796058959,
+"intel|engineering kernel linux": 1796305887,
 "intel|gpu performance pre silicon student validation worker": 1796232149,
 "intel|gpu pre silicon validation": 1796232149,
 "intercontinental exchange|engineering program software": 1796050363,
@@ -6521,6 +6525,7 @@
 "jabil circuit|cirt cybersecurity incident response": 1796202102,
 "jabil circuit|engineering product test verification": 1796202102,
 "jabil|cirt cybersecurity incident response": 1796057257,
+"jabil|design mold": 1796305887,
 "jabil|ehs": 1796066689,
 "jabil|engineer manufacturing": 1796165568,
 "jabil|engineering product test verification": 1796073044,
@@ -6858,6 +6863,7 @@
 "nvent|buyer": 1796209196,
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
+"nvidia|ai developer performance soc technology": 1796305887,
 "nvidia|ai engineer inference software systems": 1796254462,
 "nvidia|ai engineering inference software systems": 1796281910,
 "nvidia|analog circuit designer mixed rdss signal": 1796095108,
@@ -7449,5 +7455,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 29
+"sweep_n": 30
 }
