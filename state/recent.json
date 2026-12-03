@@ -36041,5 +36041,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49907",
 "_ts": 1796316533
+},
+{
+"role_title": "Hardware & Design Verification Intern, BS - Summer 2027",
+"company": "Marvell",
+"posted_at": "2026-12-03 11:52 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865",
+"detected_at": "2026-12-03 11:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "Santa Clara, CA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers2:2603865",
+"_ts": 1796316735
+},
+{
+"role_title": "Quality Control (QC) Intern",
+"company": "GenScript",
+"posted_at": "2026-12-03 11:51 ET",
+"link": "https://job-boards.greenhouse.io/genscript/jobs/5316104007",
+"detected_at": "2026-12-03 11:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Seattle, Washington, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "greenhouse",
+"id": "gh:genscript:5316104007",
+"_ts": 1796316735
 }
 ]

@@ -5762,24 +5762,24 @@
 "fails_v": 2,
 "last_digest": 1796315526,
 "last_run": {
-"boards": 923,
-"duration_s": 186.0,
+"boards": 4889,
+"duration_s": 367.3,
 "errors": {
-"0": 60,
-"429": 323
+"0": 37,
+"429": 898
 },
 "excluded_citizen_only": 0,
-"failed": 383,
+"failed": 935,
 "immediate": 1,
-"interns": 3851,
-"jobs": 55322,
-"new_alerts": 1,
-"ok": 540,
-"ran_at": "2026-12-03 11:48 ET",
-"throttled": 383,
+"interns": 9191,
+"jobs": 179094,
+"new_alerts": 2,
+"ok": 3954,
+"ran_at": "2026-12-03 11:52 ET",
+"throttled": 935,
 "top_boards": 406,
-"top_ok": 355,
-"tracked_intern_postings": 16752
+"top_ok": 357,
+"tracked_intern_postings": 16759
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6377,6 +6377,7 @@
 "general motors|architecture fellow platform principal robotics": 1796250846,
 "general motors|automated development driving enabled research simulation": 1796083858,
 "general motors|automated development driving enabled research simulation vehicles": 1796063947,
+"genscript|control qc quality": 1796316735,
 "genworth financial|engineering software": 1796141278,
 "genworth|engineering software": 1796143742,
 "geosyntec consultants|civil engineer environmental": 1796044785,
@@ -6690,6 +6691,7 @@
 "mars|food greenville mars mississippi quality safety": 1796146428,
 "marvell|ai applied ml ms research scientist": 1796080345,
 "marvell|bs design digital ic": 1796283542,
+"marvell|bs design hardware verification": 1796316735,
 "marvell|bs reliability": 1796141278,
 "mastercard|city customer delivery mexico product": 1796280751,
 "mayo clinic|ai computational pathology": 1796237785,
@@ -7496,5 +7498,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 42
+"sweep_n": 43
 }
