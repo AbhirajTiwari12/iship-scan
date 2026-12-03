@@ -40696,5 +40696,43 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1121744",
 "_ts": 1796332442
+},
+{
+"role_title": "2027 Summer Internship (US) – WLAN Engineer, Mobile Computing",
+"company": "Zebra Technologies",
+"posted_at": "2026-12-03 16:17 ET (first seen)",
+"link": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
+"detected_at": "2026-12-03 16:17 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Holtsville, New York",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:zebra:Zebra_careers:JR103933",
+"_ts": 1796332622
+},
+{
+"role_title": "Systems Engineering Intern",
+"company": "STARKEY DE MÉXICO S.A. DE C.V.",
+"posted_at": "2026-12-03 16:10 ET",
+"link": "https://go.vansh.nyc/1RF",
+"detected_at": "2026-12-03 16:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Eden Prairie, MN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "feed:vansh",
+"id": "fd:vansh:33f23b81-fa5c-453b-afc8-a627ef11b06a",
+"_ts": 1796332622
 }
 ]

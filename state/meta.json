@@ -5771,20 +5771,22 @@
 "last_digest": 1796331934,
 "last_run": {
 "boards": 919,
-"duration_s": 74.9,
-"errors": {},
+"duration_s": 76.6,
+"errors": {
+"429": 1
+},
 "excluded_citizen_only": 0,
-"failed": 0,
+"failed": 1,
 "immediate": 1,
-"interns": 4717,
-"jobs": 68942,
+"interns": 4714,
+"jobs": 68903,
 "new_alerts": 2,
-"ok": 919,
-"ran_at": "2026-12-03 16:14 ET",
-"throttled": 0,
+"ok": 918,
+"ran_at": "2026-12-03 16:17 ET",
+"throttled": 1,
 "top_boards": 406,
 "top_ok": 406,
-"tracked_intern_postings": 17385
+"tracked_intern_postings": 17388
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7416,6 +7418,7 @@
 "staples|ai chain data supply": 1796056686,
 "staples|engineer enterprise platforms pricing product software": 1796242230,
 "star dental partners|1st float ft line med msl pool rn service shift": 1796149432,
+"starkey de mexico s a de c v|engineering systems": 1796332622,
 "state of nebraska|data": 1796145976,
 "state of north carolina|clerk deputy part time": 1796055578,
 "state of wisconsin investment board|data scientist": 1796157647,
@@ -7689,6 +7692,7 @@
 "zachry|civil engineer": 1796323656,
 "zachry|electrical": 1796310881,
 "zebra technologies|ai gen management product": 1796080345,
+"zebra technologies|computing engineer mobile wlan": 1796332622,
 "zebra|ai gen management product": 1796084464,
 "zeiss|cfd effects f m simulation triboelectric x": 1796319553,
 "zeiss|data f m science x": 1796035985,
