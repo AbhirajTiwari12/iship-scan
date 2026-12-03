@@ -41190,5 +41190,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ231525",
 "_ts": 1796336954
+},
+{
+"role_title": "Robotics - System Admin Engineer Intern 2027",
+"company": "Amazon",
+"posted_at": "2026-12-03",
+"link": "https://www.amazon.jobs/en/jobs/10620592/robotics-system-admin-engineer-intern-2027",
+"detected_at": "2026-12-03 17:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Austin, Texas, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "amazon",
+"id": "amzn:10620592",
+"_ts": 1796337675
 }
 ]
