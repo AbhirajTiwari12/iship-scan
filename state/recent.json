@@ -32507,5 +32507,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10261559",
 "_ts": 1796270135
+},
+{
+"role_title": "Technology Intern - Summer 2027",
+"company": "M&T Bank",
+"posted_at": "2026-12-02 23:03 ET (first seen)",
+"link": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627",
+"detected_at": "2026-12-02 23:03 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Buffalo, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:mtb:Campus:R92627",
+"_ts": 1796270595
 }
 ]
