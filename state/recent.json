@@ -38891,5 +38891,43 @@
 "source": "oracle",
 "id": "or:ibqbjb:Honeywell:160518",
 "_ts": 1796325152
+},
+{
+"role_title": "Workday Intern Cohort 2026 (US)",
+"company": "Workday",
+"posted_at": "2026-12-03 14:15 ET (first seen)",
+"link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Workday-Intern-Cohort-2026--US-_JR-0109200",
+"detected_at": "2026-12-03 14:15 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 80,
+"source": "workday",
+"id": "wd:workday:Workday_Early_Career:JR-0109200",
+"_ts": 1796325346
+},
+{
+"role_title": "2027 Agentic AI Intern (PhD)",
+"company": "AbbVie",
+"posted_at": "2026-12-03 14:15 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017228406",
+"detected_at": "2026-12-03 14:15 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "Cambridge, MA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017228406",
+"_ts": 1796325346
 }
 ]
