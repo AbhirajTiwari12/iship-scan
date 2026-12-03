@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796320865,
 "last_run": {
-"boards": 4886,
-"duration_s": 395.3,
+"boards": 5076,
+"duration_s": 363.4,
 "errors": {
-"0": 32,
-"429": 945
+"0": 39,
+"429": 1125
 },
 "excluded_citizen_only": 0,
-"failed": 977,
-"immediate": 1,
-"interns": 9068,
-"jobs": 178453,
-"new_alerts": 2,
-"ok": 3909,
-"ran_at": "2026-12-03 13:18 ET",
-"throttled": 977,
+"failed": 1164,
+"immediate": 2,
+"interns": 9084,
+"jobs": 180511,
+"new_alerts": 5,
+"ok": 3912,
+"ran_at": "2026-12-03 13:37 ET",
+"throttled": 1164,
 "top_boards": 406,
-"top_ok": 364,
-"tracked_intern_postings": 17091
+"top_ok": 357,
+"tracked_intern_postings": 17099
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5892,6 +5892,7 @@
 "ametek|12498 information ny technology woodstock": 1796020494,
 "ametek|30339 atlanta engineering ga": 1796054974,
 "ametek|77064 ai analytics houston tx": 1796210988,
+"analog devices|analog design engineering": 1796323072,
 "analog devices|analytical biomedical chemistry optical sensing": 1796159232,
 "analog devices|applications product": 1796242422,
 "analysis|data science": 1796265476,
@@ -6414,6 +6415,7 @@
 "general dynamics mission systems|engineering": 1796218396,
 "general dynamics mission systems|engineering manufacturing": 1796224178,
 "general dynamics mission systems|it management project": 1796225911,
+"general dynamics|business support videographer": 1796323072,
 "general motors|architecture fellow platform principal robotics": 1796250846,
 "general motors|automated development driving enabled research simulation": 1796083858,
 "general motors|automated development driving enabled research simulation vehicles": 1796063947,
@@ -6811,6 +6813,7 @@
 "microsoft|innovation manager program senior": 1796177219,
 "microsoft|opportunities research students university ux": 1796112596,
 "middle east institute|events programs": 1796162785,
+"mill|data infrastructure": 1796323072,
 "minitab|devops engineering software": 1796224899,
 "minitab|digital marketing": 1796071732,
 "minnesota childrens museum|costume design props": 1796305108,
@@ -7356,6 +7359,7 @@
 "sundt|data engineering": 1796169894,
 "sundt|data engineering group support": 1796161684,
 "sundt|engineer group wastewater water": 1796256397,
+"sundt|general group wastewater water": 1796323072,
 "sygaldry technologies|hardware quantum": 1796254462,
 "symbotic|perception robot": 1796222090,
 "syngenta|breeding early stage wheat": 1796318496,
@@ -7582,7 +7586,7 @@
 "wray ward|design digital": 1796202102,
 "wsp|civil engineering": 1796067225,
 "wsp|electrical engineering substation": 1796235446,
-"wsp|engineering mechanical": 1796141278,
+"wsp|engineering mechanical": 1796323072,
 "wsp|engineering structural": 1796228343,
 "wtw|actuarial careers dallas delivery early group tx": 1796244098,
 "wtw|actuarial careers delivery detroit early group mi": 1796244098,
@@ -7616,5 +7620,5 @@
 "zurn elkay water solutions|cad designer drafter": 1796319553,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 49
+"sweep_n": 50
 }
