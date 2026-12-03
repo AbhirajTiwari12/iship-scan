@@ -33913,5 +33913,43 @@
 "source": "workday",
 "id": "wd:globalfoundries:External:JR-2605135",
 "_ts": 1796302744
+},
+{
+"role_title": "Applied Research Intern - Water (Spring/Summer 2027)",
+"company": "Stantec",
+"posted_at": "2026-12-03",
+"link": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009139",
+"detected_at": "2026-12-03 08:22 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Denver, CO, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "oracle",
+"id": "or:hdhl:CX_1:1009139",
+"_ts": 1796304179
+},
+{
+"role_title": "6-month Internship - Compensation & Benefits",
+"company": "Eurofins",
+"posted_at": "2026-12-03 08:23 ET",
+"link": "https://jobs.smartrecruiters.com/Eurofins/744000165039364",
+"detected_at": "2026-12-03 08:22 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Brussels, Brussels, BE",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:Eurofins:744000165039364",
+"_ts": 1796304179
 }
 ]

@@ -5751,33 +5751,33 @@
 "greenhouse:taxreliefadvocates": 6,
 "greenhouse:udemy": 31,
 "greenhouse:xai": 36,
-"workday:gen|wd1|careers": 3,
+"workday:gen|wd1|careers": 4,
 "workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 4,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 6,
-"workday:ngc|wd1|northrop_grumman_restricted_site": 1
+"workday:marmon|wd501|Marmon_MSIP_Internships": 7,
+"workday:ngc|wd1|northrop_grumman_restricted_site": 2
 },
 "fails_v": 2,
 "last_digest": 1796299375,
 "last_run": {
-"boards": 924,
-"duration_s": 209.5,
+"boards": 5081,
+"duration_s": 386.2,
 "errors": {
-"0": 65,
-"429": 329
+"0": 37,
+"429": 1105
 },
 "excluded_citizen_only": 0,
-"failed": 394,
-"immediate": 1,
-"interns": 3670,
-"jobs": 54894,
-"new_alerts": 1,
-"ok": 530,
-"ran_at": "2026-12-03 07:59 ET",
-"throttled": 394,
+"failed": 1142,
+"immediate": 0,
+"interns": 9008,
+"jobs": 181287,
+"new_alerts": 2,
+"ok": 3939,
+"ran_at": "2026-12-03 08:22 ET",
+"throttled": 1142,
 "top_boards": 406,
-"top_ok": 348,
-"tracked_intern_postings": 16410
+"top_ok": 361,
+"tracked_intern_postings": 16419
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6261,6 +6261,7 @@
 "essentia health|community health": 1796142476,
 "eulerity|ai automation marketing product": 1796248580,
 "eurofins|3 6 it month opportunity or": 1796137326,
+"eurofins|6 benefits compensation month": 1796304179,
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "eversource energy|artificial intelligence it security": 1796137326,
 "eversource energy|ct distribution engineering hybrid schedule": 1796166108,
@@ -7144,6 +7145,7 @@
 "stand insurance|applied engineer science software": 1796083678,
 "stand insurance|applied engineering science software": 1796063363,
 "standinsurance|applied engineer science software": 1796202102,
+"stantec|applied research water": 1796304179,
 "stantec|architectural": 1796234959,
 "stantec|civil community development engineering": 1796217902,
 "stantec|civil engineering transportation": 1796228343,
@@ -7387,5 +7389,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 26
+"sweep_n": 28
 }
