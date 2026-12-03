@@ -5760,25 +5760,24 @@
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
-"boards": 924,
-"duration_s": 194.1,
+"boards": 4891,
+"duration_s": 367.0,
 "errors": {
-"0": 325,
-"403": 1,
-"429": 82
+"0": 26,
+"429": 930
 },
 "excluded_citizen_only": 0,
-"failed": 408,
+"failed": 956,
 "immediate": 0,
-"interns": 2255,
-"jobs": 52311,
-"new_alerts": 0,
-"ok": 516,
-"ran_at": "2026-12-03 06:35 ET",
-"throttled": 407,
+"interns": 9044,
+"jobs": 181590,
+"new_alerts": 1,
+"ok": 3935,
+"ran_at": "2026-12-03 06:38 ET",
+"throttled": 956,
 "top_boards": 406,
-"top_ok": 377,
-"tracked_intern_postings": 16396
+"top_ok": 368,
+"tracked_intern_postings": 16397
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5888,6 +5887,7 @@
 "anduril|engineer optical": 1796154718,
 "ankura consulting|advisory construction disputes university": 1796046505,
 "anyware robotics|infrastructure robotics software": 1796207605,
+"apm terminals|training transformation": 1796297915,
 "apple|analog design ic or rf student working": 1795999879,
 "applied materials|austin bachelor designer instructional s systems tx": 1796248580,
 "applied materials|ca clara electrical engineer part phd santa time": 1796233808,
@@ -7381,5 +7381,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 20
+"sweep_n": 21
 }
