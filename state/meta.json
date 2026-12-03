@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 43,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 46,
 "ashby:cursor": 45,
 "ashby:limble": 8,
 "greenhouse:apolloio": 6,
@@ -5768,26 +5768,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 1
 },
 "fails_v": 2,
-"last_digest": 1796320865,
+"last_digest": 1796326302,
 "last_run": {
 "boards": 920,
-"duration_s": 188.0,
+"duration_s": 183.4,
 "errors": {
-"0": 60,
+"0": 55,
 "404": 1,
-"429": 338
+"429": 326
 },
 "excluded_citizen_only": 0,
-"failed": 399,
-"immediate": 1,
-"interns": 3846,
-"jobs": 54732,
-"new_alerts": 1,
-"ok": 521,
-"ran_at": "2026-12-03 14:22 ET",
-"throttled": 398,
+"failed": 382,
+"immediate": 0,
+"interns": 3849,
+"jobs": 55274,
+"new_alerts": 0,
+"ok": 538,
+"ran_at": "2026-12-03 14:31 ET",
+"throttled": 381,
 "top_boards": 406,
-"top_ok": 350,
+"top_ok": 356,
 "tracked_intern_postings": 17174
 },
 "sigs": {
