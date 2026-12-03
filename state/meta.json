@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796331934,
 "last_run": {
-"boards": 919,
-"duration_s": 200.6,
+"boards": 4886,
+"duration_s": 392.8,
 "errors": {
-"0": 50,
-"429": 322
+"0": 32,
+"429": 907
 },
 "excluded_citizen_only": 0,
-"failed": 372,
-"immediate": 0,
-"interns": 3836,
-"jobs": 55575,
-"new_alerts": 0,
-"ok": 547,
-"ran_at": "2026-12-03 17:00 ET",
-"throttled": 372,
+"failed": 939,
+"immediate": 2,
+"interns": 9045,
+"jobs": 181802,
+"new_alerts": 3,
+"ok": 3947,
+"ran_at": "2026-12-03 17:03 ET",
+"throttled": 939,
 "top_boards": 406,
-"top_ok": 365,
-"tracked_intern_postings": 17432
+"top_ok": 363,
+"tracked_intern_postings": 17435
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6931,6 +6931,7 @@
 "motorola solutions|engineer presales systems": 1796251967,
 "motorola|analyst program soc": 1796161077,
 "motorola|analyst soc": 1796165016,
+"motorola|data program scientist": 1796335427,
 "motorola|engineer presales systems": 1796279284,
 "msig|cyber underwriting": 1796149432,
 "mubit|research": 1796256397,
@@ -7038,6 +7039,7 @@
 "nvidia|deep engineer learning software": 1796198855,
 "nvidia|design physical vlsi": 1796098761,
 "nvidia|engineer infrastructure software test": 1796058959,
+"nvidia|engineer integrity power rdss signal": 1796335427,
 "nvidia|management program technical": 1796331585,
 "oatey|automation engineering manufacturing": 1796320191,
 "oceaneering|engineering software": 1796151086,
@@ -7649,7 +7651,7 @@
 "wabtec|3d drafting modeling": 1796229884,
 "wabtec|welding": 1796053358,
 "walmart|engineer ii software": 1796101462,
-"walmart|grad hrly pharmacy": 1796048823,
+"walmart|grad hrly pharmacy": 1796335427,
 "walmart|grad pharmacy pre wm": 1796255536,
 "walt disney|abc internships new news production york": 1796137861,
 "walter p moore|structural": 1796061722,
@@ -7730,5 +7732,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 64
+"sweep_n": 65
 }
