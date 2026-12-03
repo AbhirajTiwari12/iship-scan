@@ -5753,31 +5753,31 @@
 "greenhouse:xai": 36,
 "workday:gen|wd1|careers": 3,
 "workday:gtsgbu|wd3|Careers": 6,
-"workday:lendingclub|wd1|external": 1,
+"workday:lendingclub|wd1|external": 2,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 6
 },
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
-"boards": 924,
-"duration_s": 211.7,
+"boards": 5081,
+"duration_s": 400.1,
 "errors": {
-"0": 88,
-"429": 340,
+"0": 54,
+"429": 1164,
 "503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 429,
-"immediate": 1,
-"interns": 3559,
-"jobs": 53749,
-"new_alerts": 1,
-"ok": 495,
-"ran_at": "2026-12-03 04:51 ET",
-"throttled": 429,
+"failed": 1219,
+"immediate": 0,
+"interns": 8832,
+"jobs": 179298,
+"new_alerts": 4,
+"ok": 3862,
+"ran_at": "2026-12-03 05:01 ET",
+"throttled": 1219,
 "top_boards": 406,
-"top_ok": 326,
-"tracked_intern_postings": 16367
+"top_ok": 340,
+"tracked_intern_postings": 16371
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6970,8 +6970,12 @@
 "rochester regional health|applications web": 1796052998,
 "roche|12 6 biorepository months rotkreuz": 1796205715,
 "roche|12 commercialization consumer months rotkreuz team": 1796205715,
+"roche|acid d development f gene m nucleic sciences technical therapy": 1796292100,
+"roche|computational csi definition diagnostic informatics lab pathology product rds roche science solution": 1796292100,
 "roche|computational science": 1796088915,
 "roche|definition multiple product teams": 1796266751,
+"roche|development engineer hardware mechanical systems": 1796292100,
+"roche|digital excellence oe s": 1796292100,
 "roche|optimization workforce": 1796205715,
 "rocket companies|print technician": 1796225524,
 "rocket lab|design rf": 1796164462,
@@ -7372,5 +7376,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 13
+"sweep_n": 14
 }
