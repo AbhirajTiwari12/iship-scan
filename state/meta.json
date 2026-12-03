@@ -5771,23 +5771,23 @@
 "last_digest": 1796326302,
 "last_run": {
 "boards": 919,
-"duration_s": 208.2,
+"duration_s": 196.6,
 "errors": {
-"0": 41,
-"429": 305
+"0": 82,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 346,
-"immediate": 5,
-"interns": 3891,
-"jobs": 56541,
-"new_alerts": 5,
-"ok": 573,
-"ran_at": "2026-12-03 15:17 ET",
-"throttled": 346,
+"failed": 354,
+"immediate": 1,
+"interns": 3788,
+"jobs": 55711,
+"new_alerts": 1,
+"ok": 565,
+"ran_at": "2026-12-03 15:27 ET",
+"throttled": 354,
 "top_boards": 406,
-"top_ok": 376,
-"tracked_intern_postings": 17209
+"top_ok": 383,
+"tracked_intern_postings": 17211
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6767,6 +6767,7 @@
 "mars|engineering food greenville mars mississippi": 1796145976,
 "mars|food greenville mars mississippi quality safety": 1796146428,
 "marvell|ai applied ml ms research scientist": 1796080345,
+"marvell|bachelor corporate philanthropy s": 1796329642,
 "marvell|bs design digital ic": 1796283542,
 "marvell|bs design hardware verification": 1796317106,
 "marvell|bs reliability": 1796141278,
