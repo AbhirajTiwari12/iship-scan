@@ -31823,5 +31823,43 @@
 "source": "workday",
 "id": "wd:clarios:clarioscareers:WD51484",
 "_ts": 1796260971
+},
+{
+"role_title": "Software Engineer Intern, Summer 2027",
+"company": "GoFundMe",
+"posted_at": "2026-12-02 20:24 ET",
+"link": "https://job-boards.greenhouse.io/gofundme/jobs/8380406",
+"detected_at": "2026-12-02 20:33 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Remote",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "greenhouse",
+"id": "gh:gofundme:8380406",
+"_ts": 1796261633
+},
+{
+"role_title": "Navigation, Estimation, and Controls Co-Op",
+"company": "Pennsylvania State University",
+"posted_at": "2026-12-02 20:33 ET (first seen)",
+"link": "https://psu.wd1.myworkdayjobs.com/PSU_Staff/job/Warminster-PA/Navigation--Estimation--and-Controls-Co-Op_REQ_0000066565-1",
+"detected_at": "2026-12-02 20:33 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:psu:PSU_Staff:REQ_0000066565",
+"_ts": 1796261633
 }
 ]
