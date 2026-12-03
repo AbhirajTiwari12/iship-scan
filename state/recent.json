@@ -32602,5 +32602,24 @@
 "source": "workday",
 "id": "wd:heinz:KraftHeinz_Careers:R-109006",
 "_ts": 1796271936
+},
+{
+"role_title": "Data Analyst Internship",
+"company": "Florida Atlantic University",
+"posted_at": "2026-12-02 23:28 ET (first seen)",
+"link": "https://fau.wd1.myworkdayjobs.com/FAU/job/Boca-Raton/Data-Analyst-Internship_REQ23060",
+"detected_at": "2026-12-02 23:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Boca Raton",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "workday",
+"id": "wd:fau:FAU:REQ23060",
+"_ts": 1796272127
 }
 ]
