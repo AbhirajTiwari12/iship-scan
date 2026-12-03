@@ -31671,5 +31671,24 @@
 "source": "workday",
 "id": "wd:ur:URcareers:104868",
 "_ts": 1796259892
+},
+{
+"role_title": "Software Engineering Intern, Applications, Infotainment & Mobile",
+"company": "Rivian and Volkswagen Group Technologies",
+"posted_at": "2026-12-02 18:07 ET",
+"link": "https://go.vansh.nyc/1PK",
+"detected_at": "2026-12-02 20:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "Irvine, CA | Palo Alto, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 92,
+"source": "feed:vansh",
+"id": "fd:vansh:3a9d7e8a-6130-4011-9b39-2b3853bd989c",
+"_ts": 1796260251
 }
 ]
