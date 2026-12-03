@@ -33590,5 +33590,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:1fdd634c-d975-482f-a4e9-7e9cdea23afc",
 "_ts": 1796289638
+},
+{
+"role_title": "Software Application Engineer Intern",
+"company": "KLA",
+"posted_at": "2026-12-03 04:51 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Application-Engineer-Intern_2643260",
+"detected_at": "2026-12-03 04:51 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:kla:UR:2643260",
+"_ts": 1796291507
 }
 ]
