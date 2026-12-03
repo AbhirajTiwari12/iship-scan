@@ -41228,5 +41228,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/amazon-711be6eb-d795-4ab7-b6a7-c6ac0082ff03",
 "_ts": 1796338225
+},
+{
+"role_title": "Intern, Employee Experience",
+"company": "Coherent",
+"posted_at": "2026-12-03",
+"link": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016414",
+"detected_at": "2026-12-03 18:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Santa Clara, CA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "oracle",
+"id": "or:hcwp:CX_1:2016414",
+"_ts": 1796339469
 }
 ]
