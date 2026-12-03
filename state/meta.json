@@ -5760,24 +5760,23 @@
 "last_digest": 1796267142,
 "last_run": {
 "boards": 924,
-"duration_s": 185.1,
+"duration_s": 200.2,
 "errors": {
-"0": 60,
-"422": 1,
-"429": 326
+"0": 59,
+"429": 308
 },
-"excluded_citizen_only": 0,
-"failed": 387,
-"immediate": 0,
-"interns": 3722,
-"jobs": 55286,
-"new_alerts": 0,
-"ok": 537,
-"ran_at": "2026-12-03 06:06 ET",
-"throttled": 386,
+"excluded_citizen_only": 1,
+"failed": 367,
+"immediate": 1,
+"interns": 3664,
+"jobs": 55661,
+"new_alerts": 1,
+"ok": 557,
+"ran_at": "2026-12-03 06:18 ET",
+"throttled": 367,
 "top_boards": 406,
-"top_ok": 353,
-"tracked_intern_postings": 16386
+"top_ok": 362,
+"tracked_intern_postings": 16391
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5819,12 +5818,12 @@
 "aecom|engineering highway": 1796222439,
 "aecom|engineering mechanical": 1796241567,
 "aecom|engineering resources water": 1796155721,
-"aerospace|cloud engineer reliability site solutions undergrad": 1796251788,
+"aerospace|cloud engineer reliability site solutions undergrad": 1796296711,
 "aerospace|cyber defensive operations undergrad": 1796258097,
 "aerospace|data engineer": 1796083678,
 "aerospace|data engineer grad": 1796076870,
 "aerospace|formal graduate methods researcher": 1796251788,
-"aerospace|graduate structural technologies": 1796251788,
+"aerospace|graduate structural technologies": 1796296711,
 "aerospace|graduate thermostructures": 1796086787,
 "aerospace|mechanical systems undergraduate": 1796060044,
 "aerospace|thermostructures undergraduate": 1796087326,
@@ -7378,5 +7377,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 18
+"sweep_n": 19
 }

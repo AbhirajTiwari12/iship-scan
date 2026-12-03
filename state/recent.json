@@ -33723,5 +33723,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:b1b437dd-4faf-464c-a129-4908a535b079",
 "_ts": 1796295103
+},
+{
+"role_title": "2027 Cloud Solutions Engineer / Site Reliability Undergrad Intern",
+"company": "The Aerospace Corporation",
+"posted_at": "2026-12-03 06:18 ET (first seen)",
+"link": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Undergrad-Intern_R016714",
+"detected_at": "2026-12-03 06:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:aero:external:R016714",
+"_ts": 1796296711
 }
 ]
