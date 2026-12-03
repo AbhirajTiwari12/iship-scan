@@ -33381,5 +33381,24 @@
 "source": "workday",
 "id": "wd:geaerospace:ge_externalsite:R5044049",
 "_ts": 1796282302
+},
+{
+"role_title": "Intern, Electrical",
+"company": "Rolls-Royce",
+"posted_at": "2026-12-03 02:28 ET (first seen)",
+"link": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Tukang/Intern--Electrical_JR6164327",
+"detected_at": "2026-12-03 02:28 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "EE/ECE",
+"location": "Tukang",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:rollsroyce:Intern_Graduate:JR6164327",
+"_ts": 1796282917
 }
 ]

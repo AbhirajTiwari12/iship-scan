@@ -5744,38 +5744,41 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 38,
 "ashby:cursor": 45,
-"ashby:limble": 1,
-"greenhouse:shein": 5,
+"ashby:limble": 2,
+"greenhouse:shein": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
 "greenhouse:udemy": 31,
 "greenhouse:xai": 36,
+"oracle:efet.fa.us2.oraclecloud.com|CX_1009": 2,
 "workday:gen|wd1|careers": 1,
-"workday:gtsgbu|wd3|Careers": 1,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 1
+"workday:gtsgbu|wd3|Careers": 3,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 2
 },
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
 "boards": 925,
-"duration_s": 271.2,
+"duration_s": 195.3,
 "errors": {
-"0": 40,
-"429": 317
+"0": 63,
+"403": 1,
+"429": 324,
+"502": 1
 },
 "excluded_citizen_only": 0,
-"failed": 357,
+"failed": 389,
 "immediate": 1,
-"interns": 3725,
-"jobs": 56160,
+"interns": 3658,
+"jobs": 55092,
 "new_alerts": 1,
-"ok": 568,
-"ran_at": "2026-12-03 02:18 ET",
-"throttled": 357,
+"ok": 536,
+"ran_at": "2026-12-03 02:28 ET",
+"throttled": 387,
 "top_boards": 406,
-"top_ok": 383,
-"tracked_intern_postings": 16323
+"top_ok": 354,
+"tracked_intern_postings": 16327
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6972,6 +6975,7 @@
 "rockwell automation|engineer hardware motion power": 1796081814,
 "rockwell automation|engineering hardware motion power": 1796063363,
 "rodriguez services|engineer full software stack": 1796152669,
+"rolls royce|electrical": 1796282917,
 "rolls royce|information isso officer security system": 1796231184,
 "rolls royce|operations security": 1796231184,
 "royal bank of canada|british columbia indigenous student": 1796060659,
@@ -7362,5 +7366,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 2
+"sweep_n": 3
 }
