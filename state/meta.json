@@ -5753,30 +5753,31 @@
 "greenhouse:xai": 36,
 "workday:gen|wd1|careers": 3,
 "workday:gtsgbu|wd3|Careers": 6,
-"workday:lendingclub|wd1|external": 2,
+"workday:lendingclub|wd1|external": 3,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 6
 },
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
 "boards": 924,
-"duration_s": 189.6,
+"duration_s": 185.1,
 "errors": {
-"0": 64,
-"429": 323
+"0": 60,
+"422": 1,
+"429": 326
 },
 "excluded_citizen_only": 0,
 "failed": 387,
 "immediate": 0,
-"interns": 3701,
-"jobs": 55445,
-"new_alerts": 1,
+"interns": 3722,
+"jobs": 55286,
+"new_alerts": 0,
 "ok": 537,
-"ran_at": "2026-12-03 05:51 ET",
-"throttled": 387,
+"ran_at": "2026-12-03 06:06 ET",
+"throttled": 386,
 "top_boards": 406,
-"top_ok": 348,
-"tracked_intern_postings": 16383
+"top_ok": 353,
+"tracked_intern_postings": 16386
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7377,5 +7378,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 17
+"sweep_n": 18
 }
