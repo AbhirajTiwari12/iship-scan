@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 49,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 50,
 "ashby:cursor": 45,
 "ashby:limble": 10,
 "greenhouse:apolloio": 6,
@@ -5770,25 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796326302,
 "last_run": {
-"boards": 4888,
-"duration_s": 374.0,
+"boards": 920,
+"duration_s": 191.6,
 "errors": {
-"0": 49,
-"404": 2,
-"429": 922
+"0": 319,
+"404": 1,
+"429": 105
 },
-"excluded_citizen_only": 0,
-"failed": 973,
+"excluded_citizen_only": 1,
+"failed": 425,
 "immediate": 0,
-"interns": 9128,
-"jobs": 180689,
-"new_alerts": 1,
-"ok": 3915,
-"ran_at": "2026-12-03 14:43 ET",
-"throttled": 971,
+"interns": 2170,
+"jobs": 51518,
+"new_alerts": 0,
+"ok": 495,
+"ran_at": "2026-12-03 14:50 ET",
+"throttled": 424,
 "top_boards": 406,
-"top_ok": 345,
-"tracked_intern_postings": 17180
+"top_ok": 359,
+"tracked_intern_postings": 17182
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6417,6 +6417,7 @@
 "general dynamics mission systems|december engineering may mechanical": 1796059684,
 "general dynamics mission systems|design electrical engineer hardware": 1795999879,
 "general dynamics mission systems|developer network": 1796224899,
+"general dynamics mission systems|electrical engineer": 1796327415,
 "general dynamics mission systems|electrical engineering": 1796267323,
 "general dynamics mission systems|engineer": 1796224899,
 "general dynamics mission systems|engineer mechanical": 1796224178,
