@@ -5759,24 +5759,24 @@
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
-"boards": 924,
-"duration_s": 200.2,
+"boards": 5081,
+"duration_s": 401.9,
 "errors": {
-"0": 59,
-"429": 308
+"0": 31,
+"429": 1072
 },
-"excluded_citizen_only": 1,
-"failed": 367,
-"immediate": 1,
-"interns": 3664,
-"jobs": 55661,
-"new_alerts": 1,
-"ok": 557,
-"ran_at": "2026-12-03 06:18 ET",
-"throttled": 367,
+"excluded_citizen_only": 0,
+"failed": 1103,
+"immediate": 0,
+"interns": 9170,
+"jobs": 182717,
+"new_alerts": 2,
+"ok": 3978,
+"ran_at": "2026-12-03 06:28 ET",
+"throttled": 1103,
 "top_boards": 406,
-"top_ok": 362,
-"tracked_intern_postings": 16391
+"top_ok": 370,
+"tracked_intern_postings": 16396
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6551,6 +6551,7 @@
 "kroger|pharmacy pharmcst": 1796099832,
 "kroll|acquisitions junior mergers": 1796050557,
 "kroll|acquisitions mergers": 1796142977,
+"kroll|portfolio valuation": 1796297305,
 "kroll|services valuation": 1796052261,
 "kudu dynamics|aviation engineer software": 1796165016,
 "l3harris|engineer systems": 1796122194,
@@ -7048,6 +7049,7 @@
 "sanofi|accelerating ai by cambridge doctoral fellow identification impurity lcms level low ma post tools with": 1796049808,
 "sanofi|affairs medical oncology student worker": 1796124872,
 "sanofi|analytical cambridge chemistry xrf": 1796142476,
+"sanofi|calibration metrology": 1796297305,
 "sanofi|ds manufacturing pa swiftwater": 1796135632,
 "sanofi|factory pa smart swiftwater": 1796145976,
 "sanofi|factory smart": 1796169894,
@@ -7377,5 +7379,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 19
+"sweep_n": 20
 }
