@@ -41171,5 +41171,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-pnc-external-R243459",
 "_ts": 1796336590
+},
+{
+"role_title": "Security Technical Intern",
+"company": "GDIT",
+"posted_at": "2026-12-03 17:29 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ231525?s=gh-internships-2027",
+"detected_at": "2026-12-03 17:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "USA MD Windsor Mill",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ231525",
+"_ts": 1796336954
 }
 ]

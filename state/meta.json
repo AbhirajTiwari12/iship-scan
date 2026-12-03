@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796331934,
 "last_run": {
-"boards": 5076,
-"duration_s": 361.7,
+"boards": 919,
+"duration_s": 192.2,
 "errors": {
-"0": 60,
-"429": 1104
+"0": 69,
+"429": 317
 },
 "excluded_citizen_only": 0,
-"failed": 1164,
-"immediate": 0,
-"interns": 9071,
-"jobs": 180675,
-"new_alerts": 2,
-"ok": 3912,
-"ran_at": "2026-12-03 17:23 ET",
-"throttled": 1164,
+"failed": 386,
+"immediate": 1,
+"interns": 3793,
+"jobs": 55237,
+"new_alerts": 1,
+"ok": 533,
+"ran_at": "2026-12-03 17:29 ET",
+"throttled": 386,
 "top_boards": 406,
-"top_ok": 341,
-"tracked_intern_postings": 17446
+"top_ok": 348,
+"tracked_intern_postings": 17451
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6407,6 +6407,7 @@
 "gd information technology|enterprise gdit it program": 1796305108,
 "gdit|administrator boundary enclave jmsc p": 1796258097,
 "gdit|development software": 1796330995,
+"gdit|security technical": 1796336954,
 "ge aerospace|6 additive engineering manufacturing months production": 1796318833,
 "ge aerospace|aerospace electric ge machines research systems": 1796282302,
 "ge aerospace|aerospace enterprise ge optimization research": 1796142977,
