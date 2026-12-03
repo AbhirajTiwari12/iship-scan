@@ -5771,23 +5771,23 @@
 "last_digest": 1796337160,
 "last_run": {
 "boards": 919,
-"duration_s": 204.2,
+"duration_s": 205.1,
 "errors": {
-"0": 49,
-"429": 320
+"0": 48,
+"429": 326
 },
 "excluded_citizen_only": 0,
-"failed": 369,
+"failed": 374,
 "immediate": 2,
-"interns": 3841,
-"jobs": 55844,
-"new_alerts": 2,
-"ok": 550,
-"ran_at": "2026-12-03 18:17 ET",
-"throttled": 369,
+"interns": 3796,
+"jobs": 55562,
+"new_alerts": 3,
+"ok": 545,
+"ran_at": "2026-12-03 18:26 ET",
+"throttled": 374,
 "top_boards": 406,
-"top_ok": 365,
-"tracked_intern_postings": 17468
+"top_ok": 364,
+"tracked_intern_postings": 17473
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6309,7 +6309,9 @@
 "dover|development engineering new product": 1796147598,
 "dow chemical|college data infrastructure local mapping michigan operations quality": 1796319553,
 "draftkings|data engineer": 1796068129,
+"draper|concepts design systems": 1796340394,
 "draper|electronics manufacturing microelectronics packaging technician": 1796048823,
+"draper|engineering systems": 1796340394,
 "draper|gnc space": 1796055578,
 "due to several reasons|opportunities research students university ux": 1796202102,
 "duetti|employee experience": 1796331585,
@@ -6508,6 +6510,7 @@
 "hewlett packard|engineering personal systems": 1796086198,
 "highmark health|casual hospital radiology tech wexford": 1796049988,
 "hntb|architect": 1796268549,
+"hntb|architecture high school": 1796340394,
 "hntb|atlanta current engineer hntb interns office only part previous returning time": 1796268549,
 "hntb|atlanta current engineer hntb office part previous returning time": 1796251788,
 "hntb|environmental": 1796159980,
@@ -7743,5 +7746,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 69
+"sweep_n": 70
 }
