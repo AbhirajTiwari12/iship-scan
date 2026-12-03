@@ -31690,5 +31690,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:3a9d7e8a-6130-4011-9b39-2b3853bd989c",
 "_ts": 1796260251
+},
+{
+"role_title": "Data Integration Developer Intern",
+"company": "Arkbluecross",
+"posted_at": "2026-12-03",
+"link": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Integration-Developer-Intern_R0013897",
+"detected_at": "2026-12-02 20:13 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Little Rock, AR",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:8ebe56bb-993e-4f33-b3aa-f0d8d856d435",
+"_ts": 1796260431
+},
+{
+"role_title": "Enterprise System Team Developer Intern",
+"company": "Arkbluecross",
+"posted_at": "2026-12-03",
+"link": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Enterprise-System-Team-Developer-Intern_R0013889",
+"detected_at": "2026-12-02 20:13 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Little Rock, AR",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:4c095307-b6db-429b-92d6-a2f3f17677b8",
+"_ts": 1796260431
 }
 ]
