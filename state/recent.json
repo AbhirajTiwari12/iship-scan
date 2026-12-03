@@ -31405,5 +31405,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8969975002",
 "_ts": 1796258097
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "RFA Engineering Dubuque Office",
+"posted_at": "2026-12-02 19:37 ET",
+"link": "https://go.vansh.nyc/1PJ",
+"detected_at": "2026-12-02 19:44 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Dubuque, IA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:fe91e4aa-b6a8-440f-a601-8be479a18681",
+"_ts": 1796258646
 }
 ]
