@@ -33020,5 +33020,43 @@
 "source": "workday",
 "id": "wd:motorolasolutions:Careers:San Diego, CA (CA159)",
 "_ts": 1796279284
+},
+{
+"role_title": "Planning Intern - Tamheer",
+"company": "Ecolab",
+"posted_at": "2026-12-03 01:31 ET (first seen)",
+"link": "https://ecolab.wd1.myworkdayjobs.com/ecolab_external/job/SAU---Al-Mintaqah-ash-Sharqiyah---Dammam/Plant-Engineer-Intern---Tamheer_R00302662",
+"detected_at": "2026-12-03 01:31 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "SAU - Al Mintaqah ash Sharqiyah - Dammam",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:ecolab:ecolab_external:R00302662",
+"_ts": 1796279464
+},
+{
+"role_title": "R&D Technologist Intern",
+"company": "Kraft Heinz",
+"posted_at": "2026-12-03 01:31 ET (first seen)",
+"link": "https://heinz.wd1.myworkdayjobs.com/KraftHeinz_Careers_UR/job/Nijmegen/R-D-Technologist-Intern_R-109006",
+"detected_at": "2026-12-03 01:31 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Nijmegen",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "workday",
+"id": "wd:heinz:KraftHeinz_Careers_UR:R-109006",
+"_ts": 1796279464
 }
 ]
