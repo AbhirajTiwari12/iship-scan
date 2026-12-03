@@ -5742,9 +5742,9 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 39,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 40,
 "ashby:cursor": 45,
-"ashby:limble": 6,
+"ashby:limble": 7,
 "greenhouse:apolloio": 6,
 "greenhouse:shein": 10,
 "greenhouse:tatari": 6,
@@ -5770,25 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796320865,
 "last_run": {
-"boards": 920,
-"duration_s": 180.7,
+"boards": 5078,
+"duration_s": 380.0,
 "errors": {
-"0": 68,
-"404": 1,
-"429": 326
+"0": 57,
+"404": 2,
+"429": 1119
 },
 "excluded_citizen_only": 0,
-"failed": 395,
-"immediate": 0,
-"interns": 3828,
-"jobs": 54824,
-"new_alerts": 3,
-"ok": 525,
-"ran_at": "2026-12-03 14:03 ET",
-"throttled": 394,
+"failed": 1178,
+"immediate": 2,
+"interns": 9102,
+"jobs": 180604,
+"new_alerts": 4,
+"ok": 3900,
+"ran_at": "2026-12-03 14:06 ET",
+"throttled": 1176,
 "top_boards": 406,
-"top_ok": 346,
-"tracked_intern_postings": 17154
+"top_ok": 337,
+"tracked_intern_postings": 17163
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5864,6 +5864,7 @@
 "albertsons|pharmacy student": 1796153599,
 "alexion|development product upstream vector viral": 1796139070,
 "alfa laval spiral|automation engineer hss": 1796305108,
+"alfa laval|ai digital engineering market support transformation": 1796324767,
 "alfa laval|automation engineer hss": 1796137326,
 "allison transmission|engineering product": 1796248580,
 "allstate insurance|allstate foundation": 1796056686,
@@ -5881,6 +5882,7 @@
 "ameren|application development": 1796281100,
 "ameren|effectiveness leadership organizational": 1796051493,
 "american cancer society cancer action network|education health outreach prevention project public student tobacco viva": 1796248580,
+"american electric power|areas columbus engineering nearby oh": 1796324767,
 "american electric power|areas columbus nearby oh technology": 1796074175,
 "american electric power|design experience user": 1796312640,
 "american electric power|electrical engineering": 1796071732,
@@ -6467,6 +6469,7 @@
 "hntb|atlanta current engineer hntb office part previous returning time": 1796251788,
 "hntb|environmental": 1796159980,
 "honeywell|adv bachelos manufacturing": 1796057808,
+"honeywell|atlanta development engineer ga solution": 1796324767,
 "honeywell|bachelor engineering hse s": 1796262149,
 "honeywell|bachelor environment health s safety specialist": 1796260791,
 "honeywell|bachelor management materials s": 1796072864,
@@ -7226,6 +7229,7 @@
 "sanofi|accelerating ai by cambridge doctoral fellow identification impurity lcms level low ma post tools with": 1796049808,
 "sanofi|affairs medical oncology student worker": 1796124872,
 "sanofi|analytical cambridge chemistry xrf": 1796142476,
+"sanofi|analytical pa sciences swiftwater": 1796324767,
 "sanofi|calibration metrology": 1796297305,
 "sanofi|ds manufacturing pa swiftwater": 1796135632,
 "sanofi|factory pa smart swiftwater": 1796145976,
@@ -7626,5 +7630,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 51
+"sweep_n": 52
 }
