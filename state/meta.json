@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796326302,
 "last_run": {
-"boards": 5076,
-"duration_s": 461.8,
+"boards": 4886,
+"duration_s": 363.9,
 "errors": {
-"0": 42,
-"429": 1120
+"0": 25,
+"429": 890
 },
 "excluded_citizen_only": 0,
-"failed": 1162,
-"immediate": 2,
-"interns": 9088,
-"jobs": 180800,
-"new_alerts": 3,
-"ok": 3914,
-"ran_at": "2026-12-03 15:03 ET",
-"throttled": 1162,
+"failed": 915,
+"immediate": 1,
+"interns": 9194,
+"jobs": 182456,
+"new_alerts": 4,
+"ok": 3971,
+"ran_at": "2026-12-03 15:11 ET",
+"throttled": 915,
 "top_boards": 406,
-"top_ok": 353,
-"tracked_intern_postings": 17193
+"top_ok": 375,
+"tracked_intern_postings": 17199
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5898,6 +5898,7 @@
 "analog devices|analog design engineering": 1796323072,
 "analog devices|analytical biomedical chemistry optical sensing": 1796159232,
 "analog devices|applications product": 1796242422,
+"analog devices|design engineer evaluation": 1796328680,
 "analysis|data science": 1796265476,
 "analysis|data science senior": 1796265476,
 "andersen|engineering environmental": 1796065580,
@@ -6109,6 +6110,7 @@
 "calpion plutus health|agentic ai engineering python": 1796195790,
 "cambridge associates|ai data engineer program science": 1796319553,
 "cantor fitzgerald|cantor development program technology": 1796049988,
+"cantor fitzgerald|fmx": 1796328680,
 "cantor fitzgerald|lucera": 1795995225,
 "capital one|associate grads manager program senior students": 1796058348,
 "capital one|current data master s science": 1796047518,
@@ -6453,6 +6455,7 @@
 "gordon food service|administrator associate network": 1796151086,
 "gordon food service|analyst category insights": 1796081814,
 "gordon food service|analyst category insights na": 1796052261,
+"graco|analytics data ehs environment health safety": 1796328680,
 "graco|engineering technician": 1796166684,
 "grand canyon education|analytics data development educational k12 student worker": 1796170330,
 "granite construction|analytics data engineering people": 1796254462,
@@ -7604,6 +7607,7 @@
 "wpp media|associate corporate functions program": 1796061722,
 "wray ward|design digital": 1796202102,
 "wsp|civil engineering": 1796067225,
+"wsp|ecology restoration": 1796328680,
 "wsp|electrical engineering substation": 1796235446,
 "wsp|engineering mechanical": 1796323072,
 "wsp|engineering structural": 1796228343,
@@ -7640,5 +7644,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 56
+"sweep_n": 57
 }
