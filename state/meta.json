@@ -5762,24 +5762,24 @@
 "fails_v": 2,
 "last_digest": 1796310107,
 "last_run": {
-"boards": 4890,
-"duration_s": 378.5,
+"boards": 924,
+"duration_s": 208.2,
 "errors": {
-"0": 23,
-"429": 909
+"0": 46,
+"429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 932,
-"immediate": 0,
-"interns": 9146,
-"jobs": 182101,
+"failed": 360,
+"immediate": 1,
+"interns": 3919,
+"jobs": 56287,
 "new_alerts": 1,
-"ok": 3958,
-"ran_at": "2026-12-03 10:54 ET",
-"throttled": 932,
+"ok": 564,
+"ran_at": "2026-12-03 11:00 ET",
+"throttled": 360,
 "top_boards": 406,
-"top_ok": 375,
-"tracked_intern_postings": 16704
+"top_ok": 374,
+"tracked_intern_postings": 16705
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6040,7 +6040,7 @@
 "bose|analyst analytics chain data supply": 1796165388,
 "bose|copywriter": 1796305108,
 "bose|data genai nlp science": 1796202818,
-"boston dynamics|actuation engineer mechanical": 1796281315,
+"boston dynamics|actuation engineer mechanical": 1796313652,
 "boston dynamics|electrical engineer": 1796239291,
 "boston dynamics|engineer manipulation mechanical": 1796239291,
 "boston dynamics|manager program technical": 1796239291,
