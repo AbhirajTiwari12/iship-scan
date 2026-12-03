@@ -5752,7 +5752,7 @@
 "greenhouse:taxreliefadvocates": 6,
 "greenhouse:udemy": 31,
 "greenhouse:xai": 50,
-"workday:gen|wd1|careers": 4,
+"workday:gen|wd1|careers": 5,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 2,
 "workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 4,
@@ -5763,23 +5763,24 @@
 "last_digest": 1796310107,
 "last_run": {
 "boards": 924,
-"duration_s": 189.0,
+"duration_s": 211.5,
 "errors": {
-"0": 48,
-"429": 332
+"0": 357,
+"403": 1,
+"429": 40
 },
 "excluded_citizen_only": 0,
-"failed": 380,
+"failed": 398,
 "immediate": 1,
-"interns": 3877,
-"jobs": 55650,
-"new_alerts": 2,
-"ok": 544,
-"ran_at": "2026-12-03 10:34 ET",
-"throttled": 380,
+"interns": 2319,
+"jobs": 52698,
+"new_alerts": 1,
+"ok": 526,
+"ran_at": "2026-12-03 10:37 ET",
+"throttled": 397,
 "top_boards": 406,
-"top_ok": 369,
-"tracked_intern_postings": 16680
+"top_ok": 381,
+"tracked_intern_postings": 16682
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6487,6 +6488,7 @@
 "intel|automation servicenow": 1796281100,
 "intel|compiler engineer graduate": 1796115399,
 "intel|design gpu integration student worker": 1796232149,
+"intel|design soc verification": 1796312236,
 "intel|development engineering graduate product": 1796149432,
 "intel|development gpu software student worker": 1796305887,
 "intel|engineering fabrication ocotillo process technology undergraduate": 1796203197,
