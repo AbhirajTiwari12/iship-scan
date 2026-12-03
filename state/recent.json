@@ -33438,5 +33438,24 @@
 "source": "workday",
 "id": "wd:philips:jobs-and-careers:596104",
 "_ts": 1796283117
+},
+{
+"role_title": "Digital IC Design Intern, BS - Summer 2027",
+"company": "Marvell",
+"posted_at": "2026-12-03 02:39 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2604827",
+"detected_at": "2026-12-03 02:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "5 Locations",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers2:2604827",
+"_ts": 1796283542
 }
 ]
