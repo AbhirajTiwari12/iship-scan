@@ -41285,5 +41285,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-aero-external-R017010",
 "_ts": 1796339652
+},
+{
+"role_title": "OCI Undergrad Technical Intern - Return Internship, Summer 2027",
+"company": "Oracle",
+"posted_at": "2026-12-03",
+"link": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352731",
+"detected_at": "2026-12-03 18:17 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Nashville, TN, United States",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (green card)",
+"level": "",
+"score": 89,
+"source": "oracle",
+"id": "or:eeho:CX_45001:352731",
+"_ts": 1796339848
+},
+{
+"role_title": "Summer Internship - Mechanical Engineering",
+"company": "Airbus",
+"posted_at": "2026-12-03 18:17 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mukilteo-WA/Summer-Internship---Mechanical-Engineering_JR10460691",
+"detected_at": "2026-12-03 18:17 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Mukilteo, WA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10460691",
+"_ts": 1796339848
 }
 ]

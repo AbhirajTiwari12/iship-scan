@@ -5771,23 +5771,23 @@
 "last_digest": 1796337160,
 "last_run": {
 "boards": 919,
-"duration_s": 192.7,
+"duration_s": 204.2,
 "errors": {
-"0": 56,
-"429": 331
+"0": 49,
+"429": 320
 },
 "excluded_citizen_only": 0,
-"failed": 387,
+"failed": 369,
 "immediate": 2,
-"interns": 3793,
-"jobs": 55025,
+"interns": 3841,
+"jobs": 55844,
 "new_alerts": 2,
-"ok": 532,
-"ran_at": "2026-12-03 18:14 ET",
-"throttled": 387,
+"ok": 550,
+"ran_at": "2026-12-03 18:17 ET",
+"throttled": 369,
 "top_boards": 406,
-"top_ok": 350,
-"tracked_intern_postings": 17466
+"top_ok": 365,
+"tracked_intern_postings": 17468
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5859,6 +5859,7 @@
 "airbus|discover i production support": 1796213193,
 "airbus|discover illescas line maintenance new plant production support to": 1796049808,
 "airbus|dt f mair2027 methods stress": 1796048238,
+"airbus|engineering mechanical": 1796339848,
 "airbus|mair2027 methods stress": 1796048238,
 "aires|application it support": 1796202102,
 "airgas|process weld": 1796058959,
@@ -7055,6 +7056,7 @@
 "omnicom|": 1796331585,
 "opensesame|ai": 1796166108,
 "oracle|conversion engineer full nashville oci software time tn undergrad": 1796321285,
+"oracle|oci return technical undergrad": 1796339848,
 "oshkosh|analytics chain data round supply year": 1796318833,
 "oshkosh|autonomy": 1796331405,
 "oshkosh|earn learn welding while you": 1796158141,
