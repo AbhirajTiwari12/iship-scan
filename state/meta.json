@@ -5759,24 +5759,24 @@
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
-"boards": 924,
-"duration_s": 195.8,
+"boards": 4891,
+"duration_s": 299.2,
 "errors": {
-"0": 315,
-"429": 102
+"0": 33,
+"429": 934
 },
 "excluded_citizen_only": 0,
-"failed": 417,
-"immediate": 0,
-"interns": 2311,
-"jobs": 52084,
-"new_alerts": 0,
-"ok": 507,
-"ran_at": "2026-12-03 05:37 ET",
-"throttled": 417,
+"failed": 967,
+"immediate": 1,
+"interns": 9003,
+"jobs": 181221,
+"new_alerts": 1,
+"ok": 3924,
+"ran_at": "2026-12-03 05:40 ET",
+"throttled": 967,
 "top_boards": 406,
-"top_ok": 370,
-"tracked_intern_postings": 16379
+"top_ok": 363,
+"tracked_intern_postings": 16381
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6927,6 +6927,7 @@
 "rivet industries|team xr": 1795995225,
 "rivian and volkswagen technologies|ai analytics data december engineering june may": 1796247860,
 "rivian and volkswagen technologies|applications december engineering june may software": 1796251427,
+"rivian and volkswagen technologies|applications engineer infotainment mobile software": 1796294435,
 "rivian and volkswagen technologies|applications engineering infotainment mobile software": 1796260251,
 "rivian and volkswagen technologies|connected december engineering june may software systems": 1796257518,
 "rivian and volkswagen technologies|connected engineer software systems": 1796266751,
@@ -7375,5 +7376,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 16
+"sweep_n": 17
 }

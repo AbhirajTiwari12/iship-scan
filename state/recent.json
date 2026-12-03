@@ -33685,5 +33685,24 @@
 "source": "workday",
 "id": "wd:roche:roche-ext:202611-130687",
 "_ts": 1796292100
+},
+{
+"role_title": "Software Engineer Intern - Applications - Infotainment & Mobile",
+"company": "Rivian and Volkswagen Group Technologies",
+"posted_at": "2026-12-01 19:00 ET",
+"link": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true",
+"detected_at": "2026-12-03 05:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "Palo Alto, CA | Irvine, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 92,
+"source": "feed:simplify",
+"id": "fd:simplify:6636783e-d3e6-4159-8e47-6741855ccaea",
+"_ts": 1796294435
 }
 ]
