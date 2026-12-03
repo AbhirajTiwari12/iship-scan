@@ -5754,28 +5754,30 @@
 "workday:gen|wd1|careers": 3,
 "workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 3,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 6
+"workday:marmon|wd501|Marmon_MSIP_Internships": 6,
+"workday:ngc|wd1|northrop_grumman_restricted_site": 1
 },
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
-"boards": 5081,
-"duration_s": 401.9,
+"boards": 924,
+"duration_s": 194.1,
 "errors": {
-"0": 31,
-"429": 1072
+"0": 325,
+"403": 1,
+"429": 82
 },
 "excluded_citizen_only": 0,
-"failed": 1103,
+"failed": 408,
 "immediate": 0,
-"interns": 9170,
-"jobs": 182717,
-"new_alerts": 2,
-"ok": 3978,
-"ran_at": "2026-12-03 06:28 ET",
-"throttled": 1103,
+"interns": 2255,
+"jobs": 52311,
+"new_alerts": 0,
+"ok": 516,
+"ran_at": "2026-12-03 06:35 ET",
+"throttled": 407,
 "top_boards": 406,
-"top_ok": 370,
+"top_ok": 377,
 "tracked_intern_postings": 16396
 },
 "sigs": {
