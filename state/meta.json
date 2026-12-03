@@ -5744,39 +5744,41 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 38,
 "ashby:cursor": 45,
-"ashby:limble": 5,
+"ashby:limble": 6,
 "greenhouse:shein": 6,
 "greenhouse:tanium": 6,
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
 "greenhouse:udemy": 31,
 "greenhouse:xai": 36,
-"workday:gen|wd1|careers": 1,
+"workday:gen|wd1|careers": 2,
 "workday:gtsgbu|wd3|Careers": 6,
 "workday:lendingclub|wd1|external": 1,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 2
+"workday:marmon|wd501|Marmon_MSIP_Internships": 3
 },
 "fails_v": 2,
 "last_digest": 1796267142,
 "last_run": {
-"boards": 924,
-"duration_s": 191.0,
+"boards": 4893,
+"duration_s": 337.7,
 "errors": {
-"0": 90,
-"429": 342
+"0": 61,
+"403": 2,
+"404": 1,
+"429": 978
 },
 "excluded_citizen_only": 0,
-"failed": 432,
+"failed": 1042,
 "immediate": 0,
-"interns": 3546,
-"jobs": 53692,
-"new_alerts": 1,
-"ok": 492,
-"ran_at": "2026-12-03 03:15 ET",
-"throttled": 432,
+"interns": 8826,
+"jobs": 179283,
+"new_alerts": 3,
+"ok": 3851,
+"ran_at": "2026-12-03 03:19 ET",
+"throttled": 1039,
 "top_boards": 406,
-"top_ok": 329,
-"tracked_intern_postings": 16349
+"top_ok": 336,
+"tracked_intern_postings": 16354
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6320,10 +6322,10 @@
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|services": 1796120921,
-"genentech|ai aidd discovery drug": 1796275368,
+"genentech|ai aidd discovery drug": 1796285946,
 "genentech|ai discovery drug": 1796285000,
-"genentech|bioanalytical sciences": 1796275368,
-"genentech|discovery molecule pharmaceutics synthetic": 1796275368,
+"genentech|bioanalytical sciences": 1796285946,
+"genentech|discovery molecule pharmaceutics synthetic": 1796285946,
 "genentech|medicine translational": 1796084464,
 "general atlantic|analyst class wavebreak": 1796073584,
 "general atomics|development research": 1796226271,
@@ -7369,5 +7371,5 @@
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|engineering industrial": 1796080345
 },
-"sweep_n": 6
+"sweep_n": 7
 }
