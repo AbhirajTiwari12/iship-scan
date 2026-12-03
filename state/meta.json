@@ -5771,23 +5771,23 @@
 "last_digest": 1796337160,
 "last_run": {
 "boards": 919,
-"duration_s": 178.7,
+"duration_s": 192.7,
 "errors": {
-"0": 58,
-"429": 333
+"0": 56,
+"429": 331
 },
 "excluded_citizen_only": 0,
-"failed": 391,
-"immediate": 1,
-"interns": 3720,
-"jobs": 54960,
-"new_alerts": 1,
-"ok": 528,
-"ran_at": "2026-12-03 18:11 ET",
-"throttled": 391,
+"failed": 387,
+"immediate": 2,
+"interns": 3793,
+"jobs": 55025,
+"new_alerts": 2,
+"ok": 532,
+"ran_at": "2026-12-03 18:14 ET",
+"throttled": 387,
 "top_boards": 406,
-"top_ok": 356,
-"tracked_intern_postings": 17463
+"top_ok": 350,
+"tracked_intern_postings": 17466
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5832,6 +5832,7 @@
 "aecom|engineering highway": 1796222439,
 "aecom|engineering mechanical": 1796241567,
 "aecom|engineering resources water": 1796155721,
+"aerospace|analysis architectures communication engineering grad modeling": 1796339652,
 "aerospace|analysis architectures communication engineering modeling undergraduate": 1796331405,
 "aerospace|cloud engineer reliability site solutions undergrad": 1796296711,
 "aerospace|cyber defensive operations undergrad": 1796258097,
@@ -7234,6 +7235,7 @@
 "roche|development hardware systems": 1796319013,
 "roche|digital excellence oe s": 1796292100,
 "roche|optimization workforce": 1796205715,
+"rocket companies|engagement giving volunteer": 1796339652,
 "rocket companies|nfx philanthropic": 1796311273,
 "rocket companies|philanthropy research": 1796311273,
 "rocket companies|print technician": 1796225524,

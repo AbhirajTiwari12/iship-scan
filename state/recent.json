@@ -41247,5 +41247,43 @@
 "source": "oracle",
 "id": "or:hcwp:CX_1:2016414",
 "_ts": 1796339469
+},
+{
+"role_title": "Volunteer Engagement and Giving Intern - Summer 2027",
+"company": "Rocket Companies",
+"posted_at": "2026-12-03 18:14 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084661?s=gh-internships-2027",
+"detected_at": "2026-12-03 18:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Detroit, MI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084661",
+"_ts": 1796339652
+},
+{
+"role_title": "2027 Communication Architectures Modeling and Analysis Engineering Grad Intern",
+"company": "Aerospace Corporation",
+"posted_at": "2026-12-03 18:14 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-aero-external-R017010?s=gh-internships-2027",
+"detected_at": "2026-12-03 18:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "El Segundo, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-aero-external-R017010",
+"_ts": 1796339652
 }
 ]
