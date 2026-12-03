@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 38,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 39,
 "ashby:cursor": 45,
 "ashby:limble": 6,
 "greenhouse:apolloio": 6,
@@ -5770,24 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796320865,
 "last_run": {
-"boards": 4886,
-"duration_s": 339.8,
+"boards": 920,
+"duration_s": 180.7,
 "errors": {
-"0": 39,
-"429": 951
+"0": 68,
+"404": 1,
+"429": 326
 },
 "excluded_citizen_only": 0,
-"failed": 990,
+"failed": 395,
 "immediate": 0,
-"interns": 9085,
-"jobs": 180545,
-"new_alerts": 1,
-"ok": 3896,
-"ran_at": "2026-12-03 13:47 ET",
-"throttled": 990,
+"interns": 3828,
+"jobs": 54824,
+"new_alerts": 3,
+"ok": 525,
+"ran_at": "2026-12-03 14:03 ET",
+"throttled": 394,
 "top_boards": 406,
-"top_ok": 355,
-"tracked_intern_postings": 17108
+"top_ok": 346,
+"tracked_intern_postings": 17154
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6208,6 +6209,7 @@
 "commence|analyst data health": 1796202102,
 "commerce bank|data science": 1796243530,
 "cone health|pharmacy student": 1796065046,
+"connectprep|analyst data": 1796324584,
 "conning and|analyst data investment": 1796202102,
 "conning|analyst data investment": 1796052261,
 "constellation brands|data governance": 1796252460,
@@ -6663,6 +6665,7 @@
 "labcorp|microbiology": 1796064866,
 "labella associates|architecture": 1796202102,
 "lamb weston|engineering global sustainability": 1796175612,
+"langan engineering and environmental services|cyber security": 1796324584,
 "langan engineering and environmental services|gis": 1796256397,
 "lattice semiconductor|engineer product": 1796081814,
 "lattice semiconductor|engineering product": 1796070038,
@@ -7620,7 +7623,8 @@
 "zoox|data phd scientist": 1796084464,
 "zoox|data scientist": 1796094132,
 "zurn elkay water solutions|cad designer drafter": 1796319553,
-"zurn elkay water solutions|engineering industrial": 1796080345
+"zurn elkay water solutions|engineering industrial": 1796080345,
+"zynga|ai production": 1796324584
 },
 "sweep_n": 51
 }
