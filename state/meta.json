@@ -5770,25 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796326302,
 "last_run": {
-"boards": 920,
-"duration_s": 205.0,
+"boards": 5076,
+"duration_s": 461.8,
 "errors": {
-"0": 327,
-"404": 1,
-"429": 100
+"0": 42,
+"429": 1120
 },
 "excluded_citizen_only": 0,
-"failed": 428,
-"immediate": 0,
-"interns": 2247,
-"jobs": 51546,
-"new_alerts": 1,
-"ok": 492,
-"ran_at": "2026-12-03 14:59 ET",
-"throttled": 427,
+"failed": 1162,
+"immediate": 2,
+"interns": 9088,
+"jobs": 180800,
+"new_alerts": 3,
+"ok": 3914,
+"ran_at": "2026-12-03 15:03 ET",
+"throttled": 1162,
 "top_boards": 406,
-"top_ok": 351,
-"tracked_intern_postings": 17187
+"top_ok": 353,
+"tracked_intern_postings": 17193
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5964,6 +5963,7 @@
 "atlantic health system|ambulatory operations": 1796252831,
 "atlantic health system|autism center child development": 1796166108,
 "atlantic health system|behavioral externship graduate health level": 1796144753,
+"atlantic health system|consumer insights transformation": 1796328203,
 "atlantic health system|coordinator digital project transformation": 1796316126,
 "atlas sp|aspire origination": 1796048238,
 "atomic semi|automation engineering software": 1796259702,
@@ -6398,6 +6398,7 @@
 "ge vernova|1 engineering services": 1796120921,
 "ge vernova|advanced coating fellow ge materials modeling research vernova": 1796085611,
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
+"ge vernova|advisory analyst avr functional ge scs vernova": 1796328203,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|services": 1796120921,
 "genentech|ai aibt biology systems translation": 1796304764,
@@ -6629,6 +6630,7 @@
 "jones lang lasalle jll|hvac technician": 1796238325,
 "jones lang lasalle jll|july manchester quantity start surveying": 1796123222,
 "jones lang lasalle jll|leasing pa pittsburgh": 1796053909,
+"jp morgan chase|analytics associate fast focused program solutions team": 1796328203,
 "justice mission|design": 1796202102,
 "justice mission|design innovation": 1796202102,
 "kearney and|group technology": 1796054615,
@@ -7638,5 +7640,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 55
+"sweep_n": 56
 }
