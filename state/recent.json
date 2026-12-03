@@ -32545,5 +32545,43 @@
 "source": "workday",
 "id": "wd:astrazeneca:Careers:R-265650",
 "_ts": 1796270775
+},
+{
+"role_title": "Index Research Intern",
+"company": "TMX Group",
+"posted_at": "2026-12-02 23:15 ET (first seen)",
+"link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/New-York---225-Liberty-Street/Index-Research-Intern_R-6743",
+"detected_at": "2026-12-02 23:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "New York - 225 Liberty Street",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:tmx:TMX_Careers:R-6743",
+"_ts": 1796271315
+},
+{
+"role_title": "Customer Reliability Engineer Intern (PT)",
+"company": "Smiths Group",
+"posted_at": "2026-12-02 23:15 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-SmithsGroup2-744000164946949?s=gh-internships-2027",
+"detected_at": "2026-12-02 23:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Baton Rouge, LA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-SmithsGroup2-744000164946949",
+"_ts": 1796271315
 }
 ]
