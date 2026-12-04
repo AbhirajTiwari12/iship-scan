@@ -5745,6 +5745,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
 "ashby:cursor": 61,
 "ashby:limble": 10,
+"ashby:the-robotics-company": 1,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
 "greenhouse:udemy": 47,
@@ -5769,22 +5770,22 @@
 "last_digest": 1796353455,
 "last_run": {
 "boards": 919,
-"duration_s": 181.4,
+"duration_s": 194.0,
 "errors": {
-"0": 55,
-"429": 312
+"0": 67,
+"429": 319
 },
 "excluded_citizen_only": 0,
-"failed": 367,
-"immediate": 2,
-"interns": 3796,
-"jobs": 55628,
-"new_alerts": 2,
-"ok": 552,
-"ran_at": "2026-12-04 01:53 ET",
-"throttled": 367,
+"failed": 386,
+"immediate": 0,
+"interns": 3704,
+"jobs": 55061,
+"new_alerts": 0,
+"ok": 533,
+"ran_at": "2026-12-04 02:09 ET",
+"throttled": 386,
 "top_boards": 406,
-"top_ok": 367,
+"top_ok": 351,
 "tracked_intern_postings": 17742
 },
 "sigs": {
@@ -7843,5 +7844,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 101
+"sweep_n": 102
 }
