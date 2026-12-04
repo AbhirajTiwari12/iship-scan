@@ -5745,7 +5745,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
 "ashby:cursor": 61,
 "ashby:limble": 10,
-"ashby:the-robotics-company": 5,
+"ashby:the-robotics-company": 6,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
 "greenhouse:udemy": 47,
@@ -5769,24 +5769,25 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 919,
-"duration_s": 182.7,
+"boards": 4888,
+"duration_s": 334.3,
 "errors": {
-"0": 51,
-"429": 324
+"0": 42,
+"404": 1,
+"429": 926
 },
 "excluded_citizen_only": 0,
-"failed": 375,
+"failed": 969,
 "immediate": 0,
-"interns": 3826,
-"jobs": 55533,
-"new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-04 03:09 ET",
-"throttled": 375,
+"interns": 9018,
+"jobs": 180826,
+"new_alerts": 1,
+"ok": 3919,
+"ran_at": "2026-12-04 03:12 ET",
+"throttled": 968,
 "top_boards": 406,
-"top_ok": 357,
-"tracked_intern_postings": 17760
+"top_ok": 355,
+"tracked_intern_postings": 17762
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6146,6 +6147,7 @@
 "capital one|associate grads manager program senior students": 1796058348,
 "capital one|current data master s science": 1796047518,
 "capital one|current data phd science": 1796047878,
+"capula|research trading": 1796371945,
 "cardinal health|nuclear pharmacy": 1796163367,
 "careersenus itt|engineering qa": 1796305108,
 "caresource|ai business process program": 1796319553,
@@ -7846,5 +7848,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 106
+"sweep_n": 107
 }
