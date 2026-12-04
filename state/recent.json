@@ -48638,5 +48638,43 @@
 "source": "icims",
 "id": "ic:careers-resonetics:5864",
 "_ts": 1796418516
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-04 16:20 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Palo-Alto-California-United-States-of-America/Intern_JR047119",
+"detected_at": "2026-12-04 16:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Palo Alto, California, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR047119",
+"_ts": 1796419200
+},
+{
+"role_title": "Dermatology Research Graduate Intern (1-Year Assignment)",
+"company": "Mayo Clinic",
+"posted_at": "2026-12-04",
+"link": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396708",
+"detected_at": "2026-12-04 16:20 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Scottsdale, AZ, United States",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "MS",
+"score": 38,
+"source": "oracle",
+"id": "or:fa-euwp-saasfaprod1:CX_1:396708",
+"_ts": 1796419200
 }
 ]
