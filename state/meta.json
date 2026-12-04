@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796337160,
 "last_run": {
-"boards": 920,
-"duration_s": 203.4,
+"boards": 5077,
+"duration_s": 363.9,
 "errors": {
-"0": 73,
-"429": 333
+"0": 38,
+"429": 1105
 },
 "excluded_citizen_only": 0,
-"failed": 406,
-"immediate": 1,
-"interns": 3689,
-"jobs": 54505,
-"new_alerts": 1,
-"ok": 514,
-"ran_at": "2026-12-03 19:15 ET",
-"throttled": 406,
+"failed": 1143,
+"immediate": 3,
+"interns": 9113,
+"jobs": 181201,
+"new_alerts": 3,
+"ok": 3934,
+"ran_at": "2026-12-03 19:22 ET",
+"throttled": 1143,
 "top_boards": 406,
-"top_ok": 340,
-"tracked_intern_postings": 17584
+"top_ok": 355,
+"tracked_intern_postings": 17591
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6894,6 +6894,7 @@
 "micron|design engineer hbm layout": 1796122194,
 "micron|dram pi": 1796244098,
 "micron|engineer hbm verification": 1796122194,
+"micron|engineer it software": 1796343736,
 "microsoft|agility crypto hardware research root trust": 1796177219,
 "microsoft|ai assisted design hardware research security": 1796177219,
 "microsoft|ai digital fabrication machines materials models research": 1796332802,
@@ -7774,6 +7775,8 @@
 "zebra technologies|computing engineer mobile wlan": 1796332622,
 "zebra technologies|electrical engineer": 1796334115,
 "zebra|ai gen management product": 1796084464,
+"zebra|computing engineer mobile wlan": 1796343736,
+"zebra|electrical engineer": 1796343736,
 "zeiss|cfd effects f m simulation triboelectric x": 1796319553,
 "zeiss|data f m science x": 1796035985,
 "zeiss|f internal m venturing x": 1796113737,
@@ -7792,5 +7795,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 73
+"sweep_n": 74
 }
