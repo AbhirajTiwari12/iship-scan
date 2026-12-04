@@ -49170,5 +49170,24 @@
 "source": "icims",
 "id": "ic:careers-enfra:11027",
 "_ts": 1796423303
+},
+{
+"role_title": "4 Yr Undergrad Intern I",
+"company": "City of Charlotte",
+"posted_at": "2026-12-04 17:36 ET (first seen)",
+"link": "https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/XMLNAME-4-Yr-Undergrad-Intern-I_JR105008",
+"detected_at": "2026-12-04 17:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Charlotte-Mecklenburg Government Center",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "workday",
+"id": "wd:charlottenc:citgov:JR105008",
+"_ts": 1796423768
 }
 ]

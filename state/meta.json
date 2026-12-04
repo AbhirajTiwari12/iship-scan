@@ -5748,7 +5748,7 @@
 "ashby:the-robotics-company": 6,
 "greenhouse:abnormalsecurity": 11,
 "greenhouse:apolloio": 10,
-"greenhouse:auctane": 1,
+"greenhouse:auctane": 2,
 "greenhouse:shein": 14,
 "greenhouse:udemy": 47,
 "greenhouse:xai": 65,
@@ -5769,27 +5769,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 2
 },
 "fails_v": 2,
-"last_digest": 1796418516,
+"last_digest": 1796423768,
 "last_run": {
-"boards": 5076,
-"duration_s": 452.5,
+"boards": 4886,
+"duration_s": 384.3,
 "errors": {
-"0": 23,
+"0": 14,
 "404": 1,
-"429": 1000
+"429": 874
 },
 "excluded_citizen_only": 0,
-"failed": 1024,
+"failed": 889,
 "immediate": 0,
-"interns": 9225,
-"jobs": 183851,
-"new_alerts": 3,
-"ok": 4052,
-"ran_at": "2026-12-04 17:28 ET",
-"throttled": 1023,
+"interns": 9156,
+"jobs": 183504,
+"new_alerts": 1,
+"ok": 3997,
+"ran_at": "2026-12-04 17:36 ET",
+"throttled": 888,
 "top_boards": 406,
-"top_ok": 373,
-"tracked_intern_postings": 18596
+"top_ok": 384,
+"tracked_intern_postings": 18598
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6288,6 +6288,7 @@
 "citi|analyst banking capital city latam markets new york": 1796144753,
 "citi|analyst banking francisco investment san technology": 1796133823,
 "city of austin|action air austin climate quality resilience": 1796412796,
+"city of charlotte|4 i undergrad yr": 1796423768,
 "city of charlotte|construction inspection": 1796075264,
 "city of charlotte|design house": 1796156563,
 "city of new york|design engineer": 1796305108,
@@ -8119,5 +8120,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 166
+"sweep_n": 167
 }
