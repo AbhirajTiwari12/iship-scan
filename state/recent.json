@@ -42634,5 +42634,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263029",
 "_ts": 1796347569
+},
+{
+"role_title": "Cloud Security Engagement Intern",
+"company": "Hewlett Packard Enterprise",
+"posted_at": "2026-12-03 20:41 ET (first seen)",
+"link": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Spring-Texas-United-States-of-America/Cloud-Security-Engagement-Intern_1216079",
+"detected_at": "2026-12-03 20:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Spring, Texas, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:hpe:jobsathpe:1216079",
+"_ts": 1796348472
+},
+{
+"role_title": "Nuclear Engineering Intern (MS/PhD) - Summer 2027",
+"company": "Antares",
+"posted_at": "2026-12-03 20:41 ET (first seen)",
+"link": "https://zapply.jobs/l/d/ashby-antares-749bf6f3-b376-4a5c-84d6-949691d194f8?s=gh-internships-2027",
+"detected_at": "2026-12-03 20:41 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Los Angeles",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "PhD",
+"score": 13,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/ashby-antares-749bf6f3-b376-4a5c-84d6-949691d194f8",
+"_ts": 1796348472
 }
 ]

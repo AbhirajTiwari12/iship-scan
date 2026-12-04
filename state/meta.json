@@ -5745,7 +5745,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
 "ashby:cursor": 45,
 "ashby:limble": 10,
-"greenhouse:apolloio": 8,
+"greenhouse:apolloio": 9,
 "greenhouse:shein": 10,
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
@@ -5771,23 +5771,23 @@
 "last_digest": 1796344358,
 "last_run": {
 "boards": 919,
-"duration_s": 186.3,
+"duration_s": 211.2,
 "errors": {
-"0": 69,
-"429": 331
+"0": 51,
+"429": 329
 },
-"excluded_citizen_only": 0,
-"failed": 400,
+"excluded_citizen_only": 1,
+"failed": 380,
 "immediate": 1,
-"interns": 3789,
-"jobs": 54686,
-"new_alerts": 1,
-"ok": 519,
-"ran_at": "2026-12-03 20:26 ET",
-"throttled": 400,
+"interns": 3831,
+"jobs": 55336,
+"new_alerts": 2,
+"ok": 539,
+"ran_at": "2026-12-03 20:41 ET",
+"throttled": 380,
 "top_boards": 406,
-"top_ok": 343,
-"tracked_intern_postings": 17632
+"top_ok": 362,
+"tracked_intern_postings": 17640
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5921,6 +5921,7 @@
 "anduril|engineer optical": 1796154718,
 "ankura consulting|advisory construction disputes university": 1796046505,
 "antares nuclear|engineering ms nuclear phd": 1796345449,
+"antares|engineering ms nuclear phd": 1796348472,
 "anyware robotics|infrastructure robotics software": 1796207605,
 "apm terminals|training transformation": 1796297915,
 "apple|analog design ic or rf student working": 1795999879,
@@ -6518,6 +6519,7 @@
 "henkel|application product": 1796202102,
 "hewlett packard enterprise|admin ai engineer hpc hw service sw system": 1796064326,
 "hewlett packard enterprise|ai hpc sales specialist": 1796267323,
+"hewlett packard enterprise|cloud engagement security": 1796348472,
 "hewlett packard hp|agentic ai focus insight marketing portfolio product strategy": 1796331585,
 "hewlett packard hp|engineering personal systems": 1796086198,
 "hewlett packard|agentic ai focus insight marketing portfolio product strategy": 1796331585,
@@ -7116,6 +7118,7 @@
 "panduit|management product": 1796330995,
 "parsons|computer robotics vision": 1796149252,
 "parsons|engineer structural": 1796270955,
+"parsons|engineering": 1796348472,
 "parsons|engineering planning traffic transportation": 1796075264,
 "parsons|engineering roadway": 1796075264,
 "parsons|engineering structural": 1796170330,
@@ -7807,5 +7810,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 78
+"sweep_n": 79
 }
