@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 60,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 61,
 "ashby:cursor": 61,
 "ashby:limble": 12,
 "ashby:the-robotics-company": 6,
@@ -5768,27 +5768,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 2
 },
 "fails_v": 2,
-"last_digest": 1796407321,
+"last_digest": 1796412616,
 "last_run": {
 "boards": 920,
-"duration_s": 142.8,
+"duration_s": 145.6,
 "errors": {
-"0": 8,
+"0": 101,
 "404": 1,
-"429": 14
+"429": 31
 },
 "excluded_citizen_only": 0,
-"failed": 23,
-"immediate": 0,
-"interns": 4529,
-"jobs": 68031,
+"failed": 133,
+"immediate": 1,
+"interns": 4264,
+"jobs": 64009,
 "new_alerts": 1,
-"ok": 897,
-"ran_at": "2026-12-04 14:27 ET",
-"throttled": 22,
+"ok": 787,
+"ran_at": "2026-12-04 14:30 ET",
+"throttled": 132,
 "top_boards": 406,
 "top_ok": 406,
-"tracked_intern_postings": 18315
+"tracked_intern_postings": 18316
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6526,6 +6526,7 @@
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
 "ge vernova|application consulting engineer": 1796393550,
+"ge vernova|engineer field": 1796412616,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|services": 1796120921,
 "genentech|ai aibt biology systems translation": 1796304764,
