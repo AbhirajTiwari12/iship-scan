@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 55,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 56,
 "ashby:cursor": 61,
 "ashby:limble": 11,
 "ashby:the-robotics-company": 6,
@@ -5770,25 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796407321,
 "last_run": {
-"boards": 5078,
-"duration_s": 359.4,
+"boards": 920,
+"duration_s": 196.6,
 "errors": {
-"0": 36,
-"404": 2,
-"429": 1121
+"0": 279,
+"404": 1,
+"429": 125
 },
-"excluded_citizen_only": 0,
-"failed": 1159,
+"excluded_citizen_only": 2,
+"failed": 405,
 "immediate": 0,
-"interns": 8996,
-"jobs": 181001,
-"new_alerts": 2,
-"ok": 3919,
-"ran_at": "2026-12-04 14:04 ET",
-"throttled": 1157,
+"interns": 2281,
+"jobs": 52630,
+"new_alerts": 0,
+"ok": 515,
+"ran_at": "2026-12-04 14:10 ET",
+"throttled": 404,
 "top_boards": 406,
-"top_ok": 358,
-"tracked_intern_postings": 18243
+"top_ok": 363,
+"tracked_intern_postings": 18246
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6376,11 +6376,13 @@
 "dover|development engineering new product": 1796147598,
 "dow chemical|college data infrastructure local mapping michigan operations quality": 1796319553,
 "draftkings|data engineer": 1796068129,
+"draper|a fp": 1796411404,
 "draper|concepts design systems": 1796340394,
 "draper|electronics manufacturing microelectronics packaging technician": 1796048823,
 "draper|engineer systems": 1796340908,
 "draper|engineering systems": 1796340394,
 "draper|gnc space": 1796055578,
+"draper|intelligence machine": 1796411404,
 "due to several reasons|opportunities research students university ux": 1796202102,
 "duetti|employee experience": 1796331585,
 "dxc technology|abap concur sap": 1796361924,
