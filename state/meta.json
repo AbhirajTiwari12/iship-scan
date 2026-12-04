@@ -5769,23 +5769,23 @@
 "last_digest": 1796353455,
 "last_run": {
 "boards": 919,
-"duration_s": 196.0,
+"duration_s": 204.2,
 "errors": {
-"0": 54,
-"429": 302
+"0": 48,
+"429": 322
 },
 "excluded_citizen_only": 0,
-"failed": 356,
-"immediate": 0,
-"interns": 3772,
-"jobs": 55627,
-"new_alerts": 0,
-"ok": 563,
-"ran_at": "2026-12-04 01:13 ET",
-"throttled": 356,
+"failed": 370,
+"immediate": 2,
+"interns": 3830,
+"jobs": 55554,
+"new_alerts": 2,
+"ok": 549,
+"ran_at": "2026-12-04 01:40 ET",
+"throttled": 370,
 "top_boards": 406,
-"top_ok": 372,
-"tracked_intern_postings": 17730
+"top_ok": 365,
+"tracked_intern_postings": 17739
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5830,12 +5830,14 @@
 "aecom|engineering highway": 1796222439,
 "aecom|engineering mechanical": 1796241567,
 "aecom|engineering resources water": 1796155721,
+"aerospace|analog circuit engineering power undergrad": 1796366457,
 "aerospace|analysis architectures communication engineering grad modeling": 1796339652,
 "aerospace|analysis architectures communication engineering modeling undergraduate": 1796331405,
 "aerospace|cloud engineer reliability site solutions undergrad": 1796296711,
 "aerospace|cyber defensive operations undergrad": 1796258097,
 "aerospace|data engineer": 1796083678,
 "aerospace|data engineer grad": 1796076870,
+"aerospace|engineering frequency grad radio rf spectrum": 1796366457,
 "aerospace|formal graduate methods researcher": 1796251788,
 "aerospace|graduate structural technologies": 1796296711,
 "aerospace|graduate thermostructures": 1796086787,
@@ -7839,5 +7841,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 98
+"sweep_n": 100
 }

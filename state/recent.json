@@ -43356,5 +43356,43 @@
 "source": "workday",
 "id": "wd:dxctechnology:dxcjobs:51590965",
 "_ts": 1796363994
+},
+{
+"role_title": "2027 Power and Analog Circuit Engineering Undergrad Intern",
+"company": "Aerospace Corporation",
+"posted_at": "2026-12-04 01:40 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-aero-external-R017288?s=gh-internships-2027",
+"detected_at": "2026-12-04 01:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Hardware/Chips",
+"location": "El Segundo, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-aero-external-R017288",
+"_ts": 1796366457
+},
+{
+"role_title": "2027 Radio Frequency (RF) Spectrum Engineering Grad Intern",
+"company": "Aerospace Corporation",
+"posted_at": "2026-12-04 01:40 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-aero-external-R017389?s=gh-internships-2027",
+"detected_at": "2026-12-04 01:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Hardware/Chips",
+"location": "El Segundo, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-aero-external-R017389",
+"_ts": 1796366457
 }
 ]
