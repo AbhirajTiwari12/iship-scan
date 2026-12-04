@@ -5742,9 +5742,9 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 55,
 "ashby:cursor": 61,
-"ashby:limble": 10,
+"ashby:limble": 11,
 "ashby:the-robotics-company": 6,
 "greenhouse:abnormalsecurity": 6,
 "greenhouse:apolloio": 10,
@@ -5770,24 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796407321,
 "last_run": {
-"boards": 919,
-"duration_s": 193.2,
+"boards": 5078,
+"duration_s": 359.4,
 "errors": {
-"0": 46,
-"429": 329
+"0": 36,
+"404": 2,
+"429": 1121
 },
 "excluded_citizen_only": 0,
-"failed": 375,
-"immediate": 1,
-"interns": 3751,
-"jobs": 55479,
+"failed": 1159,
+"immediate": 0,
+"interns": 8996,
+"jobs": 181001,
 "new_alerts": 2,
-"ok": 544,
-"ran_at": "2026-12-04 13:54 ET",
-"throttled": 375,
+"ok": 3919,
+"ran_at": "2026-12-04 14:04 ET",
+"throttled": 1157,
 "top_boards": 406,
-"top_ok": 364,
-"tracked_intern_postings": 18228
+"top_ok": 358,
+"tracked_intern_postings": 18243
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5921,6 +5922,7 @@
 "analog devices|design engineer evaluation": 1796328680,
 "analysis|data science": 1796265476,
 "analysis|data science senior": 1796265476,
+"analytical mechanics associates|engineering safety systems": 1796411042,
 "andersen|engineering environmental": 1796065580,
 "andersons|ai development information services": 1796331585,
 "andersons|analytics data information services": 1796331585,
@@ -7952,6 +7954,7 @@
 "x energy|engineering mechanical": 1796332126,
 "x energy|engineering systems": 1796332126,
 "xcel energy|hs student yap": 1796331405,
+"xometry|recruiting": 1796411042,
 "xylem|engineering manufacturing": 1796319553,
 "yazaki|computer development electrical engineer or system test": 1796202102,
 "yazaki|design engineer general product": 1796202102,
@@ -7983,5 +7986,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 151
+"sweep_n": 152
 }

@@ -46453,5 +46453,43 @@
 "source": "workday",
 "id": "wd:astrazeneca:Careers:R-265858",
 "_ts": 1796410444
+},
+{
+"role_title": "Recruiting Intern",
+"company": "Xometry",
+"posted_at": "2026-12-04 13:56 ET",
+"link": "https://job-boards.greenhouse.io/xometry/jobs/5317288007",
+"detected_at": "2026-12-04 14:04 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "North Bethesda, MD",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 45,
+"source": "greenhouse",
+"id": "gh:xometry:5317288007",
+"_ts": 1796411042
+},
+{
+"role_title": "Systems Safety Engineering Intern",
+"company": "Analytical Mechanics Associates",
+"posted_at": "2026-12-04 14:04 ET (first seen)",
+"link": "https://amainc.wd12.myworkdayjobs.com/ama_careers/job/Edwards-CA/Systems-Safety-Engineering-Intern_R-100871",
+"detected_at": "2026-12-04 14:04 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Edwards, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "workday",
+"id": "wd:amainc:ama_careers:R-100871",
+"_ts": 1796411042
 }
 ]
