@@ -5743,7 +5743,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
-"ashby:cursor": 55,
+"ashby:cursor": 57,
 "ashby:limble": 10,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
@@ -5770,24 +5770,24 @@
 "last_digest": 1796344358,
 "last_run": {
 "boards": 921,
-"duration_s": 189.3,
+"duration_s": 211.5,
 "errors": {
-"0": 64,
+"0": 51,
 "404": 1,
-"429": 316
+"429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 381,
-"immediate": 4,
-"interns": 3766,
-"jobs": 55310,
-"new_alerts": 7,
-"ok": 540,
-"ran_at": "2026-12-03 21:36 ET",
-"throttled": 380,
+"failed": 366,
+"immediate": 1,
+"interns": 3812,
+"jobs": 55848,
+"new_alerts": 2,
+"ok": 555,
+"ran_at": "2026-12-03 21:42 ET",
+"throttled": 365,
 "top_boards": 407,
-"top_ok": 355,
-"tracked_intern_postings": 17656
+"top_ok": 366,
+"tracked_intern_postings": 17660
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6517,6 +6517,7 @@
 "harris williams|a analyst m minneapolis": 1796157647,
 "harris williams|analyst capital new solutions york": 1796101462,
 "hartford|ai management model risk": 1796156081,
+"hartford|charlotte data engineer program tech": 1796352149,
 "henkel|application product": 1796202102,
 "hewlett packard enterprise|admin ai engineer hpc hw service sw system": 1796064326,
 "hewlett packard enterprise|ai hpc sales specialist": 1796267323,
@@ -6560,6 +6561,7 @@
 "hpe university|admin ai engineer hpc hw service sw system": 1796077278,
 "hpe university|ai hpc sales specialist": 1796274326,
 "hp|agentic ai focus insight marketing portfolio product strategy": 1796331405,
+"hp|engineering imaging print roles software": 1796352149,
 "hp|engineering personal systems": 1796086198,
 "hubinternational|security vulnerability": 1796305108,
 "hub|hub international program": 1796331585,

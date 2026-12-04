@@ -42881,5 +42881,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:204cae6e-3576-4ca5-abd1-fad2db6b798e",
 "_ts": 1796351771
+},
+{
+"role_title": "Software and Engineering Intern Roles - Imaging and Print",
+"company": "HP Inc",
+"posted_at": "2026-12-03 21:42 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-hp-externalcareersite-3168142?s=gh-internships-2027",
+"detected_at": "2026-12-03 21:42 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Corvallis, Oregon, United...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-hp-externalcareersite-3168142",
+"_ts": 1796352149
+},
+{
+"role_title": "Tech & Data Program Summer 2027 – Data Engineer Intern (Charlotte)",
+"company": "The Hartford",
+"posted_at": "2026-12-03",
+"link": "https://thehartford.wd5.myworkdayjobs.com/careers_restricted/job/Charlotte-NC/Tech---Data-Program-Summer-2027---Data-Engineer-Intern--Charlotte-_R2626648-1",
+"detected_at": "2026-12-03 21:42 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Charlotte, NC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:applyguy",
+"id": "fd:applyguy:7537d70b-fcee-4742-9e50-754719e466fe",
+"_ts": 1796352149
 }
 ]
