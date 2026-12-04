@@ -5771,25 +5771,24 @@
 "fails_v": 2,
 "last_digest": 1796423768,
 "last_run": {
-"boards": 4886,
-"duration_s": 382.0,
+"boards": 919,
+"duration_s": 209.3,
 "errors": {
-"0": 25,
-"404": 1,
-"429": 890
+"0": 33,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 916,
+"failed": 345,
 "immediate": 0,
-"interns": 9168,
-"jobs": 182342,
+"interns": 3940,
+"jobs": 56537,
 "new_alerts": 1,
-"ok": 3970,
-"ran_at": "2026-12-04 18:05 ET",
-"throttled": 915,
+"ok": 574,
+"ran_at": "2026-12-04 18:11 ET",
+"throttled": 345,
 "top_boards": 406,
-"top_ok": 370,
-"tracked_intern_postings": 18686
+"top_ok": 373,
+"tracked_intern_postings": 18690
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8048,7 +8047,7 @@
 "wabtec|welding": 1796053358,
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1796335427,
-"walmart|grad pharmacy pre wm": 1796419407,
+"walmart|grad pharmacy pre wm": 1796425909,
 "walt disney|abc internships new news production york": 1796137861,
 "walter p moore|structural": 1796061722,
 "waste management|data science": 1796140724,
