@@ -5746,7 +5746,7 @@
 "ashby:cursor": 61,
 "ashby:limble": 14,
 "ashby:the-robotics-company": 6,
-"greenhouse:abnormalsecurity": 9,
+"greenhouse:abnormalsecurity": 10,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 14,
 "greenhouse:udemy": 47,
@@ -5770,25 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796412616,
 "last_run": {
-"boards": 5077,
-"duration_s": 411.1,
+"boards": 4887,
+"duration_s": 418.8,
 "errors": {
-"0": 22,
+"0": 25,
 "404": 1,
-"429": 996
+"429": 852
 },
 "excluded_citizen_only": 0,
-"failed": 1019,
-"immediate": 0,
-"interns": 9295,
-"jobs": 184606,
-"new_alerts": 3,
-"ok": 4058,
-"ran_at": "2026-12-04 15:31 ET",
-"throttled": 1018,
+"failed": 878,
+"immediate": 1,
+"interns": 9134,
+"jobs": 182807,
+"new_alerts": 4,
+"ok": 4009,
+"ran_at": "2026-12-04 15:38 ET",
+"throttled": 877,
 "top_boards": 406,
-"top_ok": 376,
-"tracked_intern_postings": 18482
+"top_ok": 369,
+"tracked_intern_postings": 18514
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5877,6 +5877,7 @@
 "aj bell|apprenticeship degree development software": 1796312640,
 "albertsons|graduate pharmacy": 1796148187,
 "albertsons|pharmacy student": 1796330466,
+"alexion|business execution planning strategic": 1796416736,
 "alexion|development product upstream vector viral": 1796139070,
 "alfa laval spiral|automation engineer hss": 1796305108,
 "alfa laval|ai digital engineering market support transformation": 1796324767,
@@ -6247,6 +6248,7 @@
 "centerstone|level master": 1796066689,
 "chanel|january merchandising start visual": 1796053909,
 "chanel|vm": 1796028939,
+"charles schwab|engineering model only risk software southlake": 1796416736,
 "charta health|engineer fde platform software": 1796242810,
 "charter manufacturing|digital integration round year": 1796256397,
 "charter manufacturing|engineer mechanical round year": 1796256397,
@@ -6327,6 +6329,7 @@
 "crane|2 engineering part time": 1796159412,
 "crane|analytics data it programs": 1796149432,
 "crane|electrical electronics engineer power": 1796243530,
+"crane|electrical electronics engineering power": 1796416736,
 "crane|engineering": 1796251788,
 "crane|engineering manufacturing": 1796156081,
 "crane|engineering mechanical": 1796263393,
@@ -7925,6 +7928,7 @@
 "university of virginia|coordinator precollege program student wage": 1796320191,
 "usafacts|analyst data graduate research": 1796415094,
 "valeo|chemistry round year": 1796147598,
+"valeo|engineering production systems trainee valeo": 1796416736,
 "valstad|3d applications engineering manufacturing software": 1796264549,
 "valstad|manipulation robotics simulation software": 1796264549,
 "vanderbilt health|knowledge management": 1796332126,
@@ -8081,5 +8085,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 158
+"sweep_n": 159
 }
