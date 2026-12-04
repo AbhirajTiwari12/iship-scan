@@ -45636,5 +45636,24 @@
 "source": "workday",
 "id": "wd:marmon:Marmon_Careers:JR0000047398",
 "_ts": 1796404722
+},
+{
+"role_title": "Finance & Data Analytics Internship",
+"company": "ABB",
+"posted_at": "2026-12-04 12:24 ET (first seen)",
+"link": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Apodaca-Nuevo-Len-Mexico/Finance---Data-Analytics-Internship_JR00054262",
+"detected_at": "2026-12-04 12:24 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Apodaca, Nuevo León, Mexico",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:abb:external_career_page:JR00054262",
+"_ts": 1796405066
 }
 ]

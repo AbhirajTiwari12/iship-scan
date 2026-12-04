@@ -5771,26 +5771,24 @@
 "fails_v": 2,
 "last_digest": 1796401864,
 "last_run": {
-"boards": 4889,
-"duration_s": 340.2,
+"boards": 920,
+"duration_s": 214.8,
 "errors": {
-"0": 29,
-"404": 2,
-"429": 910,
-"500": 1
+"0": 312,
+"429": 97
 },
 "excluded_citizen_only": 0,
-"failed": 942,
-"immediate": 0,
-"interns": 8975,
-"jobs": 181664,
-"new_alerts": 2,
-"ok": 3947,
-"ran_at": "2026-12-04 12:18 ET",
-"throttled": 939,
+"failed": 409,
+"immediate": 1,
+"interns": 2255,
+"jobs": 52168,
+"new_alerts": 1,
+"ok": 511,
+"ran_at": "2026-12-04 12:24 ET",
+"throttled": 409,
 "top_boards": 406,
-"top_ok": 369,
-"tracked_intern_postings": 18135
+"top_ok": 382,
+"tracked_intern_postings": 18136
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5810,6 +5808,7 @@
 "abbvie|materials science tissue": 1796070605,
 "abb|ai business engineering systems": 1796147418,
 "abb|ai engineering erp": 1796147418,
+"abb|analytics data finance": 1796405066,
 "abb|application engineering": 1796058348,
 "abb|common infrastructure is": 1796063947,
 "abb|d florence r": 1796061002,
