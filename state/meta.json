@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 919,
-"duration_s": 186.0,
+"boards": 5077,
+"duration_s": 426.2,
 "errors": {
-"0": 52,
-"429": 326
+"0": 3,
+"429": 1025
 },
 "excluded_citizen_only": 0,
-"failed": 378,
-"immediate": 0,
-"interns": 3812,
-"jobs": 55403,
-"new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-04 06:28 ET",
-"throttled": 378,
+"failed": 1028,
+"immediate": 1,
+"interns": 9273,
+"jobs": 184641,
+"new_alerts": 1,
+"ok": 4049,
+"ran_at": "2026-12-04 06:49 ET",
+"throttled": 1028,
 "top_boards": 406,
-"top_ok": 361,
-"tracked_intern_postings": 17861
+"top_ok": 394,
+"tracked_intern_postings": 17879
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7160,6 +7160,7 @@
 "parsons|engineering roadway": 1796075264,
 "parsons|engineering structural": 1796170330,
 "patientpoint|data engineer governance": 1796073584,
+"paypal|engineer software": 1796384995,
 "pbk architects|architectural collegiate": 1796305108,
 "pella|engineer plant process": 1796076870,
 "penn state university|controls estimation navigation": 1796238325,
@@ -7862,5 +7863,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 120
+"sweep_n": 122
 }
