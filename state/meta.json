@@ -5771,23 +5771,23 @@
 "last_digest": 1796418516,
 "last_run": {
 "boards": 919,
-"duration_s": 202.3,
+"duration_s": 203.9,
 "errors": {
-"0": 63,
-"429": 328
+"0": 45,
+"429": 334
 },
 "excluded_citizen_only": 0,
-"failed": 391,
-"immediate": 1,
-"interns": 3828,
-"jobs": 55210,
+"failed": 379,
+"immediate": 0,
+"interns": 3836,
+"jobs": 55448,
 "new_alerts": 1,
-"ok": 528,
-"ran_at": "2026-12-04 17:21 ET",
-"throttled": 391,
+"ok": 540,
+"ran_at": "2026-12-04 17:24 ET",
+"throttled": 379,
 "top_boards": 406,
-"top_ok": 347,
-"tracked_intern_postings": 18591
+"top_ok": 365,
+"tracked_intern_postings": 18592
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7302,6 +7302,7 @@
 "oatey|automation engineering manufacturing": 1796320191,
 "oceaneering|design engineering": 1796415094,
 "oceaneering|engineering software": 1796151086,
+"oclc|engineer software": 1796423097,
 "ohio state university|assistant branding environmental signage sp student wayfinding": 1796136203,
 "ohio state university|assistant radiology student": 1796145976,
 "olsson|environmental sciences student": 1796234959,
