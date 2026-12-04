@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796337160,
 "last_run": {
-"boards": 5077,
-"duration_s": 363.9,
+"boards": 920,
+"duration_s": 184.4,
 "errors": {
-"0": 38,
-"429": 1105
+"0": 77,
+"429": 334
 },
 "excluded_citizen_only": 0,
-"failed": 1143,
-"immediate": 3,
-"interns": 9113,
-"jobs": 181201,
-"new_alerts": 3,
-"ok": 3934,
-"ran_at": "2026-12-03 19:22 ET",
-"throttled": 1143,
+"failed": 411,
+"immediate": 0,
+"interns": 3754,
+"jobs": 54371,
+"new_alerts": 1,
+"ok": 509,
+"ran_at": "2026-12-03 19:28 ET",
+"throttled": 411,
 "top_boards": 406,
-"top_ok": 355,
-"tracked_intern_postings": 17591
+"top_ok": 334,
+"tracked_intern_postings": 17592
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7101,6 +7101,7 @@
 "paccar|control engineering systems test": 1796333562,
 "paccar|electrical engineering validation": 1796081814,
 "pacific defense|engineer software": 1796342597,
+"pacific defense|engineering mukilteo software wa": 1796344103,
 "pae|dod engineering skillbridge software": 1796165016,
 "palantir|deployed engineer forward government software": 1796281910,
 "palantir|engineer infrastructure production software": 1796281910,
