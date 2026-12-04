@@ -49645,5 +49645,24 @@
 "source": "workday",
 "id": "wd:stvinc:stv:JR6002",
 "_ts": 1796424894
+},
+{
+"role_title": "R&D Intern",
+"company": "Veolia Environnement SA",
+"posted_at": "2026-12-04 18:02 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165337139?s=gh-internships-2027",
+"detected_at": "2026-12-04 18:02 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Trevose, PA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165337139",
+"_ts": 1796425336
 }
 ]
