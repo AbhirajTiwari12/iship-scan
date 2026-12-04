@@ -49379,5 +49379,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-hntb-hntb-careers-R-31734",
 "_ts": 1796424156
+},
+{
+"role_title": "Civil Engineering Intern",
+"company": "AECOM",
+"posted_at": "2026-12-04 17:44 ET",
+"link": "https://jobs.smartrecruiters.com/AECOM2/744000165340369",
+"detected_at": "2026-12-04 17:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "New Orleans, LA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "smartrecruiters",
+"id": "sr:AECOM2:744000165340369",
+"_ts": 1796424336
 }
 ]
