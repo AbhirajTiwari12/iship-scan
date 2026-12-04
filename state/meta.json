@@ -5742,11 +5742,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 62,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 67,
 "ashby:cursor": 61,
-"ashby:limble": 13,
+"ashby:limble": 14,
 "ashby:the-robotics-company": 6,
-"greenhouse:abnormalsecurity": 6,
+"greenhouse:abnormalsecurity": 7,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 14,
 "greenhouse:udemy": 47,
@@ -5770,25 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796412616,
 "last_run": {
-"boards": 5078,
-"duration_s": 481.2,
+"boards": 5077,
+"duration_s": 458.5,
 "errors": {
-"403": 2,
-"404": 2,
-"429": 565
+"0": 10,
+"404": 1,
+"429": 1012
 },
 "excluded_citizen_only": 0,
-"failed": 569,
-"immediate": 1,
-"interns": 9939,
-"jobs": 197074,
-"new_alerts": 7,
-"ok": 4509,
-"ran_at": "2026-12-04 14:33 ET",
-"throttled": 565,
+"failed": 1023,
+"immediate": 2,
+"interns": 9234,
+"jobs": 184458,
+"new_alerts": 5,
+"ok": 4054,
+"ran_at": "2026-12-04 15:00 ET",
+"throttled": 1022,
 "top_boards": 406,
-"top_ok": 405,
-"tracked_intern_postings": 18330
+"top_ok": 390,
+"tracked_intern_postings": 18349
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6261,6 +6261,7 @@
 "cisco|antenna engineer hardware phd": 1796185884,
 "cisco|data engineer i": 1796062643,
 "cisco|engineer hardware i": 1796325722,
+"cisco|engineer hardware ii": 1796414405,
 "cisco|engineer ii mechanical": 1796341108,
 "cisco|engineer ii quality systems": 1796248580,
 "cisco|i project specialist": 1796098043,
@@ -6533,6 +6534,7 @@
 "ge vernova|engineer field": 1796412616,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|services": 1796120921,
+"gelber|graduation infrastructure part school time year": 1796414405,
 "genentech|ai aibt biology systems translation": 1796304764,
 "genentech|ai aidd discovery drug": 1796285946,
 "genentech|ai discovery drug": 1796285000,
@@ -6971,6 +6973,7 @@
 "marriott|b f": 1796134482,
 "marriott|beverage food": 1796140184,
 "marriott|bvlgari communications digital hotel milano pr": 1796300131,
+"marriott|bvlgari hotel kitchen milano": 1796414405,
 "marriott|cala university": 1796234959,
 "marriott|progressive university": 1796153599,
 "marshberry|analyst data": 1796085251,
@@ -7425,6 +7428,7 @@
 "robert bosch venture capital|d diversity equity f global governance inclusion m recruiting": 1796130354,
 "robert bosch venture capital|data engineer": 1796198115,
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
+"robert bosch venture capital|engineering manufacturing operations": 1796414405,
 "robert bosch venture capital|governance it security so": 1796283754,
 "robert bosch venture capital|marketing training": 1796380570,
 "robert bosch venture capital|painter": 1796046505,
@@ -7923,6 +7927,7 @@
 "vibrantz technologies|business intelligence": 1796202818,
 "visa|analytics consulting mba": 1796100942,
 "visa|ashburn associate cybersecurity engineer va": 1796331405,
+"visa|associate cybersecurity engineer": 1796414405,
 "visa|austin engineer systems tx": 1796067769,
 "visa|ca city engineer foster software": 1796411618,
 "visa|engineering network security": 1796148187,
@@ -8027,5 +8032,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 154
+"sweep_n": 156
 }
