@@ -43850,5 +43850,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:0f087466-ae81-4864-b093-1cc537b30262",
 "_ts": 1796386372
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Motorola",
+"posted_at": "2026-12-04 07:40 ET (first seen)",
+"link": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Brazil-Remote-Work/Software-Engineer-Intern_R68483",
+"detected_at": "2026-12-04 07:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Brazil Remote Work",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:motorolasolutions:Careers:Brazil Remote Work",
+"_ts": 1796388039
 }
 ]
