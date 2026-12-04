@@ -42691,5 +42691,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-tmobile-external-REQ383931",
 "_ts": 1796349206
+},
+{
+"role_title": "HPE Labs Research Associate Intern",
+"company": "Hewlett Packard Enterprise",
+"posted_at": "2026-12-03 20:56 ET (first seen)",
+"link": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Milpitas-California-United-States-of-America/HPE-Labs-Research-Associate-Intern_1219930",
+"detected_at": "2026-12-03 20:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Milpitas, California, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:hpe:jobsathpe:1219930",
+"_ts": 1796349395
 }
 ]

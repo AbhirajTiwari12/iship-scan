@@ -5771,23 +5771,23 @@
 "last_digest": 1796344358,
 "last_run": {
 "boards": 919,
-"duration_s": 184.8,
+"duration_s": 189.4,
 "errors": {
-"0": 69,
-"429": 327
+"0": 55,
+"429": 328
 },
 "excluded_citizen_only": 0,
-"failed": 396,
+"failed": 383,
 "immediate": 1,
-"interns": 3795,
-"jobs": 54919,
+"interns": 3812,
+"jobs": 55371,
 "new_alerts": 1,
-"ok": 523,
-"ran_at": "2026-12-03 20:53 ET",
-"throttled": 396,
+"ok": 536,
+"ran_at": "2026-12-03 20:56 ET",
+"throttled": 383,
 "top_boards": 406,
-"top_ok": 341,
-"tracked_intern_postings": 17642
+"top_ok": 361,
+"tracked_intern_postings": 17643
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6519,6 +6519,7 @@
 "henkel|application product": 1796202102,
 "hewlett packard enterprise|admin ai engineer hpc hw service sw system": 1796064326,
 "hewlett packard enterprise|ai hpc sales specialist": 1796267323,
+"hewlett packard enterprise|associate hpe labs research": 1796349395,
 "hewlett packard enterprise|cloud engagement security": 1796348472,
 "hewlett packard hp|agentic ai focus insight marketing portfolio product strategy": 1796331585,
 "hewlett packard hp|engineering personal systems": 1796086198,
