@@ -49417,5 +49417,24 @@
 "source": "workday",
 "id": "wd:ncr:ext_us:R0158553",
 "_ts": 1796424516
+},
+{
+"role_title": "Intern/Co-op - Manufacturing - Spring 2027 Opportunities",
+"company": "Baker Hughes",
+"posted_at": "2026-12-04 17:51 ET (first seen)",
+"link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-10575-Red-Bluff-Road/Intern-Co-op---Manufacturing---Spring-2027-Opportunities_R169113",
+"detected_at": "2026-12-04 17:51 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "US-TX-10575 Red Bluff Road",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "workday",
+"id": "wd:bakerhughes:BakerHughes:R169113",
+"_ts": 1796424703
 }
 ]

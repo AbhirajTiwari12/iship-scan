@@ -5772,23 +5772,23 @@
 "last_digest": 1796423768,
 "last_run": {
 "boards": 919,
-"duration_s": 182.7,
+"duration_s": 188.7,
 "errors": {
-"0": 197,
-"429": 27
+"0": 157,
+"429": 35
 },
 "excluded_citizen_only": 0,
-"failed": 224,
-"immediate": 1,
-"interns": 4156,
-"jobs": 60106,
+"failed": 192,
+"immediate": 0,
+"interns": 4291,
+"jobs": 61934,
 "new_alerts": 1,
-"ok": 695,
-"ran_at": "2026-12-04 17:48 ET",
-"throttled": 224,
+"ok": 727,
+"ran_at": "2026-12-04 17:51 ET",
+"throttled": 192,
 "top_boards": 406,
-"top_ok": 404,
-"tracked_intern_postings": 18641
+"top_ok": 403,
+"tracked_intern_postings": 18642
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6047,7 +6047,7 @@
 "baker hughes|d f m service": 1796278753,
 "baker hughes|engineering field": 1796141086,
 "baker hughes|engineering opportunities technology": 1796411618,
-"baker hughes|manufacturing opportunities": 1796417557,
+"baker hughes|manufacturing opportunities": 1796424703,
 "bandwidth|data engineer platform": 1796133823,
 "bank of china|adc cybersecurity information rsd": 1796184367,
 "bank of montreal|10 ai weeks": 1796051673,
