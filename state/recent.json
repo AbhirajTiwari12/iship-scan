@@ -43869,5 +43869,43 @@
 "source": "workday",
 "id": "wd:motorolasolutions:Careers:Brazil Remote Work",
 "_ts": 1796388039
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Motorola Solutions",
+"posted_at": "2026-12-04 07:44 ET (first seen)",
+"link": "https://motorolasolutions.wd5.myworkdayjobs.com/careers/job/Brazil-Remote-Work/Software-Engineer-Intern_R68483",
+"detected_at": "2026-12-04 07:44 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Brazil Remote Work",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:motorolasolutions:careers:Brazil Remote Work",
+"_ts": 1796388249
+},
+{
+"role_title": "Intern Consulting Application Engineer",
+"company": "GE Vernova",
+"posted_at": "2026-12-04 07:44 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Zamudio/Intern-Consulting-Application-Engineer_R5058654-1",
+"detected_at": "2026-12-04 07:44 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Zamudio",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:R5058654",
+"_ts": 1796388249
 }
 ]

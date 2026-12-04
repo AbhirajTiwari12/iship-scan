@@ -5770,23 +5770,23 @@
 "last_digest": 1796385632,
 "last_run": {
 "boards": 919,
-"duration_s": 205.7,
+"duration_s": 202.8,
 "errors": {
-"0": 278,
-"429": 110
+"0": 296,
+"429": 105
 },
 "excluded_citizen_only": 0,
-"failed": 388,
-"immediate": 1,
-"interns": 2308,
-"jobs": 52837,
-"new_alerts": 1,
-"ok": 531,
-"ran_at": "2026-12-04 07:40 ET",
-"throttled": 388,
+"failed": 401,
+"immediate": 2,
+"interns": 2285,
+"jobs": 52367,
+"new_alerts": 2,
+"ok": 518,
+"ran_at": "2026-12-04 07:44 ET",
+"throttled": 401,
 "top_boards": 406,
-"top_ok": 384,
-"tracked_intern_postings": 17919
+"top_ok": 366,
+"tracked_intern_postings": 17921
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6464,6 +6464,7 @@
 "ge vernova|advanced coating fellow ge materials modeling research vernova": 1796085611,
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
+"ge vernova|application consulting engineer": 1796388249,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|services": 1796120921,
 "genentech|ai aibt biology systems translation": 1796304764,
@@ -7003,6 +7004,7 @@
 "motorola solutions|data program scientist": 1796336195,
 "motorola solutions|data scientist": 1796342597,
 "motorola solutions|engineer presales systems": 1796251967,
+"motorola solutions|engineer software": 1796388249,
 "motorola|analyst program soc": 1796161077,
 "motorola|analyst soc": 1796165016,
 "motorola|data program scientist": 1796335427,
