@@ -42159,5 +42159,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:16f11bea-cc28-4b5a-89cd-de8ce8800774",
 "_ts": 1796342597
+},
+{
+"role_title": "2027 Network Automation Intern",
+"company": "Northrop Grumman",
+"posted_at": "2026-12-03 19:08 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262921?s=gh-internships-2027",
+"detected_at": "2026-12-03 19:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "United...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10262921",
+"_ts": 1796342934
+},
+{
+"role_title": "Robotics Intern, Research Transfer and Operations",
+"company": "Toyota Research Institute",
+"posted_at": "2026-12-03 19:03 ET",
+"link": "https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3",
+"detected_at": "2026-12-03 19:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Los Altos, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "lever",
+"id": "lv:tri:16ca9377-715c-44e2-a0de-494e3d2bb5a3",
+"_ts": 1796342934
 }
 ]
