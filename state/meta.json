@@ -5749,7 +5749,7 @@
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
 "greenhouse:udemy": 47,
-"greenhouse:xai": 62,
+"greenhouse:xai": 63,
 "workday:23andme|wd5|23": 2,
 "workday:amplify|wd1|Amplify_Careers": 2,
 "workday:boarshead|wd1|BHC": 2,
@@ -5770,23 +5770,23 @@
 "last_digest": 1796391112,
 "last_run": {
 "boards": 921,
-"duration_s": 190.5,
+"duration_s": 176.2,
 "errors": {
-"0": 48,
+"0": 57,
 "404": 1,
-"429": 312
+"429": 339
 },
 "excluded_citizen_only": 0,
-"failed": 361,
+"failed": 397,
 "immediate": 0,
-"interns": 3865,
-"jobs": 56025,
-"new_alerts": 1,
-"ok": 560,
-"ran_at": "2026-12-04 09:46 ET",
-"throttled": 360,
+"interns": 3790,
+"jobs": 54903,
+"new_alerts": 0,
+"ok": 524,
+"ran_at": "2026-12-04 09:50 ET",
+"throttled": 396,
 "top_boards": 407,
-"top_ok": 367,
+"top_ok": 355,
 "tracked_intern_postings": 17960
 },
 "sigs": {
