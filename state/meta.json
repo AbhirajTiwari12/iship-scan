@@ -5748,7 +5748,7 @@
 "ashby:the-robotics-company": 6,
 "greenhouse:abnormalsecurity": 11,
 "greenhouse:apolloio": 10,
-"greenhouse:auctane": 3,
+"greenhouse:auctane": 4,
 "greenhouse:shein": 14,
 "greenhouse:udemy": 47,
 "greenhouse:xai": 65,
@@ -5771,24 +5771,25 @@
 "fails_v": 2,
 "last_digest": 1796423768,
 "last_run": {
-"boards": 919,
-"duration_s": 144.3,
+"boards": 4886,
+"duration_s": 382.0,
 "errors": {
-"0": 165,
-"429": 16
+"0": 25,
+"404": 1,
+"429": 890
 },
 "excluded_citizen_only": 0,
-"failed": 181,
+"failed": 916,
 "immediate": 0,
-"interns": 4265,
-"jobs": 62376,
+"interns": 9168,
+"jobs": 182342,
 "new_alerts": 1,
-"ok": 738,
-"ran_at": "2026-12-04 18:02 ET",
-"throttled": 181,
+"ok": 3970,
+"ran_at": "2026-12-04 18:05 ET",
+"throttled": 915,
 "top_boards": 406,
-"top_ok": 406,
-"tracked_intern_postings": 18683
+"top_ok": 370,
+"tracked_intern_postings": 18686
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6630,6 +6631,7 @@
 "gordon food service|analyst category insights": 1796081814,
 "gordon food service|analyst category insights na": 1796052261,
 "graco|analytics data ehs environment health safety": 1796328680,
+"graco|cnc machine mechanic": 1796425525,
 "graco|engineering technician": 1796166684,
 "grand canyon education|analytics data development educational k12 student worker": 1796170330,
 "granite construction|analytics data engineering people": 1796254462,
@@ -8142,5 +8144,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 168
+"sweep_n": 169
 }

@@ -49664,5 +49664,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165337139",
 "_ts": 1796425336
+},
+{
+"role_title": "CNC Machine Mechanic Intern",
+"company": "Graco",
+"posted_at": "2026-12-04 18:05 ET (first seen)",
+"link": "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/CNC-Machine-Mechanic-Intern_R0023183",
+"detected_at": "2026-12-04 18:05 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Anoka, Minnesota, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:graco:Graco_Careers:R0023183",
+"_ts": 1796425525
 }
 ]
