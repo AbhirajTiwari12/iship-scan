@@ -5769,24 +5769,23 @@
 "last_digest": 1796353455,
 "last_run": {
 "boards": 920,
-"duration_s": 183.4,
+"duration_s": 203.2,
 "errors": {
-"0": 296,
-"403": 1,
-"429": 100
+"0": 44,
+"429": 324
 },
 "excluded_citizen_only": 0,
-"failed": 397,
-"immediate": 0,
-"interns": 2259,
-"jobs": 52527,
-"new_alerts": 0,
-"ok": 523,
-"ran_at": "2026-12-03 22:24 ET",
-"throttled": 396,
+"failed": 368,
+"immediate": 4,
+"interns": 3794,
+"jobs": 55726,
+"new_alerts": 4,
+"ok": 552,
+"ran_at": "2026-12-03 22:36 ET",
+"throttled": 368,
 "top_boards": 406,
-"top_ok": 382,
-"tracked_intern_postings": 17679
+"top_ok": 365,
+"tracked_intern_postings": 17687
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6267,6 +6266,7 @@
 "crane|quality": 1796015148,
 "crowdstrike|ai launch research": 1796053358,
 "crowdstrike|engineering falcon guardian product": 1796317311,
+"crowdstrike|intelligence launch": 1796355372,
 "crowe|improvement performance": 1796067589,
 "crusoe|design digital": 1796343327,
 "curtiss wright|engineer systems": 1796169894,
@@ -6559,6 +6559,8 @@
 "howmet aerospace|engineering process": 1796333162,
 "hpe university|admin ai engineer hpc hw service sw system": 1796077278,
 "hpe university|ai hpc sales specialist": 1796274326,
+"hpe university|associate hpe labs research": 1796355372,
+"hpe university|cloud engagement security": 1796355372,
 "hp|agentic ai focus insight marketing portfolio product strategy": 1796331405,
 "hp|engineering imaging print roles software": 1796353455,
 "hp|engineering personal systems": 1796086198,
@@ -7598,6 +7600,7 @@
 "tiktok|agent ai arch engineer generalized project research start tiktok": 1796190731,
 "tiktok|agent ai arch engineer generalized project research tiktok": 1796126893,
 "tiktok|agent ai engineer research": 1796126893,
+"tiktok|creation eco project social": 1796355372,
 "tmeic|ai applications et26075 learning machine": 1796223159,
 "tmeic|ai applications learning machine": 1796247509,
 "tmna services|bala cynwyd full hybrid information pa technology time": 1796305108,
@@ -7825,5 +7828,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 86
+"sweep_n": 87
 }
