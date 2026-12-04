@@ -5771,22 +5771,22 @@
 "last_digest": 1796337160,
 "last_run": {
 "boards": 919,
-"duration_s": 187.3,
+"duration_s": 194.2,
 "errors": {
-"0": 62,
-"429": 330
+"0": 59,
+"429": 319
 },
 "excluded_citizen_only": 0,
-"failed": 392,
-"immediate": 4,
-"interns": 3847,
-"jobs": 54960,
-"new_alerts": 4,
-"ok": 527,
-"ran_at": "2026-12-03 18:54 ET",
-"throttled": 392,
+"failed": 378,
+"immediate": 0,
+"interns": 3881,
+"jobs": 55508,
+"new_alerts": 0,
+"ok": 541,
+"ran_at": "2026-12-03 18:57 ET",
+"throttled": 378,
 "top_boards": 406,
-"top_ok": 352,
+"top_ok": 358,
 "tracked_intern_postings": 17535
 },
 "sigs": {
