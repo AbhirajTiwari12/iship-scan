@@ -5743,7 +5743,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
-"ashby:cursor": 46,
+"ashby:cursor": 52,
 "ashby:limble": 10,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
@@ -5769,25 +5769,25 @@
 "fails_v": 2,
 "last_digest": 1796344358,
 "last_run": {
-"boards": 4889,
-"duration_s": 328.1,
+"boards": 921,
+"duration_s": 177.7,
 "errors": {
-"0": 29,
+"0": 60,
 "404": 1,
-"429": 950
+"429": 335
 },
 "excluded_citizen_only": 0,
-"failed": 980,
+"failed": 396,
 "immediate": 0,
-"interns": 9104,
-"jobs": 180777,
+"interns": 3766,
+"jobs": 54704,
 "new_alerts": 1,
-"ok": 3909,
-"ran_at": "2026-12-03 21:00 ET",
-"throttled": 979,
+"ok": 525,
+"ran_at": "2026-12-03 21:23 ET",
+"throttled": 395,
 "top_boards": 407,
-"top_ok": 368,
-"tracked_intern_postings": 17644
+"top_ok": 351,
+"tracked_intern_postings": 17646
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6778,6 +6778,7 @@
 "life time|learning machine": 1796342597,
 "life time|multimedia": 1796331585,
 "life time|multimedia production": 1796331585,
+"lifetime|analyst digital product": 1796351038,
 "light and wonder|engineering software": 1796156081,
 "little caesars enterprises|detroit hybrid it portfolio": 1796142476,
 "live nation entertainment|analytics strategy": 1796025610,
@@ -7813,5 +7814,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 81
+"sweep_n": 82
 }

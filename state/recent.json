@@ -42729,5 +42729,24 @@
 "source": "smartrecruiters",
 "id": "sr:VeoliaEnvironnementSA:744000165159339",
 "_ts": 1796349603
+},
+{
+"role_title": "Digital Product Analyst Intern",
+"company": "Lifetime",
+"posted_at": "2026-12-03",
+"link": "https://lifetime.wd1.myworkdayjobs.com/lifetime/job/Corporate-Office/Digital-Product-Analyst-Intern_R-178180",
+"detected_at": "2026-12-03 21:23 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Corporate Office",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:65507964-facf-41a0-8a25-3b3389c35c74",
+"_ts": 1796351038
 }
 ]
