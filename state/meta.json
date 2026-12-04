@@ -5770,23 +5770,23 @@
 "last_digest": 1796353455,
 "last_run": {
 "boards": 919,
-"duration_s": 180.3,
+"duration_s": 191.7,
 "errors": {
-"0": 51,
-"429": 321
+"0": 46,
+"429": 308
 },
 "excluded_citizen_only": 0,
-"failed": 372,
+"failed": 354,
 "immediate": 0,
-"interns": 3810,
-"jobs": 55595,
+"interns": 3846,
+"jobs": 56287,
 "new_alerts": 0,
-"ok": 547,
-"ran_at": "2026-12-04 05:04 ET",
-"throttled": 372,
+"ok": 565,
+"ran_at": "2026-12-04 05:32 ET",
+"throttled": 354,
 "top_boards": 406,
-"top_ok": 363,
-"tracked_intern_postings": 17823
+"top_ok": 365,
+"tracked_intern_postings": 17837
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7857,5 +7857,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 114
+"sweep_n": 116
 }
