@@ -44040,5 +44040,24 @@
 "source": "oracle",
 "id": "or:edyy:CX_2002:17724",
 "_ts": 1796391871
+},
+{
+"role_title": "Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)",
+"company": "GlobalFoundries",
+"posted_at": "2026-12-04 08:50 ET (first seen)",
+"link": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604586",
+"detected_at": "2026-12-04 08:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "USA - New York - Malta",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:globalfoundries:External:JR-2604586",
+"_ts": 1796392212
 }
 ]

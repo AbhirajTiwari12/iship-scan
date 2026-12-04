@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796391112,
 "last_run": {
-"boards": 5078,
-"duration_s": 338.3,
+"boards": 920,
+"duration_s": 197.6,
 "errors": {
-"0": 37,
-"429": 1076
+"0": 61,
+"429": 307
 },
 "excluded_citizen_only": 0,
-"failed": 1113,
-"immediate": 0,
-"interns": 9129,
-"jobs": 182104,
+"failed": 368,
+"immediate": 1,
+"interns": 3874,
+"jobs": 55850,
 "new_alerts": 1,
-"ok": 3965,
-"ran_at": "2026-12-04 08:44 ET",
-"throttled": 1113,
+"ok": 552,
+"ran_at": "2026-12-04 08:50 ET",
+"throttled": 368,
 "top_boards": 406,
 "top_ok": 359,
-"tracked_intern_postings": 17941
+"tracked_intern_postings": 17942
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6506,7 +6506,7 @@
 "geosyntec consultants|resources water": 1796161077,
 "globalfoundries|advanced capability engineering fab manufacturing readiness": 1796318496,
 "globalfoundries|advanced dec engineering manufacturing may": 1796259702,
-"globalfoundries|advanced engineering equipment manufacturing process": 1796259702,
+"globalfoundries|advanced engineering equipment manufacturing process": 1796392212,
 "globalfoundries|automation commercial systems": 1796343124,
 "globalfoundries|circuit design master or phd s": 1796259702,
 "globalfoundries|device engineering photonics silicon": 1796334312,
