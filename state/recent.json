@@ -44173,5 +44173,24 @@
 "source": "oracle",
 "id": "or:icfcjb:Aerospace:121350",
 "_ts": 1796394206
+},
+{
+"role_title": "Internship - Electronics Development",
+"company": "ASML",
+"posted_at": "2026-12-04 09:29 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electronics-Development_J-00356209",
+"detected_at": "2026-12-04 09:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00356209",
+"_ts": 1796394545
 }
 ]
