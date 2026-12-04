@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 919,
-"duration_s": 198.6,
+"boards": 4887,
+"duration_s": 313.6,
 "errors": {
-"0": 303,
-"429": 97
+"0": 27,
+"429": 938
 },
 "excluded_citizen_only": 0,
-"failed": 400,
-"immediate": 0,
-"interns": 2278,
-"jobs": 52311,
-"new_alerts": 0,
-"ok": 519,
-"ran_at": "2026-12-04 04:06 ET",
-"throttled": 400,
+"failed": 965,
+"immediate": 1,
+"interns": 9117,
+"jobs": 181209,
+"new_alerts": 1,
+"ok": 3922,
+"ran_at": "2026-12-04 04:09 ET",
+"throttled": 965,
 "top_boards": 406,
-"top_ok": 379,
-"tracked_intern_postings": 17789
+"top_ok": 367,
+"tracked_intern_postings": 17790
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6321,6 +6321,7 @@
 "diablo tools|ai automation diablo production tools video": 1796202102,
 "diamond foundry|device engineering": 1796256397,
 "diamond foundry|end engineering front team": 1796250094,
+"diebold nixdorf|apprentice": 1796375374,
 "direct agents|ai development": 1796166684,
 "disney|engineering software": 1796173909,
 "docusign|engineer observability platform software": 1796309563,
@@ -7849,5 +7850,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 110
+"sweep_n": 111
 }

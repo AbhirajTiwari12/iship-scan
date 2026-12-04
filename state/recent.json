@@ -43527,5 +43527,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:bf8f3e5d-9739-46a8-9429-6ddda5c16645",
 "_ts": 1796373442
+},
+{
+"role_title": "Intern / Apprentice",
+"company": "Diebold Nixdorf",
+"posted_at": "2026-12-04",
+"link": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20735",
+"detected_at": "2026-12-04 04:09 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Remote, Poland",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "oracle",
+"id": "or:eeug:CX:20735",
+"_ts": 1796375374
 }
 ]
