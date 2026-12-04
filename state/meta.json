@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 4887,
-"duration_s": 313.6,
+"boards": 919,
+"duration_s": 204.4,
 "errors": {
-"0": 27,
-"429": 938
+"0": 71,
+"429": 322
 },
 "excluded_citizen_only": 0,
-"failed": 965,
-"immediate": 1,
-"interns": 9117,
-"jobs": 181209,
-"new_alerts": 1,
-"ok": 3922,
-"ran_at": "2026-12-04 04:09 ET",
-"throttled": 965,
+"failed": 393,
+"immediate": 3,
+"interns": 3759,
+"jobs": 54935,
+"new_alerts": 6,
+"ok": 526,
+"ran_at": "2026-12-04 04:32 ET",
+"throttled": 393,
 "top_boards": 406,
-"top_ok": 367,
-"tracked_intern_postings": 17790
+"top_ok": 342,
+"tracked_intern_postings": 17812
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5959,6 +5959,7 @@
 "arkbluecross|developer employee federal program": 1796065580,
 "arkbluecross|developer enterprise system team": 1796260431,
 "armadin|frontend member staff technical": 1796274326,
+"arm|cpu devops verification": 1796376761,
 "asml|ai computational science": 1796083678,
 "asml|ai computational science source virtual": 1796074175,
 "asml|applications engineer field": 1796319193,
@@ -6608,6 +6609,7 @@
 "ijm|it operations": 1796075807,
 "ijm|philanthropy": 1796075264,
 "iko|engineering reliability": 1796065580,
+"imc|analyst research": 1796376761,
 "imeg|acoustic audiovisual consultant indianapolis": 1796048238,
 "imeg|chicago engineering il naperville structural": 1796153155,
 "imeg|civil dallas engineering tx": 1796080345,
@@ -6645,12 +6647,14 @@
 "intel|design soc verification": 1796312236,
 "intel|development engineering graduate product": 1796149432,
 "intel|development gpu software student worker": 1796305887,
+"intel|eng software solutions": 1796376761,
 "intel|engineering fabrication ocotillo process technology undergraduate": 1796203197,
 "intel|engineering industrial manufacturing": 1796058959,
 "intel|engineering kernel linux": 1796305887,
 "intel|engineering manufacturing undergraduate": 1796331194,
 "intel|gpu performance pre silicon student validation worker": 1796232149,
 "intel|gpu pre silicon validation": 1796232149,
+"intel|graphics ml phd research scientist": 1796376761,
 "intercontinental exchange|engineering program software": 1796050363,
 "intercontinental exchange|management product program": 1796246746,
 "intermountain healthcare|analyst data": 1796056686,
@@ -6887,6 +6891,7 @@
 "member solutions|engineer software": 1796080345,
 "menasha|application": 1796049988,
 "meta|agentic multimodal post research scientist training": 1796095828,
+"meta|agentic phd policy research robot scientist": 1796376761,
 "meta|agentic policy research robot scientist": 1796340908,
 "meta|ai core learning machine phd research scientist": 1796111941,
 "meta|ai core learning machine research scientist": 1796081814,
@@ -6894,6 +6899,7 @@
 "meta|applied perception phd research science scientist": 1796190731,
 "meta|applied perception research science scientist": 1796169894,
 "meta|device on phd pytorch research scientist": 1795996962,
+"meta|learning phd real research robotics scientist sim to": 1796376761,
 "meta|learning real research robotics scientist sim to": 1796340908,
 "meta|metrology optical phd research scientist": 1796058959,
 "meta|metrology optical research scientist": 1796081814,
@@ -7850,5 +7856,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 111
+"sweep_n": 112
 }
