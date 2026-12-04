@@ -5771,23 +5771,23 @@
 "last_digest": 1796418516,
 "last_run": {
 "boards": 919,
-"duration_s": 202.2,
+"duration_s": 216.7,
 "errors": {
-"0": 50,
-"429": 317
+"0": 47,
+"429": 298
 },
 "excluded_citizen_only": 0,
-"failed": 367,
-"immediate": 0,
-"interns": 3788,
-"jobs": 55796,
-"new_alerts": 1,
-"ok": 552,
-"ran_at": "2026-12-04 16:23 ET",
-"throttled": 367,
+"failed": 345,
+"immediate": 2,
+"interns": 3934,
+"jobs": 56359,
+"new_alerts": 2,
+"ok": 574,
+"ran_at": "2026-12-04 16:26 ET",
+"throttled": 345,
 "top_boards": 406,
-"top_ok": 363,
-"tracked_intern_postings": 18537
+"top_ok": 376,
+"tracked_intern_postings": 18547
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6596,6 +6596,7 @@
 "globalfoundries|advanced capability engineering fab manufacturing readiness": 1796318496,
 "globalfoundries|advanced dec engineering manufacturing may": 1796259702,
 "globalfoundries|advanced engineering equipment manufacturing process": 1796392212,
+"globalfoundries|ai software": 1796419611,
 "globalfoundries|automation commercial systems": 1796343124,
 "globalfoundries|circuit design master or phd s": 1796259702,
 "globalfoundries|design engineer verification": 1796395999,
@@ -7144,7 +7145,7 @@
 "moog|engineering manufacturing": 1796142977,
 "moog|engineering project": 1796331405,
 "moog|manufacturing": 1796154318,
-"morgan stanley|": 1796419200,
+"morgan stanley|": 1796419611,
 "morningstar|": 1796156081,
 "morningstar|design": 1796151949,
 "morningstar|design link partner": 1796156563,

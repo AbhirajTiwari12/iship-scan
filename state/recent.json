@@ -48695,5 +48695,43 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2729225",
 "_ts": 1796419407
+},
+{
+"role_title": "AI Software Intern (Summer 2027)",
+"company": "GlobalFoundries",
+"posted_at": "2026-12-04 16:26 ET (first seen)",
+"link": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/AI-Software-Intern--Summer-2027-_JR-2604030",
+"detected_at": "2026-12-04 16:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "USA - California - Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:globalfoundries:External:JR-2604030",
+"_ts": 1796419611
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-04 16:26 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Menlo-Park-California-United-States-of-America/Intern_JR047387",
+"detected_at": "2026-12-04 16:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Menlo Park, California, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR047387",
+"_ts": 1796419611
 }
 ]
