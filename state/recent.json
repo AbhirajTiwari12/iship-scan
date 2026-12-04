@@ -42710,5 +42710,24 @@
 "source": "workday",
 "id": "wd:hpe:jobsathpe:1219930",
 "_ts": 1796349395
+},
+{
+"role_title": "Assemblies Engineering intern",
+"company": "Veolia",
+"posted_at": "2026-12-03 21:02 ET",
+"link": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165159339",
+"detected_at": "2026-12-03 21:00 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Minnetonka, MN, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:VeoliaEnvironnementSA:744000165159339",
+"_ts": 1796349603
 }
 ]
