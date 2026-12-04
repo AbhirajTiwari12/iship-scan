@@ -5770,25 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796418516,
 "last_run": {
-"boards": 5076,
-"duration_s": 512.9,
+"boards": 4886,
+"duration_s": 372.6,
 "errors": {
-"0": 8,
-"429": 904,
+"0": 25,
+"429": 928,
 "503": 1
 },
-"excluded_citizen_only": 1,
-"failed": 913,
+"excluded_citizen_only": 0,
+"failed": 954,
 "immediate": 1,
-"interns": 9403,
-"jobs": 186490,
-"new_alerts": 8,
-"ok": 4163,
-"ran_at": "2026-12-04 17:00 ET",
-"throttled": 913,
+"interns": 9063,
+"jobs": 181211,
+"new_alerts": 2,
+"ok": 3932,
+"ran_at": "2026-12-04 17:08 ET",
+"throttled": 954,
 "top_boards": 406,
-"top_ok": 393,
-"tracked_intern_postings": 18583
+"top_ok": 369,
+"tracked_intern_postings": 18586
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6323,6 +6323,7 @@
 "commerce bank|data science": 1796243530,
 "community health systems|advanced cardiac prn student therapy": 1796329843,
 "community health systems|i pharmacy": 1796402224,
+"computershare|operations securities service specialist": 1796422137,
 "cone health|pharmacy student": 1796065046,
 "connectprep|analyst data": 1796324584,
 "conning and|analyst data investment": 1796202102,
@@ -7835,6 +7836,7 @@
 "texas instruments|engineer kilby labs learning machine research": 1796166684,
 "texas instruments|engineer mems systems": 1796254462,
 "texas instruments|engineering kilby labs learning machine research": 1796153958,
+"texas instruments|engineering magnetics systems": 1796422137,
 "texas instruments|engineering mems systems": 1796237605,
 "texas instruments|engineering phd test": 1796068858,
 "texas instruments|engineering product test": 1796067034,
@@ -8112,5 +8114,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 164
+"sweep_n": 165
 }
