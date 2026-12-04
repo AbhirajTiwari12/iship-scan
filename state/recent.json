@@ -43831,5 +43831,24 @@
 "source": "workday",
 "id": "wd:paypal:jobs:R0138921",
 "_ts": 1796384995
+},
+{
+"role_title": "Technical Analyst Intern",
+"company": "Relex Solutions",
+"posted_at": "2026-12-02 11:07 ET",
+"link": "https://go.vansh.nyc/1Sc",
+"detected_at": "2026-12-04 07:12 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Atlanta, GA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:0f087466-ae81-4864-b093-1cc537b30262",
+"_ts": 1796386372
 }
 ]

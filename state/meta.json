@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796385632,
 "last_run": {
-"boards": 4887,
-"duration_s": 357.9,
+"boards": 919,
+"duration_s": 206.5,
 "errors": {
-"0": 23,
-"429": 902
+"0": 61,
+"429": 323
 },
 "excluded_citizen_only": 0,
-"failed": 925,
+"failed": 384,
 "immediate": 0,
-"interns": 9217,
-"jobs": 182179,
-"new_alerts": 0,
-"ok": 3962,
-"ran_at": "2026-12-04 07:00 ET",
-"throttled": 925,
+"interns": 3715,
+"jobs": 54913,
+"new_alerts": 1,
+"ok": 535,
+"ran_at": "2026-12-04 07:12 ET",
+"throttled": 384,
 "top_boards": 406,
-"top_ok": 371,
-"tracked_intern_postings": 17880
+"top_ok": 358,
+"tracked_intern_postings": 17881
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7253,6 +7253,7 @@
 "red bull|data development process transactional": 1796203197,
 "redbull|analytics crm data": 1796305108,
 "regions bank|data digital etp operations technology": 1796065046,
+"relex solutions|analyst technical": 1796386372,
 "republic services|": 1796164462,
 "rescue committee irc|case management resettlement spring2027": 1796134482,
 "rescue committee irc|immigration": 1796331585,
