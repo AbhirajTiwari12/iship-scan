@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796385632,
 "last_run": {
-"boards": 919,
-"duration_s": 202.8,
+"boards": 5077,
+"duration_s": 406.2,
 "errors": {
-"0": 296,
-"429": 105
+"0": 7,
+"429": 1007
 },
 "excluded_citizen_only": 0,
-"failed": 401,
-"immediate": 2,
-"interns": 2285,
-"jobs": 52367,
-"new_alerts": 2,
-"ok": 518,
-"ran_at": "2026-12-04 07:44 ET",
-"throttled": 401,
+"failed": 1014,
+"immediate": 1,
+"interns": 9318,
+"jobs": 184700,
+"new_alerts": 3,
+"ok": 4063,
+"ran_at": "2026-12-04 07:47 ET",
+"throttled": 1014,
 "top_boards": 406,
-"top_ok": 366,
-"tracked_intern_postings": 17921
+"top_ok": 394,
+"tracked_intern_postings": 17926
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6380,6 +6380,7 @@
 "equifax|engineer process": 1796068667,
 "erac|management product": 1796084464,
 "ericsson|cybersecurity": 1796247509,
+"erm|environmental health safety": 1796388455,
 "esri|arcgis engineering product": 1796195790,
 "esri|design product": 1796244098,
 "esri|development software": 1796195790,
@@ -6847,6 +6848,7 @@
 "lockheed martin|grad post student technical": 1796122194,
 "lockheed martin|information officer security system": 1796168322,
 "lockheed martin|networking test": 1796122194,
+"lonza|100 80 d development f formulation m": 1796388455,
 "los alamos national laboratory|analyst data earth modeling system": 1796323440,
 "louis dreyfus|change organisational": 1796034886,
 "lowe s|litigation undergraduate": 1796138890,
@@ -6935,6 +6937,7 @@
 "micron|dram pi": 1796244098,
 "micron|engineer hbm verification": 1796122194,
 "micron|engineer it software": 1796343736,
+"microsoft|account management": 1796388455,
 "microsoft|agility crypto hardware research root trust": 1796177219,
 "microsoft|ai assisted design hardware research security": 1796177219,
 "microsoft|ai digital fabrication machines materials models research": 1796332802,
@@ -7867,5 +7870,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 125
+"sweep_n": 126
 }
