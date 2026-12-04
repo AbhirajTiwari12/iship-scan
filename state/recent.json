@@ -42387,5 +42387,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:ffe8ec63-4d83-4263-bed1-c73d1eaf56c3",
 "_ts": 1796344658
+},
+{
+"role_title": "Automated Driving Advanced Development Intern, Pre-training and Interpretability",
+"company": "Toyota Research Institute",
+"posted_at": "2026-12-03 19:38 ET",
+"link": "https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374",
+"detected_at": "2026-12-03 19:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Los Altos, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "lever",
+"id": "lv:tri:435ea809-bafe-4fa8-99ae-f8b9668f3374",
+"_ts": 1796344843
+},
+{
+"role_title": "Intern - IT Software Engineer",
+"company": "Micron Technology",
+"posted_at": "2026-12-03 19:40 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---IT-Software-Engineer_JR113941",
+"detected_at": "2026-12-03 19:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Boise, ID - Main Site",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:micron:External:JR113941",
+"_ts": 1796344843
 }
 ]

@@ -5771,23 +5771,23 @@
 "last_digest": 1796344358,
 "last_run": {
 "boards": 920,
-"duration_s": 181.1,
+"duration_s": 210.3,
 "errors": {
-"0": 69,
-"429": 332
+"0": 67,
+"429": 316
 },
 "excluded_citizen_only": 0,
-"failed": 401,
-"immediate": 1,
-"interns": 3728,
-"jobs": 54571,
-"new_alerts": 1,
-"ok": 519,
-"ran_at": "2026-12-03 19:37 ET",
-"throttled": 401,
+"failed": 383,
+"immediate": 2,
+"interns": 3757,
+"jobs": 55291,
+"new_alerts": 2,
+"ok": 537,
+"ran_at": "2026-12-03 19:40 ET",
+"throttled": 383,
 "top_boards": 406,
-"top_ok": 345,
-"tracked_intern_postings": 17598
+"top_ok": 353,
+"tracked_intern_postings": 17601
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6886,6 +6886,7 @@
 "micron technology|design engineer hbm layout": 1796076870,
 "micron technology|dram pi": 1796252147,
 "micron technology|engineer hbm verification": 1796076870,
+"micron technology|engineer it software": 1796344843,
 "micron technology|mask technology": 1796169894,
 "micron|ai development product": 1796002373,
 "micron|ai engineer platform": 1796231544,
@@ -7586,6 +7587,7 @@
 "toro|company engineering manufacturing toro": 1796320191,
 "toro|ditch ehs environment health safety witch": 1796147598,
 "towne family of companies|information security": 1796305108,
+"toyota research institute|advanced automated development driving interpretability pre training": 1796344843,
 "toyota research institute|foundry human mobility scale seedling": 1796155361,
 "toyota research institute|human mobility research scale scientist": 1796166684,
 "toyota research institute|learning postdoctoral researcher robotics trustworthy uncertainty under": 1796342597,
