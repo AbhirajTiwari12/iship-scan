@@ -5770,23 +5770,23 @@
 "last_digest": 1796396565,
 "last_run": {
 "boards": 919,
-"duration_s": 200.7,
+"duration_s": 200.5,
 "errors": {
-"0": 336,
-"429": 33
+"0": 333,
+"429": 32
 },
-"excluded_citizen_only": 2,
-"failed": 369,
-"immediate": 2,
-"interns": 2353,
-"jobs": 53612,
-"new_alerts": 2,
-"ok": 550,
-"ran_at": "2026-12-04 10:32 ET",
-"throttled": 369,
+"excluded_citizen_only": 0,
+"failed": 365,
+"immediate": 1,
+"interns": 2392,
+"jobs": 53616,
+"new_alerts": 1,
+"ok": 554,
+"ran_at": "2026-12-04 10:35 ET",
+"throttled": 365,
 "top_boards": 406,
-"top_ok": 379,
-"tracked_intern_postings": 17985
+"top_ok": 386,
+"tracked_intern_postings": 17989
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6717,6 +6717,7 @@
 "jabil|engineering plastics": 1796331405,
 "jabil|engineering product test verification": 1796073044,
 "jabil|engineering systems": 1796165928,
+"jabil|hris": 1796398554,
 "jefferson health|": 1796060659,
 "jll|birmingham building july start surveying": 1796126893,
 "jll|hvac technician": 1796238325,

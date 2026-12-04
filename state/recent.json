@@ -44534,5 +44534,24 @@
 "source": "workday",
 "id": "wd:fmr:targeted:2135338",
 "_ts": 1796398350
+},
+{
+"role_title": "HRIS Intern",
+"company": "Jabil",
+"posted_at": "2026-12-04 10:35 ET (first seen)",
+"link": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/HRIS-Intern_J2472943",
+"detected_at": "2026-12-04 10:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "St. Petersburg/Tampa, FL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:jabil:Jabil_Careers:J2472943",
+"_ts": 1796398554
 }
 ]
