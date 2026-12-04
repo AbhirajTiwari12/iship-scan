@@ -5747,7 +5747,7 @@
 "ashby:limble": 10,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
-"greenhouse:udemy": 44,
+"greenhouse:udemy": 47,
 "greenhouse:xai": 50,
 "workday:23andme|wd5|23": 2,
 "workday:amplify|wd1|Amplify_Careers": 2,
@@ -5768,25 +5768,24 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 920,
-"duration_s": 190.5,
+"boards": 5078,
+"duration_s": 318.2,
 "errors": {
-"0": 48,
-"404": 1,
-"429": 310
+"0": 35,
+"429": 1125
 },
 "excluded_citizen_only": 0,
-"failed": 359,
+"failed": 1160,
 "immediate": 0,
-"interns": 3854,
-"jobs": 56082,
-"new_alerts": 0,
-"ok": 561,
-"ran_at": "2026-12-03 23:47 ET",
-"throttled": 358,
-"top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 17705
+"interns": 9045,
+"jobs": 180887,
+"new_alerts": 1,
+"ok": 3918,
+"ran_at": "2026-12-04 00:08 ET",
+"throttled": 1160,
+"top_boards": 406,
+"top_ok": 360,
+"tracked_intern_postings": 17714
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6375,6 +6374,7 @@
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "eversource energy|artificial intelligence it security": 1796137326,
 "eversource energy|ct distribution engineering hybrid schedule": 1796166108,
+"eversource energy|engineering gas january project": 1796360911,
 "eversource|artificial intelligence it security": 1796305108,
 "exclusive networks|analyst business data quality": 1796122194,
 "expedia|career college discovery north program seattle": 1796058348,
@@ -7833,5 +7833,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 92
+"sweep_n": 94
 }
