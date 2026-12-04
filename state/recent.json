@@ -48391,5 +48391,24 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2668338",
 "_ts": 1796417159
+},
+{
+"role_title": "Summer Internship, Underwriting - NYC, June 2027",
+"company": "Chubb",
+"posted_at": "2026-12-04",
+"link": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/38297",
+"detected_at": "2026-12-04 15:49 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "New York, NY, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:fa-ewgu-saasfaprod1:CX_2001:38297",
+"_ts": 1796417369
 }
 ]
