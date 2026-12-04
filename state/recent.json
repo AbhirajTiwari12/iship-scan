@@ -43128,5 +43128,24 @@
 "source": "workday",
 "id": "wd:parsons:Search:US - VA, Centreville",
 "_ts": 1796356295
+},
+{
+"role_title": "Manufacturing Software Engineer Intern",
+"company": "Veolia Environnement SA",
+"posted_at": "2026-12-03 23:28 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165163229?s=gh-internships-2027",
+"detected_at": "2026-12-03 23:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Boulder, CO",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165163229",
+"_ts": 1796358539
 }
 ]
