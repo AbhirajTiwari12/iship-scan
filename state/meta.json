@@ -5745,7 +5745,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
 "ashby:cursor": 61,
 "ashby:limble": 10,
-"ashby:the-robotics-company": 1,
+"ashby:the-robotics-company": 2,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
 "greenhouse:udemy": 47,
@@ -5769,24 +5769,25 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 919,
-"duration_s": 194.0,
+"boards": 4888,
+"duration_s": 303.7,
 "errors": {
-"0": 67,
-"429": 319
+"0": 34,
+"404": 1,
+"429": 916
 },
 "excluded_citizen_only": 0,
-"failed": 386,
-"immediate": 0,
-"interns": 3704,
-"jobs": 55061,
-"new_alerts": 0,
-"ok": 533,
-"ran_at": "2026-12-04 02:09 ET",
-"throttled": 386,
+"failed": 951,
+"immediate": 1,
+"interns": 9031,
+"jobs": 181339,
+"new_alerts": 1,
+"ok": 3937,
+"ran_at": "2026-12-04 02:12 ET",
+"throttled": 950,
 "top_boards": 406,
-"top_ok": 351,
-"tracked_intern_postings": 17742
+"top_ok": 361,
+"tracked_intern_postings": 17743
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5881,6 +5882,7 @@
 "amazon com services|admin engineer robotics system": 1796338225,
 "amazon|admin engineer robotics system": 1796337675,
 "amazon|developer engineer software": 1796081814,
+"amazon|engineering software": 1796368353,
 "amcor|building engineering systems": 1796159980,
 "amentum|blast debris": 1796079268,
 "amentum|cybersecurity": 1796135272,
@@ -7844,5 +7846,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 102
+"sweep_n": 103
 }

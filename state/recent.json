@@ -43432,5 +43432,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15080",
 "_ts": 1796367213
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Amazon",
+"posted_at": "2026-12-04",
+"link": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern",
+"detected_at": "2026-12-04 02:12 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "San Francisco, California, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "amazon",
+"id": "amzn:10619681",
+"_ts": 1796368353
 }
 ]
