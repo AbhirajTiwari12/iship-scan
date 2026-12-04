@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796396565,
 "last_run": {
-"boards": 919,
-"duration_s": 200.6,
+"boards": 4887,
+"duration_s": 369.1,
 "errors": {
-"0": 344,
-"429": 83
+"0": 42,
+"429": 884
 },
 "excluded_citizen_only": 0,
-"failed": 427,
+"failed": 926,
 "immediate": 0,
-"interns": 2163,
-"jobs": 51447,
-"new_alerts": 0,
-"ok": 492,
-"ran_at": "2026-12-04 10:19 ET",
-"throttled": 427,
+"interns": 9089,
+"jobs": 182134,
+"new_alerts": 4,
+"ok": 3961,
+"ran_at": "2026-12-04 10:23 ET",
+"throttled": 926,
 "top_boards": 406,
-"top_ok": 354,
-"tracked_intern_postings": 17975
+"top_ok": 352,
+"tracked_intern_postings": 17981
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6892,6 +6892,7 @@
 "marvell|bs design hardware verification": 1796317106,
 "marvell|bs reliability": 1796141278,
 "marvell|design hardware verification": 1796340908,
+"mary free bed rehabilitation hospital|events foundation semester": 1796397793,
 "mastercard|city customer delivery mexico product": 1796319013,
 "mayo clinic|ai computational pathology": 1796237785,
 "mayo clinic|claire eau htm": 1796243530,
@@ -7258,7 +7259,7 @@
 "ralliant|engineer software": 1796081814,
 "ralliant|engineering manufacturing process": 1796075807,
 "ralliant|engineering platform software": 1796074175,
-"ralliant|engineering software": 1796075264,
+"ralliant|engineering software": 1796397793,
 "ramboll|engineering environmental science": 1796228343,
 "rambus|engineering system validation": 1796064866,
 "raymond james financial|associate technology": 1796254462,
@@ -7433,6 +7434,7 @@
 "sanofi|6 diseases months pharmacovigilance rare": 1796395612,
 "sanofi|accelerating ai by cambridge doctoral fellow identification impurity lcms level low ma post tools with": 1796049808,
 "sanofi|affairs medical oncology student worker": 1796124872,
+"sanofi|all experience genders support workplace": 1796397793,
 "sanofi|analytical cambridge chemistry xrf": 1796142476,
 "sanofi|analytical pa sciences swiftwater": 1796324767,
 "sanofi|calibration metrology": 1796297305,
@@ -7516,6 +7518,7 @@
 "simons foundation|reporting science transmitter": 1796100942,
 "simonsfoundation|engineer software": 1796165748,
 "simpson strong tie|continuous improvement": 1796162785,
+"sinclair|arc katv news": 1796397793,
 "sinclair|arc komo news": 1796395999,
 "sinclair|arc ksnv news": 1796397156,
 "sinclair|arc news wham": 1796397156,
@@ -7887,5 +7890,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 136
+"sweep_n": 137
 }
