@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796396565,
 "last_run": {
-"boards": 919,
-"duration_s": 190.6,
+"boards": 5077,
+"duration_s": 422.6,
 "errors": {
-"0": 47,
-"429": 307
+"0": 52,
+"429": 1050
 },
 "excluded_citizen_only": 0,
-"failed": 354,
+"failed": 1102,
 "immediate": 0,
-"interns": 3850,
-"jobs": 56148,
-"new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-04 10:02 ET",
-"throttled": 354,
+"interns": 9077,
+"jobs": 182126,
+"new_alerts": 3,
+"ok": 3975,
+"ran_at": "2026-12-04 10:12 ET",
+"throttled": 1102,
 "top_boards": 406,
-"top_ok": 370,
-"tracked_intern_postings": 17969
+"top_ok": 344,
+"tracked_intern_postings": 17974
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6359,6 +6359,7 @@
 "ecolab|planning tamheer": 1796279464,
 "egis|architect designer junior or": 1796309230,
 "egis|transportation": 1796133823,
+"electric power engineers|cybersecurity": 1796397156,
 "elevance health|behavioral health management product": 1796331405,
 "eli lilly and|ai data discovery phd science": 1796202102,
 "eli lilly and|analytics customer data engineering insights": 1796216814,
@@ -7516,6 +7517,8 @@
 "simonsfoundation|engineer software": 1796165748,
 "simpson strong tie|continuous improvement": 1796162785,
 "sinclair|arc komo news": 1796395999,
+"sinclair|arc ksnv news": 1796397156,
+"sinclair|arc news wham": 1796397156,
 "sinclair|news": 1796395311,
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
@@ -7884,5 +7887,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 135
+"sweep_n": 136
 }
