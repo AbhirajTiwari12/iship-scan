@@ -5745,7 +5745,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
 "ashby:cursor": 45,
 "ashby:limble": 10,
-"greenhouse:apolloio": 7,
+"greenhouse:apolloio": 8,
 "greenhouse:shein": 10,
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
@@ -5770,24 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796344358,
 "last_run": {
-"boards": 919,
-"duration_s": 207.3,
+"boards": 5077,
+"duration_s": 349.9,
 "errors": {
-"0": 68,
-"429": 323
+"0": 49,
+"404": 1,
+"429": 1123
 },
 "excluded_citizen_only": 0,
-"failed": 391,
-"immediate": 0,
-"interns": 3762,
-"jobs": 54802,
-"new_alerts": 1,
-"ok": 528,
-"ran_at": "2026-12-03 20:16 ET",
-"throttled": 391,
+"failed": 1173,
+"immediate": 2,
+"interns": 9048,
+"jobs": 180204,
+"new_alerts": 2,
+"ok": 3904,
+"ran_at": "2026-12-03 20:20 ET",
+"throttled": 1172,
 "top_boards": 406,
-"top_ok": 352,
-"tracked_intern_postings": 17618
+"top_ok": 348,
+"tracked_intern_postings": 17623
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6718,12 +6719,12 @@
 "kion|controls engineering": 1796048823,
 "kion|engineering mechanical": 1796049988,
 "kla|ai analytics engineering robotics": 1796073224,
-"kla|ai bonding induced informed learning machine modeling overlay physics shape wafer": 1796341108,
+"kla|ai bonding induced informed learning machine modeling overlay physics shape wafer": 1796347215,
 "kla|ai informed learning machine modeling physics shape wafer": 1796340908,
 "kla|algorithm computer engineering vision": 1796258097,
 "kla|application engineer software": 1796291507,
 "kla|development engineer product": 1796185524,
-"kla|digital electron microscopy scanning twin": 1796341108,
+"kla|digital electron microscopy scanning twin": 1796347215,
 "kla|engineer field service": 1796281100,
 "kla|engineering mechanical": 1796055578,
 "kla|engineering quality software": 1796077993,
@@ -7806,5 +7807,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 77
+"sweep_n": 78
 }

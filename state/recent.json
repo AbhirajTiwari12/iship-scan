@@ -42577,5 +42577,43 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2726140",
 "_ts": 1796347005
+},
+{
+"role_title": "Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay",
+"company": "KLA",
+"posted_at": "2026-12-03 20:20 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Machine-Learning---AI-Intern--Physics-Informed-Modeling-of-Wafer-Shape-and-Bonding-Induced-Overlay_2642804-1",
+"detected_at": "2026-12-03 20:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Ann Arbor, MI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:kla:AnnArbor:2642804",
+"_ts": 1796347215
+},
+{
+"role_title": "Internship: Scanning Electron Microscopy Digital Twin",
+"company": "KLA",
+"posted_at": "2026-12-03 20:20 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/AnnArbor/job/Ann-Arbor-MI/Internship--Scanning-Electron-Microscopy-Digital-Twin_2642805-1",
+"detected_at": "2026-12-03 20:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Ann Arbor, MI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:kla:AnnArbor:2642805",
+"_ts": 1796347215
 }
 ]
