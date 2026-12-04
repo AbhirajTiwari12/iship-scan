@@ -5768,24 +5768,24 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 919,
-"duration_s": 196.5,
+"boards": 4888,
+"duration_s": 355.0,
 "errors": {
-"0": 46,
-"429": 330
+"0": 14,
+"429": 904
 },
 "excluded_citizen_only": 0,
-"failed": 376,
-"immediate": 0,
-"interns": 3782,
-"jobs": 55495,
-"new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-04 00:44 ET",
-"throttled": 376,
+"failed": 918,
+"immediate": 2,
+"interns": 9114,
+"jobs": 182506,
+"new_alerts": 3,
+"ok": 3970,
+"ran_at": "2026-12-04 00:47 ET",
+"throttled": 918,
 "top_boards": 406,
-"top_ok": 366,
-"tracked_intern_postings": 17718
+"top_ok": 384,
+"tracked_intern_postings": 17722
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7090,18 +7090,19 @@
 "nucor|engineer software": 1796025610,
 "nvent|buyer": 1796209196,
 "nvent|engineering mechanical": 1796331585,
-"nvidia|advanced data generation phd research simulation synthetic user": 1796356295,
+"nvidia|advanced data generation phd research simulation synthetic user": 1796363261,
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
 "nvidia|ai developer performance soc technology": 1796305887,
 "nvidia|ai engineer inference software systems": 1796254462,
 "nvidia|ai engineering inference software systems": 1796281910,
+"nvidia|algorithm applied autonomous deep driving learning": 1796363261,
 "nvidia|analog circuit designer mixed rdss signal": 1796095108,
 "nvidia|automotive developer drive management nvidia relationship": 1796102885,
 "nvidia|business innovation operations services software": 1796102885,
 "nvidia|d engineering internships nvidia ph": 1796359300,
 "nvidia|deep engineer learning software": 1796198855,
-"nvidia|design engineer mixed rdss signal": 1796356295,
+"nvidia|design engineer mixed rdss signal": 1796363261,
 "nvidia|design physical vlsi": 1796098761,
 "nvidia|engineer infrastructure software test": 1796058959,
 "nvidia|engineer integrity power rdss signal": 1796341487,
@@ -7837,5 +7838,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 96
+"sweep_n": 97
 }
