@@ -5746,8 +5746,9 @@
 "ashby:cursor": 61,
 "ashby:limble": 10,
 "ashby:the-robotics-company": 6,
+"greenhouse:abnormalsecurity": 1,
 "greenhouse:apolloio": 10,
-"greenhouse:shein": 10,
+"greenhouse:shein": 11,
 "greenhouse:udemy": 47,
 "greenhouse:xai": 65,
 "workday:23andme|wd5|23": 2,
@@ -5756,7 +5757,7 @@
 "workday:gensler|wd1|genslercareers": 2,
 "workday:gen|wd1|careers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 7,
-"workday:gtsgbu|wd3|Careers": 21,
+"workday:gtsgbu|wd3|Careers": 22,
 "workday:lendingclub|wd1|external": 7,
 "workday:liveramp|wd5|LiveRampCareers": 2,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 10,
@@ -5769,25 +5770,26 @@
 "fails_v": 2,
 "last_digest": 1796401864,
 "last_run": {
-"boards": 920,
-"duration_s": 199.9,
+"boards": 5079,
+"duration_s": 416.9,
 "errors": {
-"0": 42,
+"0": 22,
 "403": 1,
-"429": 321
+"404": 2,
+"429": 1010
 },
 "excluded_citizen_only": 0,
-"failed": 364,
-"immediate": 5,
-"interns": 3818,
-"jobs": 55883,
-"new_alerts": 5,
-"ok": 556,
-"ran_at": "2026-12-04 12:01 ET",
-"throttled": 363,
+"failed": 1035,
+"immediate": 0,
+"interns": 9145,
+"jobs": 183579,
+"new_alerts": 1,
+"ok": 4044,
+"ran_at": "2026-12-04 12:08 ET",
+"throttled": 1032,
 "top_boards": 406,
-"top_ok": 369,
-"tracked_intern_postings": 18124
+"top_ok": 375,
+"tracked_intern_postings": 18131
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7110,6 +7112,7 @@
 "nexteer|control electrical electronic engineer hardware unit": 1796202102,
 "nexthink|current experience freshgrads only or reception students workplace": 1796130354,
 "nidec|engineer test": 1796319553,
+"nielseniq|analyst career cs early niq program": 1796404098,
 "nightwing intelligence solutions|cyber engineer": 1796081814,
 "nightwing intelligence solutions|cyber engineering": 1796057257,
 "nightwing|cyber engineering": 1796058959,
@@ -7943,5 +7946,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 143
+"sweep_n": 144
 }

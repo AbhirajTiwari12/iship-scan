@@ -45579,5 +45579,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-leidos-external-R-00198340",
 "_ts": 1796403696
+},
+{
+"role_title": "NIQ Early Career Program: Internship – Intern Analyst CS",
+"company": "NielsenIQ",
+"posted_at": "2026-12-04 12:06 ET",
+"link": "https://jobs.smartrecruiters.com/NielsenIQ/744000165297424",
+"detected_at": "2026-12-04 12:08 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Milano, MI, IT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:NielsenIQ:744000165297424",
+"_ts": 1796404098
 }
 ]
