@@ -5754,7 +5754,7 @@
 "workday:boarshead|wd1|BHC": 2,
 "workday:gensler|wd1|genslercareers": 2,
 "workday:gen|wd1|careers": 6,
-"workday:globalhr|wd5|Private_Posting_No_TMP": 6,
+"workday:globalhr|wd5|Private_Posting_No_TMP": 7,
 "workday:gtsgbu|wd3|Careers": 20,
 "workday:lendingclub|wd1|external": 7,
 "workday:liveramp|wd5|LiveRampCareers": 2,
@@ -5768,25 +5768,25 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 5079,
-"duration_s": 400.6,
+"boards": 920,
+"duration_s": 183.4,
 "errors": {
-"0": 17,
-"429": 1028,
-"503": 1
+"0": 296,
+"403": 1,
+"429": 100
 },
 "excluded_citizen_only": 0,
-"failed": 1046,
+"failed": 397,
 "immediate": 0,
-"interns": 9295,
-"jobs": 184033,
-"new_alerts": 2,
-"ok": 4033,
-"ran_at": "2026-12-03 22:17 ET",
-"throttled": 1046,
+"interns": 2259,
+"jobs": 52527,
+"new_alerts": 0,
+"ok": 523,
+"ran_at": "2026-12-03 22:24 ET",
+"throttled": 396,
 "top_boards": 406,
-"top_ok": 379,
-"tracked_intern_postings": 17678
+"top_ok": 382,
+"tracked_intern_postings": 17679
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
