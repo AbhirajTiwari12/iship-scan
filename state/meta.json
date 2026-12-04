@@ -5745,7 +5745,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
 "ashby:cursor": 61,
 "ashby:limble": 10,
-"ashby:the-robotics-company": 3,
+"ashby:the-robotics-company": 4,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
 "greenhouse:udemy": 47,
@@ -5769,24 +5769,25 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 919,
-"duration_s": 179.8,
+"boards": 4888,
+"duration_s": 287.2,
 "errors": {
-"0": 56,
-"429": 323
+"0": 31,
+"404": 1,
+"429": 934
 },
 "excluded_citizen_only": 0,
-"failed": 379,
+"failed": 966,
 "immediate": 0,
-"interns": 3741,
-"jobs": 55404,
-"new_alerts": 0,
-"ok": 540,
-"ran_at": "2026-12-04 02:39 ET",
-"throttled": 379,
+"interns": 9011,
+"jobs": 180935,
+"new_alerts": 1,
+"ok": 3922,
+"ran_at": "2026-12-04 02:42 ET",
+"throttled": 965,
 "top_boards": 406,
-"top_ok": 350,
-"tracked_intern_postings": 17754
+"top_ok": 362,
+"tracked_intern_postings": 17755
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7670,6 +7671,7 @@
 "trustage|application development hybrid information technology": 1796202102,
 "trustage|compliance hybrid information madison technology wi": 1796086198,
 "twin labs|core engineer platform research": 1796256397,
+"twitch interactive|engineering software": 1796370136,
 "tyson foods|operations round transportation year": 1796058959,
 "uber freight|engineer software": 1796087326,
 "ucar the university for atmospheric research|engineering eol program research super undergraduate": 1796341487,
@@ -7845,5 +7847,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 104
+"sweep_n": 105
 }
