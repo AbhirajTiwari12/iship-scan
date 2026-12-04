@@ -48828,5 +48828,24 @@
 "source": "workday",
 "id": "wd:tranetechnologies:trane_technologies_careers:JR-14080",
 "_ts": 1796420476
+},
+{
+"role_title": "Intern, Design Engineering",
+"company": "Moog",
+"posted_at": "2026-12-04 16:46 ET (first seen)",
+"link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Design-Engineering_R-26-19981",
+"detected_at": "2026-12-04 16:46 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Other Eng",
+"location": "Torrance, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 52,
+"source": "workday",
+"id": "wd:moog:moog_external_career_site:R-26-19981",
+"_ts": 1796420814
 }
 ]
