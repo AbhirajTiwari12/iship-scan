@@ -42273,5 +42273,24 @@
 "source": "workday",
 "id": "wd:philips:jobs-and-careers:596375",
 "_ts": 1796343124
+},
+{
+"role_title": "Digital Design Intern",
+"company": "Crusoe",
+"posted_at": "2026-12-03 19:13 ET",
+"link": "https://jobs.ashbyhq.com/Crusoe/904d72f0-abf2-4c83-9819-8deb52f9c8a8",
+"detected_at": "2026-12-03 19:15 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Hardware/Chips",
+"location": "San Francisco, CA - US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 98,
+"source": "ashby",
+"id": "ab:Crusoe:904d72f0-abf2-4c83-9819-8deb52f9c8a8",
+"_ts": 1796343327
 }
 ]

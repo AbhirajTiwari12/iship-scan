@@ -5771,23 +5771,23 @@
 "last_digest": 1796337160,
 "last_run": {
 "boards": 920,
-"duration_s": 198.6,
+"duration_s": 203.4,
 "errors": {
-"0": 63,
-"429": 316
+"0": 73,
+"429": 333
 },
 "excluded_citizen_only": 0,
-"failed": 379,
-"immediate": 4,
-"interns": 3813,
-"jobs": 55350,
-"new_alerts": 4,
-"ok": 541,
-"ran_at": "2026-12-03 19:12 ET",
-"throttled": 379,
+"failed": 406,
+"immediate": 1,
+"interns": 3689,
+"jobs": 54505,
+"new_alerts": 1,
+"ok": 514,
+"ran_at": "2026-12-03 19:15 ET",
+"throttled": 406,
 "top_boards": 406,
-"top_ok": 356,
-"tracked_intern_postings": 17579
+"top_ok": 340,
+"tracked_intern_postings": 17584
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6263,6 +6263,7 @@
 "crowdstrike|ai launch research": 1796053358,
 "crowdstrike|engineering falcon guardian product": 1796317311,
 "crowe|improvement performance": 1796067589,
+"crusoe|design digital": 1796343327,
 "curtiss wright|engineer systems": 1796169894,
 "curtiss wright|engineering mechanical": 1796327996,
 "curtiss wright|engineering systems": 1796140004,
