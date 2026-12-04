@@ -46206,5 +46206,24 @@
 "source": "greenhouse",
 "id": "gh:dlhcorporation:5316431007",
 "_ts": 1796408479
+},
+{
+"role_title": "Software Delivery Intern",
+"company": "Trekbikes",
+"posted_at": "2026-12-04",
+"link": "https://trekbikes.wd1.myworkdayjobs.com/trek/job/Waterloo-Wisconsin/Software-Delivery-Intern_Trek116085",
+"detected_at": "2026-12-04 13:24 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Waterloo, WI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:a3bbaec4-3cd4-437a-9609-458fafab95fe",
+"_ts": 1796408672
 }
 ]

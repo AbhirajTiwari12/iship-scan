@@ -5771,23 +5771,23 @@
 "last_digest": 1796407321,
 "last_run": {
 "boards": 919,
-"duration_s": 190.5,
+"duration_s": 217.7,
 "errors": {
-"0": 214,
-"429": 125
+"0": 64,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 339,
+"failed": 379,
 "immediate": 0,
-"interns": 3829,
-"jobs": 56066,
+"interns": 3702,
+"jobs": 55051,
 "new_alerts": 1,
-"ok": 580,
-"ran_at": "2026-12-04 13:21 ET",
-"throttled": 339,
+"ok": 540,
+"ran_at": "2026-12-04 13:24 ET",
+"throttled": 379,
 "top_boards": 406,
-"top_ok": 385,
-"tracked_intern_postings": 18200
+"top_ok": 360,
+"tracked_intern_postings": 18201
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7778,6 +7778,7 @@
 "travelers|data development leadership program science": 1796023757,
 "travelers|development edp engineering program": 1796319553,
 "trc companies|data science": 1796195790,
+"trekbikes|delivery software": 1796408672,
 "trimble|electrical engineer": 1796083678,
 "trimble|electrical engineering": 1796059684,
 "trimble|engineer firmware": 1796083678,
