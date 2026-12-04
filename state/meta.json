@@ -5747,7 +5747,7 @@
 "ashby:limble": 10,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
-"greenhouse:udemy": 41,
+"greenhouse:udemy": 43,
 "greenhouse:xai": 50,
 "workday:23andme|wd5|23": 2,
 "workday:amplify|wd1|Amplify_Careers": 2,
@@ -5768,25 +5768,25 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 920,
-"duration_s": 190.9,
+"boards": 5079,
+"duration_s": 370.6,
 "errors": {
-"0": 61,
+"0": 36,
 "404": 1,
-"429": 328
+"429": 1071
 },
 "excluded_citizen_only": 0,
-"failed": 390,
+"failed": 1108,
 "immediate": 0,
-"interns": 3775,
-"jobs": 55183,
+"interns": 9103,
+"jobs": 182363,
 "new_alerts": 1,
-"ok": 530,
-"ran_at": "2026-12-03 23:35 ET",
-"throttled": 389,
+"ok": 3971,
+"ran_at": "2026-12-03 23:41 ET",
+"throttled": 1107,
 "top_boards": 407,
-"top_ok": 347,
-"tracked_intern_postings": 17699
+"top_ok": 364,
+"tracked_intern_postings": 17705
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7095,7 +7095,7 @@
 "nvidia|analog circuit designer mixed rdss signal": 1796095108,
 "nvidia|automotive developer drive management nvidia relationship": 1796102885,
 "nvidia|business innovation operations services software": 1796102885,
-"nvidia|d engineering internships nvidia ph": 1796358912,
+"nvidia|d engineering internships nvidia ph": 1796359300,
 "nvidia|deep engineer learning software": 1796198855,
 "nvidia|design engineer mixed rdss signal": 1796356295,
 "nvidia|design physical vlsi": 1796098761,
@@ -7833,5 +7833,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 91
+"sweep_n": 92
 }
