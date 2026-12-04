@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796407321,
 "last_run": {
-"boards": 919,
-"duration_s": 186.5,
+"boards": 4886,
+"duration_s": 331.7,
 "errors": {
-"0": 331,
-"429": 34
+"0": 30,
+"429": 939
 },
 "excluded_citizen_only": 0,
-"failed": 365,
+"failed": 969,
 "immediate": 1,
-"interns": 2318,
-"jobs": 53681,
+"interns": 8975,
+"jobs": 180796,
 "new_alerts": 1,
-"ok": 554,
-"ran_at": "2026-12-04 13:41 ET",
-"throttled": 365,
+"ok": 3917,
+"ran_at": "2026-12-04 13:45 ET",
+"throttled": 969,
 "top_boards": 406,
-"top_ok": 386,
-"tracked_intern_postings": 18217
+"top_ok": 367,
+"tracked_intern_postings": 18220
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5888,7 +5888,7 @@
 "amazon|admin engineer robotics system": 1796337675,
 "amazon|developer engineer software": 1796081814,
 "amazon|engineer software": 1796373442,
-"amazon|engineering software": 1796409697,
+"amazon|engineering software": 1796409903,
 "amcor|building engineering systems": 1796159980,
 "amentum|blast debris": 1796079268,
 "amentum|cybersecurity": 1796135272,
@@ -7981,5 +7981,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 150
+"sweep_n": 151
 }

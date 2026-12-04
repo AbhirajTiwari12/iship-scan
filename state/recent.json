@@ -46358,5 +46358,24 @@
 "source": "amazon",
 "id": "amzn:10621263",
 "_ts": 1796409697
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Amazon",
+"posted_at": "2026-12-04",
+"link": "https://www.amazon.jobs/en/jobs/10621265/software-engineering-intern",
+"detected_at": "2026-12-04 13:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "San Francisco, California, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "amazon",
+"id": "amzn:10621265",
+"_ts": 1796409903
 }
 ]
