@@ -42501,5 +42501,43 @@
 "source": "ashby",
 "id": "ab:sunday:438e399c-2976-4897-b796-1f1daba2be50",
 "_ts": 1796346105
+},
+{
+"role_title": "ACOQ6 Intern",
+"company": "Airbus",
+"posted_at": "2026-12-03 20:09 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin---FAL-TJ-WC/ACOQ6-Intern_JR10463308",
+"detected_at": "2026-12-03 20:09 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tianjin - FAL TJ WC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10463308",
+"_ts": 1796346598
+},
+{
+"role_title": "ACOLFE intern",
+"company": "Airbus",
+"posted_at": "2026-12-03 20:09 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin-Area/ACOLFE-intern_JR10462639",
+"detected_at": "2026-12-03 20:09 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tianjin Area",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10462639",
+"_ts": 1796346598
 }
 ]
