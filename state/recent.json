@@ -48847,5 +48847,24 @@
 "source": "workday",
 "id": "wd:moog:moog_external_career_site:R-26-19981",
 "_ts": 1796420814
+},
+{
+"role_title": "Internship - Mechatronics Engineer",
+"company": "ASML",
+"posted_at": "2026-12-04 16:56 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00356845",
+"detected_at": "2026-12-04 16:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00356845",
+"_ts": 1796421410
 }
 ]

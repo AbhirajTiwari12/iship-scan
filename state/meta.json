@@ -5771,23 +5771,23 @@
 "last_digest": 1796418516,
 "last_run": {
 "boards": 919,
-"duration_s": 215.3,
+"duration_s": 196.5,
 "errors": {
-"0": 311,
-"429": 23
+"0": 328,
+"429": 38
 },
 "excluded_citizen_only": 0,
-"failed": 334,
-"immediate": 0,
-"interns": 2357,
-"jobs": 54895,
+"failed": 366,
+"immediate": 1,
+"interns": 2318,
+"jobs": 53836,
 "new_alerts": 1,
-"ok": 585,
-"ran_at": "2026-12-04 16:46 ET",
-"throttled": 334,
+"ok": 553,
+"ran_at": "2026-12-04 16:56 ET",
+"throttled": 366,
 "top_boards": 406,
-"top_ok": 394,
-"tracked_intern_postings": 18565
+"top_ok": 391,
+"tracked_intern_postings": 18566
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5994,7 +5994,7 @@
 "asml|engineer firmware": 1796151086,
 "asml|engineer industrial mechanical": 1796068667,
 "asml|engineer mechanical": 1796132735,
-"asml|engineer mechatronics": 1796330793,
+"asml|engineer mechatronics": 1796421410,
 "asml|engineer software": 1796139070,
 "asml|engineering metrology non optical product": 1796237605,
 "asml|engineering optical": 1796237605,
