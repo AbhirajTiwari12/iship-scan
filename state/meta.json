@@ -5742,9 +5742,9 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 61,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 62,
 "ashby:cursor": 61,
-"ashby:limble": 12,
+"ashby:limble": 13,
 "ashby:the-robotics-company": 6,
 "greenhouse:abnormalsecurity": 6,
 "greenhouse:apolloio": 10,
@@ -5752,8 +5752,8 @@
 "greenhouse:udemy": 47,
 "greenhouse:xai": 65,
 "workday:23andme|wd5|23": 3,
-"workday:amplify|wd1|Amplify_Careers": 3,
-"workday:boarshead|wd1|BHC": 2,
+"workday:amplify|wd1|Amplify_Careers": 4,
+"workday:boarshead|wd1|BHC": 3,
 "workday:gensler|wd1|genslercareers": 2,
 "workday:gen|wd1|careers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 7,
@@ -5770,25 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796412616,
 "last_run": {
-"boards": 920,
-"duration_s": 145.6,
+"boards": 5078,
+"duration_s": 481.2,
 "errors": {
-"0": 101,
-"404": 1,
-"429": 31
+"403": 2,
+"404": 2,
+"429": 565
 },
 "excluded_citizen_only": 0,
-"failed": 133,
+"failed": 569,
 "immediate": 1,
-"interns": 4264,
-"jobs": 64009,
-"new_alerts": 1,
-"ok": 787,
-"ran_at": "2026-12-04 14:30 ET",
-"throttled": 132,
+"interns": 9939,
+"jobs": 197074,
+"new_alerts": 7,
+"ok": 4509,
+"ran_at": "2026-12-04 14:33 ET",
+"throttled": 565,
 "top_boards": 406,
-"top_ok": 406,
-"tracked_intern_postings": 18316
+"top_ok": 405,
+"tracked_intern_postings": 18330
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6082,6 +6082,7 @@
 "betanxt|cloud infrastructure technology": 1795999879,
 "betanxt|engineering product": 1795999879,
 "betanxt|management product": 1795999879,
+"beumer|engineer mechanical": 1796412796,
 "bioagilytix|research scientific": 1796131086,
 "blackrock|analytics cuny data modeling new program sophomore technology york": 1796135632,
 "blackrock|analytics cuny data modeling sophomore technology": 1796141278,
@@ -6254,6 +6255,7 @@
 "cibc|engineer software": 1796081814,
 "cibc|engineering software": 1796320191,
 "circle k|management vendor": 1796122863,
+"circle logistics|": 1796412796,
 "cisco|ai data engineer phd software": 1796185884,
 "cisco|ai ii researcher": 1796073584,
 "cisco|antenna engineer hardware phd": 1796185884,
@@ -6266,6 +6268,7 @@
 "citi|analyst banking boston investment software technology": 1796133823,
 "citi|analyst banking capital city latam markets new york": 1796144753,
 "citi|analyst banking francisco investment san technology": 1796133823,
+"city of austin|action air austin climate quality resilience": 1796412796,
 "city of charlotte|construction inspection": 1796075264,
 "city of charlotte|design house": 1796156563,
 "city of new york|design engineer": 1796305108,
@@ -6384,6 +6387,7 @@
 "dotdash meredith|editorial people": 1796149432,
 "dover|development engineering new product": 1796147598,
 "dow chemical|college data infrastructure local mapping michigan operations quality": 1796319553,
+"dow chemical|college development local research": 1796412796,
 "draftkings|data engineer": 1796068129,
 "draper|a fp": 1796411404,
 "draper|concepts design systems": 1796340394,
@@ -6785,6 +6789,8 @@
 "jabil|engineering systems": 1796165928,
 "jabil|hris": 1796400105,
 "jefferson health|": 1796060659,
+"jencap|houston insurance tx": 1796412796,
+"jencap|insurance ma worcester": 1796412796,
 "jll|26 27 boston leasing ma": 1796400464,
 "jll|analytics atlanta data ga": 1796408163,
 "jll|birmingham building july start surveying": 1796126893,
@@ -7458,6 +7464,7 @@
 "rocket lab|design rf": 1796164462,
 "rocket mortgage|desk pricing": 1796411618,
 "rocket mortgage|engagement giving volunteer": 1796341487,
+"rocket mortgage|mail team": 1796412796,
 "rocket mortgage|nfx philanthropic": 1796318833,
 "rocket mortgage|philanthropy research": 1796318833,
 "rocket mortgage|print technician": 1796223662,
@@ -8020,5 +8027,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 153
+"sweep_n": 154
 }
