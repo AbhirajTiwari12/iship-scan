@@ -5745,7 +5745,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
 "ashby:cursor": 45,
 "ashby:limble": 10,
-"greenhouse:apolloio": 6,
+"greenhouse:apolloio": 7,
 "greenhouse:shein": 10,
 "greenhouse:tatari": 6,
 "greenhouse:taxreliefadvocates": 6,
@@ -5770,24 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796344358,
 "last_run": {
-"boards": 920,
-"duration_s": 218.7,
+"boards": 4887,
+"duration_s": 308.5,
 "errors": {
-"0": 60,
-"429": 319
+"0": 33,
+"404": 1,
+"429": 927
 },
 "excluded_citizen_only": 0,
-"failed": 379,
+"failed": 961,
 "immediate": 0,
-"interns": 3779,
-"jobs": 55242,
-"new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-03 19:56 ET",
-"throttled": 379,
+"interns": 9046,
+"jobs": 181106,
+"new_alerts": 1,
+"ok": 3926,
+"ran_at": "2026-12-03 20:01 ET",
+"throttled": 960,
 "top_boards": 406,
-"top_ok": 359,
-"tracked_intern_postings": 17606
+"top_ok": 364,
+"tracked_intern_postings": 17612
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7510,6 +7511,7 @@
 "stryker|d engineering r": 1796331405,
 "stv|civil engineering": 1796157647,
 "stv|engineering mechanical": 1796053909,
+"sunday robotics|engineering robotics systems": 1796346105,
 "sundt|data engineering": 1796169894,
 "sundt|data engineering group support": 1796161684,
 "sundt|engineer group wastewater water": 1796256397,
@@ -7802,5 +7804,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 76
+"sweep_n": 77
 }
