@@ -5770,25 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796407321,
 "last_run": {
-"boards": 4887,
-"duration_s": 312.4,
+"boards": 919,
+"duration_s": 190.5,
 "errors": {
-"0": 43,
-"404": 1,
-"429": 901
+"0": 214,
+"429": 125
 },
 "excluded_citizen_only": 0,
-"failed": 945,
-"immediate": 1,
-"interns": 8958,
-"jobs": 181162,
-"new_alerts": 4,
-"ok": 3942,
-"ran_at": "2026-12-04 13:16 ET",
-"throttled": 944,
+"failed": 339,
+"immediate": 0,
+"interns": 3829,
+"jobs": 56066,
+"new_alerts": 1,
+"ok": 580,
+"ran_at": "2026-12-04 13:21 ET",
+"throttled": 339,
 "top_boards": 406,
-"top_ok": 355,
-"tracked_intern_postings": 18196
+"top_ok": 385,
+"tracked_intern_postings": 18200
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6365,6 +6364,7 @@
 "diebold nixdorf|apprentice": 1796375374,
 "direct agents|ai development": 1796166684,
 "disney|engineering software": 1796173909,
+"dlh|1552 ai job support technology": 1796408479,
 "docusign|engineer observability platform software": 1796309563,
 "dotdash meredith|editorial people": 1796149432,
 "dover|development engineering new product": 1796147598,

@@ -46187,5 +46187,24 @@
 "source": "workday",
 "id": "wd:marmon:Marmon_Careers:JR0000047406",
 "_ts": 1796408163
+},
+{
+"role_title": "AI & Technology Support Intern (Job 1552)",
+"company": "DLH",
+"posted_at": "2026-12-04 13:17 ET",
+"link": "https://job-boards.greenhouse.io/dlhcorporation/jobs/5316431007",
+"detected_at": "2026-12-04 13:21 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "AI/ML",
+"location": "United States - Remote",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 62,
+"source": "greenhouse",
+"id": "gh:dlhcorporation:5316431007",
+"_ts": 1796408479
 }
 ]
