@@ -5770,25 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796344358,
 "last_run": {
-"boards": 5077,
-"duration_s": 349.9,
+"boards": 919,
+"duration_s": 186.3,
 "errors": {
-"0": 49,
-"404": 1,
-"429": 1123
+"0": 69,
+"429": 331
 },
 "excluded_citizen_only": 0,
-"failed": 1173,
-"immediate": 2,
-"interns": 9048,
-"jobs": 180204,
-"new_alerts": 2,
-"ok": 3904,
-"ran_at": "2026-12-03 20:20 ET",
-"throttled": 1172,
+"failed": 400,
+"immediate": 1,
+"interns": 3789,
+"jobs": 54686,
+"new_alerts": 1,
+"ok": 519,
+"ran_at": "2026-12-03 20:26 ET",
+"throttled": 400,
 "top_boards": 406,
-"top_ok": 348,
-"tracked_intern_postings": 17623
+"top_ok": 343,
+"tracked_intern_postings": 17632
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7052,6 +7051,7 @@
 "northrop grumman|engineer software": 1796254462,
 "northrop grumman|engineer tooling": 1796270135,
 "northrop grumman|engineering industrial magna safety ut": 1796144753,
+"northrop grumman|engineering promontory test ut": 1796347569,
 "northrop grumman|engineering radford va": 1796161077,
 "northwell health|analytics planning strategic": 1796101462,
 "northwell health|community health": 1796101462,
