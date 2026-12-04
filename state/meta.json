@@ -5767,27 +5767,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 2
 },
 "fails_v": 2,
-"last_digest": 1796385632,
+"last_digest": 1796391112,
 "last_run": {
-"boards": 4889,
-"duration_s": 338.0,
+"boards": 920,
+"duration_s": 204.7,
 "errors": {
-"0": 34,
-"403": 1,
-"429": 880
+"0": 55,
+"429": 306
 },
 "excluded_citizen_only": 0,
-"failed": 915,
+"failed": 361,
 "immediate": 0,
-"interns": 9115,
-"jobs": 182215,
-"new_alerts": 2,
-"ok": 3974,
-"ran_at": "2026-12-04 08:26 ET",
-"throttled": 914,
+"interns": 3884,
+"jobs": 55992,
+"new_alerts": 0,
+"ok": 559,
+"ran_at": "2026-12-04 08:31 ET",
+"throttled": 361,
 "top_boards": 406,
 "top_ok": 365,
-"tracked_intern_postings": 17935
+"tracked_intern_postings": 17936
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
