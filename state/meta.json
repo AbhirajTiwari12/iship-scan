@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796385632,
 "last_run": {
-"boards": 919,
-"duration_s": 204.5,
+"boards": 5078,
+"duration_s": 345.3,
 "errors": {
-"0": 257,
-"429": 110
+"0": 35,
+"429": 1146
 },
 "excluded_citizen_only": 0,
-"failed": 367,
+"failed": 1181,
 "immediate": 0,
-"interns": 2377,
-"jobs": 53658,
-"new_alerts": 0,
-"ok": 552,
-"ran_at": "2026-12-04 07:54 ET",
-"throttled": 367,
+"interns": 9012,
+"jobs": 180169,
+"new_alerts": 1,
+"ok": 3897,
+"ran_at": "2026-12-04 08:17 ET",
+"throttled": 1181,
 "top_boards": 406,
-"top_ok": 400,
-"tracked_intern_postings": 17926
+"top_ok": 363,
+"tracked_intern_postings": 17929
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6402,7 +6402,7 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1796317893,
+"fedex freight|apprentice city driver": 1796390223,
 "fedex freight|apprentice driver road": 1796309230,
 "fidelity investments|data development quantitative science": 1796318833,
 "first citizens bancshares|management model risk validation": 1796312042,
@@ -7870,5 +7870,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 126
+"sweep_n": 128
 }
