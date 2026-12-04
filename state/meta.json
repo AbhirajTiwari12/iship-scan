@@ -5769,24 +5769,23 @@
 "fails_v": 2,
 "last_digest": 1796401864,
 "last_run": {
-"boards": 919,
-"duration_s": 150.1,
+"boards": 4887,
+"duration_s": 385.2,
 "errors": {
-"0": 269,
-"429": 22
+"429": 792
 },
 "excluded_citizen_only": 0,
-"failed": 291,
-"immediate": 0,
-"interns": 2556,
-"jobs": 56303,
-"new_alerts": 0,
-"ok": 628,
-"ran_at": "2026-12-04 11:45 ET",
-"throttled": 291,
+"failed": 792,
+"immediate": 1,
+"interns": 9477,
+"jobs": 186449,
+"new_alerts": 3,
+"ok": 4095,
+"ran_at": "2026-12-04 11:48 ET",
+"throttled": 792,
 "top_boards": 406,
-"top_ok": 406,
-"tracked_intern_postings": 18109
+"top_ok": 405,
+"tracked_intern_postings": 18115
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5798,6 +5797,7 @@
 "abbvie|aims analytical biologics development research": 1796241026,
 "abbvie|aims bioard": 1796173909,
 "abbvie|analytical biologics d multiple r teams": 1796254462,
+"abbvie|analytical biologics development research": 1796402919,
 "abbvie|bio chemistry cmc control drug manufacturing substance": 1796072381,
 "abbvie|biocmc chemistry control developability manufacturing": 1796240628,
 "abbvie|development mrna process": 1796400464,
@@ -6178,6 +6178,7 @@
 "cariad|engineer infrastructure optimization triage vla": 1796340908,
 "carlisle companies|analytical d r semester": 1796234959,
 "carpenter technology|engineering process": 1796139546,
+"carrier|engineering general": 1796402919,
 "casey s|analyst grc it": 1796305108,
 "caterpillar|engineering": 1796398350,
 "caterpillar|graduates students": 1796041635,
@@ -7760,6 +7761,7 @@
 "tyson foods|operations round transportation year": 1796058959,
 "uber freight|engineer software": 1796087326,
 "ucar the university for atmospheric research|engineering eol program research super undergraduate": 1796341487,
+"ufp industries|ap": 1796402919,
 "uline|development software": 1796139070,
 "umb|analytics reporting risk": 1796066689,
 "umb|corporate trust": 1796332126,
@@ -7934,5 +7936,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 142
+"sweep_n": 143
 }
