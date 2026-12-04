@@ -5746,7 +5746,7 @@
 "ashby:cursor": 61,
 "ashby:limble": 14,
 "ashby:the-robotics-company": 6,
-"greenhouse:abnormalsecurity": 8,
+"greenhouse:abnormalsecurity": 9,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 14,
 "greenhouse:udemy": 47,
@@ -5770,25 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796412616,
 "last_run": {
-"boards": 4887,
-"duration_s": 445.3,
+"boards": 5077,
+"duration_s": 411.1,
 "errors": {
-"0": 7,
+"0": 22,
 "404": 1,
-"429": 833
+"429": 996
 },
-"excluded_citizen_only": 1,
-"failed": 841,
-"immediate": 4,
-"interns": 9380,
-"jobs": 184813,
-"new_alerts": 44,
-"ok": 4046,
-"ran_at": "2026-12-04 15:11 ET",
-"throttled": 840,
+"excluded_citizen_only": 0,
+"failed": 1019,
+"immediate": 0,
+"interns": 9295,
+"jobs": 184606,
+"new_alerts": 3,
+"ok": 4058,
+"ran_at": "2026-12-04 15:31 ET",
+"throttled": 1018,
 "top_boards": 406,
-"top_ok": 392,
-"tracked_intern_postings": 18466
+"top_ok": 376,
+"tracked_intern_postings": 18482
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6745,6 +6745,7 @@
 "intact|4 actuariat automne en hiver mois stage stagiaire t": 1796319553,
 "integration innovation i3|cybersecurity": 1796195790,
 "integration innovation i3|engineering software": 1796398971,
+"intel|ai phd research systems": 1796416313,
 "intel|automation servicenow": 1796281100,
 "intel|compiler engineer graduate": 1796115399,
 "intel|design engineer verification": 1796342597,
@@ -8045,6 +8046,8 @@
 "x energy|engineering process": 1796411618,
 "x energy|engineering systems": 1796332126,
 "xcel energy|hs student yap": 1796331405,
+"xometry|accounting reporting sec technical": 1796416313,
+"xometry|analytics marketing": 1796416313,
 "xometry|recruiting": 1796411042,
 "xylem|engineering manufacturing": 1796319553,
 "yazaki|computer development electrical engineer or system test": 1796202102,
@@ -8078,5 +8081,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 157
+"sweep_n": 158
 }
