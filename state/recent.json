@@ -44135,5 +44135,24 @@
 "source": "workday",
 "id": "wd:firstnational:fnbocareers:R-20262137",
 "_ts": 1796393550
+},
+{
+"role_title": "Data Science Intern – Richmond, VA (Summer 2027)",
+"company": "CoStar Group",
+"posted_at": "2026-12-04 09:19 ET (first seen)",
+"link": "https://costar.wd1.myworkdayjobs.com/confidential/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140-1",
+"detected_at": "2026-12-04 09:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "US-VA Richmond",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:costar:confidential:R40140",
+"_ts": 1796393976
 }
 ]
