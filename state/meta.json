@@ -5746,13 +5746,14 @@
 "ashby:cursor": 61,
 "ashby:limble": 10,
 "ashby:the-robotics-company": 6,
-"greenhouse:abnormalsecurity": 1,
+"greenhouse:abnormalsecurity": 2,
 "greenhouse:apolloio": 10,
-"greenhouse:shein": 11,
+"greenhouse:shein": 12,
 "greenhouse:udemy": 47,
 "greenhouse:xai": 65,
 "workday:23andme|wd5|23": 2,
 "workday:amplify|wd1|Amplify_Careers": 3,
+"workday:astemo|wd102|Global_Career_Site": 1,
 "workday:boarshead|wd1|BHC": 2,
 "workday:gensler|wd1|genslercareers": 2,
 "workday:gen|wd1|careers": 6,
@@ -5770,25 +5771,26 @@
 "fails_v": 2,
 "last_digest": 1796401864,
 "last_run": {
-"boards": 920,
-"duration_s": 190.5,
+"boards": 4889,
+"duration_s": 340.2,
 "errors": {
-"0": 42,
-"403": 1,
-"429": 304
+"0": 29,
+"404": 2,
+"429": 910,
+"500": 1
 },
 "excluded_citizen_only": 0,
-"failed": 347,
+"failed": 942,
 "immediate": 0,
-"interns": 3804,
-"jobs": 56556,
-"new_alerts": 0,
-"ok": 573,
-"ran_at": "2026-12-04 12:15 ET",
-"throttled": 346,
+"interns": 8975,
+"jobs": 181664,
+"new_alerts": 2,
+"ok": 3947,
+"ran_at": "2026-12-04 12:18 ET",
+"throttled": 939,
 "top_boards": 406,
-"top_ok": 368,
-"tracked_intern_postings": 18132
+"top_ok": 369,
+"tracked_intern_postings": 18135
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6612,6 +6614,7 @@
 "houlihan lokey|advisory analyst class creation digital financial locations multiple services transaction value": 1796157647,
 "houston engineering|it support": 1796305108,
 "howmet aerospace|automation engineering program": 1796333162,
+"howmet aerospace|engineer product": 1796404722,
 "howmet aerospace|engineering": 1796048238,
 "howmet aerospace|engineering hsc": 1796177459,
 "howmet aerospace|engineering launch": 1796333162,
@@ -6917,6 +6920,7 @@
 "marmon|accounts automation finance payable systems": 1796399428,
 "marmon|design engineering": 1796401151,
 "marmon|engineering maintenance": 1796401151,
+"marmon|engineering process": 1796404722,
 "marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
 "marriott|b f": 1796134482,
@@ -7945,5 +7949,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 144
+"sweep_n": 145
 }

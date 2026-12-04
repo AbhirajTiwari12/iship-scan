@@ -45598,5 +45598,43 @@
 "source": "smartrecruiters",
 "id": "sr:NielsenIQ:744000165297424",
 "_ts": 1796404098
+},
+{
+"role_title": "Product Engineer Co-Op",
+"company": "Howmet Aerospace",
+"posted_at": "2026-12-04",
+"link": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120875",
+"detected_at": "2026-12-04 12:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "LaPorte, IN, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "oracle",
+"id": "or:fa-exty-saasfaprod1:CX_1:120875",
+"_ts": 1796404722
+},
+{
+"role_title": "Process Engineering Intern",
+"company": "Marmon Holdings",
+"posted_at": "2026-12-04 12:18 ET (first seen)",
+"link": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/East-Granby-CT/Process-Engineering-Intern_JR0000047398-1",
+"detected_at": "2026-12-04 12:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "East Granby, CT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:marmon:Marmon_Careers:JR0000047398",
+"_ts": 1796404722
 }
 ]
