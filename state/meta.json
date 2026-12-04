@@ -5771,25 +5771,24 @@
 "fails_v": 2,
 "last_digest": 1796423768,
 "last_run": {
-"boards": 4886,
-"duration_s": 352.0,
+"boards": 919,
+"duration_s": 177.4,
 "errors": {
-"0": 9,
-"404": 1,
-"429": 885
+"0": 315,
+"429": 32
 },
-"excluded_citizen_only": 1,
-"failed": 895,
-"immediate": 2,
-"interns": 9207,
-"jobs": 183086,
-"new_alerts": 18,
-"ok": 3991,
-"ran_at": "2026-12-04 18:34 ET",
-"throttled": 894,
+"excluded_citizen_only": 0,
+"failed": 347,
+"immediate": 1,
+"interns": 2402,
+"jobs": 54271,
+"new_alerts": 1,
+"ok": 572,
+"ran_at": "2026-12-04 18:40 ET",
+"throttled": 347,
 "top_boards": 406,
-"top_ok": 393,
-"tracked_intern_postings": 18729
+"top_ok": 405,
+"tracked_intern_postings": 18730
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5889,6 +5888,7 @@
 "allstate insurance|allstate foundation": 1796056686,
 "allstate|allstate foundation": 1796069678,
 "allstate|allstate solutions technology": 1796319013,
+"altera|embedded solutions": 1796427640,
 "amazon com services|admin engineer robotics system": 1796338225,
 "amazon|admin engineer robotics system": 1796337675,
 "amazon|developer engineer software": 1796081814,

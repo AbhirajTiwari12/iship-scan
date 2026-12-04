@@ -50044,5 +50044,24 @@
 "source": "feed:zapply-ml",
 "id": "fd:zapply-ml:https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-25614",
 "_ts": 1796427284
+},
+{
+"role_title": "Embedded Solutions-Intern",
+"company": "Altera",
+"posted_at": "2026-12-04 18:40 ET (first seen)",
+"link": "https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Embedded-Solutions-Intern_R03581",
+"detected_at": "2026-12-04 18:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Embedded/Firmware",
+"location": "San Jose, California, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:altera:altera:R03581",
+"_ts": 1796427640
 }
 ]
