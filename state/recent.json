@@ -43508,5 +43508,24 @@
 "source": "workday",
 "id": "wd:freudenberg:freudenberg-group:Intern-Customs_R_00107583",
 "_ts": 1796373080
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Amazon",
+"posted_at": "2026-12-04 02:57 ET",
+"link": "https://amazon.jobs/en/jobs/10619681/software-engineering-intern",
+"detected_at": "2026-12-04 03:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "SF",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "feed:simplify",
+"id": "fd:simplify:bf8f3e5d-9739-46a8-9429-6ddda5c16645",
+"_ts": 1796373442
 }
 ]

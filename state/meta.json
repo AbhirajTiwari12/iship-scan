@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 5077,
-"duration_s": 360.3,
+"boards": 919,
+"duration_s": 177.7,
 "errors": {
-"0": 36,
-"429": 1095
+"0": 52,
+"429": 321
 },
 "excluded_citizen_only": 0,
-"failed": 1131,
-"immediate": 0,
-"interns": 9151,
-"jobs": 181623,
+"failed": 373,
+"immediate": 1,
+"interns": 3781,
+"jobs": 55452,
 "new_alerts": 1,
-"ok": 3946,
-"ran_at": "2026-12-04 03:31 ET",
-"throttled": 1131,
+"ok": 546,
+"ran_at": "2026-12-04 03:37 ET",
+"throttled": 373,
 "top_boards": 406,
-"top_ok": 358,
-"tracked_intern_postings": 17768
+"top_ok": 366,
+"tracked_intern_postings": 17770
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5881,6 +5881,7 @@
 "amazon com services|admin engineer robotics system": 1796338225,
 "amazon|admin engineer robotics system": 1796337675,
 "amazon|developer engineer software": 1796081814,
+"amazon|engineer software": 1796373442,
 "amazon|engineering software": 1796368353,
 "amcor|building engineering systems": 1796159980,
 "amentum|blast debris": 1796079268,
