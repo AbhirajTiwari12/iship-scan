@@ -45009,5 +45009,24 @@
 "source": "workday",
 "id": "wd:ngc:Northrop_Grumman_External_Site:R10262872",
 "_ts": 1796401670
+},
+{
+"role_title": "2027 Summer Intern - AI Acceleration Engineering",
+"company": "General Motors",
+"posted_at": "2026-12-04 11:31 ET (first seen)",
+"link": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-Acceleration-Engineering_JR-202625048",
+"detected_at": "2026-12-04 11:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Warren, Michigan, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:generalmotors:Careers_GM:JR-202625048",
+"_ts": 1796401864
 }
 ]

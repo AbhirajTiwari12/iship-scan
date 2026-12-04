@@ -5767,26 +5767,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 2
 },
 "fails_v": 2,
-"last_digest": 1796396565,
+"last_digest": 1796401864,
 "last_run": {
 "boards": 919,
-"duration_s": 190.4,
+"duration_s": 167.4,
 "errors": {
-"0": 303,
-"429": 27
+"0": 292,
+"429": 21
 },
 "excluded_citizen_only": 0,
-"failed": 330,
-"immediate": 2,
-"interns": 2453,
-"jobs": 54899,
-"new_alerts": 2,
-"ok": 589,
-"ran_at": "2026-12-04 11:27 ET",
-"throttled": 330,
+"failed": 313,
+"immediate": 1,
+"interns": 2456,
+"jobs": 55512,
+"new_alerts": 1,
+"ok": 606,
+"ran_at": "2026-12-04 11:31 ET",
+"throttled": 313,
 "top_boards": 406,
-"top_ok": 405,
-"tracked_intern_postings": 18035
+"top_ok": 404,
+"tracked_intern_postings": 18036
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6517,6 +6517,7 @@
 "general dynamics mission systems|engineering manufacturing": 1796224178,
 "general dynamics mission systems|it management project": 1796225911,
 "general dynamics|business support videographer": 1796323072,
+"general motors|acceleration ai engineering": 1796401864,
 "general motors|architecture fellow platform principal robotics": 1796250846,
 "general motors|automated development driving enabled research simulation": 1796083858,
 "general motors|automated development driving enabled research simulation vehicles": 1796063947,
