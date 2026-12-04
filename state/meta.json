@@ -5745,7 +5745,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
 "ashby:cursor": 61,
 "ashby:limble": 10,
-"ashby:the-robotics-company": 2,
+"ashby:the-robotics-company": 3,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
 "greenhouse:udemy": 47,
@@ -5770,23 +5770,23 @@
 "last_digest": 1796353455,
 "last_run": {
 "boards": 919,
-"duration_s": 194.2,
+"duration_s": 179.8,
 "errors": {
-"0": 61,
-"429": 318
+"0": 56,
+"429": 323
 },
-"excluded_citizen_only": 2,
+"excluded_citizen_only": 0,
 "failed": 379,
 "immediate": 0,
-"interns": 3752,
-"jobs": 55246,
+"interns": 3741,
+"jobs": 55404,
 "new_alerts": 0,
 "ok": 540,
-"ran_at": "2026-12-04 02:20 ET",
+"ran_at": "2026-12-04 02:39 ET",
 "throttled": 379,
 "top_boards": 406,
-"top_ok": 356,
-"tracked_intern_postings": 17749
+"top_ok": 350,
+"tracked_intern_postings": 17754
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7845,5 +7845,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 103
+"sweep_n": 104
 }
