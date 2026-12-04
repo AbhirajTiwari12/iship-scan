@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796418516,
 "last_run": {
-"boards": 5076,
-"duration_s": 431.2,
+"boards": 4886,
+"duration_s": 334.9,
 "errors": {
-"0": 14,
-"429": 910
+"0": 4,
+"429": 875
 },
 "excluded_citizen_only": 0,
-"failed": 924,
-"immediate": 2,
-"interns": 9314,
-"jobs": 186112,
-"new_alerts": 3,
-"ok": 4152,
-"ran_at": "2026-12-04 16:33 ET",
-"throttled": 924,
+"failed": 879,
+"immediate": 0,
+"interns": 9249,
+"jobs": 183729,
+"new_alerts": 2,
+"ok": 4007,
+"ran_at": "2026-12-04 16:41 ET",
+"throttled": 879,
 "top_boards": 406,
-"top_ok": 383,
-"tracked_intern_postings": 18560
+"top_ok": 396,
+"tracked_intern_postings": 18564
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7000,7 +7000,7 @@
 "marmon|design engineering": 1796401151,
 "marmon|engineering maintenance": 1796401151,
 "marmon|engineering mechanical": 1796406530,
-"marmon|engineering process": 1796404722,
+"marmon|engineering process": 1796420476,
 "marmon|planning production": 1796406530,
 "marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
@@ -7880,7 +7880,7 @@
 "tranetechnologies|analyst business systems": 1796151521,
 "tranetechnologies|applied mechanics": 1796332126,
 "tranetechnologies|electronics technician": 1796159412,
-"tranetechnologies|engineering": 1796223853,
+"tranetechnologies|engineering": 1796420476,
 "tranetechnologies|equipment sales technical": 1796314932,
 "tranetechnologies|information technology": 1796406530,
 "tranetechnologies|student technical trane": 1796401151,
@@ -8102,5 +8102,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 162
+"sweep_n": 163
 }

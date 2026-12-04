@@ -48790,5 +48790,43 @@
 "source": "oracle",
 "id": "or:elcn:CX:113666",
 "_ts": 1796420032
+},
+{
+"role_title": "Process Engineering Intern",
+"company": "Marmon Holdings",
+"posted_at": "2026-12-04 16:41 ET (first seen)",
+"link": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Manchester-NH/Process-Engineering-Intern_JR0000047417",
+"detected_at": "2026-12-04 16:41 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Manchester, NH | Seymour, CT | Milford, NH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:marmon:Marmon_Careers:JR0000047417",
+"_ts": 1796420476
+},
+{
+"role_title": "Engineering Co-Op",
+"company": "Tranetechnologies",
+"posted_at": "2026-12-04 16:41 ET (first seen)",
+"link": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Tyler-Texas/Engineering-Co-Op_JR-14080",
+"detected_at": "2026-12-04 16:41 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Tyler, Texas",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:tranetechnologies:trane_technologies_careers:JR-14080",
+"_ts": 1796420476
 }
 ]
