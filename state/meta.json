@@ -5759,7 +5759,7 @@
 "workday:gtsgbu|wd3|Careers": 20,
 "workday:lendingclub|wd1|external": 7,
 "workday:liveramp|wd5|LiveRampCareers": 2,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 8,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 9,
 "workday:montrose|wd1|meg": 2,
 "workday:ncino|wd5|nCinoCareers": 2,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 6,
@@ -5769,24 +5769,25 @@
 "fails_v": 2,
 "last_digest": 1796385632,
 "last_run": {
-"boards": 920,
-"duration_s": 186.2,
+"boards": 4889,
+"duration_s": 338.0,
 "errors": {
-"0": 70,
-"429": 330
+"0": 34,
+"403": 1,
+"429": 880
 },
 "excluded_citizen_only": 0,
-"failed": 400,
+"failed": 915,
 "immediate": 0,
-"interns": 3731,
-"jobs": 54683,
-"new_alerts": 0,
-"ok": 520,
-"ran_at": "2026-12-04 08:22 ET",
-"throttled": 400,
+"interns": 9115,
+"jobs": 182215,
+"new_alerts": 2,
+"ok": 3974,
+"ran_at": "2026-12-04 08:26 ET",
+"throttled": 914,
 "top_boards": 406,
-"top_ok": 342,
-"tracked_intern_postings": 17929
+"top_ok": 365,
+"tracked_intern_postings": 17935
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5987,6 +5988,7 @@
 "atalanta|design": 1796051673,
 "atalanta|phd researcher software understanding": 1796289638,
 "ati|design engineering": 1796202102,
+"atkinsrealis|architecture": 1796390771,
 "atkinsrealis|emergency management resilience": 1796139070,
 "atkinsrealis|engineering its systems": 1796051673,
 "atlantic health system|ambulatory operations": 1796252831,
@@ -7502,7 +7504,7 @@
 "simons foundation|reporting science transmitter": 1796100942,
 "simonsfoundation|engineer software": 1796165748,
 "simpson strong tie|continuous improvement": 1796162785,
-"sinclair|news": 1796316126,
+"sinclair|news": 1796390771,
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
 "sk hynix|design ecc engineering": 1796259186,
@@ -7870,5 +7872,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 128
+"sweep_n": 129
 }

@@ -43983,5 +43983,43 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC6682",
 "_ts": 1796390223
+},
+{
+"role_title": "Architecture Intern",
+"company": "AtkinsRéalis",
+"posted_at": "2026-12-04 08:26 ET (first seen)",
+"link": "https://slihrms.wd3.myworkdayjobs.com/careers/job/AtkinsRalis---Corporate-Office-Bangalore/Architecture-Intern_R-173039",
+"detected_at": "2026-12-04 08:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "4 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:slihrms:careers:R-173039",
+"_ts": 1796390771
+},
+{
+"role_title": "News Intern (Spring 2027)",
+"company": "Sinclair",
+"posted_at": "2026-12-04",
+"link": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17723",
+"detected_at": "2026-12-04 08:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "San Antonio, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:edyy:CX_2002:17723",
+"_ts": 1796390771
 }
 ]
