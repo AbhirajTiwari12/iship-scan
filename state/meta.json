@@ -5769,23 +5769,23 @@
 "fails_v": 2,
 "last_digest": 1796385632,
 "last_run": {
-"boards": 5078,
-"duration_s": 345.3,
+"boards": 920,
+"duration_s": 186.2,
 "errors": {
-"0": 35,
-"429": 1146
+"0": 70,
+"429": 330
 },
 "excluded_citizen_only": 0,
-"failed": 1181,
+"failed": 400,
 "immediate": 0,
-"interns": 9012,
-"jobs": 180169,
-"new_alerts": 1,
-"ok": 3897,
-"ran_at": "2026-12-04 08:17 ET",
-"throttled": 1181,
+"interns": 3731,
+"jobs": 54683,
+"new_alerts": 0,
+"ok": 520,
+"ran_at": "2026-12-04 08:22 ET",
+"throttled": 400,
 "top_boards": 406,
-"top_ok": 363,
+"top_ok": 342,
 "tracked_intern_postings": 17929
 },
 "sigs": {
