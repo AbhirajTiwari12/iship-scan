@@ -42558,5 +42558,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:694755e4-a27d-449a-8b1e-cf30affc220a",
 "_ts": 1796346806
+},
+{
+"role_title": "Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-03 20:16 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Pearl-MS/Pharmacy-Pre-Grad-Intern---WM_R-2726140",
+"detected_at": "2026-12-03 20:16 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Pearl, MS",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2726140",
+"_ts": 1796347005
 }
 ]
