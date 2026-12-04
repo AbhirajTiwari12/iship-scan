@@ -43717,5 +43717,24 @@
 "source": "smartrecruiters",
 "id": "sr:WesternDigital:744000165198459",
 "_ts": 1796377921
+},
+{
+"role_title": "Training and Marketing Internship",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-04 05:33 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000165209579",
+"detected_at": "2026-12-04 05:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Milano, Lombardia, IT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000165209579",
+"_ts": 1796380570
 }
 ]
