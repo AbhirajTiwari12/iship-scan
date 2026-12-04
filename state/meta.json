@@ -5768,28 +5768,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 2
 },
 "fails_v": 2,
-"last_digest": 1796412616,
+"last_digest": 1796418516,
 "last_run": {
-"boards": 5077,
-"duration_s": 526.5,
+"boards": 4886,
+"duration_s": 680.3,
 "errors": {
-"0": 25,
-"404": 1,
-"429": 937,
+"0": 838,
+"429": 419,
 "503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 964,
-"immediate": 3,
-"interns": 9273,
-"jobs": 185078,
-"new_alerts": 8,
-"ok": 4113,
-"ran_at": "2026-12-04 15:59 ET",
-"throttled": 963,
+"failed": 1258,
+"immediate": 0,
+"interns": 8646,
+"jobs": 167366,
+"new_alerts": 1,
+"ok": 3628,
+"ran_at": "2026-12-04 16:08 ET",
+"throttled": 1258,
 "top_boards": 406,
-"top_ok": 371,
-"tracked_intern_postings": 18531
+"top_ok": 372,
+"tracked_intern_postings": 18533
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7428,6 +7427,7 @@
 "republic services|": 1796164462,
 "rescue committee irc|case management resettlement spring2027": 1796134482,
 "rescue committee irc|immigration": 1796331585,
+"resonetics|engineering manufacturing": 1796418516,
 "resultant|a chicago consulting hybrid m": 1796233245,
 "revelyst|design": 1796319553,
 "reworld|engineering jr14227 operations": 1796319553,
@@ -8098,5 +8098,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 160
+"sweep_n": 161
 }

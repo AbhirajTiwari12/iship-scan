@@ -48619,5 +48619,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/oracle-first-solar-1026607",
 "_ts": 1796417967
+},
+{
+"role_title": "Manufacturing Engineering Intern",
+"company": "Resonetics",
+"posted_at": "2026-12-04 16:08 ET (first seen)",
+"link": "https://careers-resonetics.icims.com/jobs/5864/manufacturing-engineering-intern/job",
+"detected_at": "2026-12-04 16:08 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "US, MN-Hutchinson",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "icims",
+"id": "ic:careers-resonetics:5864",
+"_ts": 1796418516
 }
 ]
