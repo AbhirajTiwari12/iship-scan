@@ -5771,23 +5771,23 @@
 "last_digest": 1796344358,
 "last_run": {
 "boards": 919,
-"duration_s": 203.7,
+"duration_s": 196.9,
 "errors": {
-"0": 65,
-"429": 330
+"0": 61,
+"429": 318
 },
 "excluded_citizen_only": 0,
-"failed": 395,
-"immediate": 2,
-"interns": 3699,
-"jobs": 54863,
-"new_alerts": 2,
-"ok": 524,
-"ran_at": "2026-12-03 20:09 ET",
-"throttled": 395,
+"failed": 379,
+"immediate": 0,
+"interns": 3778,
+"jobs": 55415,
+"new_alerts": 1,
+"ok": 540,
+"ran_at": "2026-12-03 20:13 ET",
+"throttled": 379,
 "top_boards": 406,
-"top_ok": 351,
-"tracked_intern_postings": 17614
+"top_ok": 356,
+"tracked_intern_postings": 17617
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5950,6 +5950,7 @@
 "arkansas blue cross|integrity payment": 1796332126,
 "arkansas children s|administration healthcare": 1796076870,
 "arkbluecross|data developer integration": 1796260431,
+"arkbluecross|data engineer": 1796346806,
 "arkbluecross|developer employee federal program": 1796065580,
 "arkbluecross|developer enterprise system team": 1796260431,
 "armadin|frontend member staff technical": 1796274326,
