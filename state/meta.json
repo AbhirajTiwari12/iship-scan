@@ -5743,7 +5743,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
-"ashby:cursor": 52,
+"ashby:cursor": 53,
 "ashby:limble": 10,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
@@ -5757,7 +5757,7 @@
 "workday:gen|wd1|careers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 6,
 "workday:gtsgbu|wd3|Careers": 20,
-"workday:lendingclub|wd1|external": 6,
+"workday:lendingclub|wd1|external": 7,
 "workday:liveramp|wd5|LiveRampCareers": 2,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 8,
 "workday:montrose|wd1|meg": 2,
@@ -5770,23 +5770,24 @@
 "last_digest": 1796344358,
 "last_run": {
 "boards": 921,
-"duration_s": 177.7,
+"duration_s": 195.8,
 "errors": {
-"0": 60,
+"0": 72,
 "404": 1,
-"429": 335
+"422": 1,
+"429": 323
 },
 "excluded_citizen_only": 0,
-"failed": 396,
+"failed": 397,
 "immediate": 0,
-"interns": 3766,
-"jobs": 54704,
-"new_alerts": 1,
-"ok": 525,
-"ran_at": "2026-12-03 21:23 ET",
+"interns": 3656,
+"jobs": 54407,
+"new_alerts": 0,
+"ok": 524,
+"ran_at": "2026-12-03 21:26 ET",
 "throttled": 395,
 "top_boards": 407,
-"top_ok": 351,
+"top_ok": 354,
 "tracked_intern_postings": 17646
 },
 "sigs": {
