@@ -44344,5 +44344,24 @@
 "source": "oracle",
 "id": "or:epyc:CX_1001:166915",
 "_ts": 1796395999
+},
+{
+"role_title": "Healthcare Quality Analytics Internship (Massachusetts)  – Summer 2027 (Undergraduate)",
+"company": "Molina Healthcare",
+"posted_at": "2026-12-04",
+"link": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040154",
+"detected_at": "2026-12-04 09:59 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "oracle",
+"id": "or:hckd:CX_1:2040154",
+"_ts": 1796396368
 }
 ]
