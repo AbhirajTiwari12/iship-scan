@@ -46377,5 +46377,43 @@
 "source": "amazon",
 "id": "amzn:10621265",
 "_ts": 1796409903
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Amazon",
+"posted_at": "2026-12-04",
+"link": "https://www.amazon.jobs/en/jobs/10621266/software-engineering-intern",
+"detected_at": "2026-12-04 13:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "San Francisco, California, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "amazon",
+"id": "amzn:10621266",
+"_ts": 1796410239
+},
+{
+"role_title": "Summer 2027 Systems Engineering Intern - Optics (Santa Clara, CA)",
+"company": "Applied Materials",
+"posted_at": "2026-12-04 13:50 ET (first seen)",
+"link": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Systems-Engineering-Intern---Optics_R2634526",
+"detected_at": "2026-12-04 13:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Santa Clara,CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:amat:External:R2634526",
+"_ts": 1796410239
 }
 ]
