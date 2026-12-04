@@ -42444,5 +42444,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:758ede4c-6c65-47e0-b31d-9a21138f7419",
 "_ts": 1796345057
+},
+{
+"role_title": "Curation Internship - Summer 2027",
+"company": "OpenSesame",
+"posted_at": "2026-12-03 19:48 ET",
+"link": "https://boards.greenhouse.io/opensesame/jobs/8444587?gh_jid=8444587",
+"detected_at": "2026-12-03 19:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Remote",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "greenhouse",
+"id": "gh:opensesame:8444587",
+"_ts": 1796345449
+},
+{
+"role_title": "Nuclear Engineering Intern (MS/PhD) - Summer 2027",
+"company": "Antares Nuclear",
+"posted_at": "2026-12-03 19:36 ET",
+"link": "https://jobs.ashbyhq.com/Antares/749bf6f3-b376-4a5c-84d6-949691d194f8",
+"detected_at": "2026-12-03 19:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Los Angeles",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "PhD",
+"score": 15,
+"source": "ashby",
+"id": "ab:Antares:749bf6f3-b376-4a5c-84d6-949691d194f8",
+"_ts": 1796345449
 }
 ]

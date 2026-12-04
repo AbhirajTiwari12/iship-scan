@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796344358,
 "last_run": {
-"boards": 920,
-"duration_s": 190.3,
+"boards": 5077,
+"duration_s": 363.2,
 "errors": {
-"0": 61,
-"429": 335
+"0": 55,
+"429": 1100
 },
 "excluded_citizen_only": 0,
-"failed": 396,
+"failed": 1155,
 "immediate": 0,
-"interns": 3719,
-"jobs": 54849,
-"new_alerts": 1,
-"ok": 524,
-"ran_at": "2026-12-03 19:44 ET",
-"throttled": 396,
+"interns": 9050,
+"jobs": 180579,
+"new_alerts": 2,
+"ok": 3922,
+"ran_at": "2026-12-03 19:50 ET",
+"throttled": 1155,
 "top_boards": 406,
-"top_ok": 353,
-"tracked_intern_postings": 17603
+"top_ok": 341,
+"tracked_intern_postings": 17606
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5918,6 +5918,7 @@
 "anduril|business engineer systems": 1796081814,
 "anduril|engineer optical": 1796154718,
 "ankura consulting|advisory construction disputes university": 1796046505,
+"antares nuclear|engineering ms nuclear phd": 1796345449,
 "anyware robotics|infrastructure robotics software": 1796207605,
 "apm terminals|training transformation": 1796297915,
 "apple|analog design ic or rf student working": 1795999879,
@@ -7089,6 +7090,7 @@
 "olsson|environmental sciences student": 1796234959,
 "omnicom|": 1796331585,
 "opensesame|ai": 1796166108,
+"opensesame|curation": 1796345449,
 "oracle|conversion engineer full nashville oci software time tn undergrad": 1796321285,
 "oracle|oci return technical undergrad": 1796339848,
 "oshkosh|analytics chain data round supply year": 1796318833,
@@ -7800,5 +7802,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 75
+"sweep_n": 76
 }
