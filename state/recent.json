@@ -47118,5 +47118,24 @@
 "source": "workday",
 "id": "wd:crowdstrike:crowdstrikecareers:R30806",
 "_ts": 1796412076
+},
+{
+"role_title": "U.S. Banking Ignite Internship Program - Summer 2027",
+"company": "BMO",
+"posted_at": "2026-12-04 14:27 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-bmo-external-R260030865?s=gh-internships-2027",
+"detected_at": "2026-12-04 14:27 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Chicago, IL, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-bmo-external-R260030865",
+"_ts": 1796412436
 }
 ]

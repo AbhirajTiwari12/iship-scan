@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 58,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 60,
 "ashby:cursor": 61,
 "ashby:limble": 12,
 "ashby:the-robotics-company": 6,
@@ -5771,24 +5771,24 @@
 "last_digest": 1796407321,
 "last_run": {
 "boards": 920,
-"duration_s": 131.5,
+"duration_s": 142.8,
 "errors": {
-"0": 23,
+"0": 8,
 "404": 1,
-"429": 10
+"429": 14
 },
 "excluded_citizen_only": 0,
-"failed": 34,
-"immediate": 1,
-"interns": 4517,
-"jobs": 67595,
+"failed": 23,
+"immediate": 0,
+"interns": 4529,
+"jobs": 68031,
 "new_alerts": 1,
-"ok": 886,
-"ran_at": "2026-12-04 14:21 ET",
-"throttled": 33,
+"ok": 897,
+"ran_at": "2026-12-04 14:27 ET",
+"throttled": 22,
 "top_boards": 406,
 "top_ok": 406,
-"tracked_intern_postings": 18311
+"tracked_intern_postings": 18315
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6107,6 +6107,7 @@
 "bluecross blueshield of south carolina|all majors student": 1796049988,
 "bmo|analyst global markets new technical york": 1796083318,
 "bmo|analyst global markets new york": 1796083318,
+"bmo|banking ignite program s u": 1796412436,
 "boeing|all business conversion entry functions level program to": 1796049628,
 "boeing|all business conversion functions program to": 1796319373,
 "boeing|boeing digital idt information paid program s security technology": 1796137861,
