@@ -5770,25 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796418516,
 "last_run": {
-"boards": 4886,
-"duration_s": 372.6,
+"boards": 919,
+"duration_s": 180.0,
 "errors": {
-"0": 25,
-"429": 928,
-"503": 1
+"0": 52,
+"429": 330
 },
 "excluded_citizen_only": 0,
-"failed": 954,
+"failed": 382,
 "immediate": 1,
-"interns": 9063,
-"jobs": 181211,
-"new_alerts": 2,
-"ok": 3932,
-"ran_at": "2026-12-04 17:08 ET",
-"throttled": 954,
+"interns": 3797,
+"jobs": 55190,
+"new_alerts": 1,
+"ok": 537,
+"ran_at": "2026-12-04 17:15 ET",
+"throttled": 382,
 "top_boards": 406,
-"top_ok": 369,
-"tracked_intern_postings": 18586
+"top_ok": 358,
+"tracked_intern_postings": 18589
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7458,6 +7457,7 @@
 "rivian and volkswagen technologies|connected december engineering june may software systems": 1796257518,
 "rivian and volkswagen technologies|connected engineer software systems": 1796266751,
 "rivian and volkswagen technologies|controls december engineering june may software vehicle": 1796258097,
+"rivian and volkswagen technologies|december engineering june lab may mechanical": 1796422514,
 "rivian and volkswagen technologies|management program technical": 1796146878,
 "rivian vw tech|applications december engineering infotainment june may mobile software": 1796269617,
 "rivian vw tech|connected december engineering june may software systems": 1796269617,
