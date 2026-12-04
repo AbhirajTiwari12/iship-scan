@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796407321,
 "last_run": {
-"boards": 919,
-"duration_s": 189.6,
+"boards": 5076,
+"duration_s": 409.2,
 "errors": {
-"0": 357,
-"429": 31
+"0": 6,
+"429": 944
 },
-"excluded_citizen_only": 0,
-"failed": 388,
-"immediate": 1,
-"interns": 2263,
-"jobs": 52913,
-"new_alerts": 2,
-"ok": 531,
-"ran_at": "2026-12-04 13:31 ET",
-"throttled": 388,
+"excluded_citizen_only": 1,
+"failed": 950,
+"immediate": 2,
+"interns": 9336,
+"jobs": 186705,
+"new_alerts": 4,
+"ok": 4126,
+"ran_at": "2026-12-04 13:34 ET",
+"throttled": 950,
 "top_boards": 406,
-"top_ok": 376,
-"tracked_intern_postings": 18204
+"top_ok": 391,
+"tracked_intern_postings": 18215
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6062,6 +6062,7 @@
 "baxter|associate data scientist": 1796402224,
 "baxter|d engineering mechanical r": 1796147598,
 "bcm one|ai automation": 1796081814,
+"bdo canada|administration brandon or": 1796409284,
 "becton dickinson|d new r": 1796162605,
 "becton dickinson|d r": 1796162605,
 "berkshire grey|software": 1796071732,
@@ -6613,6 +6614,7 @@
 "honeywell|bachelors engineer software": 1796073983,
 "honeywell|chemical engineering level master s": 1796173909,
 "honeywell|controls masters project": 1796082606,
+"honeywell|data eng master s": 1796409284,
 "honeywell|data engineer full masters stack": 1796408163,
 "honeywell|data engineer phd science": 1796409090,
 "honeywell|development web": 1796061002,
@@ -7423,6 +7425,7 @@
 "roche|development hardware systems": 1796319013,
 "roche|digital excellence oe s": 1796292100,
 "roche|optimization workforce": 1796205715,
+"rocket companies|desk pricing": 1796409284,
 "rocket companies|engagement giving volunteer": 1796339652,
 "rocket companies|nfx philanthropic": 1796311273,
 "rocket companies|philanthropy research": 1796311273,
@@ -7465,6 +7468,7 @@
 "rtx|electrical engineering": 1796274686,
 "rtx|electrical engineering manufacturing": 1796141936,
 "rtx|electrical engineering solutions test": 1796163367,
+"rtx|electro engineer optics systems": 1796409284,
 "rtx|engineer industrial": 1796187752,
 "rtx|engineer mechanical": 1796061722,
 "rtx|engineer part software time": 1796331405,
@@ -7690,6 +7694,7 @@
 "t mobile|launch readiness": 1796398971,
 "takeda|dmpk learning machine program quantitative": 1796305108,
 "talentmanagementsolution|engineer software": 1796080880,
+"tanium|management product": 1796409284,
 "tapestry|analyst data": 1796280751,
 "tapestry|engineering": 1796280751,
 "tapestry|merchandising wholesale": 1796313864,
@@ -7976,5 +7981,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 149
+"sweep_n": 150
 }
