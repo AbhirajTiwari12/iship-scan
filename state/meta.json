@@ -5749,6 +5749,7 @@
 "greenhouse:shein": 10,
 "greenhouse:udemy": 31,
 "greenhouse:xai": 50,
+"oracle:fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com|CX_2001": 1,
 "workday:23andme|wd5|23": 2,
 "workday:amplify|wd1|Amplify_Careers": 2,
 "workday:boarshead|wd1|BHC": 2,
@@ -5769,23 +5770,23 @@
 "last_digest": 1796353455,
 "last_run": {
 "boards": 920,
-"duration_s": 203.2,
+"duration_s": 192.6,
 "errors": {
-"0": 44,
-"429": 324
+"0": 46,
+"429": 321
 },
 "excluded_citizen_only": 0,
-"failed": 368,
-"immediate": 4,
-"interns": 3794,
-"jobs": 55726,
-"new_alerts": 4,
-"ok": 552,
-"ran_at": "2026-12-03 22:36 ET",
-"throttled": 368,
+"failed": 367,
+"immediate": 1,
+"interns": 3809,
+"jobs": 55796,
+"new_alerts": 3,
+"ok": 553,
+"ran_at": "2026-12-03 22:51 ET",
+"throttled": 367,
 "top_boards": 406,
-"top_ok": 365,
-"tracked_intern_postings": 17687
+"top_ok": 369,
+"tracked_intern_postings": 17692
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7085,6 +7086,7 @@
 "nucor|engineer software": 1796025610,
 "nvent|buyer": 1796209196,
 "nvent|engineering mechanical": 1796331585,
+"nvidia|advanced data generation phd research simulation synthetic user": 1796356295,
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
 "nvidia|ai developer performance soc technology": 1796305887,
@@ -7094,6 +7096,7 @@
 "nvidia|automotive developer drive management nvidia relationship": 1796102885,
 "nvidia|business innovation operations services software": 1796102885,
 "nvidia|deep engineer learning software": 1796198855,
+"nvidia|design engineer mixed rdss signal": 1796356295,
 "nvidia|design physical vlsi": 1796098761,
 "nvidia|engineer infrastructure software test": 1796058959,
 "nvidia|engineer integrity power rdss signal": 1796341487,
@@ -7128,7 +7131,7 @@
 "panduit|management product": 1796330995,
 "parsons|computer robotics vision": 1796149252,
 "parsons|engineer structural": 1796270955,
-"parsons|engineering": 1796348472,
+"parsons|engineering": 1796356295,
 "parsons|engineering planning traffic transportation": 1796075264,
 "parsons|engineering roadway": 1796075264,
 "parsons|engineering structural": 1796170330,
@@ -7828,5 +7831,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 87
+"sweep_n": 88
 }
