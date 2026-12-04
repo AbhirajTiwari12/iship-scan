@@ -48676,5 +48676,24 @@
 "source": "oracle",
 "id": "or:fa-euwp-saasfaprod1:CX_1:396708",
 "_ts": 1796419200
+},
+{
+"role_title": "Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-04 16:23 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Mccook-NE/Pharmacy-Pre-Grad-Intern---WM_R-2729225",
+"detected_at": "2026-12-04 16:23 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Mccook, NE",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2729225",
+"_ts": 1796419407
 }
 ]
