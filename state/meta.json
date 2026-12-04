@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 919,
-"duration_s": 180.5,
+"boards": 4887,
+"duration_s": 370.8,
 "errors": {
-"0": 64,
-"429": 329
+"0": 31,
+"429": 918
 },
-"excluded_citizen_only": 0,
-"failed": 393,
-"immediate": 0,
-"interns": 3767,
-"jobs": 54954,
-"new_alerts": 0,
-"ok": 526,
-"ran_at": "2026-12-04 04:36 ET",
-"throttled": 393,
+"excluded_citizen_only": 2,
+"failed": 949,
+"immediate": 2,
+"interns": 9184,
+"jobs": 181744,
+"new_alerts": 2,
+"ok": 3938,
+"ran_at": "2026-12-04 04:39 ET",
+"throttled": 949,
 "top_boards": 406,
-"top_ok": 347,
-"tracked_intern_postings": 17813
+"top_ok": 368,
+"tracked_intern_postings": 17819
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5832,13 +5832,13 @@
 "aecom|engineering mechanical": 1796241567,
 "aecom|engineering resources water": 1796155721,
 "aerospace|analog circuit engineering power undergrad": 1796366457,
-"aerospace|analysis architectures communication engineering grad modeling": 1796339652,
+"aerospace|analysis architectures communication engineering grad modeling": 1796377167,
 "aerospace|analysis architectures communication engineering modeling undergraduate": 1796331405,
 "aerospace|cloud engineer reliability site solutions undergrad": 1796296711,
 "aerospace|cyber defensive operations undergrad": 1796258097,
 "aerospace|data engineer": 1796083678,
 "aerospace|data engineer grad": 1796076870,
-"aerospace|engineering frequency grad radio rf spectrum": 1796366457,
+"aerospace|engineering frequency grad radio rf spectrum": 1796377167,
 "aerospace|formal graduate methods researcher": 1796251788,
 "aerospace|graduate structural technologies": 1796296711,
 "aerospace|graduate thermostructures": 1796086787,
@@ -7204,10 +7204,10 @@
 "prizepicks|data science": 1796247509,
 "procter and gamble|apprentice automation technician": 1796319013,
 "procter and gamble|it january medellin": 1796319013,
-"proofpoint|account manager technical": 1796367213,
+"proofpoint|account manager technical": 1796377167,
 "proofpoint|agentic engineer security software": 1796178661,
 "proofpoint|agentic engineering security software": 1796173502,
-"proofpoint|ai engineer gtm intelligence marketing": 1796367213,
+"proofpoint|ai engineer gtm intelligence marketing": 1796377167,
 "proofpoint|engineer software": 1796163367,
 "protiviti|charlotte consulting technology": 1796062643,
 "protiviti|chicago consulting technology": 1796319013,
@@ -7856,5 +7856,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 112
+"sweep_n": 113
 }

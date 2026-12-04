@@ -43660,5 +43660,43 @@
 "source": "feed:quant-scraper-bigtech",
 "id": "fd:quant-scraper-bigtech:yjobs.com/en-US/External/job/Virtual-US/Research-Scientist-Intern---Graphics--ML_JR0287525",
 "_ts": 1796376761
+},
+{
+"role_title": "Technical Account Manager Co-op",
+"company": "Proofpoint",
+"posted_at": "2026-12-04 04:39 ET (first seen)",
+"link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Pittsburgh-PA/Technical-Account-Manager-Co-op_R15077",
+"detected_at": "2026-12-04 04:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Pittsburgh, PA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:proofpoint:proofpointcareers:R15077",
+"_ts": 1796377167
+},
+{
+"role_title": "AI GTM Engineer Intern - Marketing Intelligence",
+"company": "Proofpoint",
+"posted_at": "2026-12-04 04:39 ET (first seen)",
+"link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080",
+"detected_at": "2026-12-04 04:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:proofpoint:proofpointcareers:R15080",
+"_ts": 1796377167
 }
 ]
