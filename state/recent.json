@@ -44154,5 +44154,24 @@
 "source": "workday",
 "id": "wd:costar:confidential:R40140",
 "_ts": 1796393976
+},
+{
+"role_title": "High School Intern (AZ) - Engineering (US Persons)",
+"company": "Honeywell Aerospace",
+"posted_at": "2026-12-04",
+"link": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/121350",
+"detected_at": "2026-12-04 09:23 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Phoenix, AZ, United States | Tempe, AZ, United States | Glendale, AZ, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:icfcjb:Aerospace:121350",
+"_ts": 1796394206
 }
 ]
