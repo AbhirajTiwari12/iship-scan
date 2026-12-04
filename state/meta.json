@@ -5770,23 +5770,23 @@
 "last_digest": 1796353455,
 "last_run": {
 "boards": 919,
-"duration_s": 179.8,
+"duration_s": 199.4,
 "errors": {
-"0": 58,
-"429": 319
+"0": 46,
+"429": 316
 },
 "excluded_citizen_only": 0,
-"failed": 377,
-"immediate": 0,
-"interns": 3784,
-"jobs": 55231,
-"new_alerts": 0,
-"ok": 542,
-"ran_at": "2026-12-04 06:01 ET",
-"throttled": 377,
+"failed": 362,
+"immediate": 3,
+"interns": 3901,
+"jobs": 56061,
+"new_alerts": 3,
+"ok": 557,
+"ran_at": "2026-12-04 06:13 ET",
+"throttled": 362,
 "top_boards": 406,
-"top_ok": 357,
-"tracked_intern_postings": 17845
+"top_ok": 364,
+"tracked_intern_postings": 17856
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6273,7 +6273,10 @@
 "crane|engineering quality": 1796154911,
 "crane|quality": 1796015148,
 "crowdstrike|ai launch research": 1796053358,
+"crowdstrike|analytics data explorer sales": 1796382785,
+"crowdstrike|detection engineering product threat": 1796382785,
 "crowdstrike|engineering falcon guardian product": 1796317311,
+"crowdstrike|global launch public sector": 1796382785,
 "crowdstrike|intelligence launch": 1796355372,
 "crowe|improvement performance": 1796067589,
 "crusoe|design digital": 1796343327,
@@ -7858,5 +7861,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 118
+"sweep_n": 119
 }
