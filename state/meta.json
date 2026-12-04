@@ -5749,7 +5749,7 @@
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
 "greenhouse:udemy": 47,
-"greenhouse:xai": 60,
+"greenhouse:xai": 61,
 "workday:23andme|wd5|23": 2,
 "workday:amplify|wd1|Amplify_Careers": 2,
 "workday:boarshead|wd1|BHC": 2,
@@ -5769,25 +5769,25 @@
 "fails_v": 2,
 "last_digest": 1796391112,
 "last_run": {
-"boards": 921,
-"duration_s": 180.6,
+"boards": 5079,
+"duration_s": 299.0,
 "errors": {
-"0": 56,
+"0": 34,
 "404": 1,
-"429": 325
+"429": 1126
 },
 "excluded_citizen_only": 0,
-"failed": 382,
+"failed": 1161,
 "immediate": 0,
-"interns": 3775,
-"jobs": 55362,
+"interns": 9048,
+"jobs": 181147,
 "new_alerts": 1,
-"ok": 539,
-"ran_at": "2026-12-04 09:38 ET",
-"throttled": 381,
+"ok": 3918,
+"ran_at": "2026-12-04 09:41 ET",
+"throttled": 1160,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 17958
+"top_ok": 358,
+"tracked_intern_postings": 17959
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7510,7 +7510,7 @@
 "simons foundation|reporting science transmitter": 1796100942,
 "simonsfoundation|engineer software": 1796165748,
 "simpson strong tie|continuous improvement": 1796162785,
-"sinclair|news": 1796393550,
+"sinclair|news": 1796395311,
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
 "sk hynix|design ecc engineering": 1796259186,
@@ -7878,5 +7878,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 133
+"sweep_n": 134
 }
