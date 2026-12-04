@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 57,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 58,
 "ashby:cursor": 61,
 "ashby:limble": 12,
 "ashby:the-robotics-company": 6,
@@ -5770,25 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796407321,
 "last_run": {
-"boards": 4888,
-"duration_s": 454.0,
+"boards": 920,
+"duration_s": 131.5,
 "errors": {
-"403": 3,
-"404": 2,
-"429": 331
+"0": 23,
+"404": 1,
+"429": 10
 },
 "excluded_citizen_only": 0,
-"failed": 336,
-"immediate": 4,
-"interns": 9984,
-"jobs": 198015,
-"new_alerts": 32,
-"ok": 4552,
-"ran_at": "2026-12-04 14:13 ET",
-"throttled": 331,
+"failed": 34,
+"immediate": 1,
+"interns": 4517,
+"jobs": 67595,
+"new_alerts": 1,
+"ok": 886,
+"ran_at": "2026-12-04 14:21 ET",
+"throttled": 33,
 "top_boards": 406,
-"top_ok": 405,
-"tracked_intern_postings": 18307
+"top_ok": 406,
+"tracked_intern_postings": 18311
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6325,6 +6325,7 @@
 "crowdstrike|engineering falcon guardian product": 1796317311,
 "crowdstrike|global launch public sector": 1796382785,
 "crowdstrike|intelligence launch": 1796355372,
+"crowdstrike|sales tech": 1796412076,
 "crowe|improvement performance": 1796067589,
 "crusoe|design digital": 1796343327,
 "curtiss wright|engineer systems": 1796169894,

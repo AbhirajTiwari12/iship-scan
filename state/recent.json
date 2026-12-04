@@ -47099,5 +47099,24 @@
 "source": "workday",
 "id": "wd:cat:solarturbines:R0000408149",
 "_ts": 1796411618
+},
+{
+"role_title": "Sales Tech Internship- Summer 2027",
+"company": "Crowdstrike",
+"posted_at": "2026-12-04 14:21 ET (first seen)",
+"link": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Sales-Tech-Internship--Summer-2027_R30806",
+"detected_at": "2026-12-04 14:21 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "workday",
+"id": "wd:crowdstrike:crowdstrikecareers:R30806",
+"_ts": 1796412076
 }
 ]
