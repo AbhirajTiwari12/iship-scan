@@ -43698,5 +43698,24 @@
 "source": "workday",
 "id": "wd:proofpoint:proofpointcareers:R15080",
 "_ts": 1796377167
+},
+{
+"role_title": "Intern, Technical (Undergraduate)",
+"company": "Western Digital",
+"posted_at": "2026-12-04 04:50 ET",
+"link": "https://jobs.smartrecruiters.com/WesternDigital/744000165198459",
+"detected_at": "2026-12-04 04:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Bengaluru, KA, IN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "smartrecruiters",
+"id": "sr:WesternDigital:744000165198459",
+"_ts": 1796377921
 }
 ]

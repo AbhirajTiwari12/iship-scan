@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 4887,
-"duration_s": 370.8,
+"boards": 919,
+"duration_s": 184.2,
 "errors": {
-"0": 31,
-"429": 918
+"0": 58,
+"429": 331
 },
-"excluded_citizen_only": 2,
-"failed": 949,
-"immediate": 2,
-"interns": 9184,
-"jobs": 181744,
-"new_alerts": 2,
-"ok": 3938,
-"ran_at": "2026-12-04 04:39 ET",
-"throttled": 949,
+"excluded_citizen_only": 0,
+"failed": 389,
+"immediate": 1,
+"interns": 3785,
+"jobs": 55147,
+"new_alerts": 1,
+"ok": 530,
+"ran_at": "2026-12-04 04:52 ET",
+"throttled": 389,
 "top_boards": 406,
-"top_ok": 368,
-"tracked_intern_postings": 17819
+"top_ok": 348,
+"tracked_intern_postings": 17821
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7795,6 +7795,7 @@
 "western alliance|cre houston residential tx": 1796241747,
 "western and southern financial|artificial developer full intelligence year": 1796149863,
 "western digital|engineer film material processes scientist thin": 1796317701,
+"western digital|technical undergraduate": 1796377921,
 "westfield|data science": 1796305108,
 "wexinc|engineer software": 1796061722,
 "wex|engineer software": 1796058348,
