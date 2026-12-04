@@ -5768,24 +5768,24 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 919,
-"duration_s": 191.5,
+"boards": 4888,
+"duration_s": 298.6,
 "errors": {
-"0": 75,
-"429": 330
+"0": 28,
+"429": 936
 },
 "excluded_citizen_only": 0,
-"failed": 405,
-"immediate": 0,
-"interns": 3707,
-"jobs": 54306,
-"new_alerts": 0,
-"ok": 514,
-"ran_at": "2026-12-04 00:16 ET",
-"throttled": 405,
+"failed": 964,
+"immediate": 1,
+"interns": 9056,
+"jobs": 180864,
+"new_alerts": 1,
+"ok": 3924,
+"ran_at": "2026-12-04 00:20 ET",
+"throttled": 964,
 "top_boards": 406,
-"top_ok": 341,
-"tracked_intern_postings": 17714
+"top_ok": 366,
+"tracked_intern_postings": 17715
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5851,6 +5851,7 @@
 "airbus|a330 chief discover engineer i office": 1796135092,
 "airbus|a330 discover htp i production support": 1796213193,
 "airbus|acolfe": 1796346598,
+"airbus|acolp1": 1796361622,
 "airbus|acolsl": 1796110275,
 "airbus|acoq6": 1796346598,
 "airbus|analytics data discover i sa": 1796041828,
@@ -7833,5 +7834,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 94
+"sweep_n": 95
 }

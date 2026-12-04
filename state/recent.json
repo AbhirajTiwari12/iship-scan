@@ -43204,5 +43204,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-eversource-externalsite-R-032515",
 "_ts": 1796360911
+},
+{
+"role_title": "ACOLP1 Intern",
+"company": "Airbus",
+"posted_at": "2026-12-04 00:20 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin-Area/ACOLP1-Intern_JR10462985",
+"detected_at": "2026-12-04 00:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tianjin Area",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10462985",
+"_ts": 1796361622
 }
 ]
