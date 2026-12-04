@@ -5749,7 +5749,7 @@
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
 "greenhouse:udemy": 47,
-"greenhouse:xai": 57,
+"greenhouse:xai": 60,
 "workday:23andme|wd5|23": 2,
 "workday:amplify|wd1|Amplify_Careers": 2,
 "workday:boarshead|wd1|BHC": 2,
@@ -5770,24 +5770,24 @@
 "last_digest": 1796391112,
 "last_run": {
 "boards": 921,
-"duration_s": 189.8,
+"duration_s": 180.6,
 "errors": {
-"0": 51,
+"0": 56,
 "404": 1,
-"429": 331
+"429": 325
 },
 "excluded_citizen_only": 0,
-"failed": 383,
-"immediate": 1,
-"interns": 3802,
-"jobs": 55235,
+"failed": 382,
+"immediate": 0,
+"interns": 3775,
+"jobs": 55362,
 "new_alerts": 1,
-"ok": 538,
-"ran_at": "2026-12-04 09:29 ET",
-"throttled": 382,
+"ok": 539,
+"ran_at": "2026-12-04 09:38 ET",
+"throttled": 381,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 17957
+"top_ok": 361,
+"tracked_intern_postings": 17958
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6985,6 +6985,7 @@
 "moderna|focus m maintenance o operations software": 1796265105,
 "modernizing medicine|engineering software": 1796067225,
 "modmed|engineering software": 1796207605,
+"molina healthcare|data electronic interchange undergraduate": 1796395128,
 "moloco|engineer learning machine": 1796156081,
 "moloco|engineer learning machine s u": 1796154318,
 "moloco|engineer s software u": 1796154318,

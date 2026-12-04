@@ -44192,5 +44192,24 @@
 "source": "workday",
 "id": "wd:asml:asmlext1:J-00356209",
 "_ts": 1796394545
+},
+{
+"role_title": "Electronic Data Interchange Intern(Remote) – Summer 2027 (Undergraduate)",
+"company": "Molina Healthcare",
+"posted_at": "2026-12-04",
+"link": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2040156",
+"detected_at": "2026-12-04 09:38 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "EE/ECE",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 46,
+"source": "oracle",
+"id": "or:hckd:CX_1:2040156",
+"_ts": 1796395128
 }
 ]
