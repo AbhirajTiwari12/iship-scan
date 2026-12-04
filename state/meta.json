@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796396565,
 "last_run": {
-"boards": 919,
-"duration_s": 184.8,
+"boards": 4887,
+"duration_s": 334.9,
 "errors": {
-"0": 306,
-"429": 24
+"0": 19,
+"429": 890
 },
 "excluded_citizen_only": 0,
-"failed": 330,
+"failed": 909,
 "immediate": 0,
-"interns": 2469,
-"jobs": 54902,
-"new_alerts": 0,
-"ok": 589,
-"ran_at": "2026-12-04 11:15 ET",
-"throttled": 330,
+"interns": 9128,
+"jobs": 182651,
+"new_alerts": 5,
+"ok": 3978,
+"ran_at": "2026-12-04 11:19 ET",
+"throttled": 909,
 "top_boards": 406,
-"top_ok": 402,
-"tracked_intern_postings": 18026
+"top_ok": 379,
+"tracked_intern_postings": 18032
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6449,6 +6449,7 @@
 "four seasons|": 1796188840,
 "four seasons|at formentor four housekeeping mallorca resort season seasons": 1796047092,
 "four seasons|it": 1796034231,
+"framatome|electrical engineering richland technical univ wa": 1796401151,
 "fred hutchinson cancer center|research": 1796321924,
 "freese and nichols|internships southeast transportation water": 1796320191,
 "freese and nichols|mechanical part plumbing time": 1796049988,
@@ -6893,6 +6894,8 @@
 "manulife|engineering operations security software": 1796295103,
 "mariner finance|developer net": 1796077993,
 "marmon|accounts automation finance payable systems": 1796399428,
+"marmon|design engineering": 1796401151,
+"marmon|engineering maintenance": 1796401151,
 "marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
 "marriott|b f": 1796134482,
@@ -7709,6 +7712,8 @@
 "tranetechnologies|electronics technician": 1796159412,
 "tranetechnologies|engineering": 1796223853,
 "tranetechnologies|equipment sales technical": 1796314932,
+"tranetechnologies|student technical trane": 1796401151,
+"tranetechnologies|technical trane": 1796401151,
 "travelers companies|bi business development insurance professional program underwriting updp": 1796160717,
 "travelers companies|data development dsldp leadership program science": 1796019413,
 "travelers|bi business development insurance professional program underwriting updp": 1796152309,
@@ -7909,5 +7914,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 140
+"sweep_n": 141
 }
