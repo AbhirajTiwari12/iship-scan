@@ -5770,24 +5770,24 @@
 "fails_v": 2,
 "last_digest": 1796344358,
 "last_run": {
-"boards": 4887,
-"duration_s": 297.5,
+"boards": 920,
+"duration_s": 181.1,
 "errors": {
-"0": 58,
-"429": 934
+"0": 69,
+"429": 332
 },
 "excluded_citizen_only": 0,
-"failed": 992,
-"immediate": 0,
-"interns": 8973,
-"jobs": 179974,
-"new_alerts": 0,
-"ok": 3895,
-"ran_at": "2026-12-03 19:32 ET",
-"throttled": 992,
+"failed": 401,
+"immediate": 1,
+"interns": 3728,
+"jobs": 54571,
+"new_alerts": 1,
+"ok": 519,
+"ran_at": "2026-12-03 19:37 ET",
+"throttled": 401,
 "top_boards": 406,
-"top_ok": 336,
-"tracked_intern_postings": 17592
+"top_ok": 345,
+"tracked_intern_postings": 17598
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7517,6 +7517,7 @@
 "synopsys|computational mechanics meshing": 1796254462,
 "synopsys|d engineer fpga logic r synthesis": 1796333562,
 "synopsys|d hav r": 1796254462,
+"synopsys|development research": 1796344658,
 "synopsys|engineering technical": 1796166684,
 "synthomer|engineering": 1796267862,
 "t mobile|ai engineering platform": 1796162785,
