@@ -44971,5 +44971,43 @@
 "source": "workday",
 "id": "wd:marmon:Marmon_Careers:JR0000047375",
 "_ts": 1796401151
+},
+{
+"role_title": "2027 PC Network Support Tech Intern - Roy UT",
+"company": "Northrop Grumman",
+"posted_at": "2026-12-04 11:27 ET (first seen)",
+"link": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Utah-Roy/XMLNAME-2027-PC-Network-Support-Tech-Intern---Roy-UT_R10263069",
+"detected_at": "2026-12-04 11:27 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "United States-Utah-Roy",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:ngc:Northrop_Grumman_External_Site:R10263069",
+"_ts": 1796401670
+},
+{
+"role_title": "2027 Test Engineer Intern - Rolling Meadows IL",
+"company": "Northrop Grumman",
+"posted_at": "2026-12-04 11:27 ET (first seen)",
+"link": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Illinois-Rolling-Meadows/XMLNAME-2027-Test-Engineer-Intern---Rolling-Meadows-IL_R10262872",
+"detected_at": "2026-12-04 11:27 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "United States-Illinois-Rolling Meadows",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:ngc:Northrop_Grumman_External_Site:R10262872",
+"_ts": 1796401670
 }
 ]
