@@ -44021,5 +44021,24 @@
 "source": "oracle",
 "id": "or:edyy:CX_2002:17723",
 "_ts": 1796390771
+},
+{
+"role_title": "News Intern (Spring 2027)",
+"company": "Sinclair",
+"posted_at": "2026-12-04",
+"link": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17724",
+"detected_at": "2026-12-04 08:44 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "El Paso, TX, United States | Green Bay, WI, United States | Cedar Rapids, IA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:edyy:CX_2002:17724",
+"_ts": 1796391871
 }
 ]

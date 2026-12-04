@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796391112,
 "last_run": {
-"boards": 920,
-"duration_s": 204.7,
+"boards": 5078,
+"duration_s": 338.3,
 "errors": {
-"0": 55,
-"429": 306
+"0": 37,
+"429": 1076
 },
 "excluded_citizen_only": 0,
-"failed": 361,
+"failed": 1113,
 "immediate": 0,
-"interns": 3884,
-"jobs": 55992,
-"new_alerts": 0,
-"ok": 559,
-"ran_at": "2026-12-04 08:31 ET",
-"throttled": 361,
+"interns": 9129,
+"jobs": 182104,
+"new_alerts": 1,
+"ok": 3965,
+"ran_at": "2026-12-04 08:44 ET",
+"throttled": 1113,
 "top_boards": 406,
-"top_ok": 365,
-"tracked_intern_postings": 17936
+"top_ok": 359,
+"tracked_intern_postings": 17941
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7503,7 +7503,7 @@
 "simons foundation|reporting science transmitter": 1796100942,
 "simonsfoundation|engineer software": 1796165748,
 "simpson strong tie|continuous improvement": 1796162785,
-"sinclair|news": 1796390771,
+"sinclair|news": 1796391871,
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
 "sk hynix|design ecc engineering": 1796259186,
@@ -7871,5 +7871,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 129
+"sweep_n": 130
 }
