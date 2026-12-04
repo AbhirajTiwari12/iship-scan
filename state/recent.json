@@ -46339,5 +46339,24 @@
 "source": "workday",
 "id": "wd:bdo:BDO:JR7483",
 "_ts": 1796409284
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Amazon",
+"posted_at": "2026-12-04",
+"link": "https://www.amazon.jobs/en/jobs/10621263/software-engineering-intern",
+"detected_at": "2026-12-04 13:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "San Francisco, California, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "amazon",
+"id": "amzn:10621263",
+"_ts": 1796409697
 }
 ]
