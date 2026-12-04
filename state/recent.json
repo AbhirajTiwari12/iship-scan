@@ -43793,5 +43793,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-crowdstrike-crowdstrikecareers-R30621",
 "_ts": 1796382785
+},
+{
+"role_title": "AI Patient Simulation Internship (6 months as of March 2027 in Basel)",
+"company": "Roche",
+"posted_at": "2026-12-04 06:22 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI-Patient-Simulation-Internship--6-months-as-of-March-2027-in-Basel-_202611-130671",
+"detected_at": "2026-12-04 06:22 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "Basel",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:roche:roche-ext:202611-130671",
+"_ts": 1796383370
 }
 ]

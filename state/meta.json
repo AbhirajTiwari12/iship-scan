@@ -5769,24 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 919,
-"duration_s": 199.4,
+"boards": 5077,
+"duration_s": 352.9,
 "errors": {
-"0": 46,
-"429": 316
+"0": 32,
+"429": 1103
 },
 "excluded_citizen_only": 0,
-"failed": 362,
-"immediate": 3,
-"interns": 3901,
-"jobs": 56061,
-"new_alerts": 3,
-"ok": 557,
-"ran_at": "2026-12-04 06:13 ET",
-"throttled": 362,
+"failed": 1135,
+"immediate": 0,
+"interns": 9147,
+"jobs": 181702,
+"new_alerts": 1,
+"ok": 3942,
+"ran_at": "2026-12-04 06:22 ET",
+"throttled": 1135,
 "top_boards": 406,
-"top_ok": 364,
-"tracked_intern_postings": 17856
+"top_ok": 362,
+"tracked_intern_postings": 17861
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7317,6 +7317,7 @@
 "rochester regional health|applications web": 1796052998,
 "roche|12 6 biorepository months rotkreuz": 1796205715,
 "roche|12 commercialization consumer months rotkreuz team": 1796205715,
+"roche|6 ai as basel march months patient simulation": 1796383370,
 "roche|6 antibody d development f m month": 1796317893,
 "roche|acid d development f gene m nucleic sciences technical therapy": 1796292100,
 "roche|antibody bioconjugation conjugates d expression f m master novel oligonucleotide s strategies thesis": 1796306428,
@@ -7861,5 +7862,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 119
+"sweep_n": 120
 }
