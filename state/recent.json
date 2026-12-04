@@ -45655,5 +45655,43 @@
 "source": "workday",
 "id": "wd:abb:external_career_page:JR00054262",
 "_ts": 1796405066
+},
+{
+"role_title": "Internship- Repair & Reuse Database",
+"company": "ASML",
+"posted_at": "2026-12-04 12:34 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614",
+"detected_at": "2026-12-04 12:34 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "San Diego, CA, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 92,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00358614",
+"_ts": 1796405689
+},
+{
+"role_title": "Digital Verification Intern",
+"company": "Cadence Design Systems",
+"posted_at": "2026-12-04 12:34 ET (first seen)",
+"link": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CESSON-SEVIGNE-01/Digital-Verification-Intern_R57455",
+"detected_at": "2026-12-04 12:34 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "CESSON SEVIGNE 01",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:cadence:External_Careers:R57455",
+"_ts": 1796405689
 }
 ]
