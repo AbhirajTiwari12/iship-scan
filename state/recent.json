@@ -42957,5 +42957,43 @@
 "source": "workday",
 "id": "wd:hp:ExternalCareerSite:3168142",
 "_ts": 1796353455
+},
+{
+"role_title": "Manufacturing Software Engineer Intern",
+"company": "Veolia",
+"posted_at": "2026-12-03 22:20 ET",
+"link": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229",
+"detected_at": "2026-12-03 22:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Boulder, CO, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:VeoliaEnvironnementSA:744000165163229",
+"_ts": 1796354251
+},
+{
+"role_title": "Assemblies Engineering intern",
+"company": "Veolia Environnement SA",
+"posted_at": "2026-12-03 22:17 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165159339?s=gh-internships-2027",
+"detected_at": "2026-12-03 22:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Minnetonka, MN",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000165159339",
+"_ts": 1796354251
 }
 ]

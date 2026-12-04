@@ -5747,7 +5747,6 @@
 "ashby:limble": 10,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
-"greenhouse:tatari": 6,
 "greenhouse:udemy": 31,
 "greenhouse:xai": 50,
 "workday:23andme|wd5|23": 2,
@@ -5769,24 +5768,25 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 920,
-"duration_s": 190.0,
+"boards": 5079,
+"duration_s": 400.6,
 "errors": {
-"0": 270,
-"429": 116
+"0": 17,
+"429": 1028,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 386,
-"immediate": 1,
-"interns": 2287,
-"jobs": 53025,
-"new_alerts": 1,
-"ok": 534,
-"ran_at": "2026-12-03 22:04 ET",
-"throttled": 386,
+"failed": 1046,
+"immediate": 0,
+"interns": 9295,
+"jobs": 184033,
+"new_alerts": 2,
+"ok": 4033,
+"ran_at": "2026-12-03 22:17 ET",
+"throttled": 1046,
 "top_boards": 406,
-"top_ok": 384,
-"tracked_intern_postings": 17665
+"top_ok": 379,
+"tracked_intern_postings": 17678
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7693,6 +7693,7 @@
 "vcu health|ct prn radiology student worker": 1796063363,
 "venerable|actuarial": 1796233808,
 "veolia environnement|apprentice field representative service": 1796078533,
+"veolia environnement|assemblies engineering": 1796354251,
 "veolia environnement|engineer mechanical": 1796069678,
 "veolia environnement|engineering field": 1796240011,
 "veolia environnement|field representative service": 1796232885,
@@ -7701,6 +7702,7 @@
 "veolia|assemblies engineering": 1796349603,
 "veolia|competitive intelligence market": 1796152669,
 "veolia|customer fulfillment": 1796321285,
+"veolia|engineer manufacturing software": 1796354251,
 "veolia|engineer mechanical": 1796065580,
 "veolia|engineering field": 1796253918,
 "veolia|engineering process": 1796149432,
@@ -7823,5 +7825,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 85
+"sweep_n": 86
 }
