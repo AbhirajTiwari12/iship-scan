@@ -44705,5 +44705,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:b0b20f60-9759-4032-a983-b4a1caba9f3f",
 "_ts": 1796398971
+},
+{
+"role_title": "Finance Systems & Accounts Payable Automation Intern",
+"company": "Marmon Holdings",
+"posted_at": "2026-12-04 10:50 ET (first seen)",
+"link": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Saddle-Brook-NJ/Finance-Systems---Accounts-Payable-Automation-Intern_JR0000047372",
+"detected_at": "2026-12-04 10:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Saddle Brook, NJ",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:marmon:Marmon_Careers:JR0000047372",
+"_ts": 1796399428
+},
+{
+"role_title": "Teza 2027 \"Quantitative Research\" Internship",
+"company": "Teza Technologies",
+"posted_at": "2026-12-04 10:46 ET",
+"link": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8",
+"detected_at": "2026-12-04 10:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "London | Yerevan | Austin",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "ashby",
+"id": "ab:teza-technologies:97aa06da-19b6-4baf-b8e4-4cd3b7f229b8",
+"_ts": 1796399428
 }
 ]
