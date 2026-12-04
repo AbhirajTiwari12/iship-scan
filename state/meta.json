@@ -5743,7 +5743,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
-"ashby:cursor": 57,
+"ashby:cursor": 60,
 "ashby:limble": 10,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
@@ -5770,24 +5770,24 @@
 "last_digest": 1796344358,
 "last_run": {
 "boards": 921,
-"duration_s": 211.5,
+"duration_s": 191.6,
 "errors": {
-"0": 51,
+"0": 50,
 "404": 1,
-"429": 314
+"429": 326
 },
 "excluded_citizen_only": 0,
-"failed": 366,
+"failed": 377,
 "immediate": 1,
-"interns": 3812,
-"jobs": 55848,
-"new_alerts": 2,
-"ok": 555,
-"ran_at": "2026-12-03 21:42 ET",
-"throttled": 365,
+"interns": 3793,
+"jobs": 55471,
+"new_alerts": 1,
+"ok": 544,
+"ran_at": "2026-12-03 21:54 ET",
+"throttled": 376,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 17660
+"top_ok": 365,
+"tracked_intern_postings": 17663
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7620,6 +7620,7 @@
 "trace3|community engagement workforce": 1796170330,
 "tradeweb|corporate": 1796224899,
 "trane technologies|analyst business systems": 1796159412,
+"trane technologies|applied mechanics": 1796352886,
 "trane technologies|electronics technician": 1796170330,
 "trane technologies|engineering": 1796244098,
 "trane technologies|equipment sales technical": 1796170330,
@@ -7823,5 +7824,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 83
+"sweep_n": 84
 }
