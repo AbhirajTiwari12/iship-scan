@@ -5746,7 +5746,7 @@
 "ashby:cursor": 61,
 "ashby:limble": 10,
 "ashby:the-robotics-company": 6,
-"greenhouse:abnormalsecurity": 5,
+"greenhouse:abnormalsecurity": 6,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 14,
 "greenhouse:udemy": 47,
@@ -5770,25 +5770,25 @@
 "fails_v": 2,
 "last_digest": 1796407321,
 "last_run": {
-"boards": 5077,
-"duration_s": 437.8,
+"boards": 4887,
+"duration_s": 312.4,
 "errors": {
-"0": 10,
+"0": 43,
 "404": 1,
-"429": 1009
+"429": 901
 },
 "excluded_citizen_only": 0,
-"failed": 1020,
-"immediate": 2,
-"interns": 9227,
-"jobs": 184291,
-"new_alerts": 6,
-"ok": 4057,
-"ran_at": "2026-12-04 13:08 ET",
-"throttled": 1019,
+"failed": 945,
+"immediate": 1,
+"interns": 8958,
+"jobs": 181162,
+"new_alerts": 4,
+"ok": 3942,
+"ran_at": "2026-12-04 13:16 ET",
+"throttled": 944,
 "top_boards": 406,
-"top_ok": 390,
-"tracked_intern_postings": 18188
+"top_ok": 355,
+"tracked_intern_postings": 18196
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6612,6 +6612,7 @@
 "honeywell|bachelors engineer software": 1796073983,
 "honeywell|chemical engineering level master s": 1796173909,
 "honeywell|controls masters project": 1796082606,
+"honeywell|data engineer full masters stack": 1796408163,
 "honeywell|development web": 1796061002,
 "honeywell|engineer mechanical": 1796140184,
 "honeywell|engineer software": 1796076870,
@@ -6762,6 +6763,7 @@
 "jabil|hris": 1796400105,
 "jefferson health|": 1796060659,
 "jll|26 27 boston leasing ma": 1796400464,
+"jll|analytics atlanta data ga": 1796408163,
 "jll|birmingham building july start surveying": 1796126893,
 "jll|hvac technician": 1796238325,
 "jll|leasing pa pittsburgh": 1796058168,
@@ -6928,6 +6930,7 @@
 "manulife|engineering operations security software": 1796295103,
 "mariner finance|developer net": 1796077993,
 "marmon|accounts automation finance payable systems": 1796399428,
+"marmon|acs engineering": 1796408163,
 "marmon|design engineering": 1796401151,
 "marmon|engineering maintenance": 1796401151,
 "marmon|engineering mechanical": 1796406530,
@@ -7587,6 +7590,7 @@
 "simons foundation|reporting science transmitter": 1796100942,
 "simonsfoundation|engineer software": 1796165748,
 "simpson strong tie|continuous improvement": 1796162785,
+"sinclair|": 1796408163,
 "sinclair|arc katv news": 1796397793,
 "sinclair|arc komo news": 1796395999,
 "sinclair|arc ksnv news": 1796397156,
@@ -7969,5 +7973,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 148
+"sweep_n": 149
 }
