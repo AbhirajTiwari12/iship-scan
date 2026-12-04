@@ -44762,5 +44762,24 @@
 "source": "workday",
 "id": "wd:jabil:jabil_careers:J2472943",
 "_ts": 1796400105
+},
+{
+"role_title": "Intern, EHS",
+"company": "Moog",
+"posted_at": "2026-12-04 11:04 ET (first seen)",
+"link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/EHS-Intern_R-26-21597",
+"detected_at": "2026-12-04 11:04 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "General",
+"location": "Buffalo, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 55,
+"source": "workday",
+"id": "wd:moog:moog_external_career_site:R-26-21597",
+"_ts": 1796400284
 }
 ]
