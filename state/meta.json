@@ -5749,7 +5749,7 @@
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
 "greenhouse:udemy": 47,
-"greenhouse:xai": 63,
+"greenhouse:xai": 64,
 "workday:23andme|wd5|23": 2,
 "workday:amplify|wd1|Amplify_Careers": 2,
 "workday:boarshead|wd1|BHC": 2,
@@ -5769,25 +5769,25 @@
 "fails_v": 2,
 "last_digest": 1796391112,
 "last_run": {
-"boards": 921,
-"duration_s": 176.2,
+"boards": 4889,
+"duration_s": 366.0,
 "errors": {
-"0": 57,
+"0": 19,
 "404": 1,
-"429": 339
+"429": 860
 },
 "excluded_citizen_only": 0,
-"failed": 397,
-"immediate": 0,
-"interns": 3790,
-"jobs": 54903,
-"new_alerts": 0,
-"ok": 524,
-"ran_at": "2026-12-04 09:50 ET",
-"throttled": 396,
+"failed": 880,
+"immediate": 1,
+"interns": 9183,
+"jobs": 183318,
+"new_alerts": 5,
+"ok": 4009,
+"ran_at": "2026-12-04 09:53 ET",
+"throttled": 879,
 "top_boards": 407,
-"top_ok": 355,
-"tracked_intern_postings": 17960
+"top_ok": 376,
+"tracked_intern_postings": 17967
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6246,6 +6246,7 @@
 "clarios|engineering ia oak red": 1796163367,
 "clarios|metalurgia": 1796260971,
 "clarios|services tech": 1796050557,
+"clean harbors|chemical engineer": 1796395999,
 "clean harbors|chemist receiving": 1796053358,
 "clera|associate founder": 1796231544,
 "clera|gtm": 1796233245,
@@ -6514,6 +6515,7 @@
 "globalfoundries|advanced engineering equipment manufacturing process": 1796392212,
 "globalfoundries|automation commercial systems": 1796343124,
 "globalfoundries|circuit design master or phd s": 1796259702,
+"globalfoundries|design engineer verification": 1796395999,
 "globalfoundries|device engineering photonics silicon": 1796334312,
 "globalfoundries|engineering integration photonics process silicon": 1796302744,
 "globus medical|electrical engineering": 1796319553,
@@ -6767,6 +6769,7 @@
 "kla|engineering mechanical": 1796055578,
 "kla|engineering quality software": 1796077993,
 "kla|research scientist": 1796141278,
+"kleinfelder|engineering wastewater water": 1796395999,
 "kleinfelder|resources water": 1796316126,
 "koch industries|digital molex": 1796180967,
 "kone|agreement ai automation business f kone m services solutions student": 1796029456,
@@ -6899,6 +6902,7 @@
 "maysteel|cad design": 1796202102,
 "mbda|engineer placement software undergraduate": 1796217902,
 "mckesson|engineer software": 1796168322,
+"mcwane|cmms tyler union": 1796395999,
 "meijer|chicago management retail sw": 1796229884,
 "meijer|engineering industrial labor": 1796156081,
 "member solutions|engineer software": 1796080345,
@@ -7511,6 +7515,7 @@
 "simons foundation|reporting science transmitter": 1796100942,
 "simonsfoundation|engineer software": 1796165748,
 "simpson strong tie|continuous improvement": 1796162785,
+"sinclair|arc komo news": 1796395999,
 "sinclair|news": 1796395311,
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
@@ -7879,5 +7884,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 134
+"sweep_n": 135
 }
