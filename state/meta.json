@@ -5743,7 +5743,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 53,
-"ashby:cursor": 60,
+"ashby:cursor": 61,
 "ashby:limble": 10,
 "greenhouse:apolloio": 10,
 "greenhouse:shein": 10,
@@ -5767,27 +5767,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 2
 },
 "fails_v": 2,
-"last_digest": 1796344358,
+"last_digest": 1796353455,
 "last_run": {
-"boards": 921,
-"duration_s": 191.6,
+"boards": 920,
+"duration_s": 190.0,
 "errors": {
-"0": 50,
-"404": 1,
-"429": 326
+"0": 270,
+"429": 116
 },
 "excluded_citizen_only": 0,
-"failed": 377,
+"failed": 386,
 "immediate": 1,
-"interns": 3793,
-"jobs": 55471,
+"interns": 2287,
+"jobs": 53025,
 "new_alerts": 1,
-"ok": 544,
-"ran_at": "2026-12-03 21:54 ET",
-"throttled": 376,
-"top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 17663
+"ok": 534,
+"ran_at": "2026-12-03 22:04 ET",
+"throttled": 386,
+"top_boards": 406,
+"top_ok": 384,
+"tracked_intern_postings": 17665
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6561,7 +6560,7 @@
 "hpe university|admin ai engineer hpc hw service sw system": 1796077278,
 "hpe university|ai hpc sales specialist": 1796274326,
 "hp|agentic ai focus insight marketing portfolio product strategy": 1796331405,
-"hp|engineering imaging print roles software": 1796352149,
+"hp|engineering imaging print roles software": 1796353455,
 "hp|engineering personal systems": 1796086198,
 "hubinternational|security vulnerability": 1796305108,
 "hub|hub international program": 1796331585,
@@ -7824,5 +7823,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 84
+"sweep_n": 85
 }

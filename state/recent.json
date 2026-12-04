@@ -42938,5 +42938,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-10179",
 "_ts": 1796352886
+},
+{
+"role_title": "Software and Engineering Intern Roles - Imaging and Print",
+"company": "HP",
+"posted_at": "2026-12-03 22:04 ET (first seen)",
+"link": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142-1",
+"detected_at": "2026-12-03 22:04 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Corvallis, Oregon, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:hp:ExternalCareerSite:3168142",
+"_ts": 1796353455
 }
 ]
