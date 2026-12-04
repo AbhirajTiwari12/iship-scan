@@ -45978,5 +45978,24 @@
 "source": "workday",
 "id": "wd:littelfuse:Littelfuse-University-Relations:JR-113129",
 "_ts": 1796407115
+},
+{
+"role_title": "Electrical Engineer Intern",
+"company": "Coherent",
+"posted_at": "2026-12-04",
+"link": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423",
+"detected_at": "2026-12-04 13:05 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "EE/ECE",
+"location": "Fremont, CA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "oracle",
+"id": "or:hcwp:CX_1:2016423",
+"_ts": 1796407518
 }
 ]

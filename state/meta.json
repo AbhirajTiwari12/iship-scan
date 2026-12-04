@@ -5771,23 +5771,23 @@
 "last_digest": 1796407321,
 "last_run": {
 "boards": 919,
-"duration_s": 193.2,
+"duration_s": 186.7,
 "errors": {
-"0": 339,
-"429": 43
+"0": 335,
+"429": 42
 },
 "excluded_citizen_only": 0,
-"failed": 382,
-"immediate": 0,
-"interns": 2244,
-"jobs": 52208,
-"new_alerts": 0,
-"ok": 537,
-"ran_at": "2026-12-04 13:02 ET",
-"throttled": 382,
+"failed": 377,
+"immediate": 1,
+"interns": 2292,
+"jobs": 53162,
+"new_alerts": 1,
+"ok": 542,
+"ran_at": "2026-12-04 13:05 ET",
+"throttled": 377,
 "top_boards": 406,
-"top_ok": 384,
-"tracked_intern_postings": 18169
+"top_ok": 393,
+"tracked_intern_postings": 18170
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6279,6 +6279,7 @@
 "cme|cyber defense monitoring": 1796144102,
 "coco robotics|engineer ml": 1796083678,
 "coco|engineer ml": 1796074175,
+"coherent|electrical engineer": 1796407518,
 "coherent|employee experience": 1796339469,
 "coloplast|design instructional": 1796202102,
 "commence|analyst data health": 1796202102,
