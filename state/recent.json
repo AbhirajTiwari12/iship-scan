@@ -43337,5 +43337,24 @@
 "source": "workday",
 "id": "wd:nvidia:NVIDIAExternalCareerSite:JR2030933",
 "_ts": 1796363261
+},
+{
+"role_title": "Business Intelligence (BI) Intern - 2027",
+"company": "DXC Technology",
+"posted_at": "2026-12-04 00:59 ET (first seen)",
+"link": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/MYS---PETALING-JAYA/Business-Intelligence--BI--Intern---2027_51590965",
+"detected_at": "2026-12-04 00:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "MYS - PETALING JAYA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "workday",
+"id": "wd:dxctechnology:dxcjobs:51590965",
+"_ts": 1796363994
 }
 ]
