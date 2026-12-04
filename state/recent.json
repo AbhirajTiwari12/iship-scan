@@ -43489,5 +43489,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:9c0a93ad-4841-4d68-bdd5-3843a7729ae8",
 "_ts": 1796371945
+},
+{
+"role_title": "Intern,Customs",
+"company": "Freudenberg Group",
+"posted_at": "2026-12-04 03:31 ET (first seen)",
+"link": "https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Wuxi/Intern-Customs_R_00107583",
+"detected_at": "2026-12-04 03:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Wuxi",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:freudenberg:freudenberg-group:Intern-Customs_R_00107583",
+"_ts": 1796373080
 }
 ]

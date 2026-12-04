@@ -5769,25 +5769,24 @@
 "fails_v": 2,
 "last_digest": 1796353455,
 "last_run": {
-"boards": 4888,
-"duration_s": 334.3,
+"boards": 5077,
+"duration_s": 360.3,
 "errors": {
-"0": 42,
-"404": 1,
-"429": 926
+"0": 36,
+"429": 1095
 },
 "excluded_citizen_only": 0,
-"failed": 969,
+"failed": 1131,
 "immediate": 0,
-"interns": 9018,
-"jobs": 180826,
+"interns": 9151,
+"jobs": 181623,
 "new_alerts": 1,
-"ok": 3919,
-"ran_at": "2026-12-04 03:12 ET",
-"throttled": 968,
+"ok": 3946,
+"ran_at": "2026-12-04 03:31 ET",
+"throttled": 1131,
 "top_boards": 406,
-"top_ok": 355,
-"tracked_intern_postings": 17762
+"top_ok": 358,
+"tracked_intern_postings": 17768
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6428,6 +6427,7 @@
 "freese and nichols|internships southeast transportation water": 1796320191,
 "freese and nichols|mechanical part plumbing time": 1796049988,
 "freudenberg|": 1796142977,
+"freudenberg|customs": 1796373080,
 "freudenberg|material planner": 1796056686,
 "gannett fleming|engineering roadway": 1796228343,
 "gannett fleming|engineering substation": 1796149432,
@@ -7848,5 +7848,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 107
+"sweep_n": 108
 }
