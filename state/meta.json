@@ -5894,24 +5894,24 @@
 "fails_v": 2,
 "last_digest": 1796509828,
 "last_run": {
-"boards": 796,
-"duration_s": 168.9,
+"boards": 4949,
+"duration_s": 336.2,
 "errors": {
-"0": 152,
-"429": 76
+"0": 10,
+"429": 950
 },
 "excluded_citizen_only": 0,
-"failed": 228,
+"failed": 960,
 "immediate": 0,
-"interns": 3741,
-"jobs": 56314,
-"new_alerts": 0,
-"ok": 568,
-"ran_at": "2026-12-05 17:30 ET",
-"throttled": 228,
+"interns": 8897,
+"jobs": 182429,
+"new_alerts": 1,
+"ok": 3989,
+"ran_at": "2026-12-05 17:33 ET",
+"throttled": 960,
 "top_boards": 369,
-"top_ok": 364,
-"tracked_intern_postings": 19292
+"top_ok": 352,
+"tracked_intern_postings": 19293
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6462,6 +6462,7 @@
 "clean harbors|chemical engineer": 1796395999,
 "clean harbors|chemist receiving": 1796053358,
 "clera|associate founder": 1796231544,
+"clera|engineer mobile product": 1796510008,
 "clera|gtm": 1796233245,
 "cleveland cliffs|health safety": 1796319553,
 "cleveland clinic|community pharmacy": 1796319013,
@@ -8450,5 +8451,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 253
+"sweep_n": 254
 }
