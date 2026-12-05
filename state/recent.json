@@ -52571,5 +52571,24 @@
 "source": "workday",
 "id": "wd:trwd:TRWDCareers:JR100230",
 "_ts": 1796463656
+},
+{
+"role_title": "Technical Intern",
+"company": "Leidos",
+"posted_at": "2026-12-04",
+"link": "https://zapply.jobs/l/d/workday-leidos-external-R-00198247?s=gh-internships-2027",
+"detected_at": "2026-12-05 04:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "6314 Remote/Teleworker US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-leidos-external-R-00198247",
+"_ts": 1796464376
 }
 ]
