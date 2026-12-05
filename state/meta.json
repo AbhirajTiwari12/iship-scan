@@ -5771,25 +5771,25 @@
 "fails_v": 2,
 "last_digest": 1796439664,
 "last_run": {
-"boards": 920,
-"duration_s": 189.7,
+"boards": 5076,
+"duration_s": 346.1,
 "errors": {
-"0": 47,
-"429": 322,
-"503": 10
+"0": 37,
+"429": 1085,
+"503": 30
 },
 "excluded_citizen_only": 0,
-"failed": 379,
+"failed": 1152,
 "immediate": 0,
-"interns": 3686,
-"jobs": 54751,
+"interns": 8771,
+"jobs": 179420,
 "new_alerts": 1,
-"ok": 541,
-"ran_at": "2026-12-04 22:13 ET",
-"throttled": 379,
+"ok": 3924,
+"ran_at": "2026-12-04 22:19 ET",
+"throttled": 1152,
 "top_boards": 406,
-"top_ok": 361,
-"tracked_intern_postings": 19003
+"top_ok": 356,
+"tracked_intern_postings": 19005
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7624,6 +7624,7 @@
 "roche|6 antibody d development f m month": 1796317893,
 "roche|acid d development f gene m nucleic sciences technical therapy": 1796292100,
 "roche|antibody bioconjugation conjugates d expression f m master novel oligonucleotide s strategies thesis": 1796306428,
+"roche|applications sequencing workflows": 1796440769,
 "roche|computational csi definition diagnostic informatics lab pathology product rds roche science solution": 1796292100,
 "roche|computational csi diagnostic informatics lab pathology rds roche science solution": 1796439664,
 "roche|computational science": 1796088915,
@@ -8266,5 +8267,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 185
+"sweep_n": 186
 }

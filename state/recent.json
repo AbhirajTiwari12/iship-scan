@@ -52324,5 +52324,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:bb6845af-5dcb-4537-adde-6a73b86628ab",
 "_ts": 1796440397
+},
+{
+"role_title": "2027 Summer Intern - Sequencing Workflows and Applications",
+"company": "Roche",
+"posted_at": "2026-12-04 22:19 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Sequencing-Workflows-and-Applications_202611-129417",
+"detected_at": "2026-12-04 22:19 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Pleasanton",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:roche:roche-ext:202611-129417",
+"_ts": 1796440769
 }
 ]
