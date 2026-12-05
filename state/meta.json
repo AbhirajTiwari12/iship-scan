@@ -5772,22 +5772,23 @@
 "last_digest": 1796439664,
 "last_run": {
 "boards": 919,
-"duration_s": 197.0,
+"duration_s": 192.3,
 "errors": {
-"0": 49,
-"429": 316
+"0": 283,
+"429": 125,
+"503": 2
 },
 "excluded_citizen_only": 0,
-"failed": 365,
+"failed": 410,
 "immediate": 0,
-"interns": 3722,
-"jobs": 55759,
+"interns": 2195,
+"jobs": 52222,
 "new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-05 00:49 ET",
-"throttled": 365,
+"ok": 509,
+"ran_at": "2026-12-05 01:17 ET",
+"throttled": 410,
 "top_boards": 406,
-"top_ok": 370,
+"top_ok": 367,
 "tracked_intern_postings": 19037
 },
 "sigs": {
@@ -8273,5 +8274,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 196
+"sweep_n": 198
 }
