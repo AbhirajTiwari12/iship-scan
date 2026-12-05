@@ -5750,7 +5750,7 @@
 "greenhouse:apolloio": 14,
 "greenhouse:auctane": 6,
 "greenhouse:shein": 14,
-"greenhouse:udemy": 47,
+"greenhouse:udemy": 52,
 "greenhouse:xai": 65,
 "workday:23andme|wd5|23": 4,
 "workday:amplify|wd1|Amplify_Careers": 5,
@@ -5771,24 +5771,26 @@
 "fails_v": 2,
 "last_digest": 1796439664,
 "last_run": {
-"boards": 920,
-"duration_s": 199.6,
+"boards": 5076,
+"duration_s": 378.1,
 "errors": {
-"0": 285,
-"429": 53
+"0": 31,
+"404": 1,
+"429": 1048,
+"503": 2
 },
 "excluded_citizen_only": 0,
-"failed": 338,
+"failed": 1082,
 "immediate": 0,
-"interns": 2409,
-"jobs": 54644,
-"new_alerts": 0,
-"ok": 582,
-"ran_at": "2026-12-04 22:55 ET",
-"throttled": 338,
-"top_boards": 406,
-"top_ok": 397,
-"tracked_intern_postings": 19020
+"interns": 9012,
+"jobs": 182870,
+"new_alerts": 1,
+"ok": 3994,
+"ran_at": "2026-12-04 23:18 ET",
+"throttled": 1081,
+"top_boards": 407,
+"top_ok": 369,
+"tracked_intern_postings": 19026
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7879,6 +7881,7 @@
 "star dental partners|1st float ft line med msl pool rn service shift": 1796149432,
 "starfish space|electrical engineering": 1796340908,
 "starfish space|engineer software": 1796437931,
+"starfish space|engineering software": 1796444282,
 "starkey de mexico s a de c v|engineering systems": 1796332622,
 "starkey|analytics data engineering systems": 1796342597,
 "state of iowa|analytics data visualization": 1796415094,
@@ -8269,5 +8272,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 188
+"sweep_n": 190
 }

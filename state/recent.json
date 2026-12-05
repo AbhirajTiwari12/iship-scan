@@ -52400,5 +52400,24 @@
 "source": "feed:trakker-hardware",
 "id": "fd:trakker-hardware:18722122",
 "_ts": 1796442129
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Starfish Space",
+"posted_at": "2026-12-04 23:05 ET",
+"link": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e",
+"detected_at": "2026-12-04 23:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Tukwila, Washington",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zshah",
+"id": "fd:zshah:ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e",
+"_ts": 1796444282
 }
 ]
