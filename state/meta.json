@@ -5751,7 +5751,7 @@
 "greenhouse:auctane": 10,
 "greenhouse:shein": 14,
 "greenhouse:udemy": 61,
-"greenhouse:xai": 71,
+"greenhouse:xai": 75,
 "workday:23andme|wd5|23": 5,
 "workday:3m|wd1|Search": 6,
 "workday:abb|wd3|external_career_page": 6,
@@ -5765,7 +5765,6 @@
 "workday:analogdevices|wd1|External": 6,
 "workday:aptiv|wd5|aptiv_careers": 6,
 "workday:argonne|wd1|Argonne_Careers": 6,
-"workday:argonne|wd1|EDU_PUB": 6,
 "workday:arrowstreetcapital|wd5|Campus_Careers": 6,
 "workday:astrazeneca|wd3|Careers": 6,
 "workday:att|wd1|ATTCollegeSpecialInvite": 6,
@@ -5972,25 +5971,23 @@
 "last_digest": 1796477421,
 "last_run": {
 "boards": 723,
-"duration_s": 177.2,
+"duration_s": 157.5,
 "errors": {
-"0": 1,
-"403": 1,
 "404": 1,
-"429": 210
+"429": 188
 },
 "excluded_citizen_only": 0,
-"failed": 213,
+"failed": 189,
 "immediate": 0,
-"interns": 3571,
-"jobs": 54433,
-"new_alerts": 0,
-"ok": 510,
-"ran_at": "2026-12-05 09:24 ET",
-"throttled": 211,
+"interns": 3674,
+"jobs": 55278,
+"new_alerts": 1,
+"ok": 534,
+"ran_at": "2026-12-05 09:39 ET",
+"throttled": 188,
 "top_boards": 349,
-"top_ok": 334,
-"tracked_intern_postings": 19082
+"top_ok": 345,
+"tracked_intern_postings": 19085
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6598,7 +6595,7 @@
 "cvs health|applications engineering innovation platform software summer2027 technology undergrad": 1796265105,
 "cvs health|foreign grad international pharmacy": 1796332442,
 "cvs health|grad pharmacy": 1796274146,
-"cvs health|pharmacy": 1796424894,
+"cvs health|pharmacy": 1796481544,
 "cvshealth|analytics consulting corporate services undergraduate": 1796202102,
 "cybernetic labs|engineer software": 1796076870,
 "cybertrust|analyst cybertrust soc": 1796202102,
@@ -8483,5 +8480,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 232
+"sweep_n": 233
 }

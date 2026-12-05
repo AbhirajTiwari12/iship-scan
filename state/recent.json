@@ -52628,5 +52628,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/eightfold-lockheedmartin-996477244133",
 "_ts": 1796472941
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-05 09:39 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NC---Monroe/Pharmacy-Intern_R1005998",
+"detected_at": "2026-12-05 09:39 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "NC - Monroe | IL - Chicago",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1005998",
+"_ts": 1796481544
 }
 ]
