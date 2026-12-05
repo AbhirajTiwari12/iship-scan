@@ -52704,5 +52704,43 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1041057",
 "_ts": 1796482268
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-05 09:57 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Olympia-Fields/Pharmacy-Intern_R1072528",
+"detected_at": "2026-12-05 09:57 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "IL - Olympia Fields | IL - Dekalb | KS - Salina | KS - Wichita | IL - Chicago | NC - Monroe",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1072528",
+"_ts": 1796482640
+},
+{
+"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-05 09:57 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1043783",
+"detected_at": "2026-12-05 09:57 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MO - North Kansas City | MO - Kansas City | SC - Charleston | MO - Lees Summit | MO - Columbia",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1043783",
+"_ts": 1796482640
 }
 ]

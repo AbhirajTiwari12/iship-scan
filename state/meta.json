@@ -5751,7 +5751,7 @@
 "greenhouse:auctane": 10,
 "greenhouse:shein": 14,
 "greenhouse:udemy": 61,
-"greenhouse:xai": 79,
+"greenhouse:xai": 80,
 "workday:23andme|wd5|23": 5,
 "workday:3m|wd1|Search": 6,
 "workday:abb|wd3|external_career_page": 6,
@@ -5913,7 +5913,7 @@
 "workday:ncratleos|wd1|ext_non_usalteos": 6,
 "workday:ncr|wd1|ext_non_us": 6,
 "workday:ngc|wd1|Northrop_Grumman_External_Site": 6,
-"workday:ngc|wd1|northrop_grumman_restricted_site": 10,
+"workday:ngc|wd1|northrop_grumman_restricted_site": 11,
 "workday:nvidia|wd5|NVIDIAExternalCareerSite": 6,
 "workday:nvidia|wd5|nvidiaexternalcareersite": 6,
 "workday:oshkoshcorporation|wd5|Oshkosh": 6,
@@ -5970,24 +5970,25 @@
 "fails_v": 2,
 "last_digest": 1796477421,
 "last_run": {
-"boards": 723,
-"duration_s": 144.2,
+"boards": 4689,
+"duration_s": 438.5,
 "errors": {
+"403": 1,
 "404": 1,
-"429": 176
+"429": 659
 },
 "excluded_citizen_only": 0,
-"failed": 177,
+"failed": 661,
 "immediate": 0,
-"interns": 3665,
-"jobs": 55654,
-"new_alerts": 0,
-"ok": 546,
-"ran_at": "2026-12-05 09:54 ET",
-"throttled": 176,
+"interns": 8965,
+"jobs": 183515,
+"new_alerts": 2,
+"ok": 4028,
+"ran_at": "2026-12-05 09:57 ET",
+"throttled": 659,
 "top_boards": 349,
-"top_ok": 346,
-"tracked_intern_postings": 19093
+"top_ok": 345,
+"tracked_intern_postings": 19109
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6593,9 +6594,9 @@
 "cvs health|analytics consulting corporate services undergraduate": 1796135632,
 "cvs health|applications engineering grad innovation platform software technology": 1796255536,
 "cvs health|applications engineering innovation platform software summer2027 technology undergrad": 1796265105,
-"cvs health|foreign grad international pharmacy": 1796482268,
+"cvs health|foreign grad international pharmacy": 1796482640,
 "cvs health|grad pharmacy": 1796274146,
-"cvs health|pharmacy": 1796482268,
+"cvs health|pharmacy": 1796482640,
 "cvshealth|analytics consulting corporate services undergraduate": 1796202102,
 "cybernetic labs|engineer software": 1796076870,
 "cybertrust|analyst cybertrust soc": 1796202102,
@@ -8480,5 +8481,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 234
+"sweep_n": 235
 }
