@@ -1,20 +1,35 @@
-# Internship digest — Sat Dec 05, 04:48 PM ET
+# Internship digest — Sat Dec 05, 05:30 PM ET
 
-**38 new** since the last digest · 20 more from the past 12h still worth applying to.
+**0 new** since the last digest · 57 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 2 new
+_No new postings since the last digest._
 
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
+
+- **KLA** — [Materials Science & Data Analytics R&D Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463)  
+  Milpitas, CA · posted 2026-12-05 12:42 ET (first seen) · B- · SWE
+- **KLA** — [Software Engineering Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462)  
+  Milpitas, CA · posted 2026-12-05 12:39 ET (first seen) · B- · SWE
+- **KLA** — [Supply Chain Network Optimization Intern](https://kla.wd1.myworkdayjobs.com/UR/job/USA-CA-Milpitas-KLA/Supply-Chain-Network-Optimization-Intern_2643708)  
+  2 Locations · posted 2026-12-05 12:16 ET (first seen) · B- · SWE
+- **KLA** — [Human Resource Intern](https://kla.wd1.myworkdayjobs.com/Search/job/USA-MI-Ann-Arbor-KLA/Human-Resource-Intern_2639645-1)  
+  2 Locations · posted 2026-12-05 11:47 ET (first seen) · B- · General
 - **Raytheon** — [Intern Summer 2027 - Engineering - Agile Software Development - Onsite](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Intern-Summer-2027----Engineering---Agile-Software-Development---Onsite_01884052)  
   East Hartford, CT · posted 2026-12-03 · C · SWE
 - **Raytheon** — [Part Time Co-op - Software Engineer - Remote](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003)  
   Richardson, TX · posted 2026-12-03 · C · SWE · ❔ eligibility unverified
+- **Lockheed Martin** — [Reliability Engineer Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477244133?s=gh-internships-2027)  
+  Orlando, FL · posted 2026-12-04 · C+ · Other Eng · ❔ eligibility unverified
 
-## Group 2 · C- tier (consulting, defense subs, IT services) — 1 new
+### Group 2 · C- tier (consulting, defense subs, IT services)
 
 - **Moog** — [Intern, Quality Engineering](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Quality-Engineering_R-26-19822)  
   Torrance, CA · posted 2026-12-05 16:48 ET (first seen) · C- · Other Eng
 
-## Group 3 · Smaller / lesser-known companies — 34 new
+### Group 3 · Smaller / lesser-known companies
 
 - **IDEMIA** — [Software Engineering Internship - Enrollment and Credentialing Services](https://uscareers-idemia.icims.com/jobs/8647/software-engineering-internship---enrollment-and-credentialing-services/job)  
   Reston, VA · posted 2026-12-05 · SWE · 📍DC
@@ -62,6 +77,8 @@
   Boston, MA · posted 2026-12-04 19:45 ET · SWE
 - **OCLC Careers** — [Software Engineer Summer Intern](https://www.dreamworkhq.com/job/b5cbe768-d1e3-452c-a750-15840e1bc3b3?utm_source=github&utm_campaign=gh-tech-internships)  
   Dublin, OH / Hybrid · posted 2026-12-04 17:51 ET · SWE
+- **Seven Research** — [Machine Learning Engineer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008)  
+  New York · posted 2026-12-05 05:50 ET · AI/ML
 - **Trek Bicycle** — [Software Delivery Intern](https://trekbikes.wd1.myworkdayjobs.com/en-US/trek/job/Waterloo-Wisconsin/Software-Delivery-Intern_Trek116085)  
   Waterloo, WI · posted 2026-12-04 · SWE · ❔ eligibility unverified
 - **EPE Consulting** — [Cybersecurity Intern](https://www.dreamworkhq.com/job/4476361f-fce3-434d-914a-7b72b5a34be7?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -78,6 +95,8 @@
   Cincinnati, Ohio, United States · posted 2026-12-04 19:45 ET · General
 - **OCLC Careers** — [UX Accessibility Intern](https://www.dreamworkhq.com/job/1817dc43-b52d-493c-8cfa-40f4bb27c1b5?utm_source=github&utm_campaign=gh-tech-internships)  
   Dublin, OH / Hybrid · posted 2026-12-04 17:51 ET · General
+- **PVH** — [Business Controller Intern - Calvin Klein & Tommy Hilfiger](https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/Milano/Business-Controller-Intern---Calvin-Klein---Tommy-Hilfiger_R64960-1)  
+  Milano · posted 2026-12-05 12:39 ET (first seen) · General · ❔ eligibility unverified
 - **Cariad** — [Contract - Intern Engineer, I VLA Data / ​No Relocation Assistance, Must Be Able To Start Right Away](https://www.dreamworkhq.com/job/a1b9a987-2853-491f-ae5b-70334d2f2ecf?utm_source=github&utm_campaign=gh-tech-internships)  
   Mountain View, CA · posted 2026-12-05 00:01 ET · Other Eng · ✅ US Person (PR ok)
 - **Sunday** — [Robotics Systems Engineering Intern - Spring 2027](https://www.dreamworkhq.com/job/1134d2a3-366c-4e7f-a1bb-3c5498d0d49b?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -85,38 +104,10 @@
 - **Bloomenergy** — [Data Science Intern, Edge AI / Model Optimization (MS/PhD)](https://www.dreamworkhq.com/job/21e0dbf0-6a8a-4997-99fe-fddc1717d21d?utm_source=github&utm_campaign=gh-tech-internships)  
   San Jose, California · posted 2026-12-04 16:52 ET · AI/ML · PhD
 
-## Group 4 · Big-name non-tech companies with software teams — 1 new
+### Group 4 · Big-name non-tech companies with software teams
 
 - **Nestlé** — [2027 Nespresso Ecommerce Internship](https://www.dreamworkhq.com/job/80f5a241-0c17-4f23-9555-f07ac9a593d0?utm_source=github&utm_campaign=gh-tech-internships)  
   United States · posted 2026-12-04 16:16 ET · G4 · General
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 1 · Prestigious / high-signal (B to C)
-
-- **KLA** — [Materials Science & Data Analytics R&D Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463)  
-  Milpitas, CA · posted 2026-12-05 12:42 ET (first seen) · B- · SWE
-- **KLA** — [Software Engineering Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462)  
-  Milpitas, CA · posted 2026-12-05 12:39 ET (first seen) · B- · SWE
-- **KLA** — [Supply Chain Network Optimization Intern](https://kla.wd1.myworkdayjobs.com/UR/job/USA-CA-Milpitas-KLA/Supply-Chain-Network-Optimization-Intern_2643708)  
-  2 Locations · posted 2026-12-05 12:16 ET (first seen) · B- · SWE
-- **KLA** — [Human Resource Intern](https://kla.wd1.myworkdayjobs.com/Search/job/USA-MI-Ann-Arbor-KLA/Human-Resource-Intern_2639645-1)  
-  2 Locations · posted 2026-12-05 11:47 ET (first seen) · B- · General
-- **Leidos** — [Technical Intern](https://zapply.jobs/l/d/workday-leidos-external-R-00198247?s=gh-internships-2027)  
-  6314 Remote/Teleworker US · posted 2026-12-04 · C · SWE · ❔ eligibility unverified
-- **Lockheed Martin** — [Reliability Engineer Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477244133?s=gh-internships-2027)  
-  Orlando, FL · posted 2026-12-04 · C+ · Other Eng · ❔ eligibility unverified
-
-### Group 3 · Smaller / lesser-known companies
-
-- **Seven Research** — [Machine Learning Engineer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008)  
-  New York · posted 2026-12-05 05:50 ET · AI/ML
-- **PVH** — [Business Controller Intern - Calvin Klein & Tommy Hilfiger](https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/Milano/Business-Controller-Intern---Calvin-Klein---Tommy-Hilfiger_R64960-1)  
-  Milano · posted 2026-12-05 12:39 ET (first seen) · General · ❔ eligibility unverified
-
-### Group 4 · Big-name non-tech companies with software teams
-
 - **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Mullins/Pharmacy-Intern_R1123256)  
   SC - Mullins · posted 2026-12-05 10:44 ET (first seen) · G4 · General
 - **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Mullins/Pharmacy-Intern_R1123256)  

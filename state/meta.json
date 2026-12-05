@@ -5892,23 +5892,26 @@
 "workdaysite:snapchat|wd1|snap": 6
 },
 "fails_v": 2,
-"last_digest": 1796507293,
+"last_digest": 1796509828,
 "last_run": {
 "boards": 796,
-"duration_s": 34.8,
-"errors": {},
+"duration_s": 168.9,
+"errors": {
+"0": 152,
+"429": 76
+},
 "excluded_citizen_only": 0,
-"failed": 0,
+"failed": 228,
 "immediate": 0,
-"interns": 4250,
-"jobs": 64521,
+"interns": 3741,
+"jobs": 56314,
 "new_alerts": 0,
-"ok": 796,
-"ran_at": "2026-12-05 17:13 ET",
-"throttled": 0,
+"ok": 568,
+"ran_at": "2026-12-05 17:30 ET",
+"throttled": 228,
 "top_boards": 369,
-"top_ok": 369,
-"tracked_intern_postings": 19287
+"top_ok": 364,
+"tracked_intern_postings": 19292
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8447,5 +8450,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 252
+"sweep_n": 253
 }
