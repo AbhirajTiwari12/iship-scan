@@ -50747,5 +50747,24 @@
 "source": "workable",
 "id": "wk:digital-control:2A497E0393",
 "_ts": 1796430963
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Teradyne",
+"posted_at": "2026-12-03 11:57 ET",
+"link": "https://go.vansh.nyc/1SU",
+"detected_at": "2026-12-04 19:54 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Tualatin, OR",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "feed:vansh",
+"id": "fd:vansh:70db6464-de61-45b6-862e-fda3e027ecde",
+"_ts": 1796432059
 }
 ]

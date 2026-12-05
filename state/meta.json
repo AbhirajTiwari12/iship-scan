@@ -5771,24 +5771,23 @@
 "fails_v": 2,
 "last_digest": 1796430750,
 "last_run": {
-"boards": 4886,
-"duration_s": 316.0,
+"boards": 5076,
+"duration_s": 390.3,
 "errors": {
-"0": 21,
-"429": 889
+"429": 1004
 },
 "excluded_citizen_only": 0,
-"failed": 910,
-"immediate": 3,
-"interns": 9105,
-"jobs": 182636,
-"new_alerts": 8,
-"ok": 3976,
-"ran_at": "2026-12-04 19:36 ET",
-"throttled": 910,
+"failed": 1004,
+"immediate": 1,
+"interns": 9234,
+"jobs": 185344,
+"new_alerts": 1,
+"ok": 4072,
+"ran_at": "2026-12-04 19:54 ET",
+"throttled": 1004,
 "top_boards": 406,
-"top_ok": 378,
-"tracked_intern_postings": 18810
+"top_ok": 404,
+"tracked_intern_postings": 18818
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7885,6 +7884,7 @@
 "tensordyne|embedded software system": 1796169894,
 "tenstorrent|administrator it systems": 1796151949,
 "teradyne|engineering or software teradyne tualatin": 1796415094,
+"teradyne|engineering software": 1796432059,
 "terrapower|ai developer finance": 1796430963,
 "terrapower|ai developer hr intelligence technology workforce": 1796430963,
 "terrapower|developer digital twin": 1796430963,
@@ -8199,5 +8199,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 175
+"sweep_n": 176
 }
