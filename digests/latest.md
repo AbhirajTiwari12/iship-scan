@@ -1,35 +1,29 @@
-# Internship digest — Sat Dec 05, 10:04 AM ET
+# Internship digest — Sat Dec 05, 11:30 AM ET
 
 **6 new** since the last digest · 17 more from the past 12h still worth applying to.
 
 ## Group 4 · Big-name non-tech companies with software teams — 6 new
 
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Olympia-Fields/Pharmacy-Intern_R1072528)  
-  IL - Olympia Fields | IL - Dekalb | KS - Salina | KS - Wichita | IL -  · posted 2026-12-05 09:57 ET (first seen) · G4 · General
-- **CVS Health** — [Foreign Pharmacy Grad - International Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1043783)  
-  MO - North Kansas City | MO - Kansas City | SC - Charleston | MO - Lee · posted 2026-12-05 09:57 ET (first seen) · G4 · General
-- **CVS Health** — [Foreign Pharmacy Grad - International Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MO---Kansas-City/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1043831)  
-  MO - Kansas City | SC - Charleston | MO - Lees Summit | MO - Columbia · posted 2026-12-05 09:51 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/KS---Salina/Pharmacy-Intern_R1041057)  
-  KS - Salina | KS - Wichita · posted 2026-12-05 09:51 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/IL---Chicago/Pharmacy-Intern_R1009810)  
-  IL - Chicago · posted 2026-12-05 09:42 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NC---Monroe/Pharmacy-Intern_R1005998)  
-  NC - Monroe | IL - Chicago · posted 2026-12-05 09:39 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Mullins/Pharmacy-Intern_R1123256)  
+  SC - Mullins · posted 2026-12-05 10:44 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Mullins/Pharmacy-Intern_R1123256)  
+  SC - Mullins | NC - Fayetteville · posted 2026-12-05 10:26 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NC---Fayetteville/Pharmacy-Intern_R1123248)  
+  NC - Fayetteville · posted 2026-12-05 10:13 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/IL---Olympia-Fields/Pharmacy-Intern_R1072528)  
+  IL - Olympia Fields | IL - Dekalb · posted 2026-12-05 10:07 ET (first seen) · G4 · General
+- **CVS Health** — [Foreign Pharmacy Grad - International Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MO---North-Kansas-City/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1043783)  
+  MO - North Kansas City · posted 2026-12-05 10:07 ET (first seen) · G4 · General
+- **Roche** — [Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666)  
+  Santa Clara, CA · posted 2026-12-03 19:00 ET · G4 · Other Eng
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
-- **Teradyne** — [Analog Circuit Design Intern, Summer 2027 (Teradyne, Agoura Hills, CA)](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Analog-Circuit-Design-Intern%2C-Summer-2027-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1456052100/)  
-  Agoura Hills, CA · posted 2026-12-04 14:12 ET · B- · Hardware/Chips
-- **Teradyne** — [Mixed-Signal and Analog Circuit Design Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA)](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern%2C-Summer-2027%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1456052600/)  
-  Agoura Hills, CA · posted 2026-12-04 14:12 ET · B- · Hardware/Chips
 - **General Dynamics Information Technology** — [Security Technical Intern](https://go.vansh.nyc/1Ta)  
   Windsor Mill, MD · posted 2026-12-04 19:00 ET · C · SWE · 📍VA/MD · ❔ eligibility unverified
-- **Skyworks Solutions** — [Test Engineering Summer Intern (May-Aug '27)](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-%28May-Aug-'27%29-OR-97006/1456189900/)  
-  Hillsboro, OR · posted 2026-12-04 19:13 ET · B- · Other Eng
 - **Leidos** — [Technical Intern](https://zapply.jobs/l/d/workday-leidos-external-R-00198247?s=gh-internships-2027)  
   6314 Remote/Teleworker US · posted 2026-12-04 · C · SWE · ❔ eligibility unverified
 - **Lockheed Martin** — [Reliability Engineer Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477244133?s=gh-internships-2027)  
@@ -46,10 +40,6 @@
 
 - **Seven Research** — [Machine Learning Engineer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008)  
   New York · posted 2026-12-05 05:50 ET · AI/ML
-- **Air Combat Effectiveness Consulting Group** — [AI Application Developer Intern](https://go.vansh.nyc/1T5)  
-  Manchester, NH · posted 2026-12-03 19:00 ET · AI/ML
-- **Starfish Space** — [Software Engineering Intern](https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e)  
-  Tukwila, Washington · posted 2026-12-04 23:05 ET · SWE · ❔ eligibility unverified
 - **Simmons Bank** — [Year-Round Investment Services Intern](https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Jonesboro-AR/Year-Round-Investment-Services-Intern_R115875)  
   Jonesboro, AR · posted 2026-12-05 04:40 ET (first seen) · General
 - **Tarrant Regional Water District** — [Conservation Student Assistant (T017)](https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Conservation-Student-Assistant--T017-_JR100230)  
@@ -63,6 +53,16 @@
 
 ### Group 4 · Big-name non-tech companies with software teams
 
-- **Roche** — [2027 Summer Intern - Sequencing Workflows and Applications](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Sequencing-Workflows-and-Applications_202611-129417)  
-  Pleasanton · posted 2026-12-04 22:19 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Olympia-Fields/Pharmacy-Intern_R1072528)  
+  IL - Olympia Fields | IL - Dekalb | KS - Salina | KS - Wichita | IL -  · posted 2026-12-05 09:57 ET (first seen) · G4 · General
+- **CVS Health** — [Foreign Pharmacy Grad - International Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1043783)  
+  MO - North Kansas City | MO - Kansas City | SC - Charleston | MO - Lee · posted 2026-12-05 09:57 ET (first seen) · G4 · General
+- **CVS Health** — [Foreign Pharmacy Grad - International Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MO---Kansas-City/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1043831)  
+  MO - Kansas City | SC - Charleston | MO - Lees Summit | MO - Columbia · posted 2026-12-05 09:51 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/KS---Salina/Pharmacy-Intern_R1041057)  
+  KS - Salina | KS - Wichita · posted 2026-12-05 09:51 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/IL---Chicago/Pharmacy-Intern_R1009810)  
+  IL - Chicago · posted 2026-12-05 09:42 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NC---Monroe/Pharmacy-Intern_R1005998)  
+  NC - Monroe | IL - Chicago · posted 2026-12-05 09:39 ET (first seen) · G4 · General
 
