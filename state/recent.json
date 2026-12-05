@@ -52932,5 +52932,24 @@
 "source": "workday",
 "id": "wd:pvh:PVH_Careers:R64960",
 "_ts": 1796492340
+},
+{
+"role_title": "Materials Science & Data Analytics R&D Intern",
+"company": "KLA",
+"posted_at": "2026-12-05 12:42 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463",
+"detected_at": "2026-12-05 12:42 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Milpitas, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:kla:UR:2643463",
+"_ts": 1796492568
 }
 ]
