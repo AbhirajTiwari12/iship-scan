@@ -52799,5 +52799,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:d3e4e5ce-da04-4b63-8271-001ce4b0123c",
 "_ts": 1796483261
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-05 10:13 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NC---Fayetteville/Pharmacy-Intern_R1123248",
+"detected_at": "2026-12-05 10:13 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "NC - Fayetteville",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1123248",
+"_ts": 1796483621
 }
 ]
