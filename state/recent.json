@@ -52894,5 +52894,43 @@
 "source": "workday",
 "id": "wd:kla:UR:2643708",
 "_ts": 1796491001
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "KLA",
+"posted_at": "2026-12-05 12:39 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462",
+"detected_at": "2026-12-05 12:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Milpitas, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:kla:UR:2643462",
+"_ts": 1796492340
+},
+{
+"role_title": "Business Controller Intern - Calvin Klein & Tommy Hilfiger",
+"company": "PVH",
+"posted_at": "2026-12-05 12:39 ET (first seen)",
+"link": "https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/Milano/Business-Controller-Intern---Calvin-Klein---Tommy-Hilfiger_R64960-1",
+"detected_at": "2026-12-05 12:39 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Milano",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "workday",
+"id": "wd:pvh:PVH_Careers:R64960",
+"_ts": 1796492340
 }
 ]
