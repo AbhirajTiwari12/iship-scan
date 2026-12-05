@@ -5755,41 +5755,48 @@
 "workday:23andme|wd5|23": 4,
 "workday:amplify|wd1|Amplify_Careers": 5,
 "workday:boarshead|wd1|BHC": 4,
+"workday:canvasinc|wd108|Canvas": 1,
+"workday:cisive|wd108|Cisive": 1,
 "workday:gensler|wd1|genslercareers": 3,
 "workday:gen|wd1|careers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 9,
 "workday:gtsgbu|wd3|Careers": 30,
+"workday:hamiltonlane|wd108|Search": 1,
 "workday:lendingclub|wd1|external": 20,
 "workday:liveramp|wd5|LiveRampCareers": 3,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 10,
+"workday:maryfreebed|wd12|mfb": 1,
 "workday:montrose|wd1|meg": 3,
 "workday:ncino|wd5|nCinoCareers": 3,
+"workday:nc|wd108|NC_Careers": 1,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 6,
 "workday:redfin|wd1|redfin_careers": 6,
+"workday:vantive|wd108|Vantive": 1,
+"workday:verdantas|wd108|Verdantas": 1,
 "workday:vhr-otsuka|wd1|RecorExternal": 3
 },
 "fails_v": 2,
 "last_digest": 1796439664,
 "last_run": {
 "boards": 919,
-"duration_s": 192.3,
+"duration_s": 190.8,
 "errors": {
-"0": 283,
-"429": 125,
-"503": 2
+"0": 40,
+"429": 307,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 410,
+"failed": 348,
 "immediate": 0,
-"interns": 2195,
-"jobs": 52222,
+"interns": 3725,
+"jobs": 56480,
 "new_alerts": 0,
-"ok": 509,
-"ran_at": "2026-12-05 01:17 ET",
-"throttled": 410,
+"ok": 571,
+"ran_at": "2026-12-05 01:47 ET",
+"throttled": 348,
 "top_boards": 406,
-"top_ok": 367,
-"tracked_intern_postings": 19037
+"top_ok": 382,
+"tracked_intern_postings": 19038
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8274,5 +8281,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 198
+"sweep_n": 200
 }
