@@ -50823,5 +50823,24 @@
 "source": "workdaysite",
 "id": "wd:snapchat:snap:H127RI",
 "_ts": 1796435208
+},
+{
+"role_title": "Agentic AI Engineer Intern - Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-04 20:50 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+"detected_at": "2026-12-04 20:50 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "AI/ML",
+"location": "US, CA, Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 106,
+"source": "workday",
+"id": "wd:nvidia:NVIDIAExternalCareerSite:JR2028524",
+"_ts": 1796435410
 }
 ]

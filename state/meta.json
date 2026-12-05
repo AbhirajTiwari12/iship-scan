@@ -5772,23 +5772,23 @@
 "last_digest": 1796430750,
 "last_run": {
 "boards": 919,
-"duration_s": 197.1,
+"duration_s": 206.8,
 "errors": {
-"0": 330,
-"429": 28
+"0": 299,
+"429": 74
 },
 "excluded_citizen_only": 0,
-"failed": 358,
+"failed": 373,
 "immediate": 1,
-"interns": 2359,
-"jobs": 54028,
+"interns": 2300,
+"jobs": 53398,
 "new_alerts": 1,
-"ok": 561,
-"ran_at": "2026-12-04 20:46 ET",
-"throttled": 358,
+"ok": 546,
+"ran_at": "2026-12-04 20:50 ET",
+"throttled": 373,
 "top_boards": 406,
-"top_ok": 392,
-"tracked_intern_postings": 18830
+"top_ok": 394,
+"tracked_intern_postings": 18832
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7334,6 +7334,7 @@
 "nvent|buyer": 1796209196,
 "nvent|engineering mechanical": 1796331585,
 "nvidia|advanced data generation phd research simulation synthetic user": 1796363261,
+"nvidia|agentic ai engineer": 1796435410,
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
 "nvidia|ai developer performance soc technology": 1796305887,
