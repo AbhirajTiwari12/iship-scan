@@ -5771,25 +5771,24 @@
 "fails_v": 2,
 "last_digest": 1796430750,
 "last_run": {
-"boards": 5077,
-"duration_s": 444.0,
+"boards": 919,
+"duration_s": 200.2,
 "errors": {
-"0": 6,
-"404": 2,
-"429": 1041
+"0": 41,
+"429": 317
 },
 "excluded_citizen_only": 0,
-"failed": 1049,
+"failed": 358,
 "immediate": 0,
-"interns": 9141,
-"jobs": 184062,
+"interns": 3847,
+"jobs": 56242,
 "new_alerts": 1,
-"ok": 4028,
-"ran_at": "2026-12-04 20:23 ET",
-"throttled": 1047,
+"ok": 561,
+"ran_at": "2026-12-04 20:30 ET",
+"throttled": 358,
 "top_boards": 406,
-"top_ok": 388,
-"tracked_intern_postings": 18828
+"top_ok": 366,
+"tracked_intern_postings": 18829
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6951,6 +6950,7 @@
 "labcorp|assistant lab": 1796061542,
 "labcorp|associate excellence process": 1796067225,
 "labcorp|bioinformatics scientist": 1796319013,
+"labcorp|lab": 1796434237,
 "labcorp|microbiology": 1796064866,
 "labella associates|architecture": 1796202102,
 "lamb weston|engineering global sustainability": 1796175612,
