@@ -52514,5 +52514,24 @@
 "source": "workday",
 "id": "wd:umiami:UMCareerStaff:R100103717",
 "_ts": 1796463085
+},
+{
+"role_title": "Payer Relations Intern",
+"company": "Tactile Medical",
+"posted_at": "2026-12-03 16:53 ET",
+"link": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009",
+"detected_at": "2026-12-05 04:37 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Minneapolis, MN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:simplify",
+"id": "fd:simplify:04c53469-2eb9-4dfa-9c39-559e2833adfd",
+"_ts": 1796463464
 }
 ]

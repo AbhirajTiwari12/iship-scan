@@ -6084,25 +6084,21 @@
 "fails_v": 2,
 "last_digest": 1796439664,
 "last_run": {
-"boards": 4824,
-"duration_s": 197.1,
-"errors": {
-"403": 2,
-"422": 2,
-"503": 1
-},
+"boards": 668,
+"duration_s": 27.0,
+"errors": {},
 "excluded_citizen_only": 0,
-"failed": 5,
+"failed": 0,
 "immediate": 0,
-"interns": 9857,
-"jobs": 199881,
+"interns": 3915,
+"jobs": 60274,
 "new_alerts": 1,
-"ok": 4819,
-"ran_at": "2026-12-05 04:31 ET",
-"throttled": 1,
+"ok": 668,
+"ran_at": "2026-12-05 04:37 ET",
+"throttled": 0,
 "top_boards": 335,
 "top_ok": 335,
-"tracked_intern_postings": 19058
+"tracked_intern_postings": 19059
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8247,6 +8243,7 @@
 "tactile medical|analytics data enablement": 1796429146,
 "tactile medical|digital engineer firmware": 1796429146,
 "tactile medical|engineer salesforce software": 1796429146,
+"tactile medical|payer relations": 1796463464,
 "takeda|dmpk learning machine program quantitative": 1796305108,
 "talentmanagementsolution|engineer software": 1796080880,
 "tanium|management product": 1796409284,
