@@ -5828,7 +5828,6 @@
 "workday:fiserv|wd5|ext": 6,
 "workday:fmr|wd1|FidelityCareers": 6,
 "workday:fmr|wd1|fidelitycareers": 10,
-"workday:fmr|wd1|targeted": 6,
 "workday:foxfactory|wd1|FOX": 6,
 "workday:fox|wd1|Domestic": 6,
 "workday:gartner|wd5|EXT": 6,
@@ -5960,24 +5959,23 @@
 "fails_v": 2,
 "last_digest": 1796483081,
 "last_run": {
-"boards": 735,
-"duration_s": 174.4,
+"boards": 4701,
+"duration_s": 348.1,
 "errors": {
-"0": 118,
-"429": 73
+"429": 692
 },
 "excluded_citizen_only": 0,
-"failed": 191,
+"failed": 692,
 "immediate": 0,
-"interns": 3701,
-"jobs": 55652,
-"new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-05 10:23 ET",
-"throttled": 191,
+"interns": 9036,
+"jobs": 183493,
+"new_alerts": 1,
+"ok": 4009,
+"ran_at": "2026-12-05 10:26 ET",
+"throttled": 692,
 "top_boards": 350,
-"top_ok": 343,
-"tracked_intern_postings": 19114
+"top_ok": 348,
+"tracked_intern_postings": 19116
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6585,7 +6583,7 @@
 "cvs health|applications engineering innovation platform software summer2027 technology undergrad": 1796265105,
 "cvs health|foreign grad international pharmacy": 1796483261,
 "cvs health|grad pharmacy": 1796274146,
-"cvs health|pharmacy": 1796483621,
+"cvs health|pharmacy": 1796484402,
 "cvshealth|analytics consulting corporate services undergraduate": 1796202102,
 "cybernetic labs|engineer software": 1796076870,
 "cybertrust|analyst cybertrust soc": 1796202102,
@@ -8471,5 +8469,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 236
+"sweep_n": 237
 }
