@@ -52533,5 +52533,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:04c53469-2eb9-4dfa-9c39-559e2833adfd",
 "_ts": 1796463464
+},
+{
+"role_title": "Year-Round Investment Services Intern",
+"company": "Simmons Bank",
+"posted_at": "2026-12-05 04:40 ET (first seen)",
+"link": "https://simmonsbank.wd5.myworkdayjobs.com/SimmonsCareers/job/Jonesboro-AR/Year-Round-Investment-Services-Intern_R115875",
+"detected_at": "2026-12-05 04:40 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Jonesboro, AR",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:simmonsbank:SimmonsCareers:R115875",
+"_ts": 1796463656
+},
+{
+"role_title": "Conservation Student Assistant (T017)",
+"company": "Tarrant Regional Water District",
+"posted_at": "2026-12-05 04:40 ET (first seen)",
+"link": "https://trwd.wd1.myworkdayjobs.com/TRWDCareers/job/Fort-Worth-TX/Conservation-Student-Assistant--T017-_JR100230",
+"detected_at": "2026-12-05 04:40 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Fort Worth, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:trwd:TRWDCareers:JR100230",
+"_ts": 1796463656
 }
 ]
