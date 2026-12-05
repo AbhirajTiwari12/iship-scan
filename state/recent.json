@@ -52457,5 +52457,24 @@
 "source": "feed:quant-scraper",
 "id": "fd:quant-scraper:https://job-boards.greenhouse.io/virtu/jobs/5827302002",
 "_ts": 1796445967
+},
+{
+"role_title": "Security Technical Intern",
+"company": "General Dynamics Information Technology",
+"posted_at": "2026-12-04 19:00 ET",
+"link": "https://go.vansh.nyc/1Ta",
+"detected_at": "2026-12-05 00:12 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Windsor Mill, MD",
+"dc_area": "VA/MD",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:vansh",
+"id": "fd:vansh:14c21807-beeb-442c-b623-ed3382f76efc",
+"_ts": 1796447571
 }
 ]

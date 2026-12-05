@@ -5750,7 +5750,7 @@
 "greenhouse:apolloio": 14,
 "greenhouse:auctane": 6,
 "greenhouse:shein": 14,
-"greenhouse:udemy": 60,
+"greenhouse:udemy": 61,
 "greenhouse:xai": 65,
 "workday:23andme|wd5|23": 4,
 "workday:amplify|wd1|Amplify_Careers": 5,
@@ -5771,26 +5771,25 @@
 "fails_v": 2,
 "last_digest": 1796439664,
 "last_run": {
-"boards": 920,
-"duration_s": 202.4,
+"boards": 5075,
+"duration_s": 378.9,
 "errors": {
-"0": 59,
-"404": 1,
-"429": 314,
-"503": 1
+"0": 13,
+"429": 1048,
+"503": 2
 },
 "excluded_citizen_only": 0,
-"failed": 375,
-"immediate": 0,
-"interns": 3737,
-"jobs": 55507,
-"new_alerts": 0,
-"ok": 545,
-"ran_at": "2026-12-04 23:51 ET",
-"throttled": 374,
-"top_boards": 407,
-"top_ok": 358,
-"tracked_intern_postings": 19033
+"failed": 1063,
+"immediate": 1,
+"interns": 9042,
+"jobs": 183098,
+"new_alerts": 1,
+"ok": 4012,
+"ran_at": "2026-12-05 00:12 ET",
+"throttled": 1063,
+"top_boards": 406,
+"top_ok": 384,
+"tracked_intern_postings": 19036
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6629,6 +6628,7 @@
 "general dynamics information technology|associate assurance quality": 1796318833,
 "general dynamics information technology|development software": 1796312451,
 "general dynamics information technology|enterprise gdit it program": 1796161077,
+"general dynamics information technology|security technical": 1796447571,
 "general dynamics mission systems|analytics data engineering": 1796267502,
 "general dynamics mission systems|asset data enterprise management quality software": 1796224538,
 "general dynamics mission systems|cybersecurity defense resilience": 1796224718,
@@ -8274,5 +8274,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 192
+"sweep_n": 194
 }
