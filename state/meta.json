@@ -5745,9 +5745,9 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 67,
 "ashby:cursor": 61,
 "ashby:limble": 14,
-"ashby:the-robotics-company": 8,
+"ashby:the-robotics-company": 9,
 "greenhouse:abnormalsecurity": 11,
-"greenhouse:apolloio": 12,
+"greenhouse:apolloio": 13,
 "greenhouse:auctane": 6,
 "greenhouse:shein": 14,
 "greenhouse:udemy": 47,
@@ -5772,23 +5772,23 @@
 "last_digest": 1796430750,
 "last_run": {
 "boards": 919,
-"duration_s": 200.2,
+"duration_s": 197.1,
 "errors": {
-"0": 41,
-"429": 317
+"0": 330,
+"429": 28
 },
 "excluded_citizen_only": 0,
 "failed": 358,
-"immediate": 0,
-"interns": 3847,
-"jobs": 56242,
+"immediate": 1,
+"interns": 2359,
+"jobs": 54028,
 "new_alerts": 1,
 "ok": 561,
-"ran_at": "2026-12-04 20:30 ET",
+"ran_at": "2026-12-04 20:46 ET",
 "throttled": 358,
 "top_boards": 406,
-"top_ok": 366,
-"tracked_intern_postings": 18829
+"top_ok": 392,
+"tracked_intern_postings": 18830
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7779,6 +7779,7 @@
 "smiths detection|customer engineer pt reliability": 1796319553,
 "smiths|customer engineer pt reliability": 1796271315,
 "smrt|architectural paid student": 1796305108,
+"snap|research umap": 1796435208,
 "snorkel ai|ai human research systems": 1796090197,
 "snorkel ai|benchmarks environments frontier research": 1796145796,
 "snorkel ai|benchmarks open red research team": 1796088735,
@@ -8202,5 +8203,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 178
+"sweep_n": 179
 }
