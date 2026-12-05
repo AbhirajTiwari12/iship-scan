@@ -51849,5 +51849,24 @@
 "source": "workday",
 "id": "wd:bloomenergy:bloomenergycareers:JR-25612",
 "_ts": 1796437931
+},
+{
+"role_title": "Software Engineer – Observability, Co-op",
+"company": "Ancestry",
+"posted_at": "2026-12-04 21:39 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-ancestry-careers-R003434?s=gh-internships-2027",
+"detected_at": "2026-12-04 21:39 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Draper, Utah",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-ancestry-careers-R003434",
+"_ts": 1796438391
 }
 ]
