@@ -52419,5 +52419,24 @@
 "source": "feed:zshah",
 "id": "fd:zshah:ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e",
 "_ts": 1796444282
+},
+{
+"role_title": "Westerly Engineering Intern RI 02891",
+"company": "AMETEK",
+"posted_at": "2026-12-02",
+"link": "https://zapply.jobs/l/d/successfactors-ametek-1455744200?s=gh-internships-2027",
+"detected_at": "2026-12-04 23:33 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Westerly, US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1455744200",
+"_ts": 1796445192
 }
 ]

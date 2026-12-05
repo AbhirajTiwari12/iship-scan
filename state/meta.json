@@ -5750,8 +5750,9 @@
 "greenhouse:apolloio": 14,
 "greenhouse:auctane": 6,
 "greenhouse:shein": 14,
-"greenhouse:udemy": 53,
+"greenhouse:udemy": 55,
 "greenhouse:xai": 65,
+"oracle:fa-exby-saasfaprod1.fa.ocs.oraclecloud.com|CX_1013": 1,
 "workday:23andme|wd5|23": 4,
 "workday:amplify|wd1|Amplify_Careers": 5,
 "workday:boarshead|wd1|BHC": 4,
@@ -5772,25 +5773,25 @@
 "last_digest": 1796439664,
 "last_run": {
 "boards": 920,
-"duration_s": 186.2,
+"duration_s": 192.4,
 "errors": {
-"0": 66,
+"0": 60,
 "404": 1,
-"429": 337,
+"429": 326,
 "503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 405,
-"immediate": 0,
-"interns": 3619,
-"jobs": 54363,
-"new_alerts": 0,
-"ok": 515,
-"ran_at": "2026-12-04 23:24 ET",
-"throttled": 404,
+"failed": 388,
+"immediate": 1,
+"interns": 3623,
+"jobs": 55080,
+"new_alerts": 1,
+"ok": 532,
+"ran_at": "2026-12-04 23:33 ET",
+"throttled": 387,
 "top_boards": 407,
-"top_ok": 349,
-"tracked_intern_postings": 19026
+"top_ok": 357,
+"tracked_intern_postings": 19028
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5921,6 +5922,7 @@
 "american institutes for research|analytics fellow financing institute medicaid policy": 1796252147,
 "ames construction|engineering": 1796415094,
 "ametek|02745 bedford engineering ma new": 1796210988,
+"ametek|02891 engineering ri westerly": 1796445192,
 "ametek|07645 coining engineering montvale nj": 1796020494,
 "ametek|12498 information ny technology woodstock": 1796020494,
 "ametek|30339 atlanta engineering ga": 1796054974,
@@ -8272,5 +8274,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 190
+"sweep_n": 191
 }
