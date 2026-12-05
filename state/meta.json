@@ -5752,11 +5752,7 @@
 "greenhouse:shein": 14,
 "greenhouse:udemy": 47,
 "greenhouse:xai": 65,
-"oracle:egud.fa.us2.oraclecloud.com|CX_1": 1,
-"oracle:egug.fa.us2.oraclecloud.com|CX_1": 1,
-"oracle:eofe.fa.us2.oraclecloud.com|CX_1001": 1,
-"oracle:fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com|FirstEnergyCareers": 1,
-"oracle:hdjq.fa.us2.oraclecloud.com|CX_1": 1,
+"oracle:ecsr.fa.us2.oraclecloud.com|CX_1": 1,
 "workday:23andme|wd5|23": 4,
 "workday:amplify|wd1|Amplify_Careers": 5,
 "workday:boarshead|wd1|BHC": 4,
@@ -5777,25 +5773,24 @@
 "last_digest": 1796439664,
 "last_run": {
 "boards": 920,
-"duration_s": 201.9,
+"duration_s": 149.4,
 "errors": {
-"0": 40,
-"302": 5,
-"429": 337,
-"503": 3
+"0": 201,
+"429": 29,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 385,
-"immediate": 0,
-"interns": 3660,
-"jobs": 54738,
-"new_alerts": 0,
-"ok": 535,
-"ran_at": "2026-12-04 22:25 ET",
-"throttled": 380,
+"failed": 231,
+"immediate": 3,
+"interns": 3951,
+"jobs": 59725,
+"new_alerts": 3,
+"ok": 689,
+"ran_at": "2026-12-04 22:42 ET",
+"throttled": 231,
 "top_boards": 406,
-"top_ok": 361,
-"tracked_intern_postings": 19005
+"top_ok": 406,
+"tracked_intern_postings": 19020
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7834,6 +7829,7 @@
 "skidmore owings and merrill|architecture": 1796305108,
 "skidmore owings and merrill|computational design": 1796305108,
 "skydio|autonomy engineer hq infrastructure systems tools": 1796145616,
+"skyworks solutions|27 aug engineering may test": 1796442129,
 "smith+nephew|machining": 1796237149,
 "smiths detection|customer engineer pt reliability": 1796319553,
 "smiths|customer engineer pt reliability": 1796271315,
@@ -7949,6 +7945,8 @@
 "tencent|data science": 1796165568,
 "tensordyne|embedded software system": 1796169894,
 "tenstorrent|administrator it systems": 1796151949,
+"teradyne|agoura analog ca circuit design engineering hills mixed signal teradyne": 1796442129,
+"teradyne|agoura analog ca circuit design hills teradyne": 1796442129,
 "teradyne|engineering or software teradyne tualatin": 1796415094,
 "teradyne|engineering software": 1796432059,
 "terrapower|ai developer finance": 1796430963,
@@ -8273,5 +8271,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 186
+"sweep_n": 187
 }
