@@ -52495,5 +52495,24 @@
 "source": "oracle",
 "id": "or:ebxs:CX_2:310259",
 "_ts": 1796456186
+},
+{
+"role_title": "Research Assistant Intern (TEMP)",
+"company": "University of Miami",
+"posted_at": "2026-12-05 04:31 ET (first seen)",
+"link": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Assistant-Intern--TEMP-_R100103717",
+"detected_at": "2026-12-05 04:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Miami, FL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:umiami:UMCareerStaff:R100103717",
+"_ts": 1796463085
 }
 ]
