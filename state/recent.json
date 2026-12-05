@@ -50842,5 +50842,24 @@
 "source": "workday",
 "id": "wd:nvidia:NVIDIAExternalCareerSite:JR2028524",
 "_ts": 1796435410
+},
+{
+"role_title": "Media & Sponsorship New Ventures Internship",
+"company": "Live Nation",
+"posted_at": "2026-12-04 20:53 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94813?s=gh-internships-2027",
+"detected_at": "2026-12-04 20:53 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Hollywood, CA, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94813",
+"_ts": 1796435621
 }
 ]
