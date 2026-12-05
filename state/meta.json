@@ -5808,7 +5808,6 @@
 "workday:ebay|wd5|apply": 6,
 "workday:edwards|wd5|edwardscareers": 6,
 "workday:equifax|wd5|UR_External": 6,
-"workday:equifax|wd5|external": 6,
 "workday:ffive|wd5|f5jobs": 6,
 "workday:fil|wd3|001": 6,
 "workday:fiserv|wd5|ext": 6,
@@ -5820,7 +5819,6 @@
 "workday:gdit|wd5|external_career_site": 18,
 "workday:gehc|wd5|GEHC_ExternalSite": 6,
 "workday:generalmotors|wd5|Careers_GM": 6,
-"workday:genesys|wd1|2_genesys_jobs": 6,
 "workday:genesys|wd1|Genesys": 6,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 10,
@@ -5880,7 +5878,6 @@
 "workday:ngc|wd1|northrop_grumman_restricted_site": 11,
 "workday:nvidia|wd5|NVIDIAExternalCareerSite": 6,
 "workday:nvidia|wd5|nvidiaexternalcareersite": 6,
-"workday:oshkoshcorporation|wd5|Oshkosh": 6,
 "workday:pae|wd1|amentum_careers": 6,
 "workday:paloaltonetworks|wd5|panwexternalcareers": 6,
 "workday:parsons|wd5|Search": 6,
@@ -5889,7 +5886,6 @@
 "workday:priceline|wd1|priceline-collegehiring": 6,
 "workday:rakuten|wd1|RakutenRewards": 6,
 "workday:redfin|wd1|redfin_careers": 6,
-"workday:roberthalf|wd1|ProtivitiNA": 6,
 "workday:roche|wd3|ROG-A2O-GENE": 6,
 "workday:rollsroyce|wd3|professional": 7,
 "workday:sanofi|wd3|SanofiCareers": 6,
@@ -5928,21 +5924,21 @@
 "last_digest": 1796493680,
 "last_run": {
 "boards": 768,
-"duration_s": 183.5,
+"duration_s": 156.1,
 "errors": {
-"429": 191
+"429": 196
 },
 "excluded_citizen_only": 0,
-"failed": 191,
+"failed": 196,
 "immediate": 0,
-"interns": 3671,
-"jobs": 56546,
+"interns": 3669,
+"jobs": 56303,
 "new_alerts": 0,
-"ok": 577,
-"ran_at": "2026-12-05 13:01 ET",
-"throttled": 191,
+"ok": 572,
+"ran_at": "2026-12-05 13:18 ET",
+"throttled": 196,
 "top_boards": 361,
-"top_ok": 359,
+"top_ok": 358,
 "tracked_intern_postings": 19128
 },
 "sigs": {
@@ -8442,5 +8438,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 247
+"sweep_n": 248
 }
