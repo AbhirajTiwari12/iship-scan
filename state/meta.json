@@ -5752,15 +5752,6 @@
 "greenhouse:shein": 14,
 "greenhouse:udemy": 47,
 "greenhouse:xai": 65,
-"icims:careers-axway.icims.com": 1,
-"icims:careers-bandq.icims.com": 1,
-"icims:careers-changegrowlive.icims.com": 1,
-"icims:careers-ideagenuk.icims.com": 1,
-"icims:careers-kingfisher2.icims.com": 1,
-"icims:careers-magnera.icims.com": 1,
-"icims:careers-publicisgroupetest.icims.com": 1,
-"icims:careers-usa-titanmaterials.icims.com": 1,
-"icims:careersus-shure.icims.com": 1,
 "workday:23andme|wd5|23": 4,
 "workday:amplify|wd1|Amplify_Careers": 5,
 "workday:boarshead|wd1|BHC": 4,
@@ -5778,28 +5769,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 3
 },
 "fails_v": 2,
-"last_digest": 1796430750,
+"last_digest": 1796439664,
 "last_run": {
-"boards": 921,
-"duration_s": 154.2,
+"boards": 4886,
+"duration_s": 350.1,
 "errors": {
-"0": 142,
-"404": 1,
-"422": 1,
-"429": 46
+"0": 33,
+"429": 948,
+"503": 22
 },
 "excluded_citizen_only": 0,
-"failed": 190,
+"failed": 1003,
 "immediate": 0,
-"interns": 4173,
-"jobs": 62041,
+"interns": 8755,
+"jobs": 178939,
 "new_alerts": 1,
-"ok": 731,
-"ran_at": "2026-12-04 21:57 ET",
-"throttled": 188,
-"top_boards": 407,
-"top_ok": 404,
-"tracked_intern_postings": 18996
+"ok": 3883,
+"ran_at": "2026-12-04 22:01 ET",
+"throttled": 1003,
+"top_boards": 406,
+"top_ok": 362,
+"tracked_intern_postings": 18997
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7634,6 +7624,7 @@
 "roche|acid d development f gene m nucleic sciences technical therapy": 1796292100,
 "roche|antibody bioconjugation conjugates d expression f m master novel oligonucleotide s strategies thesis": 1796306428,
 "roche|computational csi definition diagnostic informatics lab pathology product rds roche science solution": 1796292100,
+"roche|computational csi diagnostic informatics lab pathology rds roche science solution": 1796439664,
 "roche|computational science": 1796088915,
 "roche|definition multiple product teams": 1796266751,
 "roche|development engineer hardware mechanical systems": 1796292100,
@@ -8274,5 +8265,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 184
+"sweep_n": 185
 }
