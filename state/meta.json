@@ -5811,7 +5811,6 @@
 "workday:genesys|wd1|Genesys": 6,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 10,
-"workday:ghr|wd1|us-emplsv": 6,
 "workday:globalfoundries|wd1|External": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 9,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
@@ -5893,23 +5892,23 @@
 "last_digest": 1796509828,
 "last_run": {
 "boards": 799,
-"duration_s": 159.4,
+"duration_s": 178.0,
 "errors": {
-"0": 9,
-"429": 247
+"0": 205,
+"429": 42
 },
 "excluded_citizen_only": 0,
-"failed": 256,
-"immediate": 0,
-"interns": 3682,
-"jobs": 55577,
-"new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-05 18:09 ET",
-"throttled": 256,
+"failed": 247,
+"immediate": 1,
+"interns": 3613,
+"jobs": 54805,
+"new_alerts": 1,
+"ok": 552,
+"ran_at": "2026-12-05 18:36 ET",
+"throttled": 247,
 "top_boards": 369,
-"top_ok": 352,
-"tracked_intern_postings": 19294
+"top_ok": 360,
+"tracked_intern_postings": 19296
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7100,6 +7099,7 @@
 "kla|development engineer product": 1796185524,
 "kla|digital electron microscopy scanning twin": 1796347215,
 "kla|engineer field service": 1796281100,
+"kla|engineer software": 1796513816,
 "kla|engineering mechanical": 1796055578,
 "kla|engineering quality software": 1796077993,
 "kla|engineering software": 1796492340,
@@ -8449,5 +8449,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 256
+"sweep_n": 258
 }
