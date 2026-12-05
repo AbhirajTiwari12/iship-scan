@@ -52305,5 +52305,24 @@
 "source": "workday",
 "id": "wd:roche:roche-ext:202611-129666",
 "_ts": 1796439664
+},
+{
+"role_title": "AI Application Developer Intern",
+"company": "Air Combat Effectiveness Consulting Group",
+"posted_at": "2026-12-03 19:00 ET",
+"link": "https://go.vansh.nyc/1T5",
+"detected_at": "2026-12-04 22:13 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Manchester, NH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:bb6845af-5dcb-4537-adde-6a73b86628ab",
+"_ts": 1796440397
 }
 ]
