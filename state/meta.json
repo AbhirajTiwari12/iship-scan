@@ -5946,21 +5946,21 @@
 "last_digest": 1796488240,
 "last_run": {
 "boards": 748,
-"duration_s": 152.0,
+"duration_s": 156.1,
 "errors": {
-"429": 217
+"429": 208
 },
 "excluded_citizen_only": 0,
-"failed": 217,
-"immediate": 1,
-"interns": 3590,
-"jobs": 55042,
-"new_alerts": 1,
-"ok": 531,
-"ran_at": "2026-12-05 11:47 ET",
-"throttled": 217,
+"failed": 208,
+"immediate": 0,
+"interns": 3624,
+"jobs": 55414,
+"new_alerts": 0,
+"ok": 540,
+"ran_at": "2026-12-05 11:50 ET",
+"throttled": 208,
 "top_boards": 354,
-"top_ok": 348,
+"top_ok": 352,
 "tracked_intern_postings": 19119
 },
 "sigs": {
