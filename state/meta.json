@@ -5771,24 +5771,23 @@
 "fails_v": 2,
 "last_digest": 1796423768,
 "last_run": {
-"boards": 919,
-"duration_s": 177.4,
+"boards": 5075,
+"duration_s": 420.4,
 "errors": {
-"0": 315,
-"429": 32
+"429": 937
 },
 "excluded_citizen_only": 0,
-"failed": 347,
-"immediate": 1,
-"interns": 2402,
-"jobs": 54271,
-"new_alerts": 1,
-"ok": 572,
-"ran_at": "2026-12-04 18:40 ET",
-"throttled": 347,
+"failed": 937,
+"immediate": 2,
+"interns": 9486,
+"jobs": 188306,
+"new_alerts": 3,
+"ok": 4138,
+"ran_at": "2026-12-04 18:53 ET",
+"throttled": 937,
 "top_boards": 406,
-"top_ok": 405,
-"tracked_intern_postings": 18730
+"top_ok": 401,
+"tracked_intern_postings": 18740
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6751,6 +6750,7 @@
 "ijm|it operations": 1796075807,
 "ijm|philanthropy": 1796075264,
 "iko|engineering reliability": 1796065580,
+"illinois tool works|engineer manufacturing": 1796428388,
 "illinois tool works|engineering quality": 1796411618,
 "imc|analyst research": 1796376761,
 "imeg|acoustic audiovisual consultant indianapolis": 1796048238,
@@ -6992,6 +6992,7 @@
 "llnl|atmospheric earth energy undergraduate": 1796153155,
 "lnw|engineering software": 1796166108,
 "loblaw companies|pharmacy": 1796423303,
+"lockheed martin|ai chain intelligence supply": 1796428388,
 "lockheed martin|applications engineer": 1796200901,
 "lockheed martin|c engineer gn": 1796122194,
 "lockheed martin|college student technical": 1796168322,
@@ -7852,6 +7853,7 @@
 "tc energy|gas operations": 1796148187,
 "td synnex|conversion discovery rep technical": 1796411618,
 "tempur sealy|analytics market": 1796305108,
+"tencent|algorithm large model researcher": 1796428388,
 "tencent|data science": 1796165568,
 "tensordyne|embedded software system": 1796169894,
 "tenstorrent|administrator it systems": 1796151949,
@@ -8163,5 +8165,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 171
+"sweep_n": 172
 }
