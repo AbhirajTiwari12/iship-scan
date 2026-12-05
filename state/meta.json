@@ -5771,24 +5771,24 @@
 "fails_v": 2,
 "last_digest": 1796430750,
 "last_run": {
-"boards": 920,
-"duration_s": 196.5,
+"boards": 4886,
+"duration_s": 316.0,
 "errors": {
-"0": 51,
-"429": 319
+"0": 21,
+"429": 889
 },
 "excluded_citizen_only": 0,
-"failed": 370,
-"immediate": 0,
-"interns": 3774,
-"jobs": 55687,
-"new_alerts": 0,
-"ok": 550,
-"ran_at": "2026-12-04 19:32 ET",
-"throttled": 370,
+"failed": 910,
+"immediate": 3,
+"interns": 9105,
+"jobs": 182636,
+"new_alerts": 8,
+"ok": 3976,
+"ran_at": "2026-12-04 19:36 ET",
+"throttled": 910,
 "top_boards": 406,
-"top_ok": 365,
-"tracked_intern_postings": 18798
+"top_ok": 378,
+"tracked_intern_postings": 18810
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6419,6 +6419,7 @@
 "diamond foundry|device engineering": 1796256397,
 "diamond foundry|end engineering front team": 1796250094,
 "diebold nixdorf|apprentice": 1796375374,
+"digital control|engineering manufacturing": 1796430963,
 "direct agents|ai development": 1796166684,
 "disney|engineering software": 1796173909,
 "dlhcorporation|1552 ai job support technology": 1796415094,
@@ -6699,7 +6700,9 @@
 "honeywell|chemical engineering level master s": 1796173909,
 "honeywell|controls masters project": 1796082606,
 "honeywell|data eng master s": 1796409284,
+"honeywell|data engineer engineering": 1796430963,
 "honeywell|data engineer full masters stack": 1796408163,
+"honeywell|data engineer full stack": 1796430963,
 "honeywell|data engineer phd science": 1796409090,
 "honeywell|development web": 1796061002,
 "honeywell|engineer mechanical": 1796140184,
@@ -7374,6 +7377,7 @@
 "pacific defense|engineer software": 1796342597,
 "pacific defense|engineering mukilteo software wa": 1796344103,
 "pacific defense|engineering software": 1796345057,
+"pacific northwest national laboratory|bio chemical master processing s": 1796430963,
 "pae|dod engineering skillbridge software": 1796165016,
 "palantir|deployed engineer forward government software": 1796281910,
 "palantir|engineer infrastructure production software": 1796281910,
@@ -7765,6 +7769,7 @@
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
 "sk hynix|design ecc engineering": 1796259186,
+"skanska|data": 1796430963,
 "skidmore owings and merrill|architecture": 1796305108,
 "skidmore owings and merrill|computational design": 1796305108,
 "skydio|autonomy engineer hq infrastructure systems tools": 1796145616,
@@ -7880,6 +7885,9 @@
 "tensordyne|embedded software system": 1796169894,
 "tenstorrent|administrator it systems": 1796151949,
 "teradyne|engineering or software teradyne tualatin": 1796415094,
+"terrapower|ai developer finance": 1796430963,
+"terrapower|ai developer hr intelligence technology workforce": 1796430963,
+"terrapower|developer digital twin": 1796430963,
 "tesla|battery design electrical electronics engineer": 1796169894,
 "tesla|cae drive engineer systems": 1796254462,
 "tesla|design electronic engineer engineering systems vehicle": 1796254462,
@@ -8191,5 +8199,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 174
+"sweep_n": 175
 }
