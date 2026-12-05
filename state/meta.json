@@ -5946,22 +5946,22 @@
 "last_digest": 1796488240,
 "last_run": {
 "boards": 748,
-"duration_s": 164.8,
+"duration_s": 152.0,
 "errors": {
-"429": 213
+"429": 217
 },
 "excluded_citizen_only": 0,
-"failed": 213,
-"immediate": 0,
-"interns": 3602,
-"jobs": 55069,
-"new_alerts": 0,
-"ok": 535,
-"ran_at": "2026-12-05 11:30 ET",
-"throttled": 213,
+"failed": 217,
+"immediate": 1,
+"interns": 3590,
+"jobs": 55042,
+"new_alerts": 1,
+"ok": 531,
+"ran_at": "2026-12-05 11:47 ET",
+"throttled": 217,
 "top_boards": 354,
-"top_ok": 345,
-"tracked_intern_postings": 19118
+"top_ok": 348,
+"tracked_intern_postings": 19119
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7131,6 +7131,7 @@
 "kla|engineering mechanical": 1796055578,
 "kla|engineering quality software": 1796077993,
 "kla|engineering systems": 1796411618,
+"kla|human resource": 1796489242,
 "kla|research scientist": 1796141278,
 "kleinfelder|engineering wastewater water": 1796395999,
 "kleinfelder|resources water": 1796316126,
@@ -8455,5 +8456,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 241
+"sweep_n": 242
 }
