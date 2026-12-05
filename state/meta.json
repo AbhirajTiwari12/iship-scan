@@ -5752,9 +5752,6 @@
 "greenhouse:shein": 14,
 "greenhouse:udemy": 61,
 "greenhouse:xai": 65,
-"oracle:eewl.fa.us6.oraclecloud.com|CX": 1,
-"oracle:ejia.fa.us6.oraclecloud.com|CX_1001": 1,
-"oracle:eodq.fa.us6.oraclecloud.com|CX": 1,
 "workday:23andme|wd5|23": 5,
 "workday:3m|wd1|Search": 6,
 "workday:abb|wd3|external_career_page": 6,
@@ -5994,22 +5991,22 @@
 "last_digest": 1796472143,
 "last_run": {
 "boards": 700,
-"duration_s": 159.0,
+"duration_s": 132.1,
 "errors": {
-"429": 142
+"429": 156
 },
 "excluded_citizen_only": 0,
-"failed": 142,
+"failed": 156,
 "immediate": 0,
-"interns": 3700,
-"jobs": 56085,
+"interns": 3678,
+"jobs": 55589,
 "new_alerts": 0,
-"ok": 558,
-"ran_at": "2026-12-05 07:27 ET",
-"throttled": 142,
+"ok": 544,
+"ran_at": "2026-12-05 07:57 ET",
+"throttled": 156,
 "top_boards": 341,
-"top_ok": 340,
-"tracked_intern_postings": 19074
+"top_ok": 341,
+"tracked_intern_postings": 19075
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8502,5 +8499,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 224
+"sweep_n": 226
 }
