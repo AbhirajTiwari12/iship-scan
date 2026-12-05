@@ -5743,7 +5743,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 67,
-"ashby:cursor": 61,
+"ashby:cursor": 62,
 "ashby:limble": 14,
 "ashby:the-robotics-company": 10,
 "greenhouse:abnormalsecurity": 11,
@@ -5752,6 +5752,8 @@
 "greenhouse:shein": 14,
 "greenhouse:udemy": 47,
 "greenhouse:xai": 65,
+"icims:careers-axway.icims.com": 1,
+"icims:careers-magnera.icims.com": 1,
 "workday:23andme|wd5|23": 3,
 "workday:amplify|wd1|Amplify_Careers": 4,
 "workday:boarshead|wd1|BHC": 3,
@@ -5759,7 +5761,7 @@
 "workday:gen|wd1|careers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 7,
 "workday:gtsgbu|wd3|Careers": 30,
-"workday:lendingclub|wd1|external": 7,
+"workday:lendingclub|wd1|external": 8,
 "workday:liveramp|wd5|LiveRampCareers": 3,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 10,
 "workday:montrose|wd1|meg": 2,
@@ -5771,24 +5773,28 @@
 "fails_v": 2,
 "last_digest": 1796430750,
 "last_run": {
-"boards": 919,
-"duration_s": 142.8,
+"boards": 4887,
+"duration_s": 385.8,
 "errors": {
-"0": 272,
-"429": 19
+"0": 5,
+"404": 1,
+"422": 1,
+"429": 817,
+"503": 1,
+"521": 2
 },
 "excluded_citizen_only": 0,
-"failed": 291,
-"immediate": 0,
-"interns": 2560,
-"jobs": 56298,
-"new_alerts": 0,
-"ok": 628,
-"ran_at": "2026-12-04 20:59 ET",
-"throttled": 291,
-"top_boards": 406,
-"top_ok": 406,
-"tracked_intern_postings": 18835
+"failed": 827,
+"immediate": 1,
+"interns": 9227,
+"jobs": 185658,
+"new_alerts": 1,
+"ok": 4060,
+"ran_at": "2026-12-04 21:02 ET",
+"throttled": 823,
+"top_boards": 407,
+"top_ok": 392,
+"tracked_intern_postings": 18838
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6728,6 +6734,7 @@
 "hpe university|associate hpe labs research": 1796355372,
 "hpe university|cloud engagement security": 1796355372,
 "hp|agentic ai focus insight marketing portfolio product strategy": 1796331405,
+"hp|analysis engineering fluidics group modeling thermal": 1796436162,
 "hp|engineering imaging print roles software": 1796353455,
 "hp|engineering personal systems": 1796086198,
 "hubinternational|security vulnerability": 1796305108,
@@ -8205,5 +8212,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 180
+"sweep_n": 181
 }

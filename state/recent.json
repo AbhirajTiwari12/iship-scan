@@ -50861,5 +50861,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-livenation-lnexternalsite-JR-94813",
 "_ts": 1796435621
+},
+{
+"role_title": "Engineering Modeling & Analysis Group Intern: Thermal Fluidics Modeling",
+"company": "HP",
+"posted_at": "2026-12-04 21:02 ET (first seen)",
+"link": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Corvallis-Oregon-United-States-of-America/Engineering-Modeling---Analysis-Group-Intern--Thermal-Fluidics-Modeling_UNI4775-1",
+"detected_at": "2026-12-04 21:02 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Corvallis, Oregon, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:hp:ExternalCareerSite:UNI4775",
+"_ts": 1796436162
 }
 ]
