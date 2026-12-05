@@ -5752,13 +5752,12 @@
 "greenhouse:shein": 14,
 "greenhouse:udemy": 47,
 "greenhouse:xai": 65,
-"oracle:ecsr.fa.us2.oraclecloud.com|CX_1": 1,
 "workday:23andme|wd5|23": 4,
 "workday:amplify|wd1|Amplify_Careers": 5,
 "workday:boarshead|wd1|BHC": 4,
 "workday:gensler|wd1|genslercareers": 3,
 "workday:gen|wd1|careers": 6,
-"workday:globalhr|wd5|Private_Posting_No_TMP": 8,
+"workday:globalhr|wd5|Private_Posting_No_TMP": 9,
 "workday:gtsgbu|wd3|Careers": 30,
 "workday:lendingclub|wd1|external": 20,
 "workday:liveramp|wd5|LiveRampCareers": 3,
@@ -5773,23 +5772,22 @@
 "last_digest": 1796439664,
 "last_run": {
 "boards": 920,
-"duration_s": 149.4,
+"duration_s": 199.6,
 "errors": {
-"0": 201,
-"429": 29,
-"503": 1
+"0": 285,
+"429": 53
 },
 "excluded_citizen_only": 0,
-"failed": 231,
-"immediate": 3,
-"interns": 3951,
-"jobs": 59725,
-"new_alerts": 3,
-"ok": 689,
-"ran_at": "2026-12-04 22:42 ET",
-"throttled": 231,
+"failed": 338,
+"immediate": 0,
+"interns": 2409,
+"jobs": 54644,
+"new_alerts": 0,
+"ok": 582,
+"ran_at": "2026-12-04 22:55 ET",
+"throttled": 338,
 "top_boards": 406,
-"top_ok": 406,
+"top_ok": 397,
 "tracked_intern_postings": 19020
 },
 "sigs": {
@@ -8271,5 +8269,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 187
+"sweep_n": 188
 }
