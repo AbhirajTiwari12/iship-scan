@@ -52837,5 +52837,24 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1123256",
 "_ts": 1796484402
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-05 10:44 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Mullins/Pharmacy-Intern_R1123256",
+"detected_at": "2026-12-05 10:44 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "SC - Mullins",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1123256",
+"_ts": 1796485473
 }
 ]
