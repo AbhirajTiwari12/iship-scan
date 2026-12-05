@@ -52590,5 +52590,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-leidos-external-R-00198247",
 "_ts": 1796464376
+},
+{
+"role_title": "Machine Learning Engineer - Summer Intern",
+"company": "Seven Research",
+"posted_at": "2026-12-05 05:50 ET",
+"link": "https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008",
+"detected_at": "2026-12-05 05:57 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "New York",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "greenhouse",
+"id": "gh:sevenresearch:5503416008",
+"_ts": 1796468245
 }
 ]

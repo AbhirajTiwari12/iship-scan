@@ -6013,23 +6013,24 @@
 "fails_v": 2,
 "last_digest": 1796439664,
 "last_run": {
-"boards": 677,
-"duration_s": 171.9,
+"boards": 4832,
+"duration_s": 323.7,
 "errors": {
-"429": 133
+"429": 826,
+"503": 3
 },
 "excluded_citizen_only": 0,
-"failed": 133,
+"failed": 829,
 "immediate": 0,
-"interns": 3651,
-"jobs": 55638,
-"new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-05 05:34 ET",
-"throttled": 133,
+"interns": 8917,
+"jobs": 182793,
+"new_alerts": 1,
+"ok": 4003,
+"ran_at": "2026-12-05 05:57 ET",
+"throttled": 829,
 "top_boards": 337,
-"top_ok": 336,
-"tracked_intern_postings": 19069
+"top_ok": 337,
+"tracked_intern_postings": 19070
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8004,6 +8005,7 @@
 "seattle sounders fc|educational fc performance reign": 1796076870,
 "seaworldentertainment|it technician": 1796084464,
 "semtech|engineering test": 1796091810,
+"seven research|engineer learning machine": 1796468245,
 "shamrock foods|analytics data engineer": 1796166684,
 "shamrock foods|analytics produce": 1796166684,
 "shamrock foods|analytics sales": 1796166684,
@@ -8520,5 +8522,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 216
+"sweep_n": 218
 }
