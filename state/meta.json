@@ -5752,8 +5752,6 @@
 "greenhouse:shein": 14,
 "greenhouse:udemy": 61,
 "greenhouse:xai": 65,
-"icims:careers-americas.icims.com": 1,
-"icims:careers-gdms.icims.com": 1,
 "workday:23andme|wd5|23": 5,
 "workday:3m|wd1|Search": 6,
 "workday:abbott|wd5|abbottcareers": 6,
@@ -5918,7 +5916,6 @@
 "workday:mars|wd3|external": 6,
 "workday:marvell|wd1|MarvellCareers2": 6,
 "workday:mastercard|wd1|Campus": 6,
-"workday:mastercard|wd1|CorporateCareers": 6,
 "workday:mastercard|wd1|Public_Posting_Site": 8,
 "workday:mcafee|wd1|external": 6,
 "workday:mckesson|wd3|External_Careers": 6,
@@ -5997,7 +5994,6 @@
 "workday:vanguard|wd5|contractors_restricted": 6,
 "workday:vanguard|wd5|vanguard_external": 6,
 "workday:vhr-otsuka|wd1|RecorExternal": 4,
-"workday:visa|wd5|Visa": 6,
 "workday:visa|wd5|visa_talent_portal": 6,
 "workday:workday|wd5|Workday": 6,
 "workday:workday|wd5|Workday_Early_Career": 6,
@@ -6018,24 +6014,22 @@
 "last_digest": 1796439664,
 "last_run": {
 "boards": 677,
-"duration_s": 121.1,
+"duration_s": 171.9,
 "errors": {
-"429": 159,
-"502": 2,
-"503": 2
+"429": 133
 },
 "excluded_citizen_only": 0,
-"failed": 163,
+"failed": 133,
 "immediate": 0,
-"interns": 3552,
-"jobs": 54700,
+"interns": 3651,
+"jobs": 55638,
 "new_alerts": 0,
-"ok": 514,
-"ran_at": "2026-12-05 05:06 ET",
-"throttled": 161,
+"ok": 544,
+"ran_at": "2026-12-05 05:34 ET",
+"throttled": 133,
 "top_boards": 337,
 "top_ok": 336,
-"tracked_intern_postings": 19067
+"tracked_intern_postings": 19069
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8526,5 +8520,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 214
+"sweep_n": 216
 }
