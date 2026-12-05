@@ -5981,23 +5981,22 @@
 "workdaysite:snapchat|wd1|snap": 6
 },
 "fails_v": 2,
-"last_digest": 1796472143,
+"last_digest": 1796477421,
 "last_run": {
-"boards": 708,
-"duration_s": 154.2,
+"boards": 4675,
+"duration_s": 326.2,
 "errors": {
-"403": 1,
-"429": 154
+"429": 725
 },
 "excluded_citizen_only": 0,
-"failed": 155,
+"failed": 725,
 "immediate": 0,
-"interns": 3653,
-"jobs": 55954,
+"interns": 8861,
+"jobs": 181460,
 "new_alerts": 0,
-"ok": 553,
-"ran_at": "2026-12-05 08:27 ET",
-"throttled": 154,
+"ok": 3950,
+"ran_at": "2026-12-05 08:30 ET",
+"throttled": 725,
 "top_boards": 343,
 "top_ok": 342,
 "tracked_intern_postings": 19078
@@ -8493,5 +8492,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 228
+"sweep_n": 229
 }
