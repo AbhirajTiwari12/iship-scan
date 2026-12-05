@@ -52875,5 +52875,24 @@
 "source": "workday",
 "id": "wd:kla:Search:2639645",
 "_ts": 1796489242
+},
+{
+"role_title": "Supply Chain Network Optimization Intern",
+"company": "KLA",
+"posted_at": "2026-12-05 12:16 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/UR/job/USA-CA-Milpitas-KLA/Supply-Chain-Network-Optimization-Intern_2643708",
+"detected_at": "2026-12-05 12:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:kla:UR:2643708",
+"_ts": 1796491001
 }
 ]
