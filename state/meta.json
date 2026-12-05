@@ -5752,7 +5752,9 @@
 "greenhouse:shein": 14,
 "greenhouse:udemy": 61,
 "greenhouse:xai": 65,
-"icims:careers-stonex.icims.com": 1,
+"oracle:eewl.fa.us6.oraclecloud.com|CX": 1,
+"oracle:ejia.fa.us6.oraclecloud.com|CX_1001": 1,
+"oracle:eodq.fa.us6.oraclecloud.com|CX": 1,
 "workday:23andme|wd5|23": 5,
 "workday:3m|wd1|Search": 6,
 "workday:abb|wd3|external_career_page": 6,
@@ -5868,7 +5870,6 @@
 "workday:hpe|wd5|jobsathpe": 6,
 "workday:hp|wd5|ExternalCareerSite": 6,
 "workday:huron|wd1|huroncareers": 6,
-"workday:icf|wd5|icfexternal_career_site": 6,
 "workday:illumina|wd1|illumina-careers": 6,
 "workday:insulet|wd5|insuletcareers": 6,
 "workday:intel|wd1|External": 6,
@@ -5993,23 +5994,21 @@
 "last_digest": 1796472143,
 "last_run": {
 "boards": 700,
-"duration_s": 130.3,
+"duration_s": 159.0,
 "errors": {
-"0": 51,
-"429": 76,
-"503": 1
+"429": 142
 },
 "excluded_citizen_only": 0,
-"failed": 128,
-"immediate": 1,
-"interns": 3691,
-"jobs": 56472,
-"new_alerts": 1,
-"ok": 572,
-"ran_at": "2026-12-05 07:15 ET",
-"throttled": 128,
+"failed": 142,
+"immediate": 0,
+"interns": 3700,
+"jobs": 56085,
+"new_alerts": 0,
+"ok": 558,
+"ran_at": "2026-12-05 07:27 ET",
+"throttled": 142,
 "top_boards": 341,
-"top_ok": 341,
+"top_ok": 340,
 "tracked_intern_postings": 19074
 },
 "sigs": {
@@ -8503,5 +8502,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 223
+"sweep_n": 224
 }
