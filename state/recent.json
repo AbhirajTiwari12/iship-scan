@@ -52476,5 +52476,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:14c21807-beeb-442c-b623-ed3382f76efc",
 "_ts": 1796447571
+},
+{
+"role_title": "Aviation - Intern",
+"company": "Michael Baker International",
+"posted_at": "2026-12-05",
+"link": "https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310259",
+"detected_at": "2026-12-05 02:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Nashville, TN, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:ebxs:CX_2:310259",
+"_ts": 1796456186
 }
 ]
