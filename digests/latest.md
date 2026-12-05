@@ -1,40 +1,32 @@
-# Internship digest — Sat Dec 05, 11:30 AM ET
+# Internship digest — Sat Dec 05, 01:01 PM ET
 
-**6 new** since the last digest · 17 more from the past 12h still worth applying to.
+**5 new** since the last digest · 20 more from the past 12h still worth applying to.
 
-## Group 4 · Big-name non-tech companies with software teams — 6 new
+## Group 1 · Prestigious / high-signal (B to C) — 4 new
 
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Mullins/Pharmacy-Intern_R1123256)  
-  SC - Mullins · posted 2026-12-05 10:44 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Mullins/Pharmacy-Intern_R1123256)  
-  SC - Mullins | NC - Fayetteville · posted 2026-12-05 10:26 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NC---Fayetteville/Pharmacy-Intern_R1123248)  
-  NC - Fayetteville · posted 2026-12-05 10:13 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/IL---Olympia-Fields/Pharmacy-Intern_R1072528)  
-  IL - Olympia Fields | IL - Dekalb · posted 2026-12-05 10:07 ET (first seen) · G4 · General
-- **CVS Health** — [Foreign Pharmacy Grad - International Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MO---North-Kansas-City/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1043783)  
-  MO - North Kansas City · posted 2026-12-05 10:07 ET (first seen) · G4 · General
-- **Roche** — [Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666)  
-  Santa Clara, CA · posted 2026-12-03 19:00 ET · G4 · Other Eng
+- **KLA** — [Materials Science & Data Analytics R&D Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Materials-Science---Data-Analytics-R-D-Intern_2643463)  
+  Milpitas, CA · posted 2026-12-05 12:42 ET (first seen) · B- · SWE
+- **KLA** — [Software Engineering Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462)  
+  Milpitas, CA · posted 2026-12-05 12:39 ET (first seen) · B- · SWE
+- **KLA** — [Supply Chain Network Optimization Intern](https://kla.wd1.myworkdayjobs.com/UR/job/USA-CA-Milpitas-KLA/Supply-Chain-Network-Optimization-Intern_2643708)  
+  2 Locations · posted 2026-12-05 12:16 ET (first seen) · B- · SWE
+- **KLA** — [Human Resource Intern](https://kla.wd1.myworkdayjobs.com/Search/job/USA-MI-Ann-Arbor-KLA/Human-Resource-Intern_2639645-1)  
+  2 Locations · posted 2026-12-05 11:47 ET (first seen) · B- · General
+
+## Group 3 · Smaller / lesser-known companies — 1 new
+
+- **PVH** — [Business Controller Intern - Calvin Klein & Tommy Hilfiger](https://pvh.wd1.myworkdayjobs.com/PVH_Careers/job/Milano/Business-Controller-Intern---Calvin-Klein---Tommy-Hilfiger_R64960-1)  
+  Milano · posted 2026-12-05 12:39 ET (first seen) · General · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
-- **General Dynamics Information Technology** — [Security Technical Intern](https://go.vansh.nyc/1Ta)  
-  Windsor Mill, MD · posted 2026-12-04 19:00 ET · C · SWE · 📍VA/MD · ❔ eligibility unverified
 - **Leidos** — [Technical Intern](https://zapply.jobs/l/d/workday-leidos-external-R-00198247?s=gh-internships-2027)  
   6314 Remote/Teleworker US · posted 2026-12-04 · C · SWE · ❔ eligibility unverified
 - **Lockheed Martin** — [Reliability Engineer Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477244133?s=gh-internships-2027)  
   Orlando, FL · posted 2026-12-04 · C+ · Other Eng · ❔ eligibility unverified
-- **AMETEK** — [Westerly Engineering Intern RI 02891](https://zapply.jobs/l/d/successfactors-ametek-1455744200?s=gh-internships-2027)  
-  Westerly, US · posted 2026-12-02 · C · Other Eng · ❔ eligibility unverified
-
-### Group 0 · Reach (A+ to B+)
-
-- **Virtu Financial** — [Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002)  
-  New York · posted 2026-12-04 · B+ · Quant
 
 ### Group 3 · Smaller / lesser-known companies
 
@@ -53,6 +45,16 @@
 
 ### Group 4 · Big-name non-tech companies with software teams
 
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Mullins/Pharmacy-Intern_R1123256)  
+  SC - Mullins · posted 2026-12-05 10:44 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Mullins/Pharmacy-Intern_R1123256)  
+  SC - Mullins | NC - Fayetteville · posted 2026-12-05 10:26 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NC---Fayetteville/Pharmacy-Intern_R1123248)  
+  NC - Fayetteville · posted 2026-12-05 10:13 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/IL---Olympia-Fields/Pharmacy-Intern_R1072528)  
+  IL - Olympia Fields | IL - Dekalb · posted 2026-12-05 10:07 ET (first seen) · G4 · General
+- **CVS Health** — [Foreign Pharmacy Grad - International Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MO---North-Kansas-City/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1043783)  
+  MO - North Kansas City · posted 2026-12-05 10:07 ET (first seen) · G4 · General
 - **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Olympia-Fields/Pharmacy-Intern_R1072528)  
   IL - Olympia Fields | IL - Dekalb | KS - Salina | KS - Wichita | IL -  · posted 2026-12-05 09:57 ET (first seen) · G4 · General
 - **CVS Health** — [Foreign Pharmacy Grad - International Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MO---North-Kansas-City/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1043783)  
@@ -65,4 +67,6 @@
   IL - Chicago · posted 2026-12-05 09:42 ET (first seen) · G4 · General
 - **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NC---Monroe/Pharmacy-Intern_R1005998)  
   NC - Monroe | IL - Chicago · posted 2026-12-05 09:39 ET (first seen) · G4 · General
+- **Roche** — [Computational Science and Informatics Intern - Computational Science and Informatics - Pathology Lab Solution](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Santa-Clara/XMLNAME-2027-Summer-Intern---Roche-Diagnostic-Solution--RDS---Computational-Science-and-Informatics--CSI----Pathology-Lab-Solution_202611-129666)  
+  Santa Clara, CA · posted 2026-12-03 19:00 ET · G4 · Other Eng
 
