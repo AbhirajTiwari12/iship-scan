@@ -5809,7 +5809,6 @@
 "workday:circlek|wd3|circlekstorejobs": 6,
 "workday:circle|wd1|Circle": 6,
 "workday:cisco|wd5|Cisco_Careers": 6,
-"workday:citi|wd5|2": 6,
 "workday:citi|wd5|Citi_Early_Careers_Events_Site": 6,
 "workday:citjpl|wd5|Jobs": 6,
 "workday:cloudera|wd5|external_career": 6,
@@ -5851,7 +5850,7 @@
 "workday:genesys|wd1|2_genesys_jobs": 6,
 "workday:genesys|wd1|Genesys": 6,
 "workday:gensler|wd1|genslercareers": 4,
-"workday:gen|wd1|careers": 6,
+"workday:gen|wd1|careers": 10,
 "workday:gevernova|wd5|only_confidential_executive_recruiting": 6,
 "workday:ghr|wd1|Lateral-US": 6,
 "workday:ghr|wd1|us-emplsv": 6,
@@ -5880,7 +5879,6 @@
 "workday:kbr|wd5|kbr_careers": 6,
 "workday:kla|wd1|AnnArbor": 6,
 "workday:kla|wd1|Search": 6,
-"workday:kla|wd1|UR": 6,
 "workday:kla|wd1|annarbor": 6,
 "workday:kla|wd1|search": 6,
 "workday:kone|wd3|careers": 6,
@@ -5888,10 +5886,8 @@
 "workday:kyndryl|wd5|KyndrylProfessionalCareers": 6,
 "workday:latticesemi|wd5|latticesemiconductorscareers": 10,
 "workday:leidos|wd5|External": 6,
-"workday:leidos|wd5|external": 6,
 "workday:lendingclub|wd1|external": 20,
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
-"workday:littelfuse|wd1|Littelfuse-University-Relations": 6,
 "workday:liveramp|wd5|LiveRampCareers": 4,
 "workday:logitech|wd5|Logitech": 6,
 "workday:lumentum|wd5|LITE": 6,
@@ -5899,7 +5895,6 @@
 "workday:marmon|wd501|Marmon_MSIP_Internships": 10,
 "workday:mars|wd3|external": 6,
 "workday:marvell|wd1|MarvellCareers2": 6,
-"workday:mastercard|wd1|Campus": 6,
 "workday:mastercard|wd1|Public_Posting_Site": 8,
 "workday:mcafee|wd1|external": 6,
 "workday:mckesson|wd3|External_Careers": 6,
@@ -5947,7 +5942,6 @@
 "workday:rollsroyce|wd3|professional": 7,
 "workday:sanofi|wd3|SanofiCareers": 6,
 "workday:sec|wd3|Samsung_Careers": 6,
-"workday:shell|wd3|ShellCareers": 6,
 "workday:sifive|wd1|sifivecareers": 6,
 "workday:silabs|wd1|SiliconlabsCareers": 6,
 "workday:snapchat|wd1|snap": 6,
@@ -5984,29 +5978,29 @@
 "workdaysite:guidewire|wd5|external": 6,
 "workdaysite:magna|wd3|Magna": 6,
 "workdaysite:mdlz|wd3|External": 23,
-"workdaysite:microchiphr|wd5|External": 6,
 "workdaysite:snapchat|wd1|snap": 6
 },
 "fails_v": 2,
 "last_digest": 1796472143,
 "last_run": {
-"boards": 700,
-"duration_s": 132.1,
+"boards": 708,
+"duration_s": 154.2,
 "errors": {
-"429": 156
+"403": 1,
+"429": 154
 },
 "excluded_citizen_only": 0,
-"failed": 156,
+"failed": 155,
 "immediate": 0,
-"interns": 3678,
-"jobs": 55589,
+"interns": 3653,
+"jobs": 55954,
 "new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-05 07:57 ET",
-"throttled": 156,
-"top_boards": 341,
-"top_ok": 341,
-"tracked_intern_postings": 19075
+"ok": 553,
+"ran_at": "2026-12-05 08:27 ET",
+"throttled": 154,
+"top_boards": 343,
+"top_ok": 342,
+"tracked_intern_postings": 19078
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8499,5 +8493,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 226
+"sweep_n": 228
 }
