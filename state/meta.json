@@ -5831,7 +5831,7 @@
 "workday:globalfoundries|wd1|External": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 9,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 43,
+"workday:gtsgbu|wd3|Careers": 45,
 "workday:guidewire|wd5|external": 6,
 "workday:harman|wd3|HARMAN": 6,
 "workday:hpe|wd5|jobsathpe": 6,
@@ -5933,21 +5933,22 @@
 "last_digest": 1796488240,
 "last_run": {
 "boards": 759,
-"duration_s": 58.4,
+"duration_s": 56.2,
 "errors": {
-"403": 1
+"403": 1,
+"429": 1
 },
 "excluded_citizen_only": 0,
-"failed": 1,
-"immediate": 1,
-"interns": 4100,
-"jobs": 63089,
-"new_alerts": 1,
-"ok": 758,
-"ran_at": "2026-12-05 12:42 ET",
-"throttled": 0,
+"failed": 2,
+"immediate": 0,
+"interns": 4073,
+"jobs": 63054,
+"new_alerts": 0,
+"ok": 757,
+"ran_at": "2026-12-05 12:48 ET",
+"throttled": 1,
 "top_boards": 357,
-"top_ok": 357,
+"top_ok": 356,
 "tracked_intern_postings": 19128
 },
 "sigs": {
