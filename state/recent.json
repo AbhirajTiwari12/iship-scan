@@ -52438,5 +52438,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1455744200",
 "_ts": 1796445192
+},
+{
+"role_title": "Internship - Trading Operations Analyst",
+"company": "Virtu Financial",
+"posted_at": "2026-12-04",
+"link": "https://job-boards.greenhouse.io/virtu/jobs/5827302002",
+"detected_at": "2026-12-04 23:46 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Quant",
+"location": "New York",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 93,
+"source": "feed:quant-scraper",
+"id": "fd:quant-scraper:https://job-boards.greenhouse.io/virtu/jobs/5827302002",
+"_ts": 1796445967
 }
 ]
