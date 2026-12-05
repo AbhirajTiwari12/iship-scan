@@ -5771,24 +5771,24 @@
 "fails_v": 2,
 "last_digest": 1796423768,
 "last_run": {
-"boards": 920,
-"duration_s": 219.7,
+"boards": 5076,
+"duration_s": 393.9,
 "errors": {
-"0": 48,
-"429": 313
+"0": 39,
+"429": 1056
 },
 "excluded_citizen_only": 0,
-"failed": 361,
+"failed": 1095,
 "immediate": 1,
-"interns": 3868,
-"jobs": 55993,
-"new_alerts": 3,
-"ok": 559,
-"ran_at": "2026-12-04 19:12 ET",
-"throttled": 361,
+"interns": 9065,
+"jobs": 182412,
+"new_alerts": 1,
+"ok": 3981,
+"ran_at": "2026-12-04 19:25 ET",
+"throttled": 1095,
 "top_boards": 406,
-"top_ok": 368,
-"tracked_intern_postings": 18796
+"top_ok": 360,
+"tracked_intern_postings": 18797
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5947,6 +5947,7 @@
 "apple|analog design ic or rf student working": 1795999879,
 "applied fluid power|": 1796314932,
 "applied materials|austin bachelor designer instructional s systems tx": 1796248580,
+"applied materials|bachelor ca clara line management product s santa": 1796430353,
 "applied materials|bachelor college degree engineer field graduate locations multiple new program rotational s service": 1796319193,
 "applied materials|bachelor college degree engineer field graduate new program rotational s service": 1796393550,
 "applied materials|ca clara electrical engineer part phd santa time": 1796233808,
@@ -8190,5 +8191,5 @@
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 173
+"sweep_n": 174
 }
