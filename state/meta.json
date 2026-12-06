@@ -5748,7 +5748,7 @@
 "ashby:the-robotics-company": 14,
 "greenhouse:abnormalsecurity": 11,
 "greenhouse:apolloio": 18,
-"greenhouse:auctane": 13,
+"greenhouse:auctane": 14,
 "greenhouse:hankooktireamericacorp": 6,
 "greenhouse:lucidbots": 6,
 "greenhouse:shein": 18,
@@ -5820,24 +5820,25 @@
 "fails_v": 2,
 "last_digest": 1796526068,
 "last_run": {
-"boards": 875,
-"duration_s": 176.9,
+"boards": 4836,
+"duration_s": 314.1,
 "errors": {
-"0": 29,
-"429": 288
+"0": 14,
+"404": 1,
+"429": 859
 },
 "excluded_citizen_only": 0,
-"failed": 317,
-"immediate": 0,
-"interns": 3424,
-"jobs": 55853,
-"new_alerts": 0,
-"ok": 558,
-"ran_at": "2026-12-06 02:51 ET",
-"throttled": 317,
+"failed": 874,
+"immediate": 2,
+"interns": 8622,
+"jobs": 181938,
+"new_alerts": 2,
+"ok": 3962,
+"ran_at": "2026-12-06 02:54 ET",
+"throttled": 873,
 "top_boards": 396,
-"top_ok": 362,
-"tracked_intern_postings": 19308
+"top_ok": 370,
+"tracked_intern_postings": 19310
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7741,9 +7742,11 @@
 "rocket mortgage|philanthropy research": 1796318833,
 "rocket mortgage|print technician": 1796223662,
 "rocket mortgage|servicing": 1796144546,
+"rockwell automation|dec embedded engineer jun software": 1796543694,
 "rockwell automation|design engineer mechanical": 1796014788,
 "rockwell automation|development firmware software test": 1796318833,
 "rockwell automation|digital management product": 1796424156,
+"rockwell automation|electrical engineering": 1796543694,
 "rockwell automation|engineer hardware motion power": 1796081814,
 "rockwell automation|engineering hardware motion power": 1796063363,
 "rodriguez services|engineer full software stack": 1796152669,
@@ -8380,5 +8383,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 292
+"sweep_n": 293
 }
