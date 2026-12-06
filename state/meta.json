@@ -5745,15 +5745,14 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 67,
 "ashby:cursor": 75,
 "ashby:limble": 14,
-"ashby:the-robotics-company": 12,
+"ashby:the-robotics-company": 14,
 "greenhouse:abnormalsecurity": 11,
-"greenhouse:apolloio": 16,
+"greenhouse:apolloio": 18,
 "greenhouse:auctane": 10,
 "greenhouse:shein": 18,
 "greenhouse:udemy": 61,
 "greenhouse:xai": 80,
 "workday:23andme|wd5|23": 6,
-"workday:aep|wd1|AEPCareerSite": 6,
 "workday:allegromicro|wd5|allegrocareers": 6,
 "workday:amat|wd1|External": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5861,22 +5860,22 @@
 "last_digest": 1796517226,
 "last_run": {
 "boards": 832,
-"duration_s": 198.4,
+"duration_s": 179.4,
 "errors": {
-"0": 20,
-"429": 256
+"0": 165,
+"429": 76
 },
 "excluded_citizen_only": 0,
-"failed": 276,
+"failed": 241,
 "immediate": 0,
-"interns": 3553,
-"jobs": 55592,
+"interns": 3625,
+"jobs": 56864,
 "new_alerts": 0,
-"ok": 556,
-"ran_at": "2026-12-05 20:30 ET",
-"throttled": 276,
+"ok": 591,
+"ran_at": "2026-12-05 20:58 ET",
+"throttled": 241,
 "top_boards": 383,
-"top_ok": 357,
+"top_ok": 381,
 "tracked_intern_postings": 19304
 },
 "sigs": {
@@ -8419,5 +8418,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 266
+"sweep_n": 268
 }
