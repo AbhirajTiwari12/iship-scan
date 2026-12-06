@@ -5753,7 +5753,7 @@
 "greenhouse:lucidbots": 6,
 "greenhouse:shein": 18,
 "greenhouse:udemy": 76,
-"greenhouse:xai": 96,
+"greenhouse:xai": 97,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:analogdevices|wd1|External": 6,
@@ -5809,25 +5809,25 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796563896,
+"last_digest": 1796569239,
 "last_run": {
-"boards": 883,
-"duration_s": 74.5,
+"boards": 881,
+"duration_s": 197.8,
 "errors": {
-"403": 1,
-"404": 1
+"0": 34,
+"429": 302
 },
 "excluded_citizen_only": 0,
-"failed": 2,
+"failed": 336,
 "immediate": 0,
-"interns": 4028,
-"jobs": 67235,
-"new_alerts": 1,
-"ok": 881,
-"ran_at": "2026-12-06 09:54 ET",
-"throttled": 0,
-"top_boards": 396,
-"top_ok": 395,
+"interns": 3322,
+"jobs": 55097,
+"new_alerts": 0,
+"ok": 545,
+"ran_at": "2026-12-06 10:00 ET",
+"throttled": 336,
+"top_boards": 395,
+"top_ok": 365,
 "tracked_intern_postings": 19343
 },
 "sigs": {

@@ -1,26 +1,38 @@
-# Internship digest — Sun Dec 06, 08:31 AM ET
+# Internship digest — Sun Dec 06, 10:00 AM ET
 
-**3 new** since the last digest · 15 more from the past 12h still worth applying to.
-
-## Group 1 · Prestigious / high-signal (B to C) — 2 new
-
-- **Tencent** — [Game Engineer (Intern)](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Game-Engineer--Intern-_R107485-1)  
-  location n/a · posted 2026-12-06 07:26 ET (first seen) · B · SWE
-- **Intel** — [GPU Compiler Engineering Intern](https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-internships-2027)  
-  Oregon Hillsboro · posted 2026-12-06 07:44 ET (first seen) · B- · SWE · ❔ eligibility unverified
+**7 new** since the last digest · 18 more from the past 12h still worth applying to.
 
 ## Group 3 · Smaller / lesser-known companies — 1 new
 
-- **Capital Blue Cross** — [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx)  
-  Harrisburg, PA · posted 2026-12-05 19:00 ET · AI/ML
+- **Hilb Group** — [Property & Casualty Intern](https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Louisville-KY/Property---Casualty-Intern_JR100954)  
+  Louisville KY · posted 2026-12-06 09:34 ET (first seen) · General
+
+## Group 4 · Big-name non-tech companies with software teams — 6 new
+
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Fort-Mill/Pharmacy-Intern_R1123582)  
+  SC - Fort Mill · posted 2026-12-06 09:54 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Saint-George/Pharmacy-Intern_R1123581)  
+  SC - Saint George · posted 2026-12-06 09:51 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Santee/Pharmacy-Intern_R1123578)  
+  SC - Santee · posted 2026-12-06 09:48 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Sumter/Pharmacy-Intern_R1123577)  
+  SC - Sumter · posted 2026-12-06 09:45 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Sumter/Pharmacy-Intern_R1123577)  
+  SC - Sumter · posted 2026-12-06 09:42 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Saluda/Pharmacy-Intern_R1123576)  
+  SC - Saluda · posted 2026-12-06 09:39 ET (first seen) · G4 · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
+- **Tencent** — [Game Engineer (Intern)](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Game-Engineer--Intern-_R107485-1)  
+  location n/a · posted 2026-12-06 07:26 ET (first seen) · B · SWE
 - **Skyworks** — [Test Engineer Intern](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors)  
   United States · posted 2026-12-04 21:12 ET · B- · Hardware/Chips
+- **Intel** — [GPU Compiler Engineering Intern](https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-internships-2027)  
+  Oregon Hillsboro · posted 2026-12-06 07:44 ET (first seen) · B- · SWE · ❔ eligibility unverified
 - **Intel** — [GPU Compiler Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517)  
   Hillsboro, OR | Folsom, CA · posted 2026-12-05 19:00 ET · B- · SWE · ❔ eligibility unverified
 - **Marvell** — [Software/Firmware Engineering Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Software-Firmware-Engineering_2604496)  
@@ -42,6 +54,8 @@
 
 ### Group 3 · Smaller / lesser-known companies
 
+- **Capital Blue Cross** — [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx)  
+  Harrisburg, PA · posted 2026-12-05 19:00 ET · AI/ML
 - **Rockwellautomation** — [Co-op, Embedded Software Engineer (Jun - Dec 2027)](https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1)  
   United States of America Mayfield Heights · posted 2026-12-06 · Embedded/Firmware
 - **RGA Reinsurance Company** — [Global Technology Intern](https://go.vansh.nyc/1Tr)  
