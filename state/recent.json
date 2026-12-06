@@ -54205,5 +54205,43 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1123582",
 "_ts": 1796568870
+},
+{
+"role_title": "Intern Physical Design Engineer",
+"company": "Cadence Design Systems",
+"posted_at": "2026-12-06 11:00 ET (first seen)",
+"link": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57430",
+"detected_at": "2026-12-06 11:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "Nanjing",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:cadence:External_Careers:R57430",
+"_ts": 1796572829
+},
+{
+"role_title": "Intern Design Engineering",
+"company": "Cadence Design Systems",
+"posted_at": "2026-12-06 11:00 ET (first seen)",
+"link": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1",
+"detected_at": "2026-12-06 11:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Nanjing",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "workday",
+"id": "wd:cadence:External_Careers:R57429",
+"_ts": 1796572829
 }
 ]

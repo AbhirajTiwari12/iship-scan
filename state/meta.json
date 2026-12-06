@@ -5811,24 +5811,24 @@
 "fails_v": 2,
 "last_digest": 1796569239,
 "last_run": {
-"boards": 881,
-"duration_s": 200.5,
+"boards": 4843,
+"duration_s": 352.4,
 "errors": {
-"0": 28,
-"429": 294
+"0": 15,
+"429": 856
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 0,
-"interns": 3334,
-"jobs": 55641,
-"new_alerts": 0,
-"ok": 559,
-"ran_at": "2026-12-06 10:56 ET",
-"throttled": 322,
+"failed": 871,
+"immediate": 2,
+"interns": 8597,
+"jobs": 182073,
+"new_alerts": 2,
+"ok": 3972,
+"ran_at": "2026-12-06 11:00 ET",
+"throttled": 871,
 "top_boards": 395,
-"top_ok": 365,
-"tracked_intern_postings": 19346
+"top_ok": 372,
+"tracked_intern_postings": 19349
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6238,6 +6238,8 @@
 "caci|engineering": 1796051673,
 "caci|engineering rf systems": 1796056146,
 "cadence design systems|ai associate marketing transformation": 1796058959,
+"cadence design systems|design engineer physical": 1796572829,
+"cadence design systems|design engineering": 1796572829,
 "cadence design systems|digital verification": 1796405689,
 "cadence design systems|engineer physical security": 1796402224,
 "cadence design systems|qtm": 1796067225,
@@ -8385,5 +8387,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 326
+"sweep_n": 327
 }
