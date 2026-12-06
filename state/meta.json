@@ -5813,23 +5813,23 @@
 "last_digest": 1796526068,
 "last_run": {
 "boards": 880,
-"duration_s": 180.4,
+"duration_s": 214.7,
 "errors": {
-"0": 32,
-"429": 302
+"0": 30,
+"429": 283
 },
 "excluded_citizen_only": 0,
-"failed": 334,
-"immediate": 0,
-"interns": 3221,
-"jobs": 55265,
-"new_alerts": 0,
-"ok": 546,
-"ran_at": "2026-12-06 04:44 ET",
-"throttled": 334,
+"failed": 313,
+"immediate": 1,
+"interns": 3253,
+"jobs": 55856,
+"new_alerts": 1,
+"ok": 567,
+"ran_at": "2026-12-06 04:59 ET",
+"throttled": 313,
 "top_boards": 395,
-"top_ok": 355,
-"tracked_intern_postings": 19317
+"top_ok": 363,
+"tracked_intern_postings": 19318
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7742,7 +7742,7 @@
 "rockwell automation|design engineer mechanical": 1796014788,
 "rockwell automation|development firmware software test": 1796318833,
 "rockwell automation|digital management product": 1796424156,
-"rockwell automation|electrical engineering": 1796543694,
+"rockwell automation|electrical engineering": 1796551167,
 "rockwell automation|engineer hardware motion power": 1796081814,
 "rockwell automation|engineering hardware motion power": 1796063363,
 "rockwellautomation|dec embedded engineer jun software": 1796549136,
@@ -8380,5 +8380,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 300
+"sweep_n": 301
 }
