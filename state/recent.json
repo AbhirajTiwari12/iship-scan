@@ -55269,5 +55269,24 @@
 "source": "workday",
 "id": "wd:philips:jobs-and-careers:596710",
 "_ts": 1796598017
+},
+{
+"role_title": "Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027)",
+"company": "Amgen",
+"posted_at": "2026-12-06 18:36 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-amgen-careers-R-261851?s=gh-internships-2027",
+"detected_at": "2026-12-06 18:36 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "United States - Remote",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-amgen-careers-R-261851",
+"_ts": 1796600179
 }
 ]
