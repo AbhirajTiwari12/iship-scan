@@ -1,26 +1,13 @@
-# Internship digest — Sun Dec 06, 10:00 AM ET
+# Internship digest — Sun Dec 06, 11:30 AM ET
 
-**7 new** since the last digest · 18 more from the past 12h still worth applying to.
+**2 new** since the last digest · 25 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 1 new
+## Group 1 · Prestigious / high-signal (B to C) — 2 new
 
-- **Hilb Group** — [Property & Casualty Intern](https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Louisville-KY/Property---Casualty-Intern_JR100954)  
-  Louisville KY · posted 2026-12-06 09:34 ET (first seen) · General
-
-## Group 4 · Big-name non-tech companies with software teams — 6 new
-
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Fort-Mill/Pharmacy-Intern_R1123582)  
-  SC - Fort Mill · posted 2026-12-06 09:54 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Saint-George/Pharmacy-Intern_R1123581)  
-  SC - Saint George · posted 2026-12-06 09:51 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Santee/Pharmacy-Intern_R1123578)  
-  SC - Santee · posted 2026-12-06 09:48 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Sumter/Pharmacy-Intern_R1123577)  
-  SC - Sumter · posted 2026-12-06 09:45 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Sumter/Pharmacy-Intern_R1123577)  
-  SC - Sumter · posted 2026-12-06 09:42 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Saluda/Pharmacy-Intern_R1123576)  
-  SC - Saluda · posted 2026-12-06 09:39 ET (first seen) · G4 · General
+- **Cadence Design Systems** — [Intern Physical Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57430)  
+  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Hardware/Chips
+- **Cadence Design Systems** — [Intern Design Engineering](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1)  
+  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Other Eng
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -62,8 +49,25 @@
   Creve Coeur, MO · posted 2026-12-05 19:00 ET · SWE · ❔ eligibility unverified
 - **Frost** — [Security Analyst Intern](https://go.vansh.nyc/1Ts)  
   San Antonio, TX · posted 2026-12-05 19:00 ET · SWE · ❔ eligibility unverified
+- **Hilb Group** — [Property & Casualty Intern](https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Louisville-KY/Property---Casualty-Intern_JR100954)  
+  Louisville KY · posted 2026-12-06 09:34 ET (first seen) · General
 - **Intact Insurance Specialty Solutions** — [Cybersecurity Intern](https://go.vansh.nyc/1Tu)  
   Raleigh, NC · posted 2026-12-04 15:46 ET · General
 - **Rescale** — [HPC Engineer Intern, Services](https://go.vansh.nyc/1Tt)  
   Remote | United States · posted 2026-12-04 11:36 ET · Other Eng · ❔ eligibility unverified
+
+### Group 4 · Big-name non-tech companies with software teams
+
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Fort-Mill/Pharmacy-Intern_R1123582)  
+  SC - Fort Mill · posted 2026-12-06 09:54 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Saint-George/Pharmacy-Intern_R1123581)  
+  SC - Saint George · posted 2026-12-06 09:51 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Santee/Pharmacy-Intern_R1123578)  
+  SC - Santee · posted 2026-12-06 09:48 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Sumter/Pharmacy-Intern_R1123577)  
+  SC - Sumter · posted 2026-12-06 09:45 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Sumter/Pharmacy-Intern_R1123577)  
+  SC - Sumter · posted 2026-12-06 09:42 ET (first seen) · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Saluda/Pharmacy-Intern_R1123576)  
+  SC - Saluda · posted 2026-12-06 09:39 ET (first seen) · G4 · General
 
