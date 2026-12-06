@@ -5813,23 +5813,23 @@
 "last_digest": 1796558484,
 "last_run": {
 "boards": 880,
-"duration_s": 197.8,
+"duration_s": 200.7,
 "errors": {
-"0": 30,
-"429": 303
+"0": 34,
+"429": 295
 },
 "excluded_citizen_only": 0,
-"failed": 333,
-"immediate": 0,
-"interns": 3350,
-"jobs": 55294,
-"new_alerts": 0,
-"ok": 547,
-"ran_at": "2026-12-06 07:07 ET",
-"throttled": 333,
+"failed": 329,
+"immediate": 1,
+"interns": 3301,
+"jobs": 55460,
+"new_alerts": 1,
+"ok": 551,
+"ran_at": "2026-12-06 07:26 ET",
+"throttled": 329,
 "top_boards": 395,
-"top_ok": 353,
-"tracked_intern_postings": 19325
+"top_ok": 359,
+"tracked_intern_postings": 19326
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8047,6 +8047,7 @@
 "tempur sealy|analytics market": 1796305108,
 "tencent|algorithm large model researcher": 1796428388,
 "tencent|data science": 1796165568,
+"tencent|engineer game": 1796559974,
 "tensordyne|embedded software system": 1796169894,
 "tenstorrent|administrator it systems": 1796151949,
 "teradyne|agoura analog ca circuit design engineering hills mixed signal teradyne": 1796442129,
@@ -8383,5 +8384,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 310
+"sweep_n": 311
 }

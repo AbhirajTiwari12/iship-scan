@@ -54015,5 +54015,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:d5d8d2c7-783e-454c-af38-273cd79f2bf4",
 "_ts": 1796554997
+},
+{
+"role_title": "Game Engineer (Intern)",
+"company": "Tencent",
+"posted_at": "2026-12-06 07:26 ET (first seen)",
+"link": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Game-Engineer--Intern-_R107485-1",
+"detected_at": "2026-12-06 07:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "workday",
+"id": "wd:tencent:Tencent_Careers:R107485",
+"_ts": 1796559974
 }
 ]
