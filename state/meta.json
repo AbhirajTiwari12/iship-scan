@@ -5813,23 +5813,23 @@
 "last_digest": 1796558484,
 "last_run": {
 "boards": 880,
-"duration_s": 204.8,
+"duration_s": 182.1,
 "errors": {
-"0": 42,
-"429": 291
+"0": 35,
+"429": 296
 },
 "excluded_citizen_only": 0,
-"failed": 333,
-"immediate": 0,
-"interns": 3274,
-"jobs": 55249,
-"new_alerts": 0,
-"ok": 547,
-"ran_at": "2026-12-06 07:35 ET",
-"throttled": 333,
+"failed": 331,
+"immediate": 1,
+"interns": 3301,
+"jobs": 55181,
+"new_alerts": 1,
+"ok": 549,
+"ran_at": "2026-12-06 07:44 ET",
+"throttled": 331,
 "top_boards": 395,
 "top_ok": 355,
-"tracked_intern_postings": 19326
+"tracked_intern_postings": 19327
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6900,6 +6900,7 @@
 "intel|automation servicenow": 1796281100,
 "intel|compiler engineer gpu": 1796554997,
 "intel|compiler engineer graduate": 1796115399,
+"intel|compiler engineering gpu": 1796561072,
 "intel|design engineer verification": 1796342597,
 "intel|design gpu integration student worker": 1796232149,
 "intel|design soc verification": 1796312236,
@@ -8384,5 +8385,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 312
+"sweep_n": 313
 }

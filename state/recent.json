@@ -54034,5 +54034,24 @@
 "source": "workday",
 "id": "wd:tencent:Tencent_Careers:R107485",
 "_ts": 1796559974
+},
+{
+"role_title": "GPU Compiler Engineering Intern",
+"company": "Intel",
+"posted_at": "2026-12-06 07:44 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-internships-2027",
+"detected_at": "2026-12-06 07:44 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Oregon Hillsboro",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-intel-external-JR0287517",
+"_ts": 1796561072
 }
 ]
