@@ -5752,7 +5752,6 @@
 "greenhouse:shein": 18,
 "greenhouse:udemy": 61,
 "greenhouse:xai": 80,
-"oracle:fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com|CSXCareers": 1,
 "workday:23andme|wd5|23": 6,
 "workday:allegromicro|wd5|allegrocareers": 6,
 "workday:amat|wd1|External": 6,
@@ -5789,7 +5788,6 @@
 "workday:fox|wd1|Domestic": 6,
 "workday:gartner|wd5|EXT": 6,
 "workday:gdit|wd5|external_career_site": 18,
-"workday:gehc|wd5|GEHC_ExternalSite": 6,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 10,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 9,
@@ -5853,23 +5851,22 @@
 "last_digest": 1796526068,
 "last_run": {
 "boards": 841,
-"duration_s": 177.0,
+"duration_s": 205.1,
 "errors": {
-"0": 17,
-"302": 1,
-"429": 270
+"0": 249,
+"429": 70
 },
 "excluded_citizen_only": 0,
-"failed": 288,
+"failed": 319,
 "immediate": 0,
-"interns": 3466,
-"jobs": 55602,
+"interns": 2231,
+"jobs": 52527,
 "new_alerts": 0,
-"ok": 553,
-"ran_at": "2026-12-05 22:27 ET",
-"throttled": 287,
+"ok": 522,
+"ran_at": "2026-12-05 22:55 ET",
+"throttled": 319,
 "top_boards": 386,
-"top_ok": 356,
+"top_ok": 373,
 "tracked_intern_postings": 19305
 },
 "sigs": {
@@ -8412,5 +8409,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 274
+"sweep_n": 276
 }
