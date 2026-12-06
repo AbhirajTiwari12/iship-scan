@@ -54148,5 +54148,24 @@
 "source": "workday",
 "id": "wd:cvshealth:CVS_Health_Careers:R1123577",
 "_ts": 1796568302
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-06 09:48 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Santee/Pharmacy-Intern_R1123578",
+"detected_at": "2026-12-06 09:48 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "SC - Santee",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1123578",
+"_ts": 1796568482
 }
 ]
