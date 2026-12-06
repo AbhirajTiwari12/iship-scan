@@ -55250,5 +55250,24 @@
 "source": "smartrecruiters",
 "id": "sr:Expeditors:744000165546039",
 "_ts": 1796596857
+},
+{
+"role_title": "Intern - Service Operations – Bedford, MA – Summer 2027",
+"company": "Philips",
+"posted_at": "2026-12-06 18:00 ET (first seen)",
+"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710",
+"detected_at": "2026-12-06 18:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Bedford, Massachusetts, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:philips:jobs-and-careers:596710",
+"_ts": 1796598017
 }
 ]

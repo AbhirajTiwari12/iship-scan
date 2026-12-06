@@ -5799,23 +5799,23 @@
 "last_digest": 1796596270,
 "last_run": {
 "boards": 895,
-"duration_s": 193.9,
+"duration_s": 185.1,
 "errors": {
-"0": 42,
-"429": 302
+"0": 55,
+"429": 297
 },
 "excluded_citizen_only": 0,
-"failed": 344,
-"immediate": 0,
-"interns": 3217,
-"jobs": 55441,
-"new_alerts": 0,
-"ok": 551,
-"ran_at": "2026-12-06 17:49 ET",
-"throttled": 344,
+"failed": 352,
+"immediate": 1,
+"interns": 3212,
+"jobs": 55111,
+"new_alerts": 1,
+"ok": 543,
+"ran_at": "2026-12-06 18:00 ET",
+"throttled": 352,
 "top_boards": 404,
-"top_ok": 358,
-"tracked_intern_postings": 19466
+"top_ok": 348,
+"tracked_intern_postings": 19467
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7565,6 +7565,7 @@
 "philips|all fulfillment genders order": 1796343124,
 "philips|apprentice d r": 1796091630,
 "philips|at ct ra suzhou": 1796283117,
+"philips|bedford ma operations service": 1796598017,
 "philips|cambridge digital ma marketing": 1796343124,
 "philips|engineering january june murrysville pa procurement": 1796147996,
 "philips|equipment": 1796283117,
@@ -8427,5 +8428,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 354
+"sweep_n": 355
 }
