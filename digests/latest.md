@@ -1,8 +1,16 @@
-# Internship digest — Sat Dec 05, 05:30 PM ET
+# Internship digest — Sat Dec 05, 07:33 PM ET
 
-**0 new** since the last digest · 57 more from the past 12h still worth applying to.
+**2 new** since the last digest · 55 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 1 · Prestigious / high-signal (B to C) — 1 new
+
+- **KLA** — [Software Engineer Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Engineering-Intern_2643462)  
+  Milpitas, CA · posted 2026-12-04 19:00 ET · B- · SWE · ❔ eligibility unverified
+
+## Group 3 · Smaller / lesser-known companies — 1 new
+
+- **Clera** — [Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc)  
+  United States · posted 2026-12-05 17:25 ET · Hardware/Chips
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -21,8 +29,6 @@ _No new postings since the last digest._
   East Hartford, CT · posted 2026-12-03 · C · SWE
 - **Raytheon** — [Part Time Co-op - Software Engineer - Remote](https://globalhr.wd5.myworkdayjobs.com/en-US/rec_rtx_ext_gateway/job/US-TX-RICHARDSON-C17--1717-Cityline-Dr--CITYLINE-C17/Part-Time-Co-op---Software-Engineer---Remote-_01893003)  
   Richardson, TX · posted 2026-12-03 · C · SWE · ❔ eligibility unverified
-- **Lockheed Martin** — [Reliability Engineer Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477244133?s=gh-internships-2027)  
-  Orlando, FL · posted 2026-12-04 · C+ · Other Eng · ❔ eligibility unverified
 
 ### Group 2 · C- tier (consulting, defense subs, IT services)
 
@@ -77,8 +83,6 @@ _No new postings since the last digest._
   Boston, MA · posted 2026-12-04 19:45 ET · SWE
 - **OCLC Careers** — [Software Engineer Summer Intern](https://www.dreamworkhq.com/job/b5cbe768-d1e3-452c-a750-15840e1bc3b3?utm_source=github&utm_campaign=gh-tech-internships)  
   Dublin, OH / Hybrid · posted 2026-12-04 17:51 ET · SWE
-- **Seven Research** — [Machine Learning Engineer - Summer Intern](https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008)  
-  New York · posted 2026-12-05 05:50 ET · AI/ML
 - **Trek Bicycle** — [Software Delivery Intern](https://trekbikes.wd1.myworkdayjobs.com/en-US/trek/job/Waterloo-Wisconsin/Software-Delivery-Intern_Trek116085)  
   Waterloo, WI · posted 2026-12-04 · SWE · ❔ eligibility unverified
 - **EPE Consulting** — [Cybersecurity Intern](https://www.dreamworkhq.com/job/4476361f-fce3-434d-914a-7b72b5a34be7?utm_source=github&utm_campaign=gh-tech-internships)  
