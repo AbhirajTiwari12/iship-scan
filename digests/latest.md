@@ -1,8 +1,23 @@
-# Internship digest — Sun Dec 06, 07:01 AM ET
+# Internship digest — Sun Dec 06, 08:31 AM ET
 
-**15 new** since the last digest · 1 more from the past 12h still worth applying to.
+**3 new** since the last digest · 15 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 10 new
+## Group 1 · Prestigious / high-signal (B to C) — 2 new
+
+- **Tencent** — [Game Engineer (Intern)](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Game-Engineer--Intern-_R107485-1)  
+  location n/a · posted 2026-12-06 07:26 ET (first seen) · B · SWE
+- **Intel** — [GPU Compiler Engineering Intern](https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-internships-2027)  
+  Oregon Hillsboro · posted 2026-12-06 07:44 ET (first seen) · B- · SWE · ❔ eligibility unverified
+
+## Group 3 · Smaller / lesser-known companies — 1 new
+
+- **Capital Blue Cross** — [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx)  
+  Harrisburg, PA · posted 2026-12-05 19:00 ET · AI/ML
+
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
 
 - **Skyworks** — [Test Engineer Intern](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors)  
   United States · posted 2026-12-04 21:12 ET · B- · Hardware/Chips
@@ -25,7 +40,7 @@
 - **RTX** — [Next Gen Systems - Intern Summer 2027 - Onsite](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01887587?s=gh-internships-2027)  
   IA-CEDAR RAPIDS · posted 2026-12-06 01:08 ET (first seen) · C · Other Eng · ❔ eligibility unverified
 
-## Group 3 · Smaller / lesser-known companies — 5 new
+### Group 3 · Smaller / lesser-known companies
 
 - **Rockwellautomation** — [Co-op, Embedded Software Engineer (Jun - Dec 2027)](https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1)  
   United States of America Mayfield Heights · posted 2026-12-06 · Embedded/Firmware
@@ -37,12 +52,4 @@
   Raleigh, NC · posted 2026-12-04 15:46 ET · General
 - **Rescale** — [HPC Engineer Intern, Services](https://go.vansh.nyc/1Tt)  
   Remote | United States · posted 2026-12-04 11:36 ET · Other Eng · ❔ eligibility unverified
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 4 · Big-name non-tech companies with software teams
-
-- **Marathon Petroleum** — [Digital/Information Technology Co-op](https://go.vansh.nyc/1Tl)  
-  Findlay, OH | San Antonio, TX · posted 2026-12-04 19:00 ET · G4 · SWE · ❔ eligibility unverified
 

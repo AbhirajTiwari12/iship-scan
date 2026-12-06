@@ -5774,7 +5774,7 @@
 "workday:equifax|wd5|UR_External": 6,
 "workday:gartner|wd5|EXT": 6,
 "workday:gensler|wd1|genslercareers": 6,
-"workday:gen|wd1|careers": 10,
+"workday:gen|wd1|careers": 11,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 9,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 47,
@@ -5810,25 +5810,25 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796558484,
+"last_digest": 1796563896,
 "last_run": {
 "boards": 881,
-"duration_s": 203.4,
+"duration_s": 194.5,
 "errors": {
-"0": 42,
-"429": 302
+"0": 31,
+"429": 292
 },
 "excluded_citizen_only": 0,
-"failed": 344,
+"failed": 323,
 "immediate": 0,
-"interns": 3288,
-"jobs": 54857,
-"new_alerts": 1,
-"ok": 537,
-"ran_at": "2026-12-06 08:15 ET",
-"throttled": 344,
+"interns": 3297,
+"jobs": 55674,
+"new_alerts": 0,
+"ok": 558,
+"ran_at": "2026-12-06 08:31 ET",
+"throttled": 323,
 "top_boards": 395,
-"top_ok": 355,
+"top_ok": 363,
 "tracked_intern_postings": 19329
 },
 "sigs": {
@@ -8386,5 +8386,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 315
+"sweep_n": 316
 }
