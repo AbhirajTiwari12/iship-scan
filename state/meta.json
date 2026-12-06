@@ -5769,11 +5769,8 @@
 "workday:biibhr|wd3|external": 6,
 "workday:boarshead|wd1|BHC": 7,
 "workday:bostondynamics|wd1|Boston_Dynamics": 6,
-"workday:bpinternational|wd3|bpCareers": 6,
 "workday:bpinternational|wd3|bpEarlyCareers": 6,
 "workday:cadence|wd1|Univ_Careers": 6,
-"workday:cadence|wd1|University_Talent_Intern": 6,
-"workday:cadence|wd1|University_Talent_NCG": 6,
 "workday:cat|wd5|CaterpillarCareers": 18,
 "workday:cboe|wd1|External_Career_CBOE": 6,
 "workday:cdw|wd5|careers": 6,
@@ -5789,7 +5786,6 @@
 "workday:danaher|wd1|danaherjobs": 11,
 "workday:dtna|wd5|dtna_affiliate": 6,
 "workday:dxctechnology|wd1|dxcjobs": 6,
-"workday:ebay|wd5|apply": 6,
 "workday:edwards|wd5|edwardscareers": 6,
 "workday:equifax|wd5|UR_External": 6,
 "workday:fil|wd3|001": 6,
@@ -5801,7 +5797,6 @@
 "workday:gehc|wd5|GEHC_ExternalSite": 6,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 10,
-"workday:globalfoundries|wd1|External": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 9,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 47,
@@ -5817,7 +5812,6 @@
 "workday:jci|wd5|JCI_Confidential": 6,
 "workday:jj|wd5|JJ": 16,
 "workday:kbr|wd5|KBR_Careers": 6,
-"workday:kla|wd1|annarbor": 6,
 "workday:kla|wd1|search": 6,
 "workday:kyndryl|wd5|KyndrylEarlyCareers": 6,
 "workday:kyndryl|wd5|KyndrylProfessionalCareers": 6,
@@ -5864,30 +5858,29 @@
 "workday:unilever|wd3|Unilever_Experienced_Professionals": 6,
 "workday:unisys|wd5|External": 6,
 "workday:vhr-otsuka|wd1|RecorExternal": 6,
-"workday:workday|wd5|Workday_Jobs": 6,
 "workdaysite:mdlz|wd3|External": 23
 },
 "fails_v": 2,
 "last_digest": 1796517226,
 "last_run": {
-"boards": 821,
-"duration_s": 193.3,
+"boards": 832,
+"duration_s": 188.2,
 "errors": {
-"0": 17,
-"429": 271
+"0": 209,
+"429": 85
 },
 "excluded_citizen_only": 0,
-"failed": 288,
+"failed": 294,
 "immediate": 0,
-"interns": 3514,
-"jobs": 54892,
+"interns": 3447,
+"jobs": 54589,
 "new_alerts": 0,
-"ok": 533,
-"ran_at": "2026-12-05 19:33 ET",
-"throttled": 288,
-"top_boards": 377,
-"top_ok": 348,
-"tracked_intern_postings": 19296
+"ok": 538,
+"ran_at": "2026-12-05 20:03 ET",
+"throttled": 294,
+"top_boards": 383,
+"top_ok": 354,
+"tracked_intern_postings": 19297
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8428,5 +8421,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 262
+"sweep_n": 264
 }
