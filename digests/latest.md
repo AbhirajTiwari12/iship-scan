@@ -1,8 +1,11 @@
-# Internship digest — Sun Dec 06, 01:00 PM ET
+# Internship digest — Sun Dec 06, 02:31 PM ET
 
-**0 new** since the last digest · 27 more from the past 12h still worth applying to.
+**1 new** since the last digest · 25 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 3 · Smaller / lesser-known companies — 1 new
+
+- **City of Burlington** — [Forestry Student Intern](https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Operations-Centre-Main-Building-RPF/Forestry-Student-Intern_JR0000001123)  
+  Operations Centre-Main Building (RPF) · posted 2026-12-06 13:43 ET (first seen) · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -25,8 +28,6 @@ _No new postings since the last digest._
   United States of America Mayfield Heights · posted 2026-12-06 05:12 ET (first seen) · C+ · Embedded/Firmware
 - **Rockwell Automation** — [Co-op, Embedded Software Engineer (Jun - Dec 2027)](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-3473?s=gh-internships-2027)  
   United States of America... · posted 2026-12-06 02:54 ET (first seen) · C+ · Embedded/Firmware · ❔ eligibility unverified
-- **KLA Corporation** — [Human Resource Intern](https://kla.wd1.myworkdayjobs.com/search/job/USA-MI-Ann-Arbor-KLA/Human-Resource-Intern_2639645-1)  
-  2 Locations · posted 2026-12-06 01:41 ET (first seen) · B- · General
 - **Rockwell Automation** — [Intern, Electrical Engineering](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Chelmsford-Massachusetts-United-States/Intern--Electrical-Engineering_R26-8341)  
   Chelmsford, Massachusetts, United States · posted 2026-12-06 04:59 ET (first seen) · C+ · EE/ECE · ❔ eligibility unverified
 - **Rockwell Automation** — [Intern, Electrical Engineering](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-8341?s=gh-internships-2027)  
@@ -35,8 +36,6 @@ _No new postings since the last digest._
   Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Other Eng
 - **TE Connectivity** — [Product Management Intern](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors)  
   Middletown, PA · posted 2026-12-03 18:19 ET · C · General · ✅ US Person (PR ok)
-- **RTX** — [Next Gen Systems - Intern Summer 2027 - Onsite](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01887587?s=gh-internships-2027)  
-  IA-CEDAR RAPIDS · posted 2026-12-06 01:08 ET (first seen) · C · Other Eng · ❔ eligibility unverified
 
 ### Group 3 · Smaller / lesser-known companies
 

@@ -5742,9 +5742,9 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 74,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 76,
 "ashby:cursor": 91,
-"ashby:limble": 15,
+"ashby:limble": 16,
 "ashby:the-robotics-company": 14,
 "greenhouse:abnormalsecurity": 11,
 "greenhouse:apolloio": 18,
@@ -5804,26 +5804,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796580035,
+"last_digest": 1796585496,
 "last_run": {
 "boards": 888,
-"duration_s": 202.2,
+"duration_s": 187.9,
 "errors": {
-"0": 50,
+"0": 296,
 "404": 1,
-"429": 300
+"429": 77
 },
 "excluded_citizen_only": 0,
-"failed": 351,
+"failed": 374,
 "immediate": 0,
-"interns": 3158,
-"jobs": 54861,
+"interns": 2265,
+"jobs": 52434,
 "new_alerts": 0,
-"ok": 537,
-"ran_at": "2026-12-06 14:22 ET",
-"throttled": 350,
+"ok": 514,
+"ran_at": "2026-12-06 14:31 ET",
+"throttled": 373,
 "top_boards": 400,
-"top_ok": 354,
+"top_ok": 369,
 "tracked_intern_postings": 19358
 },
 "sigs": {
@@ -8384,5 +8384,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 340
+"sweep_n": 341
 }
