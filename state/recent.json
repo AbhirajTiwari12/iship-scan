@@ -53711,5 +53711,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:c08ecf7c-eb88-4543-842e-7c86506772c7",
 "_ts": 1796513816
+},
+{
+"role_title": "Digital/Information Technology Co-op",
+"company": "Marathon Petroleum",
+"posted_at": "2026-12-04 19:00 ET",
+"link": "https://go.vansh.nyc/1Tl",
+"detected_at": "2026-12-05 20:15 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Findlay, OH | San Antonio, TX",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:vansh",
+"id": "fd:vansh:2cc616dd-ebd7-4a36-a43c-ede61ea11c78",
+"_ts": 1796519723
 }
 ]

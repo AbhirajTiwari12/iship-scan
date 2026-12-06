@@ -5745,9 +5745,9 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 67,
 "ashby:cursor": 75,
 "ashby:limble": 14,
-"ashby:the-robotics-company": 10,
+"ashby:the-robotics-company": 11,
 "greenhouse:abnormalsecurity": 11,
-"greenhouse:apolloio": 14,
+"greenhouse:apolloio": 15,
 "greenhouse:auctane": 10,
 "greenhouse:shein": 18,
 "greenhouse:udemy": 61,
@@ -5837,7 +5837,6 @@
 "workday:ngc|wd1|Northrop_Grumman_External_Site": 6,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 11,
 "workday:pae|wd1|amentum_careers": 6,
-"workday:paloaltonetworks|wd5|panwexternalcareers": 6,
 "workday:parsons|wd5|Search": 6,
 "workday:parsons|wd5|search": 6,
 "workday:priceline|wd1|Priceline": 6,
@@ -5864,23 +5863,23 @@
 "last_digest": 1796517226,
 "last_run": {
 "boards": 832,
-"duration_s": 188.2,
+"duration_s": 183.6,
 "errors": {
-"0": 209,
-"429": 85
+"0": 15,
+"429": 239
 },
 "excluded_citizen_only": 0,
-"failed": 294,
+"failed": 254,
 "immediate": 0,
-"interns": 3447,
-"jobs": 54589,
-"new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-05 20:03 ET",
-"throttled": 294,
+"interns": 3576,
+"jobs": 56301,
+"new_alerts": 1,
+"ok": 578,
+"ran_at": "2026-12-05 20:15 ET",
+"throttled": 254,
 "top_boards": 383,
-"top_ok": 354,
-"tracked_intern_postings": 19297
+"top_ok": 364,
+"tracked_intern_postings": 19304
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7204,6 +7203,7 @@
 "manulife financial|6 months placement program tech": 1796320191,
 "manulife financial|engineering operations security software": 1796320191,
 "manulife|engineering operations security software": 1796295103,
+"marathon petroleum|digital information technology": 1796519723,
 "mariner finance|developer net": 1796077993,
 "marmon|accounts automation finance payable systems": 1796399428,
 "marmon|acs engineering": 1796408163,
@@ -8421,5 +8421,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 264
+"sweep_n": 265
 }
