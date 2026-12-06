@@ -5749,8 +5749,8 @@
 "greenhouse:abnormalsecurity": 11,
 "greenhouse:apolloio": 18,
 "greenhouse:auctane": 10,
-"greenhouse:hankooktireamericacorp": 1,
-"greenhouse:lucidbots": 1,
+"greenhouse:hankooktireamericacorp": 2,
+"greenhouse:lucidbots": 2,
 "greenhouse:shein": 18,
 "greenhouse:udemy": 76,
 "greenhouse:xai": 80,
@@ -5794,8 +5794,6 @@
 "workday:itron|wd5|Itron": 14,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:jj|wd5|JJ": 16,
-"workday:kbr|wd5|KBR_Careers": 6,
-"workday:kla|wd1|search": 6,
 "workday:kyndryl|wd5|KyndrylEarlyCareers": 6,
 "workday:latticesemi|wd5|latticesemiconductorscareers": 10,
 "workday:lendingclub|wd1|external": 27,
@@ -5808,7 +5806,6 @@
 "workday:meijer|wd5|Meijer": 6,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
-"workday:motorolasolutions|wd5|Careers": 6,
 "workday:msd|wd5|searchjobs": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
 "workday:ngc|wd1|Northrop_Grumman_External_Site": 6,
@@ -5824,7 +5821,6 @@
 "workday:thomsonreuters|wd5|External_Career_Site": 6,
 "workday:troweprice|wd5|TRowePrice": 10,
 "workday:tsys|wd1|tsys": 6,
-"workday:unilever|wd3|Unilever_Early_Careers": 6,
 "workday:unilever|wd3|Unilever_Experienced_Professionals": 6,
 "workday:unisys|wd5|External": 6,
 "workday:vhr-otsuka|wd1|RecorExternal": 6,
@@ -5834,23 +5830,23 @@
 "last_digest": 1796526068,
 "last_run": {
 "boards": 868,
-"duration_s": 186.2,
+"duration_s": 191.7,
 "errors": {
-"0": 34,
-"429": 296
+"0": 31,
+"429": 270
 },
 "excluded_citizen_only": 0,
-"failed": 330,
-"immediate": 0,
-"interns": 3388,
-"jobs": 55058,
-"new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-06 01:23 ET",
-"throttled": 330,
+"failed": 301,
+"immediate": 1,
+"interns": 3494,
+"jobs": 56049,
+"new_alerts": 1,
+"ok": 567,
+"ran_at": "2026-12-06 01:41 ET",
+"throttled": 301,
 "top_boards": 394,
-"top_ok": 353,
-"tracked_intern_postings": 19307
+"top_ok": 368,
+"tracked_intern_postings": 19308
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7046,7 +7042,7 @@
 "kla|engineering quality software": 1796077993,
 "kla|engineering software": 1796492340,
 "kla|engineering systems": 1796411618,
-"kla|human resource": 1796489242,
+"kla|human resource": 1796539282,
 "kla|research scientist": 1796141278,
 "kleinfelder|engineering wastewater water": 1796395999,
 "kleinfelder|resources water": 1796316126,
@@ -8393,5 +8389,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 286
+"sweep_n": 287
 }

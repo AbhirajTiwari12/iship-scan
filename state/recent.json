@@ -53749,5 +53749,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01887587",
 "_ts": 1796537329
+},
+{
+"role_title": "Human Resource Intern",
+"company": "KLA Corporation",
+"posted_at": "2026-12-06 01:41 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/search/job/USA-MI-Ann-Arbor-KLA/Human-Resource-Intern_2639645-1",
+"detected_at": "2026-12-06 01:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:kla:search:2639645",
+"_ts": 1796539282
 }
 ]
