@@ -5743,7 +5743,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 67,
-"ashby:cursor": 75,
+"ashby:cursor": 83,
 "ashby:limble": 14,
 "ashby:the-robotics-company": 14,
 "greenhouse:abnormalsecurity": 11,
@@ -5774,7 +5774,6 @@
 "workday:cboe|wd1|External_Career_CBOE": 6,
 "workday:cdw|wd5|careers": 6,
 "workday:circlek|wd3|circlekstorejobs": 6,
-"workday:cisco|wd5|Cisco_Careers": 6,
 "workday:citjpl|wd5|Jobs": 6,
 "workday:cognex|wd1|External_Career_Site": 13,
 "workday:costar|wd1|CoStarCareers": 6,
@@ -5787,7 +5786,6 @@
 "workday:equifax|wd5|UR_External": 6,
 "workday:fil|wd3|001": 6,
 "workday:fmr|wd1|fidelitycareers": 10,
-"workday:foxfactory|wd1|FOX": 6,
 "workday:fox|wd1|Domestic": 6,
 "workday:gartner|wd5|EXT": 6,
 "workday:gdit|wd5|external_career_site": 18,
@@ -5813,9 +5811,8 @@
 "workday:kyndryl|wd5|KyndrylEarlyCareers": 6,
 "workday:kyndryl|wd5|KyndrylProfessionalCareers": 6,
 "workday:latticesemi|wd5|latticesemiconductorscareers": 10,
-"workday:lendingclub|wd1|external": 20,
+"workday:lendingclub|wd1|external": 24,
 "workday:liveramp|wd5|LiveRampCareers": 6,
-"workday:logitech|wd5|Logitech": 6,
 "workday:lumentum|wd5|LITE": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 11,
 "workday:mars|wd3|external": 6,
@@ -5844,7 +5841,6 @@
 "workday:sonyglobal|wd1|Sony_Europe_Careers": 6,
 "workday:spgi|wd5|spgi_internal": 6,
 "workday:td|wd3|TD_Bank_Careers": 6,
-"workday:tencent|wd1|Lightspeed": 6,
 "workday:thales|wd3|Careers": 6,
 "workday:thomsonreuters|wd5|External_Career_Site": 6,
 "workday:troweprice|wd5|TRowePrice": 10,
@@ -5859,23 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796517226,
 "last_run": {
-"boards": 832,
-"duration_s": 179.4,
+"boards": 838,
+"duration_s": 201.5,
 "errors": {
-"0": 165,
-"429": 76
+"0": 27,
+"404": 1,
+"422": 1,
+"429": 278
 },
 "excluded_citizen_only": 0,
-"failed": 241,
+"failed": 307,
 "immediate": 0,
-"interns": 3625,
-"jobs": 56864,
+"interns": 3428,
+"jobs": 54829,
 "new_alerts": 0,
-"ok": 591,
-"ran_at": "2026-12-05 20:58 ET",
-"throttled": 241,
-"top_boards": 383,
-"top_ok": 381,
+"ok": 531,
+"ran_at": "2026-12-05 21:27 ET",
+"throttled": 305,
+"top_boards": 385,
+"top_ok": 349,
 "tracked_intern_postings": 19304
 },
 "sigs": {
@@ -8418,5 +8416,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 268
+"sweep_n": 270
 }
