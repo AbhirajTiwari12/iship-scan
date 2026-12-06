@@ -54053,5 +54053,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-intel-external-JR0287517",
 "_ts": 1796561072
+},
+{
+"role_title": "AI-Assisted Development Intern",
+"company": "Capital Blue Cross",
+"posted_at": "2026-12-05 19:00 ET",
+"link": "https://go.vansh.nyc/1Tx",
+"detected_at": "2026-12-06 08:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Harrisburg, PA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:f46b2b11-e0f2-4629-97b8-279cb480c244",
+"_ts": 1796562945
 }
 ]

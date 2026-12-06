@@ -5786,7 +5786,7 @@
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lumentum|wd5|LITE": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 11,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 12,
 "workday:marvell|wd1|MarvellCareers2": 6,
 "workday:mdlz|wd3|External": 16,
 "workday:meijer|wd5|Meijer": 6,
@@ -5813,23 +5813,23 @@
 "last_digest": 1796558484,
 "last_run": {
 "boards": 881,
-"duration_s": 182.1,
+"duration_s": 203.4,
 "errors": {
-"0": 55,
-"429": 301
+"0": 42,
+"429": 302
 },
 "excluded_citizen_only": 0,
-"failed": 356,
+"failed": 344,
 "immediate": 0,
-"interns": 3256,
-"jobs": 54610,
-"new_alerts": 0,
-"ok": 525,
-"ran_at": "2026-12-06 08:04 ET",
-"throttled": 356,
+"interns": 3288,
+"jobs": 54857,
+"new_alerts": 1,
+"ok": 537,
+"ran_at": "2026-12-06 08:15 ET",
+"throttled": 344,
 "top_boards": 395,
-"top_ok": 343,
-"tracked_intern_postings": 19327
+"top_ok": 355,
+"tracked_intern_postings": 19329
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6256,6 +6256,7 @@
 "cantor fitzgerald|fmx": 1796328680,
 "cantor fitzgerald|lucera": 1795995225,
 "capcom|analytics business data science": 1796411618,
+"capital blue cross|ai assisted development": 1796562945,
 "capital one|associate grads manager program senior students": 1796058348,
 "capital one|current data master s science": 1796047518,
 "capital one|current data phd science": 1796047878,
@@ -8385,5 +8386,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 314
+"sweep_n": 315
 }
