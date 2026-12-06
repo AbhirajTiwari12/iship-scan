@@ -5748,9 +5748,9 @@
 "ashby:the-robotics-company": 14,
 "greenhouse:abnormalsecurity": 11,
 "greenhouse:apolloio": 18,
-"greenhouse:auctane": 11,
-"greenhouse:hankooktireamericacorp": 5,
-"greenhouse:lucidbots": 5,
+"greenhouse:auctane": 13,
+"greenhouse:hankooktireamericacorp": 6,
+"greenhouse:lucidbots": 6,
 "greenhouse:shein": 18,
 "greenhouse:udemy": 76,
 "greenhouse:xai": 80,
@@ -5767,10 +5767,8 @@
 "workday:bostondynamics|wd1|Boston_Dynamics": 6,
 "workday:bpinternational|wd3|bpEarlyCareers": 6,
 "workday:cat|wd5|CaterpillarCareers": 18,
-"workday:cboe|wd1|External_Career_CBOE": 6,
 "workday:citjpl|wd5|Jobs": 6,
 "workday:cognex|wd1|External_Career_Site": 13,
-"workday:costar|wd1|CoStarCareers": 6,
 "workday:costar|wd1|Costar_Campus": 6,
 "workday:cubic|wd1|cubic_USA_careers": 6,
 "workday:danaher|wd1|danaherjobs": 11,
@@ -5823,22 +5821,22 @@
 "last_digest": 1796526068,
 "last_run": {
 "boards": 875,
-"duration_s": 199.1,
+"duration_s": 176.9,
 "errors": {
-"0": 37,
-"429": 294
+"0": 29,
+"429": 288
 },
 "excluded_citizen_only": 0,
-"failed": 331,
+"failed": 317,
 "immediate": 0,
-"interns": 3374,
-"jobs": 55153,
+"interns": 3424,
+"jobs": 55853,
 "new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-06 02:21 ET",
-"throttled": 331,
+"ok": 558,
+"ran_at": "2026-12-06 02:51 ET",
+"throttled": 317,
 "top_boards": 396,
-"top_ok": 359,
+"top_ok": 362,
 "tracked_intern_postings": 19308
 },
 "sigs": {
@@ -8382,5 +8380,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 290
+"sweep_n": 292
 }
