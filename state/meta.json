@@ -5746,7 +5746,7 @@
 "ashby:cursor": 91,
 "ashby:limble": 18,
 "ashby:the-robotics-company": 14,
-"greenhouse:abnormalsecurity": 11,
+"greenhouse:abnormalsecurity": 12,
 "greenhouse:apolloio": 18,
 "greenhouse:auctane": 14,
 "greenhouse:hankooktireamericacorp": 10,
@@ -5762,7 +5762,6 @@
 "workday:bestbuycanada|wd3|BestBuyCA_Career": 6,
 "workday:boarshead|wd1|BHC": 7,
 "workday:cognex|wd1|External_Career_Site": 13,
-"workday:costar|wd1|Costar_Campus": 6,
 "workday:cubic|wd1|cubic_USA_careers": 6,
 "workday:dxctechnology|wd1|dxcjobs": 6,
 "workday:equifax|wd5|UR_External": 6,
@@ -5802,23 +5801,23 @@
 "last_digest": 1796585496,
 "last_run": {
 "boards": 900,
-"duration_s": 219.2,
+"duration_s": 195.1,
 "errors": {
-"0": 40,
-"429": 309
+"0": 44,
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 349,
+"failed": 355,
 "immediate": 0,
-"interns": 3250,
-"jobs": 55382,
-"new_alerts": 12,
-"ok": 551,
-"ran_at": "2026-12-06 15:08 ET",
-"throttled": 349,
+"interns": 3217,
+"jobs": 55065,
+"new_alerts": 0,
+"ok": 545,
+"ran_at": "2026-12-06 15:20 ET",
+"throttled": 355,
 "top_boards": 404,
-"top_ok": 363,
-"tracked_intern_postings": 19455
+"top_ok": 365,
+"tracked_intern_postings": 19458
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8428,5 +8427,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 343
+"sweep_n": 344
 }
