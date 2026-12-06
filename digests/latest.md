@@ -1,13 +1,40 @@
-# Internship digest — Sun Dec 06, 04:01 PM ET
+# Internship digest — Sun Dec 06, 05:31 PM ET
 
-**49 new** since the last digest · 23 more from the past 12h still worth applying to.
+**2 new** since the last digest · 65 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 1 new
+## Group 3 · Smaller / lesser-known companies — 1 new
 
+- **SemiAnalysis** — [AI Tokenomics Intern](https://go.vansh.nyc/1TB)  
+  San Francisco, CA · posted 2026-12-05 19:00 ET · AI/ML
+
+## Group 4 · Big-name non-tech companies with software teams — 1 new
+
+- **Cintas** — [IT Intern, Security, Governance, Risk, & Compliance](https://go.vansh.nyc/1TD)  
+  Mason, OH · posted 2026-12-05 03:00 ET · G4 · SWE
+
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
+
+- **Tencent** — [Game Engineer (Intern)](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Game-Engineer--Intern-_R107485-1)  
+  location n/a · posted 2026-12-06 07:26 ET (first seen) · B · SWE
+- **Cadence Design Systems** — [Intern Physical Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57430)  
+  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Hardware/Chips
+- **Skyworks** — [Test Engineer Intern](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors)  
+  United States · posted 2026-12-04 21:12 ET · B- · Hardware/Chips
+- **Intel** — [GPU Compiler Engineering Intern](https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-internships-2027)  
+  Oregon Hillsboro · posted 2026-12-06 07:44 ET (first seen) · B- · SWE · ❔ eligibility unverified
+- **Intel** — [GPU Compiler Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517)  
+  Hillsboro, OR | Folsom, CA · posted 2026-12-05 19:00 ET · B- · SWE · ❔ eligibility unverified
 - **GM** — [2027 Summer Intern - AI Acceleration Engineering](https://www.dreamworkhq.com/job/caa7fc31-ae7f-4410-a330-3c6cd8d469b1?utm_source=github&utm_campaign=gh-tech-internships)  
   GM Global Technical Center - Estes Engineering Center · posted 2026-12-05 21:41 ET · C+ · AI/ML
+- **Cadence Design Systems** — [Intern Design Engineering](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1)  
+  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Other Eng
+- **TE Connectivity** — [Product Management Intern](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors)  
+  Middletown, PA · posted 2026-12-03 18:19 ET · C · General · ✅ US Person (PR ok)
 
-## Group 3 · Smaller / lesser-known companies — 36 new
+### Group 3 · Smaller / lesser-known companies
 
 - **Investment Company Institute** — [Software Development & CRM Engineering Intern Summer 2027](https://www.dreamworkhq.com/job/0a6ddd2f-9caa-4b75-8056-a8132b67e5fe?utm_source=github&utm_campaign=gh-tech-internships)  
   Washington, DC, US · posted 2026-12-05 21:39 ET · SWE · 📍DC
@@ -45,6 +72,8 @@
   Carmi, IL 62821, USA · posted 2026-12-05 21:32 ET · SWE
 - **PMA Companies** — [Cyber Security Intern](https://www.dreamworkhq.com/job/af783b4f-7895-44af-a8a7-ed99db0b8404?utm_source=github&utm_campaign=gh-tech-internships)  
   Wallingford, Connecticut, United States · posted 2026-12-05 21:31 ET · SWE
+- **Capital Blue Cross** — [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx)  
+  Harrisburg, PA · posted 2026-12-05 19:00 ET · AI/ML
 - **North Carolina's Electric Cooperatives** — [Electrical/Computer Engineer Intern - Halifax EMC](https://www.dreamworkhq.com/job/928d7411-9950-48f2-9a69-8745feebd06b?utm_source=github&utm_campaign=gh-tech-internships)  
   Raleigh, North Carolina, 27616, United States · posted 2026-12-05 21:42 ET · EE/ECE
 - **Sourcebooks** — [Summer Intern – Children’s Design, Sourcebooks Kids](https://www.dreamworkhq.com/job/633b357e-71b1-4db3-8c28-158d66850115?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -75,6 +104,10 @@
   New York, NY · posted 2026-12-05 21:33 ET · General
 - **Americo: We’re in this for life!** — [Cybersecurity Intern](https://www.dreamworkhq.com/job/6c6ad9ba-1105-4ece-ae80-5c4ac8d9b579?utm_source=github&utm_campaign=gh-tech-internships)  
   Kansas City MO · posted 2026-12-05 21:32 ET · General
+- **City of Burlington** — [Forestry Student Intern](https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Operations-Centre-Main-Building-RPF/Forestry-Student-Intern_JR0000001123)  
+  Operations Centre-Main Building (RPF) · posted 2026-12-06 13:43 ET (first seen) · General
+- **Hilb Group** — [Property & Casualty Intern](https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Louisville-KY/Property---Casualty-Intern_JR100954)  
+  Louisville KY · posted 2026-12-06 09:34 ET (first seen) · General
 - **Peak Energy** — [Mechanical Design Intern (Summer 2027)](https://www.dreamworkhq.com/job/0ce8627c-d99b-4113-b75b-087e303a81b2?utm_source=github&utm_campaign=gh-tech-internships)  
   Burlingame, California · posted 2026-12-06 13:45 ET · Other Eng
 - **CityOfNewYork** — [DESIGN ENGINEER INTERN](https://www.dreamworkhq.com/job/170d2442-80bc-4b81-8631-88c3a58285a4?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -82,7 +115,7 @@
 - **Ardmore Roderick** — [Civil Engineering Design Intern-2612230YKI02](https://www.dreamworkhq.com/job/81f36ba1-f4cd-4fbb-99c5-01f06f45c6ac?utm_source=github&utm_campaign=gh-tech-internships)  
   Chicago, IL · posted 2026-12-05 21:37 ET · Other Eng
 
-## Group 4 · Big-name non-tech companies with software teams — 12 new
+### Group 4 · Big-name non-tech companies with software teams
 
 - **BP** — [Intern - Upstream - Instrument and Control Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Instrument-and-Control-Engineer---Oman_RQ118788)  
   Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Embedded/Firmware
@@ -102,58 +135,6 @@
   Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · General
 - **BP** — [Intern - Upstream - Wells - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Wells---Oman_RQ118794)  
   Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · General
-- **BP** — [Intern - Upstream - Mechanical Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Mechanical-Engineer---Oman_RQ118793)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Other Eng
-- **BP** — [Intern - Upstream - Operations Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Operations-Engineer---Oman_RQ118786)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Other Eng
-- **BP** — [Intern - Upstream - Quality Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Quality-Engineer---Oman_RQ118787)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Other Eng
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 1 · Prestigious / high-signal (B to C)
-
-- **Tencent** — [Game Engineer (Intern)](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Game-Engineer--Intern-_R107485-1)  
-  location n/a · posted 2026-12-06 07:26 ET (first seen) · B · SWE
-- **Cadence Design Systems** — [Intern Physical Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57430)  
-  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Hardware/Chips
-- **Skyworks** — [Test Engineer Intern](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors)  
-  United States · posted 2026-12-04 21:12 ET · B- · Hardware/Chips
-- **Intel** — [GPU Compiler Engineering Intern](https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-internships-2027)  
-  Oregon Hillsboro · posted 2026-12-06 07:44 ET (first seen) · B- · SWE · ❔ eligibility unverified
-- **Intel** — [GPU Compiler Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517)  
-  Hillsboro, OR | Folsom, CA · posted 2026-12-05 19:00 ET · B- · SWE · ❔ eligibility unverified
-- **Rockwell Automation** — [Co-op, Embedded Software Engineer (Jun - Dec 2027)](https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1)  
-  United States of America Mayfield Heights · posted 2026-12-06 05:12 ET (first seen) · C+ · Embedded/Firmware
-- **Rockwell Automation** — [Intern, Electrical Engineering](https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/Chelmsford-Massachusetts-United-States/Intern--Electrical-Engineering_R26-8341)  
-  Chelmsford, Massachusetts, United States · posted 2026-12-06 04:59 ET (first seen) · C+ · EE/ECE · ❔ eligibility unverified
-- **Cadence Design Systems** — [Intern Design Engineering](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1)  
-  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Other Eng
-- **TE Connectivity** — [Product Management Intern](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors)  
-  Middletown, PA · posted 2026-12-03 18:19 ET · C · General · ✅ US Person (PR ok)
-
-### Group 3 · Smaller / lesser-known companies
-
-- **Capital Blue Cross** — [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx)  
-  Harrisburg, PA · posted 2026-12-05 19:00 ET · AI/ML
-- **Rockwellautomation** — [Co-op, Embedded Software Engineer (Jun - Dec 2027)](https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1)  
-  United States of America Mayfield Heights · posted 2026-12-06 · Embedded/Firmware
-- **RGA Reinsurance Company** — [Global Technology Intern](https://go.vansh.nyc/1Tr)  
-  Creve Coeur, MO · posted 2026-12-05 19:00 ET · SWE · ❔ eligibility unverified
-- **Frost** — [Security Analyst Intern](https://go.vansh.nyc/1Ts)  
-  San Antonio, TX · posted 2026-12-05 19:00 ET · SWE · ❔ eligibility unverified
-- **City of Burlington** — [Forestry Student Intern](https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Operations-Centre-Main-Building-RPF/Forestry-Student-Intern_JR0000001123)  
-  Operations Centre-Main Building (RPF) · posted 2026-12-06 13:43 ET (first seen) · General
-- **Hilb Group** — [Property & Casualty Intern](https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Louisville-KY/Property---Casualty-Intern_JR100954)  
-  Louisville KY · posted 2026-12-06 09:34 ET (first seen) · General
-- **Intact Insurance Specialty Solutions** — [Cybersecurity Intern](https://go.vansh.nyc/1Tu)  
-  Raleigh, NC · posted 2026-12-04 15:46 ET · General
-- **Rescale** — [HPC Engineer Intern, Services](https://go.vansh.nyc/1Tt)  
-  Remote | United States · posted 2026-12-04 11:36 ET · Other Eng · ❔ eligibility unverified
-
-### Group 4 · Big-name non-tech companies with software teams
-
 - **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Fort-Mill/Pharmacy-Intern_R1123582)  
   SC - Fort Mill · posted 2026-12-06 09:54 ET (first seen) · G4 · General
 - **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Saint-George/Pharmacy-Intern_R1123581)  
@@ -166,4 +147,10 @@
   SC - Sumter · posted 2026-12-06 09:42 ET (first seen) · G4 · General
 - **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Saluda/Pharmacy-Intern_R1123576)  
   SC - Saluda · posted 2026-12-06 09:39 ET (first seen) · G4 · General
+- **BP** — [Intern - Upstream - Mechanical Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Mechanical-Engineer---Oman_RQ118793)  
+  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Other Eng
+- **BP** — [Intern - Upstream - Operations Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Operations-Engineer---Oman_RQ118786)  
+  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Other Eng
+- **BP** — [Intern - Upstream - Quality Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Quality-Engineer---Oman_RQ118787)  
+  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Other Eng
 
