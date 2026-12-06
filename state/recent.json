@@ -55231,5 +55231,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:8d602929-a3ec-4d2d-922a-b5767f85031f",
 "_ts": 1796591814
+},
+{
+"role_title": "Senior Intern",
+"company": "Expeditors",
+"posted_at": "2026-12-06 17:31 ET",
+"link": "https://jobs.smartrecruiters.com/Expeditors/744000165546039",
+"detected_at": "2026-12-06 17:40 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Piperton, TN, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:Expeditors:744000165546039",
+"_ts": 1796596857
 }
 ]
