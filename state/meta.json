@@ -5753,7 +5753,6 @@
 "greenhouse:udemy": 76,
 "greenhouse:xai": 80,
 "workday:23andme|wd5|23": 6,
-"workday:allegromicro|wd5|allegrocareers": 6,
 "workday:amat|wd1|External": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:analogdevices|wd1|External": 6,
@@ -5769,7 +5768,6 @@
 "workday:bpinternational|wd3|bpEarlyCareers": 6,
 "workday:cat|wd5|CaterpillarCareers": 18,
 "workday:cboe|wd1|External_Career_CBOE": 6,
-"workday:cdw|wd5|careers": 6,
 "workday:citjpl|wd5|Jobs": 6,
 "workday:cognex|wd1|External_Career_Site": 13,
 "workday:costar|wd1|CoStarCareers": 6,
@@ -5793,7 +5791,6 @@
 "workday:harman|wd3|HARMAN": 6,
 "workday:huron|wd1|huroncareers": 6,
 "workday:intel|wd1|External": 6,
-"workday:intuitive|wd1|irtc_careers": 6,
 "workday:itron|wd5|Itron": 14,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:jj|wd5|JJ": 16,
@@ -5838,22 +5835,22 @@
 "last_digest": 1796526068,
 "last_run": {
 "boards": 858,
-"duration_s": 200.7,
+"duration_s": 194.8,
 "errors": {
-"0": 30,
-"429": 284
+"0": 138,
+"429": 164
 },
 "excluded_citizen_only": 0,
-"failed": 314,
+"failed": 302,
 "immediate": 0,
-"interns": 3393,
-"jobs": 55366,
+"interns": 3476,
+"jobs": 55738,
 "new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-06 00:23 ET",
-"throttled": 314,
+"ok": 556,
+"ran_at": "2026-12-06 00:53 ET",
+"throttled": 302,
 "top_boards": 391,
-"top_ok": 357,
+"top_ok": 368,
 "tracked_intern_postings": 19305
 },
 "sigs": {
@@ -8396,5 +8393,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 282
+"sweep_n": 284
 }
