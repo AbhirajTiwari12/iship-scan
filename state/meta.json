@@ -5746,7 +5746,7 @@
 "ashby:cursor": 91,
 "ashby:limble": 18,
 "ashby:the-robotics-company": 14,
-"greenhouse:abnormalsecurity": 14,
+"greenhouse:abnormalsecurity": 15,
 "greenhouse:apolloio": 18,
 "greenhouse:auctane": 14,
 "greenhouse:hankooktireamericacorp": 10,
@@ -5773,7 +5773,6 @@
 "workday:huron|wd1|huroncareers": 6,
 "workday:intel|wd1|External": 6,
 "workday:jabil|wd5|Jabil_Careers": 12,
-"workday:kyndryl|wd5|KyndrylEarlyCareers": 6,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 13,
@@ -5797,25 +5796,25 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796585496,
+"last_digest": 1796590913,
 "last_run": {
-"boards": 900,
-"duration_s": 196.9,
+"boards": 895,
+"duration_s": 201.7,
 "errors": {
-"0": 46,
-"429": 312
+"0": 298,
+"429": 92
 },
 "excluded_citizen_only": 0,
-"failed": 358,
+"failed": 390,
 "immediate": 0,
-"interns": 3199,
-"jobs": 54876,
+"interns": 2203,
+"jobs": 52064,
 "new_alerts": 0,
-"ok": 542,
-"ran_at": "2026-12-06 15:50 ET",
-"throttled": 358,
+"ok": 505,
+"ran_at": "2026-12-06 16:01 ET",
+"throttled": 390,
 "top_boards": 404,
-"top_ok": 361,
+"top_ok": 368,
 "tracked_intern_postings": 19458
 },
 "sigs": {
@@ -8426,5 +8425,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 346
+"sweep_n": 347
 }
