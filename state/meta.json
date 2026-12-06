@@ -5812,24 +5812,24 @@
 "fails_v": 2,
 "last_digest": 1796580035,
 "last_run": {
-"boards": 881,
-"duration_s": 191.6,
+"boards": 5030,
+"duration_s": 326.7,
 "errors": {
-"0": 36,
-"429": 285
+"0": 9,
+"429": 1012
 },
 "excluded_citizen_only": 0,
-"failed": 321,
+"failed": 1021,
 "immediate": 0,
-"interns": 3273,
-"jobs": 55452,
-"new_alerts": 0,
-"ok": 560,
-"ran_at": "2026-12-06 13:22 ET",
-"throttled": 321,
+"interns": 8518,
+"jobs": 182648,
+"new_alerts": 1,
+"ok": 4009,
+"ran_at": "2026-12-06 13:43 ET",
+"throttled": 1021,
 "top_boards": 395,
-"top_ok": 365,
-"tracked_intern_postings": 19354
+"top_ok": 376,
+"tracked_intern_postings": 19357
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6361,6 +6361,7 @@
 "citi|analyst banking francisco investment san technology": 1796133823,
 "citi|c01 hermosa villa": 1796429548,
 "city of austin|action air austin climate quality resilience": 1796412796,
+"city of burlington|forestry student": 1796582633,
 "city of charlotte|4 i undergrad yr": 1796423768,
 "city of charlotte|construction inspection": 1796075264,
 "city of charlotte|design house": 1796156563,
@@ -8388,5 +8389,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 336
+"sweep_n": 338
 }

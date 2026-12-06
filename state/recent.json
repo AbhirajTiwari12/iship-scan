@@ -54243,5 +54243,24 @@
 "source": "workday",
 "id": "wd:cadence:External_Careers:R57429",
 "_ts": 1796572829
+},
+{
+"role_title": "Forestry Student Intern",
+"company": "City of Burlington",
+"posted_at": "2026-12-06 13:43 ET (first seen)",
+"link": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Operations-Centre-Main-Building-RPF/Forestry-Student-Intern_JR0000001123",
+"detected_at": "2026-12-06 13:43 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Operations Centre-Main Building (RPF)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:cityofburlington:cob:JR0000001123",
+"_ts": 1796582633
 }
 ]
