@@ -5799,23 +5799,23 @@
 "last_digest": 1796590913,
 "last_run": {
 "boards": 895,
-"duration_s": 201.7,
+"duration_s": 187.5,
 "errors": {
-"0": 298,
-"429": 92
+"0": 66,
+"429": 252
 },
 "excluded_citizen_only": 0,
-"failed": 390,
+"failed": 318,
 "immediate": 0,
-"interns": 2203,
-"jobs": 52064,
-"new_alerts": 0,
-"ok": 505,
-"ran_at": "2026-12-06 16:01 ET",
-"throttled": 390,
+"interns": 3196,
+"jobs": 55618,
+"new_alerts": 2,
+"ok": 577,
+"ran_at": "2026-12-06 16:16 ET",
+"throttled": 318,
 "top_boards": 404,
-"top_ok": 368,
-"tracked_intern_postings": 19458
+"top_ok": 379,
+"tracked_intern_postings": 19463
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6346,6 +6346,7 @@
 "cibc|boston investment management manager mmip multi platform private wealth": 1796147598,
 "cibc|engineer software": 1796081814,
 "cibc|engineering software": 1796320191,
+"cintas|compliance governance it risk security": 1796591814,
 "circle k|management vendor": 1796122863,
 "circle logistics|": 1796412796,
 "cisco|ai data engineer phd software": 1796185884,
@@ -7885,6 +7886,7 @@
 "scor|data science": 1796053358,
 "seattle sounders fc|educational fc performance reign": 1796076870,
 "seaworldentertainment|it technician": 1796084464,
+"semianalysis|ai tokenomics": 1796591814,
 "semtech|engineering test": 1796091810,
 "seven research|engineer learning machine": 1796468245,
 "sevenresearch|engineer learning machine": 1796507293,
@@ -8425,5 +8427,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 347
+"sweep_n": 348
 }

@@ -55193,5 +55193,43 @@
 "source": "workday",
 "id": "wd:bpinternational:bpEarlyCareers:RQ118787",
 "_ts": 1796587711
+},
+{
+"role_title": "IT Intern, Security, Governance, Risk, & Compliance",
+"company": "Cintas",
+"posted_at": "2026-12-05 03:00 ET",
+"link": "https://go.vansh.nyc/1TD",
+"detected_at": "2026-12-06 16:16 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Mason, OH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "feed:vansh",
+"id": "fd:vansh:4755c249-000f-443e-86a6-f5c7abbfe5dd",
+"_ts": 1796591814
+},
+{
+"role_title": "AI Tokenomics Intern",
+"company": "SemiAnalysis",
+"posted_at": "2026-12-05 19:00 ET",
+"link": "https://go.vansh.nyc/1TB",
+"detected_at": "2026-12-06 16:16 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "San Francisco, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:8d602929-a3ec-4d2d-922a-b5767f85031f",
+"_ts": 1796591814
 }
 ]
