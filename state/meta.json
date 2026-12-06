@@ -5749,6 +5749,8 @@
 "greenhouse:abnormalsecurity": 11,
 "greenhouse:apolloio": 18,
 "greenhouse:auctane": 10,
+"greenhouse:hankooktireamericacorp": 1,
+"greenhouse:lucidbots": 1,
 "greenhouse:shein": 18,
 "greenhouse:udemy": 76,
 "greenhouse:xai": 80,
@@ -5817,7 +5819,6 @@
 "workday:redfin|wd1|redfin_careers": 8,
 "workday:rollsroyce|wd3|professional": 7,
 "workday:sifive|wd1|sifivecareers": 6,
-"workday:sonyglobal|wd1|Sony_Europe_Careers": 6,
 "workday:spgi|wd5|spgi_internal": 6,
 "workday:td|wd3|TD_Bank_Careers": 6,
 "workday:thomsonreuters|wd5|External_Career_Site": 6,
@@ -5833,23 +5834,23 @@
 "last_digest": 1796526068,
 "last_run": {
 "boards": 868,
-"duration_s": 184.6,
+"duration_s": 186.2,
 "errors": {
-"0": 37,
-"429": 292
+"0": 34,
+"429": 296
 },
 "excluded_citizen_only": 0,
-"failed": 329,
-"immediate": 1,
-"interns": 3409,
-"jobs": 55047,
-"new_alerts": 1,
-"ok": 539,
-"ran_at": "2026-12-06 01:08 ET",
-"throttled": 329,
+"failed": 330,
+"immediate": 0,
+"interns": 3388,
+"jobs": 55058,
+"new_alerts": 0,
+"ok": 538,
+"ran_at": "2026-12-06 01:23 ET",
+"throttled": 330,
 "top_boards": 394,
-"top_ok": 349,
-"tracked_intern_postings": 19306
+"top_ok": 353,
+"tracked_intern_postings": 19307
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8392,5 +8393,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 285
+"sweep_n": 286
 }
