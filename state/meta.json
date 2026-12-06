@@ -5813,23 +5813,23 @@
 "last_digest": 1796526068,
 "last_run": {
 "boards": 880,
-"duration_s": 204.2,
+"duration_s": 180.4,
 "errors": {
-"0": 48,
-"429": 304
+"0": 32,
+"429": 302
 },
 "excluded_citizen_only": 0,
-"failed": 352,
+"failed": 334,
 "immediate": 0,
-"interns": 3410,
-"jobs": 54789,
-"new_alerts": 1,
-"ok": 528,
-"ran_at": "2026-12-06 04:25 ET",
-"throttled": 352,
+"interns": 3221,
+"jobs": 55265,
+"new_alerts": 0,
+"ok": 546,
+"ran_at": "2026-12-06 04:44 ET",
+"throttled": 334,
 "top_boards": 395,
-"top_ok": 340,
-"tracked_intern_postings": 19316
+"top_ok": 355,
+"tracked_intern_postings": 19317
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8380,5 +8380,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 299
+"sweep_n": 300
 }
