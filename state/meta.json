@@ -5745,9 +5745,9 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 67,
 "ashby:cursor": 75,
 "ashby:limble": 14,
-"ashby:the-robotics-company": 11,
+"ashby:the-robotics-company": 12,
 "greenhouse:abnormalsecurity": 11,
-"greenhouse:apolloio": 15,
+"greenhouse:apolloio": 16,
 "greenhouse:auctane": 10,
 "greenhouse:shein": 18,
 "greenhouse:udemy": 61,
@@ -5780,9 +5780,7 @@
 "workday:cognex|wd1|External_Career_Site": 13,
 "workday:costar|wd1|CoStarCareers": 6,
 "workday:costar|wd1|Costar_Campus": 6,
-"workday:cox|wd1|Cox_External_Career_Site_1": 6,
 "workday:cubic|wd1|cubic_USA_careers": 6,
-"workday:curtisswright|wd1|cw_external_career_site": 6,
 "workday:danaher|wd1|danaherjobs": 11,
 "workday:dtna|wd5|dtna_affiliate": 6,
 "workday:dxctechnology|wd1|dxcjobs": 6,
@@ -5863,22 +5861,22 @@
 "last_digest": 1796517226,
 "last_run": {
 "boards": 832,
-"duration_s": 183.6,
+"duration_s": 198.4,
 "errors": {
-"0": 15,
-"429": 239
+"0": 20,
+"429": 256
 },
 "excluded_citizen_only": 0,
-"failed": 254,
+"failed": 276,
 "immediate": 0,
-"interns": 3576,
-"jobs": 56301,
-"new_alerts": 1,
-"ok": 578,
-"ran_at": "2026-12-05 20:15 ET",
-"throttled": 254,
+"interns": 3553,
+"jobs": 55592,
+"new_alerts": 0,
+"ok": 556,
+"ran_at": "2026-12-05 20:30 ET",
+"throttled": 276,
 "top_boards": 383,
-"top_ok": 364,
+"top_ok": 357,
 "tracked_intern_postings": 19304
 },
 "sigs": {
@@ -8421,5 +8419,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 265
+"sweep_n": 266
 }
