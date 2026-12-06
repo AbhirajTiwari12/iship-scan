@@ -5769,7 +5769,6 @@
 "workday:boarshead|wd1|BHC": 7,
 "workday:bostondynamics|wd1|Boston_Dynamics": 6,
 "workday:bpinternational|wd3|bpEarlyCareers": 6,
-"workday:cadence|wd1|Univ_Careers": 6,
 "workday:cat|wd5|CaterpillarCareers": 18,
 "workday:cboe|wd1|External_Career_CBOE": 6,
 "workday:cdw|wd5|careers": 6,
@@ -5796,7 +5795,6 @@
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 47,
 "workday:harman|wd3|HARMAN": 6,
-"workday:hpe|wd5|jobsathpe": 6,
 "workday:huron|wd1|huroncareers": 6,
 "workday:illumina|wd1|illumina-careers": 6,
 "workday:insulet|wd5|insuletcareers": 6,
@@ -5853,26 +5851,26 @@
 "workdaysite:mdlz|wd3|External": 23
 },
 "fails_v": 2,
-"last_digest": 1796517226,
+"last_digest": 1796526068,
 "last_run": {
-"boards": 838,
-"duration_s": 208.7,
+"boards": 4803,
+"duration_s": 366.0,
 "errors": {
-"0": 272,
-"404": 1,
-"429": 54
+"0": 9,
+"429": 831,
+"503": 6
 },
 "excluded_citizen_only": 0,
-"failed": 327,
+"failed": 846,
 "immediate": 0,
-"interns": 2228,
-"jobs": 52093,
+"interns": 8710,
+"jobs": 181540,
 "new_alerts": 0,
-"ok": 511,
-"ran_at": "2026-12-05 21:57 ET",
-"throttled": 326,
-"top_boards": 385,
-"top_ok": 362,
+"ok": 3957,
+"ran_at": "2026-12-05 22:01 ET",
+"throttled": 846,
+"top_boards": 386,
+"top_ok": 364,
 "tracked_intern_postings": 19305
 },
 "sigs": {
@@ -8415,5 +8413,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 272
+"sweep_n": 273
 }
