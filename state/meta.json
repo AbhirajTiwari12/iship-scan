@@ -5750,7 +5750,7 @@
 "greenhouse:apolloio": 18,
 "greenhouse:auctane": 14,
 "greenhouse:hankooktireamericacorp": 10,
-"greenhouse:lucidbots": 6,
+"greenhouse:lucidbots": 8,
 "greenhouse:shein": 18,
 "greenhouse:udemy": 76,
 "greenhouse:xai": 97,
@@ -5812,23 +5812,23 @@
 "last_digest": 1796569239,
 "last_run": {
 "boards": 881,
-"duration_s": 197.8,
+"duration_s": 191.5,
 "errors": {
-"0": 34,
-"429": 302
+"0": 28,
+"429": 295
 },
 "excluded_citizen_only": 0,
-"failed": 336,
+"failed": 323,
 "immediate": 0,
-"interns": 3322,
-"jobs": 55097,
+"interns": 3330,
+"jobs": 55712,
 "new_alerts": 0,
-"ok": 545,
-"ran_at": "2026-12-06 10:00 ET",
-"throttled": 336,
+"ok": 558,
+"ran_at": "2026-12-06 10:28 ET",
+"throttled": 323,
 "top_boards": 395,
-"top_ok": 365,
-"tracked_intern_postings": 19343
+"top_ok": 366,
+"tracked_intern_postings": 19346
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8385,5 +8385,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 322
+"sweep_n": 324
 }
