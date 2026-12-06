@@ -54091,5 +54091,24 @@
 "source": "workday",
 "id": "wd:hilbgroup:HG-Careers:JR100954",
 "_ts": 1796567654
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-06 09:39 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Saluda/Pharmacy-Intern_R1123576",
+"detected_at": "2026-12-06 09:39 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "SC - Saluda",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1123576",
+"_ts": 1796567942
 }
 ]
