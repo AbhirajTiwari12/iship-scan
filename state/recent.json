@@ -53806,5 +53806,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-8341",
 "_ts": 1796543694
+},
+{
+"role_title": "Software/Firmware Engineering Intern",
+"company": "Marvell",
+"posted_at": "2026-12-06 03:17 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/Software-Firmware-Engineering_2604496",
+"detected_at": "2026-12-06 03:17 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Embedded/Firmware",
+"location": "Petah-Tikva",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers:2604496",
+"_ts": 1796545057
 }
 ]

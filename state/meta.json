@@ -5776,7 +5776,6 @@
 "workday:equifax|wd5|UR_External": 6,
 "workday:fmr|wd1|fidelitycareers": 10,
 "workday:gartner|wd5|EXT": 6,
-"workday:gdit|wd5|external_career_site": 18,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 10,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 9,
@@ -5814,31 +5813,29 @@
 "workday:tsys|wd1|tsys": 6,
 "workday:unilever|wd3|Unilever_Experienced_Professionals": 6,
 "workday:unisys|wd5|External": 6,
-"workday:vhr-otsuka|wd1|RecorExternal": 6,
-"workdaysite:mdlz|wd3|External": 23
+"workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
 "last_digest": 1796526068,
 "last_run": {
-"boards": 4836,
-"duration_s": 314.1,
+"boards": 884,
+"duration_s": 196.2,
 "errors": {
-"0": 14,
-"404": 1,
-"429": 859
+"0": 288,
+"429": 99
 },
 "excluded_citizen_only": 0,
-"failed": 874,
-"immediate": 2,
-"interns": 8622,
-"jobs": 181938,
-"new_alerts": 2,
-"ok": 3962,
-"ran_at": "2026-12-06 02:54 ET",
-"throttled": 873,
-"top_boards": 396,
-"top_ok": 370,
-"tracked_intern_postings": 19310
+"failed": 387,
+"immediate": 1,
+"interns": 2169,
+"jobs": 51878,
+"new_alerts": 1,
+"ok": 497,
+"ran_at": "2026-12-06 03:17 ET",
+"throttled": 387,
+"top_boards": 395,
+"top_ok": 359,
+"tracked_intern_postings": 19311
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7190,6 +7187,7 @@
 "marvell|bs design hardware verification": 1796317106,
 "marvell|bs reliability": 1796141278,
 "marvell|design hardware verification": 1796340908,
+"marvell|engineering firmware software": 1796545057,
 "mary free bed rehabilitation hospital|events foundation semester": 1796397793,
 "mastercard|city customer delivery mexico product": 1796319013,
 "mayo clinic|1 assignment dermatology graduate research year": 1796419200,
@@ -8383,5 +8381,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 293
+"sweep_n": 294
 }
