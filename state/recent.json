@@ -54186,5 +54186,24 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1123581",
 "_ts": 1796568663
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-06 09:54 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Fort-Mill/Pharmacy-Intern_R1123582",
+"detected_at": "2026-12-06 09:54 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "SC - Fort Mill",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1123582",
+"_ts": 1796568870
 }
 ]
