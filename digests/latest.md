@@ -1,13 +1,8 @@
-# Internship digest — Sun Dec 06, 11:30 AM ET
+# Internship digest — Sun Dec 06, 01:00 PM ET
 
-**2 new** since the last digest · 25 more from the past 12h still worth applying to.
+**0 new** since the last digest · 27 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 2 new
-
-- **Cadence Design Systems** — [Intern Physical Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57430)  
-  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Hardware/Chips
-- **Cadence Design Systems** — [Intern Design Engineering](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1)  
-  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Other Eng
+_No new postings since the last digest._
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -16,6 +11,8 @@
 
 - **Tencent** — [Game Engineer (Intern)](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Game-Engineer--Intern-_R107485-1)  
   location n/a · posted 2026-12-06 07:26 ET (first seen) · B · SWE
+- **Cadence Design Systems** — [Intern Physical Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57430)  
+  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Hardware/Chips
 - **Skyworks** — [Test Engineer Intern](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors)  
   United States · posted 2026-12-04 21:12 ET · B- · Hardware/Chips
 - **Intel** — [GPU Compiler Engineering Intern](https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-internships-2027)  
@@ -34,6 +31,8 @@
   Chelmsford, Massachusetts, United States · posted 2026-12-06 04:59 ET (first seen) · C+ · EE/ECE · ❔ eligibility unverified
 - **Rockwell Automation** — [Intern, Electrical Engineering](https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-8341?s=gh-internships-2027)  
   Chelmsford, Massachusetts,... · posted 2026-12-06 02:54 ET (first seen) · C+ · EE/ECE · ❔ eligibility unverified
+- **Cadence Design Systems** — [Intern Design Engineering](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1)  
+  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Other Eng
 - **TE Connectivity** — [Product Management Intern](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors)  
   Middletown, PA · posted 2026-12-03 18:19 ET · C · General · ✅ US Person (PR ok)
 - **RTX** — [Next Gen Systems - Intern Summer 2027 - Onsite](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01887587?s=gh-internships-2027)  
