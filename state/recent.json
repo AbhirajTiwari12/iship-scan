@@ -54129,5 +54129,24 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1123577",
 "_ts": 1796568122
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-06 09:45 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Sumter/Pharmacy-Intern_R1123577",
+"detected_at": "2026-12-06 09:45 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "SC - Sumter",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:CVS_Health_Careers:R1123577",
+"_ts": 1796568302
 }
 ]
