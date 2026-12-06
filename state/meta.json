@@ -5749,7 +5749,7 @@
 "greenhouse:abnormalsecurity": 11,
 "greenhouse:apolloio": 18,
 "greenhouse:auctane": 14,
-"greenhouse:hankooktireamericacorp": 6,
+"greenhouse:hankooktireamericacorp": 7,
 "greenhouse:lucidbots": 6,
 "greenhouse:shein": 18,
 "greenhouse:udemy": 76,
@@ -5812,24 +5812,25 @@
 "fails_v": 2,
 "last_digest": 1796526068,
 "last_run": {
-"boards": 880,
-"duration_s": 202.0,
+"boards": 5031,
+"duration_s": 389.8,
 "errors": {
-"0": 27,
-"429": 297
+"0": 5,
+"404": 1,
+"429": 985
 },
 "excluded_citizen_only": 0,
-"failed": 324,
-"immediate": 0,
-"interns": 3266,
-"jobs": 55613,
-"new_alerts": 0,
-"ok": 556,
-"ran_at": "2026-12-06 05:40 ET",
-"throttled": 324,
+"failed": 991,
+"immediate": 3,
+"interns": 8695,
+"jobs": 183934,
+"new_alerts": 3,
+"ok": 4040,
+"ran_at": "2026-12-06 06:03 ET",
+"throttled": 990,
 "top_boards": 395,
-"top_ok": 364,
-"tracked_intern_postings": 19319
+"top_ok": 384,
+"tracked_intern_postings": 19322
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6898,6 +6899,7 @@
 "integration innovation i3|engineering software": 1796398971,
 "intel|ai phd research systems": 1796416313,
 "intel|automation servicenow": 1796281100,
+"intel|compiler engineer gpu": 1796554997,
 "intel|compiler engineer graduate": 1796115399,
 "intel|design engineer verification": 1796342597,
 "intel|design gpu integration student worker": 1796232149,
@@ -7926,6 +7928,7 @@
 "skidmore owings and merrill|computational design": 1796305108,
 "skydio|autonomy engineer hq infrastructure systems tools": 1796145616,
 "skyworks solutions|27 aug engineering may test": 1796442129,
+"skyworks|engineer test": 1796554997,
 "smith+nephew|machining": 1796237149,
 "smiths detection|customer engineer pt reliability": 1796319553,
 "smiths|customer engineer pt reliability": 1796271315,
@@ -8041,6 +8044,7 @@
 "tarrant regional water district|assistant conservation student t017": 1796463656,
 "tc energy|gas operations": 1796148187,
 "td synnex|conversion discovery rep technical": 1796411618,
+"te connectivity|management product": 1796554997,
 "tempur sealy|analytics market": 1796305108,
 "tencent|algorithm large model researcher": 1796428388,
 "tencent|data science": 1796165568,
@@ -8380,5 +8384,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 304
+"sweep_n": 306
 }
