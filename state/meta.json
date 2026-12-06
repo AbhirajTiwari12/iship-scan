@@ -5742,7 +5742,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 80,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 81,
 "ashby:cursor": 91,
 "ashby:limble": 17,
 "ashby:the-robotics-company": 14,
@@ -5806,24 +5806,24 @@
 "fails_v": 2,
 "last_digest": 1796585496,
 "last_run": {
-"boards": 5038,
-"duration_s": 340.6,
+"boards": 888,
+"duration_s": 210.8,
 "errors": {
-"0": 14,
-"404": 2,
-"429": 1016
+"0": 41,
+"404": 1,
+"429": 292
 },
-"excluded_citizen_only": 1,
-"failed": 1032,
-"immediate": 1,
-"interns": 8539,
-"jobs": 182487,
-"new_alerts": 37,
-"ok": 4006,
-"ran_at": "2026-12-06 14:44 ET",
-"throttled": 1030,
+"excluded_citizen_only": 0,
+"failed": 334,
+"immediate": 0,
+"interns": 3279,
+"jobs": 55567,
+"new_alerts": 0,
+"ok": 554,
+"ran_at": "2026-12-06 14:50 ET",
+"throttled": 333,
 "top_boards": 400,
-"top_ok": 374,
+"top_ok": 365,
 "tracked_intern_postings": 19437
 },
 "sigs": {
