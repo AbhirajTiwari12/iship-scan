@@ -5812,24 +5812,24 @@
 "fails_v": 2,
 "last_digest": 1796526068,
 "last_run": {
-"boards": 880,
-"duration_s": 204.3,
+"boards": 4841,
+"duration_s": 337.2,
 "errors": {
-"0": 300,
-"429": 41
+"0": 18,
+"429": 858
 },
 "excluded_citizen_only": 0,
-"failed": 341,
+"failed": 876,
 "immediate": 0,
-"interns": 2237,
-"jobs": 53335,
-"new_alerts": 0,
-"ok": 539,
-"ran_at": "2026-12-06 04:16 ET",
-"throttled": 341,
+"interns": 8679,
+"jobs": 181824,
+"new_alerts": 4,
+"ok": 3965,
+"ran_at": "2026-12-06 04:19 ET",
+"throttled": 876,
 "top_boards": 395,
-"top_ok": 381,
-"tracked_intern_postings": 19311
+"top_ok": 365,
+"tracked_intern_postings": 19315
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6627,6 +6627,7 @@
 "freudenberg|material planner": 1796056686,
 "frostbank|analyst college security": 1796507293,
 "frost|analyst college security": 1796437931,
+"frost|analyst security": 1796548796,
 "gannett fleming|engineering roadway": 1796228343,
 "gannett fleming|engineering substation": 1796149432,
 "garmin|audio embedded engineer products software": 1796062643,
@@ -6889,6 +6890,7 @@
 "insulet|august hybrid june management product": 1796182490,
 "insulet|embedded engineering january june onsite software": 1796063363,
 "insulet|management product": 1796198855,
+"intact insurance specialty solutions|cybersecurity": 1796548796,
 "intact insurance specialty solutions|developer dewar hybrid software": 1796507293,
 "intact insurance specialty solutions|developer software": 1796342597,
 "intact|4 actuariat automne en hiver mois stage stagiaire t": 1796319553,
@@ -7630,6 +7632,7 @@
 "republic services|": 1796164462,
 "rescale|agentic ai solutions": 1796429146,
 "rescale|ai engineer software": 1796421610,
+"rescale|engineer hpc services": 1796548796,
 "rescue committee irc|case management resettlement spring2027": 1796134482,
 "rescue committee irc|immigration": 1796331585,
 "resonetics|engineering manufacturing": 1796418516,
@@ -7642,6 +7645,7 @@
 "reyes coca cola|data science": 1796340908,
 "rfa engineering dubuque office|engineering software": 1796258646,
 "rga reinsurance|global operations valuation": 1796319553,
+"rga reinsurance|global technology": 1796548796,
 "rga reinsurance|underwriting": 1796063363,
 "richemont|02 collection product": 1796122194,
 "rivet industries|engineer hardware": 1796229524,
@@ -8375,5 +8379,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 298
+"sweep_n": 299
 }
