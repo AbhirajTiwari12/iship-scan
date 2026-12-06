@@ -5749,8 +5749,8 @@
 "greenhouse:abnormalsecurity": 11,
 "greenhouse:apolloio": 18,
 "greenhouse:auctane": 10,
-"greenhouse:hankooktireamericacorp": 2,
-"greenhouse:lucidbots": 2,
+"greenhouse:hankooktireamericacorp": 3,
+"greenhouse:lucidbots": 3,
 "greenhouse:shein": 18,
 "greenhouse:udemy": 76,
 "greenhouse:xai": 80,
@@ -5775,7 +5775,6 @@
 "workday:costar|wd1|Costar_Campus": 6,
 "workday:cubic|wd1|cubic_USA_careers": 6,
 "workday:danaher|wd1|danaherjobs": 11,
-"workday:dtna|wd5|dtna_affiliate": 6,
 "workday:dxctechnology|wd1|dxcjobs": 6,
 "workday:edwards|wd5|edwardscareers": 6,
 "workday:equifax|wd5|UR_External": 6,
@@ -5816,7 +5815,6 @@
 "workday:redfin|wd1|redfin_careers": 8,
 "workday:rollsroyce|wd3|professional": 7,
 "workday:sifive|wd1|sifivecareers": 6,
-"workday:spgi|wd5|spgi_internal": 6,
 "workday:td|wd3|TD_Bank_Careers": 6,
 "workday:thomsonreuters|wd5|External_Career_Site": 6,
 "workday:troweprice|wd5|TRowePrice": 10,
@@ -5830,22 +5828,22 @@
 "last_digest": 1796526068,
 "last_run": {
 "boards": 868,
-"duration_s": 191.7,
+"duration_s": 192.0,
 "errors": {
-"0": 31,
-"429": 270
+"0": 41,
+"429": 285
 },
 "excluded_citizen_only": 0,
-"failed": 301,
-"immediate": 1,
-"interns": 3494,
-"jobs": 56049,
-"new_alerts": 1,
-"ok": 567,
-"ran_at": "2026-12-06 01:41 ET",
-"throttled": 301,
+"failed": 326,
+"immediate": 0,
+"interns": 3416,
+"jobs": 55278,
+"new_alerts": 0,
+"ok": 542,
+"ran_at": "2026-12-06 01:52 ET",
+"throttled": 326,
 "top_boards": 394,
-"top_ok": 368,
+"top_ok": 351,
 "tracked_intern_postings": 19308
 },
 "sigs": {
@@ -8389,5 +8387,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 287
+"sweep_n": 288
 }
