@@ -5813,23 +5813,23 @@
 "last_digest": 1796526068,
 "last_run": {
 "boards": 880,
-"duration_s": 214.7,
+"duration_s": 178.3,
 "errors": {
-"0": 30,
+"0": 32,
 "429": 283
 },
 "excluded_citizen_only": 0,
-"failed": 313,
+"failed": 315,
 "immediate": 1,
-"interns": 3253,
-"jobs": 55856,
+"interns": 3302,
+"jobs": 55764,
 "new_alerts": 1,
-"ok": 567,
-"ran_at": "2026-12-06 04:59 ET",
-"throttled": 313,
+"ok": 565,
+"ran_at": "2026-12-06 05:12 ET",
+"throttled": 315,
 "top_boards": 395,
-"top_ok": 363,
-"tracked_intern_postings": 19318
+"top_ok": 359,
+"tracked_intern_postings": 19319
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7738,7 +7738,7 @@
 "rocket mortgage|philanthropy research": 1796318833,
 "rocket mortgage|print technician": 1796223662,
 "rocket mortgage|servicing": 1796144546,
-"rockwell automation|dec embedded engineer jun software": 1796543694,
+"rockwell automation|dec embedded engineer jun software": 1796551930,
 "rockwell automation|design engineer mechanical": 1796014788,
 "rockwell automation|development firmware software test": 1796318833,
 "rockwell automation|digital management product": 1796424156,
@@ -8380,5 +8380,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 301
+"sweep_n": 302
 }
