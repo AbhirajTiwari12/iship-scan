@@ -5798,23 +5798,23 @@
 "fails_v": 2,
 "last_digest": 1796596270,
 "last_run": {
-"boards": 895,
-"duration_s": 189.0,
+"boards": 896,
+"duration_s": 206.2,
 "errors": {
-"0": 61,
-"429": 305
+"0": 303,
+"429": 82
 },
 "excluded_citizen_only": 0,
-"failed": 366,
+"failed": 385,
 "immediate": 0,
-"interns": 3108,
-"jobs": 54549,
+"interns": 2195,
+"jobs": 52311,
 "new_alerts": 0,
-"ok": 529,
-"ran_at": "2026-12-06 18:47 ET",
-"throttled": 366,
+"ok": 511,
+"ran_at": "2026-12-06 19:14 ET",
+"throttled": 385,
 "top_boards": 404,
-"top_ok": 350,
+"top_ok": 368,
 "tracked_intern_postings": 19470
 },
 "sigs": {
@@ -8429,5 +8429,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 358
+"sweep_n": 360
 }
