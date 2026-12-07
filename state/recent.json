@@ -58442,5 +58442,43 @@
 "source": "smartrecruiters",
 "id": "sr:NBCUniversal3:744000165801504",
 "_ts": 1796662593
+},
+{
+"role_title": "Intern - Advanced Packaging TD, Package Health",
+"company": "Micron Technology",
+"posted_at": "2026-12-07 12:00 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Advanced-Packaging-TD--Package-Health_JR119553",
+"detected_at": "2026-12-07 12:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Boise, ID - Main Site",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:micron:External:JR119553",
+"_ts": 1796662801
+},
+{
+"role_title": "Summer 2027 FOX Corporation Internship Program - Los Angeles, CA",
+"company": "FOX",
+"posted_at": "2026-12-07 12:00 ET (first seen)",
+"link": "https://fox.wd1.myworkdayjobs.com/Domestic/job/Los-Angeles-California-USA/Summer-2027-FOX-Corporation-Internship-Program---Los-Angeles--CA_R50034004",
+"detected_at": "2026-12-07 12:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Los Angeles, California, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "workday",
+"id": "wd:fox:Domestic:R50034004",
+"_ts": 1796662801
 }
 ]
