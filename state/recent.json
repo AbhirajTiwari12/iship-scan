@@ -59316,5 +59316,43 @@
 "source": "workable",
 "id": "wk:raveaerospace:919DDDFFFC",
 "_ts": 1796664709
+},
+{
+"role_title": "Internship - Mission Operations (Spacecraft) - Summer 2027",
+"company": "Firefly Aerospace",
+"posted_at": "2026-12-07 12:39 ET (first seen)",
+"link": "https://fireflyspace.wd115.myworkdayjobs.com/firefly/job/Cedar-Park-TX/Internship---Mission-Operations--Spacecraft----Summer-2027_JR100504",
+"detected_at": "2026-12-07 12:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Cedar Park, TX",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:fireflyspace:firefly:JR100504",
+"_ts": 1796665147
+},
+{
+"role_title": "OEM Solutions Sales Engineering Undergraduate Intern",
+"company": "Dell Technologies",
+"posted_at": "2026-12-07",
+"link": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/298994",
+"detected_at": "2026-12-07 12:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "oracle",
+"id": "or:iawmqy:careers:298994",
+"_ts": 1796665147
 }
 ]
