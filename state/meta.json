@@ -5793,23 +5793,23 @@
 "last_digest": 1796666470,
 "last_run": {
 "boards": 902,
-"duration_s": 192.3,
+"duration_s": 219.8,
 "errors": {
-"0": 57,
-"429": 305
+"0": 339,
+"429": 40
 },
 "excluded_citizen_only": 0,
-"failed": 362,
-"immediate": 0,
-"interns": 2991,
-"jobs": 54579,
-"new_alerts": 2,
-"ok": 540,
-"ran_at": "2026-12-07 13:21 ET",
-"throttled": 362,
+"failed": 379,
+"immediate": 1,
+"interns": 2206,
+"jobs": 52474,
+"new_alerts": 1,
+"ok": 523,
+"ran_at": "2026-12-07 13:27 ET",
+"throttled": 379,
 "top_boards": 406,
-"top_ok": 358,
-"tracked_intern_postings": 20173
+"top_ok": 372,
+"tracked_intern_postings": 20178
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6735,6 +6735,7 @@
 "ge vernova|application consulting engineer": 1796393550,
 "ge vernova|engineer field": 1796412616,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
+"ge vernova|itr operations services": 1796668060,
 "ge vernova|services": 1796120921,
 "ge vernova|sourcing strategic": 1796653709,
 "gelbergroup|graduation infrastructure part school time year": 1796507293,
