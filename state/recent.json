@@ -56637,5 +56637,24 @@
 "source": "workday",
 "id": "wd:ur:URcareers:105001",
 "_ts": 1796654878
+},
+{
+"role_title": "Fixed Assets Intern",
+"company": "Polaris",
+"posted_at": "2026-12-07 09:52 ET (first seen)",
+"link": "https://polaris.wd5.myworkdayjobs.com/PolarisJobs/job/Monterrey-Nuevo-Len-Mexico/Fixed-Assets-Intern_R32113",
+"detected_at": "2026-12-07 09:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Monterrey, Nuevo León, Mexico",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:polaris:PolarisJobs:R32113",
+"_ts": 1796655175
 }
 ]
