@@ -5795,24 +5795,24 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 899,
-"duration_s": 183.9,
+"boards": 5050,
+"duration_s": 360.4,
 "errors": {
-"0": 48,
-"429": 292
+"0": 29,
+"429": 1007
 },
 "excluded_citizen_only": 0,
-"failed": 340,
+"failed": 1036,
 "immediate": 0,
-"interns": 3093,
-"jobs": 55232,
-"new_alerts": 0,
-"ok": 559,
-"ran_at": "2026-12-07 00:39 ET",
-"throttled": 340,
+"interns": 8274,
+"jobs": 182088,
+"new_alerts": 2,
+"ok": 4014,
+"ran_at": "2026-12-07 01:00 ET",
+"throttled": 1036,
 "top_boards": 405,
-"top_ok": 366,
-"tracked_intern_postings": 19499
+"top_ok": 368,
+"tracked_intern_postings": 19507
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6582,7 +6582,7 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1796390223,
+"fedex freight|apprentice city driver": 1796623228,
 "fedex freight|apprentice driver road": 1796619837,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|data development quantitative science": 1796318833,
@@ -7187,6 +7187,7 @@
 "marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
 "marriott|b f": 1796134482,
+"marriott|b f service": 1796623228,
 "marriott|beverage food": 1796140184,
 "marriott|bvlgari communications digital hotel milano pr": 1796300131,
 "marriott|bvlgari hotel kitchen milano": 1796414405,
@@ -8430,5 +8431,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 382
+"sweep_n": 384
 }

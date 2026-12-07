@@ -55402,5 +55402,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:e4c45978-95d9-45ba-9e84-d8cd054f10c9",
 "_ts": 1796620675
+},
+{
+"role_title": "F&B Service Intern",
+"company": "Marriott International",
+"posted_at": "2026-12-07",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26155495",
+"detected_at": "2026-12-07 01:00 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Fujairah, United Arab Emirates",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:ejwl:CX:26155495",
+"_ts": 1796623228
+},
+{
+"role_title": "Driver Apprentice-City",
+"company": "FedEx Freight",
+"posted_at": "2026-12-07 01:00 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFBWGBowling-Green/Driver-Apprentice-City_RC6710",
+"detected_at": "2026-12-07 01:00 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFBWG/Bowling Green | FXF-US/USA/FXFCGX/Chicago | FXF-US/USA/FXFELH/Elmhurst",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC6710",
+"_ts": 1796623228
 }
 ]
