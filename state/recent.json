@@ -60076,5 +60076,24 @@
 "source": "workday",
 "id": "wd:vrtx:vertex_intern:REQ-31412",
 "_ts": 1796669241
+},
+{
+"role_title": "Electrical Engineering Intern",
+"company": "KLA",
+"posted_at": "2026-12-07 13:50 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Electrical-Engineering-Intern_2643759",
+"detected_at": "2026-12-07 13:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "EE/ECE",
+"location": "Milpitas, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:kla:UR:2643759",
+"_ts": 1796669441
 }
 ]

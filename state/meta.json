@@ -5793,23 +5793,23 @@
 "last_digest": 1796666470,
 "last_run": {
 "boards": 902,
-"duration_s": 196.2,
+"duration_s": 220.4,
 "errors": {
-"0": 39,
-"429": 308
+"0": 88,
+"429": 246
 },
 "excluded_citizen_only": 0,
-"failed": 347,
-"immediate": 0,
-"interns": 3009,
-"jobs": 54994,
+"failed": 334,
+"immediate": 1,
+"interns": 2947,
+"jobs": 54978,
 "new_alerts": 1,
-"ok": 555,
-"ran_at": "2026-12-07 13:47 ET",
-"throttled": 347,
+"ok": 568,
+"ran_at": "2026-12-07 13:50 ET",
+"throttled": 334,
 "top_boards": 406,
-"top_ok": 374,
-"tracked_intern_postings": 20201
+"top_ok": 382,
+"tracked_intern_postings": 20202
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7121,6 +7121,7 @@
 "kla|chain network optimization supply": 1796491001,
 "kla|development engineer product": 1796185524,
 "kla|digital electron microscopy scanning twin": 1796347215,
+"kla|electrical engineering": 1796669441,
 "kla|engineer field service": 1796281100,
 "kla|engineer software": 1796513816,
 "kla|engineering mechanical": 1796055578,
