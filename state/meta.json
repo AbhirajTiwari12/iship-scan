@@ -5795,24 +5795,24 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 899,
-"duration_s": 207.4,
+"boards": 5048,
+"duration_s": 335.5,
 "errors": {
-"0": 45,
-"429": 301
+"0": 26,
+"429": 1008
 },
 "excluded_citizen_only": 0,
-"failed": 346,
-"immediate": 1,
-"interns": 3005,
-"jobs": 55104,
+"failed": 1034,
+"immediate": 0,
+"interns": 8337,
+"jobs": 182119,
 "new_alerts": 1,
-"ok": 553,
-"ran_at": "2026-12-07 00:00 ET",
-"throttled": 346,
+"ok": 4014,
+"ran_at": "2026-12-07 00:03 ET",
+"throttled": 1034,
 "top_boards": 405,
-"top_ok": 364,
-"tracked_intern_postings": 19489
+"top_ok": 369,
+"tracked_intern_postings": 19490
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6582,7 +6582,7 @@
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
 "fedex freight|apprentice city driver": 1796390223,
-"fedex freight|apprentice driver road": 1796309230,
+"fedex freight|apprentice driver road": 1796619837,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|data development quantitative science": 1796318833,
 "first citizens bancshares|management model risk validation": 1796312042,
@@ -8429,5 +8429,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 379
+"sweep_n": 380
 }
