@@ -5792,24 +5792,24 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 4861,
-"duration_s": 329.9,
+"boards": 902,
+"duration_s": 207.9,
 "errors": {
-"429": 787,
-"502": 1
+"0": 300,
+"429": 28
 },
 "excluded_citizen_only": 0,
-"failed": 788,
-"immediate": 0,
-"interns": 8480,
-"jobs": 184847,
+"failed": 328,
+"immediate": 1,
+"interns": 2338,
+"jobs": 54461,
 "new_alerts": 1,
-"ok": 4073,
-"ran_at": "2026-12-07 05:29 ET",
-"throttled": 787,
+"ok": 574,
+"ran_at": "2026-12-07 05:38 ET",
+"throttled": 328,
 "top_boards": 406,
-"top_ok": 406,
-"tracked_intern_postings": 19628
+"top_ok": 396,
+"tracked_intern_postings": 19629
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5884,6 +5884,7 @@
 "airbus|27 airframe master": 1796048058,
 "airbus|a330 chief discover engineer i office": 1796135092,
 "airbus|a330 discover htp i production support": 1796213193,
+"airbus|academy ctc d development f m": 1796639904,
 "airbus|acolfe": 1796346598,
 "airbus|acolp1": 1796361622,
 "airbus|acolsl": 1796110275,

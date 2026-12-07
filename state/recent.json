@@ -55725,5 +55725,24 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1124157",
 "_ts": 1796639388
+},
+{
+"role_title": "Internship \"Development CTC Academy\" (d/f/m)",
+"company": "Airbus",
+"posted_at": "2026-12-07 05:38 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Stade/Internship--Development-CTC-Academy---d-f-m-_JR10462425",
+"detected_at": "2026-12-07 05:38 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Stade",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10462425",
+"_ts": 1796639904
 }
 ]
