@@ -5749,7 +5749,7 @@
 "greenhouse:abnormalsecurity": 15,
 "greenhouse:apolloio": 22,
 "greenhouse:auctane": 18,
-"greenhouse:hankooktireamericacorp": 11,
+"greenhouse:hankooktireamericacorp": 13,
 "greenhouse:lucidbots": 10,
 "greenhouse:shein": 22,
 "greenhouse:udemy": 91,
@@ -5791,24 +5791,25 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 902,
-"duration_s": 188.2,
+"boards": 5052,
+"duration_s": 404.8,
 "errors": {
-"0": 39,
-"429": 274
+"0": 42,
+"404": 1,
+"429": 889
 },
 "excluded_citizen_only": 0,
-"failed": 313,
+"failed": 932,
 "immediate": 0,
-"interns": 3120,
-"jobs": 56438,
-"new_alerts": 0,
-"ok": 589,
-"ran_at": "2026-12-07 06:22 ET",
-"throttled": 313,
+"interns": 8368,
+"jobs": 183921,
+"new_alerts": 1,
+"ok": 4120,
+"ran_at": "2026-12-07 06:44 ET",
+"throttled": 931,
 "top_boards": 406,
-"top_ok": 369,
-"tracked_intern_postings": 19649
+"top_ok": 352,
+"tracked_intern_postings": 19664
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7196,6 +7197,7 @@
 "marriott|bvlgari hotel kitchen milano": 1796414405,
 "marriott|cala university": 1796234959,
 "marriott|housekeeping": 1796624313,
+"marriott|kitchen": 1796643876,
 "marriott|progressive university": 1796153599,
 "marshberry|analyst data": 1796085251,
 "mars|category development strategic": 1796407709,
@@ -8446,5 +8448,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 406
+"sweep_n": 408
 }

@@ -55839,5 +55839,24 @@
 "source": "workday",
 "id": "wd:zeissgroup:External:JR_1055876",
 "_ts": 1796642123
+},
+{
+"role_title": "Kitchen Intern",
+"company": "Marriott International",
+"posted_at": "2026-12-07",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159418",
+"detected_at": "2026-12-07 06:44 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Amman, Jordan",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:ejwl:CX:26159418",
+"_ts": 1796643876
 }
 ]
