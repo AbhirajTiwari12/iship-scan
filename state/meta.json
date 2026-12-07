@@ -5757,7 +5757,6 @@
 "workable:twgai": 6,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
-"workday:bdx|wd1|EXTERNAL_CAREER_SITE_USA": 6,
 "workday:boarshead|wd1|BHC": 7,
 "workday:cognex|wd1|External_Career_Site": 13,
 "workday:cubic|wd1|cubic_USA_careers": 6,
@@ -5796,23 +5795,23 @@
 "last_digest": 1796612581,
 "last_run": {
 "boards": 901,
-"duration_s": 188.2,
+"duration_s": 193.4,
 "errors": {
-"0": 41,
-"429": 300
+"0": 50,
+"429": 292
 },
 "excluded_citizen_only": 0,
-"failed": 341,
+"failed": 342,
 "immediate": 0,
-"interns": 3060,
-"jobs": 55494,
-"new_alerts": 0,
-"ok": 560,
-"ran_at": "2026-12-07 01:09 ET",
-"throttled": 341,
+"interns": 3041,
+"jobs": 55349,
+"new_alerts": 1,
+"ok": 559,
+"ran_at": "2026-12-07 01:18 ET",
+"throttled": 342,
 "top_boards": 405,
-"top_ok": 368,
-"tracked_intern_postings": 19507
+"top_ok": 369,
+"tracked_intern_postings": 19511
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7192,6 +7191,7 @@
 "marriott|bvlgari communications digital hotel milano pr": 1796300131,
 "marriott|bvlgari hotel kitchen milano": 1796414405,
 "marriott|cala university": 1796234959,
+"marriott|housekeeping": 1796624313,
 "marriott|progressive university": 1796153599,
 "marshberry|analyst data": 1796085251,
 "mars|category development strategic": 1796407709,
@@ -8431,5 +8431,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 384
+"sweep_n": 385
 }
