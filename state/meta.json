@@ -5792,23 +5792,23 @@
 "last_digest": 1796655716,
 "last_run": {
 "boards": 902,
-"duration_s": 203.6,
+"duration_s": 215.5,
 "errors": {
-"0": 296,
-"429": 73
+"0": 334,
+"429": 29
 },
 "excluded_citizen_only": 0,
-"failed": 369,
+"failed": 363,
 "immediate": 2,
-"interns": 2272,
-"jobs": 53019,
+"interns": 2302,
+"jobs": 53199,
 "new_alerts": 2,
-"ok": 533,
-"ran_at": "2026-12-07 10:23 ET",
-"throttled": 369,
+"ok": 539,
+"ran_at": "2026-12-07 10:26 ET",
+"throttled": 363,
 "top_boards": 406,
-"top_ok": 390,
-"tracked_intern_postings": 19839
+"top_ok": 392,
+"tracked_intern_postings": 19842
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5889,6 +5889,7 @@
 "airbus|acolp1": 1796361622,
 "airbus|acolsl": 1796110275,
 "airbus|acoq6": 1796346598,
+"airbus|aerodynamic ai d driven f m simulations": 1796657215,
 "airbus|analytics data discover i sa": 1796041828,
 "airbus|discover engineering i procurement services": 1796213193,
 "airbus|discover i installation systems": 1796036506,
@@ -7048,6 +7049,7 @@
 "kion|1 apprentice electrical": 1796654878,
 "kion|controls engineering": 1796048823,
 "kion|engineering mechanical": 1796049988,
+"kla|agentic ai engineering evaluation ml model scalability": 1796657215,
 "kla|ai analytics engineering robotics": 1796073224,
 "kla|ai bonding induced informed learning machine modeling overlay physics shape wafer": 1796347215,
 "kla|ai informed learning machine modeling physics shape wafer": 1796340908,

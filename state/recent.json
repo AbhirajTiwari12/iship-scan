@@ -56960,5 +56960,43 @@
 "source": "icims",
 "id": "ic:careers-ice:14070",
 "_ts": 1796657007
+},
+{
+"role_title": "AI/ML Engineering Intern – Model Evaluation, Scalability & Agentic AI",
+"company": "KLA",
+"posted_at": "2026-12-07 10:26 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/AI-ML-Engineering-Intern---Model-Evaluation--Scalability---Agentic-AI_2641389",
+"detected_at": "2026-12-07 10:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Milpitas, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:kla:UR:2641389",
+"_ts": 1796657215
+},
+{
+"role_title": "intern (d/f/m)  AI-Driven Aerodynamic Simulations",
+"company": "Airbus",
+"posted_at": "2026-12-07 10:26 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Manching/intern--d-f-m---AI-Driven-Aerodynamic-Simulations_JR10460263",
+"detected_at": "2026-12-07 10:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "Manching",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10460263",
+"_ts": 1796657215
 }
 ]
