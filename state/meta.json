@@ -5792,24 +5792,24 @@
 "fails_v": 2,
 "last_digest": 1796666470,
 "last_run": {
-"boards": 4860,
-"duration_s": 345.7,
+"boards": 902,
+"duration_s": 196.2,
 "errors": {
-"0": 28,
-"429": 860
+"0": 39,
+"429": 308
 },
 "excluded_citizen_only": 0,
-"failed": 888,
-"immediate": 2,
-"interns": 8214,
-"jobs": 181216,
-"new_alerts": 4,
-"ok": 3972,
-"ran_at": "2026-12-07 13:41 ET",
-"throttled": 888,
+"failed": 347,
+"immediate": 0,
+"interns": 3009,
+"jobs": 54994,
+"new_alerts": 1,
+"ok": 555,
+"ran_at": "2026-12-07 13:47 ET",
+"throttled": 347,
 "top_boards": 406,
-"top_ok": 371,
-"tracked_intern_postings": 20196
+"top_ok": 374,
+"tracked_intern_postings": 20201
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8515,6 +8515,7 @@
 "verizon|consumer experience gen group next rep verizon": 1796144753,
 "vertex pharmaceuticals|analytics human people research resources": 1796155721,
 "vertex pharmaceuticals|assessment pathobiology preclinical safety": 1796051493,
+"vertex pharmaceuticals|biometrics evidence real world": 1796669241,
 "vertiv|engineering software": 1796329048,
 "vibrantz technologies|business intelligence": 1796202818,
 "viega|creative design graphic marketing technology": 1796507293,

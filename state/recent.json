@@ -60057,5 +60057,24 @@
 "source": "oracle",
 "id": "or:iadugs:CX_1001:2152",
 "_ts": 1796668891
+},
+{
+"role_title": "Summer 2027 Intern, Biometrics & Real World Evidence",
+"company": "Vertex Pharmaceuticals",
+"posted_at": "2026-12-07 13:47 ET (first seen)",
+"link": "https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Biometrics---Real-World-Evidence_REQ-31412-2",
+"detected_at": "2026-12-07 13:47 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Boston, MA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:vrtx:vertex_intern:REQ-31412",
+"_ts": 1796669241
 }
 ]
