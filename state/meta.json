@@ -5792,24 +5792,24 @@
 "fails_v": 2,
 "last_digest": 1796666470,
 "last_run": {
-"boards": 902,
-"duration_s": 219.8,
+"boards": 5050,
+"duration_s": 384.7,
 "errors": {
-"0": 339,
-"429": 40
+"0": 45,
+"429": 1022
 },
 "excluded_citizen_only": 0,
-"failed": 379,
-"immediate": 1,
-"interns": 2206,
-"jobs": 52474,
-"new_alerts": 1,
-"ok": 523,
-"ran_at": "2026-12-07 13:27 ET",
-"throttled": 379,
+"failed": 1067,
+"immediate": 2,
+"interns": 8195,
+"jobs": 180857,
+"new_alerts": 4,
+"ok": 3983,
+"ran_at": "2026-12-07 13:31 ET",
+"throttled": 1067,
 "top_boards": 406,
-"top_ok": 372,
-"tracked_intern_postings": 20178
+"top_ok": 351,
+"tracked_intern_postings": 20188
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7003,6 +7003,7 @@
 "intercontinental exchange|management product program": 1796246746,
 "interdigital|6g d ph ran research": 1796663676,
 "intermountain healthcare|analyst data": 1796056686,
+"intermountain healthcare|cook": 1796668283,
 "intermountain healthcare|support system": 1796159412,
 "intuitive surgical|ai engineer global operations solutions": 1796178661,
 "intuitive surgical|ai engineer ml": 1796065389,
@@ -7378,6 +7379,7 @@
 "microsoft|cryptography research": 1796329048,
 "microsoft|data opportunities phd redmond science": 1796177219,
 "microsoft|design opportunities product students university": 1796112596,
+"microsoft|design product": 1796668283,
 "microsoft|engineer fullstack opportunities product services software students university web": 1796112596,
 "microsoft|engineer fullstack product services software web": 1796112956,
 "microsoft|engineer opportunities students university ux": 1796112596,
@@ -8202,6 +8204,7 @@
 "state of north carolina|environmental rro specialist": 1796661254,
 "state of north carolina|environmental science": 1796657833,
 "state of north carolina|events public science": 1796659408,
+"state of north carolina|first lady s": 1796668283,
 "state of north carolina|geographic gis information system": 1796662982,
 "state of north carolina|historian research": 1796657833,
 "state of north carolina|history oral": 1796657833,
@@ -8618,6 +8621,7 @@
 "zebra technologies|electrical engineer": 1796334115,
 "zebra|ai gen management product": 1796084464,
 "zebra|computing engineer mobile wlan": 1796343736,
+"zebra|digital marketing projects": 1796668283,
 "zebra|electrical engineer": 1796343736,
 "zeiss|cfd effects f m simulation triboelectric x": 1796319553,
 "zeiss|data f m science x": 1796035985,
@@ -8640,5 +8644,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 435
+"sweep_n": 436
 }
