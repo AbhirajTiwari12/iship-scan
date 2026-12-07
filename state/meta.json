@@ -5797,24 +5797,24 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 5046,
-"duration_s": 337.2,
+"boards": 897,
+"duration_s": 202.2,
 "errors": {
-"0": 30,
-"429": 1037
+"0": 55,
+"429": 305
 },
 "excluded_citizen_only": 0,
-"failed": 1067,
-"immediate": 0,
-"interns": 8317,
-"jobs": 181297,
-"new_alerts": 0,
-"ok": 3979,
-"ran_at": "2026-12-06 22:03 ET",
-"throttled": 1067,
+"failed": 360,
+"immediate": 1,
+"interns": 3010,
+"jobs": 54299,
+"new_alerts": 1,
+"ok": 537,
+"ran_at": "2026-12-06 22:11 ET",
+"throttled": 360,
 "top_boards": 404,
-"top_ok": 363,
-"tracked_intern_postings": 19480
+"top_ok": 357,
+"tracked_intern_postings": 19482
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7798,6 +7798,7 @@
 "rtx|administrator systems": 1796274686,
 "rtx|agile development engineer software": 1796254462,
 "rtx|agile development engineering onsite software": 1796331405,
+"rtx|analytics data diagnostics engine engineer onsite": 1796613116,
 "rtx|asic engineer fpga": 1796143742,
 "rtx|closed engineer part software time": 1796309775,
 "rtx|developer software": 1796054615,

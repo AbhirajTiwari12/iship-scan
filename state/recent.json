@@ -55307,5 +55307,24 @@
 "source": "workday",
 "id": "wd:jbtm:jbt_marel_career_site:23565",
 "_ts": 1796610856
+},
+{
+"role_title": "Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote",
+"company": "RTX",
+"posted_at": "2026-12-07",
+"link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
+"detected_at": "2026-12-06 22:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "EAST HARTFORD ETC 400 Main St BLDG ETC, CT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "feed:applyguy",
+"id": "fd:applyguy:64b217d9-2a0c-4944-9722-b2b336fdef26",
+"_ts": 1796613116
 }
 ]
