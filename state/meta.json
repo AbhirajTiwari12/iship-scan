@@ -5766,7 +5766,7 @@
 "workday:gen|wd1|careers": 11,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 10,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 64,
+"workday:gtsgbu|wd3|Careers": 65,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
@@ -5793,22 +5793,22 @@
 "last_digest": 1796661068,
 "last_run": {
 "boards": 903,
-"duration_s": 56.7,
+"duration_s": 59.0,
 "errors": {
 "403": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 1,
-"interns": 3791,
-"jobs": 67440,
-"new_alerts": 2,
+"immediate": 0,
+"interns": 3792,
+"jobs": 67441,
+"new_alerts": 1,
 "ok": 902,
-"ran_at": "2026-12-07 12:19 ET",
+"ran_at": "2026-12-07 12:22 ET",
 "throttled": 0,
 "top_boards": 406,
 "top_ok": 406,
-"tracked_intern_postings": 20080
+"tracked_intern_postings": 20082
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7960,6 +7960,7 @@
 "sanofi|6 diseases months pharmacovigilance rare": 1796395612,
 "sanofi|accelerating ai by cambridge doctoral fellow identification impurity lcms level low ma post tools with": 1796049808,
 "sanofi|affairs medical oncology student worker": 1796124872,
+"sanofi|ai analytical cambridge chemistry nmr": 1796664169,
 "sanofi|all experience genders support workplace": 1796397793,
 "sanofi|analytical cambridge chemistry xrf": 1796142476,
 "sanofi|analytical pa sciences swiftwater": 1796324767,

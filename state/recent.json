@@ -59126,5 +59126,24 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017282886",
 "_ts": 1796663989
+},
+{
+"role_title": "2027 US Coop Analytical Chemistry AI in NMR Cambridge",
+"company": "Sanofi",
+"posted_at": "2026-12-07 12:22 ET (first seen)",
+"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Cambridge-MA/XMLNAME-2027-US-Coop-Analytical-Chemistry-AI-in-NMR-Cambridge_R2865706",
+"detected_at": "2026-12-07 12:22 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "Cambridge, MA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (green card)",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:sanofi:SanofiCareers:R2865706",
+"_ts": 1796664169
 }
 ]
