@@ -5754,7 +5754,7 @@
 "greenhouse:shein": 22,
 "greenhouse:udemy": 91,
 "greenhouse:xai": 97,
-"workable:twgai": 8,
+"workable:twgai": 9,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5791,24 +5791,25 @@
 "fails_v": 2,
 "last_digest": 1796644995,
 "last_run": {
-"boards": 902,
-"duration_s": 185.3,
+"boards": 5054,
+"duration_s": 340.1,
 "errors": {
-"0": 48,
-"429": 289
+"0": 20,
+"404": 1,
+"429": 1024
 },
 "excluded_citizen_only": 0,
-"failed": 337,
+"failed": 1045,
 "immediate": 0,
-"interns": 3056,
-"jobs": 55405,
+"interns": 8303,
+"jobs": 182140,
 "new_alerts": 1,
-"ok": 565,
-"ran_at": "2026-12-07 07:39 ET",
-"throttled": 337,
+"ok": 4009,
+"ran_at": "2026-12-07 07:42 ET",
+"throttled": 1044,
 "top_boards": 406,
-"top_ok": 372,
-"tracked_intern_postings": 19673
+"top_ok": 378,
+"tracked_intern_postings": 19675
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7738,6 +7739,7 @@
 "robert bosch venture capital|engineer project purchasing": 1796625084,
 "robert bosch venture capital|engineering manufacturing operations": 1796414405,
 "robert bosch venture capital|governance it security so": 1796283754,
+"robert bosch venture capital|logistics technical writing": 1796647369,
 "robert bosch venture capital|marketing training": 1796380570,
 "robert bosch venture capital|painter": 1796046505,
 "robert bosch venture capital|sales technical": 1796121641,
@@ -8450,5 +8452,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 411
+"sweep_n": 412
 }
