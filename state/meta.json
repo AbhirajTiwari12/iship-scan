@@ -5792,24 +5792,24 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 4864,
-"duration_s": 331.5,
+"boards": 905,
+"duration_s": 194.2,
 "errors": {
-"0": 36,
-"429": 884
+"0": 42,
+"429": 308
 },
 "excluded_citizen_only": 0,
-"failed": 920,
+"failed": 350,
 "immediate": 1,
-"interns": 8212,
-"jobs": 180696,
+"interns": 3072,
+"jobs": 55227,
 "new_alerts": 1,
-"ok": 3944,
-"ran_at": "2026-12-07 03:06 ET",
-"throttled": 920,
+"ok": 555,
+"ran_at": "2026-12-07 03:15 ET",
+"throttled": 350,
 "top_boards": 406,
-"top_ok": 360,
-"tracked_intern_postings": 19546
+"top_ok": 376,
+"tracked_intern_postings": 19548
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6410,6 +6410,7 @@
 "conocophillips|alaska ansep success university": 1796437091,
 "consor|transportation": 1796405901,
 "constellation brands|data governance": 1796252460,
+"constellation energy|ai analyst": 1796631310,
 "copeland|support technical": 1796437271,
 "costar|arlington engineer security va": 1796072381,
 "costar|data richmond science va": 1796393976,

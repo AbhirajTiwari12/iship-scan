@@ -55573,5 +55573,24 @@
 "source": "microsoft",
 "id": "msft:1970393557114913",
 "_ts": 1796630792
+},
+{
+"role_title": "AI Analyst Co-op",
+"company": "Constellation Energy",
+"posted_at": "2026-12-06 19:00 ET",
+"link": "https://go.vansh.nyc/1TS",
+"detected_at": "2026-12-07 03:15 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "Baltimore, MD",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 90,
+"source": "feed:vansh",
+"id": "fd:vansh:bebef22d-3634-4318-b90c-358c7f4eeb98",
+"_ts": 1796631310
 }
 ]
