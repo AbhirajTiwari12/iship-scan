@@ -55744,5 +55744,43 @@
 "source": "workday",
 "id": "wd:ag:Airbus:JR10462425",
 "_ts": 1796639904
+},
+{
+"role_title": "Software Engineer Intern - CoreAI",
+"company": "Microsoft",
+"posted_at": "2026-12-07 05:16 ET",
+"link": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+"detected_at": "2026-12-07 05:48 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "SF | Redmond, WA | NYC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "feed:simplify",
+"id": "fd:simplify:68caa801-ba48-4584-94dd-655e4aa29e97",
+"_ts": 1796640481
+},
+{
+"role_title": "EHS Internship - 80-100%",
+"company": "Lonza",
+"posted_at": "2026-12-07 05:48 ET (first seen)",
+"link": "https://lonza.wd3.myworkdayjobs.com/lonza_careers/job/CH---Basel/EHS-Internship---80-100-_R81604",
+"detected_at": "2026-12-07 05:48 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "CH - Basel",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:lonza:lonza_careers:R81604",
+"_ts": 1796640481
 }
 ]

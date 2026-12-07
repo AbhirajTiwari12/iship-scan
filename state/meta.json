@@ -5754,7 +5754,6 @@
 "greenhouse:shein": 22,
 "greenhouse:udemy": 91,
 "greenhouse:xai": 97,
-"icims:careersus-shure.icims.com": 1,
 "workable:twgai": 6,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5792,24 +5791,23 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 902,
-"duration_s": 207.9,
+"boards": 5051,
+"duration_s": 352.2,
 "errors": {
-"0": 300,
-"429": 28
+"429": 929
 },
 "excluded_citizen_only": 0,
-"failed": 328,
+"failed": 929,
 "immediate": 1,
-"interns": 2338,
-"jobs": 54461,
-"new_alerts": 1,
-"ok": 574,
-"ran_at": "2026-12-07 05:38 ET",
-"throttled": 328,
+"interns": 8626,
+"jobs": 185592,
+"new_alerts": 2,
+"ok": 4122,
+"ran_at": "2026-12-07 05:48 ET",
+"throttled": 929,
 "top_boards": 406,
-"top_ok": 396,
-"tracked_intern_postings": 19629
+"top_ok": 406,
+"tracked_intern_postings": 19639
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7158,6 +7156,7 @@
 "lockheed martin|information officer security system": 1796168322,
 "lockheed martin|networking test": 1796122194,
 "lonza|100 80 d development f formulation m": 1796388455,
+"lonza|100 80 ehs": 1796640481,
 "los alamos national laboratory|analyst data earth modeling system": 1796323440,
 "louis dreyfus|change organisational": 1796034886,
 "lowe s|litigation undergraduate": 1796138890,
@@ -7284,6 +7283,7 @@
 "microsoft|area solution specialists": 1796045370,
 "microsoft|backend cloud distributed engineer opportunities redmond software students university": 1796112596,
 "microsoft|coreai engineer opportunities redmond software students university wa": 1796630792,
+"microsoft|coreai engineer software": 1796640481,
 "microsoft|cryptography research": 1796329048,
 "microsoft|data opportunities phd redmond science": 1796177219,
 "microsoft|design opportunities product students university": 1796112596,
@@ -8442,5 +8442,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 403
+"sweep_n": 404
 }
