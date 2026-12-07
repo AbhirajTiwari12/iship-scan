@@ -58917,5 +58917,43 @@
 "source": "workday",
 "id": "wd:flowserve:applied:R-22041",
 "_ts": 1796662982
+},
+{
+"role_title": "Software Engineer Intern, AI Enablement (USA)",
+"company": "Pinterest",
+"posted_at": "2026-12-07 12:07 ET",
+"link": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+"detected_at": "2026-12-07 12:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "San Francisco, CA, US; Seattle, WA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "greenhouse",
+"id": "gh:pinterest:8443043",
+"_ts": 1796663483
+},
+{
+"role_title": "Pharmacy Graduate Intern",
+"company": "Albertsons",
+"posted_at": "2026-12-07",
+"link": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/800994",
+"detected_at": "2026-12-07 12:11 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Grand Junction, CO, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "MS",
+"score": 41,
+"source": "oracle",
+"id": "or:eofd:CX_1001:800994",
+"_ts": 1796663483
 }
 ]
