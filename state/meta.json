@@ -5754,7 +5754,7 @@
 "greenhouse:shein": 22,
 "greenhouse:udemy": 91,
 "greenhouse:xai": 97,
-"workable:twgai": 7,
+"workable:twgai": 8,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5792,23 +5792,23 @@
 "last_digest": 1796644995,
 "last_run": {
 "boards": 902,
-"duration_s": 187.6,
+"duration_s": 185.3,
 "errors": {
-"0": 54,
-"429": 302
+"0": 48,
+"429": 289
 },
 "excluded_citizen_only": 0,
-"failed": 356,
+"failed": 337,
 "immediate": 0,
-"interns": 2997,
-"jobs": 54713,
-"new_alerts": 0,
-"ok": 546,
-"ran_at": "2026-12-07 07:21 ET",
-"throttled": 356,
+"interns": 3056,
+"jobs": 55405,
+"new_alerts": 1,
+"ok": 565,
+"ran_at": "2026-12-07 07:39 ET",
+"throttled": 337,
 "top_boards": 406,
-"top_ok": 361,
-"tracked_intern_postings": 19671
+"top_ok": 372,
+"tracked_intern_postings": 19673
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7192,6 +7192,7 @@
 "marriott|aruba b carlton f ritz": 1796039241,
 "marriott|b f": 1796134482,
 "marriott|b f service": 1796623228,
+"marriott|b f university": 1796647181,
 "marriott|beverage food": 1796140184,
 "marriott|bvlgari communications digital hotel milano pr": 1796300131,
 "marriott|bvlgari hotel kitchen milano": 1796414405,
@@ -8449,5 +8450,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 410
+"sweep_n": 411
 }

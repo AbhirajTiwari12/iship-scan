@@ -55896,5 +55896,24 @@
 "source": "workday",
 "id": "wd:accenture:AvanadeCareers:R00378903",
 "_ts": 1796645575
+},
+{
+"role_title": "University Intern-F&B",
+"company": "Marriott International",
+"posted_at": "2026-12-07",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26158954",
+"detected_at": "2026-12-07 07:39 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Los Cabos, BCS, Mexico",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:ejwl:CX:26158954",
+"_ts": 1796647181
 }
 ]
