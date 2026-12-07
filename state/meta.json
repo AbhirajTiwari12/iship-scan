@@ -5749,6 +5749,7 @@
 "greenhouse:abnormalsecurity": 15,
 "greenhouse:apolloio": 22,
 "greenhouse:auctane": 18,
+"greenhouse:cribl": 1,
 "greenhouse:hankooktireamericacorp": 14,
 "greenhouse:lucidbots": 14,
 "greenhouse:shein": 22,
@@ -5791,24 +5792,25 @@
 "fails_v": 2,
 "last_digest": 1796655716,
 "last_run": {
-"boards": 904,
-"duration_s": 208.6,
+"boards": 4863,
+"duration_s": 411.7,
 "errors": {
-"0": 55,
-"429": 299
+"0": 43,
+"404": 1,
+"429": 854
 },
-"excluded_citizen_only": 1,
-"failed": 354,
-"immediate": 1,
-"interns": 3008,
-"jobs": 54935,
-"new_alerts": 1,
-"ok": 550,
-"ran_at": "2026-12-07 11:10 ET",
-"throttled": 354,
+"excluded_citizen_only": 0,
+"failed": 898,
+"immediate": 0,
+"interns": 8253,
+"jobs": 180885,
+"new_alerts": 6,
+"ok": 3965,
+"ran_at": "2026-12-07 11:14 ET",
+"throttled": 897,
 "top_boards": 406,
-"top_ok": 361,
-"tracked_intern_postings": 19925
+"top_ok": 354,
+"tracked_intern_postings": 19935
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6782,6 +6784,7 @@
 "hartford|charlotte data engineer program tech": 1796352149,
 "hartford|chicago data engineer program tech": 1796405901,
 "haskell|architecture": 1796415094,
+"heartflow|analyst information security": 1796660044,
 "heartflow|system test": 1796427284,
 "henkel|application product": 1796202102,
 "hewlett packard enterprise|admin ai engineer hpc hw service sw system": 1796064326,
@@ -7130,6 +7133,7 @@
 "levi strauss and|analyst trading wholesale": 1796319013,
 "levi strauss and|merchandising omnichannel s women": 1796319013,
 "lexisnexis risk solutions|insurance management product": 1796050557,
+"lgc|instrument production": 1796660044,
 "life time|ai engineer software": 1796439111,
 "life time|analyst digital product": 1796331585,
 "life time|analytics digital": 1796439111,
@@ -8284,6 +8288,7 @@
 "trane technologies|student technical trane": 1796417967,
 "tranetechnologies|analyst business systems": 1796151521,
 "tranetechnologies|applied mechanics": 1796332126,
+"tranetechnologies|controls technician": 1796660044,
 "tranetechnologies|electronics technician": 1796159412,
 "tranetechnologies|engineering": 1796420476,
 "tranetechnologies|equipment sales technical": 1796314932,
@@ -8389,6 +8394,7 @@
 "veolia|assemblies engineering": 1796349603,
 "veolia|assistant marcom nordics student": 1796657833,
 "veolia|competitive intelligence market": 1796152669,
+"veolia|coordination de en et fleet flotte gestion management stagiaire": 1796660044,
 "veolia|customer fulfillment": 1796321285,
 "veolia|d r": 1796421610,
 "veolia|engineer manufacturing software": 1796354251,
@@ -8487,7 +8493,8 @@
 "wsp|construction engineering": 1796424894,
 "wsp|ecology restoration": 1796328680,
 "wsp|electrical engineering substation": 1796235446,
-"wsp|engineering mechanical": 1796323072,
+"wsp|engineering geotechnical": 1796660044,
+"wsp|engineering mechanical": 1796660044,
 "wsp|engineering structural": 1796228343,
 "wtw|actuarial careers dallas delivery early group tx": 1796244098,
 "wtw|actuarial careers delivery detroit early group mi": 1796244098,
@@ -8541,5 +8548,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 426
+"sweep_n": 427
 }
