@@ -60418,5 +60418,24 @@
 "source": "workday",
 "id": "wd:nc:NC_Careers:JR-129835",
 "_ts": 1796670103
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-07 14:08 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/External/job/Chicago-Illinois-United-States-of-America/Intern_JR047330-1",
+"detected_at": "2026-12-07 14:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Chicago, Illinois, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 85,
+"source": "workday",
+"id": "wd:ms:External:JR047330",
+"_ts": 1796670508
 }
 ]
