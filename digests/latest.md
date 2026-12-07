@@ -1,43 +1,42 @@
-# Internship digest — Sun Dec 06, 05:31 PM ET
+# Internship digest — Sun Dec 06, 07:32 PM ET
 
-**2 new** since the last digest · 65 more from the past 12h still worth applying to.
+**3 new** since the last digest · 63 more from the past 12h still worth applying to.
+
+## Group 1 · Prestigious / high-signal (B to C) — 1 new
+
+- **Philips** — [Intern - Service Operations – Bedford, MA – Summer 2027](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710)  
+  Bedford, Massachusetts, United States · posted 2026-12-06 18:00 ET (first seen) · C+ · General
 
 ## Group 3 · Smaller / lesser-known companies — 1 new
 
-- **SemiAnalysis** — [AI Tokenomics Intern](https://go.vansh.nyc/1TB)  
-  San Francisco, CA · posted 2026-12-05 19:00 ET · AI/ML
+- **Expeditors** — [Senior Intern](https://jobs.smartrecruiters.com/Expeditors/744000165546039)  
+  Piperton, TN, US · posted 2026-12-06 17:31 ET · General
 
 ## Group 4 · Big-name non-tech companies with software teams — 1 new
 
-- **Cintas** — [IT Intern, Security, Governance, Risk, & Compliance](https://go.vansh.nyc/1TD)  
-  Mason, OH · posted 2026-12-05 03:00 ET · G4 · SWE
+- **Amgen** — [Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027)](https://zapply.jobs/l/d/workday-amgen-careers-R-261851?s=gh-internships-2027)  
+  United States - Remote · posted 2026-12-06 18:36 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
-- **Tencent** — [Game Engineer (Intern)](https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Game-Engineer--Intern-_R107485-1)  
-  location n/a · posted 2026-12-06 07:26 ET (first seen) · B · SWE
 - **Cadence Design Systems** — [Intern Physical Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57430)  
   Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Hardware/Chips
-- **Skyworks** — [Test Engineer Intern](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-(May-Aug-'27)-OR-97006/1456189900/?ats=successfactors)  
-  United States · posted 2026-12-04 21:12 ET · B- · Hardware/Chips
 - **Intel** — [GPU Compiler Engineering Intern](https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-internships-2027)  
   Oregon Hillsboro · posted 2026-12-06 07:44 ET (first seen) · B- · SWE · ❔ eligibility unverified
-- **Intel** — [GPU Compiler Engineer Intern](https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517)  
-  Hillsboro, OR | Folsom, CA · posted 2026-12-05 19:00 ET · B- · SWE · ❔ eligibility unverified
 - **GM** — [2027 Summer Intern - AI Acceleration Engineering](https://www.dreamworkhq.com/job/caa7fc31-ae7f-4410-a330-3c6cd8d469b1?utm_source=github&utm_campaign=gh-tech-internships)  
   GM Global Technical Center - Estes Engineering Center · posted 2026-12-05 21:41 ET · C+ · AI/ML
 - **Cadence Design Systems** — [Intern Design Engineering](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1)  
   Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Other Eng
-- **TE Connectivity** — [Product Management Intern](https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors)  
-  Middletown, PA · posted 2026-12-03 18:19 ET · C · General · ✅ US Person (PR ok)
 
 ### Group 3 · Smaller / lesser-known companies
 
 - **Investment Company Institute** — [Software Development & CRM Engineering Intern Summer 2027](https://www.dreamworkhq.com/job/0a6ddd2f-9caa-4b75-8056-a8132b67e5fe?utm_source=github&utm_campaign=gh-tech-internships)  
   Washington, DC, US · posted 2026-12-05 21:39 ET · SWE · 📍DC
+- **SemiAnalysis** — [AI Tokenomics Intern](https://go.vansh.nyc/1TB)  
+  San Francisco, CA · posted 2026-12-05 19:00 ET · AI/ML
 - **Marmon Holdings** — [Data Science and Business Analytics Intern](https://www.dreamworkhq.com/job/c1a6f526-87cc-45ed-ac88-f7232eff8478?utm_source=github&utm_campaign=gh-tech-internships)  
   USA_NH_Manchester_680 Hayward Street · posted 2026-12-05 21:50 ET · AI/ML
 - **ProArch** — [Cybersecurity Intern - Security Consulting](https://www.dreamworkhq.com/job/1432d917-d9f0-4c47-8f0b-57fd054b5c16?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -117,6 +116,8 @@
 
 ### Group 4 · Big-name non-tech companies with software teams
 
+- **Cintas** — [IT Intern, Security, Governance, Risk, & Compliance](https://go.vansh.nyc/1TD)  
+  Mason, OH · posted 2026-12-05 03:00 ET · G4 · SWE
 - **BP** — [Intern - Upstream - Instrument and Control Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Instrument-and-Control-Engineer---Oman_RQ118788)  
   Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Embedded/Firmware
 - **BP** — [Intern - Upstream - Data Scientist - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Data-Scientist---Oman_RQ118791)  
