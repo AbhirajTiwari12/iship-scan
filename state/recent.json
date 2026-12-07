@@ -58366,5 +58366,24 @@
 "source": "workday",
 "id": "wd:roche:roche-ext:202611-130294",
 "_ts": 1796661864
+},
+{
+"role_title": "Contracts Intern (Summer 2027)",
+"company": "RTX",
+"posted_at": "2026-12-07 11:50 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891220?s=gh-internships-2027",
+"detected_at": "2026-12-07 11:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "NC-REMOTE",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891220",
+"_ts": 1796662205
 }
 ]
