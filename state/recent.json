@@ -56542,5 +56542,24 @@
 "source": "workday",
 "id": "wd:saputo:saputo_external_careers:JR68395",
 "_ts": 1796654248
+},
+{
+"role_title": "2027 Biologics Analytical Research & Development Intern",
+"company": "AbbVie",
+"posted_at": "2026-12-07 09:40 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017276176",
+"detected_at": "2026-12-07 09:41 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017276176",
+"_ts": 1796654503
 }
 ]
