@@ -5743,11 +5743,11 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 83,
-"ashby:cursor": 91,
+"ashby:cursor": 95,
 "ashby:limble": 18,
-"ashby:the-robotics-company": 17,
+"ashby:the-robotics-company": 18,
 "greenhouse:abnormalsecurity": 15,
-"greenhouse:apolloio": 21,
+"greenhouse:apolloio": 22,
 "greenhouse:auctane": 14,
 "greenhouse:hankooktireamericacorp": 10,
 "greenhouse:lucidbots": 10,
@@ -5797,24 +5797,25 @@
 "fails_v": 2,
 "last_digest": 1796603552,
 "last_run": {
-"boards": 896,
-"duration_s": 190.4,
+"boards": 899,
+"duration_s": 199.7,
 "errors": {
-"0": 48,
-"429": 293
+"0": 41,
+"404": 1,
+"429": 298
 },
 "excluded_citizen_only": 0,
-"failed": 341,
+"failed": 340,
 "immediate": 0,
-"interns": 3108,
-"jobs": 55294,
+"interns": 3141,
+"jobs": 55410,
 "new_alerts": 0,
-"ok": 555,
-"ran_at": "2026-12-06 20:43 ET",
-"throttled": 341,
-"top_boards": 404,
-"top_ok": 364,
-"tracked_intern_postings": 19475
+"ok": 559,
+"ran_at": "2026-12-06 21:13 ET",
+"throttled": 339,
+"top_boards": 405,
+"top_ok": 362,
+"tracked_intern_postings": 19476
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8428,5 +8429,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 366
+"sweep_n": 368
 }
