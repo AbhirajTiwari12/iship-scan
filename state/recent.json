@@ -55877,5 +55877,24 @@
 "source": "oracle",
 "id": "or:fa-eups-saasfaprod1:ULSolutionsCareers:11656",
 "_ts": 1796644488
+},
+{
+"role_title": "Intern in Intelligent Cyber Defense - Security",
+"company": "Avanade",
+"posted_at": "2026-12-07 07:12 ET (first seen)",
+"link": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Vienna/Intern-in-Intelligent-Cyber-Defense---Security_R00378903-1",
+"detected_at": "2026-12-07 07:12 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "SWE",
+"location": "Vienna",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 60,
+"source": "workday",
+"id": "wd:accenture:AvanadeCareers:R00378903",
+"_ts": 1796645575
 }
 ]
