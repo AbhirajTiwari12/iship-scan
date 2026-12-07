@@ -5789,26 +5789,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796644995,
+"last_digest": 1796650376,
 "last_run": {
 "boards": 903,
-"duration_s": 189.2,
+"duration_s": 210.5,
 "errors": {
-"0": 69,
-"429": 307
+"0": 65,
+"429": 310
 },
 "excluded_citizen_only": 0,
-"failed": 376,
+"failed": 375,
 "immediate": 0,
-"interns": 2949,
-"jobs": 54191,
+"interns": 2939,
+"jobs": 54334,
 "new_alerts": 0,
-"ok": 527,
-"ran_at": "2026-12-07 08:17 ET",
-"throttled": 376,
+"ok": 528,
+"ran_at": "2026-12-07 08:32 ET",
+"throttled": 375,
 "top_boards": 406,
-"top_ok": 347,
-"tracked_intern_postings": 19687
+"top_ok": 342,
+"tracked_intern_postings": 19688
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8452,5 +8452,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 414
+"sweep_n": 415
 }
