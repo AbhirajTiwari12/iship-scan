@@ -5796,23 +5796,23 @@
 "last_digest": 1796612581,
 "last_run": {
 "boards": 899,
-"duration_s": 213.6,
+"duration_s": 203.6,
 "errors": {
-"0": 47,
-"429": 297
+"0": 63,
+"429": 299
 },
 "excluded_citizen_only": 0,
-"failed": 344,
+"failed": 362,
 "immediate": 0,
-"interns": 3053,
-"jobs": 55056,
-"new_alerts": 0,
-"ok": 555,
-"ran_at": "2026-12-07 00:09 ET",
-"throttled": 344,
+"interns": 2976,
+"jobs": 54599,
+"new_alerts": 1,
+"ok": 537,
+"ran_at": "2026-12-07 00:17 ET",
+"throttled": 362,
 "top_boards": 405,
-"top_ok": 358,
-"tracked_intern_postings": 19493
+"top_ok": 351,
+"tracked_intern_postings": 19499
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6391,6 +6391,7 @@
 "cleveland cliffs|health safety": 1796319553,
 "cleveland clinic|community pharmacy": 1796319013,
 "cleveland clinic|surgical technology": 1796134482,
+"clyde companies|business enterprise solutions": 1796620675,
 "cme|analytics data": 1796332442,
 "cme|cyber defense monitoring": 1796144102,
 "coco robotics|engineer ml": 1796083678,
@@ -8429,5 +8430,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 380
+"sweep_n": 381
 }

@@ -55383,5 +55383,24 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC6776",
 "_ts": 1796619837
+},
+{
+"role_title": "Enterprise Business Solutions Intern",
+"company": "Clyde Companies",
+"posted_at": "2026-12-06 19:00 ET",
+"link": "https://go.vansh.nyc/1TM",
+"detected_at": "2026-12-07 00:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Lindon, UT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:vansh",
+"id": "fd:vansh:e4c45978-95d9-45ba-9e84-d8cd054f10c9",
+"_ts": 1796620675
 }
 ]
