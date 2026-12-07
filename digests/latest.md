@@ -1,135 +1,81 @@
-# Internship digest — Sun Dec 06, 10:03 PM ET
+# Internship digest — Mon Dec 07, 07:03 AM ET
 
-**1 new** since the last digest · 57 more from the past 12h still worth applying to.
+**30 new** since the last digest · 1 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 1 new
+## Group 1 · Prestigious / high-signal (B to C) — 11 new
 
-- **JBT Marel** — [Intern](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/CN---Kunshan/Intern_23565)  
-  CN - Kunshan · posted 2026-12-06 21:34 ET (first seen) · General
+- **Microsoft** — [Software Engineer Intern - CoreAI](https://apply.careers.microsoft.com/careers/job/1970393557114913)  
+  SF | Redmond, WA | NYC · posted 2026-12-07 05:16 ET · B · SWE
+- **Microsoft** — [Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA](https://apply.careers.microsoft.com/careers/job/1970393557114913)  
+  United States, Washington, Redmond · posted 2026-12-07 03:00 ET · B · SWE
+- **Microsoft** — [Research Intern](https://zapply.jobs/l/d/microsoft-200050324?s=gh-internships-2027)  
+  United States · posted 2026-12-07 02:39 ET (first seen) · B · AI/ML · ❔ eligibility unverified
+- **Constellation Energy** — [AI Analyst Co-op](https://go.vansh.nyc/1TS)  
+  Baltimore, MD · posted 2026-12-06 19:00 ET · C · AI/ML · 📍DC
+- **Intel** — [GPU Compiler Engineering Intern](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517)  
+  2 Locations · posted 2026-12-07 00:00 ET (first seen) · B- · SWE
+- **Workday** — [Machine Learning Engineer Intern (Canada)](https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806)  
+  2 Locations · posted 2026-12-06 23:54 ET (first seen) · B- · AI/ML
+- **RTX** — [Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654)  
+  EAST HARTFORD ETC 400 Main St BLDG ETC, CT · posted 2026-12-07 · C · SWE
+- **RTX** — [Engine Diagnostics Analytics and Data Engineer Intern](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654)  
+  Connecticut | East Hartford, CT · posted 2026-12-05 19:00 ET · C · SWE · ❔ eligibility unverified
+- **RTX** — [Statistics & Data Analytics Intern - Summer 2027](https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891089?s=gh-internships-2027)  
+  CT-EAST HARTFORD-ETC · posted 2026-12-07 02:17 ET (first seen) · C · SWE · ❔ eligibility unverified
+- **Airbus** — [Internship "Development CTC Academy" (d/f/m)](https://ag.wd3.myworkdayjobs.com/Airbus/job/Stade/Internship--Development-CTC-Academy---d-f-m-_JR10462425)  
+  Stade · posted 2026-12-07 05:38 ET (first seen) · C · General
+- **AMETEK** — [Aurora Operational Excellence Fall Intern IL 60504](https://zapply.jobs/l/d/successfactors-ametek-1419245600?s=gh-internships-2027)  
+  Aurora, US · posted 2026-12-07 04:17 ET (first seen) · C · General · ❔ eligibility unverified
+
+## Group 3 · Smaller / lesser-known companies — 13 new
+
+- **FedEx Freight** — [Driver Apprentice-City](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFBWGBowling-Green/Driver-Apprentice-City_RC6710)  
+  FXF-US/USA/FXFBWG/Bowling Green | FXF-US/USA/FXFCGX/Chicago | FXF-US/U · posted 2026-12-07 01:00 ET (first seen) · Embedded/Firmware
+- **FedEx Freight** — [Driver Apprentice-Road](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFCINCinnaminson/Driver-Apprentice-Road_RC6776)  
+  FXF-US/USA/FXFCIN/Cinnaminson · posted 2026-12-07 00:03 ET (first seen) · Embedded/Firmware
+- **Solventum** — [Data Science Intern](https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929)  
+  Eagan, MN · posted 2026-12-05 19:00 ET · AI/ML · ❔ eligibility unverified
+- **Four Seasons** — [People & Culture Intern](https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Florence/People---Culture-Intern_REQ10400135)  
+  Four Seasons Florence · posted 2026-12-07 06:15 ET (first seen) · General
+- **Lonza** — [EHS Internship - 80-100%](https://lonza.wd3.myworkdayjobs.com/lonza_careers/job/CH---Basel/EHS-Internship---80-100-_R81604)  
+  CH - Basel · posted 2026-12-07 05:48 ET (first seen) · General
+- **Robert Bosch Venture Capital** — [[SX/EIT-MM] SAP Consultant Intern](https://jobs.smartrecruiters.com/BoschGroup/744000165703330)  
+  Tân Bình, Thành phố Hồ Chí Minh, VN · posted 2026-12-07 04:25 ET · General
+- **Eurofins** — [6-month Internship - Compensation & Benefits](https://jobs.smartrecruiters.com/Eurofins/744000165694379)  
+  Brussels, Brussels, BE · posted 2026-12-07 03:43 ET · General
+- **Clyde Companies** — [Enterprise Business Solutions Intern](https://go.vansh.nyc/1TM)  
+  Lindon, UT · posted 2026-12-06 19:00 ET · General
+- **UL Solutions** — [SAR Laboratory Intern](https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11656)  
+  Basingstoke, Hampshire, United Kingdom · posted 2026-12-07 · General · ❔ eligibility unverified
+- **Dyson** — [2027 Internship Intake](https://dyson.wd3.myworkdayjobs.com/dyson_careers/job/Engineering-Internship_JR39384)  
+  location n/a · posted 2026-12-07 06:15 ET (first seen) · General · ❔ eligibility unverified
+- **Zeiss** — [Internship Optical Metrology (f/m/x)](https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Praktikum-optische-Messtechnik--m-w-x-_JR_1055876)  
+  Oberkochen · posted 2026-12-07 06:15 ET (first seen) · Other Eng
+- **Ivalua** — [Value Engineering Specialist (3-Month Internship)](https://boards.greenhouse.io/ivalua/jobs/8203651?gh_jid=8203651)  
+  Redwood City, CA · posted 2026-12-07 03:28 ET · Other Eng
+- **Robert Bosch Venture Capital** — [Internship in Project Purchasing Engineer](https://jobs.smartrecruiters.com/BoschGroup/744000165678779)  
+  Tranås, Jönköpings län, SE · posted 2026-12-07 01:26 ET · Other Eng
+
+## Group 4 · Big-name non-tech companies with software teams — 6 new
+
+- **U.S. Bank** — [Mainframe Software Engineer Apprentice](https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168)  
+  Hopkins, MN · posted 2026-12-07 · G4 · SWE · ❔ eligibility unverified
+- **Marriott International** — [Kitchen Intern](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159418)  
+  Amman, Jordan · posted 2026-12-07 · G4 · General
+- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/CA---Sacramento/Pharmacy-Intern_R1124157)  
+  CA - Sacramento | VA - Chesterfield | IN - Crown Point | IN - Sellersb · posted 2026-12-07 05:29 ET (first seen) · G4 · General
+- **Marriott International** — [Housekeeping Intern](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159265)  
+  Fujairah, United Arab Emirates · posted 2026-12-07 · G4 · General
+- **Marriott International** — [F&B Service Intern](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26155495)  
+  Fujairah, United Arab Emirates · posted 2026-12-07 · G4 · General
+- **Tyson Foods** — [1st Shift- Maintenance Intern MG01- Clarksville Plant](https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0500675?s=gh-internships-2027)  
+  Clarksville Plant -... · posted 2026-12-07 04:46 ET (first seen) · G4 · General · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
-### Group 1 · Prestigious / high-signal (B to C)
-
-- **Cadence Design Systems** — [Intern Physical Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57430)  
-  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Hardware/Chips
-- **GM** — [2027 Summer Intern - AI Acceleration Engineering](https://www.dreamworkhq.com/job/caa7fc31-ae7f-4410-a330-3c6cd8d469b1?utm_source=github&utm_campaign=gh-tech-internships)  
-  GM Global Technical Center - Estes Engineering Center · posted 2026-12-05 21:41 ET · C+ · AI/ML
-- **Cadence Design Systems** — [Intern Design Engineering](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1)  
-  Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Other Eng
-- **Philips** — [Intern - Service Operations – Bedford, MA – Summer 2027](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710)  
-  Bedford, Massachusetts, United States · posted 2026-12-06 18:00 ET (first seen) · C+ · General
-
 ### Group 3 · Smaller / lesser-known companies
 
-- **Investment Company Institute** — [Software Development & CRM Engineering Intern Summer 2027](https://www.dreamworkhq.com/job/0a6ddd2f-9caa-4b75-8056-a8132b67e5fe?utm_source=github&utm_campaign=gh-tech-internships)  
-  Washington, DC, US · posted 2026-12-05 21:39 ET · SWE · 📍DC
-- **SemiAnalysis** — [AI Tokenomics Intern](https://go.vansh.nyc/1TB)  
-  San Francisco, CA · posted 2026-12-05 19:00 ET · AI/ML
-- **Marmon Holdings** — [Data Science and Business Analytics Intern](https://www.dreamworkhq.com/job/c1a6f526-87cc-45ed-ac88-f7232eff8478?utm_source=github&utm_campaign=gh-tech-internships)  
-  USA_NH_Manchester_680 Hayward Street · posted 2026-12-05 21:50 ET · AI/ML
-- **ProArch** — [Cybersecurity Intern - Security Consulting](https://www.dreamworkhq.com/job/1432d917-d9f0-4c47-8f0b-57fd054b5c16?utm_source=github&utm_campaign=gh-tech-internships)  
-  Atlanta, Georgia, United States · posted 2026-12-05 21:50 ET · SWE
-- **Frost Bank** — [College Intern - Security Analyst](https://www.dreamworkhq.com/job/a66fd326-4a9f-481f-8420-41d775d70cfc?utm_source=github&utm_campaign=gh-tech-internships)  
-  San Antonio, TX - One Frost · posted 2026-12-05 21:49 ET · SWE
-- **Populous** — [Architecture Intern - Summer 2027 - Various Americas Offices](https://www.dreamworkhq.com/job/bf984392-336b-4a1b-846a-99e862f6a669?utm_source=github&utm_campaign=gh-tech-internships)  
-  Kansas City, MO · posted 2026-12-05 21:48 ET · Hardware/Chips
-- **Sourcebooks** — [Summer Intern - IT Support](https://www.dreamworkhq.com/job/1f07c75c-5d70-469c-a322-34e81eb51dd4?utm_source=github&utm_campaign=gh-tech-internships)  
-  Naperville, IL · posted 2026-12-05 21:47 ET · SWE
-- **Marmon Holdings** — [Data Scientist Intern](https://www.dreamworkhq.com/job/50d654d7-18c9-49e1-985d-12a345177bfd?utm_source=github&utm_campaign=gh-tech-internships)  
-  USA_AL_Hartselle_1099 Thompson Road Se_Corporate · posted 2026-12-05 21:47 ET · AI/ML
-- **American Eagle Financial Credit Unionorporated** — [Intern, IT Systems & Endpoint](https://www.dreamworkhq.com/job/1756b058-b618-43fd-810b-95d40a621491?utm_source=github&utm_campaign=gh-tech-internships)  
-  East Hartford, CT, US · posted 2026-12-05 21:46 ET · SWE
-- **YAZAKI** — [Cyber Security Intern](https://www.dreamworkhq.com/job/6e0df3d7-60f8-437f-9294-24fd5f72cce6?utm_source=github&utm_campaign=gh-tech-internships)  
-  United States · posted 2026-12-05 21:46 ET · SWE
-- **Boston Public Health Commission** — [AI Engineer Intern](https://www.dreamworkhq.com/job/d2a0456b-d45f-4cbb-a361-cf857c3fca9f?utm_source=github&utm_campaign=gh-tech-internships)  
-  1010 Massachusetts Avenue · posted 2026-12-05 21:44 ET · AI/ML
-- **North Carolina's Electric Cooperatives** — [IT Intern - Haywood EMC](https://www.dreamworkhq.com/job/baab12bf-b028-4c5f-8f13-7f7e97503e91?utm_source=github&utm_campaign=gh-tech-internships)  
-  Raleigh, North Carolina, 27616, United States · posted 2026-12-05 21:40 ET · SWE
-- **Vanderbilt Mortgage** — [Business Analytics Internship](https://www.dreamworkhq.com/job/d2f580f0-347b-41c4-b3e8-d77f6b7059e5?utm_source=github&utm_campaign=gh-tech-internships)  
-  Maryville, TN · posted 2026-12-05 21:39 ET · SWE
-- **YAZAKI** — [Intern, IT Administration](https://www.dreamworkhq.com/job/2de7ea1e-6d29-40df-aaae-6e4fea811148?utm_source=github&utm_campaign=gh-tech-internships)  
-  United States · posted 2026-12-05 21:38 ET · SWE
-- **Trek** — [IT Security Intern](https://www.dreamworkhq.com/job/6d4513ac-1805-40f2-a046-6f88f4f43670?utm_source=github&utm_campaign=gh-tech-internships)  
-  Waterloo, Wisconsin · posted 2026-12-05 21:38 ET · SWE
-- **Populous** — [Landscape Architecture Intern - Summer 2027 - Various OJB Studios Offices](https://www.dreamworkhq.com/job/67219f11-14b6-4485-b490-f1af2fea4d08?utm_source=github&utm_campaign=gh-tech-internships)  
-  Kansas City, MO · posted 2026-12-05 21:36 ET · Hardware/Chips
-- **Populous** — [Event Architecture Intern - Summer 2027](https://www.dreamworkhq.com/job/41ec9834-175e-4833-a5e9-0ff8361e6072?utm_source=github&utm_campaign=gh-tech-internships)  
-  Kansas City, MO · posted 2026-12-05 21:36 ET · Hardware/Chips
-- **Hucks** — [M&B Office Student Intern - IT](https://www.dreamworkhq.com/job/0a7f737d-5ea7-40f5-9e30-258dfe3d96e7?utm_source=github&utm_campaign=gh-tech-internships)  
-  Carmi, IL 62821, USA · posted 2026-12-05 21:32 ET · SWE
-- **PMA Companies** — [Cyber Security Intern](https://www.dreamworkhq.com/job/af783b4f-7895-44af-a8a7-ed99db0b8404?utm_source=github&utm_campaign=gh-tech-internships)  
-  Wallingford, Connecticut, United States · posted 2026-12-05 21:31 ET · SWE
-- **North Carolina's Electric Cooperatives** — [Electrical/Computer Engineer Intern - Halifax EMC](https://www.dreamworkhq.com/job/928d7411-9950-48f2-9a69-8745feebd06b?utm_source=github&utm_campaign=gh-tech-internships)  
-  Raleigh, North Carolina, 27616, United States · posted 2026-12-05 21:42 ET · EE/ECE
-- **Expeditors** — [Senior Intern](https://jobs.smartrecruiters.com/Expeditors/744000165546039)  
-  Piperton, TN, US · posted 2026-12-06 17:31 ET · General
-- **Sourcebooks** — [Summer Intern – Children’s Design, Sourcebooks Kids](https://www.dreamworkhq.com/job/633b357e-71b1-4db3-8c28-158d66850115?utm_source=github&utm_campaign=gh-tech-internships)  
-  Naperville, IL · posted 2026-12-05 21:51 ET · General
-- **Utah Retirement Systems** — [Actuarial Intern](https://www.dreamworkhq.com/job/52793723-502b-480a-8ad4-3d8388bc43db?utm_source=github&utm_campaign=gh-tech-internships)  
-  Salt Lake City, Utah, United States · posted 2026-12-05 21:50 ET · General
-- **Exo Group** — [Line Design Services - Intern II](https://www.dreamworkhq.com/job/c010cbe7-43f2-415e-b62e-fd1035d4e55e?utm_source=github&utm_campaign=gh-tech-internships)  
-  Magnolia, TX, 77355, USA · posted 2026-12-05 21:49 ET · General
-- **Exo Group** — [Line Design Services - Intern I](https://www.dreamworkhq.com/job/646ab060-c983-470b-92ce-0f58446e2d6e?utm_source=github&utm_campaign=gh-tech-internships)  
-  Magnolia, TX, 77355, USA · posted 2026-12-05 21:48 ET · General
-- **North Carolina's Electric Cooperatives** — [Cybersecurity Intern - Brunswick EMC](https://www.dreamworkhq.com/job/d4403a83-a6a3-45b6-b271-f026745c261e?utm_source=github&utm_campaign=gh-tech-internships)  
-  Raleigh, North Carolina, 27616, United States · posted 2026-12-05 21:45 ET · General
-- **Northwestern Energy** — [Intern Geospatial Analyst](https://www.dreamworkhq.com/job/bf56bad4-9863-4ae1-bfb2-43e623948067?utm_source=github&utm_campaign=gh-tech-internships)  
-  Bozeman, MT, USA · posted 2026-12-05 21:44 ET · General
-- **North Carolina's Electric Cooperatives** — [Cybersecurity Intern - Energy United](https://www.dreamworkhq.com/job/afa7cf87-5f03-437a-939c-6064d9d0a065?utm_source=github&utm_campaign=gh-tech-internships)  
-  Raleigh, North Carolina, 27616, United States · posted 2026-12-05 21:42 ET · General
-- **Lindsay** — [Cybersecurity Intern](https://www.dreamworkhq.com/job/093b1902-60b4-47fe-85c8-7e8fd253356a?utm_source=github&utm_campaign=gh-tech-internships)  
-  NE - Omaha - Corp HQ · posted 2026-12-05 21:41 ET · General
-- **North Carolina's Electric Cooperatives** — [Cybersecurity Intern - Tri-County EMC](https://www.dreamworkhq.com/job/d0afe26d-fb44-49ed-83de-4b1e65e22bde?utm_source=github&utm_campaign=gh-tech-internships)  
-  Raleigh, North Carolina, 27616, United States · posted 2026-12-05 21:38 ET · General
-- **Toyota Industries** — [Product Design & Experience Co-Op](https://www.dreamworkhq.com/job/b19c8f6c-7352-491e-92e2-b58bcd3b391c?utm_source=github&utm_campaign=gh-tech-internships)  
-  5559 Inwood Drive · posted 2026-12-05 21:37 ET · General
-- **Sourcebooks** — [Summer Intern – Children’s Editorial, Illustration & Art Services](https://www.dreamworkhq.com/job/a6b105ad-941d-4e0a-9f1e-dc7a82654f27?utm_source=github&utm_campaign=gh-tech-internships)  
-  Naperville, IL · posted 2026-12-05 21:37 ET · General
-- **North Carolina's Electric Cooperatives** — [Cybersecurity Intern - Lumbee River EMC](https://www.dreamworkhq.com/job/814cb33d-0dbf-47d1-8ff3-b9f265e7f753?utm_source=github&utm_campaign=gh-tech-internships)  
-  Raleigh, North Carolina, 27616, United States · posted 2026-12-05 21:35 ET · General
-- **Sourcebooks** — [Summer Intern – Children’s Editorial -Stonefruit Studio](https://www.dreamworkhq.com/job/df4d592c-b7c8-4b83-8346-c65e56f3109a?utm_source=github&utm_campaign=gh-tech-internships)  
-  New York, NY · posted 2026-12-05 21:33 ET · General
-- **Americo: We’re in this for life!** — [Cybersecurity Intern](https://www.dreamworkhq.com/job/6c6ad9ba-1105-4ece-ae80-5c4ac8d9b579?utm_source=github&utm_campaign=gh-tech-internships)  
-  Kansas City MO · posted 2026-12-05 21:32 ET · General
-- **City of Burlington** — [Forestry Student Intern](https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Operations-Centre-Main-Building-RPF/Forestry-Student-Intern_JR0000001123)  
-  Operations Centre-Main Building (RPF) · posted 2026-12-06 13:43 ET (first seen) · General
-- **Peak Energy** — [Mechanical Design Intern (Summer 2027)](https://www.dreamworkhq.com/job/0ce8627c-d99b-4113-b75b-087e303a81b2?utm_source=github&utm_campaign=gh-tech-internships)  
-  Burlingame, California · posted 2026-12-06 13:45 ET · Other Eng
-- **CityOfNewYork** — [DESIGN ENGINEER INTERN](https://www.dreamworkhq.com/job/170d2442-80bc-4b81-8631-88c3a58285a4?utm_source=github&utm_campaign=gh-tech-internships)  
-  Queens, NY, United States · posted 2026-12-06 00:30 ET · Other Eng
-- **Ardmore Roderick** — [Civil Engineering Design Intern-2612230YKI02](https://www.dreamworkhq.com/job/81f36ba1-f4cd-4fbb-99c5-01f06f45c6ac?utm_source=github&utm_campaign=gh-tech-internships)  
-  Chicago, IL · posted 2026-12-05 21:37 ET · Other Eng
-
-### Group 4 · Big-name non-tech companies with software teams
-
-- **Cintas** — [IT Intern, Security, Governance, Risk, & Compliance](https://go.vansh.nyc/1TD)  
-  Mason, OH · posted 2026-12-05 03:00 ET · G4 · SWE
-- **BP** — [Intern - Upstream - Instrument and Control Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Instrument-and-Control-Engineer---Oman_RQ118788)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Embedded/Firmware
-- **BP** — [Intern - Upstream - Data Scientist - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Data-Scientist---Oman_RQ118791)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · AI/ML
-- **BP** — [Intern - Upstream - Information Technology - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Information-Technology---Oman_RQ118780)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · SWE
-- **BP** — [Intern - Upstream - Process Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Process-Engineer---Oman_RQ118792)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Hardware/Chips
-- **Amgen** — [Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027)](https://zapply.jobs/l/d/workday-amgen-careers-R-261851?s=gh-internships-2027)  
-  United States - Remote · posted 2026-12-06 18:36 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
-- **BP** — [Intern - Upstream - Electrical  Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Electrical--Engineer---Oman_RQ118790)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · EE/ECE
-- **BP** — [Intern - Upstream - Environment and Social Responsibility - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Environment-and-Social-Responsibility---Oman_RQ118782)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · General
-- **BP** — [Intern - Upstream - Health and Safety - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Health-and-Safety---Oman_RQ118785)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · General
-- **BP** — [Intern - Upstream - People and Culture - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---People-and-Culture---Oman_RQ118781)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · General
-- **BP** — [Intern - Upstream - Wells - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Wells---Oman_RQ118794)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · General
-- **BP** — [Intern - Upstream - Mechanical Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Mechanical-Engineer---Oman_RQ118793)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Other Eng
-- **BP** — [Intern - Upstream - Operations Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Operations-Engineer---Oman_RQ118786)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Other Eng
-- **BP** — [Intern - Upstream - Quality Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Quality-Engineer---Oman_RQ118787)  
-  Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Other Eng
+- **JBT Marel** — [Intern](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/CN---Kunshan/Intern_23565)  
+  CN - Kunshan · posted 2026-12-06 21:34 ET (first seen) · General
 
