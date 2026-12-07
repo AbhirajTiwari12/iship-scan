@@ -56010,5 +56010,24 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC6662",
 "_ts": 1796650791
+},
+{
+"role_title": "Passive Optical Network Intern",
+"company": "Nokia",
+"posted_at": "2026-12-07",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544",
+"detected_at": "2026-12-07 08:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:42544",
+"_ts": 1796651143
 }
 ]
