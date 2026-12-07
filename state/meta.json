@@ -5750,7 +5750,7 @@
 "greenhouse:apolloio": 22,
 "greenhouse:auctane": 18,
 "greenhouse:hankooktireamericacorp": 14,
-"greenhouse:lucidbots": 11,
+"greenhouse:lucidbots": 12,
 "greenhouse:shein": 22,
 "greenhouse:udemy": 91,
 "greenhouse:xai": 114,
@@ -5792,23 +5792,23 @@
 "last_digest": 1796655716,
 "last_run": {
 "boards": 902,
-"duration_s": 187.6,
+"duration_s": 203.6,
 "errors": {
-"0": 55,
-"429": 280
+"0": 296,
+"429": 73
 },
 "excluded_citizen_only": 0,
-"failed": 335,
-"immediate": 0,
-"interns": 2985,
-"jobs": 55020,
-"new_alerts": 0,
-"ok": 567,
-"ran_at": "2026-12-07 10:12 ET",
-"throttled": 335,
+"failed": 369,
+"immediate": 2,
+"interns": 2272,
+"jobs": 53019,
+"new_alerts": 2,
+"ok": 533,
+"ran_at": "2026-12-07 10:23 ET",
+"throttled": 369,
 "top_boards": 406,
-"top_ok": 372,
-"tracked_intern_postings": 19835
+"top_ok": 390,
+"tracked_intern_postings": 19839
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6923,6 +6923,7 @@
 "intact|4 actuariat automne en hiver mois stage stagiaire t": 1796319553,
 "integration innovation i3|cybersecurity": 1796195790,
 "integration innovation i3|engineering software": 1796398971,
+"intel|ai gpu research undergraduate": 1796657007,
 "intel|ai phd research systems": 1796416313,
 "intel|automation servicenow": 1796281100,
 "intel|compiler engineer gpu": 1796554997,
@@ -6942,6 +6943,7 @@
 "intel|gpu performance pre silicon student validation worker": 1796232149,
 "intel|gpu pre silicon validation": 1796232149,
 "intel|graphics ml phd research scientist": 1796376761,
+"intercontinental exchange|agentic ai data program science": 1796657007,
 "intercontinental exchange|engineering program software": 1796050363,
 "intercontinental exchange|management product program": 1796246746,
 "intermountain healthcare|analyst data": 1796056686,
@@ -8493,5 +8495,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 422
+"sweep_n": 423
 }
