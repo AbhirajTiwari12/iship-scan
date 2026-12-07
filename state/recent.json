@@ -55668,5 +55668,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000165703330",
 "_ts": 1796635461
+},
+{
+"role_title": "Mainframe Software Engineer Apprentice",
+"company": "U.S. Bank",
+"posted_at": "2026-12-07",
+"link": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168",
+"detected_at": "2026-12-07 04:39 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Hopkins, MN",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:applyguy",
+"id": "fd:applyguy:529db883-a036-4876-ae83-1bd0e6289cf9",
+"_ts": 1796636387
 }
 ]

@@ -5792,23 +5792,23 @@
 "last_digest": 1796612581,
 "last_run": {
 "boards": 902,
-"duration_s": 197.8,
+"duration_s": 207.4,
 "errors": {
-"0": 42,
-"429": 294
+"0": 60,
+"429": 308
 },
 "excluded_citizen_only": 0,
-"failed": 336,
+"failed": 368,
 "immediate": 0,
-"interns": 3058,
-"jobs": 55462,
-"new_alerts": 0,
-"ok": 566,
-"ran_at": "2026-12-07 04:30 ET",
-"throttled": 336,
+"interns": 2951,
+"jobs": 54413,
+"new_alerts": 1,
+"ok": 534,
+"ran_at": "2026-12-07 04:39 ET",
+"throttled": 368,
 "top_boards": 406,
-"top_ok": 374,
-"tracked_intern_postings": 19571
+"top_ok": 350,
+"tracked_intern_postings": 19572
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8225,6 +8225,7 @@
 "twin labs|core engineer platform research": 1796256397,
 "twitch interactive|engineering software": 1796370136,
 "tyson foods|operations round transportation year": 1796058959,
+"u s bank|apprentice engineer mainframe software": 1796636387,
 "uber freight|engineer software": 1796087326,
 "ucar the university for atmospheric research|engineering eol program research super undergraduate": 1796341487,
 "ufp industries|ap": 1796402919,
@@ -8438,5 +8439,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 398
+"sweep_n": 399
 }
