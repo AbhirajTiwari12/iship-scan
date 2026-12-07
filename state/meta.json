@@ -5748,7 +5748,7 @@
 "ashby:the-robotics-company": 18,
 "greenhouse:abnormalsecurity": 15,
 "greenhouse:apolloio": 22,
-"greenhouse:auctane": 16,
+"greenhouse:auctane": 17,
 "greenhouse:hankooktireamericacorp": 10,
 "greenhouse:lucidbots": 10,
 "greenhouse:shein": 22,
@@ -5792,24 +5792,25 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 902,
-"duration_s": 205.3,
+"boards": 4862,
+"duration_s": 293.3,
 "errors": {
-"0": 49,
-"429": 287
+"0": 33,
+"404": 1,
+"429": 871
 },
 "excluded_citizen_only": 0,
-"failed": 336,
+"failed": 905,
 "immediate": 1,
-"interns": 3092,
-"jobs": 55273,
-"new_alerts": 2,
-"ok": 566,
-"ran_at": "2026-12-07 02:35 ET",
-"throttled": 336,
+"interns": 8312,
+"jobs": 180939,
+"new_alerts": 1,
+"ok": 3957,
+"ran_at": "2026-12-07 02:39 ET",
+"throttled": 904,
 "top_boards": 406,
-"top_ok": 369,
-"tracked_intern_postings": 19541
+"top_ok": 362,
+"tracked_intern_postings": 19542
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7289,6 +7290,7 @@
 "microsoft|gliders mind research": 1796177219,
 "microsoft|innovation manager program senior": 1796177219,
 "microsoft|opportunities research students university ux": 1796112596,
+"microsoft|research": 1796629160,
 "middle east institute|events programs": 1796162785,
 "milliman|casualty it milwaukee onsite property support": 1796415094,
 "mill|data infrastructure": 1796323072,
@@ -8433,5 +8435,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 390
+"sweep_n": 391
 }
