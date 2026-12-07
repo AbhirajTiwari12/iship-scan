@@ -5758,7 +5758,6 @@
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
-"workday:cognex|wd1|External_Career_Site": 13,
 "workday:cubic|wd1|cubic_USA_careers": 6,
 "workday:dxctechnology|wd1|dxcjobs": 6,
 "workday:gartner|wd5|EXT": 6,
@@ -5792,24 +5791,24 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 4864,
-"duration_s": 280.3,
+"boards": 5054,
+"duration_s": 276.0,
 "errors": {
-"0": 31,
-"429": 874
+"0": 46,
+"429": 1036
 },
 "excluded_citizen_only": 0,
-"failed": 905,
+"failed": 1082,
 "immediate": 0,
-"interns": 8284,
-"jobs": 181184,
+"interns": 8186,
+"jobs": 180959,
 "new_alerts": 1,
-"ok": 3959,
-"ran_at": "2026-12-07 03:36 ET",
-"throttled": 905,
+"ok": 3972,
+"ran_at": "2026-12-07 03:53 ET",
+"throttled": 1082,
 "top_boards": 406,
-"top_ok": 367,
-"tracked_intern_postings": 19554
+"top_ok": 351,
+"tracked_intern_postings": 19555
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6562,7 +6561,7 @@
 "essentia health|community health": 1796142476,
 "eulerity|ai automation marketing product": 1796248580,
 "eurofins|3 6 it month opportunity or": 1796137326,
-"eurofins|6 benefits compensation month": 1796304179,
+"eurofins|6 benefits compensation month": 1796633628,
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "eversource energy|artificial intelligence it security": 1796137326,
 "eversource energy|ct distribution engineering hybrid schedule": 1796166108,
@@ -8437,5 +8436,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 395
+"sweep_n": 396
 }
