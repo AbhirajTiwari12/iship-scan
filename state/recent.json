@@ -56029,5 +56029,24 @@
 "source": "oracle",
 "id": "or:fa-evmr-saasfaprod1:CX_1:42544",
 "_ts": 1796651143
+},
+{
+"role_title": "Logistics Technical Writing Internship",
+"company": "Bosch Group",
+"posted_at": "2026-12-07 08:57 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-BoschGroup-744000165741529?s=gh-internships-2027",
+"detected_at": "2026-12-07 08:57 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Pineville, NC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-BoschGroup-744000165741529",
+"_ts": 1796651871
 }
 ]

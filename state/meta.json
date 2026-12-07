@@ -5769,7 +5769,7 @@
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 13,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 14,
 "workday:mdlz|wd3|External": 16,
 "workday:meijer|wd5|Meijer": 6,
 "workday:mgmresorts|wd5|MGMCareers": 6,
@@ -5792,23 +5792,23 @@
 "last_digest": 1796650376,
 "last_run": {
 "boards": 903,
-"duration_s": 209.8,
+"duration_s": 186.8,
 "errors": {
-"0": 58,
-"429": 312
+"0": 52,
+"429": 314
 },
-"excluded_citizen_only": 1,
-"failed": 370,
+"excluded_citizen_only": 0,
+"failed": 366,
 "immediate": 1,
-"interns": 2941,
-"jobs": 54505,
+"interns": 2995,
+"jobs": 54652,
 "new_alerts": 1,
-"ok": 533,
-"ran_at": "2026-12-07 08:45 ET",
-"throttled": 370,
+"ok": 537,
+"ran_at": "2026-12-07 08:57 ET",
+"throttled": 366,
 "top_boards": 406,
-"top_ok": 350,
-"tracked_intern_postings": 19695
+"top_ok": 357,
+"tracked_intern_postings": 19701
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6184,6 +6184,7 @@
 "bosch|ai automation diablo production tools video": 1796059684,
 "bosch|ai research": 1796234599,
 "bosch|engineering manufacturing operations": 1796417967,
+"bosch|logistics technical writing": 1796651871,
 "bosch|painter": 1796049988,
 "bose|analyst analytics chain data supply": 1796165388,
 "bose|copywriter": 1796305108,
@@ -8455,5 +8456,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 416
+"sweep_n": 417
 }
