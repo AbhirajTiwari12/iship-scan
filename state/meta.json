@@ -5793,23 +5793,23 @@
 "last_digest": 1796661068,
 "last_run": {
 "boards": 904,
-"duration_s": 193.6,
+"duration_s": 204.2,
 "errors": {
-"0": 58,
-"429": 310
+"0": 57,
+"429": 280
 },
 "excluded_citizen_only": 0,
-"failed": 368,
-"immediate": 1,
-"interns": 2960,
-"jobs": 54414,
-"new_alerts": 1,
-"ok": 536,
-"ran_at": "2026-12-07 11:50 ET",
-"throttled": 368,
+"failed": 337,
+"immediate": 3,
+"interns": 3051,
+"jobs": 55515,
+"new_alerts": 3,
+"ok": 567,
+"ran_at": "2026-12-07 11:56 ET",
+"throttled": 337,
 "top_boards": 406,
-"top_ok": 355,
-"tracked_intern_postings": 19986
+"top_ok": 361,
+"tracked_intern_postings": 19989
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6022,6 +6022,7 @@
 "asml|applications engineer field": 1796319193,
 "asml|automation bench test": 1796140184,
 "asml|connectivity design development electrical electronics engineering": 1796398971,
+"asml|data engineer": 1796662593,
 "asml|database repair reuse": 1796405689,
 "asml|design thermal": 1796658810,
 "asml|development droplet experimental generator measurement physics": 1796281100,
@@ -7430,6 +7431,8 @@
 "national laboratory of the rockies|distribution graduate hardware hil loop modeling real round simulation systems testing time year": 1796411618,
 "national laboratory of the rockies|engineering mechanical undergraduate": 1796158331,
 "navy federal|desktop management request round year": 1796657833,
+"nbcuniversal|connecticut digital nbc producer": 1796662593,
+"nbcuniversal|connecticut nbc reporter": 1796662593,
 "nbcuniversal|coordinator experience program": 1796150366,
 "ncr atleos|automation robotics": 1796117839,
 "ncr voyix|engineer software": 1796424516,
