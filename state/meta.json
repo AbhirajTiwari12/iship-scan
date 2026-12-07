@@ -5748,7 +5748,7 @@
 "ashby:the-robotics-company": 18,
 "greenhouse:abnormalsecurity": 15,
 "greenhouse:apolloio": 22,
-"greenhouse:auctane": 15,
+"greenhouse:auctane": 16,
 "greenhouse:hankooktireamericacorp": 10,
 "greenhouse:lucidbots": 10,
 "greenhouse:shein": 22,
@@ -5767,12 +5767,10 @@
 "workday:globalhr|wd5|Private_Posting_No_TMP": 10,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 58,
-"workday:huron|wd1|huroncareers": 6,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 13,
-"workday:marvell|wd1|MarvellCareers2": 6,
 "workday:mdlz|wd3|External": 16,
 "workday:meijer|wd5|Meijer": 6,
 "workday:mgmresorts|wd5|MGMCareers": 6,
@@ -5795,23 +5793,23 @@
 "last_digest": 1796612581,
 "last_run": {
 "boards": 902,
-"duration_s": 186.1,
+"duration_s": 205.3,
 "errors": {
-"0": 52,
-"429": 305
+"0": 49,
+"429": 287
 },
 "excluded_citizen_only": 0,
-"failed": 357,
+"failed": 336,
 "immediate": 1,
-"interns": 2986,
-"jobs": 54814,
-"new_alerts": 1,
-"ok": 545,
-"ran_at": "2026-12-07 02:17 ET",
-"throttled": 357,
+"interns": 3092,
+"jobs": 55273,
+"new_alerts": 2,
+"ok": 566,
+"ran_at": "2026-12-07 02:35 ET",
+"throttled": 336,
 "top_boards": 406,
-"top_ok": 363,
-"tracked_intern_postings": 19526
+"top_ok": 369,
+"tracked_intern_postings": 19541
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7799,6 +7797,7 @@
 "rtx|administrator systems": 1796274686,
 "rtx|agile development engineer software": 1796254462,
 "rtx|agile development engineering onsite software": 1796331405,
+"rtx|analytics data diagnostics engine engineer": 1796628941,
 "rtx|analytics data diagnostics engine engineer onsite": 1796613116,
 "rtx|analytics data statistics": 1796627825,
 "rtx|asic engineer fpga": 1796143742,
@@ -7981,6 +7980,7 @@
 "solidigm|ai engineer software": 1796314932,
 "solidigm|competitive intelligence undergraduate": 1796161077,
 "solidigm|engineer process": 1796003473,
+"solventum|data science": 1796628941,
 "somnigroup|analytics market": 1796169894,
 "sonatype|engineer software": 1796334115,
 "sonoco|high launch plugs reels school sonoco tiger": 1796151086,
@@ -8433,5 +8433,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 389
+"sweep_n": 390
 }

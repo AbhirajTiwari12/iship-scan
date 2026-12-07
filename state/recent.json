@@ -55497,5 +55497,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01891089",
 "_ts": 1796627825
+},
+{
+"role_title": "Engine Diagnostics Analytics and Data Engineer Intern",
+"company": "RTX",
+"posted_at": "2026-12-05 19:00 ET",
+"link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-CT-EAST-HARTFORD-ETC--400-Main-St--BLDG-ETC/Engine-Diagnostics-Analytics-and-Data-Engineer---Intern-Summer-2027---Onsite-Remote_01888654",
+"detected_at": "2026-12-07 02:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Connecticut | East Hartford, CT",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:simplify",
+"id": "fd:simplify:861a6ed1-bad9-4d89-bc7e-5e8c2022ddb1",
+"_ts": 1796628941
+},
+{
+"role_title": "Data Science Intern",
+"company": "Solventum",
+"posted_at": "2026-12-05 19:00 ET",
+"link": "https://healthcare.wd1.myworkdayjobs.com/search/job/US-Minnesota-Eagan/Data-Science-Intern--Solventum---Summer-2027-_R01135929",
+"detected_at": "2026-12-07 02:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Eagan, MN",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:d399c341-4a3c-4c0f-96e3-69859255bb3e",
+"_ts": 1796628941
 }
 ]
