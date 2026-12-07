@@ -5793,23 +5793,23 @@
 "last_digest": 1796666470,
 "last_run": {
 "boards": 902,
-"duration_s": 220.4,
+"duration_s": 212.4,
 "errors": {
-"0": 88,
-"429": 246
+"0": 26,
+"429": 305
 },
 "excluded_citizen_only": 0,
-"failed": 334,
+"failed": 331,
 "immediate": 1,
-"interns": 2947,
-"jobs": 54978,
+"interns": 3074,
+"jobs": 55630,
 "new_alerts": 1,
-"ok": 568,
-"ran_at": "2026-12-07 13:50 ET",
-"throttled": 334,
+"ok": 571,
+"ran_at": "2026-12-07 13:54 ET",
+"throttled": 331,
 "top_boards": 406,
 "top_ok": 382,
-"tracked_intern_postings": 20202
+"tracked_intern_postings": 20203
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6545,6 +6545,7 @@
 "draper|engineer systems": 1796340908,
 "draper|engineering systems": 1796340394,
 "draper|gnc space": 1796055578,
+"draper|integration systems test": 1796669666,
 "draper|intelligence machine": 1796411404,
 "due to several reasons|opportunities research students university ux": 1796202102,
 "duetti|employee experience": 1796331585,

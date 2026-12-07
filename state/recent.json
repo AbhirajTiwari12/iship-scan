@@ -60095,5 +60095,24 @@
 "source": "workday",
 "id": "wd:kla:UR:2643759",
 "_ts": 1796669441
+},
+{
+"role_title": "Systems Integration & Test Intern (Summer 2027)",
+"company": "Draper",
+"posted_at": "2026-12-07 13:54 ET (first seen)",
+"link": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156",
+"detected_at": "2026-12-07 13:54 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Cambridge, MA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:draper:Draper_Careers:JR003156",
+"_ts": 1796669666
 }
 ]
