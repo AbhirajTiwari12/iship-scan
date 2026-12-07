@@ -5749,7 +5749,7 @@
 "greenhouse:abnormalsecurity": 15,
 "greenhouse:apolloio": 22,
 "greenhouse:auctane": 18,
-"greenhouse:hankooktireamericacorp": 10,
+"greenhouse:hankooktireamericacorp": 11,
 "greenhouse:lucidbots": 10,
 "greenhouse:shein": 22,
 "greenhouse:udemy": 91,
@@ -5791,24 +5791,25 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 902,
-"duration_s": 167.4,
+"boards": 5052,
+"duration_s": 445.8,
 "errors": {
-"0": 244,
-"429": 31
+"0": 22,
+"404": 1,
+"429": 906
 },
 "excluded_citizen_only": 0,
-"failed": 275,
+"failed": 929,
 "immediate": 0,
-"interns": 2515,
-"jobs": 56089,
-"new_alerts": 0,
-"ok": 627,
-"ran_at": "2026-12-07 05:53 ET",
-"throttled": 275,
+"interns": 8409,
+"jobs": 184295,
+"new_alerts": 3,
+"ok": 4123,
+"ran_at": "2026-12-07 06:15 ET",
+"throttled": 928,
 "top_boards": 406,
-"top_ok": 406,
-"tracked_intern_postings": 19640
+"top_ok": 375,
+"tracked_intern_postings": 19647
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6514,6 +6515,7 @@
 "dxc technology|bi business intelligence": 1796363994,
 "dxc technology|cybersecurity intake": 1796361924,
 "dxc technology|intake ito": 1796361924,
+"dyson|intake": 1796642123,
 "eaton|air design engineer product refueling to": 1796121462,
 "eaton|chain quality": 1796053358,
 "eaton|coolers design engineer nitrogen product": 1796138710,
@@ -6625,6 +6627,7 @@
 "four hands|asset digital management": 1796077467,
 "four seasons|": 1796188840,
 "four seasons|at formentor four housekeeping mallorca resort season seasons": 1796047092,
+"four seasons|culture people": 1796642123,
 "four seasons|it": 1796034231,
 "framatome|electrical engineering richland technical univ wa": 1796401151,
 "fred hutchinson cancer center|research": 1796321924,
@@ -8426,6 +8429,7 @@
 "zeiss|cfd effects f m simulation triboelectric x": 1796319553,
 "zeiss|data f m science x": 1796035985,
 "zeiss|f internal m venturing x": 1796113737,
+"zeiss|f m metrology optical x": 1796642123,
 "zeiss|f m micro optical simulations structures wave x": 1796114850,
 "zoetis services|ai assistant development": 1796319553,
 "zoetis services|information security": 1796319553,
@@ -8443,5 +8447,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 404
+"sweep_n": 406
 }
