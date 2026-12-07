@@ -55858,5 +55858,24 @@
 "source": "oracle",
 "id": "or:ejwl:CX:26159418",
 "_ts": 1796643876
+},
+{
+"role_title": "SAR Laboratory Intern",
+"company": "UL Solutions",
+"posted_at": "2026-12-07",
+"link": "https://fa-eups-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ULSolutionsCareers/job/11656",
+"detected_at": "2026-12-07 06:54 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Basingstoke, Hampshire, United Kingdom",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "oracle",
+"id": "or:fa-eups-saasfaprod1:ULSolutionsCareers:11656",
+"_ts": 1796644488
 }
 ]

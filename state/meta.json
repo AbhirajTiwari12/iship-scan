@@ -5749,7 +5749,7 @@
 "greenhouse:abnormalsecurity": 15,
 "greenhouse:apolloio": 22,
 "greenhouse:auctane": 18,
-"greenhouse:hankooktireamericacorp": 13,
+"greenhouse:hankooktireamericacorp": 14,
 "greenhouse:lucidbots": 10,
 "greenhouse:shein": 22,
 "greenhouse:udemy": 91,
@@ -5791,24 +5791,25 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 902,
-"duration_s": 191.7,
+"boards": 4863,
+"duration_s": 305.1,
 "errors": {
-"0": 49,
-"429": 302
+"0": 7,
+"404": 1,
+"429": 847
 },
 "excluded_citizen_only": 0,
-"failed": 351,
+"failed": 855,
 "immediate": 0,
-"interns": 3046,
-"jobs": 55127,
-"new_alerts": 0,
-"ok": 551,
-"ran_at": "2026-12-07 06:51 ET",
-"throttled": 351,
+"interns": 8399,
+"jobs": 182521,
+"new_alerts": 1,
+"ok": 4008,
+"ran_at": "2026-12-07 06:54 ET",
+"throttled": 854,
 "top_boards": 406,
-"top_ok": 357,
-"tracked_intern_postings": 19666
+"top_ok": 389,
+"tracked_intern_postings": 19667
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8236,6 +8237,7 @@
 "uber freight|engineer software": 1796087326,
 "ucar the university for atmospheric research|engineering eol program research super undergraduate": 1796341487,
 "ufp industries|ap": 1796402919,
+"ul solutions|laboratory sar": 1796644488,
 "uline|development software": 1796139070,
 "umb|analytics reporting risk": 1796066689,
 "umb|corporate trust": 1796332126,
@@ -8447,5 +8449,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 408
+"sweep_n": 409
 }
