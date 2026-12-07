@@ -5790,27 +5790,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796661068,
+"last_digest": 1796666470,
 "last_run": {
-"boards": 903,
-"duration_s": 189.8,
+"boards": 5050,
+"duration_s": 409.2,
 "errors": {
-"0": 46,
-"403": 1,
-"429": 308
+"0": 32,
+"429": 1024
 },
 "excluded_citizen_only": 0,
-"failed": 355,
-"immediate": 1,
-"interns": 3000,
-"jobs": 54955,
-"new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-07 12:57 ET",
-"throttled": 354,
+"failed": 1056,
+"immediate": 2,
+"interns": 8184,
+"jobs": 181291,
+"new_alerts": 4,
+"ok": 3994,
+"ran_at": "2026-12-07 13:01 ET",
+"throttled": 1056,
 "top_boards": 406,
-"top_ok": 358,
-"tracked_intern_postings": 20145
+"top_ok": 362,
+"tracked_intern_postings": 20157
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6192,6 +6191,7 @@
 "boeing|conversion engineering program to": 1796152309,
 "boeing|engineering": 1796156081,
 "boler hendrickson anchor harvey|engineering product": 1796305108,
+"booz allen hamilton|computing quantum research university": 1796666470,
 "booz allen hamilton|cybersecurity enterprise execution": 1796238325,
 "booz allen|computing quantum research": 1796661254,
 "booz allen|computing quantum research university": 1796659820,
@@ -7758,6 +7758,7 @@
 "ramboll|engineering environmental science": 1796228343,
 "rambus|engineering system validation": 1796064866,
 "rave aerospace|engineering qualification": 1796664709,
+"rave aerospace|experience passenger": 1796666470,
 "raymond james financial|associate technology": 1796254462,
 "raytheon|agile development engineering onsite software": 1796507293,
 "raytheon|development software": 1796088915,
@@ -8180,6 +8181,7 @@
 "state of north carolina|curation digital exhibit": 1796661254,
 "state of north carolina|curriculum development operators wastewater": 1796657833,
 "state of north carolina|customer liaison license presales program": 1796657833,
+"state of north carolina|delivery": 1796666470,
 "state of north carolina|design education horticulture": 1796657833,
 "state of north carolina|economic research": 1796662982,
 "state of north carolina|education": 1796661254,
@@ -8352,6 +8354,7 @@
 "tradeweb|corporate": 1796224899,
 "trane technologies|analyst business systems": 1796159412,
 "trane technologies|applied mechanics": 1796352886,
+"trane technologies|controls technician": 1796666470,
 "trane technologies|electronics technician": 1796170330,
 "trane technologies|engineering": 1796244098,
 "trane technologies|equipment sales technical": 1796170330,
@@ -8625,5 +8628,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 433
+"sweep_n": 434
 }
