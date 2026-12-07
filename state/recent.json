@@ -56656,5 +56656,24 @@
 "source": "workday",
 "id": "wd:polaris:PolarisJobs:R32113",
 "_ts": 1796655175
+},
+{
+"role_title": "Apprentice - Technology",
+"company": "Target",
+"posted_at": "2026-12-07 09:55 ET (first seen)",
+"link": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1",
+"detected_at": "2026-12-07 09:55 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:target:targetcareers:R0000483032",
+"_ts": 1796655355
 }
 ]
