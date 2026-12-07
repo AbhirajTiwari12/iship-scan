@@ -55326,5 +55326,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:64b217d9-2a0c-4944-9722-b2b336fdef26",
 "_ts": 1796613116
+},
+{
+"role_title": "Machine Learning Engineer Intern (Canada)",
+"company": "Workday",
+"posted_at": "2026-12-06 23:54 ET (first seen)",
+"link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806",
+"detected_at": "2026-12-06 23:54 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:workday:Workday_Early_Career:JR-0110806",
+"_ts": 1796619251
 }
 ]

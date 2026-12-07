@@ -5752,7 +5752,7 @@
 "greenhouse:hankooktireamericacorp": 10,
 "greenhouse:lucidbots": 10,
 "greenhouse:shein": 22,
-"greenhouse:udemy": 87,
+"greenhouse:udemy": 90,
 "greenhouse:xai": 97,
 "workable:twgai": 6,
 "workday:23andme|wd5|23": 6,
@@ -5797,24 +5797,24 @@
 "last_digest": 1796612581,
 "last_run": {
 "boards": 900,
-"duration_s": 196.0,
+"duration_s": 180.6,
 "errors": {
-"0": 40,
+"0": 43,
 "404": 1,
-"429": 293
+"429": 297
 },
 "excluded_citizen_only": 0,
-"failed": 334,
-"immediate": 0,
-"interns": 3055,
-"jobs": 55569,
-"new_alerts": 0,
-"ok": 566,
-"ran_at": "2026-12-06 23:42 ET",
-"throttled": 333,
+"failed": 341,
+"immediate": 1,
+"interns": 3002,
+"jobs": 55388,
+"new_alerts": 1,
+"ok": 559,
+"ran_at": "2026-12-06 23:54 ET",
+"throttled": 340,
 "top_boards": 405,
-"top_ok": 372,
-"tracked_intern_postings": 19487
+"top_ok": 365,
+"tracked_intern_postings": 19488
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8369,6 +8369,7 @@
 "woodmenlife|owner product": 1796415094,
 "woolpert|survey": 1796079268,
 "workato|management product": 1796259186,
+"workday|canada engineer learning machine": 1796619251,
 "workday|cohort workday": 1796325346,
 "wpp media|associate client facing functions media program": 1796061722,
 "wpp media|associate corporate functions program": 1796061722,
@@ -8430,5 +8431,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 378
+"sweep_n": 379
 }
