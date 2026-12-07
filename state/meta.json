@@ -5753,7 +5753,7 @@
 "greenhouse:lucidbots": 10,
 "greenhouse:shein": 22,
 "greenhouse:udemy": 91,
-"greenhouse:xai": 102,
+"greenhouse:xai": 104,
 "workable:twgai": 10,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5792,24 +5792,24 @@
 "last_digest": 1796650376,
 "last_run": {
 "boards": 904,
-"duration_s": 194.3,
+"duration_s": 188.1,
 "errors": {
-"0": 51,
+"0": 26,
 "404": 1,
-"429": 309
+"429": 280
 },
 "excluded_citizen_only": 0,
-"failed": 361,
-"immediate": 0,
-"interns": 2952,
-"jobs": 54675,
-"new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-07 09:15 ET",
-"throttled": 360,
+"failed": 307,
+"immediate": 1,
+"interns": 3210,
+"jobs": 56655,
+"new_alerts": 2,
+"ok": 597,
+"ran_at": "2026-12-07 09:25 ET",
+"throttled": 306,
 "top_boards": 407,
-"top_ok": 359,
-"tracked_intern_postings": 19708
+"top_ok": 398,
+"tracked_intern_postings": 19714
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7173,6 +7173,7 @@
 "lux aeterna|engineering ground operations software": 1796424156,
 "m and t bank|technology": 1796270595,
 "magna|ai learning machine student vision": 1796159980,
+"magna|engineering software": 1796653516,
 "magna|hse student term": 1796310881,
 "mainehealth|business transformation": 1796305108,
 "mainehealth|collaboration it systems": 1796305108,
@@ -8356,7 +8357,7 @@
 "wabtec|welding": 1796053358,
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1796335427,
-"walmart|grad pharmacy pre wm": 1796425909,
+"walmart|grad pharmacy pre wm": 1796653516,
 "walt disney|abc internships new news production york": 1796137861,
 "walter p moore|structural": 1796061722,
 "waste management|data science": 1796140724,
@@ -8460,5 +8461,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 418
+"sweep_n": 419
 }

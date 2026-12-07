@@ -56105,5 +56105,43 @@
 "source": "workday",
 "id": "wd:copart:copart:JR113116",
 "_ts": 1796652451
+},
+{
+"role_title": "Intern - Engineering Software",
+"company": "Magna",
+"posted_at": "2026-12-07 09:25 ET (first seen)",
+"link": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Southfield-Michigan-US/Intern---Engineering-Software_R00260232",
+"detected_at": "2026-12-07 09:25 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Southfield, Michigan, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workdaysite",
+"id": "wd:magna:Magna:R00260232",
+"_ts": 1796653516
+},
+{
+"role_title": "(USA) Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-07 09:25 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Cocoa-FL/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2729826",
+"detected_at": "2026-12-07 09:25 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Cocoa, FL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2729826",
+"_ts": 1796653516
 }
 ]
