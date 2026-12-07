@@ -56333,5 +56333,24 @@
 "source": "workday",
 "id": "wd:heinz:KraftHeinz_Careers:R-109126",
 "_ts": 1796653709
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-07 09:31 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Intern_JR047399",
+"detected_at": "2026-12-07 09:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "New York, New York, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR047399",
+"_ts": 1796653888
 }
 ]
