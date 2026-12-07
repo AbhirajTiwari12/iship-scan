@@ -5792,23 +5792,23 @@
 "last_digest": 1796612581,
 "last_run": {
 "boards": 902,
-"duration_s": 199.3,
+"duration_s": 179.3,
 "errors": {
-"0": 53,
-"429": 306
+"0": 51,
+"429": 288
 },
 "excluded_citizen_only": 0,
-"failed": 359,
-"immediate": 0,
-"interns": 2989,
-"jobs": 54750,
-"new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-07 04:01 ET",
-"throttled": 359,
+"failed": 339,
+"immediate": 1,
+"interns": 3070,
+"jobs": 55375,
+"new_alerts": 1,
+"ok": 563,
+"ran_at": "2026-12-07 04:17 ET",
+"throttled": 339,
 "top_boards": 406,
-"top_ok": 362,
-"tracked_intern_postings": 19558
+"top_ok": 365,
+"tracked_intern_postings": 19566
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5945,6 +5945,7 @@
 "ametek|07645 coining engineering montvale nj": 1796020494,
 "ametek|12498 information ny technology woodstock": 1796020494,
 "ametek|30339 atlanta engineering ga": 1796054974,
+"ametek|60504 aurora excellence il operational": 1796635079,
 "ametek|77064 ai analytics houston tx": 1796210988,
 "amgen|ai allocation cpso enabled staff undergrad": 1796600179,
 "analog devices|analog design engineer": 1796340908,
@@ -8436,5 +8437,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 396
+"sweep_n": 397
 }

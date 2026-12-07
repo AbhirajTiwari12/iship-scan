@@ -55630,5 +55630,24 @@
 "source": "smartrecruiters",
 "id": "sr:Eurofins:744000165694379",
 "_ts": 1796633628
+},
+{
+"role_title": "Aurora Operational Excellence Fall Intern IL 60504",
+"company": "AMETEK",
+"posted_at": "2026-12-07 04:17 ET (first seen)",
+"link": "https://zapply.jobs/l/d/successfactors-ametek-1419245600?s=gh-internships-2027",
+"detected_at": "2026-12-07 04:17 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Aurora, US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1419245600",
+"_ts": 1796635079
 }
 ]
