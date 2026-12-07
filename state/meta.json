@@ -5749,7 +5749,7 @@
 "greenhouse:abnormalsecurity": 15,
 "greenhouse:apolloio": 22,
 "greenhouse:auctane": 18,
-"greenhouse:cribl": 2,
+"greenhouse:cribl": 3,
 "greenhouse:hankooktireamericacorp": 14,
 "greenhouse:lucidbots": 14,
 "greenhouse:shein": 22,
@@ -5792,24 +5792,25 @@
 "fails_v": 2,
 "last_digest": 1796661068,
 "last_run": {
-"boards": 904,
-"duration_s": 201.7,
+"boards": 4863,
+"duration_s": 335.9,
 "errors": {
-"0": 60,
-"429": 319
+"0": 61,
+"404": 1,
+"429": 873
 },
 "excluded_citizen_only": 0,
-"failed": 379,
-"immediate": 0,
-"interns": 2945,
-"jobs": 54020,
-"new_alerts": 0,
-"ok": 525,
-"ran_at": "2026-12-07 11:40 ET",
-"throttled": 379,
+"failed": 935,
+"immediate": 1,
+"interns": 8170,
+"jobs": 179946,
+"new_alerts": 5,
+"ok": 3928,
+"ran_at": "2026-12-07 11:44 ET",
+"throttled": 934,
 "top_boards": 406,
-"top_ok": 353,
-"tracked_intern_postings": 19975
+"top_ok": 336,
+"tracked_intern_postings": 19984
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6241,6 +6242,7 @@
 "bytedance|cis engineer software": 1796095288,
 "bytedance|engineer graduate software": 1796123222,
 "c h robinson|": 1796073584,
+"caci|ai automation finance operations": 1796661864,
 "caci|cleared engineer software": 1796055385,
 "caci|development engineer software": 1796066508,
 "caci|digital processing signal": 1796319553,
@@ -6434,6 +6436,7 @@
 "costar|data richmond science va": 1796393976,
 "costar|data science": 1796398971,
 "costar|product": 1796661254,
+"costar|product richmond va": 1796661864,
 "cranecompany|engineering software": 1796439111,
 "crane|1 engineering part time": 1796159412,
 "crane|2 engineering part time": 1796159412,
@@ -6865,6 +6868,7 @@
 "hyundai|design hdca integrated solutions": 1796232149,
 "i 3 corps|engineering software": 1796402224,
 "i3 corps|engineering software": 1796507293,
+"icapital network|analytics data engineering governance": 1796661864,
 "icapital network|investments pre technology": 1796307701,
 "icd|corporate": 1796245137,
 "icf|california energy engineer southern": 1796313057,
@@ -7811,11 +7815,13 @@
 "rochester regional health|applications web": 1796052998,
 "roche|12 6 biorepository months rotkreuz": 1796205715,
 "roche|12 commercialization consumer months rotkreuz team": 1796205715,
+"roche|12 international manager months neurology product rotkreuz": 1796661864,
 "roche|6 ai as basel march months patient simulation": 1796383370,
 "roche|6 antibody d development f m month": 1796317893,
 "roche|acid d development f gene m nucleic sciences technical therapy": 1796292100,
 "roche|antibody bioconjugation conjugates d expression f m master novel oligonucleotide s strategies thesis": 1796306428,
 "roche|applications sequencing workflows": 1796440769,
+"roche|campus english portuguese program spanish trilingual university": 1796661864,
 "roche|computational csi definition diagnostic informatics lab pathology product rds roche science solution": 1796292100,
 "roche|computational csi diagnostic informatics lab pathology rds roche science solution": 1796439664,
 "roche|computational informatics lab pathology science solution": 1796483261,
@@ -8560,5 +8566,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 428
+"sweep_n": 429
 }
