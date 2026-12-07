@@ -55345,5 +55345,24 @@
 "source": "workday",
 "id": "wd:workday:Workday_Early_Career:JR-0110806",
 "_ts": 1796619251
+},
+{
+"role_title": "GPU Compiler Engineering Intern",
+"company": "Intel",
+"posted_at": "2026-12-07 00:00 ET (first seen)",
+"link": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/GPU-Compiler-Engineering-Intern_JR0287517",
+"detected_at": "2026-12-07 00:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:intel:External:JR0287517",
+"_ts": 1796619627
 }
 ]
