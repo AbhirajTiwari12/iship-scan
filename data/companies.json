@@ -35,6 +35,11 @@
 "token": "9fin"
 },
 {
+"name": "Abaka AI",
+"ats": "ashby",
+"token": "abaka.ai"
+},
+{
 "name": "Abby Care",
 "ats": "ashby",
 "token": "abby-care"
@@ -435,6 +440,11 @@
 "token": "beaconai"
 },
 {
+"name": "Beamery",
+"ats": "ashby",
+"token": "beamery"
+},
+{
 "name": "Bedrock Robotics",
 "ats": "ashby",
 "token": "bedrock-robotics"
@@ -750,6 +760,16 @@
 "token": "cloudscaler"
 },
 {
+"name": "Coco Robotics",
+"ats": "ashby",
+"token": "cocodelivery"
+},
+{
+"name": "Code Metal",
+"ats": "ashby",
+"token": "code-metal"
+},
+{
 "name": "Coder",
 "ats": "ashby",
 "token": "Coder"
@@ -888,6 +908,11 @@
 "name": "Creatify Lab",
 "ats": "ashby",
 "token": "creatify"
+},
+{
+"name": "Cribl",
+"ats": "ashby",
+"token": "cribl"
 },
 {
 "name": "Crosby",
@@ -2020,6 +2045,11 @@
 "token": "keyrock"
 },
 {
+"name": "Kin Insurance",
+"ats": "ashby",
+"token": "kin"
+},
+{
 "name": "Kinetic Systems",
 "ats": "ashby",
 "token": "kineticsystems"
@@ -2545,6 +2575,11 @@
 "token": "MUBI"
 },
 {
+"name": "Mubit",
+"ats": "ashby",
+"token": "mubit"
+},
+{
 "name": "Mudflap",
 "ats": "ashby",
 "token": "mudflap"
@@ -2773,6 +2808,11 @@
 "name": "OLIX",
 "ats": "ashby",
 "token": "olix"
+},
+{
+"name": "Ollama",
+"ats": "ashby",
+"token": "ollama"
 },
 {
 "name": "One Brief",
@@ -3100,6 +3140,11 @@
 "token": "pluralis-research"
 },
 {
+"name": "Podium Automation",
+"ats": "ashby",
+"token": "podium-automation"
+},
+{
 "name": "Pogo Technologies, Inc.",
 "ats": "ashby",
 "token": "joinpogo"
@@ -3388,6 +3433,11 @@
 "name": "Replit",
 "ats": "ashby",
 "token": "replit"
+},
+{
+"name": "Rescale",
+"ats": "ashby",
+"token": "rescale"
 },
 {
 "name": "Resend",
@@ -3740,6 +3790,11 @@
 "token": "spacial"
 },
 {
+"name": "Spade",
+"ats": "ashby",
+"token": "spade"
+},
+{
 "name": "SPAICE Technology",
 "ats": "ashby",
 "token": "spaice-tech"
@@ -3790,6 +3845,11 @@
 "token": "starbridge"
 },
 {
+"name": "Starfish Space",
+"ats": "ashby",
+"token": "starfish-space-inc"
+},
+{
 "name": "Stash",
 "ats": "ashby",
 "token": "stash"
@@ -3828,6 +3888,11 @@
 "name": "Substack",
 "ats": "ashby",
 "token": "substack"
+},
+{
+"name": "Substrate Bio",
+"ats": "ashby",
+"token": "ai-bio"
 },
 {
 "name": "Subtotal",
@@ -3873,6 +3938,11 @@
 "name": "Sycamore",
 "ats": "ashby",
 "token": "sycamore"
+},
+{
+"name": "Sygaldry Technologies",
+"ats": "ashby",
+"token": "sygaldry-technologies"
 },
 {
 "name": "Sylvera",
@@ -4123,6 +4193,11 @@
 "name": "Turn/River Capital",
 "ats": "ashby",
 "token": "turn-river"
+},
+{
+"name": "Twin Labs",
+"ats": "ashby",
+"token": "twin-so"
 },
 {
 "name": "UiPath",
@@ -4800,6 +4875,11 @@
 "token": "aidashinc"
 },
 {
+"name": "Air",
+"ats": "greenhouse",
+"token": "air"
+},
+{
 "name": "Airbnb",
 "ats": "greenhouse",
 "token": "airbnb"
@@ -4913,6 +4993,11 @@
 "name": "AMAROK Security",
 "ats": "greenhouse",
 "token": "amarok"
+},
+{
+"name": "Ambiq",
+"ats": "greenhouse",
+"token": "ambiqmicroinc"
 },
 {
 "name": "AMCA",
@@ -6115,6 +6200,11 @@
 "token": "datasystemsanalystsinc"
 },
 {
+"name": "Data Systems Analysts",
+"ats": "greenhouse",
+"token": "dsa-coop"
+},
+{
 "name": "Databento",
 "ats": "greenhouse",
 "token": "databento"
@@ -6450,6 +6540,11 @@
 "token": "energyhub"
 },
 {
+"name": "Engelhart",
+"ats": "greenhouse",
+"token": "engelhart"
+},
+{
 "name": "Engine",
 "ats": "greenhouse",
 "token": "engine"
@@ -6563,6 +6658,11 @@
 "name": "Everlaw",
 "ats": "greenhouse",
 "token": "everlaw"
+},
+{
+"name": "Evio",
+"ats": "greenhouse",
+"token": "evio"
 },
 {
 "name": "EvolutionIQ",
@@ -7815,6 +7915,11 @@
 "token": "landscapeforms"
 },
 {
+"name": "Langan Engineering & Environmental Services",
+"ats": "greenhouse",
+"token": "langanengineeringandenvironmentalservicesllc"
+},
+{
 "name": "Lasko Products",
 "ats": "greenhouse",
 "token": "laskoproducts"
@@ -8870,6 +8975,11 @@
 "token": "phoenixcontact"
 },
 {
+"name": "PhysicsX",
+"ats": "greenhouse",
+"token": "earlycareers-px"
+},
+{
 "name": "Piaggio Fast Forward",
 "ats": "greenhouse",
 "token": "piaggiofastforward"
@@ -9655,6 +9765,11 @@
 "token": "spacex"
 },
 {
+"name": "SpaceX",
+"ats": "greenhouse",
+"token": "spacexglobal"
+},
+{
 "name": "Sparksoft",
 "ats": "greenhouse",
 "token": "sparksoftcorporation"
@@ -9683,6 +9798,11 @@
 "name": "Sphinx Defense",
 "ats": "greenhouse",
 "token": "sphinxdefense"
+},
+{
+"name": "SPLC",
+"ats": "greenhouse",
+"token": "southernpovertylawcenter"
 },
 {
 "name": "SpyCloud",
@@ -9825,6 +9945,11 @@
 "token": "subsplash"
 },
 {
+"name": "Success Academy Charter School",
+"ats": "greenhouse",
+"token": "successacademycharterschool"
+},
+{
 "name": "SuccessKPI",
 "ats": "greenhouse",
 "token": "successkpiinc"
@@ -9868,6 +9993,11 @@
 "name": "Taboola",
 "ats": "greenhouse",
 "token": "taboola"
+},
+{
+"name": "Tactile Medical",
+"ats": "greenhouse",
+"token": "tactilemedical"
 },
 {
 "name": "Tailscale",
@@ -9945,6 +10075,11 @@
 "token": "tenon"
 },
 {
+"name": "Tensordyne",
+"ats": "greenhouse",
+"token": "tensordyne"
+},
+{
 "name": "Tenstorrent",
 "ats": "greenhouse",
 "token": "tenstorrentuniversity"
@@ -9958,6 +10093,11 @@
 "name": "Terran Orbital",
 "ats": "greenhouse",
 "token": "terranorbitalcorporation"
+},
+{
+"name": "TerraPower",
+"ats": "greenhouse",
+"token": "terrapowerllc"
 },
 {
 "name": "Testlio",
@@ -10705,6 +10845,11 @@
 "token": "zscaler"
 },
 {
+"name": "Zynga",
+"ats": "greenhouse",
+"token": "zyngaearlycareers"
+},
+{
 "name": "Adtheorant",
 "ats": "icims",
 "token": "careers-cadent.icims.com"
@@ -11395,6 +11540,11 @@
 "token": "careers-kyocera.icims.com"
 },
 {
+"name": "Lettuce Entertain You",
+"ats": "icims",
+"token": "careers-leye.icims.com"
+},
+{
 "name": "LHB",
 "ats": "icims",
 "token": "careers-lhbcorp.icims.com"
@@ -11433,6 +11583,11 @@
 "name": "Magnera",
 "ats": "icims",
 "token": "careers-magnera.icims.com"
+},
+{
+"name": "Mariner Finance",
+"ats": "icims",
+"token": "careers-marinerfinance.icims.com"
 },
 {
 "name": "Markon",
@@ -11620,6 +11775,11 @@
 "token": "careers-qinetiqus.icims.com"
 },
 {
+"name": "Rail Safety and Standards Board",
+"ats": "icims",
+"token": "careers-rssb.icims.com"
+},
+{
 "name": "Rambus",
 "ats": "icims",
 "token": "careers-rambus.icims.com"
@@ -11743,6 +11903,11 @@
 "name": "SimVentions",
 "ats": "icims",
 "token": "careers-simventions.icims.com"
+},
+{
+"name": "Skanska",
+"ats": "icims",
+"token": "careers-skanska.icims.com"
 },
 {
 "name": "Snap-on",
@@ -12325,6 +12490,11 @@
 "token": "cgsfederal"
 },
 {
+"name": "CHIRP Robotics",
+"ats": "lever",
+"token": "chirprobotics"
+},
+{
 "name": "CIM Group",
 "ats": "lever",
 "token": "cimgroup"
@@ -12463,6 +12633,11 @@
 "name": "Democratic Governors Association",
 "ats": "lever",
 "token": "dga"
+},
+{
+"name": "Diamond Foundry",
+"ats": "lever",
+"token": "diamondfoundry"
 },
 {
 "name": "Diversified Automation",
@@ -13635,6 +13810,11 @@
 "token": "sonarsource"
 },
 {
+"name": "Sonatype",
+"ats": "lever",
+"token": "sonatype"
+},
+{
 "name": "Sophos",
 "ats": "lever",
 "token": "sophos"
@@ -14330,6 +14510,11 @@
 "token": "hcjy.fa.us2.oraclecloud.com|CX_1"
 },
 {
+"name": "Corsair",
+"ats": "oracle",
+"token": "edix.fa.us2.oraclecloud.com|CX_1"
+},
+{
 "name": "CSC",
 "ats": "oracle",
 "token": "hczw.fa.us2.oraclecloud.com|CX_1001"
@@ -14413,6 +14598,11 @@
 "name": "Emergent Holdings",
 "ats": "oracle",
 "token": "ejko.fa.us2.oraclecloud.com|CX_5"
+},
+{
+"name": "Emergent Holdings",
+"ats": "oracle",
+"token": "ejko.fa.us2.oraclecloud.com|CX_2"
 },
 {
 "name": "Emerson Electric",
@@ -14748,6 +14938,11 @@
 "name": "Powell",
 "ats": "oracle",
 "token": "ekcf.fa.us6.oraclecloud.com|CX_1"
+},
+{
+"name": "Quest Diagnostics",
+"ats": "oracle",
+"token": "hdox.fa.us6.oraclecloud.com|CX_1"
 },
 {
 "name": "Ralliant",
@@ -15503,6 +15698,11 @@
 "name": "Lyte AI",
 "ats": "rippling",
 "token": "lyte"
+},
+{
+"name": "Marcus Thomas",
+"ats": "rippling",
+"token": "marcus-thomas-careers"
 },
 {
 "name": "Medicom",
@@ -16750,6 +16950,11 @@
 "token": "KitePing"
 },
 {
+"name": "Klick",
+"ats": "smartrecruiters",
+"token": "Klick1"
+},
+{
 "name": "Knobelsdorff Enterprises",
 "ats": "smartrecruiters",
 "token": "KnobelsdorffEnterprises"
@@ -17820,6 +18025,11 @@
 "token": "coretek-services"
 },
 {
+"name": "Costello Medical",
+"ats": "workable",
+"token": "costello-medical"
+},
+{
 "name": "Credence",
 "ats": "workable",
 "token": "credence"
@@ -17838,6 +18048,11 @@
 "name": "CWILL",
 "ats": "workable",
 "token": "cwill-us"
+},
+{
+"name": "Dallas Behavioral Healthcare Hospital",
+"ats": "workable",
+"token": "dbhh"
 },
 {
 "name": "DataVisor",
@@ -17938,6 +18153,11 @@
 "name": "ESG - USA",
 "ats": "workable",
 "token": "esgusa"
+},
+{
+"name": "Euromonitor",
+"ats": "workable",
+"token": "euromonitor"
 },
 {
 "name": "Eurostar International",
@@ -18120,6 +18340,11 @@
 "token": "coldquanta"
 },
 {
+"name": "Informed Solutions",
+"ats": "workable",
+"token": "informed-solutions"
+},
+{
 "name": "Innovaccer",
 "ats": "workable",
 "token": "innovaccer-analytics"
@@ -18235,6 +18460,11 @@
 "token": "mlabs"
 },
 {
+"name": "Monarch Quantum",
+"ats": "workable",
+"token": "monarch-quantum"
+},
+{
 "name": "Montreal Institute for Learning Algorithms",
 "ats": "workable",
 "token": "mila-2"
@@ -18348,6 +18578,11 @@
 "name": "Oxford Quantum Circuits",
 "ats": "workable",
 "token": "oxford-quantum-circuits-8"
+},
+{
+"name": "Pacific Defense",
+"ats": "workable",
+"token": "pacific-defense"
 },
 {
 "name": "Palona AI",
@@ -18703,6 +18938,11 @@
 "name": "Thingtrax",
 "ats": "workable",
 "token": "thingtrax"
+},
+{
+"name": "Third Wave Systems",
+"ats": "workable",
+"token": "third-wave-systems"
 },
 {
 "name": "Thorlabs",
@@ -20190,6 +20430,11 @@
 "token": "bloomenergy|wd1|bloomenergycareers"
 },
 {
+"name": "Bloom Nutrition",
+"ats": "workday",
+"token": "nutrabolt|wd108|BloomNu_Careers"
+},
+{
 "name": "Bloomberg Industry Group",
 "ats": "workday",
 "token": "bloomberg|wd1|Bloombergindustrygroup_External_Career_Site"
@@ -20383,6 +20628,11 @@
 "name": "Bread Financial",
 "ats": "workday",
 "token": "alliancedata|wd5|breadfinancial_us"
+},
+{
+"name": "Breeze Airways",
+"ats": "workday",
+"token": "flybreeze|wd503|breeze_airways"
 },
 {
 "name": "Brenntag",
@@ -21203,6 +21453,11 @@
 "name": "Colorado School of Mines",
 "ats": "workday",
 "token": "mines|wd1|mines_careers"
+},
+{
+"name": "Colorado State University",
+"ats": "workday",
+"token": "csusystem|wd12|fortcollins_careers"
 },
 {
 "name": "Columbia Sportswear Company",
@@ -22390,6 +22645,11 @@
 "token": "nphosting|wd5|FDFCareers"
 },
 {
+"name": "Firstpremier",
+"ats": "workday",
+"token": "firstpremier|wd503|equest"
+},
+{
 "name": "Fiserv",
 "ats": "workday",
 "token": "fiserv|wd5|ext"
@@ -22830,6 +23090,11 @@
 "token": "graco|wd501|Graco_Careers"
 },
 {
+"name": "Grand Canyon Education",
+"ats": "workday",
+"token": "gcu|wd1|GCEC"
+},
+{
 "name": "Grand Canyon University",
 "ats": "workday",
 "token": "gcu|wd1|GCU"
@@ -22878,6 +23143,11 @@
 "name": "Greystone",
 "ats": "workday",
 "token": "greyco|wd108|GTI"
+},
+{
+"name": "Groundswell",
+"ats": "workday",
+"token": "groundswell|wd12|groundswell"
 },
 {
 "name": "Group 1001",
@@ -25465,6 +25735,11 @@
 "token": "oumedicine|wd5|OUHealthCareers"
 },
 {
+"name": "OUTFRONT Media",
+"ats": "workday",
+"token": "outfrontmedia|wd1|outfrontmedia"
+},
+{
 "name": "Ovative",
 "ats": "workday",
 "token": "ovative|wd12|ovative"
@@ -25508,6 +25783,11 @@
 "name": "PanAgora",
 "ats": "workday",
 "token": "empower|wd12|PanAgora"
+},
+{
+"name": "Panduit",
+"ats": "workday",
+"token": "panduit|wd1|international"
 },
 {
 "name": "Panera Bread",
@@ -26003,6 +26283,11 @@
 "name": "Radiance Technologies",
 "ats": "workday",
 "token": "radiancetech|wd12|Radiance_External"
+},
+{
+"name": "Rady Children's Health",
+"ats": "workday",
+"token": "rch|wd108|Careers"
 },
 {
 "name": "Rakuten",
@@ -26745,6 +27030,11 @@
 "token": "recar|wd108|SLATEcareers"
 },
 {
+"name": "SLR Consulting",
+"ats": "workday",
+"token": "slrconsulting|wd103|SLRCareers"
+},
+{
 "name": "Smith+Nephew",
 "ats": "workday",
 "token": "smithnephew|wd5|External"
@@ -26793,6 +27083,11 @@
 "name": "Solventum",
 "ats": "workday",
 "token": "healthcare|wd1|search"
+},
+{
+"name": "Somnigroup",
+"ats": "workday",
+"token": "tempurpedic|wd108|Tempur-Sealy-Careers"
 },
 {
 "name": "Sompo International Holdings",
@@ -27425,6 +27720,11 @@
 "token": "thomsonreuters|wd5|External_Career_Site"
 },
 {
+"name": "Thornton Tomasetti",
+"ats": "workday",
+"token": "tt|wd503|thorntontomasetti"
+},
+{
 "name": "ThoughtSpot",
 "ats": "workday",
 "token": "thoughtspot|wd5|careers"
@@ -27493,6 +27793,11 @@
 "name": "Tokio Marine Kiln",
 "ats": "workday",
 "token": "tokiomarinekiln|wd3|tmk_careers"
+},
+{
+"name": "Tokio Marine North America Services",
+"ats": "workday",
+"token": "tmnas|wd5|externalcareerstmnas"
 },
 {
 "name": "Tokyo Electron",
@@ -28045,6 +28350,11 @@
 "token": "verabradley|wd5|vbcareers"
 },
 {
+"name": "Veradigm",
+"ats": "workday",
+"token": "veradigm|wd12|VR"
+},
+{
 "name": "Veralto",
 "ats": "workday",
 "token": "veralto|wd1|hachjobs"
@@ -28365,6 +28675,11 @@
 "token": "wisk|wd108|Wisk_Careers"
 },
 {
+"name": "Withum",
+"ats": "workday",
+"token": "withum|wd108|CR_Career_Site"
+},
+{
 "name": "Wolters Kluwer",
 "ats": "workday",
 "token": "wk|wd3|External"
@@ -28383,6 +28698,11 @@
 "name": "Wood Mackenzie",
 "ats": "workday",
 "token": "woodmac|wd3|woodmaccareers"
+},
+{
+"name": "Woods Hole Oceanographic Institution",
+"ats": "workday",
+"token": "whoi|wd5|WHOI-External"
 },
 {
 "name": "Woodward Governor",
@@ -28653,6 +28973,11 @@
 "name": "Parkland Health",
 "ats": "workdaysite",
 "token": "parklandhospital|wd12|Parkland_Careers"
+},
+{
+"name": "Rabobank",
+"ats": "workdaysite",
+"token": "rabobank|wd3|jobs"
 },
 {
 "name": "RLI",
