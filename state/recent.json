@@ -55592,5 +55592,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:bebef22d-3634-4318-b90c-358c7f4eeb98",
 "_ts": 1796631310
+},
+{
+"role_title": "Value Engineering Specialist (3-Month Internship)",
+"company": "Ivalua",
+"posted_at": "2026-12-07 03:28 ET",
+"link": "https://boards.greenhouse.io/ivalua/jobs/8203651?gh_jid=8203651",
+"detected_at": "2026-12-07 03:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Redwood City, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "greenhouse",
+"id": "gh:ivalua:8203651",
+"_ts": 1796632596
 }
 ]

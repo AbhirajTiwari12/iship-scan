@@ -5792,24 +5792,24 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 905,
-"duration_s": 180.9,
+"boards": 4864,
+"duration_s": 280.3,
 "errors": {
-"0": 41,
-"429": 302
+"0": 31,
+"429": 874
 },
 "excluded_citizen_only": 0,
-"failed": 343,
+"failed": 905,
 "immediate": 0,
-"interns": 3101,
-"jobs": 55435,
-"new_alerts": 0,
-"ok": 562,
-"ran_at": "2026-12-07 03:33 ET",
-"throttled": 343,
+"interns": 8284,
+"jobs": 181184,
+"new_alerts": 1,
+"ok": 3959,
+"ran_at": "2026-12-07 03:36 ET",
+"throttled": 905,
 "top_boards": 406,
 "top_ok": 367,
-"tracked_intern_postings": 19553
+"tracked_intern_postings": 19554
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6959,6 +6959,7 @@
 "iridium communications|communications digital iridium media": 1796318496,
 "iso new england|analysis market student tool": 1796195790,
 "itt|engineering qa": 1796305108,
+"ivalua|3 engineering month specialist value": 1796632596,
 "ivy tech community college|disability level master s services support": 1796320191,
 "jabil circuit|cirt cybersecurity incident response": 1796202102,
 "jabil circuit|electronics engineer power software": 1796507293,
@@ -8436,5 +8437,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 394
+"sweep_n": 395
 }
