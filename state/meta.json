@@ -5750,7 +5750,7 @@
 "greenhouse:apolloio": 22,
 "greenhouse:auctane": 18,
 "greenhouse:hankooktireamericacorp": 14,
-"greenhouse:lucidbots": 13,
+"greenhouse:lucidbots": 14,
 "greenhouse:shein": 22,
 "greenhouse:udemy": 91,
 "greenhouse:xai": 114,
@@ -5791,25 +5791,25 @@
 "fails_v": 2,
 "last_digest": 1796655716,
 "last_run": {
-"boards": 5052,
-"duration_s": 417.6,
+"boards": 4862,
+"duration_s": 346.1,
 "errors": {
-"0": 11,
+"0": 54,
 "404": 1,
-"429": 1002
+"429": 920
 },
 "excluded_citizen_only": 0,
-"failed": 1014,
-"immediate": 2,
-"interns": 8379,
-"jobs": 183074,
-"new_alerts": 18,
-"ok": 4038,
-"ran_at": "2026-12-07 10:37 ET",
-"throttled": 1013,
+"failed": 975,
+"immediate": 0,
+"interns": 8057,
+"jobs": 178837,
+"new_alerts": 3,
+"ok": 3887,
+"ran_at": "2026-12-07 10:44 ET",
+"throttled": 974,
 "top_boards": 406,
-"top_ok": 388,
-"tracked_intern_postings": 19879
+"top_ok": 339,
+"tracked_intern_postings": 19883
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6866,6 +6866,7 @@
 "idaho national laboratory|ai computational science si": 1796318293,
 "idaho national laboratory|development digital twin": 1796091281,
 "idemia|credentialing engineering enrollment services software": 1796507293,
+"idemia|engineering software": 1796658269,
 "iec|analytics cuny data modeling new program sophomore technology york": 1796305108,
 "iec|cuny engineering new program software sophomore technology york": 1796305108,
 "iheartmedia|design ux": 1796101462,
@@ -7964,6 +7965,7 @@
 "shield ai|6342 engineering hardware software test": 1796232149,
 "shield ai|6382 electrical engineering hardware june test": 1796254272,
 "shield ai|electrical engineering hardware test": 1796269078,
+"shure|ai artificial engineering intelligence": 1796658269,
 "shure|data engineering": 1796310701,
 "sia partners|advisory ai cio consultant data final year": 1796116412,
 "sia partners|banking consultant final year": 1796117126,
@@ -8452,6 +8454,7 @@
 "wolverine world wide|ceo championed digital marketing": 1796654248,
 "woodmenlife|engineer software": 1796415094,
 "woodmenlife|owner product": 1796415094,
+"woolpert|aviation design": 1796658269,
 "woolpert|survey": 1796079268,
 "workato|management product": 1796259186,
 "workday|canada engineer learning machine": 1796619251,
@@ -8517,5 +8520,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 424
+"sweep_n": 425
 }
