@@ -1,21 +1,11 @@
-# Internship digest — Sun Dec 06, 07:32 PM ET
+# Internship digest — Sun Dec 06, 10:03 PM ET
 
-**3 new** since the last digest · 63 more from the past 12h still worth applying to.
-
-## Group 1 · Prestigious / high-signal (B to C) — 1 new
-
-- **Philips** — [Intern - Service Operations – Bedford, MA – Summer 2027](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710)  
-  Bedford, Massachusetts, United States · posted 2026-12-06 18:00 ET (first seen) · C+ · General
+**1 new** since the last digest · 57 more from the past 12h still worth applying to.
 
 ## Group 3 · Smaller / lesser-known companies — 1 new
 
-- **Expeditors** — [Senior Intern](https://jobs.smartrecruiters.com/Expeditors/744000165546039)  
-  Piperton, TN, US · posted 2026-12-06 17:31 ET · General
-
-## Group 4 · Big-name non-tech companies with software teams — 1 new
-
-- **Amgen** — [Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027)](https://zapply.jobs/l/d/workday-amgen-careers-R-261851?s=gh-internships-2027)  
-  United States - Remote · posted 2026-12-06 18:36 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
+- **JBT Marel** — [Intern](https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/CN---Kunshan/Intern_23565)  
+  CN - Kunshan · posted 2026-12-06 21:34 ET (first seen) · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -24,12 +14,12 @@
 
 - **Cadence Design Systems** — [Intern Physical Design Engineer](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Physical-Design-Engineer_R57430)  
   Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Hardware/Chips
-- **Intel** — [GPU Compiler Engineering Intern](https://zapply.jobs/l/d/workday-intel-external-JR0287517?s=gh-internships-2027)  
-  Oregon Hillsboro · posted 2026-12-06 07:44 ET (first seen) · B- · SWE · ❔ eligibility unverified
 - **GM** — [2027 Summer Intern - AI Acceleration Engineering](https://www.dreamworkhq.com/job/caa7fc31-ae7f-4410-a330-3c6cd8d469b1?utm_source=github&utm_campaign=gh-tech-internships)  
   GM Global Technical Center - Estes Engineering Center · posted 2026-12-05 21:41 ET · C+ · AI/ML
 - **Cadence Design Systems** — [Intern Design Engineering](https://cadence.wd1.myworkdayjobs.com/External_Careers/job/Nanjing/Intern-Design-Engineering_R57429-1)  
   Nanjing · posted 2026-12-06 11:00 ET (first seen) · B- · Other Eng
+- **Philips** — [Intern - Service Operations – Bedford, MA – Summer 2027](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bedford-Massachusetts-United-States/Intern---Service-Operations---Bedford--MA---Summer-2027_596710)  
+  Bedford, Massachusetts, United States · posted 2026-12-06 18:00 ET (first seen) · C+ · General
 
 ### Group 3 · Smaller / lesser-known companies
 
@@ -71,10 +61,10 @@
   Carmi, IL 62821, USA · posted 2026-12-05 21:32 ET · SWE
 - **PMA Companies** — [Cyber Security Intern](https://www.dreamworkhq.com/job/af783b4f-7895-44af-a8a7-ed99db0b8404?utm_source=github&utm_campaign=gh-tech-internships)  
   Wallingford, Connecticut, United States · posted 2026-12-05 21:31 ET · SWE
-- **Capital Blue Cross** — [AI-Assisted Development Intern](https://go.vansh.nyc/1Tx)  
-  Harrisburg, PA · posted 2026-12-05 19:00 ET · AI/ML
 - **North Carolina's Electric Cooperatives** — [Electrical/Computer Engineer Intern - Halifax EMC](https://www.dreamworkhq.com/job/928d7411-9950-48f2-9a69-8745feebd06b?utm_source=github&utm_campaign=gh-tech-internships)  
   Raleigh, North Carolina, 27616, United States · posted 2026-12-05 21:42 ET · EE/ECE
+- **Expeditors** — [Senior Intern](https://jobs.smartrecruiters.com/Expeditors/744000165546039)  
+  Piperton, TN, US · posted 2026-12-06 17:31 ET · General
 - **Sourcebooks** — [Summer Intern – Children’s Design, Sourcebooks Kids](https://www.dreamworkhq.com/job/633b357e-71b1-4db3-8c28-158d66850115?utm_source=github&utm_campaign=gh-tech-internships)  
   Naperville, IL · posted 2026-12-05 21:51 ET · General
 - **Utah Retirement Systems** — [Actuarial Intern](https://www.dreamworkhq.com/job/52793723-502b-480a-8ad4-3d8388bc43db?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -105,8 +95,6 @@
   Kansas City MO · posted 2026-12-05 21:32 ET · General
 - **City of Burlington** — [Forestry Student Intern](https://cityofburlington.wd10.myworkdayjobs.com/cob/job/Operations-Centre-Main-Building-RPF/Forestry-Student-Intern_JR0000001123)  
   Operations Centre-Main Building (RPF) · posted 2026-12-06 13:43 ET (first seen) · General
-- **Hilb Group** — [Property & Casualty Intern](https://hilbgroup.wd5.myworkdayjobs.com/HG-Careers/job/Louisville-KY/Property---Casualty-Intern_JR100954)  
-  Louisville KY · posted 2026-12-06 09:34 ET (first seen) · General
 - **Peak Energy** — [Mechanical Design Intern (Summer 2027)](https://www.dreamworkhq.com/job/0ce8627c-d99b-4113-b75b-087e303a81b2?utm_source=github&utm_campaign=gh-tech-internships)  
   Burlingame, California · posted 2026-12-06 13:45 ET · Other Eng
 - **CityOfNewYork** — [DESIGN ENGINEER INTERN](https://www.dreamworkhq.com/job/170d2442-80bc-4b81-8631-88c3a58285a4?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -126,6 +114,8 @@
   Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · SWE
 - **BP** — [Intern - Upstream - Process Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Process-Engineer---Oman_RQ118792)  
   Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Hardware/Chips
+- **Amgen** — [Undergrad Intern – CPSO AI-Enabled Staff Allocation (Summer 2027)](https://zapply.jobs/l/d/workday-amgen-careers-R-261851?s=gh-internships-2027)  
+  United States - Remote · posted 2026-12-06 18:36 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
 - **BP** — [Intern - Upstream - Electrical  Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Electrical--Engineer---Oman_RQ118790)  
   Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · EE/ECE
 - **BP** — [Intern - Upstream - Environment and Social Responsibility - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Environment-and-Social-Responsibility---Oman_RQ118782)  
@@ -136,18 +126,6 @@
   Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · General
 - **BP** — [Intern - Upstream - Wells - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Wells---Oman_RQ118794)  
   Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Fort-Mill/Pharmacy-Intern_R1123582)  
-  SC - Fort Mill · posted 2026-12-06 09:54 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Saint-George/Pharmacy-Intern_R1123581)  
-  SC - Saint George · posted 2026-12-06 09:51 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Santee/Pharmacy-Intern_R1123578)  
-  SC - Santee · posted 2026-12-06 09:48 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Sumter/Pharmacy-Intern_R1123577)  
-  SC - Sumter · posted 2026-12-06 09:45 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Sumter/Pharmacy-Intern_R1123577)  
-  SC - Sumter · posted 2026-12-06 09:42 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/SC---Saluda/Pharmacy-Intern_R1123576)  
-  SC - Saluda · posted 2026-12-06 09:39 ET (first seen) · G4 · General
 - **BP** — [Intern - Upstream - Mechanical Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Mechanical-Engineer---Oman_RQ118793)  
   Oman - Muscat · posted 2026-12-06 15:08 ET (first seen) · G4 · Other Eng
 - **BP** — [Intern - Upstream - Operations Engineer - Oman](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Oman---Muscat/Intern---Upstream---Operations-Engineer---Oman_RQ118786)  
