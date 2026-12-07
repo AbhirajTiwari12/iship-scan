@@ -5794,24 +5794,24 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 901,
-"duration_s": 193.4,
+"boards": 5050,
+"duration_s": 351.4,
 "errors": {
-"0": 50,
-"429": 292
+"0": 17,
+"429": 994
 },
 "excluded_citizen_only": 0,
-"failed": 342,
+"failed": 1011,
 "immediate": 0,
-"interns": 3041,
-"jobs": 55349,
+"interns": 8346,
+"jobs": 183070,
 "new_alerts": 1,
-"ok": 559,
-"ran_at": "2026-12-07 01:18 ET",
-"throttled": 342,
+"ok": 4039,
+"ran_at": "2026-12-07 01:31 ET",
+"throttled": 1011,
 "top_boards": 405,
-"top_ok": 369,
-"tracked_intern_postings": 19511
+"top_ok": 381,
+"tracked_intern_postings": 19515
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7724,6 +7724,7 @@
 "robert bosch venture capital|d diversity equity f global governance inclusion m recruiting": 1796130354,
 "robert bosch venture capital|data engineer": 1796198115,
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
+"robert bosch venture capital|engineer project purchasing": 1796625084,
 "robert bosch venture capital|engineering manufacturing operations": 1796414405,
 "robert bosch venture capital|governance it security so": 1796283754,
 "robert bosch venture capital|marketing training": 1796380570,
@@ -8431,5 +8432,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 385
+"sweep_n": 386
 }
