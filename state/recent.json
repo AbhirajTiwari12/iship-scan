@@ -56998,5 +56998,24 @@
 "source": "workday",
 "id": "wd:ag:Airbus:JR10460263",
 "_ts": 1796657215
+},
+{
+"role_title": "University - Summer 2027 Quantum Computing Research Intern",
+"company": "Booz Allen",
+"posted_at": "2026-12-07 10:30 ET (first seen)",
+"link": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Washington-DC/University---Summer-2027-Quantum-Computing-Research-Intern_R0254831",
+"detected_at": "2026-12-07 10:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "Washington, DC",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 88,
+"source": "workday",
+"id": "wd:bah:bah_jobs:R0254831",
+"_ts": 1796657436
 }
 ]

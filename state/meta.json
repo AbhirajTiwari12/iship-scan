@@ -5792,23 +5792,23 @@
 "last_digest": 1796655716,
 "last_run": {
 "boards": 902,
-"duration_s": 215.5,
+"duration_s": 199.9,
 "errors": {
-"0": 334,
-"429": 29
+"0": 331,
+"429": 36
 },
 "excluded_citizen_only": 0,
-"failed": 363,
-"immediate": 2,
-"interns": 2302,
-"jobs": 53199,
-"new_alerts": 2,
-"ok": 539,
-"ran_at": "2026-12-07 10:26 ET",
-"throttled": 363,
+"failed": 367,
+"immediate": 1,
+"interns": 2283,
+"jobs": 53094,
+"new_alerts": 1,
+"ok": 535,
+"ran_at": "2026-12-07 10:30 ET",
+"throttled": 367,
 "top_boards": 406,
-"top_ok": 392,
-"tracked_intern_postings": 19842
+"top_ok": 394,
+"tracked_intern_postings": 19846
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6179,6 +6179,7 @@
 "boeing|engineering": 1796156081,
 "boler hendrickson anchor harvey|engineering product": 1796305108,
 "booz allen hamilton|cybersecurity enterprise execution": 1796238325,
+"booz allen|computing quantum research university": 1796657436,
 "bosch home comfort|ai research": 1796254462,
 "bosch|ai automation creative diablo tools": 1796058959,
 "bosch|ai automation design diablo digital tools": 1796060044,
