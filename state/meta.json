@@ -5792,25 +5792,24 @@
 "fails_v": 2,
 "last_digest": 1796655716,
 "last_run": {
-"boards": 4863,
-"duration_s": 411.7,
+"boards": 904,
+"duration_s": 212.9,
 "errors": {
-"0": 43,
-"404": 1,
-"429": 854
+"0": 246,
+"429": 131
 },
 "excluded_citizen_only": 0,
-"failed": 898,
-"immediate": 0,
-"interns": 8253,
-"jobs": 180885,
-"new_alerts": 6,
-"ok": 3965,
-"ran_at": "2026-12-07 11:14 ET",
-"throttled": 897,
+"failed": 377,
+"immediate": 1,
+"interns": 2839,
+"jobs": 53346,
+"new_alerts": 1,
+"ok": 527,
+"ran_at": "2026-12-07 11:20 ET",
+"throttled": 377,
 "top_boards": 406,
-"top_ok": 354,
-"tracked_intern_postings": 19935
+"top_ok": 360,
+"tracked_intern_postings": 19940
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6450,7 +6449,7 @@
 "crowdstrike|analytics data explorer sales": 1796382785,
 "crowdstrike|detection engineering product threat": 1796382785,
 "crowdstrike|engineering falcon guardian product": 1796317311,
-"crowdstrike|global launch public sector": 1796382785,
+"crowdstrike|global launch public sector": 1796660459,
 "crowdstrike|intelligence launch": 1796355372,
 "crowdstrike|sales tech": 1796412076,
 "crowe|improvement performance": 1796067589,
