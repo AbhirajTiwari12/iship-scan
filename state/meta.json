@@ -5752,7 +5752,7 @@
 "greenhouse:cribl": 6,
 "greenhouse:hankooktireamericacorp": 14,
 "greenhouse:lucidbots": 14,
-"greenhouse:shein": 25,
+"greenhouse:shein": 26,
 "greenhouse:udemy": 91,
 "greenhouse:xai": 114,
 "workable:twgai": 10,
@@ -5792,24 +5792,25 @@
 "fails_v": 2,
 "last_digest": 1796661068,
 "last_run": {
-"boards": 903,
-"duration_s": 209.5,
+"boards": 4862,
+"duration_s": 322.6,
 "errors": {
-"0": 251,
-"429": 112
+"0": 32,
+"404": 1,
+"429": 893
 },
 "excluded_citizen_only": 0,
-"failed": 363,
-"immediate": 2,
-"interns": 2223,
-"jobs": 53223,
+"failed": 926,
+"immediate": 0,
+"interns": 8194,
+"jobs": 180339,
 "new_alerts": 2,
-"ok": 540,
-"ran_at": "2026-12-07 12:39 ET",
-"throttled": 363,
+"ok": 3936,
+"ran_at": "2026-12-07 12:42 ET",
+"throttled": 925,
 "top_boards": 406,
-"top_ok": 390,
-"tracked_intern_postings": 20113
+"top_ok": 365,
+"tracked_intern_postings": 20123
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5825,6 +5826,7 @@
 "abbvie|analytical biologics development research": 1796654503,
 "abbvie|bio chemistry cmc control drug manufacturing substance": 1796072381,
 "abbvie|biocmc chemistry control developability manufacturing": 1796407709,
+"abbvie|center excellence factors human": 1796665373,
 "abbvie|design development drug phd product": 1796663989,
 "abbvie|design development drug product": 1796662982,
 "abbvie|development mrna process": 1796400464,
@@ -8565,6 +8567,7 @@
 "wtw|actuarial careers delivery early group pa philadelphia": 1796243530,
 "wtw|actuarial careers early midwest retirement": 1796244098,
 "wtw|actuarial careers early northeast retirement": 1796244098,
+"wtw|benefits careers early health midwest": 1796665373,
 "wtw|benefits careers early health west": 1796319553,
 "wtw|careers early group memphis national processing": 1796240011,
 "x energy|controls management project": 1796411618,
@@ -8613,5 +8616,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 432
+"sweep_n": 433
 }

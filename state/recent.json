@@ -59354,5 +59354,43 @@
 "source": "oracle",
 "id": "or:iawmqy:careers:298994",
 "_ts": 1796665147
+},
+{
+"role_title": "2027 Human Factors Center of Excellence Intern",
+"company": "AbbVie",
+"posted_at": "2026-12-07 12:41 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017283554",
+"detected_at": "2026-12-07 12:42 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017283554",
+"_ts": 1796665373
+},
+{
+"role_title": "Early Careers: Health and Benefits Internship - Midwest - Summer 2027",
+"company": "WTW",
+"posted_at": "2026-12-07",
+"link": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202606452",
+"detected_at": "2026-12-07 12:42 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Detroit, MI, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:eedu:CX_1003:202606452",
+"_ts": 1796665373
 }
 ]
