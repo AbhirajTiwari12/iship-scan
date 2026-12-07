@@ -5748,7 +5748,7 @@
 "ashby:the-robotics-company": 18,
 "greenhouse:abnormalsecurity": 15,
 "greenhouse:apolloio": 22,
-"greenhouse:auctane": 14,
+"greenhouse:auctane": 15,
 "greenhouse:hankooktireamericacorp": 10,
 "greenhouse:lucidbots": 10,
 "greenhouse:shein": 22,
@@ -5795,23 +5795,23 @@
 "last_digest": 1796612581,
 "last_run": {
 "boards": 902,
-"duration_s": 194.9,
+"duration_s": 186.1,
 "errors": {
-"0": 39,
-"429": 309
+"0": 52,
+"429": 305
 },
 "excluded_citizen_only": 0,
-"failed": 348,
-"immediate": 0,
-"interns": 3023,
-"jobs": 55115,
-"new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-07 02:05 ET",
-"throttled": 348,
+"failed": 357,
+"immediate": 1,
+"interns": 2986,
+"jobs": 54814,
+"new_alerts": 1,
+"ok": 545,
+"ran_at": "2026-12-07 02:17 ET",
+"throttled": 357,
 "top_boards": 406,
-"top_ok": 373,
-"tracked_intern_postings": 19522
+"top_ok": 363,
+"tracked_intern_postings": 19526
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7800,6 +7800,7 @@
 "rtx|agile development engineer software": 1796254462,
 "rtx|agile development engineering onsite software": 1796331405,
 "rtx|analytics data diagnostics engine engineer onsite": 1796613116,
+"rtx|analytics data statistics": 1796627825,
 "rtx|asic engineer fpga": 1796143742,
 "rtx|closed engineer part software time": 1796309775,
 "rtx|developer software": 1796054615,
@@ -8432,5 +8433,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 388
+"sweep_n": 389
 }
