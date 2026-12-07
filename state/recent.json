@@ -57416,5 +57416,43 @@
 "source": "greenhouse",
 "id": "gh:woolpert:4530739009",
 "_ts": 1796658269
+},
+{
+"role_title": "Internship - Thermal design",
+"company": "ASML",
+"posted_at": "2026-12-07 10:53 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Thermal-design_J-00360184",
+"detected_at": "2026-12-07 10:53 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "San Jose, CA, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00360184",
+"_ts": 1796658810
+},
+{
+"role_title": "HTM - Intern",
+"company": "Mayo Clinic",
+"posted_at": "2026-12-07",
+"link": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397213",
+"detected_at": "2026-12-07 10:53 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Rochester, MN, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:fa-euwp-saasfaprod1:CX_1:397213",
+"_ts": 1796658810
 }
 ]
