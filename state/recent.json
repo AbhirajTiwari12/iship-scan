@@ -59544,5 +59544,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:120b1b2c-5713-4d5a-81b3-06845edcca7a",
 "_ts": 1796666069
+},
+{
+"role_title": "Bell Labs Platform & ASIC Research Intern",
+"company": "Nokia",
+"posted_at": "2026-12-07",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797",
+"detected_at": "2026-12-07 12:57 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:41797",
+"_ts": 1796666276
 }
 ]
