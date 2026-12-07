@@ -5792,24 +5792,24 @@
 "fails_v": 2,
 "last_digest": 1796666470,
 "last_run": {
-"boards": 902,
-"duration_s": 182.7,
+"boards": 4860,
+"duration_s": 376.6,
 "errors": {
-"0": 62,
-"429": 312
+"0": 40,
+"429": 851
 },
 "excluded_citizen_only": 0,
-"failed": 374,
-"immediate": 7,
-"interns": 2933,
-"jobs": 54375,
-"new_alerts": 7,
-"ok": 528,
-"ran_at": "2026-12-07 13:08 ET",
-"throttled": 374,
+"failed": 891,
+"immediate": 0,
+"interns": 8290,
+"jobs": 181088,
+"new_alerts": 2,
+"ok": 3969,
+"ran_at": "2026-12-07 13:11 ET",
+"throttled": 891,
 "top_boards": 406,
-"top_ok": 346,
-"tracked_intern_postings": 20167
+"top_ok": 359,
+"tracked_intern_postings": 20169
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6622,6 +6622,7 @@
 "fedex freight|apprentice driver road": 1796661254,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|data development quantitative science": 1796318833,
+"fieldpulse|ai manager product": 1796667083,
 "firefly aerospace|assembly integration spacecraft test": 1796664709,
 "firefly aerospace|assurance quality": 1796666885,
 "firefly aerospace|components electrical manufacturing": 1796666069,
@@ -8484,6 +8485,7 @@
 "veolia|engineering field": 1796253918,
 "veolia|engineering process": 1796149432,
 "veolia|engineering project": 1796233808,
+"veolia|engineering quality": 1796667083,
 "veolia|field representative service": 1796228808,
 "veolia|field service technologies water": 1796146428,
 "veradigm|analytics client success": 1796254462,
@@ -8635,5 +8637,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 434
+"sweep_n": 435
 }

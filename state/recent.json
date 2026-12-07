@@ -59772,5 +59772,43 @@
 "source": "greenhouse",
 "id": "gh:samsungresearchamericainternship:8973021002",
 "_ts": 1796666885
+},
+{
+"role_title": "AI Product Manager Internship",
+"company": "FieldPulse",
+"posted_at": "2026-12-07 13:11 ET (first seen)",
+"link": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3",
+"detected_at": "2026-12-07 13:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Dallas, TX",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "rippling",
+"id": "rp:fieldpulse:687b0e5c-fa21-41e4-bc28-a61d801329f3",
+"_ts": 1796667083
+},
+{
+"role_title": "Quality Engineering Intern",
+"company": "Veolia",
+"posted_at": "2026-12-07 13:08 ET",
+"link": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165815269",
+"detected_at": "2026-12-07 13:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Boulder, CO, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:VeoliaEnvironnementSA:744000165815269",
+"_ts": 1796667083
 }
 ]
