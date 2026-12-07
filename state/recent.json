@@ -55687,5 +55687,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:529db883-a036-4876-ae83-1bd0e6289cf9",
 "_ts": 1796636387
+},
+{
+"role_title": "1st Shift- Maintenance Intern MG01- Clarksville Plant",
+"company": "Tyson Foods",
+"posted_at": "2026-12-07 04:46 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0500675?s=gh-internships-2027",
+"detected_at": "2026-12-07 04:46 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Clarksville Plant -...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0500675",
+"_ts": 1796636795
 }
 ]

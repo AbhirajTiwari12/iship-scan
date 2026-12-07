@@ -5792,23 +5792,23 @@
 "last_digest": 1796612581,
 "last_run": {
 "boards": 902,
-"duration_s": 207.4,
+"duration_s": 194.6,
 "errors": {
-"0": 60,
-"429": 308
+"0": 62,
+"429": 299
 },
 "excluded_citizen_only": 0,
-"failed": 368,
+"failed": 361,
 "immediate": 0,
-"interns": 2951,
-"jobs": 54413,
+"interns": 3000,
+"jobs": 54499,
 "new_alerts": 1,
-"ok": 534,
-"ran_at": "2026-12-07 04:39 ET",
-"throttled": 368,
+"ok": 541,
+"ran_at": "2026-12-07 04:46 ET",
+"throttled": 361,
 "top_boards": 406,
-"top_ok": 350,
-"tracked_intern_postings": 19572
+"top_ok": 352,
+"tracked_intern_postings": 19573
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8224,6 +8224,7 @@
 "turtle and hughes|data services": 1796415094,
 "twin labs|core engineer platform research": 1796256397,
 "twitch interactive|engineering software": 1796370136,
+"tyson foods|1st clarksville maintenance mg01 plant shift": 1796636795,
 "tyson foods|operations round transportation year": 1796058959,
 "u s bank|apprentice engineer mainframe software": 1796636387,
 "uber freight|engineer software": 1796087326,
