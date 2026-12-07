@@ -5753,7 +5753,7 @@
 "greenhouse:lucidbots": 10,
 "greenhouse:shein": 22,
 "greenhouse:udemy": 91,
-"greenhouse:xai": 100,
+"greenhouse:xai": 102,
 "workable:twgai": 10,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5791,25 +5791,25 @@
 "fails_v": 2,
 "last_digest": 1796650376,
 "last_run": {
-"boards": 5053,
-"duration_s": 304.7,
+"boards": 904,
+"duration_s": 194.3,
 "errors": {
-"0": 47,
+"0": 51,
 "404": 1,
-"429": 1041
+"429": 309
 },
 "excluded_citizen_only": 0,
-"failed": 1089,
+"failed": 361,
 "immediate": 0,
-"interns": 8133,
-"jobs": 180632,
-"new_alerts": 3,
-"ok": 3964,
-"ran_at": "2026-12-07 09:07 ET",
-"throttled": 1088,
+"interns": 2952,
+"jobs": 54675,
+"new_alerts": 0,
+"ok": 543,
+"ran_at": "2026-12-07 09:15 ET",
+"throttled": 360,
 "top_boards": 407,
-"top_ok": 348,
-"tracked_intern_postings": 19707
+"top_ok": 359,
+"tracked_intern_postings": 19708
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
