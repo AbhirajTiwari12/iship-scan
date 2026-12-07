@@ -5753,7 +5753,7 @@
 "greenhouse:lucidbots": 10,
 "greenhouse:shein": 22,
 "greenhouse:udemy": 91,
-"greenhouse:xai": 97,
+"greenhouse:xai": 100,
 "workable:twgai": 10,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5791,24 +5791,25 @@
 "fails_v": 2,
 "last_digest": 1796650376,
 "last_run": {
-"boards": 903,
-"duration_s": 186.8,
+"boards": 5053,
+"duration_s": 304.7,
 "errors": {
-"0": 52,
-"429": 314
+"0": 47,
+"404": 1,
+"429": 1041
 },
 "excluded_citizen_only": 0,
-"failed": 366,
-"immediate": 1,
-"interns": 2995,
-"jobs": 54652,
-"new_alerts": 1,
-"ok": 537,
-"ran_at": "2026-12-07 08:57 ET",
-"throttled": 366,
-"top_boards": 406,
-"top_ok": 357,
-"tracked_intern_postings": 19701
+"failed": 1089,
+"immediate": 0,
+"interns": 8133,
+"jobs": 180632,
+"new_alerts": 3,
+"ok": 3964,
+"ran_at": "2026-12-07 09:07 ET",
+"throttled": 1088,
+"top_boards": 407,
+"top_ok": 348,
+"tracked_intern_postings": 19707
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6416,6 +6417,7 @@
 "consor|transportation": 1796405901,
 "constellation brands|data governance": 1796252460,
 "constellation energy|ai analyst": 1796631310,
+"copart|analyst product technology": 1796652451,
 "copeland|support technical": 1796437271,
 "costar|arlington engineer security va": 1796072381,
 "costar|data richmond science va": 1796393976,
@@ -7421,6 +7423,7 @@
 "nexstar|reporting unpaid": 1796319553,
 "nexteer|control electrical electronic engineer hardware unit": 1796202102,
 "nexthink|current experience freshgrads only or reception students workplace": 1796130354,
+"nexus engineering|controls engineer instrumentation or": 1796652451,
 "nidec|engineer test": 1796319553,
 "nielseniq|analyst career cs early niq program": 1796404098,
 "nightwing intelligence solutions|cyber engineer": 1796081814,
@@ -7735,6 +7738,7 @@
 "robert bosch venture capital|bosch connected design ebike mandatory products prototyping systems ui ux": 1796133823,
 "robert bosch venture capital|care contract customer fixed term": 1796300709,
 "robert bosch venture capital|code developer it low operations": 1796188112,
+"robert bosch venture capital|compliance control export f m trade": 1796652451,
 "robert bosch venture capital|compliance control export trade": 1796195790,
 "robert bosch venture capital|consultant eit mm sap sx": 1796635461,
 "robert bosch venture capital|d diversity equity f global governance inclusion m recruiting": 1796130354,
@@ -8456,5 +8460,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 417
+"sweep_n": 418
 }
