@@ -5792,24 +5792,24 @@
 "fails_v": 2,
 "last_digest": 1796666470,
 "last_run": {
-"boards": 902,
-"duration_s": 200.1,
+"boards": 4860,
+"duration_s": 345.7,
 "errors": {
-"0": 53,
-"429": 297
+"0": 28,
+"429": 860
 },
 "excluded_citizen_only": 0,
-"failed": 350,
-"immediate": 1,
-"interns": 2995,
-"jobs": 54918,
-"new_alerts": 2,
-"ok": 552,
-"ran_at": "2026-12-07 13:37 ET",
-"throttled": 350,
+"failed": 888,
+"immediate": 2,
+"interns": 8214,
+"jobs": 181216,
+"new_alerts": 4,
+"ok": 3972,
+"ran_at": "2026-12-07 13:41 ET",
+"throttled": 888,
 "top_boards": 406,
-"top_ok": 359,
-"tracked_intern_postings": 20190
+"top_ok": 371,
+"tracked_intern_postings": 20196
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6686,6 +6686,7 @@
 "four seasons|culture people": 1796642123,
 "four seasons|it": 1796034231,
 "fox|angeles ca corporation fox los program": 1796662801,
+"fox|angeles ca fox los program technology": 1796668891,
 "framatome|electrical engineering richland technical univ wa": 1796401151,
 "fred hutchinson cancer center|research": 1796321924,
 "freese and nichols|architecture": 1796663676,
@@ -6815,6 +6816,7 @@
 "granite construction|analytics data engineering people": 1796254462,
 "great american insurance|analyst asset it management": 1796331585,
 "great american insurance|hosting it": 1796058959,
+"grvty|ai scientist": 1796668891,
 "guardian life|career early graduates guardian program": 1796238145,
 "gusto|engineer software": 1796062643,
 "haier|ai crowds insights lab synthetic": 1796415094,
@@ -7166,6 +7168,7 @@
 "lazard|data governance": 1796417967,
 "lego|central execution sourcing student worker": 1796094725,
 "legrand|engineering quality": 1796080345,
+"legrand|maintenance tooling": 1796668891,
 "leidos|ai engineering software": 1796166684,
 "leidos|architecture engineering marine naval": 1796403696,
 "leidos|aviation engineer software": 1796169894,
@@ -7293,6 +7296,7 @@
 "marvell|bs design hardware verification": 1796317106,
 "marvell|bs design rtl": 1796664709,
 "marvell|bs reliability": 1796141278,
+"marvell|bs sta synthesis": 1796668891,
 "marvell|design hardware verification": 1796340908,
 "marvell|engineering firmware software": 1796545057,
 "mary free bed rehabilitation hospital|events foundation semester": 1796397793,
@@ -8646,5 +8650,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 436
+"sweep_n": 437
 }
