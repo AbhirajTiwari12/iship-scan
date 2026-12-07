@@ -55934,5 +55934,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000165741529",
 "_ts": 1796647369
+},
+{
+"role_title": "Internship Manufacturing",
+"company": "Red Bull",
+"posted_at": "2026-12-07 07:51 ET",
+"link": "https://jobs.smartrecruiters.com/RedBull/744000165742979",
+"detected_at": "2026-12-07 07:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Elsbethen, Salzburg, AT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:RedBull:744000165742979",
+"_ts": 1796647928
 }
 ]
