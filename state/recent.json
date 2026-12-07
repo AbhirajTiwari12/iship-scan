@@ -59088,5 +59088,43 @@
 "source": "workday",
 "id": "wd:interdigital:InterDigital_Intern:REQ26-1179",
 "_ts": 1796663676
+},
+{
+"role_title": "2027 Summer Internship (US) - Digital Marketing Projects",
+"company": "Zebra Technologies",
+"posted_at": "2026-12-07 12:19 ET (first seen)",
+"link": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Digital-Marketing-Projects_JR103622",
+"detected_at": "2026-12-07 12:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:zebra:Zebra_careers:JR103622",
+"_ts": 1796663989
+},
+{
+"role_title": "2027 Drug Product Design and Development Intern (PhD)",
+"company": "AbbVie",
+"posted_at": "2026-12-07 12:18 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017282886",
+"detected_at": "2026-12-07 12:19 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 26,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017282886",
+"_ts": 1796663989
 }
 ]
