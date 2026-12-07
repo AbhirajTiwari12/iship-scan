@@ -59810,5 +59810,43 @@
 "source": "smartrecruiters",
 "id": "sr:VeoliaEnvironnementSA:744000165815269",
 "_ts": 1796667083
+},
+{
+"role_title": "UI/UX Software Intern",
+"company": "Systems Planning and Analysis",
+"posted_at": "2026-12-06 19:00 ET",
+"link": "https://go.vansh.nyc/1U6",
+"detected_at": "2026-12-07 13:21 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "SWE",
+"location": "Perry, UT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 62,
+"source": "feed:vansh",
+"id": "fd:vansh:d52b563f-baaa-4291-b895-ee71c4d3b361",
+"_ts": 1796667672
+},
+{
+"role_title": "2027 Investigative Toxicology Complex In Vitro Models Intern (PhD)",
+"company": "AbbVie",
+"posted_at": "2026-12-07 13:17 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017284877",
+"detected_at": "2026-12-07 13:21 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 26,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017284877",
+"_ts": 1796667672
 }
 ]

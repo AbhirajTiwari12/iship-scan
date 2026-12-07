@@ -5792,24 +5792,24 @@
 "fails_v": 2,
 "last_digest": 1796666470,
 "last_run": {
-"boards": 4860,
-"duration_s": 376.6,
+"boards": 902,
+"duration_s": 192.3,
 "errors": {
-"0": 40,
-"429": 851
+"0": 57,
+"429": 305
 },
 "excluded_citizen_only": 0,
-"failed": 891,
+"failed": 362,
 "immediate": 0,
-"interns": 8290,
-"jobs": 181088,
+"interns": 2991,
+"jobs": 54579,
 "new_alerts": 2,
-"ok": 3969,
-"ran_at": "2026-12-07 13:11 ET",
-"throttled": 891,
+"ok": 540,
+"ran_at": "2026-12-07 13:21 ET",
+"throttled": 362,
 "top_boards": 406,
-"top_ok": 359,
-"tracked_intern_postings": 20169
+"top_ok": 358,
+"tracked_intern_postings": 20173
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5826,6 +5826,7 @@
 "abbvie|bio chemistry cmc control drug manufacturing substance": 1796072381,
 "abbvie|biocmc chemistry control developability manufacturing": 1796407709,
 "abbvie|center excellence factors human": 1796665373,
+"abbvie|complex investigative models phd toxicology vitro": 1796667672,
 "abbvie|design development drug phd product": 1796663989,
 "abbvie|design development drug product": 1796662982,
 "abbvie|development mrna process": 1796400464,
@@ -8244,6 +8245,7 @@
 "synopsys|engineering technical": 1796166684,
 "synthomer|engineering": 1796267862,
 "systems engineering|information technology": 1796415094,
+"systems planning and analysis|software ui ux": 1796667672,
 "t d williamson|engineering": 1796437931,
 "t mobile|ai data engineering intelligence software": 1796402224,
 "t mobile|ai engineering platform": 1796162785,
