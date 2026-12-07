@@ -59145,5 +59145,43 @@
 "source": "workday",
 "id": "wd:sanofi:SanofiCareers:R2865706",
 "_ts": 1796664169
+},
+{
+"role_title": "AI Engineer Intern",
+"company": "Proofpoint",
+"posted_at": "2026-12-07 12:25 ET (first seen)",
+"link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099",
+"detected_at": "2026-12-07 12:25 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:proofpoint:proofpointcareers:R15099",
+"_ts": 1796664349
+},
+{
+"role_title": "AI Program Intern",
+"company": "Proofpoint",
+"posted_at": "2026-12-07 12:25 ET (first seen)",
+"link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/AI-Program-Intern_R15095-1",
+"detected_at": "2026-12-07 12:25 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Draper, UT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:proofpoint:proofpointcareers:R15095",
+"_ts": 1796664349
 }
 ]

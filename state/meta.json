@@ -5766,7 +5766,7 @@
 "workday:gen|wd1|careers": 11,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 10,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 65,
+"workday:gtsgbu|wd3|Careers": 66,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
@@ -5793,22 +5793,22 @@
 "last_digest": 1796661068,
 "last_run": {
 "boards": 903,
-"duration_s": 59.0,
+"duration_s": 63.3,
 "errors": {
 "403": 1
 },
 "excluded_citizen_only": 0,
 "failed": 1,
-"immediate": 0,
-"interns": 3792,
-"jobs": 67441,
-"new_alerts": 1,
+"immediate": 2,
+"interns": 3803,
+"jobs": 67450,
+"new_alerts": 2,
 "ok": 902,
-"ran_at": "2026-12-07 12:22 ET",
+"ran_at": "2026-12-07 12:25 ET",
 "throttled": 0,
 "top_boards": 406,
 "top_ok": 406,
-"tracked_intern_postings": 20082
+"tracked_intern_postings": 20094
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7702,7 +7702,9 @@
 "proofpoint|account manager technical": 1796377167,
 "proofpoint|agentic engineer security software": 1796178661,
 "proofpoint|agentic engineering security software": 1796173502,
+"proofpoint|ai engineer": 1796664349,
 "proofpoint|ai engineer gtm intelligence marketing": 1796377167,
+"proofpoint|ai program": 1796664349,
 "proofpoint|engineer software": 1796163367,
 "protiviti|charlotte consulting technology": 1796062643,
 "protiviti|chicago consulting technology": 1796319013,
