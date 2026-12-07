@@ -55649,5 +55649,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1419245600",
 "_ts": 1796635079
+},
+{
+"role_title": "[SX/EIT-MM] SAP Consultant Intern",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-07 04:25 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000165703330",
+"detected_at": "2026-12-07 04:24 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Tân Bình, Thành phố Hồ Chí Minh, VN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000165703330",
+"_ts": 1796635461
 }
 ]

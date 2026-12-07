@@ -5791,24 +5791,24 @@
 "fails_v": 2,
 "last_digest": 1796612581,
 "last_run": {
-"boards": 902,
-"duration_s": 179.3,
+"boards": 5051,
+"duration_s": 360.6,
 "errors": {
-"0": 51,
-"429": 288
+"0": 1,
+"429": 1010
 },
 "excluded_citizen_only": 0,
-"failed": 339,
-"immediate": 1,
-"interns": 3070,
-"jobs": 55375,
+"failed": 1011,
+"immediate": 0,
+"interns": 8388,
+"jobs": 183455,
 "new_alerts": 1,
-"ok": 563,
-"ran_at": "2026-12-07 04:17 ET",
-"throttled": 339,
+"ok": 4040,
+"ran_at": "2026-12-07 04:24 ET",
+"throttled": 1011,
 "top_boards": 406,
-"top_ok": 365,
-"tracked_intern_postings": 19566
+"top_ok": 398,
+"tracked_intern_postings": 19571
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7723,6 +7723,7 @@
 "robert bosch venture capital|care contract customer fixed term": 1796300709,
 "robert bosch venture capital|code developer it low operations": 1796188112,
 "robert bosch venture capital|compliance control export trade": 1796195790,
+"robert bosch venture capital|consultant eit mm sap sx": 1796635461,
 "robert bosch venture capital|d diversity equity f global governance inclusion m recruiting": 1796130354,
 "robert bosch venture capital|data engineer": 1796198115,
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
@@ -8437,5 +8438,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 397
+"sweep_n": 398
 }
