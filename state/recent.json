@@ -70127,5 +70127,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/ashby-persona.ai-1e8d195c-e28e-423d-a06a-9eeb401ed4fc",
 "_ts": 1796751006
+},
+{
+"role_title": "Intern – Technician (Yield and Product Engineering)",
+"company": "Microchip Technology",
+"posted_at": "2026-12-08 12:39 ET (first seen)",
+"link": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/MA---Lawrence/Intern---Technician--Yield-and-Product-Engineering-_R5093-26",
+"detected_at": "2026-12-08 12:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "MA - Lawrence",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "workdaysite",
+"id": "wd:microchiphr:External:R5093-26",
+"_ts": 1796751564
 }
 ]
