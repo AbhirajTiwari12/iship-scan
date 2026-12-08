@@ -65339,5 +65339,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609338",
 "_ts": 1796705501
+},
+{
+"role_title": "Research Scientist Intern — Foundation Models, World Models, and Closed-Loop RL",
+"company": "XPENG",
+"posted_at": "2026-12-06",
+"link": "https://swejoblists.com/jobs/research-scientist-intern-foundation-models-world-models-and-closed-loop-rl-xpeng-52419?utm_source=github&utm_medium=readme&utm_campaign=internships",
+"detected_at": "2026-12-07 23:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Santa Clara, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:theoxiong",
+"id": "fd:theoxiong:bs/research-scientist-intern-foundation-models-world-models-and-closed-loop-rl-xpeng-52419",
+"_ts": 1796705703
 }
 ]
