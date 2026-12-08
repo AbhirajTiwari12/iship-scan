@@ -73281,5 +73281,43 @@
 "source": "workday",
 "id": "wd:tranetechnologies:trane_technologies_careers:JR-15305",
 "_ts": 1796771436
+},
+{
+"role_title": "Project Operations Internship",
+"company": "ABB",
+"posted_at": "2026-12-08 18:15 ET (first seen)",
+"link": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Apodaca-Nuevo-Len-Mexico/Project-Operations-Internship_JR00049034",
+"detected_at": "2026-12-08 18:15 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Apodaca, Nuevo León, Mexico",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 80,
+"source": "workday",
+"id": "wd:abb:external_career_page:JR00049034",
+"_ts": 1796771705
+},
+{
+"role_title": "AI Software Engineer Intern",
+"company": "IDT",
+"posted_at": "2026-12-07 19:00 ET",
+"link": "https://go.vansh.nyc/1Vg",
+"detected_at": "2026-12-08 18:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Mount Laurel, NJ",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:9eb894b7-b46a-472a-ac84-b4d1a109a3c5",
+"_ts": 1796771705
 }
 ]

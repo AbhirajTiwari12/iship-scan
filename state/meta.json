@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796769114,
 "last_run": {
-"boards": 4922,
-"duration_s": 264.1,
+"boards": 912,
+"duration_s": 192.2,
 "errors": {
-"0": 49,
-"429": 887
+"0": 58,
+"429": 324
 },
 "excluded_citizen_only": 0,
-"failed": 936,
+"failed": 382,
 "immediate": 1,
-"interns": 8461,
-"jobs": 182112,
-"new_alerts": 3,
-"ok": 3986,
-"ran_at": "2026-12-08 18:10 ET",
-"throttled": 936,
+"interns": 3092,
+"jobs": 54572,
+"new_alerts": 2,
+"ok": 530,
+"ran_at": "2026-12-08 18:15 ET",
+"throttled": 382,
 "top_boards": 407,
-"top_ok": 349,
-"tracked_intern_postings": 22109
+"top_ok": 353,
+"tracked_intern_postings": 22113
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5916,6 +5916,7 @@
 "abb|environment health safety": 1796058348,
 "abb|environmental specialist": 1796742324,
 "abb|hse": 1796693761,
+"abb|operations project": 1796771705,
 "abb|quotations support": 1796061002,
 "accor|6 excellence f global m months recruitment x": 1796228343,
 "accuweather|forecasting": 1796654878,
@@ -7235,6 +7236,7 @@
 "idaho power|fisheries science": 1796739936,
 "idemia|credentialing engineering enrollment services software": 1796507293,
 "idemia|engineering software": 1796658269,
+"idt|ai engineer software": 1796771705,
 "iec|analytics cuny data modeling new program sophomore technology york": 1796305108,
 "iec|cuny engineering new program software sophomore technology york": 1796305108,
 "iheartmedia|design ux": 1796101462,
