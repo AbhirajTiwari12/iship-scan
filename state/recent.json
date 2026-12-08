@@ -72673,5 +72673,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166068999",
 "_ts": 1796768907
+},
+{
+"role_title": "IT Helpdesk Intern",
+"company": "Monolithic Power Systems",
+"posted_at": "2026-12-08 17:31 ET (first seen)",
+"link": "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/IT-Helpdesk-Intern_R-2181",
+"detected_at": "2026-12-08 17:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:monolithicpower:MPS_Careers:R-2181",
+"_ts": 1796769114
+},
+{
+"role_title": "Data Engineer Intern",
+"company": "Leidos",
+"posted_at": "2026-12-08",
+"link": "https://leidos.wd5.myworkdayjobs.com/external/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704",
+"detected_at": "2026-12-08 17:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Fort Belvoir, VA",
+"dc_area": "VA/MD",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:applyguy",
+"id": "fd:applyguy:c94e2a5e-576d-45cb-abb3-bcd61e68c301",
+"_ts": 1796769114
 }
 ]

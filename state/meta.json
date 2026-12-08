@@ -5849,26 +5849,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796763667,
+"last_digest": 1796769114,
 "last_run": {
-"boards": 912,
-"duration_s": 203.6,
+"boards": 5115,
+"duration_s": 339.4,
 "errors": {
-"0": 42,
-"429": 302
+"0": 17,
+"429": 1045
 },
 "excluded_citizen_only": 0,
-"failed": 344,
-"immediate": 0,
-"interns": 3133,
-"jobs": 55720,
-"new_alerts": 1,
-"ok": 568,
-"ran_at": "2026-12-08 17:28 ET",
-"throttled": 344,
+"failed": 1062,
+"immediate": 2,
+"interns": 8648,
+"jobs": 183893,
+"new_alerts": 2,
+"ok": 4053,
+"ran_at": "2026-12-08 17:31 ET",
+"throttled": 1062,
 "top_boards": 407,
-"top_ok": 375,
-"tracked_intern_postings": 22030
+"top_ok": 378,
+"tracked_intern_postings": 22032
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7527,6 +7527,7 @@
 "leidos|aviation engineer software": 1796169894,
 "leidos|chief engineer": 1796734782,
 "leidos|consulting gas": 1796403696,
+"leidos|data engineer": 1796769114,
 "leidos|delivery engineering power": 1796187932,
 "leidos|design mechanical": 1796072381,
 "leidos|design network site": 1796713453,
@@ -7833,6 +7834,7 @@
 "momentive|development hardcoat research": 1796056686,
 "mongodb|ai nyc people transformation": 1796738192,
 "monolithic power systems|engineer marketing product": 1796085611,
+"monolithic power systems|helpdesk it": 1796769114,
 "montage|beverage food supervisor": 1796320191,
 "montenson|analyst vermilion": 1796141278,
 "montenson|cedar equipment rapids solutions": 1796657833,
@@ -9303,5 +9305,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 525
+"sweep_n": 526
 }
