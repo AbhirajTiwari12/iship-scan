@@ -68037,5 +68037,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-zoetis-zoetis-JR00021717",
 "_ts": 1796740993
+},
+{
+"role_title": "Summer 2027 Intern, Patient and Site Engagement",
+"company": "Vertex Pharmaceuticals",
+"posted_at": "2026-12-08 09:49 ET (first seen)",
+"link": "https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Patient-and-Site-Engagement_REQ-31415",
+"detected_at": "2026-12-08 09:49 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Boston, MA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:vrtx:vertex_intern:REQ-31415",
+"_ts": 1796741353
 }
 ]
