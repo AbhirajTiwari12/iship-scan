@@ -66118,5 +66118,24 @@
 "source": "workday",
 "id": "wd:heidelbergmaterials:global_hm_career_site:JR10019137",
 "_ts": 1796733654
+},
+{
+"role_title": "(USA) Pharmacy Grad Intern (Hrly)",
+"company": "Walmart",
+"posted_at": "2026-12-08 07:53 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-TX-MURPHY-02973-WM-SUPERCENTER/XMLNAME--USA--Pharmacy-Grad-Intern--Hrly-_R-2731633",
+"detected_at": "2026-12-08 07:53 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "(USA) TX MURPHY 02973 WM SUPERCENTER",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2731633",
+"_ts": 1796734399
 }
 ]
