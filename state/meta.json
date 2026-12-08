@@ -5852,23 +5852,23 @@
 "last_digest": 1796769114,
 "last_run": {
 "boards": 912,
-"duration_s": 165.6,
+"duration_s": 182.0,
 "errors": {
-"0": 67,
-"429": 308
+"0": 45,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 375,
-"immediate": 2,
-"interns": 3232,
-"jobs": 54855,
-"new_alerts": 3,
-"ok": 537,
-"ran_at": "2026-12-08 18:48 ET",
-"throttled": 375,
+"failed": 360,
+"immediate": 1,
+"interns": 3217,
+"jobs": 55335,
+"new_alerts": 2,
+"ok": 552,
+"ran_at": "2026-12-08 18:54 ET",
+"throttled": 360,
 "top_boards": 407,
-"top_ok": 348,
-"tracked_intern_postings": 22235
+"top_ok": 365,
+"tracked_intern_postings": 22237
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6016,6 +6016,7 @@
 "altera|embedded solutions": 1796427640,
 "amazon com services|admin engineer robotics system": 1796338225,
 "amazon|admin engineer robotics system": 1796337675,
+"amazon|air applied design dev flight modeling prime sciences scientist test vehicle": 1796774075,
 "amazon|asic engineer": 1796772828,
 "amazon|developer engineer software": 1796081814,
 "amazon|engineer software": 1796373442,
@@ -6028,6 +6029,7 @@
 "amentum|blast debris": 1796079268,
 "amentum|controls engineer instrumentation": 1796694095,
 "amentum|cybersecurity": 1796135272,
+"amentum|design digital engineer logic": 1796774075,
 "amentum|digital management pgs project records support": 1796248580,
 "amentum|dod engineering skillbridge software": 1796135272,
 "amentum|engineering mechanical": 1796767493,

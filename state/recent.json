@@ -73813,5 +73813,43 @@
 "source": "feed:zshah",
 "id": "fd:zshah:greenhouse:smartsheetjobads:8464329",
 "_ts": 1796773681
+},
+{
+"role_title": "Applied Scientist Intern, Prime Air Flight Sciences — Vehicle Design, Modeling, & Test,  Vehicle Design & Test, Prime Air-Dev",
+"company": "Amazon",
+"posted_at": "2026-12-08",
+"link": "https://www.amazon.jobs/en/jobs/10623992/applied-scientist-intern-prime-air-flight-sciences-vehicle-design-modeling-test-vehicle-design-test-prime-air-dev",
+"detected_at": "2026-12-08 18:54 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "Seattle, Washington, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "amazon",
+"id": "amzn:10623992",
+"_ts": 1796774075
+},
+{
+"role_title": "Intern - Digital & Logic Design Engineer Spring Intern",
+"company": "Amentum",
+"posted_at": "2026-12-08 18:54 ET (first seen)",
+"link": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---Digital---Logic-Design-Engineer-Spring-Intern_R0177459",
+"detected_at": "2026-12-08 18:54 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Hardware/Chips",
+"location": "US-AL-Huntsville",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 60,
+"source": "workday",
+"id": "wd:pae:amentum_careers:R0177459",
+"_ts": 1796774075
 }
 ]
