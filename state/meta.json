@@ -5802,11 +5802,11 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 85,
-"ashby:cursor": 114,
+"ashby:cursor": 115,
 "ashby:limble": 19,
 "ashby:the-robotics-company": 20,
 "greenhouse:abnormalsecurity": 15,
-"greenhouse:amca": 3,
+"greenhouse:amca": 4,
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 18,
 "greenhouse:cribl": 6,
@@ -5852,25 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796693761,
 "last_run": {
-"boards": 908,
-"duration_s": 198.3,
+"boards": 5112,
+"duration_s": 319.7,
 "errors": {
-"0": 60,
-"404": 1,
-"429": 302
+"0": 28,
+"404": 2,
+"429": 1038
 },
 "excluded_citizen_only": 0,
-"failed": 363,
-"immediate": 0,
-"interns": 3061,
-"jobs": 54643,
-"new_alerts": 1,
-"ok": 545,
-"ran_at": "2026-12-07 21:20 ET",
-"throttled": 362,
+"failed": 1068,
+"immediate": 3,
+"interns": 8652,
+"jobs": 183420,
+"new_alerts": 5,
+"ok": 4044,
+"ran_at": "2026-12-07 21:23 ET",
+"throttled": 1066,
 "top_boards": 408,
-"top_ok": 359,
-"tracked_intern_postings": 21015
+"top_ok": 367,
+"tracked_intern_postings": 21020
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6114,6 +6114,7 @@
 "arm|cpu devops verification": 1796376761,
 "asml|ai computational science": 1796083678,
 "asml|ai computational science source virtual": 1796074175,
+"asml|alignment competency engineer metrology optical": 1796696603,
 "asml|applications engineer": 1796398971,
 "asml|applications engineer field": 1796319193,
 "asml|automation bench test": 1796140184,
@@ -6304,8 +6305,10 @@
 "booz allen hamilton|computing quantum research university": 1796666470,
 "booz allen hamilton|cybersecurity enterprise execution": 1796238325,
 "booz allen hamilton|developer games hi honolulu software university": 1796693761,
+"booz allen|co colorado engineer games springs systems university": 1796696603,
 "booz allen|computing quantum research": 1796661254,
 "booz allen|computing quantum research university": 1796659820,
+"booz allen|developer games hi honolulu software university": 1796696603,
 "bosch home comfort|ai research": 1796254462,
 "bosch|ai automation creative diablo tools": 1796058959,
 "bosch|ai automation design diablo digital tools": 1796060044,
@@ -8068,6 +8071,7 @@
 "robert bosch venture capital|ai computer data div embedded engineer extracurricular f m vision": 1796042899,
 "robert bosch venture capital|ai embedded system": 1796693761,
 "robert bosch venture capital|ai research": 1796230471,
+"robert bosch venture capital|assistant hrbp": 1796696603,
 "robert bosch venture capital|bosch connected design ebike mandatory products prototyping systems ui ux": 1796133823,
 "robert bosch venture capital|care contract customer fixed term": 1796300709,
 "robert bosch venture capital|code developer it low operations": 1796188112,
@@ -8478,6 +8482,7 @@
 "state street|liquidity product team": 1796254462,
 "statestreet|engineer full jan june software time": 1796154138,
 "stbancorp|management product systems": 1796061722,
+"stcu|community engagement": 1796696603,
 "stevens capital management|developer": 1796507293,
 "stifel|1919 investment team": 1796149432,
 "stryker|city columbia d engineer r": 1796342045,
@@ -8934,5 +8939,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 441
+"sweep_n": 442
 }
