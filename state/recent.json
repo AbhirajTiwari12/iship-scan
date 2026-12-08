@@ -67942,5 +67942,24 @@
 "source": "workday",
 "id": "wd:trimedx:TMX:R15472",
 "_ts": 1796739936
+},
+{
+"role_title": "Accredo Product  - Summer Intern",
+"company": "Cigna Group",
+"posted_at": "2026-12-08 09:32 ET (first seen)",
+"link": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/St-Louis-MO/Accredo-Product----Summer-Intern_26009464",
+"detected_at": "2026-12-08 09:32 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "St. Louis, MO",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:cigna:cignacareers:26009464",
+"_ts": 1796740379
 }
 ]
