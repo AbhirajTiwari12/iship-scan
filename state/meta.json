@@ -5809,11 +5809,11 @@
 "greenhouse:amca": 6,
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 18,
-"greenhouse:cribl": 8,
+"greenhouse:cribl": 9,
 "greenhouse:hankooktireamericacorp": 14,
 "greenhouse:lucidbots": 14,
 "greenhouse:shein": 26,
-"greenhouse:udemy": 100,
+"greenhouse:udemy": 105,
 "greenhouse:xai": 114,
 "workable:twgai": 10,
 "workday:23andme|wd5|23": 6,
@@ -5852,24 +5852,24 @@
 "last_digest": 1796698850,
 "last_run": {
 "boards": 908,
-"duration_s": 187.5,
+"duration_s": 188.5,
 "errors": {
-"0": 49,
+"0": 41,
 "404": 1,
-"429": 310
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 0,
-"interns": 3036,
-"jobs": 55200,
-"new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-07 23:34 ET",
-"throttled": 359,
+"failed": 353,
+"immediate": 1,
+"interns": 3081,
+"jobs": 55310,
+"new_alerts": 2,
+"ok": 555,
+"ran_at": "2026-12-07 23:51 ET",
+"throttled": 352,
 "top_boards": 408,
-"top_ok": 363,
-"tracked_intern_postings": 21094
+"top_ok": 362,
+"tracked_intern_postings": 21100
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6372,6 +6372,7 @@
 "bristol myers squibb|ai biomarker multimodal phd spatial": 1796231005,
 "bristol myers squibb|assay development microfluidics neuroscience": 1796697797,
 "bristol myers squibb|biology discovery immunology neuroscience": 1796697797,
+"bristol myers squibb|biomarker discovery neuroscience or translational": 1796705501,
 "bristol myers squibb|chemistry discovery global": 1796074175,
 "bristol myers squibb|chemistry medicinal undergrad": 1796063947,
 "bristol myers squibb|data pharmacometric programming science": 1796693761,
@@ -7772,6 +7773,7 @@
 "northrop grumman|ca diego engineering industrial san": 1796694511,
 "northrop grumman|ca diego engineering manufacturing san": 1796694511,
 "northrop grumman|ca diego engineering process san": 1796265105,
+"northrop grumman|ca engineer environmental health safety sunnyvale": 1796705501,
 "northrop grumman|ca engineer goleta manufacturing": 1796079268,
 "northrop grumman|charlottesville engineer environmental health safety va": 1796143742,
 "northrop grumman|computer systems": 1796049988,
@@ -8967,5 +8969,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 451
+"sweep_n": 452
 }

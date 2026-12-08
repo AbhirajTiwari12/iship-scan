@@ -65301,5 +65301,43 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2731840",
 "_ts": 1796704484
+},
+{
+"role_title": "2027 Environmental Health and Safety Engineer Intern - Sunnyvale CA",
+"company": "Northrop Grumman",
+"posted_at": "2026-12-07 23:51 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10261033?s=gh-internships-2027",
+"detected_at": "2026-12-07 23:51 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "United States-California-Sunnyvale",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10261033",
+"_ts": 1796705501
+},
+{
+"role_title": "Spring or Fall Co-op, Translational Biomarker Discovery (Neuroscience)",
+"company": "Bristol Myers Squibb",
+"posted_at": "2026-12-07 23:51 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609338?s=gh-internships-2027",
+"detected_at": "2026-12-07 23:51 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Cambridge Crossing - MA - US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609338",
+"_ts": 1796705501
 }
 ]
