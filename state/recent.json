@@ -65187,5 +65187,24 @@
 "source": "workday",
 "id": "wd:bmo:Campus:R260033626",
 "_ts": 1796700555
+},
+{
+"role_title": "Internship - G2M & Mechanical Competency Engineer",
+"company": "ASML",
+"posted_at": "2026-12-07 22:44 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---G2M---Mechanical-Competency-Engineer_J-00358876",
+"detected_at": "2026-12-07 22:44 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (us Person)",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00358876",
+"_ts": 1796701459
 }
 ]

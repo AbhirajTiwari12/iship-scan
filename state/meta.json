@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 4915,
-"duration_s": 314.7,
+"boards": 906,
+"duration_s": 197.6,
 "errors": {
-"0": 32,
-"429": 855
+"0": 38,
+"429": 305
 },
 "excluded_citizen_only": 0,
-"failed": 887,
-"immediate": 0,
-"interns": 8593,
-"jobs": 183110,
-"new_alerts": 7,
-"ok": 4028,
-"ran_at": "2026-12-07 22:29 ET",
-"throttled": 887,
+"failed": 343,
+"immediate": 1,
+"interns": 3106,
+"jobs": 55732,
+"new_alerts": 1,
+"ok": 563,
+"ran_at": "2026-12-07 22:44 ET",
+"throttled": 343,
 "top_boards": 407,
 "top_ok": 365,
-"tracked_intern_postings": 21076
+"tracked_intern_postings": 21078
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6118,6 +6118,7 @@
 "asml|applications engineer": 1796398971,
 "asml|applications engineer field": 1796319193,
 "asml|automation bench test": 1796140184,
+"asml|competency engineer g2m mechanical": 1796701459,
 "asml|competency engineer mechatronics test": 1796694924,
 "asml|connectivity design development electrical electronics engineering": 1796398971,
 "asml|data engineer": 1796662593,
