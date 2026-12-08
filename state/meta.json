@@ -5852,25 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 5111,
-"duration_s": 321.0,
+"boards": 909,
+"duration_s": 204.9,
 "errors": {
-"0": 34,
-"403": 1,
-"429": 1012
+"0": 49,
+"429": 306
 },
 "excluded_citizen_only": 0,
-"failed": 1047,
+"failed": 355,
 "immediate": 0,
-"interns": 8583,
-"jobs": 183826,
+"interns": 3054,
+"jobs": 55279,
 "new_alerts": 1,
-"ok": 4064,
-"ran_at": "2026-12-08 03:08 ET",
-"throttled": 1046,
+"ok": 554,
+"ran_at": "2026-12-08 03:16 ET",
+"throttled": 355,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 21198
+"top_ok": 368,
+"tracked_intern_postings": 21199
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6581,6 +6580,7 @@
 "conning and|analyst data investment": 1796202102,
 "conning|analyst data investment": 1796052261,
 "conocophillips|alaska ansep success university": 1796437091,
+"conocophillips|information technology": 1796717817,
 "consor|transportation": 1796405901,
 "constellation brands|data governance": 1796252460,
 "constellation energy|ai analyst": 1796631310,

@@ -65776,5 +65776,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:c2742b71-b514-44cb-8683-3ea7452dde62",
 "_ts": 1796717309
+},
+{
+"role_title": "Information Technology Intern",
+"company": "ConocoPhillips",
+"posted_at": "2026-12-07 19:00 ET",
+"link": "https://go.vansh.nyc/1UQ",
+"detected_at": "2026-12-08 03:16 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Bartlesville, OK | Houston, TX | Anchorage, AK",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:vansh",
+"id": "fd:vansh:94d7923d-ceaa-4984-a532-9206a27753c5",
+"_ts": 1796717817
 }
 ]
