@@ -5818,7 +5818,7 @@
 "greenhouse:cribl": 10,
 "greenhouse:hankooktireamericacorp": 18,
 "greenhouse:lucidbots": 18,
-"greenhouse:shein": 26,
+"greenhouse:shein": 27,
 "greenhouse:udemy": 106,
 "greenhouse:xai": 131,
 "workable:twgai": 15,
@@ -5832,7 +5832,7 @@
 "workday:gen|wd1|careers": 13,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 71,
+"workday:gtsgbu|wd3|Careers": 72,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
@@ -5855,23 +5855,26 @@
 "fails_v": 2,
 "last_digest": 1796747585,
 "last_run": {
-"boards": 908,
-"duration_s": 117.0,
+"boards": 4919,
+"duration_s": 388.7,
 "errors": {
-"429": 18
+"0": 3,
+"403": 1,
+"404": 1,
+"429": 874
 },
 "excluded_citizen_only": 0,
-"failed": 18,
-"immediate": 2,
-"interns": 3853,
-"jobs": 67299,
+"failed": 879,
+"immediate": 0,
+"interns": 8670,
+"jobs": 184160,
 "new_alerts": 3,
-"ok": 890,
-"ran_at": "2026-12-08 11:57 ET",
-"throttled": 18,
+"ok": 4040,
+"ran_at": "2026-12-08 12:00 ET",
+"throttled": 877,
 "top_boards": 407,
-"top_ok": 407,
-"tracked_intern_postings": 21714
+"top_ok": 392,
+"tracked_intern_postings": 21719
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6051,6 +6054,7 @@
 "amgen|ai allocation cpso enabled staff undergrad": 1796653709,
 "amgen|biology computational graduate": 1796738622,
 "amgen|biostatistics grad": 1796747585,
+"amh|field services": 1796749232,
 "analog devices|advanced engineer mechanical robotics": 1796743347,
 "analog devices|analog design engineer": 1796340908,
 "analog devices|analog design engineering": 1796323072,
@@ -7820,6 +7824,7 @@
 "national laboratory of the rockies|engineering mechanical undergraduate": 1796158331,
 "national life|data science": 1796742324,
 "navy federal|desktop management request round year": 1796657833,
+"navy federal|desktop operations round year": 1796749232,
 "nbcuniversal|connecticut digital nbc producer": 1796662593,
 "nbcuniversal|connecticut nbc reporter": 1796662593,
 "nbcuniversal|coordinator experience program": 1796150366,
@@ -8432,6 +8437,7 @@
 "sanofi|analytical pa sciences swiftwater": 1796324767,
 "sanofi|calibration metrology": 1796297305,
 "sanofi|ds manufacturing pa swiftwater": 1796135632,
+"sanofi|engineering pa process swiftwater": 1796749232,
 "sanofi|factory pa smart swiftwater": 1796145976,
 "sanofi|factory smart": 1796169894,
 "sanofi|manufacturing pa science swiftwater technology": 1796137861,
@@ -9173,5 +9179,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 502
+"sweep_n": 503
 }
