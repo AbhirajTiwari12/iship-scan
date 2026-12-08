@@ -68797,5 +68797,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:fbf49932-4366-4e85-88d8-1deca0411ab4",
 "_ts": 1796745706
+},
+{
+"role_title": "IT/Procurement Internship",
+"company": "FieldPulse",
+"posted_at": "2026-12-08 11:05 ET (first seen)",
+"link": "https://ats.rippling.com/fieldpulse/jobs/b51c77e1-3904-493b-b23f-cbe84f3bc01e",
+"detected_at": "2026-12-08 11:05 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Dallas, TX",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "rippling",
+"id": "rp:fieldpulse:b51c77e1-3904-493b-b23f-cbe84f3bc01e",
+"_ts": 1796745916
 }
 ]

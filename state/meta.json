@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796742117,
 "last_run": {
-"boards": 908,
-"duration_s": 194.0,
+"boards": 4917,
+"duration_s": 359.4,
 "errors": {
-"0": 42,
-"429": 290
+"0": 29,
+"429": 873
 },
 "excluded_citizen_only": 0,
-"failed": 332,
+"failed": 902,
 "immediate": 0,
-"interns": 3138,
-"jobs": 55913,
-"new_alerts": 5,
-"ok": 576,
-"ran_at": "2026-12-08 11:01 ET",
-"throttled": 332,
+"interns": 8548,
+"jobs": 182947,
+"new_alerts": 1,
+"ok": 4015,
+"ran_at": "2026-12-08 11:05 ET",
+"throttled": 902,
 "top_boards": 407,
-"top_ok": 380,
-"tracked_intern_postings": 21601
+"top_ok": 366,
+"tracked_intern_postings": 21604
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6826,6 +6826,7 @@
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|data development quantitative science": 1796318833,
 "fieldpulse|ai manager product": 1796667083,
+"fieldpulse|it procurement": 1796745916,
 "financial technology partners|analyst executions group special": 1796703531,
 "firefly aerospace|assembly integration spacecraft test": 1796664709,
 "firefly aerospace|assurance quality": 1796666885,
@@ -9126,5 +9127,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 498
+"sweep_n": 499
 }
