@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 906,
-"duration_s": 195.8,
+"boards": 4915,
+"duration_s": 314.7,
 "errors": {
-"0": 37,
-"429": 313
+"0": 32,
+"429": 855
 },
 "excluded_citizen_only": 0,
-"failed": 350,
+"failed": 887,
 "immediate": 0,
-"interns": 3095,
-"jobs": 55487,
-"new_alerts": 0,
-"ok": 556,
-"ran_at": "2026-12-07 22:25 ET",
-"throttled": 350,
+"interns": 8593,
+"jobs": 183110,
+"new_alerts": 7,
+"ok": 4028,
+"ran_at": "2026-12-07 22:29 ET",
+"throttled": 887,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 21066
+"top_ok": 365,
+"tracked_intern_postings": 21076
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6206,10 +6206,17 @@
 "bank of montreal|4 associate banking months personal": 1796299568,
 "bank of montreal|4 client conseiller hiver la le mois re stage victoriaville": 1796299568,
 "bank of montreal|4 engineer months software": 1796163367,
+"bank of montreal|analyst banking chicago corporate": 1796700555,
+"bank of montreal|analyst banking chicago corporate diversified leveraged": 1796700555,
+"bank of montreal|analyst banking chicago corporate global markets": 1796700555,
+"bank of montreal|analyst banking corporate diversified leveraged new york": 1796700555,
+"bank of montreal|analyst banking corporate houston": 1796700555,
+"bank of montreal|analyst banking corporate new york": 1796700555,
 "bank of montreal|analyst data regulatory": 1796054615,
 "bank of montreal|analyst global markets new technical york": 1796068858,
 "bank of montreal|analyst global markets new york": 1796080345,
 "bank of montreal|analyst global markets technical": 1796083678,
+"bank of montreal|banking corporate global markets new york": 1796700555,
 "bank of montreal|global markets new york": 1796332126,
 "barclays|analyst apprenticeship data degree knutsford operations programme science": 1796053358,
 "barclays|analyst apprenticeship degree knutsford programme technology": 1796054434,
@@ -8956,5 +8963,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 446
+"sweep_n": 447
 }
