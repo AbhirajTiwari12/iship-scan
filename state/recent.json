@@ -68360,5 +68360,43 @@
 "source": "greenhouse",
 "id": "gh:langanengineeringandenvironmentalservicesllc:4532610009",
 "_ts": 1796742324
+},
+{
+"role_title": "Mixed-Signal System Design Intern",
+"company": "Renesas Electronics",
+"posted_at": "2026-12-08 10:06 ET",
+"link": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166001572",
+"detected_at": "2026-12-08 10:12 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "Austin, TX, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "smartrecruiters",
+"id": "sr:RenesasElectronics:744000166001572",
+"_ts": 1796742749
+},
+{
+"role_title": "Summer 2027 Intern, Epidemiology (Remote)",
+"company": "Vertex Pharmaceuticals",
+"posted_at": "2026-12-08 10:12 ET (first seen)",
+"link": "https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Epidemiology--Remote-_REQ-31418-2",
+"detected_at": "2026-12-08 10:12 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Boston, MA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:vrtx:vertex_intern:REQ-31418",
+"_ts": 1796742749
 }
 ]
