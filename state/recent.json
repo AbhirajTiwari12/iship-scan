@@ -70716,5 +70716,43 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000166047202",
 "_ts": 1796756127
+},
+{
+"role_title": "Mechanical Engineering Intern – Intuitive Foundation",
+"company": "Intuitive",
+"posted_at": "2026-12-08 14:07 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-Intuitive-744000166040699?s=gh-internships-2027",
+"detected_at": "2026-12-08 14:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-Intuitive-744000166040699",
+"_ts": 1796756866
+},
+{
+"role_title": "2027 Intern Business Management",
+"company": "Northrop Grumman",
+"posted_at": "2026-12-08 14:07 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10253504?s=gh-internships-2027",
+"detected_at": "2026-12-08 14:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "United States-Florida-Melbourne",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10253504",
+"_ts": 1796756866
 }
 ]

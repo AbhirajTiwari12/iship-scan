@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 85,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 88,
 "ashby:cursor": 124,
 "ashby:limble": 19,
 "ashby:the-robotics-company": 20,
@@ -5855,24 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796753169,
 "last_run": {
-"boards": 4917,
-"duration_s": 344.9,
+"boards": 909,
+"duration_s": 200.6,
 "errors": {
-"0": 23,
-"429": 878
+"0": 48,
+"404": 1,
+"429": 307
 },
 "excluded_citizen_only": 0,
-"failed": 901,
-"immediate": 0,
-"interns": 8520,
-"jobs": 183182,
-"new_alerts": 1,
-"ok": 4016,
-"ran_at": "2026-12-08 13:55 ET",
-"throttled": 901,
+"failed": 356,
+"immediate": 2,
+"interns": 3059,
+"jobs": 55282,
+"new_alerts": 2,
+"ok": 553,
+"ran_at": "2026-12-08 14:07 ET",
+"throttled": 355,
 "top_boards": 407,
-"top_ok": 376,
-"tracked_intern_postings": 21817
+"top_ok": 365,
+"tracked_intern_postings": 21823
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7316,6 +7317,7 @@
 "intuitive|clinical development engineering": 1796173909,
 "intuitive|computer engineering vision": 1796693761,
 "intuitive|embedded engineering software": 1796173909,
+"intuitive|engineering foundation intuitive mechanical": 1796756866,
 "intuitive|engineering label manufacturing": 1796173909,
 "intuitive|engineering manufacturing": 1796750745,
 "intuitive|engineering software": 1796173909,
@@ -7940,6 +7942,7 @@
 "northrop grumman|analyst computer systems": 1796315526,
 "northrop grumman|automation network": 1796368848,
 "northrop grumman|az chandler engineering software": 1796242990,
+"northrop grumman|business management": 1796756866,
 "northrop grumman|ca design engineer mechanical sunnyvale": 1796331405,
 "northrop grumman|ca diego engineering industrial san": 1796694511,
 "northrop grumman|ca diego engineering manufacturing san": 1796694511,
