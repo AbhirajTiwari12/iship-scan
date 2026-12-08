@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796763667,
 "last_run": {
-"boards": 4921,
-"duration_s": 338.1,
+"boards": 912,
+"duration_s": 204.9,
 "errors": {
-"0": 43,
-"429": 858
+"0": 274,
+"429": 115
 },
 "excluded_citizen_only": 0,
-"failed": 901,
-"immediate": 0,
-"interns": 8576,
-"jobs": 183033,
+"failed": 389,
+"immediate": 1,
+"interns": 2255,
+"jobs": 52658,
 "new_alerts": 1,
-"ok": 4020,
-"ran_at": "2026-12-08 16:45 ET",
-"throttled": 901,
+"ok": 523,
+"ran_at": "2026-12-08 16:58 ET",
+"throttled": 389,
 "top_boards": 407,
-"top_ok": 356,
-"tracked_intern_postings": 22003
+"top_ok": 371,
+"tracked_intern_postings": 22007
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8402,6 +8402,7 @@
 "rocket companies|philanthropy research": 1796311273,
 "rocket companies|print technician": 1796225524,
 "rocket lab|design rf": 1796164462,
+"rocket mortgage|automation marketing specialist": 1796767085,
 "rocket mortgage|desk pricing": 1796411618,
 "rocket mortgage|engagement giving volunteer": 1796341487,
 "rocket mortgage|mail team": 1796412796,
