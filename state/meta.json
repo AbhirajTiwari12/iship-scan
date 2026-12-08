@@ -5852,23 +5852,23 @@
 "last_digest": 1796769114,
 "last_run": {
 "boards": 912,
-"duration_s": 191.0,
+"duration_s": 192.2,
 "errors": {
-"0": 64,
-"429": 317
+"0": 50,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 381,
-"immediate": 6,
-"interns": 3166,
-"jobs": 54635,
-"new_alerts": 14,
-"ok": 531,
-"ran_at": "2026-12-08 18:33 ET",
-"throttled": 381,
+"failed": 365,
+"immediate": 1,
+"interns": 3213,
+"jobs": 55277,
+"new_alerts": 1,
+"ok": 547,
+"ran_at": "2026-12-08 18:37 ET",
+"throttled": 365,
 "top_boards": 407,
-"top_ok": 350,
-"tracked_intern_postings": 22194
+"top_ok": 362,
+"tracked_intern_postings": 22196
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7639,6 +7639,7 @@
 "lucid motors|ai engineering it": 1796755571,
 "lucid motors|ai governance strategy": 1796755159,
 "lucid motors|ai realization strategy value": 1796754979,
+"lucid motors|engineer industrialization supplier": 1796773022,
 "lucid motors|infrastructure it": 1796152309,
 "lux aeterna|engineering ground operations software": 1796424156,
 "m and t bank|banking business corporate program": 1796738622,

@@ -73718,5 +73718,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:f963f57a-5df8-4da3-90d0-1a86719839bb",
 "_ts": 1796772828
+},
+{
+"role_title": "Intern, Supplier Industrialization Engineer, Summer 2027",
+"company": "Lucid Motors",
+"posted_at": "2026-12-08 18:35 ET",
+"link": "https://lucidmotors.com/careers/search/5321001007?gh_jid=5321001007",
+"detected_at": "2026-12-08 18:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Southfield, MI",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "greenhouse",
+"id": "gh:lucidmotors:5321001007",
+"_ts": 1796773022
 }
 ]
