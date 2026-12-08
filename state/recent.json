@@ -72407,5 +72407,24 @@
 "source": "smartrecruiters",
 "id": "sr:VeoliaEnvironnementSA:744000166068999",
 "_ts": 1796765795
+},
+{
+"role_title": "AI and Business Analytics Intern",
+"company": "Keysight Technologies",
+"posted_at": "2026-12-08 16:37 ET",
+"link": "https://go.vansh.nyc/1Ve",
+"detected_at": "2026-12-08 16:42 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Santa Rosa, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "feed:vansh",
+"id": "fd:vansh:3d5110ba-6b8e-47b7-ad78-37c758e6b27e",
+"_ts": 1796766150
 }
 ]
