@@ -5811,7 +5811,7 @@
 "ashby:cursor": 124,
 "ashby:limble": 23,
 "ashby:the-robotics-company": 20,
-"greenhouse:abnormalsecurity": 15,
+"greenhouse:abnormalsecurity": 16,
 "greenhouse:amca": 10,
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 21,
@@ -5825,7 +5825,6 @@
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
-"workday:dxctechnology|wd1|dxcjobs": 6,
 "workday:gartner|wd5|EXT": 6,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 13,
@@ -5854,24 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796758294,
 "last_run": {
-"boards": 913,
-"duration_s": 195.4,
+"boards": 5116,
+"duration_s": 366.1,
 "errors": {
-"0": 49,
-"429": 298
+"0": 26,
+"404": 1,
+"429": 1016
 },
 "excluded_citizen_only": 0,
-"failed": 347,
-"immediate": 2,
-"interns": 3107,
-"jobs": 55731,
-"new_alerts": 3,
-"ok": 566,
-"ran_at": "2026-12-08 15:03 ET",
-"throttled": 347,
+"failed": 1043,
+"immediate": 0,
+"interns": 8506,
+"jobs": 184420,
+"new_alerts": 5,
+"ok": 4073,
+"ran_at": "2026-12-08 15:10 ET",
+"throttled": 1042,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 21903
+"top_ok": 371,
+"tracked_intern_postings": 21916
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6044,6 +6044,7 @@
 "american electric power|forester utility": 1796074175,
 "american electric power|project solutions": 1796071732,
 "american family insurance|administration mac support": 1796738622,
+"american housing|engineering software": 1796760619,
 "american institutes for research|analytics fellow financing institute medicaid policy": 1796252147,
 "americo were in this for life|cybersecurity": 1796586270,
 "ames construction|engineering": 1796415094,
@@ -8228,6 +8229,7 @@
 "rave aerospace|engineering qualification": 1796664709,
 "rave aerospace|engineering software": 1796693761,
 "rave aerospace|experience passenger": 1796666470,
+"rave aerospace|management product": 1796760619,
 "rave aerospace|program support": 1796693761,
 "raveaerospace|automation engineering software test": 1796695995,
 "raveaerospace|engineering software": 1796695995,
@@ -8469,8 +8471,10 @@
 "saint leo university|center fws student wellness worker": 1796151086,
 "sallie mae|analytics": 1796056506,
 "sallie mae|engineering software": 1796088915,
+"samsung research internship|3d computational designer specialist": 1796760619,
 "samsung research internship|6g ai algorithm communication design wireless": 1796165748,
 "samsung research internship|ai research wireless": 1796258097,
+"samsung research internship|computational designer": 1796760619,
 "samsung research internship|memory personalization": 1796693761,
 "samsung research|3d computational designer specialist": 1796757593,
 "samsung research|6g ai algorithm communication design wireless": 1796161493,
@@ -9070,6 +9074,7 @@
 "veolia|field service technologies water": 1796146428,
 "veolia|production technologies water": 1796693761,
 "veolia|quality": 1796753994,
+"veolia|support technologies territory water": 1796760619,
 "veradigm|analytics client success": 1796254462,
 "veradigm|management payerpath product": 1796171972,
 "veradigm|management product": 1796169894,
@@ -9249,5 +9254,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 515
+"sweep_n": 516
 }
