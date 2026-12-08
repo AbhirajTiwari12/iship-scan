@@ -69975,5 +69975,24 @@
 "source": "oracle",
 "id": "or:egud:CX_1:185892",
 "_ts": 1796749624
+},
+{
+"role_title": "Seaborg Institute Nuclear Science and Security Undergraduate Intern - Summer 2027",
+"company": "Lawrence Livermore National Laboratory (LLNL)",
+"posted_at": "2026-12-08 12:10 ET",
+"link": "https://jobs.smartrecruiters.com/LLNL/3743990017312816",
+"detected_at": "2026-12-08 12:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "Livermore, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "smartrecruiters",
+"id": "sr:LLNL:3743990017312816",
+"_ts": 1796749815
 }
 ]
