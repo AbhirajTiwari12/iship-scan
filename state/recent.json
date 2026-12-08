@@ -72426,5 +72426,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:3d5110ba-6b8e-47b7-ad78-37c758e6b27e",
 "_ts": 1796766150
+},
+{
+"role_title": "Business Analytics Intern",
+"company": "Cigna",
+"posted_at": "2026-12-08 16:45 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-cigna-cignacareers-26012472?s=gh-internships-2027",
+"detected_at": "2026-12-08 16:45 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Bloomfield, CT",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-cigna-cignacareers-26012472",
+"_ts": 1796766353
 }
 ]

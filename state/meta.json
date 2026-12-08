@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796763667,
 "last_run": {
-"boards": 912,
-"duration_s": 186.1,
+"boards": 4921,
+"duration_s": 338.1,
 "errors": {
-"0": 47,
-"429": 314
+"0": 43,
+"429": 858
 },
-"excluded_citizen_only": 1,
-"failed": 361,
-"immediate": 1,
-"interns": 3075,
-"jobs": 55285,
+"excluded_citizen_only": 0,
+"failed": 901,
+"immediate": 0,
+"interns": 8576,
+"jobs": 183033,
 "new_alerts": 1,
-"ok": 551,
-"ran_at": "2026-12-08 16:42 ET",
-"throttled": 361,
+"ok": 4020,
+"ran_at": "2026-12-08 16:45 ET",
+"throttled": 901,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 21998
+"top_ok": 356,
+"tracked_intern_postings": 22003
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6583,6 +6583,7 @@
 "cibc|engineer software": 1796081814,
 "cibc|engineering software": 1796320191,
 "cigna|accredo product": 1796740379,
+"cigna|analytics business": 1796766353,
 "cintas|compliance governance it risk security": 1796591814,
 "circle k|management vendor": 1796122863,
 "circle logistics|": 1796412796,
@@ -9293,5 +9294,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 522
+"sweep_n": 523
 }
