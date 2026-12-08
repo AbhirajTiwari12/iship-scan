@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796763667,
 "last_run": {
-"boards": 5115,
-"duration_s": 307.8,
+"boards": 912,
+"duration_s": 189.8,
 "errors": {
-"0": 31,
-"429": 1040
+"0": 42,
+"429": 299
 },
 "excluded_citizen_only": 0,
-"failed": 1071,
+"failed": 341,
 "immediate": 0,
-"interns": 8591,
-"jobs": 183456,
-"new_alerts": 5,
-"ok": 4044,
-"ran_at": "2026-12-08 17:04 ET",
-"throttled": 1071,
+"interns": 3176,
+"jobs": 55594,
+"new_alerts": 1,
+"ok": 571,
+"ran_at": "2026-12-08 17:10 ET",
+"throttled": 341,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 22015
+"top_ok": 374,
+"tracked_intern_postings": 22018
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7380,6 +7380,7 @@
 "jbt marel|engineering manufacturing": 1796764073,
 "jbt marel|engineering mechanical": 1796764073,
 "jbt marel|hourly i": 1796694924,
+"jbtm|controls engineering software": 1796767804,
 "jefferson health|": 1796060659,
 "jencap|houston insurance tx": 1796412796,
 "jencap|insurance ma worcester": 1796412796,
