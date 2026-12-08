@@ -69994,5 +69994,24 @@
 "source": "smartrecruiters",
 "id": "sr:LLNL:3743990017312816",
 "_ts": 1796749815
+},
+{
+"role_title": "Enterprise Applications Management Intern",
+"company": "Analog Devices",
+"posted_at": "2026-12-08 12:16 ET (first seen)",
+"link": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Enterprise-Applications-Management-Intern_R268553",
+"detected_at": "2026-12-08 12:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "US, MA, Wilmington",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (Permanent Resident)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:analogdevices:External:R268553",
+"_ts": 1796750211
 }
 ]
