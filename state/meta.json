@@ -5817,7 +5817,7 @@
 "greenhouse:auctane": 21,
 "greenhouse:cribl": 10,
 "greenhouse:hankooktireamericacorp": 18,
-"greenhouse:lucidbots": 16,
+"greenhouse:lucidbots": 17,
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
 "greenhouse:xai": 131,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796742117,
 "last_run": {
-"boards": 906,
-"duration_s": 201.2,
+"boards": 4916,
+"duration_s": 356.4,
 "errors": {
-"0": 287,
-"429": 81
+"0": 11,
+"404": 1,
+"429": 823
 },
 "excluded_citizen_only": 0,
-"failed": 368,
+"failed": 835,
 "immediate": 0,
-"interns": 2276,
-"jobs": 53146,
-"new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-08 10:32 ET",
-"throttled": 368,
+"interns": 8795,
+"jobs": 184825,
+"new_alerts": 4,
+"ok": 4081,
+"ran_at": "2026-12-08 10:35 ET",
+"throttled": 834,
 "top_boards": 407,
-"top_ok": 389,
-"tracked_intern_postings": 21557
+"top_ok": 386,
+"tracked_intern_postings": 21573
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6236,6 +6237,7 @@
 "bank of montreal|analyst global markets technical": 1796083678,
 "bank of montreal|banking corporate global markets new york": 1796700555,
 "bank of montreal|global markets new york": 1796332126,
+"banner engineering|electrical engineer": 1796744159,
 "barclays|analyst apprenticeship data degree knutsford operations programme science": 1796053358,
 "barclays|analyst apprenticeship degree knutsford programme technology": 1796054434,
 "barclays|analyst knutsford programme technology": 1796054434,
@@ -7416,6 +7418,7 @@
 "lazard|ai engineer": 1796316126,
 "lazard|data governance": 1796417967,
 "lego|central execution sourcing student worker": 1796094725,
+"legrand|engineering mechanical": 1796744159,
 "legrand|engineering quality": 1796080345,
 "legrand|maintenance tooling": 1796668891,
 "leidos|administration cybersecurity system": 1796734782,
@@ -7588,6 +7591,7 @@
 "mckinstry|ai development software": 1796427284,
 "mcwane|cmms tyler union": 1796395999,
 "mcwhinney real estate services|community design drc": 1796415094,
+"medpace|development software": 1796744159,
 "meijer|chicago management retail sw": 1796229884,
 "meijer|engineering industrial labor": 1796156081,
 "member solutions|engineer software": 1796080345,
@@ -7833,6 +7837,7 @@
 "njm insurance|it technical workday": 1796055385,
 "nlr|analysis infrastructure semester undergraduate vehicle": 1796415094,
 "nlr|distribution graduate hardware hil loop modeling real round simulation systems testing time year": 1796415094,
+"noblis|computer hardware integration": 1796744159,
 "nokia|asic bell labs platform research": 1796666276,
 "nokia|electronic intl opto subsystems": 1796244098,
 "nokia|electronic opto subsystems": 1796244417,
@@ -9111,5 +9116,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 496
+"sweep_n": 497
 }
