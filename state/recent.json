@@ -72293,5 +72293,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51483",
 "_ts": 1796764459
+},
+{
+"role_title": "Wonderful Scholar Summer Internship, High School Success",
+"company": "The Wonderful Company",
+"posted_at": "2026-12-08 16:11 ET",
+"link": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000166067078",
+"detected_at": "2026-12-08 16:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Shafter, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:TheWonderfulCompany:744000166067078",
+"_ts": 1796764683
+},
+{
+"role_title": "Engineering Intern",
+"company": "Veolia",
+"posted_at": "2026-12-08 16:18 ET",
+"link": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166066373",
+"detected_at": "2026-12-08 16:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "West Orange, TX, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:VeoliaEnvironnementSA:744000166066373",
+"_ts": 1796764683
 }
 ]

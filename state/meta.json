@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796763667,
 "last_run": {
-"boards": 912,
-"duration_s": 198.5,
+"boards": 4921,
+"duration_s": 310.0,
 "errors": {
-"0": 37,
-"429": 291
+"0": 35,
+"429": 879
 },
 "excluded_citizen_only": 0,
-"failed": 328,
-"immediate": 1,
-"interns": 3244,
-"jobs": 56346,
-"new_alerts": 4,
-"ok": 584,
-"ran_at": "2026-12-08 16:14 ET",
-"throttled": 328,
+"failed": 914,
+"immediate": 0,
+"interns": 8599,
+"jobs": 182767,
+"new_alerts": 2,
+"ok": 4007,
+"ran_at": "2026-12-08 16:18 ET",
+"throttled": 914,
 "top_boards": 407,
-"top_ok": 382,
-"tracked_intern_postings": 21981
+"top_ok": 360,
+"tracked_intern_postings": 21983
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9097,6 +9097,7 @@
 "veolia|d r": 1796421610,
 "veolia|engineer manufacturing software": 1796693761,
 "veolia|engineer mechanical": 1796065580,
+"veolia|engineering": 1796764683,
 "veolia|engineering field": 1796693761,
 "veolia|engineering process": 1796149432,
 "veolia|engineering project": 1796757795,
@@ -9197,7 +9198,7 @@
 "wolf trap foundation for the performing arts|33108 information technology": 1796507293,
 "wolverine world wide|ceo championed digital marketing": 1796654248,
 "wonderful|administration csr healthcare": 1796661254,
-"wonderful|high scholar school success wonderful": 1796758915,
+"wonderful|high scholar school success wonderful": 1796764683,
 "wonder|analysis data engineer process": 1796738812,
 "woodmenlife|engineer software": 1796415094,
 "woodmenlife|owner product": 1796415094,
@@ -9287,5 +9288,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 520
+"sweep_n": 521
 }
