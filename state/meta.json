@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796763667,
 "last_run": {
-"boards": 912,
-"duration_s": 189.8,
+"boards": 4921,
+"duration_s": 292.2,
 "errors": {
-"0": 42,
-"429": 299
+"0": 26,
+"429": 889
 },
 "excluded_citizen_only": 0,
-"failed": 341,
+"failed": 915,
 "immediate": 0,
-"interns": 3176,
-"jobs": 55594,
+"interns": 8521,
+"jobs": 182769,
 "new_alerts": 1,
-"ok": 571,
-"ran_at": "2026-12-08 17:10 ET",
-"throttled": 341,
+"ok": 4006,
+"ran_at": "2026-12-08 17:13 ET",
+"throttled": 915,
 "top_boards": 407,
-"top_ok": 374,
-"tracked_intern_postings": 22018
+"top_ok": 370,
+"tracked_intern_postings": 22020
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6111,6 +6111,7 @@
 "arconic|davenport electrical engineer returning to works": 1796693761,
 "arconic|electrical engineer": 1796334854,
 "arconic|electrical engineer former": 1796738812,
+"arconic|engineer former industrial": 1796768007,
 "arconic|engineer industrial": 1796334854,
 "arconic|engineer mechanical": 1796334854,
 "arconic|environmental health safety": 1796334854,
@@ -9299,5 +9300,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 524
+"sweep_n": 525
 }
