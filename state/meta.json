@@ -5810,7 +5810,7 @@
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 21,
 "greenhouse:cribl": 10,
-"greenhouse:hankooktireamericacorp": 17,
+"greenhouse:hankooktireamericacorp": 18,
 "greenhouse:lucidbots": 14,
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
@@ -5852,23 +5852,23 @@
 "last_digest": 1796698850,
 "last_run": {
 "boards": 906,
-"duration_s": 192.0,
+"duration_s": 199.7,
 "errors": {
-"0": 47,
-"429": 315
+"0": 57,
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 362,
+"failed": 368,
 "immediate": 0,
-"interns": 3094,
-"jobs": 55015,
-"new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-08 06:39 ET",
-"throttled": 362,
+"interns": 3022,
+"jobs": 54752,
+"new_alerts": 1,
+"ok": 538,
+"ran_at": "2026-12-08 06:47 ET",
+"throttled": 368,
 "top_boards": 407,
-"top_ok": 356,
-"tracked_intern_postings": 21276
+"top_ok": 355,
+"tracked_intern_postings": 21278
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7841,6 +7841,7 @@
 "nvidia|ai developer performance soc technology": 1796305887,
 "nvidia|ai engineer inference software systems": 1796254462,
 "nvidia|ai engineering inference software systems": 1796281910,
+"nvidia|ai local manager marketing mba product": 1796730478,
 "nvidia|algorithm applied autonomous deep driving learning": 1796363261,
 "nvidia|analog circuit designer mixed rdss signal": 1796095108,
 "nvidia|automotive developer drive management nvidia relationship": 1796102885,
@@ -9000,5 +9001,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 480
+"sweep_n": 481
 }
