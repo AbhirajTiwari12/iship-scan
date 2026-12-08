@@ -5853,23 +5853,23 @@
 "last_digest": 1796698850,
 "last_run": {
 "boards": 906,
-"duration_s": 205.5,
+"duration_s": 195.3,
 "errors": {
-"0": 49,
-"429": 313
+"0": 40,
+"429": 307
 },
 "excluded_citizen_only": 0,
-"failed": 362,
+"failed": 347,
 "immediate": 0,
-"interns": 3055,
-"jobs": 55057,
-"new_alerts": 2,
-"ok": 544,
-"ran_at": "2026-12-07 22:10 ET",
-"throttled": 362,
+"interns": 3042,
+"jobs": 55504,
+"new_alerts": 1,
+"ok": 559,
+"ran_at": "2026-12-07 22:16 ET",
+"throttled": 347,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 21052
+"top_ok": 375,
+"tracked_intern_postings": 21056
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8351,6 +8351,7 @@
 "skyworks solutions|27 aug engineering may test": 1796442129,
 "skyworks|engineer test": 1796554997,
 "smartsheet job ads|ai experiences management product team": 1796693761,
+"smartsheet job ads|engineer find software team": 1796699800,
 "smartsheet job ads|engineering find software team": 1796699402,
 "smartsheet job ads|engineering software table team": 1796693761,
 "smartsheet job ads|engineering software vsactual": 1796699402,
