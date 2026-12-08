@@ -5818,7 +5818,7 @@
 "greenhouse:cribl": 10,
 "greenhouse:hankooktireamericacorp": 18,
 "greenhouse:lucidbots": 18,
-"greenhouse:shein": 27,
+"greenhouse:shein": 28,
 "greenhouse:udemy": 106,
 "greenhouse:xai": 131,
 "workable:twgai": 15,
@@ -5832,7 +5832,7 @@
 "workday:gen|wd1|careers": 13,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 76,
+"workday:gtsgbu|wd3|Careers": 77,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
@@ -5855,25 +5855,26 @@
 "fails_v": 2,
 "last_digest": 1796747585,
 "last_run": {
-"boards": 909,
-"duration_s": 208.7,
+"boards": 5112,
+"duration_s": 318.2,
 "errors": {
-"0": 46,
+"0": 37,
 "403": 1,
-"429": 306
+"404": 1,
+"429": 1013
 },
 "excluded_citizen_only": 0,
-"failed": 353,
-"immediate": 1,
-"interns": 3080,
-"jobs": 55500,
-"new_alerts": 1,
-"ok": 556,
-"ran_at": "2026-12-08 12:16 ET",
-"throttled": 352,
+"failed": 1052,
+"immediate": 0,
+"interns": 8614,
+"jobs": 183718,
+"new_alerts": 2,
+"ok": 4060,
+"ran_at": "2026-12-08 12:20 ET",
+"throttled": 1050,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 21728
+"top_ok": 359,
+"tracked_intern_postings": 21731
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6646,6 +6647,7 @@
 "cooper standard|ai development digital fluids product tools": 1796662982,
 "cooper standard|cae": 1796662982,
 "cooper standard|engineering program": 1796741533,
+"cooper university health care|": 1796750424,
 "copart|analyst product technology": 1796652451,
 "copeland|support technical": 1796437271,
 "costar|arlington engineer security va": 1796072381,
@@ -8610,6 +8612,7 @@
 "ss and c technologies|ai banking investment product": 1796693761,
 "ss and c|": 1796739396,
 "ss and c|operations": 1796071732,
+"ssoe|architectural design": 1796750424,
 "st luke s university health network|behavioral graduate health network nurse patient registered": 1796145976,
 "stand insurance|applied engineer science software": 1796083678,
 "stand insurance|applied engineering science software": 1796063363,
@@ -9185,5 +9188,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 503
+"sweep_n": 504
 }

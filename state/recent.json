@@ -70013,5 +70013,43 @@
 "source": "workday",
 "id": "wd:analogdevices:External:R268553",
 "_ts": 1796750211
+},
+{
+"role_title": "Intern",
+"company": "Cooper University Health Care",
+"posted_at": "2026-12-08 12:20 ET (first seen)",
+"link": "https://careers-cooperhealth.icims.com/jobs/90922/intern/job",
+"detected_at": "2026-12-08 12:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "US, NJ-Camden",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "icims",
+"id": "ic:careers-cooperhealth:90922",
+"_ts": 1796750424
+},
+{
+"role_title": "Spring 2027 Architectural Design Intern",
+"company": "SSOE Group",
+"posted_at": "2026-12-08 12:20 ET (first seen)",
+"link": "https://careers-ssoe.icims.com/jobs/4497/spring-2027-architectural-design-intern/job",
+"detected_at": "2026-12-08 12:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "US, GA-Atlanta",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "icims",
+"id": "ic:careers-ssoe:4497",
+"_ts": 1796750424
 }
 ]
