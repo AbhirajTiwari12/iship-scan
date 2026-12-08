@@ -70982,5 +70982,24 @@
 "source": "smartrecruiters",
 "id": "sr:VeoliaEnvironnementSA:744000166051649",
 "_ts": 1796757795
+},
+{
+"role_title": "2027 Manufacturing Engineer Summer Internship (Bachelors Austin, TX)",
+"company": "Applied Materials",
+"posted_at": "2026-12-08 14:31 ET (first seen)",
+"link": "https://amat.wd1.myworkdayjobs.com/External/job/AustinTX/XMLNAME-2027-Manufacturing-Engineer-Summer-Internship--Bachelors-Austin--TX-_R2626242",
+"detected_at": "2026-12-08 14:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Austin,TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "workday",
+"id": "wd:amat:External:R2626242",
+"_ts": 1796758294
 }
 ]
