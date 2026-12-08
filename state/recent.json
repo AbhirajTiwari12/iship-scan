@@ -72616,5 +72616,43 @@
 "source": "oracle",
 "id": "or:hdnn:CX:114436",
 "_ts": 1796768007
+},
+{
+"role_title": "Equities Rotational Internship Program",
+"company": "Cboe",
+"posted_at": "2026-12-08 17:18 ET (first seen)",
+"link": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/New-York-NY/Equities-Rotational-Internship-Program_R-4903",
+"detected_at": "2026-12-08 17:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:cboe:External_Career_CBOE:R-4903",
+"_ts": 1796768302
+},
+{
+"role_title": "Co-op Engineering R&D",
+"company": "Baxter International",
+"posted_at": "2026-12-08 17:18 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-211010?s=gh-internships-2027",
+"detected_at": "2026-12-08 17:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Skaneateles, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-baxter-baxter-JR-211010",
+"_ts": 1796768302
 }
 ]
