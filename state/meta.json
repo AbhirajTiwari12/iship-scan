@@ -5852,25 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796758294,
 "last_run": {
-"boards": 4923,
-"duration_s": 388.9,
+"boards": 913,
+"duration_s": 197.5,
 "errors": {
-"0": 8,
-"404": 1,
-"429": 816
+"0": 297,
+"429": 82
 },
 "excluded_citizen_only": 0,
-"failed": 825,
-"immediate": 2,
-"interns": 8739,
-"jobs": 184751,
-"new_alerts": 5,
-"ok": 4098,
-"ran_at": "2026-12-08 15:47 ET",
-"throttled": 824,
+"failed": 379,
+"immediate": 1,
+"interns": 2271,
+"jobs": 53051,
+"new_alerts": 1,
+"ok": 534,
+"ran_at": "2026-12-08 15:54 ET",
+"throttled": 379,
 "top_boards": 407,
-"top_ok": 391,
-"tracked_intern_postings": 21946
+"top_ok": 386,
+"tracked_intern_postings": 21948
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6297,6 +6296,7 @@
 "betanxt|engineering product": 1795999879,
 "betanxt|management product": 1795999879,
 "beumer|engineer mechanical": 1796412796,
+"bge|beach development land palm site west": 1796763270,
 "bioagilytix|research scientific": 1796131086,
 "biomed realty|analytics diego hr human resources san systems": 1796693761,
 "biomed realty|asset cambridge investments management": 1796693761,

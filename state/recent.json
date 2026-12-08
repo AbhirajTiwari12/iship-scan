@@ -71856,5 +71856,24 @@
 "source": "workable",
 "id": "wk:raveaerospace:567199A75F",
 "_ts": 1796762877
+},
+{
+"role_title": "WEST PALM BEACH, Land/Site Development, Internship",
+"company": "BGE",
+"posted_at": "2026-12-08 15:53 ET",
+"link": "https://job-boards.greenhouse.io/bgeinc/jobs/5505713008",
+"detected_at": "2026-12-08 15:54 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "4440 PGA Blvd, Ste 104, Palm Beach Gardens, Florida 33410",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "greenhouse",
+"id": "gh:bgeinc:5505713008",
+"_ts": 1796763270
 }
 ]
