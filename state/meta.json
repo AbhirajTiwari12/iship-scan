@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796769114,
 "last_run": {
-"boards": 912,
-"duration_s": 203.0,
+"boards": 4922,
+"duration_s": 264.1,
 "errors": {
-"0": 58,
-"429": 320
+"0": 49,
+"429": 887
 },
 "excluded_citizen_only": 0,
-"failed": 378,
-"immediate": 2,
-"interns": 3122,
-"jobs": 54724,
-"new_alerts": 2,
-"ok": 534,
-"ran_at": "2026-12-08 18:06 ET",
-"throttled": 378,
+"failed": 936,
+"immediate": 1,
+"interns": 8461,
+"jobs": 182112,
+"new_alerts": 3,
+"ok": 3986,
+"ran_at": "2026-12-08 18:10 ET",
+"throttled": 936,
 "top_boards": 407,
-"top_ok": 354,
-"tracked_intern_postings": 22104
+"top_ok": 349,
+"tracked_intern_postings": 22109
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7812,6 +7812,7 @@
 "milliman|ai cmh engineer health product": 1796693761,
 "milliman|casualty it milwaukee onsite property support": 1796415094,
 "mill|data infrastructure": 1796323072,
+"milwaukee brewers|business operations training": 1796771436,
 "minitab|devops engineering software": 1796224899,
 "minitab|digital marketing": 1796071732,
 "minnesota childrens museum|costume design props": 1796305108,
@@ -9005,6 +9006,7 @@
 "tranetechnologies|engineering": 1796420476,
 "tranetechnologies|equipment sales technical": 1796314932,
 "tranetechnologies|information technology": 1796406530,
+"tranetechnologies|sales services technical": 1796771436,
 "tranetechnologies|student technical trane": 1796401151,
 "tranetechnologies|technical trane": 1796401151,
 "travelers companies|bi business development insurance professional program underwriting updp": 1796160717,
@@ -9324,10 +9326,11 @@
 "zoox|51658 campaign com data github https internships jobs medium phd readme scientist source swejoblists utm zoox": 1796121641,
 "zoox|data phd scientist": 1796084464,
 "zoox|data scientist": 1796094132,
+"zoox|experience researcher rider ux": 1796771436,
 "zurn elkay water solutions|cad designer drafter": 1796319553,
 "zurn elkay water solutions|engineering industrial": 1796080345,
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 528
+"sweep_n": 529
 }
