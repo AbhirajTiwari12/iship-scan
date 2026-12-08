@@ -65548,5 +65548,24 @@
 "source": "feed:quant-scraper",
 "id": "fd:quant-scraper:https://job-boards.greenhouse.io/pdtpartners/jobs/8263031",
 "_ts": 1796709615
+},
+{
+"role_title": "Generative AI Software Engineer Intern",
+"company": "Samsung Semiconductor",
+"posted_at": "2026-12-08 00:40 ET",
+"link": "https://go.vansh.nyc/1UO",
+"detected_at": "2026-12-08 01:09 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "feed:vansh",
+"id": "fd:vansh:1444e76d-1f91-4069-9c39-58e68600deca",
+"_ts": 1796710191
 }
 ]

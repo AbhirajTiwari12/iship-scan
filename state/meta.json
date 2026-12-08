@@ -5853,23 +5853,23 @@
 "last_digest": 1796698850,
 "last_run": {
 "boards": 908,
-"duration_s": 186.8,
+"duration_s": 195.7,
 "errors": {
-"0": 55,
-"429": 317
+"0": 45,
+"429": 318
 },
-"excluded_citizen_only": 1,
-"failed": 372,
-"immediate": 2,
-"interns": 2996,
-"jobs": 54769,
-"new_alerts": 3,
-"ok": 536,
-"ran_at": "2026-12-08 01:00 ET",
-"throttled": 372,
+"excluded_citizen_only": 0,
+"failed": 363,
+"immediate": 1,
+"interns": 3008,
+"jobs": 54949,
+"new_alerts": 1,
+"ok": 545,
+"ran_at": "2026-12-08 01:09 ET",
+"throttled": 363,
 "top_boards": 407,
-"top_ok": 355,
-"tracked_intern_postings": 21139
+"top_ok": 363,
+"tracked_intern_postings": 21140
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8258,6 +8258,7 @@
 "samsung research|6g ai algorithm communication design wireless": 1796161493,
 "samsung research|ai research wireless": 1796254462,
 "samsung research|memory personalization": 1796666885,
+"samsung semiconductor|ai engineer generative software": 1796710191,
 "samsung semiconductor|ai engineering storage systems": 1796173909,
 "samsung|ai engineer generative software": 1796708257,
 "samsung|ai engineering storage systems": 1796171972,
