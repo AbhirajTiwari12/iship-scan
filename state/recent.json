@@ -65928,5 +65928,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609307",
 "_ts": 1796721506
+},
+{
+"role_title": "Internship - Engineering",
+"company": "Abbott",
+"posted_at": "2026-12-08 05:25 ET (first seen)",
+"link": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Ireland--Cootehill--Dromore-West/Internship---Engineering_31155780",
+"detected_at": "2026-12-08 05:25 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "workday",
+"id": "wd:abbott:abbottcareers:31155780",
+"_ts": 1796725538
 }
 ]
