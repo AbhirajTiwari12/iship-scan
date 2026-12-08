@@ -5809,11 +5809,11 @@
 "greenhouse:amca": 6,
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 18,
-"greenhouse:cribl": 7,
+"greenhouse:cribl": 8,
 "greenhouse:hankooktireamericacorp": 14,
 "greenhouse:lucidbots": 14,
 "greenhouse:shein": 26,
-"greenhouse:udemy": 97,
+"greenhouse:udemy": 100,
 "greenhouse:xai": 114,
 "workable:twgai": 10,
 "workday:23andme|wd5|23": 6,
@@ -5852,24 +5852,24 @@
 "last_digest": 1796698850,
 "last_run": {
 "boards": 908,
-"duration_s": 187.8,
+"duration_s": 187.5,
 "errors": {
-"0": 56,
+"0": 49,
 "404": 1,
-"429": 306
+"429": 310
 },
 "excluded_citizen_only": 0,
-"failed": 363,
+"failed": 360,
 "immediate": 0,
-"interns": 3026,
-"jobs": 55007,
-"new_alerts": 0,
-"ok": 545,
-"ran_at": "2026-12-07 23:23 ET",
-"throttled": 362,
+"interns": 3036,
+"jobs": 55200,
+"new_alerts": 1,
+"ok": 548,
+"ran_at": "2026-12-07 23:34 ET",
+"throttled": 359,
 "top_boards": 408,
-"top_ok": 360,
-"tracked_intern_postings": 21093
+"top_ok": 363,
+"tracked_intern_postings": 21094
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8846,7 +8846,7 @@
 "wabtec|3d drafting modeling": 1796229884,
 "wabtec|welding": 1796053358,
 "walmart|engineer ii software": 1796101462,
-"walmart|grad hrly pharmacy": 1796335427,
+"walmart|grad hrly pharmacy": 1796704484,
 "walmart|grad pharmacy pre wm": 1796653709,
 "walt disney|abc internships new news production york": 1796137861,
 "walter p moore|structural": 1796061722,
@@ -8967,5 +8967,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 450
+"sweep_n": 451
 }

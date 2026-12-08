@@ -65282,5 +65282,24 @@
 "source": "greenhouse",
 "id": "gh:financialtechnologypartners:8975523002",
 "_ts": 1796703531
+},
+{
+"role_title": "Pharmacy Grad Intern (Hrly)",
+"company": "Walmart",
+"posted_at": "2026-12-07 23:34 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-AR-BEEBE-04168-WM-SUPERCENTER/Pharmacy-Grad-Intern--Hrly-_R-2731840",
+"detected_at": "2026-12-07 23:34 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "(USA) AR BEEBE 04168 WM SUPERCENTER",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2731840",
+"_ts": 1796704484
 }
 ]
