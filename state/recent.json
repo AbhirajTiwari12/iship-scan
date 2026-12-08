@@ -67258,5 +67258,43 @@
 "source": "workday",
 "id": "wd:nrel:NLR:R14650",
 "_ts": 1796738812
+},
+{
+"role_title": "Winter Intern",
+"company": "SS&C",
+"posted_at": "2026-12-08 09:16 ET (first seen)",
+"link": "https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/New-York-NY/Winter-Intern_R48285",
+"detected_at": "2026-12-08 09:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "workday",
+"id": "wd:ssctech:ssctechnologies:R48285",
+"_ts": 1796739396
+},
+{
+"role_title": "Planning, Site Selection & Permitting Intern",
+"company": "AECOM",
+"posted_at": "2026-12-08 09:16 ET",
+"link": "https://jobs.smartrecruiters.com/AECOM2/744000165991670",
+"detected_at": "2026-12-08 09:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Greenville, SC, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "smartrecruiters",
+"id": "sr:AECOM2:744000165991670",
+"_ts": 1796739396
 }
 ]
