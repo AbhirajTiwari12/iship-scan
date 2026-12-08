@@ -5815,7 +5815,7 @@
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
 "greenhouse:xai": 114,
-"workable:twgai": 12,
+"workable:twgai": 13,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5851,25 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796731261,
 "last_run": {
-"boards": 4916,
-"duration_s": 318.4,
+"boards": 5111,
+"duration_s": 355.3,
 "errors": {
-"0": 46,
+"0": 40,
 "404": 1,
-"429": 925
+"429": 1006
 },
 "excluded_citizen_only": 0,
-"failed": 972,
+"failed": 1047,
 "immediate": 0,
-"interns": 8440,
-"jobs": 180978,
+"interns": 8594,
+"jobs": 183661,
 "new_alerts": 1,
-"ok": 3944,
-"ran_at": "2026-12-08 07:13 ET",
-"throttled": 971,
+"ok": 4064,
+"ran_at": "2026-12-08 07:31 ET",
+"throttled": 1046,
 "top_boards": 407,
-"top_ok": 350,
-"tracked_intern_postings": 21282
+"top_ok": 355,
+"tracked_intern_postings": 21290
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6368,6 +6368,7 @@
 "breeze airways|data science": 1796169894,
 "breeze aviation|data science": 1796305108,
 "bridgewater associates|associate investment": 1796111941,
+"brightspring health services|pharmacy": 1796733097,
 "bristol myers squibb|agentic ai automation enterprise workflow": 1796697135,
 "bristol myers squibb|agentic ai graphs knowledge": 1796697797,
 "bristol myers squibb|agents ai data omics platform spatial": 1796697135,
@@ -9003,5 +9004,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 483
+"sweep_n": 484
 }
