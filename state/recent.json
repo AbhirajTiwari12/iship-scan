@@ -64807,5 +64807,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608178",
 "_ts": 1796697797
+},
+{
+"role_title": "University Intern",
+"company": "Marriott International",
+"posted_at": "2026-12-08",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26159774",
+"detected_at": "2026-12-07 21:46 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Khanh Hoa, Viet Nam",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:ejwl:CX:26159774",
+"_ts": 1796697985
 }
 ]

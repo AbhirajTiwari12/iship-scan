@@ -5802,7 +5802,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 85,
-"ashby:cursor": 120,
+"ashby:cursor": 121,
 "ashby:limble": 19,
 "ashby:the-robotics-company": 20,
 "greenhouse:abnormalsecurity": 15,
@@ -5853,24 +5853,24 @@
 "last_digest": 1796693761,
 "last_run": {
 "boards": 908,
-"duration_s": 185.7,
+"duration_s": 182.5,
 "errors": {
 "0": 52,
 "404": 1,
-"429": 321
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 374,
+"failed": 364,
 "immediate": 0,
-"interns": 3030,
-"jobs": 54573,
-"new_alerts": 3,
-"ok": 534,
-"ran_at": "2026-12-07 21:43 ET",
-"throttled": 373,
+"interns": 3051,
+"jobs": 54996,
+"new_alerts": 1,
+"ok": 544,
+"ran_at": "2026-12-07 21:46 ET",
+"throttled": 363,
 "top_boards": 408,
-"top_ok": 357,
-"tracked_intern_postings": 21040
+"top_ok": 363,
+"tracked_intern_postings": 21041
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7458,6 +7458,7 @@
 "marriott|housekeeping": 1796624313,
 "marriott|kitchen": 1796643876,
 "marriott|progressive university": 1796153599,
+"marriott|university": 1796697985,
 "marshberry|analyst data": 1796085251,
 "mars|category development strategic": 1796407709,
 "mars|engineering food greenville mars mississippi": 1796145976,
