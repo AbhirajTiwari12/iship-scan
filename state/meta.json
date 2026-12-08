@@ -5815,7 +5815,7 @@
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
 "greenhouse:xai": 114,
-"workable:twgai": 11,
+"workable:twgai": 12,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5851,24 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796731261,
 "last_run": {
-"boards": 906,
-"duration_s": 187.1,
+"boards": 4916,
+"duration_s": 318.4,
 "errors": {
-"0": 47,
-"429": 315
+"0": 46,
+"404": 1,
+"429": 925
 },
 "excluded_citizen_only": 0,
-"failed": 362,
+"failed": 972,
 "immediate": 0,
-"interns": 3025,
-"jobs": 55067,
-"new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-08 07:09 ET",
-"throttled": 362,
+"interns": 8440,
+"jobs": 180978,
+"new_alerts": 1,
+"ok": 3944,
+"ran_at": "2026-12-08 07:13 ET",
+"throttled": 971,
 "top_boards": 407,
-"top_ok": 360,
-"tracked_intern_postings": 21281
+"top_ok": 350,
+"tracked_intern_postings": 21282
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6995,6 +6996,7 @@
 "hartford|ai management model risk": 1796156081,
 "hartford|charlotte data engineer program tech": 1796352149,
 "hartford|chicago data engineer program tech": 1796405901,
+"haskell|analytics system": 1796731993,
 "haskell|architecture": 1796415094,
 "healthcare|data science solventum": 1796693761,
 "heartflow|analyst information security": 1796660044,
@@ -9001,5 +9003,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 482
+"sweep_n": 483
 }
