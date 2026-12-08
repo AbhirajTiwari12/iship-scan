@@ -67999,5 +67999,43 @@
 "source": "workday",
 "id": "wd:entegris:entegriscareers:REQ-14480",
 "_ts": 1796740571
+},
+{
+"role_title": "Intern Industrial Engineering Automatization",
+"company": "Continental",
+"posted_at": "2026-12-08 09:41 ET",
+"link": "https://jobs.smartrecruiters.com/Continental/744000165996180",
+"detected_at": "2026-12-08 09:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "San Luis Potosí, S.L.P., MX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "smartrecruiters",
+"id": "sr:Continental:744000165996180",
+"_ts": 1796740993
+},
+{
+"role_title": "Laboratory Animal Veterinarian and Behavior Intern",
+"company": "Zoetis",
+"posted_at": "2026-12-08 09:43 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-zoetis-zoetis-JR00021717?s=gh-internships-2027",
+"detected_at": "2026-12-08 09:43 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Kalamazoo - Downtown Portage Street",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-zoetis-zoetis-JR00021717",
+"_ts": 1796740993
 }
 ]
