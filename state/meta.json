@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796769114,
 "last_run": {
-"boards": 912,
-"duration_s": 181.4,
+"boards": 4921,
+"duration_s": 294.3,
 "errors": {
-"0": 45,
-"429": 317
+"0": 28,
+"429": 879
 },
 "excluded_citizen_only": 0,
-"failed": 362,
-"immediate": 0,
-"interns": 3109,
-"jobs": 55054,
-"new_alerts": 0,
-"ok": 550,
-"ran_at": "2026-12-08 17:37 ET",
-"throttled": 362,
+"failed": 907,
+"immediate": 2,
+"interns": 8526,
+"jobs": 183086,
+"new_alerts": 2,
+"ok": 4014,
+"ran_at": "2026-12-08 17:40 ET",
+"throttled": 907,
 "top_boards": 407,
-"top_ok": 368,
-"tracked_intern_postings": 22033
+"top_ok": 372,
+"tracked_intern_postings": 22036
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7003,7 +7003,7 @@
 "ge vernova|engineer field": 1796412616,
 "ge vernova|ge lean materials vernova": 1796713056,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
-"ge vernova|ge manufacturing schenectady vernova": 1796765795,
+"ge vernova|ge manufacturing schenectady vernova": 1796769653,
 "ge vernova|itr operations services": 1796669883,
 "ge vernova|services": 1796120921,
 "ge vernova|sourcing strategic": 1796653709,
@@ -7152,6 +7152,7 @@
 "hntb|environmental": 1796159980,
 "homeoffice na urbn|anthropologie display visual": 1796415094,
 "honeywell aerospace|az engineering high persons school": 1796394206,
+"honeywell|access cyber iam identity management security": 1796769653,
 "honeywell|adv bachelos manufacturing": 1796057808,
 "honeywell|atlanta development engineer ga solution": 1796324767,
 "honeywell|bachelor engineering hse s": 1796262149,
@@ -9305,5 +9306,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 526
+"sweep_n": 527
 }

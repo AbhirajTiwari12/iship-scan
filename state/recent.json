@@ -72711,5 +72711,43 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:c94e2a5e-576d-45cb-abb3-bcd61e68c301",
 "_ts": 1796769114
+},
+{
+"role_title": "Cyber Security Intern – Identity & Access Management (IAM)",
+"company": "Honeywell",
+"posted_at": "2026-12-08",
+"link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158455",
+"detected_at": "2026-12-08 17:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Phoenix, AZ, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "oracle",
+"id": "or:ibqbjb:Honeywell:158455",
+"_ts": 1796769653
+},
+{
+"role_title": "GE Vernova - Schenectady Manufacturing Internship - Summer 2027",
+"company": "GE Vernova",
+"posted_at": "2026-12-08 17:40 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Schenectady/GE-Vernova---Schenectady-Manufacturing-Internship---Summer-2027_R5052674-2",
+"detected_at": "2026-12-08 17:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Schenectady",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:R5052674",
+"_ts": 1796769653
 }
 ]
