@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796763667,
 "last_run": {
-"boards": 912,
-"duration_s": 193.8,
+"boards": 5115,
+"duration_s": 307.8,
 "errors": {
-"0": 265,
-"429": 114
+"0": 31,
+"429": 1040
 },
 "excluded_citizen_only": 0,
-"failed": 379,
-"immediate": 1,
-"interns": 2250,
-"jobs": 53086,
-"new_alerts": 1,
-"ok": 533,
-"ran_at": "2026-12-08 17:01 ET",
-"throttled": 379,
+"failed": 1071,
+"immediate": 0,
+"interns": 8591,
+"jobs": 183456,
+"new_alerts": 5,
+"ok": 4044,
+"ran_at": "2026-12-08 17:04 ET",
+"throttled": 1071,
 "top_boards": 407,
-"top_ok": 390,
-"tracked_intern_postings": 22008
+"top_ok": 366,
+"tracked_intern_postings": 22015
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6017,6 +6017,7 @@
 "amazon|engineer software": 1796373442,
 "amazon|engineering software": 1796759827,
 "ambiq|analog": 1796753994,
+"ambiq|design physical": 1796767493,
 "ambiq|engineer verification": 1796429146,
 "amcor|building engineering systems": 1796159980,
 "amcor|engineering": 1796747585,
@@ -6025,7 +6026,7 @@
 "amentum|cybersecurity": 1796135272,
 "amentum|digital management pgs project records support": 1796248580,
 "amentum|dod engineering skillbridge software": 1796135272,
-"amentum|engineering mechanical": 1796248580,
+"amentum|engineering mechanical": 1796767493,
 "amentum|environment health safety": 1796398758,
 "amentum|hls visualization": 1796064866,
 "amentum|protection systems thermal tps": 1796131662,
@@ -7499,7 +7500,7 @@
 "lamb weston|engineering global": 1796439111,
 "lamb weston|engineering global sustainability": 1796175612,
 "langan engineering and environmental services|architecture landscape planning": 1796761192,
-"langan engineering and environmental services|civil engineering site": 1796761192,
+"langan engineering and environmental services|civil engineering site": 1796767493,
 "langan engineering and environmental services|cyber security": 1796324584,
 "langan engineering and environmental services|engineering geotechnical": 1796761192,
 "langan engineering and environmental services|gis": 1796256397,
@@ -9031,6 +9032,7 @@
 "united rentals|diesel mechanic paid": 1796654878,
 "united rentals|operations support": 1796259892,
 "united wholesale mortgage|enterprise program technology": 1796762877,
+"united wholesale mortgage|program videography": 1796767493,
 "university for atmospheric research|api application benchmark engineering eol interface products program programming radar research super undergraduate weather": 1796076870,
 "university for atmospheric research|api application benchmark engineering interface products program programming radar research super undergraduate weather": 1796079077,
 "university for atmospheric research|engineering eol multiple program research teams undergraduate": 1796083678,
@@ -9107,7 +9109,7 @@
 "veolia|engineer mechanical": 1796065580,
 "veolia|engineering": 1796765795,
 "veolia|engineering field": 1796693761,
-"veolia|engineering process": 1796149432,
+"veolia|engineering process": 1796767493,
 "veolia|engineering project": 1796757795,
 "veolia|engineering projects": 1796755571,
 "veolia|engineering quality": 1796667083,
@@ -9296,5 +9298,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 523
+"sweep_n": 524
 }
