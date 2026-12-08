@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 906,
-"duration_s": 195.3,
+"boards": 5108,
+"duration_s": 336.4,
 "errors": {
-"0": 40,
-"429": 307
+"0": 30,
+"429": 1021
 },
 "excluded_citizen_only": 0,
-"failed": 347,
-"immediate": 0,
-"interns": 3042,
-"jobs": 55504,
-"new_alerts": 1,
-"ok": 559,
-"ran_at": "2026-12-07 22:16 ET",
-"throttled": 347,
+"failed": 1051,
+"immediate": 3,
+"interns": 8541,
+"jobs": 183665,
+"new_alerts": 5,
+"ok": 4057,
+"ran_at": "2026-12-07 22:19 ET",
+"throttled": 1051,
 "top_boards": 407,
-"top_ok": 375,
-"tracked_intern_postings": 21056
+"top_ok": 365,
+"tracked_intern_postings": 21066
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6114,6 +6114,7 @@
 "asml|ai computational science": 1796083678,
 "asml|ai computational science source virtual": 1796074175,
 "asml|alignment competency engineer metrology optical": 1796698850,
+"asml|analyst data production": 1796699998,
 "asml|applications engineer": 1796398971,
 "asml|applications engineer field": 1796319193,
 "asml|automation bench test": 1796140184,
@@ -7455,6 +7456,7 @@
 "marriott|bvlgari communications digital hotel milano pr": 1796300131,
 "marriott|bvlgari hotel kitchen milano": 1796414405,
 "marriott|cala university": 1796234959,
+"marriott|guest management services": 1796699998,
 "marriott|housekeeping": 1796624313,
 "marriott|kitchen": 1796643876,
 "marriott|progressive university": 1796153599,
@@ -7957,11 +7959,11 @@
 "proofpoint|account manager technical": 1796377167,
 "proofpoint|agentic engineer security software": 1796178661,
 "proofpoint|agentic engineering security software": 1796173502,
-"proofpoint|ai enablement engineer enterprise platform": 1796695226,
+"proofpoint|ai enablement engineer enterprise platform": 1796699998,
 "proofpoint|ai engineer": 1796664349,
 "proofpoint|ai engineer gtm intelligence marketing": 1796377167,
 "proofpoint|ai program": 1796664349,
-"proofpoint|engineer software": 1796163367,
+"proofpoint|engineer software": 1796699998,
 "protiviti|charlotte consulting technology": 1796062643,
 "protiviti|chicago consulting technology": 1796319013,
 "publicis groupe|engineering software": 1796195790,
@@ -8071,6 +8073,7 @@
 "rivian|design engineering reliability": 1796202102,
 "rivian|design fpga": 1796173909,
 "rivian|design fpga park research uiuc": 1796232149,
+"robert bosch venture capital|ai automation": 1796699998,
 "robert bosch venture capital|ai automation creative diablo tools": 1796054974,
 "robert bosch venture capital|ai automation design diablo digital tools": 1796056686,
 "robert bosch venture capital|ai automation diablo digital marketing tools": 1796053909,
@@ -8953,5 +8956,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 445
+"sweep_n": 446
 }
