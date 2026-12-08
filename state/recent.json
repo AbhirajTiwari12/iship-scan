@@ -71001,5 +71001,43 @@
 "source": "workday",
 "id": "wd:amat:External:R2626242",
 "_ts": 1796758294
+},
+{
+"role_title": "Internship - Technical Author/Knowledge Management",
+"company": "ASML",
+"posted_at": "2026-12-08 14:35 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Technical-Author-Knowledge-Management_J-00359009",
+"detected_at": "2026-12-08 14:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "San Diego, CA, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00359009",
+"_ts": 1796758502
+},
+{
+"role_title": "2027 RDQA AI Tools Intern",
+"company": "AbbVie",
+"posted_at": "2026-12-08 14:36 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017319561",
+"detected_at": "2026-12-08 14:35 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017319561",
+"_ts": 1796758502
 }
 ]

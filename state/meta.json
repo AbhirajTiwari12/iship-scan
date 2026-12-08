@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 94,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 95,
 "ashby:cursor": 124,
 "ashby:limble": 21,
 "ashby:the-robotics-company": 20,
@@ -5856,24 +5856,24 @@
 "last_digest": 1796758294,
 "last_run": {
 "boards": 909,
-"duration_s": 200.8,
+"duration_s": 202.2,
 "errors": {
-"0": 42,
+"0": 53,
 "404": 1,
-"429": 305
+"429": 310
 },
 "excluded_citizen_only": 0,
-"failed": 348,
+"failed": 364,
 "immediate": 1,
-"interns": 3046,
-"jobs": 55616,
-"new_alerts": 1,
-"ok": 561,
-"ran_at": "2026-12-08 14:31 ET",
-"throttled": 347,
+"interns": 3071,
+"jobs": 54985,
+"new_alerts": 2,
+"ok": 545,
+"ran_at": "2026-12-08 14:35 ET",
+"throttled": 363,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 21855
+"top_ok": 361,
+"tracked_intern_postings": 21858
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5885,6 +5885,7 @@
 "abbott|science": 1796727030,
 "abbvie|agentic ai phd": 1796325346,
 "abbvie|ai analytical applications biologics d data ml r science": 1796229164,
+"abbvie|ai rdqa tools": 1796758502,
 "abbvie|aims analytical biologics development research": 1796241026,
 "abbvie|aims bioard": 1796173909,
 "abbvie|analytical biologics d multiple r teams": 1796254462,
@@ -6140,6 +6141,7 @@
 "asml|analyst data production": 1796699998,
 "asml|applications engineer": 1796398971,
 "asml|applications engineer field": 1796319193,
+"asml|author knowledge management technical": 1796758502,
 "asml|automation bench test": 1796140184,
 "asml|business process": 1796747910,
 "asml|competency engineer g2m mechanical": 1796701459,
