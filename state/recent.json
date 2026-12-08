@@ -64503,5 +64503,24 @@
 "source": "workday",
 "id": "wd:icf:icfexternal_career_site:R2603412",
 "_ts": 1796696205
+},
+{
+"role_title": "NIKE, Inc. Innovation Underfoot Systems Engineer Graduate Internship",
+"company": "Nike",
+"posted_at": "2026-12-07 21:20 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-nike-nke-R-94431?s=gh-internships-2027",
+"detected_at": "2026-12-07 21:20 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Beaverton, Oregon",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-nike-nke-R-94431",
+"_ts": 1796696401
 }
 ]

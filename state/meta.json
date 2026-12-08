@@ -5802,7 +5802,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 85,
-"ashby:cursor": 113,
+"ashby:cursor": 114,
 "ashby:limble": 19,
 "ashby:the-robotics-company": 20,
 "greenhouse:abnormalsecurity": 15,
@@ -5853,24 +5853,24 @@
 "last_digest": 1796693761,
 "last_run": {
 "boards": 908,
-"duration_s": 192.4,
+"duration_s": 198.3,
 "errors": {
-"0": 262,
+"0": 60,
 "404": 1,
-"429": 121
+"429": 302
 },
 "excluded_citizen_only": 0,
-"failed": 384,
-"immediate": 1,
-"interns": 2206,
-"jobs": 52872,
-"new_alerts": 2,
-"ok": 524,
-"ran_at": "2026-12-07 21:16 ET",
-"throttled": 383,
+"failed": 363,
+"immediate": 0,
+"interns": 3061,
+"jobs": 54643,
+"new_alerts": 1,
+"ok": 545,
+"ran_at": "2026-12-07 21:20 ET",
+"throttled": 362,
 "top_boards": 408,
-"top_ok": 374,
-"tracked_intern_postings": 21013
+"top_ok": 359,
+"tracked_intern_postings": 21015
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7712,6 +7712,7 @@
 "nike|community converse graduate impact social": 1796074724,
 "nike|design footwear inc nike": 1796319013,
 "nike|design graphics inc nike product": 1796319013,
+"nike|engineer graduate inc innovation nike systems underfoot": 1796696401,
 "nisc|analyst application financials software sql technical": 1796084464,
 "nissan|ca clara research santa": 1796056506,
 "njm insurance|i t technical workday": 1796052261,
