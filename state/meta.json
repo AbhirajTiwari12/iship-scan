@@ -5852,23 +5852,23 @@
 "last_digest": 1796763667,
 "last_run": {
 "boards": 912,
-"duration_s": 202.3,
+"duration_s": 188.5,
 "errors": {
-"0": 40,
-"429": 319
+"0": 29,
+"429": 308
 },
 "excluded_citizen_only": 0,
-"failed": 359,
+"failed": 337,
 "immediate": 1,
-"interns": 3161,
-"jobs": 55369,
+"interns": 3251,
+"jobs": 56267,
 "new_alerts": 1,
-"ok": 553,
-"ran_at": "2026-12-08 16:23 ET",
-"throttled": 359,
+"ok": 575,
+"ran_at": "2026-12-08 16:26 ET",
+"throttled": 337,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 21986
+"top_ok": 369,
+"tracked_intern_postings": 21987
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7546,6 +7546,7 @@
 "lifetime|analyst digital product": 1796351038,
 "light and wonder|engineering software": 1796156081,
 "lindsay|cybersecurity": 1796586270,
+"linkedin|detection engineering information response security": 1796765202,
 "littelfuse|development engineering new product": 1796407115,
 "littelfuse|engineering fuses industrial": 1796429146,
 "little caesars enterprises|data it": 1796654248,

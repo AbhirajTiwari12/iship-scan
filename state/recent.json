@@ -72350,5 +72350,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/oracle-nokia-42523",
 "_ts": 1796764996
+},
+{
+"role_title": "Information Security Engineering Intern (Detection & Response), Summer 2027",
+"company": "LinkedIn",
+"posted_at": "2026-12-08 16:25 ET",
+"link": "https://jobs.smartrecruiters.com/LinkedIn3/744000166069249",
+"detected_at": "2026-12-08 16:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Sunnyvale, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "smartrecruiters",
+"id": "sr:LinkedIn3:744000166069249",
+"_ts": 1796765202
 }
 ]
