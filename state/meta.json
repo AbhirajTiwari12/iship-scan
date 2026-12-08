@@ -5817,7 +5817,7 @@
 "greenhouse:auctane": 21,
 "greenhouse:cribl": 10,
 "greenhouse:hankooktireamericacorp": 18,
-"greenhouse:lucidbots": 17,
+"greenhouse:lucidbots": 18,
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
 "greenhouse:xai": 131,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796742117,
 "last_run": {
-"boards": 906,
-"duration_s": 209.9,
+"boards": 5109,
+"duration_s": 373.7,
 "errors": {
-"0": 31,
-"429": 287
+"0": 6,
+"404": 1,
+"429": 984
 },
 "excluded_citizen_only": 0,
-"failed": 318,
+"failed": 991,
 "immediate": 1,
-"interns": 3252,
-"jobs": 56499,
-"new_alerts": 2,
-"ok": 588,
-"ran_at": "2026-12-08 10:45 ET",
-"throttled": 318,
+"interns": 8790,
+"jobs": 185623,
+"new_alerts": 5,
+"ok": 4118,
+"ran_at": "2026-12-08 10:55 ET",
+"throttled": 990,
 "top_boards": 407,
-"top_ok": 384,
-"tracked_intern_postings": 21579
+"top_ok": 392,
+"tracked_intern_postings": 21587
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6249,6 +6250,7 @@
 "barnes and thornburg|2l associate": 1796136203,
 "barr|civil engineer hybrid": 1796159412,
 "barr|engineer hybrid structural": 1796738812,
+"base power|engineering industrialization supplier": 1796745329,
 "bass pro shops|architecture design": 1796507293,
 "bass pro shops|big cedar lodge program": 1796738812,
 "bass pro shops|golf management pga": 1796411618,
@@ -6439,6 +6441,7 @@
 "cadence design systems|qtm": 1796067225,
 "cadence university|qtm": 1796071732,
 "cadence|qtm": 1796071732,
+"caesars entertainment|": 1796745329,
 "calico labs|cohorts genetics human imaging learning machine medical": 1796200361,
 "calico labs|design learning machine molecule": 1796200361,
 "calico labs|genomics learning machine": 1796200361,
@@ -6702,6 +6705,7 @@
 "deutsche bank|bangalore bits": 1796210448,
 "deutsche bank|bits pune": 1796210448,
 "dewberry|analyst gis": 1796299568,
+"dewberry|civil engineering": 1796745329,
 "dewberry|civil engineering site": 1796072381,
 "dewberry|engineering wastewater water": 1796693761,
 "diablo tools|ai automation creative diablo tools": 1796202102,
@@ -7478,6 +7482,7 @@
 "llnl|atmospheric earth energy graduate": 1796152669,
 "llnl|atmospheric earth energy undergraduate": 1796153155,
 "lnw|engineering software": 1796166108,
+"loblaw companies|analyst engineering pey student": 1796745329,
 "loblaw companies|pharmacy": 1796423303,
 "lockheed martin|ai chain intelligence supply": 1796428388,
 "lockheed martin|applications engineer": 1796200901,
@@ -8152,6 +8157,7 @@
 "renesas electronics|analog design": 1796693761,
 "renesas electronics|design mixed signal system": 1796742749,
 "renesas electronics|engineering product": 1796718041,
+"renesas electronics|equipment maintenance technician": 1796745329,
 "republic services|": 1796164462,
 "rescale|agentic ai solutions": 1796429146,
 "rescale|ai engineer software": 1796421610,
@@ -9116,5 +9122,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 497
+"sweep_n": 498
 }
