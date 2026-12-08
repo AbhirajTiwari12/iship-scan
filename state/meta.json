@@ -5802,7 +5802,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 85,
-"ashby:cursor": 115,
+"ashby:cursor": 116,
 "ashby:limble": 19,
 "ashby:the-robotics-company": 20,
 "greenhouse:abnormalsecurity": 15,
@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796693761,
 "last_run": {
-"boards": 5112,
-"duration_s": 319.7,
+"boards": 908,
+"duration_s": 197.2,
 "errors": {
-"0": 28,
-"404": 2,
-"429": 1038
+"0": 51,
+"404": 1,
+"429": 310
 },
 "excluded_citizen_only": 0,
-"failed": 1068,
-"immediate": 3,
-"interns": 8652,
-"jobs": 183420,
-"new_alerts": 5,
-"ok": 4044,
-"ran_at": "2026-12-07 21:23 ET",
-"throttled": 1066,
+"failed": 362,
+"immediate": 0,
+"interns": 3131,
+"jobs": 55085,
+"new_alerts": 0,
+"ok": 546,
+"ran_at": "2026-12-07 21:28 ET",
+"throttled": 361,
 "top_boards": 408,
-"top_ok": 367,
+"top_ok": 359,
 "tracked_intern_postings": 21020
 },
 "sigs": {
