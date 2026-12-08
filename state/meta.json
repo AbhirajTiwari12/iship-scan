@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 907,
-"duration_s": 199.7,
+"boards": 908,
+"duration_s": 186.8,
 "errors": {
-"0": 49,
-"429": 304
+"0": 55,
+"429": 317
 },
-"excluded_citizen_only": 0,
-"failed": 353,
-"immediate": 0,
-"interns": 3060,
-"jobs": 55367,
-"new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-08 00:51 ET",
-"throttled": 353,
+"excluded_citizen_only": 1,
+"failed": 372,
+"immediate": 2,
+"interns": 2996,
+"jobs": 54769,
+"new_alerts": 3,
+"ok": 536,
+"ran_at": "2026-12-08 01:00 ET",
+"throttled": 372,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 21133
+"top_ok": 355,
+"tracked_intern_postings": 21139
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6111,6 +6111,7 @@
 "armadin|frontend member staff technical": 1796274326,
 "armanino|business century city management": 1796662982,
 "arm|cpu devops verification": 1796376761,
+"arm|developer directx": 1796709615,
 "asml|ai computational science": 1796083678,
 "asml|ai computational science source virtual": 1796074175,
 "asml|alignment competency engineer metrology optical": 1796698850,
@@ -7516,6 +7517,7 @@
 "merck|ai based cell data future genome lab program sciences sequencing single talent wet": 1796411618,
 "merck|ai based cellular data future genome lab model program sciences systems talent wet": 1796411618,
 "merqube|engineering financial": 1796693761,
+"meta|advanced ai embodied labs manufacturing reality": 1796709615,
 "meta|advanced ai embodied manufacturing": 1796693761,
 "meta|agentic multimodal post research scientist training": 1796095828,
 "meta|agentic phd policy research robot scientist": 1796376761,
@@ -7898,6 +7900,7 @@
 "patientpoint|data engineer governance": 1796073584,
 "paypal|engineer software": 1796384995,
 "pbk architects|architectural collegiate": 1796305108,
+"pdt partners|phd postdoctoral quantitative research": 1796709615,
 "peak energy|design mechanical": 1796586270,
 "pella|engineer plant process": 1796076870,
 "penn state university|controls estimation navigation": 1796238325,
@@ -7987,6 +7990,7 @@
 "qts data centers|devops engineering software": 1796207605,
 "qts|analytics delivery process team technology": 1796134482,
 "qts|devops engineering software": 1796134482,
+"qualcomm|embedded engineer hardware python systems": 1796709615,
 "qualitest|ai center data excellence": 1796256397,
 "quality technology services|devops engineering software": 1796305108,
 "r e mason|it opportunity part student time": 1796202102,
@@ -8975,5 +8979,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 456
+"sweep_n": 457
 }
