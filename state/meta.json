@@ -5813,7 +5813,7 @@
 "greenhouse:hankooktireamericacorp": 14,
 "greenhouse:lucidbots": 14,
 "greenhouse:shein": 26,
-"greenhouse:udemy": 91,
+"greenhouse:udemy": 92,
 "greenhouse:xai": 114,
 "workable:twgai": 10,
 "workday:23andme|wd5|23": 6,
@@ -5852,24 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 906,
-"duration_s": 210.2,
+"boards": 908,
+"duration_s": 208.2,
 "errors": {
-"0": 38,
-"429": 303
+"0": 53,
+"404": 1,
+"429": 304
 },
 "excluded_citizen_only": 0,
-"failed": 341,
-"immediate": 0,
-"interns": 3080,
-"jobs": 55796,
-"new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-07 22:56 ET",
-"throttled": 341,
-"top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 21081
+"failed": 358,
+"immediate": 2,
+"interns": 3005,
+"jobs": 55108,
+"new_alerts": 2,
+"ok": 550,
+"ran_at": "2026-12-07 23:05 ET",
+"throttled": 357,
+"top_boards": 408,
+"top_ok": 360,
+"tracked_intern_postings": 21088
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6132,6 +6133,7 @@
 "asml|efficiency engineer operational": 1796169894,
 "asml|electrical engineer": 1796074545,
 "asml|engineer euv metrology optical": 1796231184,
+"asml|engineer factory quality": 1796702713,
 "asml|engineer field service": 1796694511,
 "asml|engineer firmware": 1796151086,
 "asml|engineer industrial mechanical": 1796068667,
@@ -8821,6 +8823,7 @@
 "vertex pharmaceuticals|biometrics evidence real world": 1796669241,
 "vertex pharmaceuticals|programming statistical": 1796669883,
 "vertiv|engineering software": 1796329048,
+"viasat|cybersecurity engineer software": 1796702713,
 "vibrantz technologies|business intelligence": 1796202818,
 "viega|creative design graphic marketing technology": 1796507293,
 "virtu financial|analyst operations trading": 1796445967,
@@ -8964,5 +8967,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 448
+"sweep_n": 449
 }
