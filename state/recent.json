@@ -72369,5 +72369,43 @@
 "source": "smartrecruiters",
 "id": "sr:LinkedIn3:744000166069249",
 "_ts": 1796765202
+},
+{
+"role_title": "GE Vernova - Schenectady Manufacturing Internship - Summer 2027",
+"company": "GE Vernova",
+"posted_at": "2026-12-08 16:36 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5052674?s=gh-internships-2027",
+"detected_at": "2026-12-08 16:36 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Schenectady",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5052674",
+"_ts": 1796765795
+},
+{
+"role_title": "Engineering Intern",
+"company": "Veolia",
+"posted_at": "2026-12-08 16:22 ET",
+"link": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166068999",
+"detected_at": "2026-12-08 16:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "West Orange, TX, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:VeoliaEnvironnementSA:744000166068999",
+"_ts": 1796765795
 }
 ]

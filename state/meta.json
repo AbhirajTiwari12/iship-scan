@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796763667,
 "last_run": {
-"boards": 912,
-"duration_s": 188.5,
+"boards": 5114,
+"duration_s": 351.8,
 "errors": {
-"0": 29,
-"429": 308
+"0": 28,
+"429": 933
 },
 "excluded_citizen_only": 0,
-"failed": 337,
+"failed": 961,
 "immediate": 1,
-"interns": 3251,
-"jobs": 56267,
-"new_alerts": 1,
-"ok": 575,
-"ran_at": "2026-12-08 16:26 ET",
-"throttled": 337,
+"interns": 8703,
+"jobs": 185591,
+"new_alerts": 2,
+"ok": 4153,
+"ran_at": "2026-12-08 16:36 ET",
+"throttled": 961,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 21987
+"top_ok": 370,
+"tracked_intern_postings": 21994
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6996,6 +6996,7 @@
 "ge vernova|engineer field": 1796412616,
 "ge vernova|ge lean materials vernova": 1796713056,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
+"ge vernova|ge manufacturing schenectady vernova": 1796765795,
 "ge vernova|itr operations services": 1796669883,
 "ge vernova|services": 1796120921,
 "ge vernova|sourcing strategic": 1796653709,
@@ -9099,7 +9100,7 @@
 "veolia|d r": 1796421610,
 "veolia|engineer manufacturing software": 1796693761,
 "veolia|engineer mechanical": 1796065580,
-"veolia|engineering": 1796764683,
+"veolia|engineering": 1796765795,
 "veolia|engineering field": 1796693761,
 "veolia|engineering process": 1796149432,
 "veolia|engineering project": 1796757795,
@@ -9290,5 +9291,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 521
+"sweep_n": 522
 }
