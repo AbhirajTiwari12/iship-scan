@@ -63667,5 +63667,43 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017287546",
 "_ts": 1796693761
+},
+{
+"role_title": "Controls and Instrumentation Engineer Intern",
+"company": "Amentum",
+"posted_at": "2026-12-07 20:41 ET (first seen)",
+"link": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-MI-Detroit/Controls-and-Instrumentation-Engineer-Intern_R0177315",
+"detected_at": "2026-12-07 20:41 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Embedded/Firmware",
+"location": "US-MI-Detroit",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 60,
+"source": "workday",
+"id": "wd:pae:amentum_careers:R0177315",
+"_ts": 1796694095
+},
+{
+"role_title": "Summer 2027 Internship - Technology - Software Engineering",
+"company": "Ally Bank",
+"posted_at": "2026-12-06",
+"link": "https://ally.wd1.myworkdayjobs.com/en-US/ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501",
+"detected_at": "2026-12-07 20:41 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Charlotte, NC +1",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:speedyapply",
+"id": "fd:speedyapply:/ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501",
+"_ts": 1796694095
 }
 ]
