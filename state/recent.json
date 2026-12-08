@@ -71343,5 +71343,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166046319",
 "_ts": 1796759442
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Amazon",
+"posted_at": "2026-12-08",
+"link": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
+"detected_at": "2026-12-08 14:57 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "San Francisco, California, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "amazon",
+"id": "amzn:10622155",
+"_ts": 1796759827
+},
+{
+"role_title": "Finance Robotic Process Automation Intern",
+"company": "HP",
+"posted_at": "2026-12-08 14:57 ET (first seen)",
+"link": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Finance-Robotic-Process-Automation-Intern_UNI5132",
+"detected_at": "2026-12-08 14:57 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Embedded/Firmware",
+"location": "Tlaquepaque, Jalisco, Mexico",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:hp:ExternalCareerSite:UNI5132",
+"_ts": 1796759827
 }
 ]

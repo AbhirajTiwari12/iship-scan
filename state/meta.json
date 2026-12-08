@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 99,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 100,
 "ashby:cursor": 124,
 "ashby:limble": 23,
 "ashby:the-robotics-company": 20,
@@ -5855,25 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796758294,
 "last_run": {
-"boards": 4919,
-"duration_s": 380.6,
+"boards": 909,
+"duration_s": 204.0,
 "errors": {
-"0": 16,
-"404": 2,
-"429": 826
+"0": 297,
+"404": 1,
+"429": 59
 },
 "excluded_citizen_only": 0,
-"failed": 844,
-"immediate": 4,
-"interns": 8727,
-"jobs": 184749,
-"new_alerts": 10,
-"ok": 4075,
-"ran_at": "2026-12-08 14:50 ET",
-"throttled": 842,
+"failed": 357,
+"immediate": 2,
+"interns": 2329,
+"jobs": 53687,
+"new_alerts": 2,
+"ok": 552,
+"ran_at": "2026-12-08 14:57 ET",
+"throttled": 356,
 "top_boards": 407,
-"top_ok": 383,
-"tracked_intern_postings": 21891
+"top_ok": 396,
+"tracked_intern_postings": 21894
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6018,7 +6018,7 @@
 "amazon|admin engineer robotics system": 1796337675,
 "amazon|developer engineer software": 1796081814,
 "amazon|engineer software": 1796373442,
-"amazon|engineering software": 1796759442,
+"amazon|engineering software": 1796759827,
 "ambiq|analog": 1796753994,
 "ambiq|engineer verification": 1796429146,
 "amcor|building engineering systems": 1796159980,
@@ -7179,6 +7179,7 @@
 "hpe university|engineering systems": 1796720373,
 "hp|agentic ai focus insight marketing portfolio product strategy": 1796331405,
 "hp|analysis engineering fluidics group modeling thermal": 1796436162,
+"hp|automation finance process robotic": 1796759827,
 "hp|engineering hp hps roles solutions technical": 1796696205,
 "hp|engineering imaging print roles software": 1796353455,
 "hp|engineering personal systems": 1796086198,
