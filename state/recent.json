@@ -64902,5 +64902,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/greenhouse-asm-5071807101",
 "_ts": 1796699205
+},
+{
+"role_title": "Software Engineering Internship, vsActual",
+"company": "Smartsheet Job Ads",
+"posted_at": "2026-12-08",
+"link": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760",
+"detected_at": "2026-12-07 22:10 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Bellevue, WA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:applyguy",
+"id": "fd:applyguy:9e99c7ed-f80b-4036-beaf-72007da5d601",
+"_ts": 1796699402
+},
+{
+"role_title": "Software Engineering Internship, Find Team",
+"company": "Smartsheet Job Ads",
+"posted_at": "2026-12-07",
+"link": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460665",
+"detected_at": "2026-12-07 22:10 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Bellevue, WA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:applyguy",
+"id": "fd:applyguy:c3c29e55-29ff-4181-91ee-4405b4c27b53",
+"_ts": 1796699402
 }
 ]
