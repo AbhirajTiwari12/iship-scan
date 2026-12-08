@@ -5810,7 +5810,7 @@
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 21,
 "greenhouse:cribl": 10,
-"greenhouse:hankooktireamericacorp": 16,
+"greenhouse:hankooktireamericacorp": 17,
 "greenhouse:lucidbots": 14,
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
@@ -5852,22 +5852,22 @@
 "last_digest": 1796698850,
 "last_run": {
 "boards": 906,
-"duration_s": 190.3,
+"duration_s": 192.0,
 "errors": {
-"0": 30,
-"429": 299
+"0": 47,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 329,
-"immediate": 1,
-"interns": 3247,
-"jobs": 56300,
-"new_alerts": 1,
-"ok": 577,
-"ran_at": "2026-12-08 06:18 ET",
-"throttled": 329,
+"failed": 362,
+"immediate": 0,
+"interns": 3094,
+"jobs": 55015,
+"new_alerts": 0,
+"ok": 544,
+"ran_at": "2026-12-08 06:39 ET",
+"throttled": 362,
 "top_boards": 407,
-"top_ok": 369,
+"top_ok": 356,
 "tracked_intern_postings": 21276
 },
 "sigs": {
@@ -9000,5 +9000,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 479
+"sweep_n": 480
 }
