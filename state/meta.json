@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796769114,
 "last_run": {
-"boards": 912,
-"duration_s": 191.9,
+"boards": 5115,
+"duration_s": 317.8,
 "errors": {
-"0": 49,
-"429": 308
+"0": 26,
+"429": 1054
 },
-"excluded_citizen_only": 0,
-"failed": 357,
+"excluded_citizen_only": 1,
+"failed": 1080,
 "immediate": 2,
-"interns": 3217,
-"jobs": 55301,
-"new_alerts": 11,
-"ok": 555,
-"ran_at": "2026-12-08 17:55 ET",
-"throttled": 357,
+"interns": 8631,
+"jobs": 183282,
+"new_alerts": 4,
+"ok": 4035,
+"ran_at": "2026-12-08 17:58 ET",
+"throttled": 1080,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 22087
+"top_ok": 372,
+"tracked_intern_postings": 22095
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5992,7 +5992,7 @@
 "aires|application it support": 1796202102,
 "airgas|process weld": 1796058959,
 "aj bell|apprenticeship degree development software": 1796312640,
-"albertsons|graduate pharmacy": 1796698643,
+"albertsons|graduate pharmacy": 1796770717,
 "albertsons|pharmacy student": 1796330466,
 "alcami|calibration": 1796693761,
 "alexion|business execution planning strategic": 1796416736,
@@ -6001,6 +6001,7 @@
 "alfa laval|ai digital engineering market support transformation": 1796324767,
 "alfa laval|automation engineer hss": 1796137326,
 "alice + olivia|d fabric r": 1796415094,
+"allegion|distribution engineering opex": 1796770717,
 "allison transmission|engineering product": 1796248580,
 "allstate insurance|allstate foundation": 1796056686,
 "allstate insurance|analytics data management supply": 1796748629,
@@ -7055,6 +7056,7 @@
 "general motors|architecture fellow platform principal robotics": 1796250846,
 "general motors|automated development driving enabled research simulation": 1796083858,
 "general motors|automated development driving enabled research simulation vehicles": 1796063947,
+"general motors|engineer environmental": 1796770717,
 "genscript|control qc quality": 1796316735,
 "gentex|design ui ux": 1796424894,
 "gentex|packaging": 1796424894,
@@ -8134,6 +8136,7 @@
 "parsons|engineering structural": 1796170330,
 "parspec|application engineer": 1796693761,
 "patientpoint|data engineer governance": 1796073584,
+"payments|3 cyber security": 1796770717,
 "paypal|engineer software": 1796384995,
 "pbk architects|architectural collegiate": 1796305108,
 "pdt partners|phd postdoctoral quantitative research": 1796709615,
@@ -8576,6 +8579,7 @@
 "schneider electric|digital security": 1796180967,
 "schweitzer engineering laboratories|application engineering": 1796150547,
 "scor|data science": 1796053358,
+"scout ai|embedded engineer software": 1796770717,
 "seattle sounders fc|educational fc performance reign": 1796076870,
 "seaworldentertainment|it technician": 1796084464,
 "semianalysis|ai tokenomics": 1796591814,
@@ -9322,5 +9326,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 527
+"sweep_n": 528
 }
