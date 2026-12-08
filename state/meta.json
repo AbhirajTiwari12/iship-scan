@@ -5810,7 +5810,7 @@
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 21,
 "greenhouse:cribl": 10,
-"greenhouse:hankooktireamericacorp": 14,
+"greenhouse:hankooktireamericacorp": 15,
 "greenhouse:lucidbots": 14,
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
@@ -5835,7 +5835,7 @@
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:msd|wd5|searchjobs": 6,
-"workday:nasdaq|wd1|Global_External_Site": 5,
+"workday:nasdaq|wd1|Global_External_Site": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
 "workday:ngc|wd1|Northrop_Grumman_External_Site": 6,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 29,
@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 907,
-"duration_s": 208.3,
+"boards": 906,
+"duration_s": 197.5,
 "errors": {
-"0": 44,
-"429": 302
+"0": 38,
+"429": 309
 },
 "excluded_citizen_only": 0,
-"failed": 346,
-"immediate": 1,
-"interns": 3096,
-"jobs": 55546,
-"new_alerts": 1,
-"ok": 561,
-"ran_at": "2026-12-08 05:50 ET",
-"throttled": 346,
+"failed": 347,
+"immediate": 0,
+"interns": 3109,
+"jobs": 55511,
+"new_alerts": 0,
+"ok": 559,
+"ran_at": "2026-12-08 06:09 ET",
+"throttled": 347,
 "top_boards": 407,
-"top_ok": 368,
-"tracked_intern_postings": 21271
+"top_ok": 369,
+"tracked_intern_postings": 21272
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9000,5 +9000,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 477
+"sweep_n": 478
 }
