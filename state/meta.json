@@ -5853,25 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796758294,
 "last_run": {
-"boards": 4923,
-"duration_s": 332.2,
+"boards": 913,
+"duration_s": 191.6,
 "errors": {
-"0": 22,
-"404": 1,
-"429": 858
+"0": 42,
+"429": 307
 },
 "excluded_citizen_only": 0,
-"failed": 881,
-"immediate": 0,
-"interns": 8637,
-"jobs": 183574,
-"new_alerts": 5,
-"ok": 4042,
-"ran_at": "2026-12-08 15:19 ET",
-"throttled": 880,
+"failed": 349,
+"immediate": 1,
+"interns": 3075,
+"jobs": 55689,
+"new_alerts": 1,
+"ok": 564,
+"ran_at": "2026-12-08 15:25 ET",
+"throttled": 349,
 "top_boards": 407,
-"top_ok": 374,
-"tracked_intern_postings": 21924
+"top_ok": 366,
+"tracked_intern_postings": 21925
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7686,6 +7685,7 @@
 "merck|ai based cellular data future genome lab model program sciences systems talent wet": 1796411618,
 "merck|automation bachelors biopharmaceutical biotechnology chemometrics data engineering master or science services": 1796747585,
 "merck|biomedical bsc chemical chemistry engineering life msc or pharmaceutical sciences solutions technology": 1796747585,
+"mercury|engineering software": 1796761527,
 "merqube|engineering financial": 1796693761,
 "meta|advanced ai embodied labs manufacturing reality": 1796709615,
 "meta|advanced ai embodied manufacturing": 1796693761,

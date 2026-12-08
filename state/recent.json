@@ -71628,5 +71628,24 @@
 "source": "greenhouse",
 "id": "gh:langanengineeringandenvironmentalservicesllc:4530607009",
 "_ts": 1796761192
+},
+{
+"role_title": "Software Engineering Intern - Summer 2027",
+"company": "Mercury",
+"posted_at": "2026-12-08 15:22 ET",
+"link": "https://job-boards.greenhouse.io/mercury/jobs/6284031004",
+"detected_at": "2026-12-08 15:25 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "SWE",
+"location": "New York, NY or San Francisco, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 98,
+"source": "greenhouse",
+"id": "gh:mercury:6284031004",
+"_ts": 1796761527
 }
 ]
