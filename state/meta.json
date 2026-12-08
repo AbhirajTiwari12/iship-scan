@@ -5856,23 +5856,23 @@
 "last_digest": 1796753169,
 "last_run": {
 "boards": 908,
-"duration_s": 200.8,
+"duration_s": 213.9,
 "errors": {
-"0": 280,
-"429": 111
+"0": 333,
+"429": 27
 },
 "excluded_citizen_only": 0,
-"failed": 391,
+"failed": 360,
 "immediate": 1,
-"interns": 2244,
-"jobs": 52617,
+"interns": 2329,
+"jobs": 53475,
 "new_alerts": 1,
-"ok": 517,
-"ran_at": "2026-12-08 13:09 ET",
-"throttled": 391,
+"ok": 548,
+"ran_at": "2026-12-08 13:16 ET",
+"throttled": 360,
 "top_boards": 407,
-"top_ok": 373,
-"tracked_intern_postings": 21767
+"top_ok": 394,
+"tracked_intern_postings": 21776
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7105,6 +7105,7 @@
 "hilb|casualty property": 1796567654,
 "hilb|retirement services": 1796663676,
 "hitachi|ai developer productivity software tooling": 1796747394,
+"hitachi|component engineering": 1796753776,
 "hitachi|engineer manufacturing": 1796747394,
 "hitachi|planner project": 1796747394,
 "hntb|architect": 1796268549,

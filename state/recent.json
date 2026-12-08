@@ -70336,5 +70336,24 @@
 "source": "workday",
 "id": "wd:bdx:EXTERNAL_CAREER_SITE_USA:R-562242",
 "_ts": 1796753374
+},
+{
+"role_title": "Intern - Component Engineering",
+"company": "Hitachi",
+"posted_at": "2026-12-08 13:16 ET (first seen)",
+"link": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Pittsburgh-Pennsylvania-United-States/Intern---Component-Engineering_R0149585",
+"detected_at": "2026-12-08 13:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Pittsburgh, Pennsylvania, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:hitachi:hitachi:R0149585",
+"_ts": 1796753776
 }
 ]
