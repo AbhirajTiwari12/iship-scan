@@ -64826,5 +64826,24 @@
 "source": "oracle",
 "id": "or:ejwl:CX:26159774",
 "_ts": 1796697985
+},
+{
+"role_title": "Pharmacy Graduate Intern",
+"company": "Albertsons",
+"posted_at": "2026-12-08",
+"link": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/801481",
+"detected_at": "2026-12-07 21:57 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Peoria, AZ, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "MS",
+"score": 41,
+"source": "oracle",
+"id": "or:eofd:CX_1001:801481",
+"_ts": 1796698643
 }
 ]
