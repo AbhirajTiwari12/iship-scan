@@ -70431,5 +70431,24 @@
 "source": "smartrecruiters",
 "id": "sr:VeoliaEnvironnementSA:744000166041674",
 "_ts": 1796753994
+},
+{
+"role_title": "Engineering Internship",
+"company": "ROCKWOOL Group",
+"posted_at": "2026-12-08 13:27 ET (first seen)",
+"link": "https://rockwoolgroup.wd3.myworkdayjobs.com/ROCKWOOL/job/Ranson-West-Virginia/Engineering-Internship_R0037195",
+"detected_at": "2026-12-08 13:27 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Ranson, West Virginia",
+"dc_area": "VA/MD",
+"eligibility": "OK",
+"level": "",
+"score": 36,
+"source": "workday",
+"id": "wd:rockwoolgroup:ROCKWOOL:R0037195",
+"_ts": 1796754434
 }
 ]

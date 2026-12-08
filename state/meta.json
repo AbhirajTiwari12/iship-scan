@@ -5855,24 +5855,24 @@
 "fails_v": 2,
 "last_digest": 1796753169,
 "last_run": {
-"boards": 5110,
-"duration_s": 426.1,
+"boards": 4917,
+"duration_s": 327.6,
 "errors": {
-"0": 26,
-"429": 983
+"0": 31,
+"429": 879
 },
-"excluded_citizen_only": 1,
-"failed": 1009,
+"excluded_citizen_only": 0,
+"failed": 910,
 "immediate": 0,
-"interns": 8619,
-"jobs": 184762,
-"new_alerts": 4,
-"ok": 4101,
-"ran_at": "2026-12-08 13:19 ET",
-"throttled": 1009,
+"interns": 8448,
+"jobs": 182352,
+"new_alerts": 1,
+"ok": 4007,
+"ran_at": "2026-12-08 13:27 ET",
+"throttled": 910,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 21783
+"top_ok": 365,
+"tracked_intern_postings": 21789
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8359,6 +8359,7 @@
 "rockwell automation|engineering": 1796738622,
 "rockwell automation|engineering hardware motion power": 1796063363,
 "rockwellautomation|dec embedded engineer jun software": 1796549136,
+"rockwool|engineering": 1796754434,
 "rodriguez services|engineer full software stack": 1796152669,
 "rolls royce|electrical": 1796282917,
 "rolls royce|information isso officer security system": 1796231184,
@@ -9205,5 +9206,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 508
+"sweep_n": 509
 }
