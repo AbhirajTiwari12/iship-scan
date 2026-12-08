@@ -66023,5 +66023,24 @@
 "source": "workday",
 "id": "wd:nvidia:nvidiaexternalcareersite:JR2029396",
 "_ts": 1796730478
+},
+{
+"role_title": "Product Marketing Manager for Local AI MBA Intern, Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-08 06:51 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Marketing-Manager-for-Local-AI-MBA-Intern--Summer-2027_JR2029396",
+"detected_at": "2026-12-08 06:51 ET",
+"priority": "DIGEST",
+"group": 0,
+"tier": "A",
+"category": "AI/ML",
+"location": "US, CA, Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "MBA",
+"score": 91,
+"source": "workday",
+"id": "wd:nvidia:NVIDIAExternalCareerSite:JR2029396",
+"_ts": 1796730681
 }
 ]
