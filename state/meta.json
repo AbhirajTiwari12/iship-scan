@@ -5808,7 +5808,7 @@
 "greenhouse:abnormalsecurity": 15,
 "greenhouse:amca": 10,
 "greenhouse:apolloio": 24,
-"greenhouse:auctane": 20,
+"greenhouse:auctane": 21,
 "greenhouse:cribl": 10,
 "greenhouse:hankooktireamericacorp": 14,
 "greenhouse:lucidbots": 14,
@@ -5836,7 +5836,7 @@
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:msd|wd5|searchjobs": 6,
-"workday:nasdaq|wd1|Global_External_Site": 2,
+"workday:nasdaq|wd1|Global_External_Site": 4,
 "workday:ncino|wd5|nCinoCareers": 6,
 "workday:ngc|wd1|Northrop_Grumman_External_Site": 6,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 29,
@@ -5852,24 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 907,
-"duration_s": 199.9,
+"boards": 5111,
+"duration_s": 321.0,
 "errors": {
-"0": 56,
-"429": 309
+"0": 34,
+"403": 1,
+"429": 1012
 },
 "excluded_citizen_only": 0,
-"failed": 365,
+"failed": 1047,
 "immediate": 0,
-"interns": 3031,
-"jobs": 54913,
-"new_alerts": 0,
-"ok": 542,
-"ran_at": "2026-12-08 02:46 ET",
-"throttled": 365,
+"interns": 8583,
+"jobs": 183826,
+"new_alerts": 1,
+"ok": 4064,
+"ran_at": "2026-12-08 03:08 ET",
+"throttled": 1046,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 21194
+"top_ok": 364,
+"tracked_intern_postings": 21198
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8575,6 +8576,7 @@
 "tactile medical|digital engineer firmware": 1796429146,
 "tactile medical|engineer salesforce software": 1796429146,
 "tactile medical|payer relations": 1796463464,
+"takeda|data engineer process": 1796717309,
 "takeda|data engineer process program": 1796693761,
 "takeda|dmpk learning machine program quantitative": 1796305108,
 "talentmanagementsolution|engineer software": 1796080880,
@@ -8990,5 +8992,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 464
+"sweep_n": 466
 }

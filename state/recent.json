@@ -65757,5 +65757,24 @@
 "source": "feed:trakker-hardware",
 "id": "fd:trakker-hardware:18731906",
 "_ts": 1796715815
+},
+{
+"role_title": "Process Data Engineer Intern",
+"company": "Takeda",
+"posted_at": "2026-12-06 19:00 ET",
+"link": "https://go.vansh.nyc/1UP",
+"detected_at": "2026-12-08 03:08 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Lexington, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:vansh",
+"id": "fd:vansh:c2742b71-b514-44cb-8683-3ea7452dde62",
+"_ts": 1796717309
 }
 ]
