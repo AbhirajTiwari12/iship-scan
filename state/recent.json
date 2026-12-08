@@ -65472,5 +65472,24 @@
 "source": "oracle",
 "id": "or:eppr:CX_2:201099",
 "_ts": 1796706789
+},
+{
+"role_title": "Intern, Generative AI Software Engineer",
+"company": "Samsung",
+"posted_at": "2026-12-08 00:35 ET",
+"link": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+"detected_at": "2026-12-08 00:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "San Jose, California, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "greenhouse",
+"id": "gh:samsungsemiconductor:8227801003",
+"_ts": 1796708257
 }
 ]
