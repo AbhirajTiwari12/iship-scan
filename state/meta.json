@@ -5836,7 +5836,6 @@
 "workday:marmon|wd501|Marmon_MSIP_Internships": 15,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
-"workday:nasdaq|wd1|Global_External_Site": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
 "workday:ngc|wd1|Northrop_Grumman_External_Site": 6,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 46,
@@ -5850,26 +5849,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796758294,
+"last_digest": 1796763667,
 "last_run": {
-"boards": 913,
-"duration_s": 191.3,
+"boards": 912,
+"duration_s": 202.8,
 "errors": {
-"0": 50,
-"429": 310
+"0": 52,
+"429": 298
 },
 "excluded_citizen_only": 0,
-"failed": 360,
+"failed": 350,
 "immediate": 0,
-"interns": 3084,
-"jobs": 55240,
-"new_alerts": 5,
-"ok": 553,
-"ran_at": "2026-12-08 15:57 ET",
-"throttled": 360,
+"interns": 3155,
+"jobs": 55518,
+"new_alerts": 1,
+"ok": 562,
+"ran_at": "2026-12-08 16:01 ET",
+"throttled": 350,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 21956
+"top_ok": 367,
+"tracked_intern_postings": 21957
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9071,6 +9070,7 @@
 "veolia environnement|field service technologies water": 1796150726,
 "veolia environnement|production technologies water": 1796693761,
 "veolia environnement|quality": 1796693761,
+"veolia environnement|support technologies territory water": 1796763667,
 "veolia|": 1796693761,
 "veolia|apprentice field representative service": 1796075264,
 "veolia|assemblies engineering": 1796349603,
