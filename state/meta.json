@@ -5815,7 +5815,7 @@
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
 "greenhouse:xai": 114,
-"workable:twgai": 14,
+"workable:twgai": 15,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5851,24 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796731261,
 "last_run": {
-"boards": 906,
-"duration_s": 188.2,
+"boards": 5111,
+"duration_s": 358.4,
 "errors": {
-"0": 51,
-"429": 306
+"0": 31,
+"404": 1,
+"429": 1040
 },
 "excluded_citizen_only": 0,
-"failed": 357,
-"immediate": 0,
-"interns": 3070,
-"jobs": 55056,
-"new_alerts": 1,
-"ok": 549,
-"ran_at": "2026-12-08 07:53 ET",
-"throttled": 357,
+"failed": 1072,
+"immediate": 3,
+"interns": 8578,
+"jobs": 183147,
+"new_alerts": 4,
+"ok": 4039,
+"ran_at": "2026-12-08 07:59 ET",
+"throttled": 1071,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 21295
+"top_ok": 367,
+"tracked_intern_postings": 21299
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7364,9 +7365,11 @@
 "lego|central execution sourcing student worker": 1796094725,
 "legrand|engineering quality": 1796080345,
 "legrand|maintenance tooling": 1796668891,
+"leidos|administration cybersecurity system": 1796734782,
 "leidos|ai engineering software": 1796166684,
 "leidos|architecture engineering marine naval": 1796403696,
 "leidos|aviation engineer software": 1796169894,
+"leidos|chief engineer": 1796734782,
 "leidos|consulting gas": 1796403696,
 "leidos|delivery engineering power": 1796187932,
 "leidos|design mechanical": 1796072381,
@@ -7374,6 +7377,7 @@
 "leidos|disaster it recovery specialist": 1796072381,
 "leidos|engineer integration software systems": 1796713453,
 "leidos|engineer missile systems": 1796424156,
+"leidos|engineer systems": 1796734782,
 "leidos|execution migration": 1796713453,
 "leidos|gas utilities": 1796403696,
 "leidos|generation power": 1796403696,
@@ -8035,6 +8039,7 @@
 "ralliant|engineering manufacturing process": 1796075807,
 "ralliant|engineering platform software": 1796074175,
 "ralliant|engineering software": 1796397793,
+"ramboll|air quality": 1796734782,
 "ramboll|engineering environmental science": 1796228343,
 "rambus|engineering system validation": 1796064866,
 "rave aerospace|analytics engineering": 1796693761,
@@ -9005,5 +9010,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 485
+"sweep_n": 486
 }
