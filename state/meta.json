@@ -5856,23 +5856,23 @@
 "last_digest": 1796753169,
 "last_run": {
 "boards": 908,
-"duration_s": 208.1,
+"duration_s": 176.1,
 "errors": {
-"0": 38,
-"429": 307
+"0": 48,
+"429": 312
 },
-"excluded_citizen_only": 1,
-"failed": 345,
-"immediate": 2,
-"interns": 3123,
-"jobs": 55672,
-"new_alerts": 2,
-"ok": 563,
-"ran_at": "2026-12-08 13:32 ET",
-"throttled": 345,
+"excluded_citizen_only": 0,
+"failed": 360,
+"immediate": 1,
+"interns": 3050,
+"jobs": 55153,
+"new_alerts": 1,
+"ok": 548,
+"ran_at": "2026-12-08 13:36 ET",
+"throttled": 360,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 21797
+"top_ok": 357,
+"tracked_intern_postings": 21798
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7565,6 +7565,7 @@
 "louis dreyfus|change organisational": 1796034886,
 "lowe s|litigation undergraduate": 1796138890,
 "lpl financial|government relations": 1796738622,
+"lucid motors|ai realization strategy value": 1796754979,
 "lucid motors|infrastructure it": 1796152309,
 "lux aeterna|engineering ground operations software": 1796424156,
 "m and t bank|banking business corporate program": 1796738622,

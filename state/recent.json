@@ -70488,5 +70488,24 @@
 "source": "workday",
 "id": "wd:dtna:dtna_affiliate:DT-20805",
 "_ts": 1796754765
+},
+{
+"role_title": "Intern, AI Strategy and Value Realization, Summer 2027",
+"company": "Lucid Motors",
+"posted_at": "2026-12-08 13:35 ET",
+"link": "https://lucidmotors.com/careers/search/5290807007?gh_jid=5290807007",
+"detected_at": "2026-12-08 13:36 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Newark, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "greenhouse",
+"id": "gh:lucidmotors:5290807007",
+"_ts": 1796754979
 }
 ]
