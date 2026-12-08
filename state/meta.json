@@ -5852,23 +5852,23 @@
 "last_digest": 1796698850,
 "last_run": {
 "boards": 907,
-"duration_s": 193.5,
+"duration_s": 208.3,
 "errors": {
-"0": 300,
-"429": 75
+"0": 44,
+"429": 302
 },
 "excluded_citizen_only": 0,
-"failed": 375,
-"immediate": 0,
-"interns": 2267,
-"jobs": 53096,
-"new_alerts": 0,
-"ok": 532,
-"ran_at": "2026-12-08 05:41 ET",
-"throttled": 375,
+"failed": 346,
+"immediate": 1,
+"interns": 3096,
+"jobs": 55546,
+"new_alerts": 1,
+"ok": 561,
+"ran_at": "2026-12-08 05:50 ET",
+"throttled": 346,
 "top_boards": 407,
-"top_ok": 379,
-"tracked_intern_postings": 21268
+"top_ok": 368,
+"tracked_intern_postings": 21271
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5877,6 +5877,7 @@
 "a new leaf|analytics impact": 1796693761,
 "abbott|abbott operations program": 1796409090,
 "abbott|engineering": 1796725538,
+"abbott|science": 1796727030,
 "abbvie|agentic ai phd": 1796325346,
 "abbvie|ai analytical applications biologics d data ml r science": 1796229164,
 "abbvie|aims analytical biologics development research": 1796241026,
@@ -8999,5 +9000,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 476
+"sweep_n": 477
 }
