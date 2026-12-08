@@ -5855,24 +5855,24 @@
 "fails_v": 2,
 "last_digest": 1796753169,
 "last_run": {
-"boards": 908,
-"duration_s": 190.3,
+"boards": 5110,
+"duration_s": 333.8,
 "errors": {
-"0": 41,
-"429": 314
+"0": 29,
+"429": 1028
 },
 "excluded_citizen_only": 0,
-"failed": 355,
+"failed": 1057,
 "immediate": 1,
-"interns": 3067,
-"jobs": 55275,
-"new_alerts": 4,
-"ok": 553,
-"ran_at": "2026-12-08 13:42 ET",
-"throttled": 355,
+"interns": 8554,
+"jobs": 183718,
+"new_alerts": 5,
+"ok": 4053,
+"ran_at": "2026-12-08 13:46 ET",
+"throttled": 1057,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 21807
+"top_ok": 367,
+"tracked_intern_postings": 21812
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5891,6 +5891,7 @@
 "abbvie|bio chemistry cmc control drug manufacturing substance": 1796072381,
 "abbvie|biocmc chemistry control developability manufacturing": 1796407709,
 "abbvie|center excellence factors human": 1796665373,
+"abbvie|collaboration digital global knowledge management": 1796755571,
 "abbvie|combination device medical product quality": 1796751973,
 "abbvie|complex investigative models phd toxicology vitro": 1796667672,
 "abbvie|css customer solutions specialist": 1796693761,
@@ -7083,6 +7084,7 @@
 "hartford|ai management model risk": 1796156081,
 "hartford|charlotte data engineer program tech": 1796352149,
 "hartford|chicago data engineer program tech": 1796405901,
+"harvard university|associate development division faculty predoctoral research": 1796755571,
 "haskell|analytics system": 1796731993,
 "haskell|architecture": 1796415094,
 "healthcare|data science solventum": 1796693761,
@@ -7567,6 +7569,7 @@
 "louis dreyfus|change organisational": 1796034886,
 "lowe s|litigation undergraduate": 1796138890,
 "lpl financial|government relations": 1796738622,
+"lucid motors|ai engineering it": 1796755571,
 "lucid motors|ai governance strategy": 1796755159,
 "lucid motors|ai realization strategy value": 1796754979,
 "lucid motors|infrastructure it": 1796152309,
@@ -8301,6 +8304,7 @@
 "robert bosch venture capital|d diversity equity f global governance inclusion m recruiting": 1796130354,
 "robert bosch venture capital|data engineer": 1796198115,
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
+"robert bosch venture capital|diablo marketing npd technical tools": 1796755571,
 "robert bosch venture capital|engineer project purchasing": 1796655919,
 "robert bosch venture capital|engineering manufacturing operations": 1796414405,
 "robert bosch venture capital|engineering quality": 1796736516,
@@ -9034,6 +9038,7 @@
 "veolia|engineering field": 1796693761,
 "veolia|engineering process": 1796149432,
 "veolia|engineering project": 1796233808,
+"veolia|engineering projects": 1796755571,
 "veolia|engineering quality": 1796667083,
 "veolia|field representative service": 1796228808,
 "veolia|field service technologies water": 1796146428,
@@ -9215,5 +9220,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 509
+"sweep_n": 510
 }
