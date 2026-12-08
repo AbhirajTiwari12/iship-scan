@@ -68569,5 +68569,43 @@
 "source": "oracle",
 "id": "or:iadugs:CX_1001:2164",
 "_ts": 1796744159
+},
+{
+"role_title": "Systems Concepts and Design Intern (Summer 2027)",
+"company": "Draper",
+"posted_at": "2026-12-08 10:45 ET (first seen)",
+"link": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Concepts-and-Design-Intern--Summer-2027-_JR003219",
+"detected_at": "2026-12-08 10:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Cambridge, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:draper:Draper_Careers:JR003219",
+"_ts": 1796744718
+},
+{
+"role_title": "AI Engineering Intern",
+"company": "Crowe",
+"posted_at": "2026-12-08 10:45 ET (first seen)",
+"link": "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/AI-Engineering-Intern_R-51782",
+"detected_at": "2026-12-08 10:45 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "AI/ML",
+"location": "Chicago IL USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 62,
+"source": "workday",
+"id": "wd:crowe:external_careers:R-51782",
+"_ts": 1796744718
 }
 ]
