@@ -5820,7 +5820,7 @@
 "greenhouse:lucidbots": 14,
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
-"greenhouse:xai": 128,
+"greenhouse:xai": 129,
 "workable:twgai": 15,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5844,7 +5844,7 @@
 "workday:nasdaq|wd1|Global_External_Site": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
 "workday:ngc|wd1|Northrop_Grumman_External_Site": 6,
-"workday:ngc|wd1|northrop_grumman_restricted_site": 43,
+"workday:ngc|wd1|northrop_grumman_restricted_site": 44,
 "workday:parsons|wd5|search": 6,
 "workday:priceline|wd1|Priceline": 6,
 "workday:redfin|wd1|redfin_careers": 8,
@@ -5857,8 +5857,8 @@
 "fails_v": 2,
 "last_digest": 1796736882,
 "last_run": {
-"boards": 908,
-"duration_s": 48.4,
+"boards": 5110,
+"duration_s": 220.5,
 "errors": {
 "403": 1,
 "404": 1
@@ -5866,15 +5866,15 @@
 "excluded_citizen_only": 0,
 "failed": 2,
 "immediate": 0,
-"interns": 3920,
-"jobs": 67827,
-"new_alerts": 1,
-"ok": 906,
-"ran_at": "2026-12-08 09:49 ET",
+"interns": 10035,
+"jobs": 208848,
+"new_alerts": 5,
+"ok": 5108,
+"ran_at": "2026-12-08 09:52 ET",
 "throttled": 0,
 "top_boards": 408,
 "top_ok": 407,
-"tracked_intern_postings": 21517
+"tracked_intern_postings": 21527
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6618,6 +6618,7 @@
 "continental|automatization engineering industrial": 1796740993,
 "cooper standard|ai development digital fluids product tools": 1796662982,
 "cooper standard|cae": 1796662982,
+"cooper standard|engineering program": 1796741533,
 "copart|analyst product technology": 1796652451,
 "copeland|support technical": 1796437271,
 "costar|arlington engineer security va": 1796072381,
@@ -7927,7 +7928,7 @@
 "oclc|accessibility ux": 1796439111,
 "oclc|engineer network": 1796654248,
 "oclc|engineer security": 1796739936,
-"oclc|engineer software": 1796739936,
+"oclc|engineer software": 1796741533,
 "oclc|engineer systems": 1796739936,
 "oclc|engineer test": 1796439111,
 "ohio state university|assistant branding environmental signage sp student wayfinding": 1796136203,
@@ -8083,6 +8084,9 @@
 "racetrac|analytics data operation": 1796235446,
 "racetrac|analytics enterprise": 1796151086,
 "racetrac|analytics payment": 1796072381,
+"racetrac|architecture design": 1796741533,
+"racetrac|civil engineering": 1796741533,
+"racetrac|construction": 1796741533,
 "racetrac|data governance": 1796424894,
 "racetrac|data science": 1796157647,
 "racetrac|developer software": 1796111941,
@@ -9091,5 +9095,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 493
+"sweep_n": 494
 }
