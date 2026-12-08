@@ -5815,7 +5815,7 @@
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
 "greenhouse:xai": 114,
-"workable:twgai": 13,
+"workable:twgai": 14,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5851,24 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796731261,
 "last_run": {
-"boards": 906,
-"duration_s": 186.6,
+"boards": 4916,
+"duration_s": 364.7,
 "errors": {
-"0": 56,
-"429": 302
+"0": 21,
+"404": 1,
+"429": 840
 },
 "excluded_citizen_only": 0,
-"failed": 358,
+"failed": 862,
 "immediate": 0,
-"interns": 3050,
-"jobs": 55170,
-"new_alerts": 0,
-"ok": 548,
-"ran_at": "2026-12-08 07:37 ET",
-"throttled": 358,
+"interns": 8626,
+"jobs": 183926,
+"new_alerts": 2,
+"ok": 4054,
+"ran_at": "2026-12-08 07:40 ET",
+"throttled": 861,
 "top_boards": 407,
-"top_ok": 355,
-"tracked_intern_postings": 21291
+"top_ok": 375,
+"tracked_intern_postings": 21294
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6758,6 +6759,7 @@
 "essentia health|community health": 1796142476,
 "eulerity|ai automation marketing product": 1796248580,
 "eurofins|3 6 it month opportunity or": 1796137326,
+"eurofins|6 ai engineering month software": 1796733654,
 "eurofins|6 benefits compensation month": 1796633628,
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "eversource energy|artificial intelligence it security": 1796137326,
@@ -7002,6 +7004,7 @@
 "heartflow|analyst information security": 1796660044,
 "heartflow|development reporting software visualization": 1796693761,
 "heartflow|system test": 1796427284,
+"heidelberg materials|electrical engineer": 1796733654,
 "henkel|application product": 1796202102,
 "hewlett packard enterprise|admin ai engineer hpc hw service sw system": 1796064326,
 "hewlett packard enterprise|ai hpc sales specialist": 1796267323,
@@ -9003,5 +9006,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 484
+"sweep_n": 485
 }

@@ -66080,5 +66080,43 @@
 "source": "icims",
 "id": "ic:careers-brightspring:211426",
 "_ts": 1796733097
+},
+{
+"role_title": "6-month internship - AI & Software Engineering",
+"company": "Eurofins",
+"posted_at": "2026-12-08 07:37 ET",
+"link": "https://jobs.smartrecruiters.com/Eurofins/744000165971955",
+"detected_at": "2026-12-08 07:40 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Nantes, Pays de la Loire, FR",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:Eurofins:744000165971955",
+"_ts": 1796733654
+},
+{
+"role_title": "Electrical Engineer Intern",
+"company": "Heidelberg Materials",
+"posted_at": "2026-12-08 07:40 ET (first seen)",
+"link": "https://heidelbergmaterials.wd3.myworkdayjobs.com/global_hm_career_site/job/Mason-City-IA/Mechanical-Engineer-Intern_JR10019137-1",
+"detected_at": "2026-12-08 07:40 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "EE/ECE",
+"location": "Mason City, IA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:heidelbergmaterials:global_hm_career_site:JR10019137",
+"_ts": 1796733654
 }
 ]
