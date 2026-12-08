@@ -5807,9 +5807,9 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 88,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 90,
 "ashby:cursor": 124,
-"ashby:limble": 19,
+"ashby:limble": 20,
 "ashby:the-robotics-company": 20,
 "greenhouse:abnormalsecurity": 15,
 "greenhouse:amca": 10,
@@ -5855,25 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796753169,
 "last_run": {
-"boards": 909,
-"duration_s": 200.6,
+"boards": 5112,
+"duration_s": 312.6,
 "errors": {
-"0": 48,
-"404": 1,
-"429": 307
+"0": 35,
+"404": 2,
+"429": 1035
 },
 "excluded_citizen_only": 0,
-"failed": 356,
-"immediate": 2,
-"interns": 3059,
-"jobs": 55282,
-"new_alerts": 2,
-"ok": 553,
-"ran_at": "2026-12-08 14:07 ET",
-"throttled": 355,
+"failed": 1072,
+"immediate": 0,
+"interns": 8490,
+"jobs": 183148,
+"new_alerts": 4,
+"ok": 4040,
+"ran_at": "2026-12-08 14:14 ET",
+"throttled": 1070,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 21823
+"top_ok": 363,
+"tracked_intern_postings": 21832
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7089,6 +7089,7 @@
 "haskell|analytics system": 1796731993,
 "haskell|architecture": 1796415094,
 "healthcare|data science solventum": 1796693761,
+"hearst|news": 1796757276,
 "heartflow|analyst information security": 1796660044,
 "heartflow|development reporting software visualization": 1796693761,
 "heartflow|system test": 1796427284,
@@ -9009,6 +9010,7 @@
 "valmont|engineering structural": 1796738812,
 "valstad|3d applications engineering manufacturing software": 1796264549,
 "valstad|manipulation robotics simulation software": 1796264549,
+"vanasse hangen brustlin vhb|resources water": 1796757276,
 "vanderbilt health|knowledge management": 1796332126,
 "vanderbilt mortgage|analytics business": 1796586270,
 "vanderlande industries|analytics financial integrated sustainability": 1796320191,
@@ -9041,7 +9043,7 @@
 "veolia|engineer mechanical": 1796065580,
 "veolia|engineering field": 1796693761,
 "veolia|engineering process": 1796149432,
-"veolia|engineering project": 1796233808,
+"veolia|engineering project": 1796757276,
 "veolia|engineering projects": 1796755571,
 "veolia|engineering quality": 1796667083,
 "veolia|field representative service": 1796228808,
@@ -9157,6 +9159,7 @@
 "wsp|engineering mechanical": 1796660044,
 "wsp|engineering structural": 1796228343,
 "wsp|engineering traffic": 1796743563,
+"wsp|environmental planning": 1796757276,
 "wtw|actuarial careers dallas delivery early group tx": 1796244098,
 "wtw|actuarial careers delivery detroit early group mi": 1796244098,
 "wtw|actuarial careers delivery early group pa philadelphia": 1796243530,
@@ -9224,5 +9227,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 511
+"sweep_n": 512
 }
