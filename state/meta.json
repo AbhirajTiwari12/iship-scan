@@ -5856,23 +5856,23 @@
 "last_digest": 1796753169,
 "last_run": {
 "boards": 908,
-"duration_s": 197.2,
+"duration_s": 200.8,
 "errors": {
-"0": 295,
-"429": 80
+"0": 280,
+"429": 111
 },
 "excluded_citizen_only": 0,
-"failed": 375,
+"failed": 391,
 "immediate": 1,
-"interns": 2291,
-"jobs": 52841,
+"interns": 2244,
+"jobs": 52617,
 "new_alerts": 1,
-"ok": 533,
-"ran_at": "2026-12-08 13:06 ET",
-"throttled": 375,
+"ok": 517,
+"ran_at": "2026-12-08 13:09 ET",
+"throttled": 391,
 "top_boards": 407,
-"top_ok": 380,
-"tracked_intern_postings": 21766
+"top_ok": 373,
+"tracked_intern_postings": 21767
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6274,6 +6274,7 @@
 "bdo canada|fr i or": 1796417967,
 "becton dickinson|d new r": 1796162605,
 "becton dickinson|d r": 1796162605,
+"becton dickinson|electrical mechanical technician": 1796753374,
 "berkley|data science": 1796415094,
 "berkshire grey|software": 1796071732,
 "berkshire hathaway energy|clifton engineering ks": 1796326490,
