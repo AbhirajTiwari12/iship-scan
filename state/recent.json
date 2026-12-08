@@ -70450,5 +70450,43 @@
 "source": "workday",
 "id": "wd:rockwoolgroup:ROCKWOOL:R0037195",
 "_ts": 1796754434
+},
+{
+"role_title": "Spring Intern",
+"company": "ABB",
+"posted_at": "2026-12-08 13:32 ET (first seen)",
+"link": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Arecibo-Puerto-Rico/Spring-Intern_JR00049154",
+"detected_at": "2026-12-08 13:32 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Arecibo, Puerto Rico",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:abb:external_career_page:JR00049154",
+"_ts": 1796754765
+},
+{
+"role_title": "Drafting Technician Intern",
+"company": "Daimler Truck",
+"posted_at": "2026-12-08 13:32 ET (first seen)",
+"link": "https://dtna.wd5.myworkdayjobs.com/dtna_affiliate/job/Gaffney-SC-US/Drafting-Technician-Intern_DT-20805",
+"detected_at": "2026-12-08 13:32 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Gaffney, SC US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "workday",
+"id": "wd:dtna:dtna_affiliate:DT-20805",
+"_ts": 1796754765
 }
 ]
