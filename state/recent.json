@@ -68151,5 +68151,24 @@
 "source": "workday",
 "id": "wd:racetrac:ssc:R10021033",
 "_ts": 1796741533
+},
+{
+"role_title": "Pharmacy Intern - Summer 2027",
+"company": "Cleveland Clinic",
+"posted_at": "2026-12-08 09:55 ET (first seen)",
+"link": "https://ccf.wd1.myworkdayjobs.com/ClevelandClinicCareers/job/Avon-Hospital/Pharmacy-Intern---Summer-2027_362515",
+"detected_at": "2026-12-08 09:55 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Avon Hospital | Akron General Medical Center",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:ccf:ClevelandClinicCareers:362515",
+"_ts": 1796741757
 }
 ]
