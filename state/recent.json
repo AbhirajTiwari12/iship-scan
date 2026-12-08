@@ -72464,5 +72464,24 @@
 "source": "workday",
 "id": "wd:quickenloans:rocket_careers:R-084441",
 "_ts": 1796767085
+},
+{
+"role_title": "Engineering Intern - Hiring Event with AECOM - Coral Gables, FL",
+"company": "AECOM",
+"posted_at": "2026-12-08 17:00 ET",
+"link": "https://jobs.smartrecruiters.com/AECOM2/744000166072309",
+"detected_at": "2026-12-08 17:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Coral Gables, FL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "smartrecruiters",
+"id": "sr:AECOM2:744000166072309",
+"_ts": 1796767295
 }
 ]
