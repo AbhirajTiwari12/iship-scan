@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796736882,
 "last_run": {
-"boards": 907,
-"duration_s": 192.7,
+"boards": 4918,
+"duration_s": 345.1,
 "errors": {
-"0": 40,
-"429": 296
+"0": 32,
+"429": 863
 },
 "excluded_citizen_only": 0,
-"failed": 336,
-"immediate": 0,
-"interns": 3045,
-"jobs": 55366,
-"new_alerts": 0,
-"ok": 571,
-"ran_at": "2026-12-08 08:34 ET",
-"throttled": 336,
+"failed": 895,
+"immediate": 1,
+"interns": 8519,
+"jobs": 183211,
+"new_alerts": 4,
+"ok": 4023,
+"ran_at": "2026-12-08 08:38 ET",
+"throttled": 895,
 "top_boards": 407,
-"top_ok": 385,
-"tracked_intern_postings": 21314
+"top_ok": 365,
+"tracked_intern_postings": 21319
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6367,7 +6367,7 @@
 "breeze airways|data science": 1796169894,
 "breeze aviation|data science": 1796305108,
 "bridgewater associates|associate investment": 1796111941,
-"brightspring health services|pharmacy": 1796733097,
+"brightspring health services|pharmacy": 1796737092,
 "bristol myers squibb|agentic ai automation enterprise workflow": 1796697135,
 "bristol myers squibb|agentic ai graphs knowledge": 1796697797,
 "bristol myers squibb|agents ai data omics platform spatial": 1796697135,
@@ -6941,6 +6941,7 @@
 "general dynamics ordnance and tactical systems|business support videographer": 1796507293,
 "general dynamics|business support videographer": 1796323072,
 "general dynamics|engineering support technical": 1796693761,
+"general dynamics|jan may semester support technical": 1796737092,
 "general motors|acceleration ai engineering": 1796401864,
 "general motors|architecture fellow platform principal robotics": 1796250846,
 "general motors|automated development driving enabled research simulation": 1796083858,
@@ -7521,6 +7522,7 @@
 "mayo clinic|htm rochester": 1796243350,
 "mayo|ai computational pathology": 1796305108,
 "maysteel|cad design": 1796202102,
+"mbda|6 apprenticeship degree engineering level software": 1796737092,
 "mbda|engineer placement software undergraduate": 1796217902,
 "mcgough construction|data science": 1796507293,
 "mckesson|engineer software": 1796168322,
@@ -8340,6 +8342,7 @@
 "sharkninjaoperatingllc|ai analytics applied": 1796305108,
 "sharkninja|ai analytics applied": 1796140724,
 "sharkninja|ai hr operations": 1796152669,
+"sharkninja|development january june product shark to": 1796737092,
 "shaw industries|chemistry": 1796319553,
 "sherwin williams|architectural brecksville d gsc lab oh paint r": 1796154718,
 "shield ai|5815 engineering software": 1796152489,
@@ -9009,5 +9012,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 488
+"sweep_n": 489
 }
