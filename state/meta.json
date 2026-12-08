@@ -5811,7 +5811,7 @@
 "ashby:cursor": 124,
 "ashby:limble": 23,
 "ashby:the-robotics-company": 20,
-"greenhouse:abnormalsecurity": 17,
+"greenhouse:abnormalsecurity": 18,
 "greenhouse:amca": 10,
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 21,
@@ -5854,23 +5854,23 @@
 "last_digest": 1796758294,
 "last_run": {
 "boards": 913,
-"duration_s": 222.3,
+"duration_s": 189.1,
 "errors": {
-"0": 38,
-"429": 312
+"0": 43,
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 350,
-"immediate": 1,
-"interns": 3088,
-"jobs": 55661,
-"new_alerts": 1,
-"ok": 563,
-"ran_at": "2026-12-08 15:35 ET",
-"throttled": 350,
+"failed": 354,
+"immediate": 3,
+"interns": 3134,
+"jobs": 55489,
+"new_alerts": 3,
+"ok": 559,
+"ran_at": "2026-12-08 15:44 ET",
+"throttled": 354,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 21930
+"top_ok": 369,
+"tracked_intern_postings": 21940
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6354,6 +6354,7 @@
 "boeing|conversion engineering program to": 1796152309,
 "boeing|engineering": 1796156081,
 "boler hendrickson anchor harvey|engineering product": 1796305108,
+"booz allen hamilton|ai corporate data growth intelligence": 1796762669,
 "booz allen hamilton|albuquerque developer games nm software university": 1796693761,
 "booz allen hamilton|co colorado engineer games springs systems university": 1796693761,
 "booz allen hamilton|computing quantum research university": 1796666470,
@@ -7277,6 +7278,7 @@
 "intact|4 actuariat automne en hiver mois stage stagiaire t": 1796319553,
 "integration innovation i3|cybersecurity": 1796195790,
 "integration innovation i3|engineering software": 1796398971,
+"intel|ai chain planning scpo supply": 1796762669,
 "intel|ai gpu graduate research": 1796657833,
 "intel|ai gpu research undergraduate": 1796657007,
 "intel|ai phd research systems": 1796416313,
@@ -9141,6 +9143,7 @@
 "wavestone|3 6 consultant cybersecurity from months to": 1796044785,
 "wawa|engineering operations": 1796402224,
 "waymo|bs engineer learning machine ms": 1796760218,
+"waymo|engineer learning machine": 1796762669,
 "waymo|engineer learning machine ms phd planner technology waymo": 1796693761,
 "waymo|generative phd sensor simulation": 1796061542,
 "waymo|llm multimodal phd research": 1796062104,
@@ -9260,5 +9263,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 517
+"sweep_n": 518
 }
