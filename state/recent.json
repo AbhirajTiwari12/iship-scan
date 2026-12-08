@@ -65814,5 +65814,24 @@
 "source": "smartrecruiters",
 "id": "sr:RenesasElectronics:744000165924760",
 "_ts": 1796718041
+},
+{
+"role_title": "Machine Learning & AI Intern – Drug Discovery (Basel, 6 months)",
+"company": "Roche",
+"posted_at": "2026-12-08 03:50 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Machine-Learning---AI-Intern---Drug-Discovery--Basel--6-months-_202612-131127",
+"detected_at": "2026-12-08 03:50 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "Basel",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:roche:roche-ext:202612-131127",
+"_ts": 1796719852
 }
 ]

@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 909,
-"duration_s": 185.8,
+"boards": 4918,
+"duration_s": 333.5,
 "errors": {
-"0": 42,
-"429": 305
+"0": 21,
+"429": 865
 },
 "excluded_citizen_only": 0,
-"failed": 347,
+"failed": 886,
 "immediate": 0,
-"interns": 3108,
-"jobs": 55799,
-"new_alerts": 0,
-"ok": 562,
-"ran_at": "2026-12-08 03:47 ET",
-"throttled": 347,
+"interns": 8501,
+"jobs": 183383,
+"new_alerts": 1,
+"ok": 4032,
+"ran_at": "2026-12-08 03:50 ET",
+"throttled": 886,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 21208
+"top_ok": 375,
+"tracked_intern_postings": 21210
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8146,6 +8146,7 @@
 "roche|12 commercialization consumer months rotkreuz team": 1796205715,
 "roche|12 international manager months neurology product rotkreuz": 1796661864,
 "roche|6 ai as basel march months patient simulation": 1796383370,
+"roche|6 ai basel discovery drug learning machine months": 1796719852,
 "roche|6 antibody d development f m month": 1796317893,
 "roche|acid d development f gene m nucleic sciences technical therapy": 1796292100,
 "roche|antibody bioconjugation conjugates d expression f m master novel oligonucleotide s strategies thesis": 1796306428,
@@ -8992,5 +8993,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 468
+"sweep_n": 469
 }
