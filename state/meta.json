@@ -5802,7 +5802,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 85,
-"ashby:cursor": 112,
+"ashby:cursor": 113,
 "ashby:limble": 19,
 "ashby:the-robotics-company": 20,
 "greenhouse:abnormalsecurity": 15,
@@ -5853,24 +5853,24 @@
 "last_digest": 1796693761,
 "last_run": {
 "boards": 908,
-"duration_s": 205.9,
+"duration_s": 192.4,
 "errors": {
-"0": 230,
+"0": 262,
 "404": 1,
-"429": 123
+"429": 121
 },
 "excluded_citizen_only": 0,
-"failed": 354,
-"immediate": 7,
-"interns": 2996,
-"jobs": 54543,
-"new_alerts": 9,
-"ok": 554,
-"ran_at": "2026-12-07 21:13 ET",
-"throttled": 353,
+"failed": 384,
+"immediate": 1,
+"interns": 2206,
+"jobs": 52872,
+"new_alerts": 2,
+"ok": 524,
+"ran_at": "2026-12-07 21:16 ET",
+"throttled": 383,
 "top_boards": 408,
-"top_ok": 375,
-"tracked_intern_postings": 21011
+"top_ok": 374,
+"tracked_intern_postings": 21013
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7038,6 +7038,7 @@
 "hpe university|cloud engagement security": 1796355372,
 "hp|agentic ai focus insight marketing portfolio product strategy": 1796331405,
 "hp|analysis engineering fluidics group modeling thermal": 1796436162,
+"hp|engineering hp hps roles solutions technical": 1796696205,
 "hp|engineering imaging print roles software": 1796353455,
 "hp|engineering personal systems": 1796086198,
 "hubinternational|security vulnerability": 1796305108,
@@ -7060,7 +7061,7 @@
 "icapital network|infrastructure platform": 1796693761,
 "icapital network|investments pre technology": 1796307701,
 "icd|corporate": 1796245137,
-"icf|biologist tx wildlife": 1796693761,
+"icf|biologist tx wildlife": 1796696205,
 "icf|california energy engineer southern": 1796313057,
 "iconiq capital|ai engineering": 1796054974,
 "idaho national laboratory|ai computational science si": 1796318293,
