@@ -64883,5 +64883,24 @@
 "source": "workday",
 "id": "wd:sanofi:SanofiCareers:R2866252",
 "_ts": 1796698850
+},
+{
+"role_title": "ASM Global Internships",
+"company": "ASM",
+"posted_at": "2026-12-07 22:06 ET (first seen)",
+"link": "https://zapply.jobs/l/d/greenhouse-asm-5071807101?s=gh-internships-2027",
+"detected_at": "2026-12-07 22:06 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "> Arizona > Phoenix",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/greenhouse-asm-5071807101",
+"_ts": 1796699205
 }
 ]
