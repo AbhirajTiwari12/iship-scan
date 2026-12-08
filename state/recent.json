@@ -71039,5 +71039,43 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017319561",
 "_ts": 1796758502
+},
+{
+"role_title": "Technical Marketing Intern - NPD - Summer 2027 - Diablo Tools",
+"company": "Bosch Group",
+"posted_at": "2026-12-08 14:38 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-BoschGroup-744000166045809?s=gh-internships-2027",
+"detected_at": "2026-12-08 14:38 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Atlanta, GA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-BoschGroup-744000166045809",
+"_ts": 1796758708
+},
+{
+"role_title": "Marketing Automation Specialist Intern - Summer 2027",
+"company": "Rocket Companies",
+"posted_at": "2026-12-08 14:38 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084441?s=gh-internships-2027",
+"detected_at": "2026-12-08 14:38 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Detroit, MI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084441",
+"_ts": 1796758708
 }
 ]

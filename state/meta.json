@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 95,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 96,
 "ashby:cursor": 124,
 "ashby:limble": 21,
 "ashby:the-robotics-company": 20,
@@ -5856,24 +5856,24 @@
 "last_digest": 1796758294,
 "last_run": {
 "boards": 909,
-"duration_s": 202.2,
+"duration_s": 203.3,
 "errors": {
-"0": 53,
+"0": 36,
 "404": 1,
-"429": 310
+"429": 308
 },
 "excluded_citizen_only": 0,
-"failed": 364,
-"immediate": 1,
-"interns": 3071,
-"jobs": 54985,
+"failed": 345,
+"immediate": 2,
+"interns": 3165,
+"jobs": 55715,
 "new_alerts": 2,
-"ok": 545,
-"ran_at": "2026-12-08 14:35 ET",
-"throttled": 363,
+"ok": 564,
+"ran_at": "2026-12-08 14:38 ET",
+"throttled": 344,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 21858
+"top_ok": 364,
+"tracked_intern_postings": 21864
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6372,6 +6372,7 @@
 "bosch|ai automation diablo production tools video": 1796059684,
 "bosch|ai embedded system": 1796693761,
 "bosch|ai research": 1796234599,
+"bosch|diablo marketing npd technical tools": 1796758708,
 "bosch|engineering manufacturing operations": 1796417967,
 "bosch|engineering quality": 1796662982,
 "bosch|logistics technical writing": 1796651871,
@@ -8357,6 +8358,7 @@
 "roche|development hardware systems": 1796319013,
 "roche|digital excellence oe s": 1796292100,
 "roche|optimization workforce": 1796205715,
+"rocket companies|automation marketing specialist": 1796758708,
 "rocket companies|desk pricing": 1796409284,
 "rocket companies|engagement giving volunteer": 1796339652,
 "rocket companies|mail team": 1796421610,
