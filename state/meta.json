@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 907,
-"duration_s": 199.4,
+"boards": 4917,
+"duration_s": 331.7,
 "errors": {
-"0": 26,
-"429": 304
+"0": 41,
+"429": 886
 },
 "excluded_citizen_only": 0,
-"failed": 330,
+"failed": 927,
 "immediate": 0,
-"interns": 3235,
-"jobs": 56240,
-"new_alerts": 0,
-"ok": 577,
-"ran_at": "2026-12-08 04:14 ET",
-"throttled": 330,
+"interns": 8522,
+"jobs": 182449,
+"new_alerts": 4,
+"ok": 3990,
+"ran_at": "2026-12-08 04:18 ET",
+"throttled": 927,
 "top_boards": 407,
-"top_ok": 378,
-"tracked_intern_postings": 21214
+"top_ok": 355,
+"tracked_intern_postings": 21218
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6370,14 +6370,18 @@
 "bristol myers squibb|agentic ai graphs knowledge": 1796697797,
 "bristol myers squibb|agents ai data omics platform spatial": 1796697135,
 "bristol myers squibb|ai biomarker multimodal phd spatial": 1796231005,
+"bristol myers squibb|ai cell genomics neurodegeneration single spatial": 1796721506,
 "bristol myers squibb|assay development microfluidics neuroscience": 1796697797,
+"bristol myers squibb|bioinformatics computational genomics": 1796721506,
 "bristol myers squibb|biology discovery immunology neuroscience": 1796697797,
 "bristol myers squibb|biomarker discovery neuroscience or translational": 1796705501,
 "bristol myers squibb|chemistry discovery global": 1796074175,
 "bristol myers squibb|chemistry medicinal undergrad": 1796063947,
+"bristol myers squibb|computational sciences undergraduate": 1796721506,
 "bristol myers squibb|data pharmacometric programming science": 1796693761,
 "bristol myers squibb|deep discovery drug foundation learning models": 1796693761,
 "bristol myers squibb|deep discovery drug foundation learning models phd": 1796694302,
+"bristol myers squibb|discovery immunology": 1796721506,
 "bristol myers squibb|msat process support": 1796653709,
 "broadridge|broadridge business program": 1796005186,
 "broadridge|broadridge program technology": 1796005186,
@@ -8994,5 +8998,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 470
+"sweep_n": 471
 }
