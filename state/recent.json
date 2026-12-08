@@ -73319,5 +73319,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:9eb894b7-b46a-472a-ac84-b4d1a109a3c5",
 "_ts": 1796771705
+},
+{
+"role_title": "Internship-US CS UIR",
+"company": "ASML",
+"posted_at": "2026-12-08 18:18 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship-US-CS-UIR_J-00360556",
+"detected_at": "2026-12-08 18:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Austin, TX, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 85,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00360556",
+"_ts": 1796771901
 }
 ]
