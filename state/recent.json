@@ -64845,5 +64845,43 @@
 "source": "oracle",
 "id": "or:eofd:CX_1001:801481",
 "_ts": 1796698643
+},
+{
+"role_title": "Internship -  Optical Alignment & Metrology Competency Engineer",
+"company": "ASML",
+"posted_at": "2026-12-07 22:00 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship----Optical-Alignment---Metrology-Competency-Engineer_J-00358865",
+"detected_at": "2026-12-07 22:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (us Person)",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00358865",
+"_ts": 1796698850
+},
+{
+"role_title": "2027 Summer Intern Analytical Development Bioassay and Impurities Framingham MA",
+"company": "Sanofi",
+"posted_at": "2026-12-07 22:00 ET (first seen)",
+"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Framingham-MA/XMLNAME-2027-Summer-Intern-Analytical-Development-Bioassay-and-Impurities-Framingham-MA_R2866252",
+"detected_at": "2026-12-07 22:00 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Framingham, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:sanofi:SanofiCareers:R2866252",
+"_ts": 1796698850
 }
 ]
