@@ -5806,7 +5806,7 @@
 "ashby:limble": 19,
 "ashby:the-robotics-company": 20,
 "greenhouse:abnormalsecurity": 15,
-"greenhouse:amca": 8,
+"greenhouse:amca": 9,
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 18,
 "greenhouse:cribl": 10,
@@ -5852,24 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 908,
-"duration_s": 206.9,
+"boards": 5111,
+"duration_s": 348.1,
 "errors": {
-"0": 50,
-"429": 288
+"0": 14,
+"404": 1,
+"429": 1023
 },
 "excluded_citizen_only": 0,
-"failed": 338,
+"failed": 1038,
 "immediate": 0,
-"interns": 3115,
-"jobs": 55637,
-"new_alerts": 2,
-"ok": 570,
-"ran_at": "2026-12-08 01:29 ET",
-"throttled": 338,
+"interns": 8641,
+"jobs": 184421,
+"new_alerts": 1,
+"ok": 4073,
+"ran_at": "2026-12-08 01:43 ET",
+"throttled": 1037,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 21155
+"top_ok": 385,
+"tracked_intern_postings": 21161
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7069,6 +7070,7 @@
 "humanscale|design electrical engineering": 1796662982,
 "huntington bancshares|capstone partners": 1796101462,
 "hunton|automation building engineer graphics system": 1796202102,
+"huron|contact florida it onsite opportunity pensacola support": 1796712206,
 "hy vee|design instructional": 1796305108,
 "hyperquake|design experiences": 1796507293,
 "hyundai motor|adas engineer software": 1796340908,
@@ -8980,5 +8982,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 459
+"sweep_n": 460
 }

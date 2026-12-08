@@ -65605,5 +65605,24 @@
 "source": "workday",
 "id": "wd:caci:external:334155",
 "_ts": 1796711390
+},
+{
+"role_title": "IT Contact Support Intern, Pensacola, Florida - Onsite Opportunity",
+"company": "Huron",
+"posted_at": "2026-12-08 01:43 ET (first seen)",
+"link": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Pensacola---125-W-Romana/IT-Contact-Support-Intern--Pensacola--Florida---Onsite-Opportunity_JR-0016746",
+"detected_at": "2026-12-08 01:43 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "SWE",
+"location": "Pensacola - 125 W Romana",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 60,
+"source": "workday",
+"id": "wd:huron:huroncareers:JR-0016746",
+"_ts": 1796712206
 }
 ]
