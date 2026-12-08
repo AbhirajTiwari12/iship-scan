@@ -72331,5 +72331,24 @@
 "source": "smartrecruiters",
 "id": "sr:VeoliaEnvironnementSA:744000166066373",
 "_ts": 1796764683
+},
+{
+"role_title": "Technical Documentation Writer Summer Intern",
+"company": "Nokia",
+"posted_at": "2026-12-08 16:23 ET (first seen)",
+"link": "https://zapply.jobs/l/d/oracle-nokia-42523?s=gh-internships-2027",
+"detected_at": "2026-12-08 16:23 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/oracle-nokia-42523",
+"_ts": 1796764996
 }
 ]
