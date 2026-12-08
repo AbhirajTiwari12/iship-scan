@@ -5853,24 +5853,23 @@
 "fails_v": 2,
 "last_digest": 1796758294,
 "last_run": {
-"boards": 5116,
-"duration_s": 366.1,
+"boards": 913,
+"duration_s": 188.8,
 "errors": {
-"0": 26,
-"404": 1,
-"429": 1016
+"0": 39,
+"429": 295
 },
 "excluded_citizen_only": 0,
-"failed": 1043,
+"failed": 334,
 "immediate": 0,
-"interns": 8506,
-"jobs": 184420,
-"new_alerts": 5,
-"ok": 4073,
-"ran_at": "2026-12-08 15:10 ET",
-"throttled": 1042,
+"interns": 3175,
+"jobs": 56238,
+"new_alerts": 0,
+"ok": 579,
+"ran_at": "2026-12-08 15:16 ET",
+"throttled": 334,
 "top_boards": 407,
-"top_ok": 371,
+"top_ok": 375,
 "tracked_intern_postings": 21916
 },
 "sigs": {
