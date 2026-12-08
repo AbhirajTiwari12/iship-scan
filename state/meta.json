@@ -5855,26 +5855,25 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796736882,
+"last_digest": 1796742117,
 "last_run": {
-"boards": 908,
-"duration_s": 110.6,
+"boards": 906,
+"duration_s": 187.7,
 "errors": {
-"403": 1,
-"404": 1,
-"429": 21
+"0": 282,
+"429": 81
 },
 "excluded_citizen_only": 0,
-"failed": 23,
+"failed": 363,
 "immediate": 0,
-"interns": 3802,
-"jobs": 67041,
-"new_alerts": 1,
-"ok": 885,
-"ran_at": "2026-12-08 09:58 ET",
-"throttled": 21,
-"top_boards": 408,
-"top_ok": 407,
+"interns": 2319,
+"jobs": 53394,
+"new_alerts": 0,
+"ok": 543,
+"ran_at": "2026-12-08 10:01 ET",
+"throttled": 363,
+"top_boards": 407,
+"top_ok": 400,
 "tracked_intern_postings": 21530
 },
 "sigs": {
