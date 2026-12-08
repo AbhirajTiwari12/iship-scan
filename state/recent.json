@@ -68835,5 +68835,24 @@
 "source": "smartrecruiters",
 "id": "sr:Intuitive:744000166016920",
 "_ts": 1796746482
+},
+{
+"role_title": "Robotics Software Internship, Manipulation",
+"company": "Persona AI",
+"posted_at": "2026-12-08 11:22 ET",
+"link": "https://jobs.ashbyhq.com/persona.ai/1e8d195c-e28e-423d-a06a-9eeb401ed4fc",
+"detected_at": "2026-12-08 11:24 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Houston, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "ashby",
+"id": "ab:persona.ai:1e8d195c-e28e-423d-a06a-9eeb401ed4fc",
+"_ts": 1796747058
 }
 ]

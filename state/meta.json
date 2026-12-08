@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796742117,
 "last_run": {
-"boards": 908,
-"duration_s": 187.9,
+"boards": 5110,
+"duration_s": 333.6,
 "errors": {
-"0": 56,
-"429": 304
+"0": 35,
+"429": 885
 },
 "excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 1,
-"interns": 3100,
-"jobs": 55109,
+"failed": 920,
+"immediate": 0,
+"interns": 8708,
+"jobs": 186176,
 "new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-08 11:14 ET",
-"throttled": 360,
+"ok": 4190,
+"ran_at": "2026-12-08 11:24 ET",
+"throttled": 920,
 "top_boards": 407,
 "top_ok": 362,
-"tracked_intern_postings": 21608
+"tracked_intern_postings": 21612
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8016,6 +8016,7 @@
 "pennsylvania state university|controls estimation navigation": 1796261633,
 "pennsylvania state university|escort facility maintenance": 1795995546,
 "persona ai|applications welding": 1796056686,
+"persona ai|manipulation robotics software": 1796747058,
 "philips|": 1796026937,
 "philips|adoption fi healthcare li non thesis": 1796657833,
 "philips|advanced engineer manufacturing mn plymouth": 1796082174,
@@ -9128,5 +9129,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 499
+"sweep_n": 500
 }
