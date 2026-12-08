@@ -65947,5 +65947,24 @@
 "source": "workday",
 "id": "wd:abbott:abbottcareers:31155780",
 "_ts": 1796725538
+},
+{
+"role_title": "Site Planning Intern (all genders)",
+"company": "Philips",
+"posted_at": "2026-12-08 05:32 ET (first seen)",
+"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Lodz/Site-Planning-Intern--all-genders-_596778",
+"detected_at": "2026-12-08 05:32 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Lodz",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "workday",
+"id": "wd:philips:jobs-and-careers:596778",
+"_ts": 1796725941
 }
 ]

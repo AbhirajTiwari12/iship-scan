@@ -5852,23 +5852,23 @@
 "last_digest": 1796698850,
 "last_run": {
 "boards": 907,
-"duration_s": 213.4,
+"duration_s": 217.8,
 "errors": {
-"0": 39,
-"429": 291
+"0": 31,
+"429": 282
 },
 "excluded_citizen_only": 0,
-"failed": 330,
+"failed": 313,
 "immediate": 1,
-"interns": 3126,
-"jobs": 56261,
+"interns": 3264,
+"jobs": 56707,
 "new_alerts": 1,
-"ok": 577,
-"ran_at": "2026-12-08 05:25 ET",
-"throttled": 330,
+"ok": 594,
+"ran_at": "2026-12-08 05:32 ET",
+"throttled": 313,
 "top_boards": 407,
-"top_ok": 377,
-"tracked_intern_postings": 21235
+"top_ok": 378,
+"tracked_intern_postings": 21254
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7925,6 +7925,7 @@
 "philips|advanced engineer manufacturing mn plymouth": 1796082174,
 "philips|all customer genders order": 1796343124,
 "philips|all fulfillment genders order": 1796343124,
+"philips|all genders planning site": 1796725941,
 "philips|apprentice d r": 1796091630,
 "philips|at ct ra suzhou": 1796283117,
 "philips|bedford ma operations service": 1796598017,
