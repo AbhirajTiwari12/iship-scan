@@ -5831,12 +5831,11 @@
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 14,
-"workday:mdlz|wd3|External": 16,
 "workday:meijer|wd5|Meijer": 6,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:msd|wd5|searchjobs": 6,
-"workday:nasdaq|wd1|Global_External_Site": 4,
+"workday:nasdaq|wd1|Global_External_Site": 5,
 "workday:ncino|wd5|nCinoCareers": 6,
 "workday:ngc|wd1|Northrop_Grumman_External_Site": 6,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 29,
@@ -5852,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 4918,
-"duration_s": 296.6,
+"boards": 909,
+"duration_s": 185.8,
 "errors": {
-"0": 28,
-"429": 883
+"0": 42,
+"429": 305
 },
 "excluded_citizen_only": 0,
-"failed": 911,
-"immediate": 1,
-"interns": 8532,
-"jobs": 182984,
-"new_alerts": 1,
-"ok": 4007,
-"ran_at": "2026-12-08 03:20 ET",
-"throttled": 911,
+"failed": 347,
+"immediate": 0,
+"interns": 3108,
+"jobs": 55799,
+"new_alerts": 0,
+"ok": 562,
+"ran_at": "2026-12-08 03:47 ET",
+"throttled": 347,
 "top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 21201
+"top_ok": 370,
+"tracked_intern_postings": 21208
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8993,5 +8992,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 467
+"sweep_n": 468
 }
