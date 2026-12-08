@@ -5853,28 +5853,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796747585,
+"last_digest": 1796753169,
 "last_run": {
-"boards": 4919,
-"duration_s": 465.9,
+"boards": 908,
+"duration_s": 197.2,
 "errors": {
-"0": 16,
-"403": 1,
-"404": 1,
-"429": 843
+"0": 295,
+"429": 80
 },
 "excluded_citizen_only": 0,
-"failed": 861,
+"failed": 375,
 "immediate": 1,
-"interns": 8612,
-"jobs": 184275,
+"interns": 2291,
+"jobs": 52841,
 "new_alerts": 1,
-"ok": 4058,
-"ran_at": "2026-12-08 12:58 ET",
-"throttled": 859,
+"ok": 533,
+"ran_at": "2026-12-08 13:06 ET",
+"throttled": 375,
 "top_boards": 407,
-"top_ok": 386,
-"tracked_intern_postings": 21765
+"top_ok": 380,
+"tracked_intern_postings": 21766
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7295,6 +7293,7 @@
 "intuitive surgical|embedded engineer software": 1796178661,
 "intuitive surgical|embedded engineering software": 1796170330,
 "intuitive surgical|engineer software": 1796178661,
+"intuitive surgical|engineering foundation intuitive mechanical": 1796753169,
 "intuitive surgical|engineering label manufacturing": 1796171972,
 "intuitive surgical|engineering manufacturing": 1796746482,
 "intuitive surgical|engineering software": 1796170330,
