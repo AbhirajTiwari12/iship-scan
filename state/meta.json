@@ -5789,6 +5789,7 @@
 "workdaysite:oatey|wd5|Oatey_External_": 1795995225,
 "workdaysite:octa|wd1|OCTA_Careers": 1795995225,
 "workdaysite:parklandhospital|wd12|Parkland_Careers": 1795995225,
+"workdaysite:rabobank|wd3|jobs": 1796738192,
 "workdaysite:rlicorp|wd1|RLI_Corp_Careers": 1795995225,
 "workdaysite:rrts|wd1|careers": 1795995225,
 "workdaysite:snapchat|wd1|snap": 1795995225,
@@ -5823,7 +5824,7 @@
 "workday:dxctechnology|wd1|dxcjobs": 6,
 "workday:gartner|wd5|EXT": 6,
 "workday:gensler|wd1|genslercareers": 6,
-"workday:gen|wd1|careers": 12,
+"workday:gen|wd1|careers": 13,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 71,
@@ -5851,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796736882,
 "last_run": {
-"boards": 4918,
-"duration_s": 345.1,
+"boards": 5109,
+"duration_s": 425.3,
 "errors": {
-"0": 32,
-"429": 863
+"403": 1,
+"429": 797
 },
 "excluded_citizen_only": 0,
-"failed": 895,
+"failed": 798,
 "immediate": 1,
-"interns": 8519,
-"jobs": 183211,
-"new_alerts": 4,
-"ok": 4023,
-"ran_at": "2026-12-08 08:38 ET",
-"throttled": 895,
+"interns": 9018,
+"jobs": 190200,
+"new_alerts": 5,
+"ok": 4311,
+"ran_at": "2026-12-08 08:56 ET",
+"throttled": 797,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 21319
+"top_ok": 407,
+"tracked_intern_postings": 21341
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6855,6 +6856,7 @@
 "freese and nichols|architecture": 1796663676,
 "freese and nichols|internships southeast transportation water": 1796320191,
 "freese and nichols|mechanical part plumbing time": 1796049988,
+"fresenius medical care|intake jaya negeri petaling sembilan": 1796738192,
 "freudenberg|": 1796142977,
 "freudenberg|customs": 1796373080,
 "freudenberg|material planner": 1796056686,
@@ -7653,6 +7655,7 @@
 "moloco|engineer software": 1796156081,
 "mom s meals|coordinator project": 1796314932,
 "momentive|development hardcoat research": 1796056686,
+"mongodb|ai nyc people transformation": 1796738192,
 "monolithic power systems|engineer marketing product": 1796085611,
 "montage|beverage food supervisor": 1796320191,
 "montenson|analyst vermilion": 1796141278,
@@ -8018,7 +8021,7 @@
 "qualitest|ai center data excellence": 1796256397,
 "quality technology services|devops engineering software": 1796305108,
 "r e mason|it opportunity part student time": 1796202102,
-"rabobank|commodities gem": 1796659408,
+"rabobank|commodities gem": 1796738192,
 "racetrac|ai data energy fuels": 1796157647,
 "racetrac|analytics data operation": 1796235446,
 "racetrac|analytics enterprise": 1796151086,
@@ -8091,6 +8094,7 @@
 "rga reinsurance|global technology": 1796548796,
 "rga reinsurance|underwriting": 1796063363,
 "richemont|02 collection product": 1796122194,
+"richemont|analytics client int": 1796738192,
 "rivet industries|engineer hardware": 1796229524,
 "rivet industries|engineering hardware": 1796224899,
 "rivet industries|team xr": 1795995225,
@@ -8991,6 +8995,7 @@
 "zebra|digital marketing projects": 1796668283,
 "zebra|electrical engineer": 1796343736,
 "zebra|engineer firmware software": 1796693761,
+"zeiss|automation f flexible m platform robotics x": 1796738192,
 "zeiss|cfd effects f m simulation triboelectric x": 1796319553,
 "zeiss|data f m science x": 1796035985,
 "zeiss|f internal m venturing x": 1796113737,
@@ -9012,5 +9017,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 489
+"sweep_n": 490
 }
