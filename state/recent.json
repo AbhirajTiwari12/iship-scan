@@ -67961,5 +67961,43 @@
 "source": "workday",
 "id": "wd:cigna:cignacareers:26009464",
 "_ts": 1796740379
+},
+{
+"role_title": "Operational Excellence Co-Op",
+"company": "Entegris",
+"posted_at": "2026-12-08 09:36 ET (first seen)",
+"link": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Chaska-MN/Operational-Excellence-Co-Op_REQ-14502",
+"detected_at": "2026-12-08 09:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Chaska, MN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:entegris:entegriscareers:REQ-14502",
+"_ts": 1796740571
+},
+{
+"role_title": "Manufacturing Engineering Co-Op",
+"company": "Entegris",
+"posted_at": "2026-12-08 09:36 ET (first seen)",
+"link": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Hillsboro-OR/Manufacturing-Engineering-Co-Op_REQ-14480",
+"detected_at": "2026-12-08 09:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Hillsboro, OR",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:entegris:entegriscareers:REQ-14480",
+"_ts": 1796740571
 }
 ]

@@ -5820,7 +5820,7 @@
 "greenhouse:lucidbots": 14,
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
-"greenhouse:xai": 123,
+"greenhouse:xai": 124,
 "workable:twgai": 15,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5844,7 +5844,7 @@
 "workday:nasdaq|wd1|Global_External_Site": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
 "workday:ngc|wd1|Northrop_Grumman_External_Site": 6,
-"workday:ngc|wd1|northrop_grumman_restricted_site": 38,
+"workday:ngc|wd1|northrop_grumman_restricted_site": 39,
 "workday:parsons|wd5|search": 6,
 "workday:priceline|wd1|Priceline": 6,
 "workday:redfin|wd1|redfin_careers": 8,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796736882,
 "last_run": {
-"boards": 908,
-"duration_s": 67.6,
+"boards": 4917,
+"duration_s": 239.4,
 "errors": {
 "403": 1,
-"404": 1
+"404": 1,
+"429": 2
 },
 "excluded_citizen_only": 0,
-"failed": 2,
+"failed": 4,
 "immediate": 0,
-"interns": 3913,
-"jobs": 67827,
-"new_alerts": 1,
-"ok": 906,
-"ran_at": "2026-12-08 09:32 ET",
-"throttled": 0,
+"interns": 9874,
+"jobs": 204980,
+"new_alerts": 2,
+"ok": 4913,
+"ran_at": "2026-12-08 09:36 ET",
+"throttled": 2,
 "top_boards": 408,
 "top_ok": 407,
-"tracked_intern_postings": 21502
+"tracked_intern_postings": 21507
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6768,7 +6769,9 @@
 "enact|engineering software": 1796207605,
 "energy authority|analytics energy market": 1796202102,
 "enfos|engineer software": 1796152669,
+"entegris|engineering manufacturing": 1796740571,
 "entegris|engineering npi": 1796738812,
+"entegris|excellence operational": 1796740571,
 "enterprise|management product": 1796085251,
 "environmental defense fund|flood resilience": 1796313864,
 "epe consulting|cybersecurity": 1796507293,
@@ -9086,5 +9089,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 492
+"sweep_n": 493
 }
