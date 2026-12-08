@@ -65795,5 +65795,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:94d7923d-ceaa-4984-a532-9206a27753c5",
 "_ts": 1796717817
+},
+{
+"role_title": "Intern, Product Engineering",
+"company": "Renesas Electronics",
+"posted_at": "2026-12-08 03:17 ET",
+"link": "https://jobs.smartrecruiters.com/RenesasElectronics/744000165924760",
+"detected_at": "2026-12-08 03:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Lviv, UA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "smartrecruiters",
+"id": "sr:RenesasElectronics:744000165924760",
+"_ts": 1796718041
 }
 ]
