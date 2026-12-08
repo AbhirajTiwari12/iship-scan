@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796742117,
 "last_run": {
-"boards": 4917,
-"duration_s": 359.4,
+"boards": 908,
+"duration_s": 187.9,
 "errors": {
-"0": 29,
-"429": 873
+"0": 56,
+"429": 304
 },
 "excluded_citizen_only": 0,
-"failed": 902,
-"immediate": 0,
-"interns": 8548,
-"jobs": 182947,
+"failed": 360,
+"immediate": 1,
+"interns": 3100,
+"jobs": 55109,
 "new_alerts": 1,
-"ok": 4015,
-"ran_at": "2026-12-08 11:05 ET",
-"throttled": 902,
+"ok": 548,
+"ran_at": "2026-12-08 11:14 ET",
+"throttled": 360,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 21604
+"top_ok": 362,
+"tracked_intern_postings": 21608
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7261,6 +7261,7 @@
 "intuitive surgical|embedded engineering software": 1796170330,
 "intuitive surgical|engineer software": 1796178661,
 "intuitive surgical|engineering label manufacturing": 1796171972,
+"intuitive surgical|engineering manufacturing": 1796746482,
 "intuitive surgical|engineering software": 1796170330,
 "intuitive surgical|imaging medical": 1796170330,
 "intuitive|ai engineer ml": 1796069498,
