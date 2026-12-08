@@ -5810,7 +5810,7 @@
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 21,
 "greenhouse:cribl": 10,
-"greenhouse:hankooktireamericacorp": 15,
+"greenhouse:hankooktireamericacorp": 16,
 "greenhouse:lucidbots": 14,
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
@@ -5852,23 +5852,23 @@
 "last_digest": 1796698850,
 "last_run": {
 "boards": 906,
-"duration_s": 197.5,
+"duration_s": 190.3,
 "errors": {
-"0": 38,
-"429": 309
+"0": 30,
+"429": 299
 },
 "excluded_citizen_only": 0,
-"failed": 347,
-"immediate": 0,
-"interns": 3109,
-"jobs": 55511,
-"new_alerts": 0,
-"ok": 559,
-"ran_at": "2026-12-08 06:09 ET",
-"throttled": 347,
+"failed": 329,
+"immediate": 1,
+"interns": 3247,
+"jobs": 56300,
+"new_alerts": 1,
+"ok": 577,
+"ran_at": "2026-12-08 06:18 ET",
+"throttled": 329,
 "top_boards": 407,
 "top_ok": 369,
-"tracked_intern_postings": 21272
+"tracked_intern_postings": 21276
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8905,7 +8905,7 @@
 "western alliance|cre houston residential tx": 1796241747,
 "western and southern financial|artificial developer full intelligence year": 1796149863,
 "western digital|engineer film material processes scientist thin": 1796317701,
-"western digital|technical undergraduate": 1796377921,
+"western digital|technical undergraduate": 1796728716,
 "westfield|data science": 1796305108,
 "wexinc|engineer software": 1796061722,
 "wex|engineer software": 1796058348,
@@ -9000,5 +9000,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 478
+"sweep_n": 479
 }

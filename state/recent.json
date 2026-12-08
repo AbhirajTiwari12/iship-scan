@@ -65985,5 +65985,24 @@
 "source": "workday",
 "id": "wd:abbott:abbottcareers:31155782",
 "_ts": 1796727030
+},
+{
+"role_title": "Intern, Technical (Undergraduate)",
+"company": "Western Digital",
+"posted_at": "2026-12-08 06:15 ET",
+"link": "https://jobs.smartrecruiters.com/WesternDigital/744000165958374",
+"detected_at": "2026-12-08 06:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Bengaluru, KA, IN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "smartrecruiters",
+"id": "sr:WesternDigital:744000165958374",
+"_ts": 1796728716
 }
 ]
