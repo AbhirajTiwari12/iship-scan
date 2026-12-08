@@ -5823,14 +5823,14 @@
 "workday:dxctechnology|wd1|dxcjobs": 6,
 "workday:gartner|wd5|EXT": 6,
 "workday:gensler|wd1|genslercareers": 6,
-"workday:gen|wd1|careers": 11,
+"workday:gen|wd1|careers": 12,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 71,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 14,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 15,
 "workday:meijer|wd5|Meijer": 6,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796731261,
 "last_run": {
-"boards": 907,
-"duration_s": 194.0,
+"boards": 5109,
+"duration_s": 362.2,
 "errors": {
-"0": 47,
-"429": 303
+"0": 3,
+"429": 1032
 },
 "excluded_citizen_only": 0,
-"failed": 350,
+"failed": 1035,
 "immediate": 0,
-"interns": 3082,
-"jobs": 55437,
-"new_alerts": 0,
-"ok": 557,
-"ran_at": "2026-12-08 08:05 ET",
-"throttled": 350,
+"interns": 8718,
+"jobs": 184713,
+"new_alerts": 1,
+"ok": 4074,
+"ran_at": "2026-12-08 08:28 ET",
+"throttled": 1035,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 21299
+"top_ok": 395,
+"tracked_intern_postings": 21314
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8138,7 +8138,7 @@
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
 "robert bosch venture capital|engineer project purchasing": 1796655919,
 "robert bosch venture capital|engineering manufacturing operations": 1796414405,
-"robert bosch venture capital|engineering quality": 1796659408,
+"robert bosch venture capital|engineering quality": 1796736516,
 "robert bosch venture capital|firmware scalable systems update": 1796693761,
 "robert bosch venture capital|governance it security so": 1796283754,
 "robert bosch venture capital|logistics technical writing": 1796647369,
@@ -9009,5 +9009,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 486
+"sweep_n": 488
 }
