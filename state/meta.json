@@ -5855,24 +5855,24 @@
 "fails_v": 2,
 "last_digest": 1796753169,
 "last_run": {
-"boards": 908,
-"duration_s": 213.9,
+"boards": 5110,
+"duration_s": 426.1,
 "errors": {
-"0": 333,
-"429": 27
+"0": 26,
+"429": 983
 },
-"excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 1,
-"interns": 2329,
-"jobs": 53475,
-"new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-08 13:16 ET",
-"throttled": 360,
+"excluded_citizen_only": 1,
+"failed": 1009,
+"immediate": 0,
+"interns": 8619,
+"jobs": 184762,
+"new_alerts": 4,
+"ok": 4101,
+"ran_at": "2026-12-08 13:19 ET",
+"throttled": 1009,
 "top_boards": 407,
-"top_ok": 394,
-"tracked_intern_postings": 21776
+"top_ok": 369,
+"tracked_intern_postings": 21783
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6014,6 +6014,7 @@
 "amazon|developer engineer software": 1796081814,
 "amazon|engineer software": 1796373442,
 "amazon|engineering software": 1796410444,
+"ambiq|analog": 1796753994,
 "ambiq|engineer verification": 1796429146,
 "amcor|building engineering systems": 1796159980,
 "amcor|engineering": 1796747585,
@@ -6351,6 +6352,7 @@
 "booz allen hamilton|computing quantum research university": 1796666470,
 "booz allen hamilton|cybersecurity enterprise execution": 1796238325,
 "booz allen hamilton|developer games hi honolulu software university": 1796693761,
+"booz allen|ai corporate data growth intelligence": 1796753994,
 "booz allen|co colorado engineer games springs systems university": 1796696603,
 "booz allen|computing quantum research": 1796661254,
 "booz allen|computing quantum research university": 1796659820,
@@ -7526,6 +7528,7 @@
 "live oak bank|architecture engineering": 1796157647,
 "llnl|atmospheric earth energy graduate": 1796152669,
 "llnl|atmospheric earth energy undergraduate": 1796153155,
+"llnl|institute nuclear science seaborg security undergraduate": 1796753994,
 "lnw|engineering software": 1796166108,
 "loblaw companies|analyst engineering pey student": 1796745329,
 "loblaw companies|pharmacy": 1796423303,
@@ -8740,6 +8743,7 @@
 "sundt|general group wastewater water": 1796323072,
 "sygaldry technologies|hardware quantum": 1796254462,
 "symbotic|ai engineering physical": 1796752170,
+"symbotic|bot controls": 1796753994,
 "symbotic|perception robot": 1796222090,
 "syngenta|breeding early stage wheat": 1796318496,
 "synopsys|ai d driven fpga r": 1796693761,
@@ -9025,7 +9029,7 @@
 "veolia|field representative service": 1796228808,
 "veolia|field service technologies water": 1796146428,
 "veolia|production technologies water": 1796693761,
-"veolia|quality": 1796693761,
+"veolia|quality": 1796753994,
 "veradigm|analytics client success": 1796254462,
 "veradigm|management payerpath product": 1796171972,
 "veradigm|management product": 1796169894,
@@ -9201,5 +9205,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 507
+"sweep_n": 508
 }
