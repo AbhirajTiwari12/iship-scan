@@ -70279,5 +70279,24 @@
 "source": "workday",
 "id": "wd:symbotic:Symbotic:R8202",
 "_ts": 1796752170
+},
+{
+"role_title": "AI Developer Intern",
+"company": "Trimble",
+"posted_at": "2026-12-08 12:58 ET (first seen)",
+"link": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OH-Dayton/AI-Developer-Intern_R58195",
+"detected_at": "2026-12-08 12:58 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:trimble:TrimbleCareers:R58195",
+"_ts": 1796752699
 }
 ]

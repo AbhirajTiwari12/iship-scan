@@ -5818,7 +5818,7 @@
 "greenhouse:cribl": 10,
 "greenhouse:hankooktireamericacorp": 18,
 "greenhouse:lucidbots": 18,
-"greenhouse:shein": 30,
+"greenhouse:shein": 31,
 "greenhouse:udemy": 106,
 "greenhouse:xai": 131,
 "workable:twgai": 15,
@@ -5832,7 +5832,7 @@
 "workday:gen|wd1|careers": 13,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 84,
+"workday:gtsgbu|wd3|Careers": 85,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
@@ -5855,25 +5855,26 @@
 "fails_v": 2,
 "last_digest": 1796747585,
 "last_run": {
-"boards": 909,
-"duration_s": 199.5,
+"boards": 4919,
+"duration_s": 465.9,
 "errors": {
-"0": 347,
+"0": 16,
 "403": 1,
-"429": 22
+"404": 1,
+"429": 843
 },
 "excluded_citizen_only": 0,
-"failed": 370,
-"immediate": 0,
-"interns": 2159,
-"jobs": 53015,
-"new_alerts": 0,
-"ok": 539,
-"ran_at": "2026-12-08 12:54 ET",
-"throttled": 369,
+"failed": 861,
+"immediate": 1,
+"interns": 8612,
+"jobs": 184275,
+"new_alerts": 1,
+"ok": 4058,
+"ran_at": "2026-12-08 12:58 ET",
+"throttled": 859,
 "top_boards": 407,
-"top_ok": 381,
-"tracked_intern_postings": 21757
+"top_ok": 386,
+"tracked_intern_postings": 21765
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8906,6 +8907,7 @@
 "trekbikes|delivery software": 1796408672,
 "trek|engineer manufacturing": 1796439111,
 "trek|it security": 1796586270,
+"trimble|ai developer": 1796752699,
 "trimble|electrical engineer": 1796083678,
 "trimble|electrical engineering": 1796059684,
 "trimble|engineer firmware": 1796083678,
@@ -9198,5 +9200,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 506
+"sweep_n": 507
 }
