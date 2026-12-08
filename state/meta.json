@@ -5836,7 +5836,7 @@
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:msd|wd5|searchjobs": 6,
-"workday:nasdaq|wd1|Global_External_Site": 1,
+"workday:nasdaq|wd1|Global_External_Site": 2,
 "workday:ncino|wd5|nCinoCareers": 6,
 "workday:ngc|wd1|Northrop_Grumman_External_Site": 6,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 29,
@@ -5852,25 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 907,
-"duration_s": 191.0,
+"boards": 5109,
+"duration_s": 329.9,
 "errors": {
-"0": 47,
-"403": 1,
-"429": 307
+"0": 33,
+"429": 1047
 },
 "excluded_citizen_only": 0,
-"failed": 355,
+"failed": 1080,
 "immediate": 1,
-"interns": 3039,
-"jobs": 55104,
-"new_alerts": 1,
-"ok": 552,
-"ran_at": "2026-12-08 00:00 ET",
-"throttled": 354,
+"interns": 8549,
+"jobs": 183080,
+"new_alerts": 5,
+"ok": 4029,
+"ran_at": "2026-12-08 00:13 ET",
+"throttled": 1080,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 21119
+"top_ok": 365,
+"tracked_intern_postings": 21130
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5966,7 +5965,7 @@
 "airbus|a330 chief discover engineer i office": 1796135092,
 "airbus|a330 discover htp i production support": 1796213193,
 "airbus|academy ctc d development f m": 1796639904,
-"airbus|acolfe": 1796346598,
+"airbus|acolfe": 1796706789,
 "airbus|acolp1": 1796361622,
 "airbus|acols12": 1796695995,
 "airbus|acolsl": 1796110275,
@@ -6770,7 +6769,7 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1796659408,
+"fedex freight|apprentice city driver": 1796706789,
 "fedex freight|apprentice driver road": 1796661254,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|data development quantitative science": 1796318833,
@@ -7793,6 +7792,9 @@
 "northrop grumman|engineering radford va": 1796161077,
 "northrop grumman|network pc roy support tech ut": 1796401670,
 "northwell health|analytics planning strategic": 1796101462,
+"northwell health|business initiatives strategic": 1796706789,
+"northwell health|care virtual": 1796706789,
+"northwell health|center employment support": 1796706789,
 "northwell health|community health": 1796101462,
 "northwell health|corporate health pharmacy vivo": 1796101462,
 "northwell health|executive healthcare island staten": 1796058348,
@@ -8972,5 +8974,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 453
+"sweep_n": 454
 }
