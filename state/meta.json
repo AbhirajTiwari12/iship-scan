@@ -5817,7 +5817,7 @@
 "greenhouse:auctane": 21,
 "greenhouse:cribl": 10,
 "greenhouse:hankooktireamericacorp": 18,
-"greenhouse:lucidbots": 15,
+"greenhouse:lucidbots": 16,
 "greenhouse:shein": 26,
 "greenhouse:udemy": 106,
 "greenhouse:xai": 131,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796742117,
 "last_run": {
-"boards": 906,
-"duration_s": 211.5,
+"boards": 5109,
+"duration_s": 375.2,
 "errors": {
-"0": 208,
-"429": 126
+"0": 12,
+"404": 1,
+"429": 993
 },
 "excluded_citizen_only": 0,
-"failed": 334,
-"immediate": 1,
-"interns": 3079,
-"jobs": 55824,
-"new_alerts": 1,
-"ok": 572,
-"ran_at": "2026-12-08 10:22 ET",
-"throttled": 334,
+"failed": 1006,
+"immediate": 0,
+"interns": 8750,
+"jobs": 185052,
+"new_alerts": 4,
+"ok": 4103,
+"ran_at": "2026-12-08 10:26 ET",
+"throttled": 1005,
 "top_boards": 407,
-"top_ok": 376,
-"tracked_intern_postings": 21550
+"top_ok": 385,
+"tracked_intern_postings": 21557
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6519,6 +6520,7 @@
 "centene|management medical portfolio program undergraduate": 1796400464,
 "centene|strategy technology undergraduate": 1796319013,
 "center for internet security cis|member support": 1796739936,
+"center for strategic and studies|critical fellow minerals program security": 1796743563,
 "center for strategic and studies|issues nuclear on project": 1796655919,
 "centerstone|bachelor level": 1796162785,
 "centerstone|level master": 1796066689,
@@ -8341,6 +8343,7 @@
 "ryder system|engineering industrial last mile ryder": 1796147598,
 "ryder|engineering industrial": 1796146428,
 "ryder|engineering industrial last mile ryder": 1796147418,
+"s and c electric|health safety": 1796743563,
 "s and p|design index": 1796149863,
 "s and p|engineer learning machine": 1796662982,
 "s and t bank|analytics banking commercial": 1796048238,
@@ -8551,6 +8554,7 @@
 "stantec|civil engineering transportation": 1796228343,
 "stantec|civil engineering water": 1796327039,
 "stantec|electrical engineering water": 1796329843,
+"stantec|engineering structural": 1796743563,
 "stantec|environmental": 1796336590,
 "staples|ai chain data supply": 1796056686,
 "staples|engineer enterprise platforms pricing product software": 1796242230,
@@ -9041,6 +9045,7 @@
 "wsp|engineering geotechnical": 1796660044,
 "wsp|engineering mechanical": 1796660044,
 "wsp|engineering structural": 1796228343,
+"wsp|engineering traffic": 1796743563,
 "wtw|actuarial careers dallas delivery early group tx": 1796244098,
 "wtw|actuarial careers delivery detroit early group mi": 1796244098,
 "wtw|actuarial careers delivery early group pa philadelphia": 1796243530,
@@ -9107,5 +9112,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 495
+"sweep_n": 496
 }
