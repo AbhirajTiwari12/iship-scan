@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796769114,
 "last_run": {
-"boards": 912,
-"duration_s": 192.2,
+"boards": 4922,
+"duration_s": 263.0,
 "errors": {
-"0": 50,
-"429": 315
+"0": 34,
+"429": 893
 },
 "excluded_citizen_only": 0,
-"failed": 365,
-"immediate": 1,
-"interns": 3213,
-"jobs": 55277,
+"failed": 927,
+"immediate": 0,
+"interns": 8606,
+"jobs": 182601,
 "new_alerts": 1,
-"ok": 547,
-"ran_at": "2026-12-08 18:37 ET",
-"throttled": 365,
+"ok": 3995,
+"ran_at": "2026-12-08 18:40 ET",
+"throttled": 927,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 22196
+"top_ok": 364,
+"tracked_intern_postings": 22201
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5918,6 +5918,7 @@
 "abb|hse": 1796693761,
 "abb|operations project": 1796771705,
 "abb|quotations support": 1796061002,
+"absci|ai antibody design research": 1796773230,
 "accor|6 excellence f global m months recruitment x": 1796228343,
 "accuweather|forecasting": 1796654878,
 "ace hardware|12 ace full hardware home marketing paid services time weeks": 1796331585,
@@ -9356,5 +9357,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 530
+"sweep_n": 531
 }

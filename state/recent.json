@@ -73737,5 +73737,24 @@
 "source": "greenhouse",
 "id": "gh:lucidmotors:5321001007",
 "_ts": 1796773022
+},
+{
+"role_title": "AI Research Intern, Antibody Design",
+"company": "Absci",
+"posted_at": "2026-12-08 15:18 ET",
+"link": "https://go.vansh.nyc/1Vn",
+"detected_at": "2026-12-08 18:40 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:3cb8c108-a3c3-45fc-b1b9-16b5df3f723d",
+"_ts": 1796773230
 }
 ]
