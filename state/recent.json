@@ -65833,5 +65833,24 @@
 "source": "workday",
 "id": "wd:roche:roche-ext:202612-131127",
 "_ts": 1796719852
+},
+{
+"role_title": "Systems Engineering Intern",
+"company": "HPE (University)",
+"posted_at": "2026-12-07",
+"link": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213649?s=gh-internships-2027",
+"detected_at": "2026-12-08 03:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Houston, Texas, United States...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213649",
+"_ts": 1796720373
 }
 ]

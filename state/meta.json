@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796698850,
 "last_run": {
-"boards": 4918,
-"duration_s": 333.5,
+"boards": 909,
+"duration_s": 191.3,
 "errors": {
-"0": 21,
-"429": 865
+"0": 41,
+"429": 299
 },
 "excluded_citizen_only": 0,
-"failed": 886,
-"immediate": 0,
-"interns": 8501,
-"jobs": 183383,
+"failed": 340,
+"immediate": 1,
+"interns": 3132,
+"jobs": 55920,
 "new_alerts": 1,
-"ok": 4032,
-"ran_at": "2026-12-08 03:50 ET",
-"throttled": 886,
+"ok": 569,
+"ran_at": "2026-12-08 03:59 ET",
+"throttled": 340,
 "top_boards": 407,
-"top_ok": 375,
-"tracked_intern_postings": 21210
+"top_ok": 371,
+"tracked_intern_postings": 21212
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7058,6 +7058,7 @@
 "hpe university|ai hpc sales specialist": 1796274326,
 "hpe university|associate hpe labs research": 1796355372,
 "hpe university|cloud engagement security": 1796355372,
+"hpe university|engineering systems": 1796720373,
 "hp|agentic ai focus insight marketing portfolio product strategy": 1796331405,
 "hp|analysis engineering fluidics group modeling thermal": 1796436162,
 "hp|engineering hp hps roles solutions technical": 1796696205,
