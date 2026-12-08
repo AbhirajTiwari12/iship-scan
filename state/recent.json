@@ -70165,5 +70165,43 @@
 "source": "workday",
 "id": "wd:nvidia:nvidiaexternalcareersite:JR2030436",
 "_ts": 1796751761
+},
+{
+"role_title": "PDS Summer 2027 Internship - Washington, DC",
+"company": "JLL",
+"posted_at": "2026-12-08 12:46 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549781?s=gh-internships-2027",
+"detected_at": "2026-12-08 12:46 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Washington, DC",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 51,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549781",
+"_ts": 1796751973
+},
+{
+"role_title": "2027 Medical Device & Combination Product Quality Intern",
+"company": "AbbVie",
+"posted_at": "2026-12-08 12:45 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017314926",
+"detected_at": "2026-12-08 12:46 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017314926",
+"_ts": 1796751973
 }
 ]
