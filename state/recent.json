@@ -72654,5 +72654,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-baxter-baxter-JR-211010",
 "_ts": 1796768302
+},
+{
+"role_title": "Engineering Intern",
+"company": "Veolia Environnement SA",
+"posted_at": "2026-12-08 17:28 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166068999?s=gh-internships-2027",
+"detected_at": "2026-12-08 17:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "West Orange, TX",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166068999",
+"_ts": 1796768907
 }
 ]

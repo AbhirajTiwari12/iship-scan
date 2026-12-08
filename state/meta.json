@@ -5852,23 +5852,23 @@
 "last_digest": 1796763667,
 "last_run": {
 "boards": 912,
-"duration_s": 214.0,
+"duration_s": 203.6,
 "errors": {
-"0": 45,
+"0": 42,
 "429": 302
 },
 "excluded_citizen_only": 0,
-"failed": 347,
-"immediate": 1,
-"interns": 3142,
-"jobs": 55576,
-"new_alerts": 2,
-"ok": 565,
-"ran_at": "2026-12-08 17:18 ET",
-"throttled": 347,
+"failed": 344,
+"immediate": 0,
+"interns": 3133,
+"jobs": 55720,
+"new_alerts": 1,
+"ok": 568,
+"ran_at": "2026-12-08 17:28 ET",
+"throttled": 344,
 "top_boards": 407,
-"top_ok": 376,
-"tracked_intern_postings": 22027
+"top_ok": 375,
+"tracked_intern_postings": 22030
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9091,6 +9091,7 @@
 "veolia environnement|d r": 1796425336,
 "veolia environnement|engineer manufacturing software": 1796358539,
 "veolia environnement|engineer mechanical": 1796069678,
+"veolia environnement|engineering": 1796768907,
 "veolia environnement|engineering field": 1796240011,
 "veolia environnement|engineering project": 1796761722,
 "veolia environnement|engineering projects": 1796759442,
