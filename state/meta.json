@@ -5807,9 +5807,9 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 96,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 97,
 "ashby:cursor": 124,
-"ashby:limble": 21,
+"ashby:limble": 22,
 "ashby:the-robotics-company": 20,
 "greenhouse:abnormalsecurity": 15,
 "greenhouse:amca": 10,
@@ -5855,25 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796758294,
 "last_run": {
-"boards": 909,
-"duration_s": 203.3,
+"boards": 5112,
+"duration_s": 314.2,
 "errors": {
-"0": 36,
-"404": 1,
-"429": 308
+"0": 26,
+"404": 2,
+"429": 1032
 },
 "excluded_citizen_only": 0,
-"failed": 345,
-"immediate": 2,
-"interns": 3165,
-"jobs": 55715,
-"new_alerts": 2,
-"ok": 564,
-"ran_at": "2026-12-08 14:38 ET",
-"throttled": 344,
+"failed": 1060,
+"immediate": 0,
+"interns": 8540,
+"jobs": 183342,
+"new_alerts": 4,
+"ok": 4052,
+"ran_at": "2026-12-08 14:41 ET",
+"throttled": 1058,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 21864
+"top_ok": 369,
+"tracked_intern_postings": 21869
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8458,6 +8458,7 @@
 "saab|engineering systems": 1796437931,
 "sagesure|design": 1796415094,
 "saic|engineer mechanical": 1796414868,
+"saint leo university|accessibility mentor nfws peer student worker": 1796758915,
 "saint leo university|center fws student wellness worker": 1796151086,
 "sallie mae|analytics": 1796056506,
 "sallie mae|engineering software": 1796088915,
@@ -8600,6 +8601,7 @@
 "smartsheet job ads|ai experiences management product team": 1796693761,
 "smartsheet job ads|engineer find software team": 1796699800,
 "smartsheet job ads|engineering find software team": 1796699402,
+"smartsheet job ads|engineering graph knowledge software": 1796758915,
 "smartsheet job ads|engineering software table team": 1796693761,
 "smartsheet job ads|engineering software vsactual": 1796699402,
 "smartsheet|ai experiences management product team": 1796693761,
@@ -8709,7 +8711,7 @@
 "state of north carolina|curation digital exhibit": 1796661254,
 "state of north carolina|curriculum development operators wastewater": 1796657833,
 "state of north carolina|customer liaison license presales program": 1796657833,
-"state of north carolina|data groundwater quality visualization": 1796693761,
+"state of north carolina|data groundwater quality visualization": 1796758915,
 "state of north carolina|delivery": 1796666470,
 "state of north carolina|design education horticulture": 1796657833,
 "state of north carolina|digital": 1796670103,
@@ -9148,6 +9150,7 @@
 "wolf trap foundation for the performing arts|33108 information technology": 1796507293,
 "wolverine world wide|ceo championed digital marketing": 1796654248,
 "wonderful|administration csr healthcare": 1796661254,
+"wonderful|high scholar school success wonderful": 1796758915,
 "wonder|analysis data engineer process": 1796738812,
 "woodmenlife|engineer software": 1796415094,
 "woodmenlife|owner product": 1796415094,
@@ -9237,5 +9240,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 513
+"sweep_n": 514
 }
