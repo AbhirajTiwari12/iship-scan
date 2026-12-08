@@ -5832,7 +5832,7 @@
 "workday:gen|wd1|careers": 13,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 81,
+"workday:gtsgbu|wd3|Careers": 82,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
@@ -5856,24 +5856,24 @@
 "last_digest": 1796747585,
 "last_run": {
 "boards": 909,
-"duration_s": 193.9,
+"duration_s": 206.8,
 "errors": {
-"0": 62,
+"0": 44,
 "403": 1,
-"429": 318
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 381,
+"failed": 360,
 "immediate": 1,
-"interns": 3002,
-"jobs": 54515,
+"interns": 3128,
+"jobs": 55211,
 "new_alerts": 1,
-"ok": 528,
-"ran_at": "2026-12-08 12:39 ET",
-"throttled": 380,
+"ok": 549,
+"ran_at": "2026-12-08 12:42 ET",
+"throttled": 359,
 "top_boards": 407,
-"top_ok": 345,
-"tracked_intern_postings": 21745
+"top_ok": 359,
+"tracked_intern_postings": 21746
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7990,6 +7990,7 @@
 "nvidia|engineer infrastructure software test": 1796058959,
 "nvidia|engineer integrity power rdss signal": 1796341487,
 "nvidia|management program technical": 1796331585,
+"nvidia|monai physio research": 1796751761,
 "oaktree capital management|enterprise internships solutions": 1796654248,
 "oaktree capital management|internships investment": 1796654248,
 "oatey|automation engineering manufacturing": 1796320191,

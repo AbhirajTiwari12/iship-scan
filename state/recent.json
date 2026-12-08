@@ -70146,5 +70146,24 @@
 "source": "workdaysite",
 "id": "wd:microchiphr:External:R5093-26",
 "_ts": 1796751564
+},
+{
+"role_title": "Research Intern, MONAI-Physio — Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-08 12:42 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-NC-Durham/Research-Intern--MONAI-Physio---Summer-2027_JR2030436",
+"detected_at": "2026-12-08 12:42 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "AI/ML",
+"location": "US, NC, Durham",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 106,
+"source": "workday",
+"id": "wd:nvidia:nvidiaexternalcareersite:JR2030436",
+"_ts": 1796751761
 }
 ]
