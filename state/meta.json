@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 97,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 98,
 "ashby:cursor": 124,
 "ashby:limble": 22,
 "ashby:the-robotics-company": 20,
@@ -5855,25 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796758294,
 "last_run": {
-"boards": 5112,
-"duration_s": 314.2,
+"boards": 909,
+"duration_s": 194.8,
 "errors": {
-"0": 26,
-"404": 2,
-"429": 1032
+"0": 46,
+"404": 1,
+"429": 313
 },
-"excluded_citizen_only": 0,
-"failed": 1060,
+"excluded_citizen_only": 1,
+"failed": 360,
 "immediate": 0,
-"interns": 8540,
-"jobs": 183342,
-"new_alerts": 4,
-"ok": 4052,
-"ran_at": "2026-12-08 14:41 ET",
-"throttled": 1058,
+"interns": 3064,
+"jobs": 55205,
+"new_alerts": 0,
+"ok": 549,
+"ran_at": "2026-12-08 14:47 ET",
+"throttled": 359,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 21869
+"top_ok": 356,
+"tracked_intern_postings": 21871
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7023,7 +7023,7 @@
 "general dynamics mission systems|engineer": 1796224899,
 "general dynamics mission systems|engineer mechanical": 1796224178,
 "general dynamics mission systems|engineer servicenow sre": 1796754765,
-"general dynamics mission systems|engineering": 1796218396,
+"general dynamics mission systems|engineering": 1796759232,
 "general dynamics mission systems|engineering manufacturing": 1796224178,
 "general dynamics mission systems|it management project": 1796225911,
 "general dynamics ordnance and tactical systems|business support videographer": 1796507293,
