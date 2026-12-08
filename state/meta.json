@@ -5806,7 +5806,7 @@
 "ashby:limble": 19,
 "ashby:the-robotics-company": 20,
 "greenhouse:abnormalsecurity": 15,
-"greenhouse:amca": 7,
+"greenhouse:amca": 8,
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 18,
 "greenhouse:cribl": 10,
@@ -5853,23 +5853,23 @@
 "last_digest": 1796698850,
 "last_run": {
 "boards": 908,
-"duration_s": 193.1,
+"duration_s": 206.9,
 "errors": {
 "0": 50,
-"429": 314
+"429": 288
 },
 "excluded_citizen_only": 0,
-"failed": 364,
+"failed": 338,
 "immediate": 0,
-"interns": 2994,
-"jobs": 54928,
-"new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-08 01:21 ET",
-"throttled": 364,
+"interns": 3115,
+"jobs": 55637,
+"new_alerts": 2,
+"ok": 570,
+"ran_at": "2026-12-08 01:29 ET",
+"throttled": 338,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 21143
+"top_ok": 369,
+"tracked_intern_postings": 21155
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6395,8 +6395,8 @@
 "caci|cleared engineer software": 1796055385,
 "caci|development engineer software": 1796066508,
 "caci|digital processing signal": 1796319553,
-"caci|electrical engineering": 1796693761,
-"caci|embedded engineering software": 1796695786,
+"caci|electrical engineering": 1796711390,
+"caci|embedded engineering software": 1796711390,
 "caci|engineering": 1796051673,
 "caci|engineering rf systems": 1796056146,
 "caci|engineering software": 1796651143,
@@ -8980,5 +8980,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 458
+"sweep_n": 459
 }
