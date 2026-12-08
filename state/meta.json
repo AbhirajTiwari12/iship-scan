@@ -5811,7 +5811,7 @@
 "ashby:cursor": 124,
 "ashby:limble": 23,
 "ashby:the-robotics-company": 20,
-"greenhouse:abnormalsecurity": 16,
+"greenhouse:abnormalsecurity": 17,
 "greenhouse:amca": 10,
 "greenhouse:apolloio": 24,
 "greenhouse:auctane": 21,
@@ -5853,24 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796758294,
 "last_run": {
-"boards": 913,
-"duration_s": 188.8,
+"boards": 4923,
+"duration_s": 332.2,
 "errors": {
-"0": 39,
-"429": 295
+"0": 22,
+"404": 1,
+"429": 858
 },
 "excluded_citizen_only": 0,
-"failed": 334,
+"failed": 881,
 "immediate": 0,
-"interns": 3175,
-"jobs": 56238,
-"new_alerts": 0,
-"ok": 579,
-"ran_at": "2026-12-08 15:16 ET",
-"throttled": 334,
+"interns": 8637,
+"jobs": 183574,
+"new_alerts": 5,
+"ok": 4042,
+"ran_at": "2026-12-08 15:19 ET",
+"throttled": 880,
 "top_boards": 407,
-"top_ok": 375,
-"tracked_intern_postings": 21916
+"top_ok": 374,
+"tracked_intern_postings": 21924
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7477,8 +7478,10 @@
 "labella associates|architecture": 1796202102,
 "lamb weston|engineering global": 1796439111,
 "lamb weston|engineering global sustainability": 1796175612,
-"langan engineering and environmental services|civil engineering site": 1796742324,
+"langan engineering and environmental services|architecture landscape planning": 1796761192,
+"langan engineering and environmental services|civil engineering site": 1796761192,
 "langan engineering and environmental services|cyber security": 1796324584,
+"langan engineering and environmental services|engineering geotechnical": 1796761192,
 "langan engineering and environmental services|gis": 1796256397,
 "lanteris space|ai analytics data engineering integration quality": 1796693761,
 "las vegas valley water district|care customer": 1796738812,
@@ -7635,6 +7638,7 @@
 "marriott|university": 1796697985,
 "marshberry|analyst data": 1796085251,
 "mars|category development strategic": 1796407709,
+"mars|development mars research snacking": 1796761192,
 "mars|engineering food greenville mars mississippi": 1796145976,
 "mars|food greenville mars mississippi quality safety": 1796146428,
 "mars|insights market mars petcare": 1796331585,
@@ -7837,7 +7841,7 @@
 "motorola|engineer software": 1796388039,
 "msig|cyber underwriting": 1796149432,
 "mubit|research": 1796256397,
-"mufg|": 1796320191,
+"mufg|": 1796761192,
 "multistudio|architect designer": 1796202102,
 "multistudio|designer interiors": 1796202102,
 "nasa jet propulsion laboratory|management order task": 1796752170,
@@ -9253,5 +9257,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 516
+"sweep_n": 517
 }
