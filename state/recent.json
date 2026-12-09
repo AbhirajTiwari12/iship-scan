@@ -78202,5 +78202,43 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017347686",
 "_ts": 1796841736
+},
+{
+"role_title": "2027 Fall Intern - Pharma Technical Development - Cell Culture & Bioprocess Operations, Cell Banking",
+"company": "Genentech",
+"posted_at": "2026-12-09 13:45 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Cell-Culture---Bioprocess-Operations--Cell-Banking_202611-130730",
+"detected_at": "2026-12-09 13:45 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "South San Francisco",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202611-130730",
+"_ts": 1796841930
+},
+{
+"role_title": "Collections and Conservation Intern",
+"company": "State of North Carolina",
+"posted_at": "2026-12-09 13:45 ET (first seen)",
+"link": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Beaufort-County-NC/Collections-and-Conservation-Intern_JR-129851",
+"detected_at": "2026-12-09 13:45 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Beaufort County, NC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:nc:NC_Careers:JR-129851",
+"_ts": 1796841930
 }
 ]

@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796839509,
 "last_run": {
-"boards": 913,
-"duration_s": 189.9,
+"boards": 5113,
+"duration_s": 399.9,
 "errors": {
-"0": 38,
-"429": 302
+"0": 28,
+"429": 987
 },
 "excluded_citizen_only": 0,
-"failed": 340,
+"failed": 1015,
 "immediate": 0,
-"interns": 3441,
-"jobs": 56165,
-"new_alerts": 1,
-"ok": 573,
-"ran_at": "2026-12-09 13:42 ET",
-"throttled": 340,
+"interns": 8907,
+"jobs": 184530,
+"new_alerts": 2,
+"ok": 4098,
+"ran_at": "2026-12-09 13:45 ET",
+"throttled": 1015,
 "top_boards": 407,
-"top_ok": 375,
-"tracked_intern_postings": 22855
+"top_ok": 365,
+"tracked_intern_postings": 22860
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7104,6 +7104,7 @@
 "genentech|ai aibt biology systems translation": 1796304764,
 "genentech|ai aidd discovery drug": 1796285946,
 "genentech|ai discovery drug": 1796285000,
+"genentech|banking bioprocess cell culture development operations pharma technical": 1796841930,
 "genentech|bioanalytical sciences": 1796285946,
 "genentech|cardiovascular diseases metabolic modeling pharmacodynamics pharmacokinetics qsp renal tpkpd translational": 1796437091,
 "genentech|discovery molecule pharmaceutics synthetic": 1796285946,
@@ -8983,6 +8984,7 @@
 "state of north carolina|boatingbuilding": 1796657833,
 "state of north carolina|camp family programs": 1796661254,
 "state of north carolina|clerk deputy part time": 1796055578,
+"state of north carolina|collections conservation": 1796841930,
 "state of north carolina|collections dinolab secu": 1796659408,
 "state of north carolina|colonial digital exhibits history nc on research": 1796657833,
 "state of north carolina|conservation evaluation program wildlife": 1796664709,
@@ -9575,5 +9577,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 609
+"sweep_n": 610
 }
