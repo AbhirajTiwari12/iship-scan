@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 912,
-"duration_s": 252.5,
+"boards": 4920,
+"duration_s": 295.4,
 "errors": {
-"0": 282,
-"429": 109
+"0": 44,
+"429": 874
 },
 "excluded_citizen_only": 0,
-"failed": 391,
+"failed": 918,
 "immediate": 0,
-"interns": 2265,
-"jobs": 52364,
-"new_alerts": 0,
-"ok": 521,
-"ran_at": "2026-12-09 05:39 ET",
-"throttled": 391,
+"interns": 8743,
+"jobs": 182722,
+"new_alerts": 1,
+"ok": 4002,
+"ran_at": "2026-12-09 05:43 ET",
+"throttled": 918,
 "top_boards": 407,
-"top_ok": 378,
-"tracked_intern_postings": 22533
+"top_ok": 354,
+"tracked_intern_postings": 22537
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8405,6 +8405,7 @@
 "resultant|a chicago consulting hybrid m": 1796233245,
 "rettew|it technician": 1796507293,
 "revelyst|design": 1796319553,
+"revvity|ai design enabled practice product ux": 1796813011,
 "reworld|engineering jr14227 operations": 1796319553,
 "reworld|engineering operations": 1796739936,
 "reyes beverage|data science": 1796424156,
@@ -9455,5 +9456,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 576
+"sweep_n": 577
 }
