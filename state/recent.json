@@ -78278,5 +78278,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:ba7fab37-e53f-4de1-9619-188635c92295",
 "_ts": 1796842334
+},
+{
+"role_title": "2026 Fall Recruiting Intern",
+"company": "Think Academy International Education",
+"posted_at": "2026-12-09 13:57 ET",
+"link": "https://job-boards.greenhouse.io/thinkacademyus/jobs/8230032003",
+"detected_at": "2026-12-09 13:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "greenhouse",
+"id": "gh:thinkacademyus:8230032003",
+"_ts": 1796842548
+},
+{
+"role_title": "Engineering Intern/Co-Op (Process Engineering-Winter/Spring Term)",
+"company": "Standard Aero",
+"posted_at": "2026-12-09",
+"link": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10905",
+"detected_at": "2026-12-09 13:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Dallas, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:cva:CX_3:10905",
+"_ts": 1796842548
 }
 ]

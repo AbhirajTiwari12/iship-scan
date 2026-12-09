@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796839509,
 "last_run": {
-"boards": 913,
-"duration_s": 198.4,
+"boards": 4920,
+"duration_s": 317.5,
 "errors": {
-"0": 33,
-"429": 317
+"0": 28,
+"429": 880
 },
 "excluded_citizen_only": 0,
-"failed": 350,
-"immediate": 1,
-"interns": 3444,
-"jobs": 55973,
+"failed": 908,
+"immediate": 0,
+"interns": 8821,
+"jobs": 183064,
 "new_alerts": 2,
-"ok": 563,
-"ran_at": "2026-12-09 13:52 ET",
-"throttled": 350,
+"ok": 4012,
+"ran_at": "2026-12-09 13:55 ET",
+"throttled": 908,
 "top_boards": 407,
-"top_ok": 368,
-"tracked_intern_postings": 22862
+"top_ok": 372,
+"tracked_intern_postings": 22866
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8939,6 +8939,7 @@
 "st luke s university health network|behavioral graduate health network nurse patient registered": 1796145976,
 "stand insurance|applied engineer science software": 1796083678,
 "stand insurance|applied engineering science software": 1796063363,
+"standard aero|engineering process term": 1796842548,
 "standinsurance|applied engineer science software": 1796202102,
 "stanley black and decker|analyst bi data": 1796411618,
 "stanley black and decker|cae engineering materials": 1796331405,
@@ -9170,6 +9171,7 @@
 "thermo fisher scientific|development research": 1796662982,
 "thermo fisher scientific|development research sr": 1796748858,
 "thermo fisher scientific|development software": 1795995503,
+"think academy education|recruiting": 1796842548,
 "thomson reuters|applied research": 1796133823,
 "thornton tomasetti|ai computer vision": 1796073404,
 "thornton tomasetti|bridge engineer": 1796147238,
@@ -9579,5 +9581,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 610
+"sweep_n": 611
 }
