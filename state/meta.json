@@ -5851,25 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796776423,
 "last_run": {
-"boards": 4923,
-"duration_s": 294.7,
+"boards": 912,
+"duration_s": 197.1,
 "errors": {
-"0": 26,
-"404": 2,
-"429": 910
+"0": 46,
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 938,
-"immediate": 3,
-"interns": 8678,
-"jobs": 182582,
-"new_alerts": 5,
-"ok": 3985,
-"ran_at": "2026-12-08 20:34 ET",
-"throttled": 936,
+"failed": 357,
+"immediate": 0,
+"interns": 3329,
+"jobs": 55539,
+"new_alerts": 1,
+"ok": 555,
+"ran_at": "2026-12-08 20:42 ET",
+"throttled": 357,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 22338
+"top_ok": 365,
+"tracked_intern_postings": 22343
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8574,6 +8573,7 @@
 "sallie mae|engineering software": 1796088915,
 "samsung research internship|3d computational designer specialist": 1796760619,
 "samsung research internship|6g ai algorithm communication design wireless": 1796165748,
+"samsung research internship|agent ai engineer ml research security": 1796780545,
 "samsung research internship|ai research wireless": 1796258097,
 "samsung research internship|computational designer": 1796760619,
 "samsung research internship|memory personalization": 1796693761,
