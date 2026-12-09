@@ -5854,23 +5854,23 @@
 "last_digest": 1796844701,
 "last_run": {
 "boards": 915,
-"duration_s": 220.7,
+"duration_s": 202.2,
 "errors": {
-"0": 41,
-"429": 315
+"0": 46,
+"429": 309
 },
 "excluded_citizen_only": 0,
-"failed": 356,
-"immediate": 1,
-"interns": 3428,
-"jobs": 55819,
+"failed": 355,
+"immediate": 0,
+"interns": 3447,
+"jobs": 55878,
 "new_alerts": 1,
-"ok": 559,
-"ran_at": "2026-12-09 15:49 ET",
-"throttled": 356,
+"ok": 560,
+"ran_at": "2026-12-09 15:53 ET",
+"throttled": 355,
 "top_boards": 407,
-"top_ok": 376,
-"tracked_intern_postings": 22984
+"top_ok": 369,
+"tracked_intern_postings": 22985
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6223,6 +6223,7 @@
 "astrazeneca|ca city internships redwood undergraduate": 1796410444,
 "astrazeneca|cell development line therapy vector viral": 1796774261,
 "astrazeneca|compliance quality training": 1796156081,
+"astrazeneca|contract operations": 1796849593,
 "astrazeneca|coppell internships tx undergraduate": 1796405901,
 "astrazeneca|de internships newark": 1796407709,
 "astrazeneca|discovery doctoral level oncology targeted": 1796831328,
