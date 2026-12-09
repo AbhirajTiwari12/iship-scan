@@ -5835,7 +5835,7 @@
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 16,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 17,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
@@ -5852,24 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796823108,
 "last_run": {
-"boards": 913,
-"duration_s": 203.2,
+"boards": 4923,
+"duration_s": 378.4,
 "errors": {
-"0": 33,
-"429": 315
+"0": 9,
+"403": 1,
+"429": 845
 },
 "excluded_citizen_only": 0,
-"failed": 348,
-"immediate": 0,
-"interns": 3462,
-"jobs": 55771,
-"new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-09 08:35 ET",
-"throttled": 348,
+"failed": 855,
+"immediate": 1,
+"interns": 8888,
+"jobs": 184666,
+"new_alerts": 3,
+"ok": 4068,
+"ran_at": "2026-12-09 08:39 ET",
+"throttled": 854,
 "top_boards": 407,
-"top_ok": 373,
-"tracked_intern_postings": 22582
+"top_ok": 395,
+"tracked_intern_postings": 22587
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6580,6 +6581,7 @@
 "centene|affairs external undergraduate": 1796400464,
 "centene|ai architecture security undergraduate": 1796162785,
 "centene|ai automation engineering security undergraduate": 1796160357,
+"centene|analyst assurance it undergraduate": 1796823540,
 "centene|analyst data": 1796166684,
 "centene|analyst data equity health undergraduate": 1796331405,
 "centene|analyst data science undergraduate": 1796059684,
@@ -6628,7 +6630,7 @@
 "cibc|engineer software": 1796081814,
 "cibc|engineering software": 1796320191,
 "cigna|accredo product": 1796740379,
-"cigna|analytics business": 1796766353,
+"cigna|analytics business": 1796823540,
 "cintas|compliance governance it risk security": 1796591814,
 "circle k|management vendor": 1796122863,
 "circle logistics|": 1796412796,
@@ -7049,6 +7051,7 @@
 "ge vernova|application consulting engineer": 1796393550,
 "ge vernova|engineer field": 1796803012,
 "ge vernova|ge lean materials vernova": 1796713056,
+"ge vernova|ge licensing team vernova": 1796823540,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|ge manufacturing schenectady vernova": 1796769653,
 "ge vernova|itr operations services": 1796669883,
@@ -9468,5 +9471,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 588
+"sweep_n": 589
 }
