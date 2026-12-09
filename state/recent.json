@@ -78012,5 +78012,43 @@
 "source": "oracle",
 "id": "or:emqz:CX_1:3465",
 "_ts": 1796839132
+},
+{
+"role_title": "Internship - DevOps AI Engineer",
+"company": "ASML",
+"posted_at": "2026-12-09 13:05 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---DevOps-AI-Engineer_J-00356311",
+"detected_at": "2026-12-09 13:05 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00356311",
+"_ts": 1796839509
+},
+{
+"role_title": "INTERN - ATE PROCESS ENGINEER ID1",
+"company": "Micron",
+"posted_at": "2026-12-09 13:05 ET (first seen)",
+"link": "https://zapply.jobs/l/d/eightfold-micron-45501731?s=gh-internships-2027",
+"detected_at": "2026-12-09 13:05 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "Boise, Idaho, United States of...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/eightfold-micron-45501731",
+"_ts": 1796839509
 }
 ]
