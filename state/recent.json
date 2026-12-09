@@ -74896,5 +74896,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213085",
 "_ts": 1796784926
+},
+{
+"role_title": "Customer Success – Analytics & Insights Intern",
+"company": "NielsenIQ",
+"posted_at": "2026-12-08 22:10 ET",
+"link": "https://jobs.smartrecruiters.com/NielsenIQ/744000166119129",
+"detected_at": "2026-12-08 22:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Pasig City, 00, PH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:NielsenIQ:744000166119129",
+"_ts": 1796786430
 }
 ]
