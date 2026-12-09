@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796828624,
 "last_run": {
-"boards": 912,
-"duration_s": 219.4,
+"boards": 5113,
+"duration_s": 350.2,
 "errors": {
-"0": 329,
-"429": 33
+"0": 13,
+"429": 1007
 },
 "excluded_citizen_only": 0,
-"failed": 362,
-"immediate": 4,
-"interns": 2323,
-"jobs": 53424,
-"new_alerts": 4,
-"ok": 550,
-"ran_at": "2026-12-09 11:14 ET",
-"throttled": 362,
+"failed": 1020,
+"immediate": 0,
+"interns": 8991,
+"jobs": 185373,
+"new_alerts": 3,
+"ok": 4093,
+"ran_at": "2026-12-09 11:22 ET",
+"throttled": 1020,
 "top_boards": 407,
-"top_ok": 397,
-"tracked_intern_postings": 22710
+"top_ok": 388,
+"tracked_intern_postings": 22723
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7284,6 +7284,7 @@
 "hucks|b it m office student": 1796586270,
 "humanscale|design electrical engineer": 1796693761,
 "humanscale|design electrical engineering": 1796662982,
+"hunt oil|operator real time": 1796833324,
 "huntington bancshares|capstone partners": 1796101462,
 "hunton|automation building engineer graphics system": 1796202102,
 "huron|contact florida it onsite opportunity pensacola support": 1796712206,
@@ -8531,7 +8532,7 @@
 "robert bosch venture capital|engineer project purchasing": 1796828074,
 "robert bosch venture capital|engineering manufacturing operations": 1796414405,
 "robert bosch venture capital|engineering quality": 1796736516,
-"robert bosch venture capital|firmware scalable systems update": 1796693761,
+"robert bosch venture capital|firmware scalable systems update": 1796833324,
 "robert bosch venture capital|governance it security so": 1796283754,
 "robert bosch venture capital|logistics technical writing": 1796647369,
 "robert bosch venture capital|marketing training": 1796380570,
@@ -9238,6 +9239,7 @@
 "united educators|management product": 1796166684,
 "united rentals|diesel mechanic paid": 1796654878,
 "united rentals|operations support": 1796259892,
+"united wholesale mortgage|engagement grads program": 1796833324,
 "united wholesale mortgage|enterprise program technology": 1796762877,
 "united wholesale mortgage|program videography": 1796767493,
 "university for atmospheric research|api application benchmark engineering eol interface products program programming radar research super undergraduate weather": 1796076870,
@@ -9524,5 +9526,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 599
+"sweep_n": 600
 }
