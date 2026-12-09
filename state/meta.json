@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 109,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 110,
 "ashby:cursor": 141,
 "ashby:lendable": 11,
 "ashby:limble": 25,
@@ -5854,24 +5854,24 @@
 "last_digest": 1796844701,
 "last_run": {
 "boards": 914,
-"duration_s": 207.1,
+"duration_s": 187.6,
 "errors": {
-"0": 55,
+"0": 59,
 "404": 1,
-"429": 307
+"429": 298
 },
 "excluded_citizen_only": 0,
-"failed": 363,
-"immediate": 2,
-"interns": 3410,
-"jobs": 55255,
-"new_alerts": 2,
-"ok": 551,
-"ran_at": "2026-12-09 14:31 ET",
-"throttled": 362,
+"failed": 358,
+"immediate": 1,
+"interns": 3491,
+"jobs": 55483,
+"new_alerts": 1,
+"ok": 556,
+"ran_at": "2026-12-09 14:35 ET",
+"throttled": 357,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 22888
+"top_ok": 357,
+"tracked_intern_postings": 22889
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8741,6 +8741,7 @@
 "samsung research|6g ai algorithm communication design wireless": 1796161493,
 "samsung research|agent ai engineer learning machine research security": 1796783606,
 "samsung research|agent ai engineer ml research security": 1796776423,
+"samsung research|ai connectivity incubation research wireless": 1796844913,
 "samsung research|ai research wireless": 1796254462,
 "samsung research|computational designer": 1796757593,
 "samsung research|memory personalization": 1796666885,

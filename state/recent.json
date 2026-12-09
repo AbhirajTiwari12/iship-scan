@@ -78544,5 +78544,24 @@
 "source": "workday",
 "id": "wd:ms:private:JR047386",
 "_ts": 1796844701
+},
+{
+"role_title": "2027 Summer Intern, Wireless Connectivity & AI Incubation Research",
+"company": "Samsung Research America",
+"posted_at": "2026-12-09 14:34 ET",
+"link": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971836002",
+"detected_at": "2026-12-09 14:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Embedded/Firmware",
+"location": "6105 Tennyson Pkwy, Suite 300, Plano TX 75024",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "greenhouse",
+"id": "gh:samsungresearchamericainternship:8971836002",
+"_ts": 1796844913
 }
 ]
