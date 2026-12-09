@@ -76359,5 +76359,43 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017337926",
 "_ts": 1796828395
+},
+{
+"role_title": "Mixed Signal Design Engineer (RDSS Intern)",
+"company": "NVIDIA",
+"posted_at": "2026-12-09 10:03 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031027",
+"detected_at": "2026-12-09 10:03 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "Hardware/Chips",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 104,
+"source": "workday",
+"id": "wd:nvidia:NVIDIAExternalCareerSite:JR2031027",
+"_ts": 1796828624
+},
+{
+"role_title": "TikTok Intern",
+"company": "Bloom Nutrition",
+"posted_at": "2026-12-09 10:03 ET (first seen)",
+"link": "https://nutrabolt.wd108.myworkdayjobs.com/BloomNu_Careers/job/Bloom-Austin-HQ/TikTok-Intern_R-100428",
+"detected_at": "2026-12-09 10:03 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Bloom Austin HQ",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:nutrabolt:BloomNu_Careers:R-100428",
+"_ts": 1796828624
 }
 ]

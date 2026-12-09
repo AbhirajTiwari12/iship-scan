@@ -5818,7 +5818,7 @@
 "greenhouse:auctane": 25,
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 22,
-"greenhouse:lucidbots": 18,
+"greenhouse:lucidbots": 19,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
@@ -5850,27 +5850,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796823108,
+"last_digest": 1796828624,
 "last_run": {
-"boards": 914,
-"duration_s": 204.1,
+"boards": 4921,
+"duration_s": 392.3,
 "errors": {
-"0": 56,
+"0": 20,
 "404": 1,
-"429": 324
+"429": 894
 },
 "excluded_citizen_only": 0,
-"failed": 381,
+"failed": 915,
 "immediate": 1,
-"interns": 3372,
-"jobs": 54692,
+"interns": 8745,
+"jobs": 183125,
 "new_alerts": 2,
-"ok": 533,
-"ran_at": "2026-12-09 09:59 ET",
-"throttled": 380,
-"top_boards": 408,
-"top_ok": 357,
-"tracked_intern_postings": 22626
+"ok": 4006,
+"ran_at": "2026-12-09 10:03 ET",
+"throttled": 914,
+"top_boards": 407,
+"top_ok": 375,
+"tracked_intern_postings": 22637
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6366,6 +6366,7 @@
 "bloom energy|engineering manufacturing": 1796332126,
 "bloom energy|engineering mechanical": 1796747585,
 "bloom energy|engineering mlops ms phd software": 1796437931,
+"bloom nutrition|tiktok": 1796828624,
 "bloomberg industry|ai enablement engineer": 1796256397,
 "bloomberg industry|ai enablement engineering": 1796319553,
 "bloomberg industry|automation engineering news": 1796402224,
@@ -8167,7 +8168,7 @@
 "nvidia|business innovation operations services software": 1796102885,
 "nvidia|d engineering internships nvidia ph": 1796359300,
 "nvidia|deep engineer learning software": 1796198855,
-"nvidia|design engineer mixed rdss signal": 1796363261,
+"nvidia|design engineer mixed rdss signal": 1796828624,
 "nvidia|design physical vlsi": 1796098761,
 "nvidia|engineer infrastructure software test": 1796058959,
 "nvidia|engineer integrity power rdss signal": 1796341487,
@@ -9487,5 +9488,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 594
+"sweep_n": 595
 }
