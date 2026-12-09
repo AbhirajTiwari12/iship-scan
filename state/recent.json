@@ -76207,5 +76207,24 @@
 "source": "workday",
 "id": "wd:magna:Magna:R00272904",
 "_ts": 1796827448
+},
+{
+"role_title": "Supplier Development Intern",
+"company": "Boston Dynamics",
+"posted_at": "2026-12-09 09:51 ET (first seen)",
+"link": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Intern_R3495",
+"detected_at": "2026-12-09 09:51 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "General",
+"location": "Waltham Office (POST)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 91,
+"source": "workday",
+"id": "wd:bostondynamics:Boston_Dynamics:R3495",
+"_ts": 1796827870
 }
 ]

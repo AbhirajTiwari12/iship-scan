@@ -5821,7 +5821,7 @@
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
-"greenhouse:xai": 142,
+"greenhouse:xai": 144,
 "icims:careers-kingfisher2.icims.com": 1,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "workable:twgai": 19,
@@ -5854,24 +5854,24 @@
 "last_digest": 1796823108,
 "last_run": {
 "boards": 914,
-"duration_s": 216.0,
+"duration_s": 199.3,
 "errors": {
-"0": 45,
+"0": 48,
 "404": 1,
-"429": 321
+"429": 323
 },
 "excluded_citizen_only": 0,
-"failed": 367,
+"failed": 372,
 "immediate": 1,
-"interns": 3405,
-"jobs": 55244,
+"interns": 3341,
+"jobs": 55104,
 "new_alerts": 1,
-"ok": 547,
-"ran_at": "2026-12-09 09:44 ET",
-"throttled": 366,
+"ok": 542,
+"ran_at": "2026-12-09 09:51 ET",
+"throttled": 371,
 "top_boards": 408,
-"top_ok": 362,
-"tracked_intern_postings": 22612
+"top_ok": 360,
+"tracked_intern_postings": 22614
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6430,6 +6430,7 @@
 "boston dynamics|actuation engineer mechanical": 1796313652,
 "boston dynamics|atlas engineer hardware head mechanical": 1796748858,
 "boston dynamics|compute electrical engineer": 1796748089,
+"boston dynamics|development supplier": 1796827870,
 "boston dynamics|electrical engineer": 1796239291,
 "boston dynamics|electrical engineer platform": 1796693761,
 "boston dynamics|engineer manipulation mechanical": 1796239291,
