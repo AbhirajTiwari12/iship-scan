@@ -5853,25 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796844701,
 "last_run": {
-"boards": 5116,
-"duration_s": 306.8,
+"boards": 915,
+"duration_s": 220.7,
 "errors": {
-"0": 26,
-"404": 3,
-"429": 1056
+"0": 41,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 1085,
-"immediate": 0,
-"interns": 8798,
-"jobs": 182884,
-"new_alerts": 7,
-"ok": 4031,
-"ran_at": "2026-12-09 15:44 ET",
-"throttled": 1082,
+"failed": 356,
+"immediate": 1,
+"interns": 3428,
+"jobs": 55819,
+"new_alerts": 1,
+"ok": 559,
+"ran_at": "2026-12-09 15:49 ET",
+"throttled": 356,
 "top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 22979
+"top_ok": 376,
+"tracked_intern_postings": 22984
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8059,7 +8058,7 @@
 "moog|engineering quality": 1796507293,
 "moog|engineering systems": 1796697135,
 "moog|manufacturing": 1796154318,
-"morgan stanley|": 1796845493,
+"morgan stanley|": 1796849368,
 "morningstar|": 1796156081,
 "morningstar|design": 1796151949,
 "morningstar|design link partner": 1796156563,

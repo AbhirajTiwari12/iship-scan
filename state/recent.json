@@ -79513,5 +79513,24 @@
 "source": "workday",
 "id": "wd:standoutforgood:StandOutForGood:Design Services - Costa Mesa, CA",
 "_ts": 1796849058
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-09 15:49 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Greenville-South-Carolina-United-States-of-America/Intern_JR047561",
+"detected_at": "2026-12-09 15:49 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Greenville, South Carolina, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR047561",
+"_ts": 1796849368
 }
 ]
