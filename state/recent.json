@@ -75086,5 +75086,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-pnc-external-R243877",
 "_ts": 1796794680
+},
+{
+"role_title": "Service Operations - Intern",
+"company": "KONE",
+"posted_at": "2026-12-09 00:45 ET (first seen)",
+"link": "https://kone.wd3.myworkdayjobs.com/careers/job/Petaling-Jaya/Service-Operations---Intern_R0667315",
+"detected_at": "2026-12-09 00:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Petaling Jaya | 2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:kone:careers:R0667315",
+"_ts": 1796795147
 }
 ]

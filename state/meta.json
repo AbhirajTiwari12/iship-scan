@@ -5852,23 +5852,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 913,
-"duration_s": 196.1,
+"duration_s": 221.9,
 "errors": {
-"0": 53,
-"429": 314
+"0": 50,
+"429": 321
 },
 "excluded_citizen_only": 0,
-"failed": 367,
-"immediate": 0,
-"interns": 3280,
-"jobs": 54977,
+"failed": 371,
+"immediate": 1,
+"interns": 3258,
+"jobs": 55030,
 "new_alerts": 1,
-"ok": 546,
-"ran_at": "2026-12-09 00:38 ET",
-"throttled": 367,
+"ok": 542,
+"ran_at": "2026-12-09 00:45 ET",
+"throttled": 371,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 22434
+"top_ok": 357,
+"tracked_intern_postings": 22438
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7522,6 +7522,7 @@
 "koch industries|digital molex": 1796180967,
 "kone|agreement ai automation business f kone m services solutions student": 1796029456,
 "kone|executive processing": 1796351771,
+"kone|operations service": 1796795147,
 "kqed|journalism visual": 1796305108,
 "kraft heinz|analytical labs": 1796053358,
 "kraft heinz|d r technologist": 1796279464,
@@ -9428,5 +9429,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 555
+"sweep_n": 556
 }
