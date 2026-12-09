@@ -75542,5 +75542,24 @@
 "source": "feed:quant-scraper-bigtech",
 "id": "fd:quant-scraper-bigtech:https://www.riotgames.com/en/work-with-us/job/8356789",
 "_ts": 1796803213
+},
+{
+"role_title": "Cloud Software Engineer Intern",
+"company": "Emerson Electric",
+"posted_at": "2026-12-09 02:41 ET",
+"link": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995",
+"detected_at": "2026-12-09 03:06 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Austin, TX",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:simplify",
+"id": "fd:simplify:9f19ba96-69dd-4e35-9d54-8c77550b5b39",
+"_ts": 1796803604
 }
 ]

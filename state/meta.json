@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 914,
-"duration_s": 191.1,
+"boards": 5116,
+"duration_s": 306.8,
 "errors": {
-"0": 43,
-"429": 319
+"0": 38,
+"429": 1008
 },
 "excluded_citizen_only": 0,
-"failed": 362,
-"immediate": 3,
-"interns": 3305,
-"jobs": 55337,
-"new_alerts": 5,
-"ok": 552,
-"ran_at": "2026-12-09 03:00 ET",
-"throttled": 362,
+"failed": 1046,
+"immediate": 1,
+"interns": 8847,
+"jobs": 184258,
+"new_alerts": 1,
+"ok": 4070,
+"ran_at": "2026-12-09 03:06 ET",
+"throttled": 1046,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 22487
+"top_ok": 363,
+"tracked_intern_postings": 22490
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6853,6 +6853,7 @@
 "emcor|safety": 1796229884,
 "emergent|experience patient": 1796081814,
 "emerson electric|advanced engineering manufacturing": 1796053718,
+"emerson electric|cloud engineer software": 1796803604,
 "emerson electric|cloud engineering software": 1796797153,
 "emerson electric|digital engineer hardware": 1796256397,
 "emerson electric|digital engineering hardware": 1796226451,
@@ -9447,5 +9448,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 565
+"sweep_n": 566
 }
