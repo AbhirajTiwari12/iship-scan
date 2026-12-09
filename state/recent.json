@@ -79893,5 +79893,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/phenom-bae-systems-131043BR",
 "_ts": 1796852924
+},
+{
+"role_title": "Gibson Electric Co., Inc. - Intern",
+"company": "EMCOR Group",
+"posted_at": "2026-12-09",
+"link": "https://careers-emcorgroup.icims.com/jobs/59043/gibson-electric-co.%2c-inc.-job-template---intern/job",
+"detected_at": "2026-12-09 16:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "US, IL-Downers Grove",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "icims",
+"id": "ic:careers-emcorgroup:59043",
+"_ts": 1796853128
 }
 ]
