@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796839509,
 "last_run": {
-"boards": 4920,
-"duration_s": 337.5,
+"boards": 913,
+"duration_s": 192.7,
 "errors": {
-"0": 18,
-"429": 869
+"0": 49,
+"429": 294
 },
 "excluded_citizen_only": 0,
-"failed": 887,
+"failed": 343,
 "immediate": 0,
-"interns": 8858,
-"jobs": 183731,
-"new_alerts": 2,
-"ok": 4033,
-"ran_at": "2026-12-09 13:26 ET",
-"throttled": 887,
+"interns": 3472,
+"jobs": 55672,
+"new_alerts": 1,
+"ok": 570,
+"ran_at": "2026-12-09 13:32 ET",
+"throttled": 343,
 "top_boards": 407,
-"top_ok": 383,
-"tracked_intern_postings": 22848
+"top_ok": 381,
+"tracked_intern_postings": 22852
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9557,6 +9557,7 @@
 "zoetis services|managed services": 1796139070,
 "zoetis|ai assistant development": 1796244098,
 "zoetis|animal behavior laboratory veterinarian": 1796740993,
+"zoetis|ehs environmental health safety": 1796841152,
 "zoetis|information security": 1796244098,
 "zoetis|managed services": 1796144102,
 "zoll medical|application it": 1796738812,
