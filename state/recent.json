@@ -75675,5 +75675,24 @@
 "source": "workday",
 "id": "wd:revvity:External:JR-046208",
 "_ts": 1796813011
+},
+{
+"role_title": "Intern Integration & Start Up Engineer (University Student)",
+"company": "Applied Materials",
+"posted_at": "2026-12-09 06:01 ET (first seen)",
+"link": "https://amat.wd1.myworkdayjobs.com/External/job/TrevisoITA/Intern-Integration---Start-Up-Engineer--University-Student-_R2634014",
+"detected_at": "2026-12-09 06:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Treviso,ITA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "workday",
+"id": "wd:amat:External:R2634014",
+"_ts": 1796814087
 }
 ]

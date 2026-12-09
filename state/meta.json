@@ -5817,7 +5817,7 @@
 "greenhouse:apolloio": 28,
 "greenhouse:auctane": 25,
 "greenhouse:cribl": 14,
-"greenhouse:hankooktireamericacorp": 18,
+"greenhouse:hankooktireamericacorp": 19,
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
@@ -5844,6 +5844,7 @@
 "workday:parsons|wd5|search": 6,
 "workday:priceline|wd1|Priceline": 6,
 "workday:redfin|wd1|redfin_careers": 9,
+"workday:shi|wd12|shicareers": 2,
 "workday:thomsonreuters|wd5|External_Career_Site": 6,
 "workday:troweprice|wd5|TRowePrice": 10,
 "workday:unisys|wd5|External": 6,
@@ -5852,24 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 4920,
-"duration_s": 295.4,
+"boards": 5114,
+"duration_s": 338.2,
 "errors": {
-"0": 44,
-"429": 874
+"0": 41,
+"404": 1,
+"429": 1020
 },
 "excluded_citizen_only": 0,
-"failed": 918,
-"immediate": 0,
-"interns": 8743,
-"jobs": 182722,
+"failed": 1062,
+"immediate": 1,
+"interns": 8880,
+"jobs": 183523,
 "new_alerts": 1,
-"ok": 4002,
-"ran_at": "2026-12-09 05:43 ET",
-"throttled": 918,
+"ok": 4052,
+"ran_at": "2026-12-09 06:01 ET",
+"throttled": 1061,
 "top_boards": 407,
-"top_ok": 354,
-"tracked_intern_postings": 22537
+"top_ok": 360,
+"tracked_intern_postings": 22548
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6114,6 +6116,7 @@
 "applied materials|bachelor college degree engineer field graduate new program rotational s service": 1796393550,
 "applied materials|ca clara electrical engineer part phd santa time": 1796233808,
 "applied materials|ca clara engineering optics santa systems": 1796410239,
+"applied materials|engineer integration start student university up": 1796814087,
 "applied materials|engineer quantum technology": 1796180777,
 "applied materials|engineering optics systems": 1796429146,
 "applied materials|line management product": 1796437931,
@@ -9456,5 +9459,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 577
+"sweep_n": 578
 }
