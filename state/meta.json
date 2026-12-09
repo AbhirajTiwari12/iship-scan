@@ -5854,23 +5854,23 @@
 "last_digest": 1796850159,
 "last_run": {
 "boards": 914,
-"duration_s": 197.0,
+"duration_s": 205.4,
 "errors": {
-"0": 31,
-"429": 308
+"0": 32,
+"429": 319
 },
 "excluded_citizen_only": 0,
-"failed": 339,
-"immediate": 5,
-"interns": 3428,
-"jobs": 56373,
-"new_alerts": 5,
-"ok": 575,
-"ran_at": "2026-12-09 17:04 ET",
-"throttled": 339,
+"failed": 351,
+"immediate": 1,
+"interns": 3471,
+"jobs": 55929,
+"new_alerts": 1,
+"ok": 563,
+"ran_at": "2026-12-09 17:07 ET",
+"throttled": 351,
 "top_boards": 407,
-"top_ok": 377,
-"tracked_intern_postings": 23057
+"top_ok": 376,
+"tracked_intern_postings": 23058
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7633,7 +7633,7 @@
 "kla|engineering quality software": 1796077993,
 "kla|engineering software": 1796492340,
 "kla|engineering system": 1796832886,
-"kla|engineering systems": 1796853660,
+"kla|engineering systems": 1796854077,
 "kla|human resource": 1796539282,
 "kla|operations research simulation": 1796834252,
 "kla|research scientist": 1796141278,
