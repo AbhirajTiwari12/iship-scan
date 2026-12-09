@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 113,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 115,
 "ashby:cursor": 141,
 "ashby:lendable": 11,
 "ashby:limble": 26,
@@ -5853,25 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796844701,
 "last_run": {
-"boards": 5115,
-"duration_s": 291.1,
+"boards": 914,
+"duration_s": 199.3,
 "errors": {
-"0": 19,
-"404": 3,
-"429": 1037
+"0": 32,
+"404": 1,
+"429": 307
 },
 "excluded_citizen_only": 0,
-"failed": 1059,
-"immediate": 1,
-"interns": 8887,
-"jobs": 183729,
-"new_alerts": 4,
-"ok": 4056,
-"ran_at": "2026-12-09 14:44 ET",
-"throttled": 1056,
+"failed": 340,
+"immediate": 0,
+"interns": 3456,
+"jobs": 56277,
+"new_alerts": 1,
+"ok": 574,
+"ran_at": "2026-12-09 14:53 ET",
+"throttled": 339,
 "top_boards": 407,
-"top_ok": 379,
-"tracked_intern_postings": 22899
+"top_ok": 375,
+"tracked_intern_postings": 22903
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6491,6 +6491,7 @@
 "breeze aviation|data science": 1796305108,
 "bridgewater associates|associate investment": 1796111941,
 "brightspring health services|pharmacy": 1796737092,
+"bristol myers squibb|3d culture discovery immunology target validation": 1796845986,
 "bristol myers squibb|agentic ai automation enterprise workflow": 1796738622,
 "bristol myers squibb|agentic ai graphs knowledge": 1796738622,
 "bristol myers squibb|agents ai data omics platform spatial": 1796738622,

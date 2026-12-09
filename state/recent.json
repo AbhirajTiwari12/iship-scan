@@ -78677,5 +78677,24 @@
 "source": "workday",
 "id": "wd:nc:NC_Careers:JR-129611",
 "_ts": 1796845493
+},
+{
+"role_title": "Discovery Immunology Fall 2027 Co-op: 3D Culture & Target Validation",
+"company": "Bristol Myers Squibb",
+"posted_at": "2026-12-09 14:53 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609430?s=gh-internships-2027",
+"detected_at": "2026-12-09 14:53 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Hardware/Chips",
+"location": "Princeton - NJ - US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609430",
+"_ts": 1796845986
 }
 ]
