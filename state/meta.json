@@ -5811,7 +5811,7 @@
 "ashby:cursor": 141,
 "ashby:lendable": 11,
 "ashby:limble": 27,
-"ashby:parabola-io": 5,
+"ashby:parabola-io": 6,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 23,
 "greenhouse:amca": 14,
@@ -5853,24 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796850159,
 "last_run": {
-"boards": 914,
-"duration_s": 186.7,
+"boards": 4920,
+"duration_s": 321.1,
 "errors": {
-"0": 357,
-"429": 41
+"0": 30,
+"404": 1,
+"429": 903
 },
 "excluded_citizen_only": 0,
-"failed": 398,
-"immediate": 0,
-"interns": 2229,
-"jobs": 52275,
-"new_alerts": 0,
-"ok": 516,
-"ran_at": "2026-12-09 16:20 ET",
-"throttled": 398,
+"failed": 934,
+"immediate": 3,
+"interns": 8704,
+"jobs": 182261,
+"new_alerts": 5,
+"ok": 3986,
+"ran_at": "2026-12-09 16:24 ET",
+"throttled": 933,
 "top_boards": 407,
-"top_ok": 376,
-"tracked_intern_postings": 23007
+"top_ok": 365,
+"tracked_intern_postings": 23027
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6594,6 +6595,7 @@
 "cariad|data engineer i vla": 1796323440,
 "cariad|engineer infrastructure optimization triage vla": 1796340908,
 "carlisle companies|analytical d r semester": 1796234959,
+"carlisle companies|building energy modeling science": 1796851450,
 "carollo engineers|engineering epic": 1796659408,
 "carpenter technology|engineering mechanical": 1796411618,
 "carpenter technology|engineering process": 1796139546,
@@ -8074,6 +8076,7 @@
 "motorola solutions|data scientist": 1796342597,
 "motorola solutions|engineer presales systems": 1796251967,
 "motorola solutions|engineer software": 1796388249,
+"motorolasolutions|audio engineering software": 1796851450,
 "motorola|analyst program soc": 1796161077,
 "motorola|analyst soc": 1796165016,
 "motorola|audio engineering software": 1796846538,
@@ -8407,7 +8410,9 @@
 "planet|engineering spacecraft systems": 1796770521,
 "plante moran|go market to": 1796251037,
 "plexus|assurance design engineer": 1796122194,
+"plexus|centered design user": 1796851450,
 "plexus|engineer hardware": 1796122194,
+"plexus|engineer process quality": 1796851450,
 "plexus|environmental health safety": 1796255536,
 "plexus|leadership operations": 1796255536,
 "pma companies|cyber security": 1796586270,
@@ -8715,6 +8720,7 @@
 "rtx|analytics data diagnostics engine engineer": 1796628941,
 "rtx|analytics data diagnostics engine engineer onsite": 1796613116,
 "rtx|analytics data statistics": 1796627825,
+"rtx|application governance resiliency": 1796851450,
 "rtx|asic engineer fpga": 1796143742,
 "rtx|closed engineer part software time": 1796309775,
 "rtx|contracts": 1796662205,
@@ -9649,5 +9655,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 620
+"sweep_n": 621
 }
