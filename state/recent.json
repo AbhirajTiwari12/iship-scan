@@ -76435,5 +76435,24 @@
 "source": "workday",
 "id": "wd:abbott:abbottcareers:31163482",
 "_ts": 1796829226
+},
+{
+"role_title": "Product Safety Engineer Intern",
+"company": "Oshkosh",
+"posted_at": "2026-12-09 10:20 ET (first seen)",
+"link": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Product-Safety-Engineer-Intern_R49546",
+"detected_at": "2026-12-09 10:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "US-MD-Hagerstown-Fountainhead",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:oshkoshcorporation:Oshkosh:R49546",
+"_ts": 1796829630
 }
 ]

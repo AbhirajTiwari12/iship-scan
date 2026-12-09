@@ -5853,23 +5853,23 @@
 "last_digest": 1796828624,
 "last_run": {
 "boards": 912,
-"duration_s": 207.8,
+"duration_s": 204.0,
 "errors": {
-"0": 40,
-"429": 306
+"0": 37,
+"429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 346,
+"failed": 351,
 "immediate": 1,
-"interns": 3452,
-"jobs": 56043,
+"interns": 3434,
+"jobs": 55829,
 "new_alerts": 1,
-"ok": 566,
-"ran_at": "2026-12-09 10:13 ET",
-"throttled": 346,
+"ok": 561,
+"ran_at": "2026-12-09 10:20 ET",
+"throttled": 351,
 "top_boards": 407,
-"top_ok": 374,
-"tracked_intern_postings": 22647
+"top_ok": 371,
+"tracked_intern_postings": 22648
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8209,6 +8209,7 @@
 "oshkosh|digital manufacturing": 1796662982,
 "oshkosh|earn learn welding while you": 1796158141,
 "oshkosh|engineer mechanical round year": 1796738622,
+"oshkosh|engineer product safety": 1796829630,
 "oshkosh|product safety training": 1796137146,
 "osttra|design index": 1796305108,
 "otto engineering|communications embedded software": 1796207605,
