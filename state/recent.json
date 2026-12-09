@@ -78468,5 +78468,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-amgen-careers-R-263805",
 "_ts": 1796844149
+},
+{
+"role_title": "Mechanical Engineering Intern",
+"company": "HMH",
+"posted_at": "2026-12-09 14:26 ET (first seen)",
+"link": "https://hmhw.wd12.myworkdayjobs.com/hmh_careers/job/Houston-TX/Mechanical-Engineering-Intern_JR102383",
+"detected_at": "2026-12-09 14:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Houston, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:hmhw:hmh_careers:JR102383",
+"_ts": 1796844372
+},
+{
+"role_title": "2027 Computational Chemistry Intern (PhD)",
+"company": "AbbVie",
+"posted_at": "2026-12-09 14:26 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017349156",
+"detected_at": "2026-12-09 14:26 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 26,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017349156",
+"_ts": 1796844372
 }
 ]

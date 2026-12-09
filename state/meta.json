@@ -5807,10 +5807,10 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 107,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 108,
 "ashby:cursor": 141,
 "ashby:lendable": 11,
-"ashby:limble": 24,
+"ashby:limble": 25,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
 "greenhouse:amca": 14,
@@ -5823,7 +5823,7 @@
 "greenhouse:shein": 36,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
-"rippling:citylogix": 1,
+"rippling:citylogix": 2,
 "workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5853,25 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796839509,
 "last_run": {
-"boards": 914,
-"duration_s": 205.4,
+"boards": 4922,
+"duration_s": 325.4,
 "errors": {
-"0": 48,
-"404": 1,
-"429": 309
+"0": 47,
+"404": 3,
+"429": 881
 },
 "excluded_citizen_only": 0,
-"failed": 358,
-"immediate": 1,
-"interns": 3403,
-"jobs": 55664,
+"failed": 931,
+"immediate": 0,
+"interns": 8717,
+"jobs": 182142,
 "new_alerts": 2,
-"ok": 556,
-"ran_at": "2026-12-09 14:22 ET",
-"throttled": 357,
+"ok": 3991,
+"ran_at": "2026-12-09 14:26 ET",
+"throttled": 928,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 22882
+"top_ok": 349,
+"tracked_intern_postings": 22886
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5894,6 +5894,7 @@
 "abbvie|bio chemistry cmc control drug manufacturing substance": 1796072381,
 "abbvie|biocmc chemistry control developability manufacturing": 1796407709,
 "abbvie|center excellence factors human": 1796665373,
+"abbvie|chemistry computational phd": 1796844372,
 "abbvie|collaboration digital global knowledge management": 1796755571,
 "abbvie|combination device medical product quality": 1796751973,
 "abbvie|complex investigative models phd toxicology vitro": 1796667672,
@@ -7253,6 +7254,7 @@
 "hitachi|component engineering": 1796753776,
 "hitachi|engineer manufacturing": 1796747394,
 "hitachi|planner project": 1796747394,
+"hmh|engineering mechanical": 1796844372,
 "hntb|architect": 1796268549,
 "hntb|architecture high school": 1796411618,
 "hntb|atlanta current engineer hntb interns office only part previous returning time": 1796268549,
@@ -9589,5 +9591,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 612
+"sweep_n": 613
 }
