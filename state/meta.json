@@ -5852,23 +5852,23 @@
 "last_digest": 1796776423,
 "last_run": {
 "boards": 912,
-"duration_s": 197.1,
+"duration_s": 193.5,
 "errors": {
-"0": 46,
+"0": 44,
 "429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 357,
+"failed": 355,
 "immediate": 0,
-"interns": 3329,
-"jobs": 55539,
+"interns": 3321,
+"jobs": 55677,
 "new_alerts": 1,
-"ok": 555,
-"ran_at": "2026-12-08 20:42 ET",
-"throttled": 357,
+"ok": 557,
+"ran_at": "2026-12-08 20:45 ET",
+"throttled": 355,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 22343
+"top_ok": 371,
+"tracked_intern_postings": 22345
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5967,6 +5967,7 @@
 "aero|cloud engineer grad reliability site solutions": 1796693761,
 "aero|cloud engineer reliability site solutions undergrad": 1796250454,
 "aero|data engineer grad": 1796087868,
+"aero|data engineer undergrad": 1796780745,
 "agile5 technologies|cybersecurity": 1796202102,
 "agile5 technologies|development software": 1796202102,
 "air combat effectiveness consulting|ai application developer": 1796440397,

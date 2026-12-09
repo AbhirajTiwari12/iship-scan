@@ -74573,5 +74573,24 @@
 "source": "feed:zapply-ml",
 "id": "fd:zapply-ml:https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8971522002",
 "_ts": 1796780545
+},
+{
+"role_title": "2027 Data Engineer Undergrad Intern",
+"company": "Aero",
+"posted_at": "2026-12-09",
+"link": "https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-Engineer-Undergrad-Intern_R017396",
+"detected_at": "2026-12-08 20:45 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Chantilly, VA",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 50,
+"source": "feed:applyguy",
+"id": "fd:applyguy:3e85066d-373b-4367-ba18-ca05f61493b8",
+"_ts": 1796780745
 }
 ]
