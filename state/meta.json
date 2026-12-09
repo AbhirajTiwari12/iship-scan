@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796769114,
 "last_run": {
-"boards": 4922,
-"duration_s": 309.5,
+"boards": 913,
+"duration_s": 191.1,
 "errors": {
-"0": 38,
-"429": 890
+"0": 304,
+"429": 98
 },
-"excluded_citizen_only": 0,
-"failed": 928,
+"excluded_citizen_only": 1,
+"failed": 402,
 "immediate": 0,
-"interns": 8664,
-"jobs": 182563,
-"new_alerts": 1,
-"ok": 3994,
-"ran_at": "2026-12-08 19:09 ET",
-"throttled": 928,
+"interns": 2209,
+"jobs": 52440,
+"new_alerts": 0,
+"ok": 511,
+"ran_at": "2026-12-08 19:18 ET",
+"throttled": 402,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 22284
+"top_ok": 372,
+"tracked_intern_postings": 22285
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7071,6 +7071,7 @@
 "general motors|architecture fellow platform principal robotics": 1796250846,
 "general motors|automated development driving enabled research simulation": 1796083858,
 "general motors|automated development driving enabled research simulation vehicles": 1796063947,
+"general motors|development research safety system": 1796775487,
 "general motors|engineer environmental": 1796770717,
 "genscript|control qc quality": 1796316735,
 "gentex|design ui ux": 1796424894,
