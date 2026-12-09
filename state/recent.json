@@ -75352,5 +75352,43 @@
 "source": "workday",
 "id": "wd:workday:Workday_Early_Career:JR-0111919",
 "_ts": 1796800237
+},
+{
+"role_title": "Test Integration Engineer Intern",
+"company": "Acquired Data Solutions",
+"posted_at": "2026-12-09 02:22 ET",
+"link": "https://acquiredata.bamboohr.com/careers/26/",
+"detected_at": "2026-12-09 02:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Rockville, MD",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:ccb5c5ed-3ef5-484d-ae95-135cd95d3564",
+"_ts": 1796801702
+},
+{
+"role_title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
+"company": "EPRI",
+"posted_at": "2026-12-08 19:00 ET",
+"link": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209",
+"detected_at": "2026-12-09 02:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Remote in USA | Charlotte, NC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:23ea0c88-6c4a-40e3-b961-b506a58cf873",
+"_ts": 1796801702
 }
 ]

@@ -5814,7 +5814,7 @@
 "greenhouse:abnormalsecurity": 19,
 "greenhouse:amca": 14,
 "greenhouse:apolloio": 28,
-"greenhouse:auctane": 22,
+"greenhouse:auctane": 23,
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 18,
 "greenhouse:lucidbots": 18,
@@ -5852,23 +5852,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 913,
-"duration_s": 202.4,
+"duration_s": 224.3,
 "errors": {
-"0": 55,
-"429": 306
+"0": 53,
+"429": 313
 },
 "excluded_citizen_only": 0,
-"failed": 361,
+"failed": 366,
 "immediate": 0,
-"interns": 3290,
-"jobs": 55369,
-"new_alerts": 0,
-"ok": 552,
-"ran_at": "2026-12-09 02:15 ET",
-"throttled": 361,
+"interns": 3322,
+"jobs": 55082,
+"new_alerts": 2,
+"ok": 547,
+"ran_at": "2026-12-09 02:35 ET",
+"throttled": 366,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 22467
+"top_ok": 354,
+"tracked_intern_postings": 22469
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5923,6 +5923,7 @@
 "accuweather|forecasting": 1796654878,
 "ace hardware|12 ace full hardware home marketing paid services time weeks": 1796331585,
 "acosta|": 1796063363,
+"acquired data solutions|engineer integration test": 1796801702,
 "activision blizzard|engineering reliability site": 1796066328,
 "adobe|acquisition adobe ai com growth manager product": 1796153155,
 "adobe|design experience": 1796090737,
@@ -6872,6 +6873,7 @@
 "epe consulting|cybersecurity": 1796507293,
 "epic games|ai programmer": 1796058959,
 "epic games|learning machine": 1796415094,
+"epri|analytics data energy science student supply": 1796801702,
 "equifax|agentic developer": 1796071012,
 "equifax|analyst billing": 1796694924,
 "equifax|engineer process": 1796068667,
@@ -9439,5 +9441,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 562
+"sweep_n": 563
 }
