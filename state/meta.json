@@ -5851,25 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 5117,
-"duration_s": 266.5,
+"boards": 914,
+"duration_s": 177.2,
 "errors": {
-"0": 50,
-"404": 1,
-"429": 1077
+"0": 63,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 1128,
-"immediate": 0,
-"interns": 8538,
-"jobs": 181633,
+"failed": 378,
+"immediate": 1,
+"interns": 3214,
+"jobs": 54766,
 "new_alerts": 1,
-"ok": 3989,
-"ran_at": "2026-12-09 01:11 ET",
-"throttled": 1127,
+"ok": 536,
+"ran_at": "2026-12-09 01:19 ET",
+"throttled": 378,
 "top_boards": 407,
-"top_ok": 346,
-"tracked_intern_postings": 22448
+"top_ok": 355,
+"tracked_intern_postings": 22449
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6851,6 +6850,7 @@
 "emcor|safety": 1796229884,
 "emergent|experience patient": 1796081814,
 "emerson electric|advanced engineering manufacturing": 1796053718,
+"emerson electric|cloud engineering software": 1796797153,
 "emerson electric|digital engineer hardware": 1796256397,
 "emerson electric|digital engineering hardware": 1796226451,
 "emerson electric|engineering": 1796163922,

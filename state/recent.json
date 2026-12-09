@@ -75200,5 +75200,24 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC6764",
 "_ts": 1796796685
+},
+{
+"role_title": "Cloud Software Engineering Intern",
+"company": "Emerson Electric",
+"posted_at": "2026-12-09",
+"link": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26008995",
+"detected_at": "2026-12-09 01:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Austin, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "oracle",
+"id": "or:hdjq:CX_1:26008995",
+"_ts": 1796797153
 }
 ]
