@@ -5811,9 +5811,9 @@
 "ashby:cursor": 141,
 "ashby:lendable": 11,
 "ashby:limble": 27,
-"ashby:parabola-io": 1,
+"ashby:parabola-io": 2,
 "ashby:the-robotics-company": 24,
-"greenhouse:abnormalsecurity": 20,
+"greenhouse:abnormalsecurity": 21,
 "greenhouse:amca": 14,
 "greenhouse:apolloio": 28,
 "greenhouse:auctane": 25,
@@ -5824,7 +5824,7 @@
 "greenhouse:shein": 36,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
-"rippling:citylogix": 5,
+"rippling:citylogix": 6,
 "workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5853,24 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796844701,
 "last_run": {
-"boards": 915,
-"duration_s": 212.5,
+"boards": 4923,
+"duration_s": 292.4,
 "errors": {
-"0": 258,
-"429": 127
+"0": 22,
+"404": 3,
+"429": 892
 },
 "excluded_citizen_only": 0,
-"failed": 385,
+"failed": 917,
 "immediate": 1,
-"interns": 2255,
-"jobs": 52991,
-"new_alerts": 1,
-"ok": 530,
-"ran_at": "2026-12-09 15:22 ET",
-"throttled": 385,
+"interns": 8782,
+"jobs": 182857,
+"new_alerts": 4,
+"ok": 4006,
+"ran_at": "2026-12-09 15:26 ET",
+"throttled": 914,
 "top_boards": 407,
-"top_ok": 382,
-"tracked_intern_postings": 22951
+"top_ok": 378,
+"tracked_intern_postings": 22956
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7191,6 +7192,8 @@
 "gm financial|iam qa": 1796835074,
 "gm|acceleration ai engineering": 1796586270,
 "gnw|engineering software": 1796159412,
+"goaly|ai applied engineer": 1796847987,
+"goaly|ai ms phd research scientist": 1796847987,
 "gofundme|affairs corporate": 1796093071,
 "gofundme|data science": 1796207605,
 "gofundme|decision science": 1796095828,
@@ -8527,6 +8530,7 @@
 "renesas electronics|analysis engineering failure": 1796846760,
 "renesas electronics|design mixed signal system": 1796742749,
 "renesas electronics|engineer process": 1796747910,
+"renesas electronics|engineering lab reliability stress": 1796847987,
 "renesas electronics|engineering product": 1796718041,
 "renesas electronics|equipment maintenance technician": 1796745329,
 "republic services|": 1796164462,
@@ -9084,7 +9088,7 @@
 "state street|liquidity product team": 1796254462,
 "statestreet|engineer full jan june software time": 1796154138,
 "stbancorp|management product systems": 1796061722,
-"stcu|community engagement": 1796696603,
+"stcu|community engagement": 1796847987,
 "stevens capital management|developer": 1796507293,
 "stifel|1919 investment team": 1796149432,
 "stryker|arizona engineering mechanical": 1796764459,
@@ -9628,5 +9632,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 616
+"sweep_n": 617
 }
