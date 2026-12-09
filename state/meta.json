@@ -5853,23 +5853,23 @@
 "last_digest": 1796828624,
 "last_run": {
 "boards": 912,
-"duration_s": 199.4,
+"duration_s": 207.8,
 "errors": {
-"0": 39,
-"429": 312
+"0": 40,
+"429": 306
 },
 "excluded_citizen_only": 0,
-"failed": 351,
+"failed": 346,
 "immediate": 1,
-"interns": 3401,
-"jobs": 55764,
+"interns": 3452,
+"jobs": 56043,
 "new_alerts": 1,
-"ok": 561,
-"ran_at": "2026-12-09 10:10 ET",
-"throttled": 351,
+"ok": 566,
+"ran_at": "2026-12-09 10:13 ET",
+"throttled": 346,
 "top_boards": 407,
-"top_ok": 376,
-"tracked_intern_postings": 22646
+"top_ok": 374,
+"tracked_intern_postings": 22647
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5877,6 +5877,7 @@
 "7 eleven|merchandising": 1796162785,
 "a new leaf|analytics impact": 1796693761,
 "abbott|abbott operations program": 1796409090,
+"abbott|business cancer diagnostics general": 1796829226,
 "abbott|engineering": 1796725538,
 "abbott|science": 1796727030,
 "abbvie|acceleration advanced ai capabilities global patient safety": 1796759442,

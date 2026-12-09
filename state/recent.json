@@ -76416,5 +76416,24 @@
 "source": "workday",
 "id": "wd:nvidia:nvidiaexternalcareersite:JR2031027",
 "_ts": 1796829022
+},
+{
+"role_title": "2027 General Business Cancer Diagnostics Internship",
+"company": "Abbott",
+"posted_at": "2026-12-09 10:13 ET (first seen)",
+"link": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States--Madison--1-Exact-Lane/XMLNAME-2027-General-Business-Cancer-Diagnostics-Internship_31163482",
+"detected_at": "2026-12-09 10:13 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "United States > Madison : 1 Exact Lane",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "workday",
+"id": "wd:abbott:abbottcareers:31163482",
+"_ts": 1796829226
 }
 ]
