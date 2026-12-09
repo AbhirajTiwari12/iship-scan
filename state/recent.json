@@ -77708,5 +77708,43 @@
 "source": "oracle",
 "id": "or:emit:CX_2001:100788",
 "_ts": 1796837396
+},
+{
+"role_title": "Garage Business Discovery Intern - Robotics Solution Development",
+"company": "Analog Devices",
+"posted_at": "2026-12-09 12:35 ET (first seen)",
+"link": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Garage-Business-Discovery-Intern---Robotics-Solution-Development_R269887",
+"detected_at": "2026-12-09 12:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "US, MA, Boston",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (Permanent Resident)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:analogdevices:External:R269887",
+"_ts": 1796837756
+},
+{
+"role_title": "University - Summer 27, Contracts Intern",
+"company": "Booz Allen",
+"posted_at": "2026-12-09 12:35 ET (first seen)",
+"link": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University---Summer-27--Contracts-Intern_R0253500",
+"detected_at": "2026-12-09 12:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "McLean, VA",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 81,
+"source": "workday",
+"id": "wd:bah:bah_jobs:R0253500",
+"_ts": 1796837756
 }
 ]
