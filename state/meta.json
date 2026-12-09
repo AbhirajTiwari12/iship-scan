@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 4922,
-"duration_s": 306.4,
+"boards": 914,
+"duration_s": 197.5,
 "errors": {
-"0": 28,
-"429": 883
+"0": 65,
+"429": 320
 },
-"excluded_citizen_only": 1,
-"failed": 911,
-"immediate": 2,
-"interns": 8649,
-"jobs": 182992,
-"new_alerts": 2,
-"ok": 4011,
-"ran_at": "2026-12-09 00:53 ET",
-"throttled": 911,
+"excluded_citizen_only": 0,
+"failed": 385,
+"immediate": 1,
+"interns": 3254,
+"jobs": 54571,
+"new_alerts": 1,
+"ok": 529,
+"ran_at": "2026-12-09 01:01 ET",
+"throttled": 385,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 22443
+"top_ok": 351,
+"tracked_intern_postings": 22446
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6629,6 +6629,7 @@
 "cisco|data engineer i": 1796062643,
 "cisco|engineer hardware i": 1796325722,
 "cisco|engineer hardware ii": 1796414405,
+"cisco|engineer i quality systems": 1796796095,
 "cisco|engineer ii mechanical": 1796341108,
 "cisco|engineer ii quality systems": 1796248580,
 "cisco|i project specialist": 1796098043,
