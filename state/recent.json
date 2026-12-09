@@ -77138,5 +77138,43 @@
 "source": "oracle",
 "id": "or:fa-eqcd-saasfaprod1:CX_1:1107",
 "_ts": 1796833324
+},
+{
+"role_title": "Controls Technician Intern",
+"company": "Tranetechnologies",
+"posted_at": "2026-12-09 11:31 ET (first seen)",
+"link": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Mobile-Alabama/Controls-Technician-Intern_JR-19850-1",
+"detected_at": "2026-12-09 11:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Mobile, Alabama",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:tranetechnologies:trane_technologies_careers:JR-19850",
+"_ts": 1796833904
+},
+{
+"role_title": "Continuous Improvement Intern Summer 2027",
+"company": "Howmet Aerospace",
+"posted_at": "2026-12-09",
+"link": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120853",
+"detected_at": "2026-12-09 11:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Rochester, NY, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:fa-exty-saasfaprod1:CX_1:120853",
+"_ts": 1796833904
 }
 ]

@@ -5850,26 +5850,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796828624,
+"last_digest": 1796833904,
 "last_run": {
-"boards": 912,
-"duration_s": 204.6,
+"boards": 4920,
+"duration_s": 342.3,
 "errors": {
-"0": 273,
-"429": 107
+"0": 21,
+"429": 874
 },
 "excluded_citizen_only": 0,
-"failed": 380,
+"failed": 895,
 "immediate": 0,
-"interns": 2242,
-"jobs": 52760,
-"new_alerts": 0,
-"ok": 532,
-"ran_at": "2026-12-09 11:27 ET",
-"throttled": 380,
+"interns": 8802,
+"jobs": 183649,
+"new_alerts": 2,
+"ok": 4025,
+"ran_at": "2026-12-09 11:31 ET",
+"throttled": 895,
 "top_boards": 407,
-"top_ok": 388,
-"tracked_intern_postings": 22724
+"top_ok": 378,
+"tracked_intern_postings": 22731
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7260,6 +7260,7 @@
 "houlihan lokey|advisory analyst class creation digital financial locations multiple services transaction value": 1796157647,
 "houston engineering|it support": 1796305108,
 "howmet aerospace|automation engineering program": 1796333162,
+"howmet aerospace|continuous improvement": 1796833904,
 "howmet aerospace|engineer product": 1796404722,
 "howmet aerospace|engineering": 1796048238,
 "howmet aerospace|engineering hsc": 1796177459,
@@ -9179,7 +9180,7 @@
 "trane technologies|student technical trane": 1796417967,
 "tranetechnologies|analyst business systems": 1796151521,
 "tranetechnologies|applied mechanics": 1796332126,
-"tranetechnologies|controls technician": 1796660044,
+"tranetechnologies|controls technician": 1796833904,
 "tranetechnologies|electronics technician": 1796159412,
 "tranetechnologies|engineering": 1796420476,
 "tranetechnologies|equipment sales technical": 1796314932,
@@ -9526,5 +9527,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 600
+"sweep_n": 601
 }
