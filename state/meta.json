@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796769114,
 "last_run": {
-"boards": 5114,
-"duration_s": 280.6,
+"boards": 913,
+"duration_s": 192.6,
 "errors": {
-"0": 37,
-"429": 1057
+"0": 50,
+"429": 318
 },
 "excluded_citizen_only": 0,
-"failed": 1094,
-"immediate": 0,
-"interns": 8633,
-"jobs": 182869,
+"failed": 368,
+"immediate": 1,
+"interns": 3242,
+"jobs": 55318,
 "new_alerts": 1,
-"ok": 4020,
-"ran_at": "2026-12-08 18:57 ET",
-"throttled": 1094,
+"ok": 545,
+"ran_at": "2026-12-08 19:02 ET",
+"throttled": 368,
 "top_boards": 407,
-"top_ok": 359,
-"tracked_intern_postings": 22238
+"top_ok": 360,
+"tracked_intern_postings": 22251
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8117,6 +8117,7 @@
 "onemain financial|technology": 1796437931,
 "opensesame|ai": 1796166108,
 "opensesame|curation": 1796345449,
+"oracle|cloud cose engineer launch nashville solution tn": 1796774545,
 "oracle|conversion engineer full nashville oci software time tn undergrad": 1796321285,
 "oracle|engineer software": 1796403696,
 "oracle|oci return technical undergrad": 1796339848,

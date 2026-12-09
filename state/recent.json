@@ -73870,5 +73870,24 @@
 "source": "workday",
 "id": "wd:astrazeneca:Careers:R-266091",
 "_ts": 1796774261
+},
+{
+"role_title": "Cloud LAUNCH Solution Engineer (COSE) - Nashville, TN - Summer 2027",
+"company": "Oracle",
+"posted_at": "2026-12-08",
+"link": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353333",
+"detected_at": "2026-12-08 19:02 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Nashville, TN, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "oracle",
+"id": "or:eeho:CX_45001:353333",
+"_ts": 1796774545
 }
 ]
