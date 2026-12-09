@@ -5817,7 +5817,7 @@
 "greenhouse:apolloio": 28,
 "greenhouse:auctane": 25,
 "greenhouse:cribl": 14,
-"greenhouse:hankooktireamericacorp": 21,
+"greenhouse:hankooktireamericacorp": 22,
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
@@ -5852,24 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 912,
-"duration_s": 192.2,
+"boards": 4922,
+"duration_s": 367.8,
 "errors": {
-"0": 58,
-"429": 316
+"0": 20,
+"404": 1,
+"429": 848
 },
 "excluded_citizen_only": 0,
-"failed": 374,
+"failed": 869,
 "immediate": 0,
-"interns": 3331,
-"jobs": 54882,
-"new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-09 06:40 ET",
-"throttled": 374,
+"interns": 8865,
+"jobs": 184164,
+"new_alerts": 2,
+"ok": 4053,
+"ran_at": "2026-12-09 06:43 ET",
+"throttled": 868,
 "top_boards": 407,
-"top_ok": 353,
-"tracked_intern_postings": 22554
+"top_ok": 377,
+"tracked_intern_postings": 22558
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5920,6 +5921,8 @@
 "abb|operations project": 1796771705,
 "abb|quotations support": 1796061002,
 "absci|ai antibody design research": 1796773230,
+"acciona|electrical engineer": 1796816616,
+"acciona|engineer network scada": 1796816616,
 "accor|6 excellence f global m months recruitment x": 1796228343,
 "accuweather|forecasting": 1796654878,
 "ace hardware|12 ace full hardware home marketing paid services time weeks": 1796331585,
@@ -9459,5 +9462,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 580
+"sweep_n": 581
 }

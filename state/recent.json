@@ -75732,5 +75732,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:28655a91-0db5-42b5-8be7-06e5f1b189cd",
 "_ts": 1796816214
+},
+{
+"role_title": "SCADA/Network Engineer Intern",
+"company": "ACCIONA",
+"posted_at": "2026-12-09 06:43 ET (first seen)",
+"link": "https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/Illinois/SCADA-Network-Engineer-Intern_20104620",
+"detected_at": "2026-12-09 06:43 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Illinois",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:acciona:acciona_employment_channel:20104620",
+"_ts": 1796816616
+},
+{
+"role_title": "Electrical Engineer Intern",
+"company": "ACCIONA",
+"posted_at": "2026-12-09 06:43 ET (first seen)",
+"link": "https://acciona.wd3.myworkdayjobs.com/acciona_employment_channel/job/Illinois/Electrical-Engineer-Intern_20104110",
+"detected_at": "2026-12-09 06:43 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "EE/ECE",
+"location": "Illinois",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:acciona:acciona_employment_channel:20104110",
+"_ts": 1796816616
 }
 ]
