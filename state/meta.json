@@ -5841,7 +5841,7 @@
 "workday:ngc|wd1|northrop_grumman_restricted_site": 46,
 "workday:parsons|wd5|search": 6,
 "workday:priceline|wd1|Priceline": 6,
-"workday:redfin|wd1|redfin_careers": 8,
+"workday:redfin|wd1|redfin_careers": 9,
 "workday:thomsonreuters|wd5|External_Career_Site": 6,
 "workday:troweprice|wd5|TRowePrice": 10,
 "workday:unilever|wd3|Unilever_Experienced_Professionals": 6,
@@ -5852,23 +5852,23 @@
 "last_digest": 1796776423,
 "last_run": {
 "boards": 913,
-"duration_s": 198.8,
+"duration_s": 185.0,
 "errors": {
-"0": 65,
-"429": 313
+"0": 67,
+"429": 304
 },
 "excluded_citizen_only": 0,
-"failed": 378,
-"immediate": 2,
-"interns": 3264,
-"jobs": 54802,
-"new_alerts": 5,
-"ok": 535,
-"ran_at": "2026-12-08 19:33 ET",
-"throttled": 378,
+"failed": 371,
+"immediate": 1,
+"interns": 3275,
+"jobs": 55130,
+"new_alerts": 1,
+"ok": 542,
+"ran_at": "2026-12-08 19:48 ET",
+"throttled": 371,
 "top_boards": 407,
-"top_ok": 348,
-"tracked_intern_postings": 22318
+"top_ok": 353,
+"tracked_intern_postings": 22323
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7792,6 +7792,7 @@
 "micron technology|ai development product": 1795999879,
 "micron technology|ai engineer platform": 1796232525,
 "micron technology|ai operations sales": 1796232525,
+"micron technology|architecture enterprise ssd": 1796777314,
 "micron technology|architecture generation hbm next": 1796141278,
 "micron technology|asic validation": 1796143562,
 "micron technology|ate engineer id1 process": 1796164102,
@@ -9393,5 +9394,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 534
+"sweep_n": 535
 }

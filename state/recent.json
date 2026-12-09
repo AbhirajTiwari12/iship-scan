@@ -74402,5 +74402,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-baxter-baxter-JR-214576",
 "_ts": 1796776423
+},
+{
+"role_title": "Intern - Enterprise SSD Architecture",
+"company": "Micron Technology",
+"posted_at": "2026-12-08 19:48 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Enterprise-SSD-Architecture_JR114108",
+"detected_at": "2026-12-08 19:48 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Boise, ID - Main Site",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:micron:External:JR114108",
+"_ts": 1796777314
 }
 ]
