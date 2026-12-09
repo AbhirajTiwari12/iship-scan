@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 5115,
-"duration_s": 296.8,
+"boards": 913,
+"duration_s": 186.5,
 "errors": {
-"0": 25,
-"429": 1048
+"0": 49,
+"429": 303
 },
 "excluded_citizen_only": 0,
-"failed": 1073,
+"failed": 352,
 "immediate": 0,
-"interns": 8759,
-"jobs": 183622,
-"new_alerts": 1,
-"ok": 4042,
-"ran_at": "2026-12-08 22:20 ET",
-"throttled": 1073,
+"interns": 3259,
+"jobs": 55685,
+"new_alerts": 3,
+"ok": 561,
+"ran_at": "2026-12-08 22:28 ET",
+"throttled": 352,
 "top_boards": 407,
-"top_ok": 374,
-"tracked_intern_postings": 22383
+"top_ok": 371,
+"tracked_intern_postings": 22390
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6292,7 +6292,10 @@
 "barry wehmiller|engineering industrial": 1796771039,
 "barr|civil engineer hybrid": 1796159412,
 "barr|engineer hybrid structural": 1796738812,
+"base power|developer quantitative": 1796786933,
+"base power|embedded engineering software": 1796786933,
 "base power|engineering industrialization supplier": 1796745329,
+"base power|engineering software": 1796786933,
 "bass pro shops|architecture design": 1796507293,
 "bass pro shops|big cedar lodge program": 1796738812,
 "bass pro shops|golf management pga": 1796411618,
