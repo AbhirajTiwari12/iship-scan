@@ -5852,23 +5852,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 914,
-"duration_s": 197.5,
+"duration_s": 188.3,
 "errors": {
-"0": 65,
-"429": 320
+"0": 75,
+"429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 385,
-"immediate": 1,
-"interns": 3254,
-"jobs": 54571,
+"failed": 389,
+"immediate": 0,
+"interns": 3176,
+"jobs": 54371,
 "new_alerts": 1,
-"ok": 529,
-"ran_at": "2026-12-09 01:01 ET",
-"throttled": 385,
+"ok": 525,
+"ran_at": "2026-12-09 01:08 ET",
+"throttled": 389,
 "top_boards": 407,
-"top_ok": 351,
-"tracked_intern_postings": 22446
+"top_ok": 344,
+"tracked_intern_postings": 22447
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7495,6 +7495,7 @@
 "kion|1 apprentice electrical": 1796654878,
 "kion|controls engineering": 1796048823,
 "kion|engineering mechanical": 1796049988,
+"kion|service": 1796796494,
 "kla|agentic ai engineering evaluation ml model scalability": 1796657215,
 "kla|ai analytics engineering robotics": 1796073224,
 "kla|ai analytics installation modernization opex systems": 1796781823,
