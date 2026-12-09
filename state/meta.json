@@ -5852,25 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 4922,
-"duration_s": 367.8,
+"boards": 912,
+"duration_s": 187.3,
 "errors": {
-"0": 20,
-"404": 1,
-"429": 848
+"0": 43,
+"429": 308
 },
 "excluded_citizen_only": 0,
-"failed": 869,
-"immediate": 0,
-"interns": 8865,
-"jobs": 184164,
-"new_alerts": 2,
-"ok": 4053,
-"ran_at": "2026-12-09 06:43 ET",
-"throttled": 868,
+"failed": 351,
+"immediate": 1,
+"interns": 3409,
+"jobs": 55619,
+"new_alerts": 1,
+"ok": 561,
+"ran_at": "2026-12-09 06:49 ET",
+"throttled": 351,
 "top_boards": 407,
-"top_ok": 377,
-"tracked_intern_postings": 22558
+"top_ok": 375,
+"tracked_intern_postings": 22567
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7589,6 +7588,7 @@
 "legrand|engineering quality": 1796080345,
 "legrand|maintenance tooling": 1796668891,
 "leidos|administration cybersecurity system": 1796734782,
+"leidos|ai business systems": 1796816987,
 "leidos|ai engineering software": 1796166684,
 "leidos|analyst engineering metrics reliability site": 1796772828,
 "leidos|architecture engineering marine naval": 1796403696,

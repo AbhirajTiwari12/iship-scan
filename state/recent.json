@@ -75770,5 +75770,24 @@
 "source": "workday",
 "id": "wd:acciona:acciona_employment_channel:20104110",
 "_ts": 1796816616
+},
+{
+"role_title": "Business Systems AI Intern",
+"company": "Leidos",
+"posted_at": "2026-12-08",
+"link": "https://zapply.jobs/l/d/workday-leidos-external-R-00193327?s=gh-awesome-ml-internships-2027",
+"detected_at": "2026-12-09 06:49 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "6314 Remote/Teleworker US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply-ml",
+"id": "fd:zapply-ml:https://zapply.jobs/l/d/workday-leidos-external-R-00193327",
+"_ts": 1796816987
 }
 ]
