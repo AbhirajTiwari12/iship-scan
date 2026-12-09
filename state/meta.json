@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 100,
 "ashby:cursor": 141,
-"ashby:lendable": 4,
+"ashby:lendable": 6,
 "ashby:limble": 23,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
@@ -5853,23 +5853,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 912,
-"duration_s": 211.1,
+"duration_s": 235.7,
 "errors": {
-"0": 47,
-"429": 318
+"0": 43,
+"429": 291
 },
 "excluded_citizen_only": 0,
-"failed": 365,
-"immediate": 0,
-"interns": 3371,
-"jobs": 55236,
-"new_alerts": 0,
-"ok": 547,
-"ran_at": "2026-12-09 04:40 ET",
-"throttled": 365,
+"failed": 334,
+"immediate": 1,
+"interns": 3471,
+"jobs": 56350,
+"new_alerts": 1,
+"ok": 578,
+"ran_at": "2026-12-09 05:10 ET",
+"throttled": 334,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 22512
+"top_ok": 378,
+"tracked_intern_postings": 22526
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8245,6 +8245,7 @@
 "philips|engineering january june murrysville pa procurement": 1796147996,
 "philips|engineering manufacturing support": 1796695995,
 "philips|equipment": 1796283117,
+"philips|function pd people": 1796811003,
 "philips|lean": 1796695995,
 "philips|training": 1796695995,
 "phinia|environmental global security": 1796266751,
@@ -9452,5 +9453,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 572
+"sweep_n": 574
 }

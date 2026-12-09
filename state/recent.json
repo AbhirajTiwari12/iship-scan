@@ -75599,5 +75599,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:1011e2e9-b8dc-4e67-b3fc-1064af9640a2",
 "_ts": 1796807467
+},
+{
+"role_title": "Internship - People Function PD",
+"company": "Philips",
+"posted_at": "2026-12-09 05:10 ET (first seen)",
+"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Internship---People-Function-PD_596534",
+"detected_at": "2026-12-09 05:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Best",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:philips:jobs-and-careers:596534",
+"_ts": 1796811003
 }
 ]
