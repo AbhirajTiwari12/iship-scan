@@ -5812,7 +5812,7 @@
 "ashby:limble": 23,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
-"greenhouse:amca": 12,
+"greenhouse:amca": 13,
 "greenhouse:apolloio": 28,
 "greenhouse:auctane": 21,
 "greenhouse:cribl": 14,
@@ -5852,23 +5852,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 914,
-"duration_s": 194.9,
+"duration_s": 182.4,
 "errors": {
-"0": 58,
-"429": 319
+"0": 62,
+"429": 320
 },
 "excluded_citizen_only": 0,
-"failed": 377,
-"immediate": 0,
-"interns": 3253,
-"jobs": 54864,
-"new_alerts": 1,
-"ok": 537,
-"ran_at": "2026-12-09 01:37 ET",
-"throttled": 377,
+"failed": 382,
+"immediate": 3,
+"interns": 3199,
+"jobs": 54670,
+"new_alerts": 3,
+"ok": 532,
+"ran_at": "2026-12-09 01:48 ET",
+"throttled": 382,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 22453
+"top_ok": 350,
+"tracked_intern_postings": 22461
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8246,6 +8246,7 @@
 "pinterest|ai enablement engineer software": 1796663483,
 "pinterest|engineer software": 1796693761,
 "planate management|fl it operations orlando": 1796661254,
+"planet labs|engineer spacecraft systems": 1796798912,
 "planet|engineer spacecraft systems": 1796770521,
 "planet|engineering spacecraft systems": 1796770521,
 "plante moran|go market to": 1796251037,
@@ -8743,6 +8744,7 @@
 "skidmore owings and merrill|computational design": 1796305108,
 "skydio|autonomy engineer hq infrastructure systems tools": 1796145616,
 "skydio|hardware reliability test": 1796776423,
+"skyworks solutions|27 audio aug gaming may performance systems wireless": 1796798912,
 "skyworks solutions|27 aug engineering may test": 1796442129,
 "skyworks solutions|27 dec engineering june test": 1796715815,
 "skyworks solutions|27 engineering jan june": 1796715815,
@@ -8902,6 +8904,7 @@
 "state of north carolina|rehabilitation wildlife": 1796670103,
 "state of wisconsin investment board|data scientist": 1796157647,
 "state of wisconsin investment board|products structured": 1796273164,
+"state street|america asset management manager north relationship state street": 1796798912,
 "state street|analytics centralized enterprise management modeling operations risk": 1796139070,
 "state street|analytics centralized enterprise management modeling operations risk state street": 1796133823,
 "state street|engineer full jan june software time": 1796130354,
@@ -9434,5 +9437,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 559
+"sweep_n": 560
 }
