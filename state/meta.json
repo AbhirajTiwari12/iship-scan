@@ -5812,7 +5812,7 @@
 "ashby:limble": 23,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
-"greenhouse:amca": 10,
+"greenhouse:amca": 11,
 "greenhouse:apolloio": 28,
 "greenhouse:auctane": 21,
 "greenhouse:cribl": 14,
@@ -5851,24 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 914,
-"duration_s": 188.3,
+"boards": 5117,
+"duration_s": 266.5,
 "errors": {
-"0": 75,
-"429": 314
+"0": 50,
+"404": 1,
+"429": 1077
 },
 "excluded_citizen_only": 0,
-"failed": 389,
+"failed": 1128,
 "immediate": 0,
-"interns": 3176,
-"jobs": 54371,
+"interns": 8538,
+"jobs": 181633,
 "new_alerts": 1,
-"ok": 525,
-"ran_at": "2026-12-09 01:08 ET",
-"throttled": 389,
+"ok": 3989,
+"ran_at": "2026-12-09 01:11 ET",
+"throttled": 1127,
 "top_boards": 407,
-"top_ok": 344,
-"tracked_intern_postings": 22447
+"top_ok": 346,
+"tracked_intern_postings": 22448
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6907,7 +6908,7 @@
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
 "fedex freight|apprentice city driver": 1796793121,
-"fedex freight|apprentice driver road": 1796661254,
+"fedex freight|apprentice driver road": 1796796685,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|data development quantitative science": 1796318833,
 "fieldpulse|ai manager product": 1796667083,
@@ -9431,5 +9432,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 557
+"sweep_n": 558
 }
