@@ -75428,5 +75428,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-baxter-baxter-JR-214804",
 "_ts": 1796801929
+},
+{
+"role_title": "Field Engineer Intern",
+"company": "GE Vernova",
+"posted_at": "2026-12-09 02:56 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Remote/Field-Engineer-Intern_26-2872-1",
+"detected_at": "2026-12-09 02:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Remote",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:26-2872",
+"_ts": 1796803012
 }
 ]

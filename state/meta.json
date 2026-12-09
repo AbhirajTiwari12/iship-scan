@@ -5814,7 +5814,7 @@
 "greenhouse:abnormalsecurity": 19,
 "greenhouse:amca": 14,
 "greenhouse:apolloio": 28,
-"greenhouse:auctane": 24,
+"greenhouse:auctane": 25,
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 18,
 "greenhouse:lucidbots": 18,
@@ -5852,23 +5852,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 913,
-"duration_s": 187.2,
+"duration_s": 196.6,
 "errors": {
-"0": 39,
-"429": 312
+"0": 49,
+"429": 305
 },
 "excluded_citizen_only": 0,
-"failed": 351,
-"immediate": 0,
-"interns": 3348,
-"jobs": 55557,
-"new_alerts": 0,
-"ok": 562,
-"ran_at": "2026-12-09 02:44 ET",
-"throttled": 351,
+"failed": 354,
+"immediate": 1,
+"interns": 3349,
+"jobs": 55533,
+"new_alerts": 1,
+"ok": 559,
+"ran_at": "2026-12-09 02:56 ET",
+"throttled": 354,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 22475
+"top_ok": 361,
+"tracked_intern_postings": 22478
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7038,7 +7038,7 @@
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
 "ge vernova|application consulting engineer": 1796393550,
-"ge vernova|engineer field": 1796795585,
+"ge vernova|engineer field": 1796803012,
 "ge vernova|ge lean materials vernova": 1796713056,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|ge manufacturing schenectady vernova": 1796769653,
@@ -9442,5 +9442,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 564
+"sweep_n": 565
 }
