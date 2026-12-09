@@ -73851,5 +73851,24 @@
 "source": "workday",
 "id": "wd:pae:amentum_careers:R0177459",
 "_ts": 1796774075
+},
+{
+"role_title": "Cell Line Development Intern, Viral Vector for Cell Therapy",
+"company": "AstraZeneca",
+"posted_at": "2026-12-08 18:57 ET (first seen)",
+"link": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Cell-Line-Development-Intern_R-266091",
+"detected_at": "2026-12-08 18:57 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "US - Gaithersburg - MD",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 53,
+"source": "workday",
+"id": "wd:astrazeneca:Careers:R-266091",
+"_ts": 1796774261
 }
 ]

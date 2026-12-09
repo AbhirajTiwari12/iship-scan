@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796769114,
 "last_run": {
-"boards": 912,
-"duration_s": 182.0,
+"boards": 5114,
+"duration_s": 280.6,
 "errors": {
-"0": 45,
-"429": 315
+"0": 37,
+"429": 1057
 },
 "excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 1,
-"interns": 3217,
-"jobs": 55335,
-"new_alerts": 2,
-"ok": 552,
-"ran_at": "2026-12-08 18:54 ET",
-"throttled": 360,
+"failed": 1094,
+"immediate": 0,
+"interns": 8633,
+"jobs": 182869,
+"new_alerts": 1,
+"ok": 4020,
+"ran_at": "2026-12-08 18:57 ET",
+"throttled": 1094,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 22237
+"top_ok": 359,
+"tracked_intern_postings": 22238
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6187,6 +6187,7 @@
 "astrazeneca|analysis trace": 1796270775,
 "astrazeneca|antibody conjugates drug oncology vitro": 1796748449,
 "astrazeneca|ca city internships redwood undergraduate": 1796410444,
+"astrazeneca|cell development line therapy vector viral": 1796774261,
 "astrazeneca|compliance quality training": 1796156081,
 "astrazeneca|coppell internships tx undergraduate": 1796405901,
 "astrazeneca|de internships newark": 1796407709,
@@ -9362,5 +9363,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 531
+"sweep_n": 532
 }
