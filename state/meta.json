@@ -5853,24 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796855505,
 "last_run": {
-"boards": 914,
-"duration_s": 168.5,
+"boards": 5113,
+"duration_s": 308.3,
 "errors": {
-"0": 73,
-"429": 309
+"0": 28,
+"429": 1056
 },
 "excluded_citizen_only": 0,
-"failed": 382,
+"failed": 1084,
 "immediate": 0,
-"interns": 3314,
-"jobs": 54804,
-"new_alerts": 0,
-"ok": 532,
-"ran_at": "2026-12-09 17:31 ET",
-"throttled": 382,
+"interns": 8860,
+"jobs": 182994,
+"new_alerts": 2,
+"ok": 4029,
+"ran_at": "2026-12-09 17:38 ET",
+"throttled": 1084,
 "top_boards": 407,
-"top_ok": 351,
-"tracked_intern_postings": 23074
+"top_ok": 368,
+"tracked_intern_postings": 23076
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7136,6 +7136,7 @@
 "genentech|banking bioprocess cell culture development operations pharma technical": 1796841930,
 "genentech|bioanalytical sciences": 1796285946,
 "genentech|cardiovascular diseases metabolic modeling pharmacodynamics pharmacokinetics qsp renal tpkpd translational": 1796437091,
+"genentech|cell development gene pharma technical therapy": 1796855880,
 "genentech|development microbiology pharma pmv purification technical virology": 1796846200,
 "genentech|discovery molecule pharmaceutics synthetic": 1796285946,
 "genentech|medicine translational": 1796084464,
@@ -9042,6 +9043,7 @@
 "state of north carolina|access american archival indian": 1796661254,
 "state of north carolina|ad engagement guardian litem nc volunteer": 1796659408,
 "state of north carolina|agol basin esri plan river storymaps": 1796764073,
+"state of north carolina|analysis data evaluation grants program recovery wnc": 1796855880,
 "state of north carolina|analytical chemistry d pfas r research": 1796764073,
 "state of north carolina|appeals court nc": 1796670103,
 "state of north carolina|application development": 1796661254,
@@ -9672,5 +9674,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 625
+"sweep_n": 626
 }

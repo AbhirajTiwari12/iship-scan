@@ -80216,5 +80216,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061206",
 "_ts": 1796855323
+},
+{
+"role_title": "2027 Fall Intern - Pharma Technical Development - Cell and Gene Therapy",
+"company": "Genentech",
+"posted_at": "2026-12-09 17:38 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Fall-Intern---Pharma-Technical-Development---Cell-and-Gene-Therapy_202612-131646-1",
+"detected_at": "2026-12-09 17:38 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "South San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202612-131646",
+"_ts": 1796855880
+},
+{
+"role_title": "WNC Recovery Grants Program Data Analysis & Program Evaluation Intern",
+"company": "State of North Carolina",
+"posted_at": "2026-12-09 17:38 ET (first seen)",
+"link": "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/WNC-Recovery-Grants-Program-Data-Analysis---Program-Evaluation-Intern_JR-129872",
+"detected_at": "2026-12-09 17:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Wake County, NC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:nc:NC_Careers:JR-129872",
+"_ts": 1796855880
 }
 ]
