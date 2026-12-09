@@ -77575,5 +77575,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:5f718ed4-4f21-424b-b7c3-3cf3de598999",
 "_ts": 1796836456
+},
+{
+"role_title": "Founder Associate Intern",
+"company": "Clera",
+"posted_at": "2026-12-09 12:04 ET",
+"link": "https://jobs.ashbyhq.com/Clera/c1ebecce-7e6a-4b7e-83f1-ccdf9e381c46",
+"detected_at": "2026-12-09 12:21 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "ashby",
+"id": "ab:clera:c1ebecce-7e6a-4b7e-83f1-ccdf9e381c46",
+"_ts": 1796836860
+},
+{
+"role_title": "GTM Intern",
+"company": "Clera",
+"posted_at": "2026-12-09 12:20 ET",
+"link": "https://jobs.ashbyhq.com/Clera/9e1b00ac-d455-4711-9073-7d502daadd46",
+"detected_at": "2026-12-09 12:21 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "ashby",
+"id": "ab:clera:9e1b00ac-d455-4711-9073-7d502daadd46",
+"_ts": 1796836860
 }
 ]
