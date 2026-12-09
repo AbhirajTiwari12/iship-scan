@@ -5819,6 +5819,7 @@
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 22,
 "greenhouse:lucidbots": 22,
+"greenhouse:qgenda": 1,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
@@ -5852,24 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796833904,
 "last_run": {
-"boards": 912,
-"duration_s": 206.0,
+"boards": 5113,
+"duration_s": 372.5,
 "errors": {
-"0": 49,
-"429": 309
+"0": 21,
+"404": 1,
+"429": 1006
 },
 "excluded_citizen_only": 0,
-"failed": 358,
-"immediate": 1,
-"interns": 3409,
-"jobs": 55325,
-"new_alerts": 1,
-"ok": 554,
-"ran_at": "2026-12-09 11:44 ET",
-"throttled": 358,
+"failed": 1028,
+"immediate": 0,
+"interns": 8830,
+"jobs": 184575,
+"new_alerts": 3,
+"ok": 4085,
+"ran_at": "2026-12-09 11:51 ET",
+"throttled": 1027,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 22743
+"top_ok": 377,
+"tracked_intern_postings": 22749
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7011,6 +7013,7 @@
 "fortrea|analytics business durham nc operations": 1796125796,
 "fortrea|clinical portugal research": 1796030704,
 "fortrea|proposals": 1796748629,
+"forward networks|ai engineering": 1796835074,
 "four hands|asset digital management": 1796077467,
 "four seasons|": 1796188840,
 "four seasons|at formentor four housekeeping mallorca resort season seasons": 1796047092,
@@ -7150,6 +7153,7 @@
 "globus medical|engineer project": 1796154318,
 "globus medical|engineering mechanical": 1796319553,
 "gm financial|automation process robotic": 1796693761,
+"gm financial|iam qa": 1796835074,
 "gm|acceleration ai engineering": 1796586270,
 "gnw|engineering software": 1796159412,
 "gofundme|affairs corporate": 1796093071,
@@ -9452,7 +9456,7 @@
 "wpp media|associate client facing functions media program": 1796061722,
 "wpp media|associate corporate functions program": 1796061722,
 "wray ward|design digital": 1796202102,
-"wsp|civil engineering": 1796067225,
+"wsp|civil engineering": 1796835074,
 "wsp|construction engineering": 1796424894,
 "wsp|ecology restoration": 1796328680,
 "wsp|electrical engineering substation": 1796235446,
@@ -9531,5 +9535,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 601
+"sweep_n": 602
 }
