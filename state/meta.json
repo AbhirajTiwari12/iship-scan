@@ -5853,22 +5853,22 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 912,
-"duration_s": 191.8,
+"duration_s": 192.2,
 "errors": {
-"0": 48,
-"429": 313
+"0": 58,
+"429": 316
 },
 "excluded_citizen_only": 0,
-"failed": 361,
+"failed": 374,
 "immediate": 0,
-"interns": 3396,
-"jobs": 55479,
-"new_alerts": 1,
-"ok": 551,
-"ran_at": "2026-12-09 06:36 ET",
-"throttled": 361,
+"interns": 3331,
+"jobs": 54882,
+"new_alerts": 0,
+"ok": 538,
+"ran_at": "2026-12-09 06:40 ET",
+"throttled": 374,
 "top_boards": 407,
-"top_ok": 365,
+"top_ok": 353,
 "tracked_intern_postings": 22554
 },
 "sigs": {
