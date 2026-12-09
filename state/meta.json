@@ -5810,10 +5810,10 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 100,
 "ashby:cursor": 124,
 "ashby:limble": 23,
-"ashby:the-robotics-company": 20,
+"ashby:the-robotics-company": 22,
 "greenhouse:abnormalsecurity": 19,
 "greenhouse:amca": 10,
-"greenhouse:apolloio": 24,
+"greenhouse:apolloio": 26,
 "greenhouse:auctane": 21,
 "greenhouse:cribl": 10,
 "greenhouse:hankooktireamericacorp": 18,
@@ -5851,24 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796776423,
 "last_run": {
-"boards": 912,
-"duration_s": 189.2,
+"boards": 5116,
+"duration_s": 266.8,
 "errors": {
-"0": 63,
-"429": 320
+"0": 33,
+"404": 2,
+"429": 1063
 },
 "excluded_citizen_only": 0,
-"failed": 383,
-"immediate": 1,
-"interns": 3222,
-"jobs": 54747,
+"failed": 1098,
+"immediate": 0,
+"interns": 8739,
+"jobs": 182892,
 "new_alerts": 1,
-"ok": 529,
-"ran_at": "2026-12-08 20:02 ET",
-"throttled": 383,
+"ok": 4018,
+"ran_at": "2026-12-08 20:23 ET",
+"throttled": 1096,
 "top_boards": 407,
-"top_ok": 351,
-"tracked_intern_postings": 22329
+"top_ok": 363,
+"tracked_intern_postings": 22332
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7517,6 +7518,7 @@
 "kroger|dayton pharmacy": 1796763473,
 "kroger|graduate pharmacist pharmacy": 1796327609,
 "kroger|kentucky northern pharmacy": 1796763473,
+"kroger|pharmacist pharmacy": 1796779409,
 "kroger|pharmacist pharmacy student": 1796136965,
 "kroger|pharmacy": 1796761722,
 "kroger|pharmacy pharmcst": 1796099832,
@@ -9395,5 +9397,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 536
+"sweep_n": 538
 }
