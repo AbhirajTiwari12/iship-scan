@@ -5855,23 +5855,23 @@
 "last_digest": 1796850159,
 "last_run": {
 "boards": 914,
-"duration_s": 196.3,
+"duration_s": 215.7,
 "errors": {
-"0": 59,
-"429": 331
+"0": 45,
+"429": 298
 },
 "excluded_citizen_only": 0,
-"failed": 390,
-"immediate": 0,
-"interns": 3322,
-"jobs": 54494,
-"new_alerts": 1,
-"ok": 524,
-"ran_at": "2026-12-09 16:02 ET",
-"throttled": 390,
+"failed": 343,
+"immediate": 1,
+"interns": 3477,
+"jobs": 56067,
+"new_alerts": 2,
+"ok": 571,
+"ran_at": "2026-12-09 16:12 ET",
+"throttled": 343,
 "top_boards": 407,
-"top_ok": 352,
-"tracked_intern_postings": 22995
+"top_ok": 372,
+"tracked_intern_postings": 23005
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7042,6 +7042,7 @@
 "fortive|ehs specialist": 1796088195,
 "fortive|engineer service": 1796086006,
 "fortive|materials planning": 1796082606,
+"fortive|validation verification": 1796850738,
 "fortrea|aiml development rapid studio": 1796739936,
 "fortrea|analytics business durham nc operations": 1796125796,
 "fortrea|clinical portugal research": 1796030704,
@@ -8931,6 +8932,7 @@
 "skyworks solutions|27 engineering jan june": 1796715815,
 "skyworks solutions|dec engineering jun product": 1796715815,
 "skyworks|engineer test": 1796554997,
+"smartsheet job ads|agent engineering software": 1796850738,
 "smartsheet job ads|ai experiences management product team": 1796693761,
 "smartsheet job ads|engineer find software team": 1796699800,
 "smartsheet job ads|engineering find software team": 1796699402,
