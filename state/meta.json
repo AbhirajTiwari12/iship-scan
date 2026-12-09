@@ -5853,24 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796855505,
 "last_run": {
-"boards": 914,
-"duration_s": 201.8,
+"boards": 4920,
+"duration_s": 308.6,
 "errors": {
-"0": 47,
-"429": 317
+"0": 28,
+"429": 910
 },
 "excluded_citizen_only": 0,
-"failed": 364,
-"immediate": 0,
-"interns": 3392,
-"jobs": 55246,
-"new_alerts": 0,
-"ok": 550,
-"ran_at": "2026-12-09 18:16 ET",
-"throttled": 364,
+"failed": 938,
+"immediate": 1,
+"interns": 8743,
+"jobs": 182127,
+"new_alerts": 3,
+"ok": 3982,
+"ran_at": "2026-12-09 18:20 ET",
+"throttled": 938,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 23101
+"top_ok": 367,
+"tracked_intern_postings": 23106
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6221,6 +6221,7 @@
 "associated bank|analyst business corporate data reporting": 1796070038,
 "astrazeneca|analysis trace": 1796270775,
 "astrazeneca|antibody conjugates drug oncology vitro": 1796748449,
+"astrazeneca|assistant cancer drug hematological novel research": 1796858413,
 "astrazeneca|ca city internships redwood undergraduate": 1796410444,
 "astrazeneca|cell development line therapy vector viral": 1796774261,
 "astrazeneca|compliance quality training": 1796156081,
@@ -7088,6 +7089,7 @@
 "gd ais|asset data enterprise management quality software": 1796228343,
 "gd ais|cross crypto domain engineer software solutions": 1796836860,
 "gd ais|developer network": 1796228343,
+"gd ais|engineering software": 1796858413,
 "gd information technology|analysis assurance business enterprise it process quality": 1796586270,
 "gd information technology|development software": 1796507293,
 "gd information technology|enterprise gdit it program": 1796305108,
@@ -9350,6 +9352,7 @@
 "trimble|engineering firmware": 1796059684,
 "trimble|engineering mechanical": 1796059684,
 "trimble|engineering software": 1796749038,
+"trimble|management operations": 1796858413,
 "trimble|management product": 1796142977,
 "trimble|production": 1796321924,
 "trimble|telecom": 1796236243,
@@ -9680,5 +9683,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 628
+"sweep_n": 629
 }
