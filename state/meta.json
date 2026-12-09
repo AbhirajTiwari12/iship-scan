@@ -5823,7 +5823,7 @@
 "greenhouse:udemy": 121,
 "greenhouse:xai": 131,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
-"workable:twgai": 17,
+"workable:twgai": 18,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5852,25 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796817773,
 "last_run": {
-"boards": 4921,
-"duration_s": 325.7,
+"boards": 912,
+"duration_s": 189.1,
 "errors": {
-"0": 45,
-"404": 1,
-"429": 889
+"0": 59,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 935,
-"immediate": 1,
-"interns": 8685,
-"jobs": 182205,
-"new_alerts": 1,
-"ok": 3986,
-"ran_at": "2026-12-09 07:11 ET",
-"throttled": 934,
+"failed": 371,
+"immediate": 0,
+"interns": 3360,
+"jobs": 54976,
+"new_alerts": 2,
+"ok": 541,
+"ran_at": "2026-12-09 07:34 ET",
+"throttled": 371,
 "top_boards": 407,
-"top_ok": 350,
-"tracked_intern_postings": 22570
+"top_ok": 355,
+"tracked_intern_postings": 22574
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7729,6 +7728,8 @@
 "marmon|engineering mechanical": 1796406530,
 "marmon|engineering process": 1796420476,
 "marmon|planning production": 1796406530,
+"marriott|104 b club f residences russian speaker w": 1796819699,
+"marriott|104 b club f residences w": 1796819699,
 "marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
 "marriott|b f": 1796134482,
@@ -9465,5 +9466,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 583
+"sweep_n": 584
 }

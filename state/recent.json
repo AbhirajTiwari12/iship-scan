@@ -75846,5 +75846,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:83e4a30f-b01b-4a09-9a71-9b47b8fd5b68",
 "_ts": 1796818312
+},
+{
+"role_title": "B&F Intern - Club 104 - W Residences",
+"company": "Marriott International",
+"posted_at": "2026-12-09",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26160595",
+"detected_at": "2026-12-09 07:34 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "United Arab Emirates",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:ejwl:CX:26160595",
+"_ts": 1796819699
+},
+{
+"role_title": "B&F Intern (Russian speaker) - Club 104 - W Residences",
+"company": "Marriott International",
+"posted_at": "2026-12-09",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26160597",
+"detected_at": "2026-12-09 07:34 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "United Arab Emirates",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:ejwl:CX:26160597",
+"_ts": 1796819699
 }
 ]
