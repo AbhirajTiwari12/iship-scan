@@ -5853,25 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796844701,
 "last_run": {
-"boards": 5116,
-"duration_s": 351.3,
+"boards": 915,
+"duration_s": 212.5,
 "errors": {
-"0": 15,
-"404": 3,
-"429": 1028
+"0": 258,
+"429": 127
 },
 "excluded_citizen_only": 0,
-"failed": 1046,
-"immediate": 2,
-"interns": 8926,
-"jobs": 184412,
-"new_alerts": 8,
-"ok": 4070,
-"ran_at": "2026-12-09 15:16 ET",
-"throttled": 1043,
+"failed": 385,
+"immediate": 1,
+"interns": 2255,
+"jobs": 52991,
+"new_alerts": 1,
+"ok": 530,
+"ran_at": "2026-12-09 15:22 ET",
+"throttled": 385,
 "top_boards": 407,
-"top_ok": 386,
-"tracked_intern_postings": 22948
+"top_ok": 382,
+"tracked_intern_postings": 22951
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7105,6 +7104,7 @@
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
 "ge vernova|application consulting engineer": 1796393550,
 "ge vernova|engineer field": 1796803012,
+"ge vernova|engineering manufacturing": 1796847757,
 "ge vernova|ge lean materials vernova": 1796713056,
 "ge vernova|ge licensing team vernova": 1796824282,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
