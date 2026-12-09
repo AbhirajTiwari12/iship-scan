@@ -79551,5 +79551,43 @@
 "source": "workday",
 "id": "wd:astrazeneca:Careers:R-266226",
 "_ts": 1796849593
+},
+{
+"role_title": "2027 US Summer Internship - Early Interest",
+"company": "Dexcom",
+"posted_at": "2026-12-09 15:56 ET (first seen)",
+"link": "https://dexcom.wd1.myworkdayjobs.com/Dexcom/job/San-Diego-California/XMLNAME-2027-US-Summer-Internship---Early-Interest_JR116511",
+"detected_at": "2026-12-09 15:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "San Diego, California",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:dexcom:Dexcom:JR116511",
+"_ts": 1796849811
+},
+{
+"role_title": "Mechanical Design Intern",
+"company": "Trane Technologies",
+"posted_at": "2026-12-09 15:56 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-14126?s=gh-internships-2027",
+"detected_at": "2026-12-09 15:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "La Crosse, Wisconsin",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-14126",
+"_ts": 1796849811
 }
 ]

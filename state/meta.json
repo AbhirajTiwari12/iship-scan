@@ -5811,9 +5811,9 @@
 "ashby:cursor": 141,
 "ashby:lendable": 11,
 "ashby:limble": 27,
-"ashby:parabola-io": 3,
+"ashby:parabola-io": 4,
 "ashby:the-robotics-company": 24,
-"greenhouse:abnormalsecurity": 22,
+"greenhouse:abnormalsecurity": 23,
 "greenhouse:amca": 14,
 "greenhouse:apolloio": 28,
 "greenhouse:auctane": 25,
@@ -5824,7 +5824,8 @@
 "greenhouse:shein": 36,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
-"rippling:citylogix": 7,
+"icims:careers-i2gsystems.icims.com": 1,
+"rippling:citylogix": 8,
 "workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5853,24 +5854,26 @@
 "fails_v": 2,
 "last_digest": 1796844701,
 "last_run": {
-"boards": 915,
-"duration_s": 202.2,
+"boards": 4923,
+"duration_s": 343.7,
 "errors": {
-"0": 46,
-"429": 309
+"0": 21,
+"404": 3,
+"429": 872,
+"504": 1
 },
 "excluded_citizen_only": 0,
-"failed": 355,
-"immediate": 0,
-"interns": 3447,
-"jobs": 55878,
-"new_alerts": 1,
-"ok": 560,
-"ran_at": "2026-12-09 15:53 ET",
-"throttled": 355,
+"failed": 897,
+"immediate": 2,
+"interns": 8873,
+"jobs": 183579,
+"new_alerts": 2,
+"ok": 4026,
+"ran_at": "2026-12-09 15:56 ET",
+"throttled": 893,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 22985
+"top_ok": 376,
+"tracked_intern_postings": 22994
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6848,6 +6851,7 @@
 "dewberry|civil engineering": 1796745329,
 "dewberry|civil engineering site": 1796072381,
 "dewberry|engineering wastewater water": 1796693761,
+"dexcom|early interest": 1796849811,
 "diablo tools|ai automation creative diablo tools": 1796202102,
 "diablo tools|ai automation design diablo digital tools": 1796202102,
 "diablo tools|ai automation diablo production tools video": 1796202102,
@@ -9278,6 +9282,7 @@
 "trane technologies|analyst business systems": 1796159412,
 "trane technologies|applied mechanics": 1796352886,
 "trane technologies|controls technician": 1796666470,
+"trane technologies|design mechanical": 1796849811,
 "trane technologies|electronics technician": 1796170330,
 "trane technologies|engineering": 1796244098,
 "trane technologies|equipment sales technical": 1796170330,
@@ -9643,5 +9648,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 618
+"sweep_n": 619
 }
