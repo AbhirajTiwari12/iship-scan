@@ -5823,7 +5823,7 @@
 "greenhouse:udemy": 121,
 "greenhouse:xai": 131,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
-"workable:twgai": 18,
+"workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796817773,
 "last_run": {
-"boards": 912,
-"duration_s": 198.1,
+"boards": 5114,
+"duration_s": 350.1,
 "errors": {
-"0": 60,
-"429": 314
+"0": 27,
+"429": 1052
 },
 "excluded_citizen_only": 0,
-"failed": 374,
+"failed": 1079,
 "immediate": 0,
-"interns": 3397,
-"jobs": 54937,
-"new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-09 07:38 ET",
-"throttled": 374,
+"interns": 8874,
+"jobs": 183263,
+"new_alerts": 1,
+"ok": 4035,
+"ran_at": "2026-12-09 08:00 ET",
+"throttled": 1079,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 22574
+"top_ok": 368,
+"tracked_intern_postings": 22577
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6159,6 +6159,7 @@
 "arm|developer directx": 1796709615,
 "arm|engineer software": 1796769951,
 "ascension|analyst technology": 1796816214,
+"ascension|respiratory therapy": 1796821202,
 "asml|ai computational science": 1796083678,
 "asml|ai computational science source virtual": 1796074175,
 "asml|alignment competency engineer metrology optical": 1796698850,
@@ -9466,5 +9467,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 584
+"sweep_n": 586
 }

@@ -75884,5 +75884,24 @@
 "source": "oracle",
 "id": "or:ejwl:CX:26160597",
 "_ts": 1796819699
+},
+{
+"role_title": "Intern Respiratory Therapy",
+"company": "Ascension",
+"posted_at": "2026-12-09 08:00 ET (first seen)",
+"link": "https://zapply.jobs/l/d/phenom-ascension-36464?s=gh-internships-2027",
+"detected_at": "2026-12-09 08:00 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Milwaukee, WI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/phenom-ascension-36464",
+"_ts": 1796821202
 }
 ]
