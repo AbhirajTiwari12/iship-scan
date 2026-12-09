@@ -76397,5 +76397,24 @@
 "source": "workday",
 "id": "wd:nutrabolt:BloomNu_Careers:R-100428",
 "_ts": 1796828624
+},
+{
+"role_title": "Mixed Signal Design Engineer (RDSS Intern)",
+"company": "NVIDIA",
+"posted_at": "2026-12-09 10:10 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Taiwan-Hsinchu/Mixed-Signal-Design-Engineer--RDSS-Intern-_JR2031027",
+"detected_at": "2026-12-09 10:10 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "Hardware/Chips",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 106,
+"source": "workday",
+"id": "wd:nvidia:nvidiaexternalcareersite:JR2031027",
+"_ts": 1796829022
 }
 ]
