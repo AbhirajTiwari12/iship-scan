@@ -75808,5 +75808,24 @@
 "source": "smartrecruiters",
 "id": "sr:AECOM2:744000166210240",
 "_ts": 1796817178
+},
+{
+"role_title": "Intern, Strategic Sourcing & Contracts",
+"company": "DP World",
+"posted_at": "2026-12-09",
+"link": "https://ehpv.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/28752",
+"detected_at": "2026-12-09 07:02 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "United Arab Emirates",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "oracle",
+"id": "or:ehpv:CX_1:28752",
+"_ts": 1796817773
 }
 ]
