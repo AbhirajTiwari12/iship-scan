@@ -5811,7 +5811,7 @@
 "ashby:cursor": 141,
 "ashby:lendable": 11,
 "ashby:limble": 27,
-"ashby:parabola-io": 4,
+"ashby:parabola-io": 5,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 23,
 "greenhouse:amca": 14,
@@ -5824,7 +5824,6 @@
 "greenhouse:shein": 36,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
-"icims:careers-i2gsystems.icims.com": 1,
 "rippling:citylogix": 8,
 "workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
@@ -5854,24 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796850159,
 "last_run": {
-"boards": 914,
-"duration_s": 215.7,
+"boards": 5113,
+"duration_s": 288.2,
 "errors": {
-"0": 45,
-"429": 298
+"0": 25,
+"404": 1,
+"429": 1029
 },
 "excluded_citizen_only": 0,
-"failed": 343,
-"immediate": 1,
-"interns": 3477,
-"jobs": 56067,
-"new_alerts": 2,
-"ok": 571,
-"ran_at": "2026-12-09 16:12 ET",
-"throttled": 343,
+"failed": 1055,
+"immediate": 0,
+"interns": 8859,
+"jobs": 183834,
+"new_alerts": 1,
+"ok": 4058,
+"ran_at": "2026-12-09 16:15 ET",
+"throttled": 1054,
 "top_boards": 407,
-"top_ok": 372,
-"tracked_intern_postings": 23005
+"top_ok": 374,
+"tracked_intern_postings": 23007
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9050,6 +9050,7 @@
 "state of north carolina|colonial digital exhibits history nc on research": 1796657833,
 "state of north carolina|conservation evaluation program wildlife": 1796664709,
 "state of north carolina|council women": 1796659408,
+"state of north carolina|county processing records": 1796850957,
 "state of north carolina|court data recovery support": 1796693761,
 "state of north carolina|creation governor incarcerated labor mansion nc s": 1796661254,
 "state of north carolina|creek indian interpretation mound plan town": 1796655919,
@@ -9649,5 +9650,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 619
+"sweep_n": 620
 }
