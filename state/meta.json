@@ -5821,8 +5821,7 @@
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
-"greenhouse:xai": 144,
-"icims:careers-kingfisher2.icims.com": 1,
+"greenhouse:xai": 145,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
@@ -5853,25 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796823108,
 "last_run": {
-"boards": 914,
-"duration_s": 199.3,
+"boards": 5115,
+"duration_s": 318.2,
 "errors": {
-"0": 48,
+"0": 28,
 "404": 1,
-"429": 323
+"429": 1030
 },
 "excluded_citizen_only": 0,
-"failed": 372,
-"immediate": 1,
-"interns": 3341,
-"jobs": 55104,
-"new_alerts": 1,
-"ok": 542,
-"ran_at": "2026-12-09 09:51 ET",
-"throttled": 371,
+"failed": 1059,
+"immediate": 0,
+"interns": 8879,
+"jobs": 184085,
+"new_alerts": 5,
+"ok": 4056,
+"ran_at": "2026-12-09 09:54 ET",
+"throttled": 1058,
 "top_boards": 408,
-"top_ok": 360,
-"tracked_intern_postings": 22614
+"top_ok": 368,
+"tracked_intern_postings": 22624
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6656,6 +6655,7 @@
 "citi|c01 hermosa villa": 1796429548,
 "city of austin|action air austin climate quality resilience": 1796412796,
 "city of burlington|forestry student": 1796582633,
+"city of burlington|rpf student": 1796828074,
 "city of charlotte|4 i undergrad yr": 1796423768,
 "city of charlotte|construction inspection": 1796075264,
 "city of charlotte|design house": 1796156563,
@@ -7344,6 +7344,7 @@
 "infrastructure|designer engineering water": 1796320191,
 "infrastructure|planner transportation": 1796332126,
 "ing|26 27 fba wb": 1796132735,
+"ing|design research": 1796828074,
 "innovaccer analytics|4848 design product": 1796415094,
 "innovaccer|4848 design product": 1796220357,
 "innovative defense technologies|0363 engineer jobid software tactical": 1796763473,
@@ -8494,7 +8495,7 @@
 "robert bosch venture capital|design engineering mechanical": 1796756127,
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
 "robert bosch venture capital|diablo marketing npd technical tools": 1796755571,
-"robert bosch venture capital|engineer project purchasing": 1796655919,
+"robert bosch venture capital|engineer project purchasing": 1796828074,
 "robert bosch venture capital|engineering manufacturing operations": 1796414405,
 "robert bosch venture capital|engineering quality": 1796736516,
 "robert bosch venture capital|firmware scalable systems update": 1796693761,
@@ -8660,6 +8661,7 @@
 "samsung|ai engineer generative software": 1796708257,
 "samsung|ai engineering storage systems": 1796171972,
 "sandia national laboratories|cyber initiatives security undergraduate": 1795995225,
+"sanofi|6 ai content data months science": 1796828074,
 "sanofi|6 diseases months pharmacovigilance rare": 1796395612,
 "sanofi|accelerating ai by cambridge doctoral fellow identification impurity lcms level low ma post tools with": 1796049808,
 "sanofi|affairs medical oncology student worker": 1796124872,
@@ -8668,6 +8670,7 @@
 "sanofi|analytical bioassay development framingham impurities ma": 1796698850,
 "sanofi|analytical cambridge chemistry xrf": 1796142476,
 "sanofi|analytical pa sciences swiftwater": 1796324767,
+"sanofi|analytics digital excellence framingham ma operational": 1796828074,
 "sanofi|calibration metrology": 1796297305,
 "sanofi|ds manufacturing pa swiftwater": 1796135632,
 "sanofi|engineering pa process swiftwater": 1796749232,
@@ -9483,5 +9486,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 593
+"sweep_n": 594
 }
