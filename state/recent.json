@@ -80349,5 +80349,24 @@
 "source": "feed:zapply-ml",
 "id": "fd:zapply-ml:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71568",
 "_ts": 1796857091
+},
+{
+"role_title": "Mechanical Maintenance Technician II - Intern",
+"company": "Amentum",
+"posted_at": "2026-12-09 18:01 ET (first seen)",
+"link": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-OH-Clayton/Mechanical-Maintenance-Technician-II---Intern_R0177602",
+"detected_at": "2026-12-09 18:01 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Other Eng",
+"location": "US-OH-Clayton",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 50,
+"source": "workday",
+"id": "wd:pae:amentum_careers:R0177602",
+"_ts": 1796857289
 }
 ]
