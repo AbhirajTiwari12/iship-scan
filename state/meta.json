@@ -5853,23 +5853,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 913,
-"duration_s": 186.5,
+"duration_s": 196.8,
 "errors": {
-"0": 49,
-"429": 303
+"0": 315,
+"429": 81
 },
 "excluded_citizen_only": 0,
-"failed": 352,
-"immediate": 0,
-"interns": 3259,
-"jobs": 55685,
-"new_alerts": 3,
-"ok": 561,
-"ran_at": "2026-12-08 22:28 ET",
-"throttled": 352,
+"failed": 396,
+"immediate": 1,
+"interns": 2183,
+"jobs": 52477,
+"new_alerts": 1,
+"ok": 517,
+"ran_at": "2026-12-08 22:37 ET",
+"throttled": 396,
 "top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 22390
+"top_ok": 378,
+"tracked_intern_postings": 22391
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8199,6 +8199,7 @@
 "parspec|application engineer": 1796693761,
 "patientpoint|data engineer governance": 1796073584,
 "payments|3 cyber security": 1796770717,
+"payments|cyber security": 1796787467,
 "paypal|engineer software": 1796384995,
 "pbk architects|architectural collegiate": 1796305108,
 "pdt partners|phd postdoctoral quantitative research": 1796709615,
@@ -9424,5 +9425,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 546
+"sweep_n": 547
 }

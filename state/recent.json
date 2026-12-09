@@ -74972,5 +74972,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/ashby-base-power-b6b2332e-1226-4575-b2c9-9e5258f2540e",
 "_ts": 1796786933
+},
+{
+"role_title": "Cyber Security Intern",
+"company": "Global Payments",
+"posted_at": "2026-12-08 22:37 ET (first seen)",
+"link": "https://tsys.wd1.myworkdayjobs.com/tsys/job/COLUMBUS-GEORGIA/Cyber-Security-Intern_R0077516",
+"detected_at": "2026-12-08 22:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "COLUMBUS, GEORGIA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:tsys:tsys:R0077516",
+"_ts": 1796787467
 }
 ]
