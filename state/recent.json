@@ -74687,5 +74687,43 @@
 "source": "workday",
 "id": "wd:kla:UR:2643745",
 "_ts": 1796781823
+},
+{
+"role_title": "Intern - Software Release Management",
+"company": "Raveaerospace",
+"posted_at": "2026-12-09",
+"link": "https://apply.workable.com/raveaerospace/j/8991373FD4/",
+"detected_at": "2026-12-08 21:09 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Brea, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:076f6b5c-832a-4a82-8e09-6bc87dfc3d3f",
+"_ts": 1796782142
+},
+{
+"role_title": "Intern - Product Management",
+"company": "Raveaerospace",
+"posted_at": "2026-12-08",
+"link": "https://apply.workable.com/raveaerospace/j/3DB5554B06/",
+"detected_at": "2026-12-08 21:09 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Brea, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:applyguy",
+"id": "fd:applyguy:35c5a706-6256-460d-aa63-7292cf68b6a6",
+"_ts": 1796782142
 }
 ]

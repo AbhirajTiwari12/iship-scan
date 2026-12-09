@@ -5808,7 +5808,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 100,
-"ashby:cursor": 126,
+"ashby:cursor": 127,
 "ashby:limble": 23,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
@@ -5851,25 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796776423,
 "last_run": {
-"boards": 4924,
-"duration_s": 313.5,
+"boards": 915,
+"duration_s": 184.1,
 "errors": {
-"0": 22,
+"0": 49,
 "404": 1,
-"429": 882
+"429": 319
 },
 "excluded_citizen_only": 0,
-"failed": 905,
-"immediate": 2,
-"interns": 8792,
-"jobs": 183404,
+"failed": 369,
+"immediate": 0,
+"interns": 3309,
+"jobs": 55311,
 "new_alerts": 2,
-"ok": 4019,
-"ran_at": "2026-12-08 21:03 ET",
-"throttled": 904,
+"ok": 546,
+"ran_at": "2026-12-08 21:09 ET",
+"throttled": 368,
 "top_boards": 408,
-"top_ok": 375,
-"tracked_intern_postings": 22360
+"top_ok": 365,
+"tracked_intern_postings": 22362
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8338,6 +8338,8 @@
 "rave aerospace|program support": 1796693761,
 "raveaerospace|automation engineering software test": 1796695995,
 "raveaerospace|engineering software": 1796695995,
+"raveaerospace|management product": 1796782142,
+"raveaerospace|management release software": 1796782142,
 "raymond james financial|associate technology": 1796254462,
 "raytheon|agile development engineering onsite software": 1796507293,
 "raytheon|development software": 1796088915,
