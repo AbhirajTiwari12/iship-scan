@@ -76093,5 +76093,43 @@
 "source": "workday",
 "id": "wd:accenture:AvanadeCareers:R00380689",
 "_ts": 1796825649
+},
+{
+"role_title": "Post-Investments Technology - Summer 2027 Intern",
+"company": "iCapital Network",
+"posted_at": "2026-12-09 09:20 ET",
+"link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002",
+"detected_at": "2026-12-09 09:27 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York, New York, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "greenhouse",
+"id": "gh:icapitalnetwork:8958702002",
+"_ts": 1796826425
+},
+{
+"role_title": "Business Solutions - Summer 2027 Intern",
+"company": "iCapital Network",
+"posted_at": "2026-12-09 09:22 ET",
+"link": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8974579002",
+"detected_at": "2026-12-09 09:27 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "New York, New York, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "greenhouse",
+"id": "gh:icapitalnetwork:8974579002",
+"_ts": 1796826425
 }
 ]

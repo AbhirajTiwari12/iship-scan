@@ -5821,7 +5821,7 @@
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
-"greenhouse:xai": 134,
+"greenhouse:xai": 138,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
@@ -5852,25 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796823108,
 "last_run": {
-"boards": 914,
-"duration_s": 202.2,
+"boards": 5115,
+"duration_s": 308.1,
 "errors": {
-"0": 59,
+"0": 35,
 "404": 1,
-"429": 310
+"429": 1058
 },
 "excluded_citizen_only": 0,
-"failed": 370,
+"failed": 1094,
 "immediate": 0,
-"interns": 3389,
-"jobs": 55088,
-"new_alerts": 1,
-"ok": 544,
-"ran_at": "2026-12-09 09:14 ET",
-"throttled": 369,
+"interns": 8834,
+"jobs": 183056,
+"new_alerts": 2,
+"ok": 4021,
+"ran_at": "2026-12-09 09:27 ET",
+"throttled": 1093,
 "top_boards": 408,
-"top_ok": 357,
-"tracked_intern_postings": 22605
+"top_ok": 362,
+"tracked_intern_postings": 22607
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7276,7 +7276,9 @@
 "i3 corps|engineering software": 1796507293,
 "icapital network|analytics data engineering governance": 1796661864,
 "icapital network|assurance quality": 1796693761,
+"icapital network|business solutions": 1796826425,
 "icapital network|infrastructure platform": 1796693761,
+"icapital network|investments post technology": 1796826425,
 "icapital network|investments pre technology": 1796307701,
 "icd|corporate": 1796245137,
 "icf|biologist tx wildlife": 1796696205,
@@ -9475,5 +9477,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 591
+"sweep_n": 592
 }
