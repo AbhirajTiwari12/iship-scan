@@ -5815,13 +5815,13 @@
 "greenhouse:amca": 10,
 "greenhouse:apolloio": 28,
 "greenhouse:auctane": 21,
-"greenhouse:cribl": 10,
+"greenhouse:cribl": 11,
 "greenhouse:hankooktireamericacorp": 18,
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
-"greenhouse:udemy": 109,
+"greenhouse:udemy": 111,
 "greenhouse:xai": 131,
-"oracle:jpmc.fa.oraclecloud.com|CX_1001": 3,
+"oracle:jpmc.fa.oraclecloud.com|CX_1001": 5,
 "workable:twgai": 15,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5845,33 +5845,32 @@
 "workday:redfin|wd1|redfin_careers": 9,
 "workday:thomsonreuters|wd5|External_Career_Site": 6,
 "workday:troweprice|wd5|TRowePrice": 10,
-"workday:unilever|wd3|Unilever_Experienced_Professionals": 6,
 "workday:unisys|wd5|External": 6,
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 914,
-"duration_s": 200.0,
+"boards": 5117,
+"duration_s": 354.2,
 "errors": {
-"0": 294,
+"0": 5,
 "302": 1,
-"404": 1,
-"429": 46
+"404": 2,
+"429": 995
 },
 "excluded_citizen_only": 0,
-"failed": 342,
-"immediate": 1,
-"interns": 2294,
-"jobs": 54334,
+"failed": 1003,
+"immediate": 0,
+"interns": 8961,
+"jobs": 185883,
 "new_alerts": 1,
-"ok": 572,
-"ran_at": "2026-12-08 23:11 ET",
-"throttled": 340,
+"ok": 4114,
+"ran_at": "2026-12-08 23:18 ET",
+"throttled": 1000,
 "top_boards": 408,
-"top_ok": 392,
-"tracked_intern_postings": 22427
+"top_ok": 397,
+"tracked_intern_postings": 22430
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6237,6 +6236,7 @@
 "autonation|architecture engineering operations security": 1796098043,
 "autonation|coordinator it project": 1796145976,
 "autonation|cyber it security": 1796147598,
+"autonomique|ai manipulation physical robotics": 1796789903,
 "autozone|it ro student trainee": 1796136203,
 "autozone|pricing student trainee": 1796749624,
 "avanade|cyber defense intelligent security": 1796645575,
@@ -9429,5 +9429,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 549
+"sweep_n": 550
 }
