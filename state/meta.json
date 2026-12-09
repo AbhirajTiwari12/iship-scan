@@ -5854,23 +5854,23 @@
 "last_digest": 1796844701,
 "last_run": {
 "boards": 915,
-"duration_s": 217.3,
+"duration_s": 202.7,
 "errors": {
-"0": 341,
-"429": 39
+"0": 265,
+"429": 115
 },
 "excluded_citizen_only": 0,
 "failed": 380,
-"immediate": 3,
-"interns": 2254,
-"jobs": 52937,
-"new_alerts": 3,
+"immediate": 1,
+"interns": 2258,
+"jobs": 53141,
+"new_alerts": 1,
 "ok": 535,
-"ran_at": "2026-12-09 15:02 ET",
+"ran_at": "2026-12-09 15:06 ET",
 "throttled": 380,
 "top_boards": 407,
-"top_ok": 392,
-"tracked_intern_postings": 22925
+"top_ok": 379,
+"tracked_intern_postings": 22926
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8516,6 +8516,7 @@
 "rehlko|factory smart": 1796405901,
 "relex solutions|analyst technical": 1796386372,
 "renesas electronics|analog design": 1796693761,
+"renesas electronics|analysis engineering failure": 1796846760,
 "renesas electronics|design mixed signal system": 1796742749,
 "renesas electronics|engineer process": 1796747910,
 "renesas electronics|engineering product": 1796718041,
