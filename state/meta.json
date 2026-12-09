@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 101,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 102,
 "ashby:cursor": 141,
 "ashby:lendable": 11,
 "ashby:limble": 23,
@@ -5853,24 +5853,24 @@
 "last_digest": 1796839509,
 "last_run": {
 "boards": 914,
-"duration_s": 190.7,
+"duration_s": 195.1,
 "errors": {
-"0": 46,
+"0": 355,
 "404": 1,
-"429": 292
+"429": 35
 },
 "excluded_citizen_only": 0,
-"failed": 339,
-"immediate": 2,
-"interns": 3450,
-"jobs": 56270,
+"failed": 391,
+"immediate": 3,
+"interns": 2250,
+"jobs": 52572,
 "new_alerts": 3,
-"ok": 575,
-"ran_at": "2026-12-09 14:01 ET",
-"throttled": 338,
+"ok": 523,
+"ran_at": "2026-12-09 14:04 ET",
+"throttled": 390,
 "top_boards": 407,
-"top_ok": 373,
-"tracked_intern_postings": 22872
+"top_ok": 378,
+"tracked_intern_postings": 22876
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7083,8 +7083,9 @@
 "ge appliances|design interaction long year": 1796048238,
 "ge appliances|technology": 1796402224,
 "ge healthcare|advanced engineering manufacturing": 1796132203,
+"ge healthcare|ame eid engineering": 1796843064,
 "ge healthcare|devices engineering medical student systems worker": 1796046325,
-"ge healthcare|eid engineering": 1796267142,
+"ge healthcare|eid engineering": 1796843064,
 "ge healthcare|latam technical training": 1796071552,
 "ge healthcare|leadership management operations program": 1796407115,
 "ge vernova|1 conversion engineering power storage": 1796654248,
@@ -9407,6 +9408,7 @@
 "vertex pharmaceuticals|epidemiology": 1796742749,
 "vertex pharmaceuticals|programming statistical": 1796669883,
 "vertiv|engineering software": 1796329048,
+"vertiv|engineering test": 1796843064,
 "viasat|cybersecurity engineer software": 1796702713,
 "viasat|engineer software": 1796772828,
 "viavi solutions|engineer full software time": 1796748089,
