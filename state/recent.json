@@ -77746,5 +77746,43 @@
 "source": "workday",
 "id": "wd:bah:bah_jobs:R0253500",
 "_ts": 1796837756
+},
+{
+"role_title": "University - Summer 2027 - Quantum Research Intern",
+"company": "Booz Allen Hamilton",
+"posted_at": "2026-12-09 12:39 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0250129?s=gh-internships-2027",
+"detected_at": "2026-12-09 12:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "Washington, DC",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 88,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-bah-bah-jobs-R0250129",
+"_ts": 1796837954
+},
+{
+"role_title": "Summer 2027- Indigenous Student Internship, Quebec",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-09 12:39 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/800-RUE-DE-LA-GAUCHETIRE-O-SUITE-4021MONTRAL/Summer-2027--Indigenous-Student-Internship--Quebec_R-0000194628-1",
+"detected_at": "2026-12-09 12:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "800 RUE DE LA GAUCHETIÈRE O, SUITE 4021:MONTRÉAL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:rbc:rbcglobal1:R-0000194628",
+"_ts": 1796837954
 }
 ]
