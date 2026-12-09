@@ -77537,5 +77537,43 @@
 "source": "ashby",
 "id": "ab:cerebras:fa3909e6-fae5-4c10-a7c1-2d0a02f7db75",
 "_ts": 1796836046
+},
+{
+"role_title": "Scalable Firmware Update Systems Intern",
+"company": "Bosch Group",
+"posted_at": "2026-12-09 12:14 ET (first seen)",
+"link": "https://zapply.jobs/l/d/sr-BoschGroup-744000166268159?s=gh-internships-2027",
+"detected_at": "2026-12-09 12:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Embedded/Firmware",
+"location": "Pittsburgh, PA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/sr-BoschGroup-744000166268159",
+"_ts": 1796836456
+},
+{
+"role_title": "Security Engineering Intern",
+"company": "Octaura",
+"posted_at": "2026-12-09 08:50 ET",
+"link": "https://go.vansh.nyc/1VZ",
+"detected_at": "2026-12-09 12:14 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:5f718ed4-4f21-424b-b7c3-3cf3de598999",
+"_ts": 1796836456
 }
 ]
