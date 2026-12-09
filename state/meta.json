@@ -5821,7 +5821,7 @@
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
-"greenhouse:xai": 132,
+"greenhouse:xai": 134,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
@@ -5853,24 +5853,24 @@
 "last_digest": 1796823108,
 "last_run": {
 "boards": 914,
-"duration_s": 181.4,
+"duration_s": 202.2,
 "errors": {
-"0": 313,
+"0": 59,
 "404": 1,
-"429": 40
+"429": 310
 },
 "excluded_citizen_only": 0,
-"failed": 354,
+"failed": 370,
 "immediate": 0,
-"interns": 2352,
-"jobs": 53923,
-"new_alerts": 0,
-"ok": 560,
-"ran_at": "2026-12-09 09:05 ET",
-"throttled": 353,
+"interns": 3389,
+"jobs": 55088,
+"new_alerts": 1,
+"ok": 544,
+"ran_at": "2026-12-09 09:14 ET",
+"throttled": 369,
 "top_boards": 408,
-"top_ok": 401,
-"tracked_intern_postings": 22603
+"top_ok": 357,
+"tracked_intern_postings": 22605
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6245,6 +6245,7 @@
 "autonomique|ai manipulation physical robotics": 1796789903,
 "autozone|it ro student trainee": 1796136203,
 "autozone|pricing student trainee": 1796749624,
+"avanade|associate engineering perm software to": 1796825649,
 "avanade|cyber defense intelligent security": 1796645575,
 "avis budget|accelerate analytics data": 1796227983,
 "aviva|underwriting": 1796439111,
@@ -9474,5 +9475,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 590
+"sweep_n": 591
 }

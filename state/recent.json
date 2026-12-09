@@ -76074,5 +76074,24 @@
 "source": "smartrecruiters",
 "id": "sr:CityofPhiladelphia:744000166232267",
 "_ts": 1796824681
+},
+{
+"role_title": "Intern to Perm, Associate Software Engineering",
+"company": "Avanade",
+"posted_at": "2026-12-09 09:14 ET (first seen)",
+"link": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Napoli/Intern-to-Perm--Associate-Software-Engineering_R00380689",
+"detected_at": "2026-12-09 09:14 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "SWE",
+"location": "Napoli",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 60,
+"source": "workday",
+"id": "wd:accenture:AvanadeCareers:R00380689",
+"_ts": 1796825649
 }
 ]
