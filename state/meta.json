@@ -5812,9 +5812,9 @@
 "ashby:limble": 23,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
-"greenhouse:amca": 13,
+"greenhouse:amca": 14,
 "greenhouse:apolloio": 28,
-"greenhouse:auctane": 21,
+"greenhouse:auctane": 22,
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 18,
 "greenhouse:lucidbots": 18,
@@ -5851,24 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 914,
-"duration_s": 182.4,
+"boards": 5116,
+"duration_s": 291.6,
 "errors": {
-"0": 62,
-"429": 320
+"0": 47,
+"404": 1,
+"429": 1064
 },
 "excluded_citizen_only": 0,
-"failed": 382,
-"immediate": 3,
-"interns": 3199,
-"jobs": 54670,
-"new_alerts": 3,
-"ok": 532,
-"ran_at": "2026-12-09 01:48 ET",
-"throttled": 382,
+"failed": 1112,
+"immediate": 2,
+"interns": 8694,
+"jobs": 181748,
+"new_alerts": 2,
+"ok": 4004,
+"ran_at": "2026-12-09 02:10 ET",
+"throttled": 1111,
 "top_boards": 407,
 "top_ok": 350,
-"tracked_intern_postings": 22461
+"tracked_intern_postings": 22467
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9351,6 +9352,8 @@
 "woolpert|aviation design": 1796658269,
 "woolpert|survey": 1796079268,
 "workato|management product": 1796259186,
+"workday|analyst functional": 1796800237,
+"workday|analyst technical": 1796800237,
 "workday|canada engineer learning machine": 1796619251,
 "workday|cohort workday": 1796325346,
 "woven by toyota|engineer fusion learning machine pose sensor vehicle": 1796693761,
@@ -9437,5 +9440,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 560
+"sweep_n": 562
 }

@@ -75314,5 +75314,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-statestreet-global-R-802062",
 "_ts": 1796798912
+},
+{
+"role_title": "Technical Analyst Intern",
+"company": "Workday",
+"posted_at": "2026-12-09 02:10 ET (first seen)",
+"link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Technical-Analyst-Intern_JR-0111918",
+"detected_at": "2026-12-09 02:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "USA, CA, Pleasanton",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:workday:Workday_Early_Career:JR-0111918",
+"_ts": 1796800237
+},
+{
+"role_title": "Functional Analyst Intern",
+"company": "Workday",
+"posted_at": "2026-12-09 02:10 ET (first seen)",
+"link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Functional-Analyst-Intern_JR-0111919",
+"detected_at": "2026-12-09 02:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "USA, CA, Pleasanton",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:workday:Workday_Early_Career:JR-0111919",
+"_ts": 1796800237
 }
 ]
