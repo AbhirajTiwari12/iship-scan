@@ -76625,5 +76625,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/brassring-general-atomics-5238297",
 "_ts": 1796831124
+},
+{
+"role_title": "Oncology Targeted Discovery Intern, Doctoral-level",
+"company": "AstraZeneca",
+"posted_at": "2026-12-09 10:48 ET (first seen)",
+"link": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Oncology-Targeted-Discovery-Intern--Doctoral-level_R-266196",
+"detected_at": "2026-12-09 10:48 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "US - Gaithersburg - MD",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "PhD",
+"score": 38,
+"source": "workday",
+"id": "wd:astrazeneca:Careers:R-266196",
+"_ts": 1796831328
 }
 ]

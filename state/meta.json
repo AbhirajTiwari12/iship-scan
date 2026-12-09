@@ -5853,23 +5853,23 @@
 "last_digest": 1796828624,
 "last_run": {
 "boards": 912,
-"duration_s": 201.4,
+"duration_s": 202.4,
 "errors": {
-"0": 40,
-"429": 316
+"0": 36,
+"429": 306
 },
 "excluded_citizen_only": 0,
-"failed": 356,
+"failed": 342,
 "immediate": 0,
-"interns": 3424,
-"jobs": 55468,
+"interns": 3409,
+"jobs": 56029,
 "new_alerts": 1,
-"ok": 556,
-"ran_at": "2026-12-09 10:45 ET",
-"throttled": 356,
+"ok": 570,
+"ran_at": "2026-12-09 10:48 ET",
+"throttled": 342,
 "top_boards": 407,
-"top_ok": 368,
-"tracked_intern_postings": 22673
+"top_ok": 370,
+"tracked_intern_postings": 22674
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6208,6 +6208,7 @@
 "astrazeneca|compliance quality training": 1796156081,
 "astrazeneca|coppell internships tx undergraduate": 1796405901,
 "astrazeneca|de internships newark": 1796407709,
+"astrazeneca|discovery doctoral level oncology targeted": 1796831328,
 "astrazeneca|discovery oncology targeted undergraduate": 1796759442,
 "astrazeneca|she": 1796248580,
 "at and t|cybersecurity": 1796065968,
