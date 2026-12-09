@@ -75903,5 +75903,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/phenom-ascension-36464",
 "_ts": 1796821202
+},
+{
+"role_title": "Reception & Workplace Experience Intern (Current students or FreshGrads only)",
+"company": "Nexthink",
+"posted_at": "2026-12-09 08:11 ET",
+"link": "https://jobs.smartrecruiters.com/Nexthink/744000166222695",
+"detected_at": "2026-12-09 08:09 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Lausanne, VD, CH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:Nexthink:744000166222695",
+"_ts": 1796821773
 }
 ]

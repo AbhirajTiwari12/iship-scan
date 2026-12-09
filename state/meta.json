@@ -5835,7 +5835,7 @@
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 15,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 16,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
@@ -5852,24 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796817773,
 "last_run": {
-"boards": 913,
-"duration_s": 200.9,
+"boards": 4923,
+"duration_s": 299.4,
 "errors": {
-"0": 47,
-"429": 312
+"0": 24,
+"403": 1,
+"429": 913
 },
 "excluded_citizen_only": 0,
-"failed": 359,
+"failed": 938,
 "immediate": 0,
-"interns": 3383,
-"jobs": 55474,
-"new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-09 08:05 ET",
-"throttled": 359,
+"interns": 8774,
+"jobs": 182265,
+"new_alerts": 1,
+"ok": 3985,
+"ran_at": "2026-12-09 08:09 ET",
+"throttled": 937,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 22577
+"top_ok": 372,
+"tracked_intern_postings": 22579
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8035,7 +8036,7 @@
 "nexstar|paid": 1796331585,
 "nexstar|reporting unpaid": 1796319553,
 "nexteer|control electrical electronic engineer hardware unit": 1796202102,
-"nexthink|current experience freshgrads only or reception students workplace": 1796130354,
+"nexthink|current experience freshgrads only or reception students workplace": 1796821773,
 "nexus engineering|controls engineer instrumentation or": 1796652451,
 "nidec|engineer test": 1796319553,
 "nielseniq|analyst career cs early niq program": 1796404098,
@@ -9467,5 +9468,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 586
+"sweep_n": 587
 }
