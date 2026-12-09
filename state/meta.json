@@ -5817,7 +5817,7 @@
 "greenhouse:apolloio": 28,
 "greenhouse:auctane": 25,
 "greenhouse:cribl": 14,
-"greenhouse:hankooktireamericacorp": 20,
+"greenhouse:hankooktireamericacorp": 21,
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
@@ -5853,23 +5853,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 912,
-"duration_s": 189.7,
+"duration_s": 191.8,
 "errors": {
-"0": 64,
+"0": 48,
 "429": 313
 },
 "excluded_citizen_only": 0,
-"failed": 377,
+"failed": 361,
 "immediate": 0,
-"interns": 3360,
-"jobs": 54880,
+"interns": 3396,
+"jobs": 55479,
 "new_alerts": 1,
-"ok": 535,
-"ran_at": "2026-12-09 06:22 ET",
-"throttled": 377,
+"ok": 551,
+"ran_at": "2026-12-09 06:36 ET",
+"throttled": 361,
 "top_boards": 407,
-"top_ok": 351,
-"tracked_intern_postings": 22550
+"top_ok": 365,
+"tracked_intern_postings": 22554
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6156,6 +6156,7 @@
 "arm|cpu devops verification": 1796376761,
 "arm|developer directx": 1796709615,
 "arm|engineer software": 1796769951,
+"ascension|analyst technology": 1796816214,
 "asml|ai computational science": 1796083678,
 "asml|ai computational science source virtual": 1796074175,
 "asml|alignment competency engineer metrology optical": 1796698850,
@@ -9458,5 +9459,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 579
+"sweep_n": 580
 }

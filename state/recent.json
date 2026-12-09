@@ -75713,5 +75713,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:955997da-eba9-4c30-a92d-554456a77a2c",
 "_ts": 1796815349
+},
+{
+"role_title": "Technology Analyst Intern",
+"company": "Ascension",
+"posted_at": "2026-12-09 06:14 ET",
+"link": "https://jobs.ascension.org/us/en/job/33927",
+"detected_at": "2026-12-09 06:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Remote in USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:28655a91-0db5-42b5-8be7-06e5f1b189cd",
+"_ts": 1796816214
 }
 ]
