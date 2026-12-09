@@ -5819,8 +5819,9 @@
 "greenhouse:hankooktireamericacorp": 18,
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
-"greenhouse:udemy": 106,
+"greenhouse:udemy": 109,
 "greenhouse:xai": 131,
+"oracle:jpmc.fa.oraclecloud.com|CX_1001": 3,
 "workable:twgai": 15,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5844,7 +5845,6 @@
 "workday:redfin|wd1|redfin_careers": 9,
 "workday:thomsonreuters|wd5|External_Career_Site": 6,
 "workday:troweprice|wd5|TRowePrice": 10,
-"workday:ukgrantt|wd3|careersgrantthornton": 1,
 "workday:unilever|wd3|Unilever_Experienced_Professionals": 6,
 "workday:unisys|wd5|External": 6,
 "workday:vhr-otsuka|wd1|RecorExternal": 6
@@ -5852,24 +5852,26 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 913,
-"duration_s": 203.3,
+"boards": 914,
+"duration_s": 200.0,
 "errors": {
-"0": 299,
-"429": 101
+"0": 294,
+"302": 1,
+"404": 1,
+"429": 46
 },
 "excluded_citizen_only": 0,
-"failed": 400,
-"immediate": 0,
-"interns": 2251,
-"jobs": 52415,
-"new_alerts": 0,
-"ok": 513,
-"ran_at": "2026-12-08 22:55 ET",
-"throttled": 400,
-"top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 22413
+"failed": 342,
+"immediate": 1,
+"interns": 2294,
+"jobs": 54334,
+"new_alerts": 1,
+"ok": 572,
+"ran_at": "2026-12-08 23:11 ET",
+"throttled": 340,
+"top_boards": 408,
+"top_ok": 392,
+"tracked_intern_postings": 22427
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7327,6 +7329,7 @@
 "insulet|august hybrid june management product": 1796182490,
 "insulet|embedded engineering january june onsite software": 1796063363,
 "insulet|management product": 1796198855,
+"insulet|quality supplier": 1796789505,
 "intact insurance specialty solutions|cybersecurity": 1796548796,
 "intact insurance specialty solutions|developer dewar hybrid software": 1796507293,
 "intact insurance specialty solutions|developer software": 1796342597,
@@ -9426,5 +9429,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 548
+"sweep_n": 549
 }

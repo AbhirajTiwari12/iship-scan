@@ -75010,5 +75010,24 @@
 "source": "feed:theoxiong",
 "id": "fd:theoxiong:oblists.com/jobs/intern-supplier-industrialization-engineer-summer-2027-lucid-motors-52663",
 "_ts": 1796788237
+},
+{
+"role_title": "Intern, Supplier Quality",
+"company": "Insulet",
+"posted_at": "2026-12-08 23:11 ET (first seen)",
+"link": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Gelang-Patah-Johor/Intern--Supplier-Quality_REQ-2026-19507-1",
+"detected_at": "2026-12-08 23:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Gelang Patah, Johor",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:insulet:insuletcareers:REQ-2026-19507",
+"_ts": 1796789505
 }
 ]
