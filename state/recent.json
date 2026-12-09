@@ -79874,5 +79874,24 @@
 "source": "icims",
 "id": "ic:careers-stifel:11510",
 "_ts": 1796852574
+},
+{
+"role_title": "Quality Engineering Intern III (Summer 2027) San Diego, CA",
+"company": "BAE Systems",
+"posted_at": "2026-12-07",
+"link": "https://zapply.jobs/l/d/phenom-bae-systems-131043BR?s=gh-internships-2027",
+"detected_at": "2026-12-09 16:48 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "San Diego, California",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/phenom-bae-systems-131043BR",
+"_ts": 1796852924
 }
 ]

@@ -5853,24 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796850159,
 "last_run": {
-"boards": 5112,
-"duration_s": 346.7,
+"boards": 914,
+"duration_s": 187.6,
 "errors": {
-"0": 16,
-"429": 1015
+"0": 35,
+"429": 304
 },
 "excluded_citizen_only": 0,
-"failed": 1031,
-"immediate": 0,
-"interns": 8895,
-"jobs": 184548,
-"new_alerts": 3,
-"ok": 4081,
-"ran_at": "2026-12-09 16:42 ET",
-"throttled": 1031,
+"failed": 339,
+"immediate": 1,
+"interns": 3516,
+"jobs": 56372,
+"new_alerts": 1,
+"ok": 575,
+"ran_at": "2026-12-09 16:48 ET",
+"throttled": 339,
 "top_boards": 407,
-"top_ok": 381,
-"tracked_intern_postings": 23040
+"top_ok": 379,
+"tracked_intern_postings": 23042
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6273,6 +6273,7 @@
 "axcelis technologies|data scientist": 1796739936,
 "axcelis technologies|engineering introduction new npi product": 1796319553,
 "badger meter|desk service": 1796166108,
+"bae systems|ca diego engineering iii quality san": 1796852924,
 "bae systems|engineering ii manufacturing": 1796274326,
 "baker hughes|ai d f generative m": 1796119799,
 "baker hughes|analyst d f m product": 1796135632,
