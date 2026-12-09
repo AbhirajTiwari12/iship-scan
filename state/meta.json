@@ -5854,23 +5854,23 @@
 "last_digest": 1796850159,
 "last_run": {
 "boards": 914,
-"duration_s": 183.6,
+"duration_s": 209.8,
 "errors": {
-"0": 50,
-"429": 315
+"0": 55,
+"429": 316
 },
 "excluded_citizen_only": 0,
-"failed": 365,
-"immediate": 2,
-"interns": 3374,
-"jobs": 55301,
-"new_alerts": 2,
-"ok": 549,
-"ran_at": "2026-12-09 16:29 ET",
-"throttled": 365,
+"failed": 371,
+"immediate": 1,
+"interns": 3353,
+"jobs": 55124,
+"new_alerts": 1,
+"ok": 543,
+"ran_at": "2026-12-09 16:35 ET",
+"throttled": 371,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 23029
+"top_ok": 361,
+"tracked_intern_postings": 23031
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8715,6 +8715,7 @@
 "rtx|1st administration avionics customer portal shift": 1796318833,
 "rtx|administrator systems": 1796274686,
 "rtx|advanced aiss engineering onsite technology": 1796839703,
+"rtx|advanced integrated management product sensors surface": 1796852155,
 "rtx|agile development engineer software": 1796254462,
 "rtx|agile development engineering onsite software": 1796331405,
 "rtx|analytics data diagnostics engine engineer": 1796628941,
