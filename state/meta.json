@@ -5853,26 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 5114,
-"duration_s": 422.3,
+"boards": 912,
+"duration_s": 186.6,
 "errors": {
-"0": 22,
-"404": 1,
-"429": 930,
-"502": 1
+"0": 45,
+"429": 287
 },
-"excluded_citizen_only": 1,
-"failed": 954,
+"excluded_citizen_only": 0,
+"failed": 332,
 "immediate": 0,
-"interns": 8977,
-"jobs": 186128,
-"new_alerts": 0,
-"ok": 4160,
-"ran_at": "2026-12-09 04:04 ET",
-"throttled": 952,
+"interns": 3493,
+"jobs": 56317,
+"new_alerts": 1,
+"ok": 580,
+"ran_at": "2026-12-09 04:11 ET",
+"throttled": 332,
 "top_boards": 407,
-"top_ok": 379,
-"tracked_intern_postings": 22505
+"top_ok": 375,
+"tracked_intern_postings": 22508
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7779,6 +7777,7 @@
 "mcwhinney real estate services|community design drc": 1796415094,
 "medpace|development software": 1796744159,
 "medpace|engineer qa software test": 1796772301,
+"medpace|information security": 1796807467,
 "medtronic|benelux business support": 1796747394,
 "meijer|chicago management retail sw": 1796229884,
 "meijer|engineering industrial labor": 1796156081,

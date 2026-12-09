@@ -75580,5 +75580,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-leidos-external-R-00197087",
 "_ts": 1796804123
+},
+{
+"role_title": "Information Security Intern",
+"company": "Medpace",
+"posted_at": "2026-12-09 03:07 ET",
+"link": "https://go.vansh.nyc/1VH",
+"detected_at": "2026-12-09 04:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Cincinnati, OH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:1011e2e9-b8dc-4e67-b3fc-1064af9640a2",
+"_ts": 1796807467
 }
 ]
