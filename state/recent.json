@@ -76321,5 +76321,43 @@
 "source": "workday",
 "id": "wd:ing:icsgblcor:REQ-10125560",
 "_ts": 1796828074
+},
+{
+"role_title": "Supplier Development Co-Op",
+"company": "Boston Dynamics",
+"posted_at": "2026-12-09 09:59 ET (first seen)",
+"link": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Development-Co-Op_R3496",
+"detected_at": "2026-12-09 09:59 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "General",
+"location": "Waltham Office (POST)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 91,
+"source": "workday",
+"id": "wd:bostondynamics:Boston_Dynamics:R3496",
+"_ts": 1796828395
+},
+{
+"role_title": "2027 Technical Operations Intern - Drug Product Pilot Plant",
+"company": "AbbVie",
+"posted_at": "2026-12-09 09:58 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017337926",
+"detected_at": "2026-12-09 09:59 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017337926",
+"_ts": 1796828395
 }
 ]
