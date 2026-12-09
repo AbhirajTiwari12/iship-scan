@@ -5818,7 +5818,7 @@
 "greenhouse:auctane": 25,
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 22,
-"greenhouse:lucidbots": 20,
+"greenhouse:lucidbots": 21,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
@@ -5852,24 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796828624,
 "last_run": {
-"boards": 912,
-"duration_s": 187.3,
+"boards": 4921,
+"duration_s": 348.3,
 "errors": {
-"0": 289,
-"429": 123
+"0": 24,
+"404": 1,
+"429": 890
 },
 "excluded_citizen_only": 1,
-"failed": 412,
+"failed": 915,
 "immediate": 0,
-"interns": 2245,
-"jobs": 51785,
+"interns": 8785,
+"jobs": 182873,
 "new_alerts": 0,
-"ok": 500,
-"ran_at": "2026-12-09 10:29 ET",
-"throttled": 412,
+"ok": 4006,
+"ran_at": "2026-12-09 10:32 ET",
+"throttled": 914,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 22658
+"top_ok": 372,
+"tracked_intern_postings": 22659
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8758,6 +8759,7 @@
 "sierra space|human spaceflight": 1796319013,
 "sierra space|manufacturing": 1796319013,
 "sierra space|operations solar": 1796319013,
+"sigma defense|1801 engineering mechanical technician": 1796830360,
 "signet jewelers|akron analyst hybrid incentive it management sap": 1796068129,
 "signet jewelers|analytics documentation improvement process sds": 1796155721,
 "signet jewelers|aws developer": 1796065580,
@@ -9493,5 +9495,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 596
+"sweep_n": 597
 }
