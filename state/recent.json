@@ -77309,5 +77309,43 @@
 "source": "oracle",
 "id": "or:emit:CX_2001:100810",
 "_ts": 1796835074
+},
+{
+"role_title": "Electrical Engineer New Grad",
+"company": "Cerebras",
+"posted_at": "2026-12-09 11:54 ET",
+"link": "https://jobs.ashbyhq.com/cerebras/1b4ca166-72a2-4af2-9910-6b3bfd61a676",
+"detected_at": "2026-12-09 11:57 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A-",
+"category": "EE/ECE",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 100,
+"source": "ashby",
+"id": "ab:cerebras:1b4ca166-72a2-4af2-9910-6b3bfd61a676",
+"_ts": 1796835450
+},
+{
+"role_title": "Intern - Software Engineer, AI User Experience",
+"company": "Rakuten International",
+"posted_at": "2026-12-09 11:57 ET (first seen)",
+"link": "https://rakuten.wd1.myworkdayjobs.com/RakutenAmericas/job/WA-Bellevue/Intern---Software-Engineer--AI-User-Experience_1033171",
+"detected_at": "2026-12-09 11:57 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "WA-Bellevue",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:rakuten:RakutenAmericas:1033171",
+"_ts": 1796835450
 }
 ]
