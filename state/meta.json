@@ -5854,23 +5854,23 @@
 "last_digest": 1796850159,
 "last_run": {
 "boards": 914,
-"duration_s": 205.0,
+"duration_s": 178.1,
 "errors": {
-"0": 36,
-"429": 314
+"0": 42,
+"429": 323
 },
 "excluded_citizen_only": 0,
-"failed": 350,
+"failed": 365,
 "immediate": 1,
-"interns": 3433,
-"jobs": 55966,
+"interns": 3424,
+"jobs": 55333,
 "new_alerts": 1,
-"ok": 564,
-"ran_at": "2026-12-09 17:17 ET",
-"throttled": 350,
+"ok": 549,
+"ran_at": "2026-12-09 17:28 ET",
+"throttled": 365,
 "top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 23071
+"top_ok": 368,
+"tracked_intern_postings": 23074
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7112,6 +7112,7 @@
 "ge healthcare|leadership management operations program": 1796407115,
 "ge vernova|1 conversion engineering power storage": 1796654248,
 "ge vernova|1 engineering services": 1796120921,
+"ge vernova|11 3 analyst category decarbonization sbti scope": 1796855323,
 "ge vernova|advanced coating fellow ge materials modeling research vernova": 1796085611,
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
@@ -9671,5 +9672,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 624
+"sweep_n": 625
 }
