@@ -74877,5 +74877,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/eightfold-lockheedmartin-996478382785",
 "_ts": 1796784083
+},
+{
+"role_title": "Supply Planning & Analytics Intern",
+"company": "HPE (University)",
+"posted_at": "2026-12-08 21:55 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213085?s=gh-internships-2027",
+"detected_at": "2026-12-08 21:55 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Sunnyvale, California, United...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213085",
+"_ts": 1796784926
 }
 ]

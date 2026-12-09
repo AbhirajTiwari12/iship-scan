@@ -5808,7 +5808,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 100,
-"ashby:cursor": 136,
+"ashby:cursor": 140,
 "ashby:limble": 23,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
@@ -5852,24 +5852,24 @@
 "last_digest": 1796776423,
 "last_run": {
 "boards": 915,
-"duration_s": 181.5,
+"duration_s": 181.8,
 "errors": {
-"0": 52,
+"0": 60,
 "404": 1,
-"429": 315
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 368,
-"immediate": 6,
-"interns": 3295,
-"jobs": 55243,
-"new_alerts": 6,
-"ok": 547,
-"ran_at": "2026-12-08 21:41 ET",
-"throttled": 367,
+"failed": 372,
+"immediate": 1,
+"interns": 3231,
+"jobs": 55116,
+"new_alerts": 1,
+"ok": 543,
+"ran_at": "2026-12-08 21:55 ET",
+"throttled": 371,
 "top_boards": 408,
-"top_ok": 355,
-"tracked_intern_postings": 22379
+"top_ok": 353,
+"tracked_intern_postings": 22382
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7223,6 +7223,7 @@
 "howmet aerospace|engineering process": 1796333162,
 "hpe university|admin ai engineer hpc hw service sw system": 1796077278,
 "hpe university|ai hpc sales specialist": 1796274326,
+"hpe university|analytics planning supply": 1796784926,
 "hpe university|associate hpe labs research": 1796355372,
 "hpe university|cloud engagement security": 1796355372,
 "hpe university|engineering systems": 1796720373,
@@ -9419,5 +9420,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 543
+"sweep_n": 544
 }
