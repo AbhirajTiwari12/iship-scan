@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 914,
-"duration_s": 194.9,
+"boards": 4923,
+"duration_s": 327.6,
 "errors": {
-"0": 46,
-"429": 286
+"0": 19,
+"429": 892
 },
 "excluded_citizen_only": 0,
-"failed": 332,
-"immediate": 0,
-"interns": 3408,
-"jobs": 56306,
-"new_alerts": 0,
-"ok": 582,
-"ran_at": "2026-12-09 03:11 ET",
-"throttled": 332,
+"failed": 911,
+"immediate": 1,
+"interns": 8785,
+"jobs": 183117,
+"new_alerts": 1,
+"ok": 4012,
+"ran_at": "2026-12-09 03:15 ET",
+"throttled": 911,
 "top_boards": 407,
-"top_ok": 375,
-"tracked_intern_postings": 22490
+"top_ok": 376,
+"tracked_intern_postings": 22496
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7589,6 +7589,7 @@
 "leidos|aviation engineer software": 1796169894,
 "leidos|chief engineer": 1796734782,
 "leidos|consulting gas": 1796403696,
+"leidos|cybersecurity": 1796804123,
 "leidos|data engineer": 1796769114,
 "leidos|delivery engineering power": 1796187932,
 "leidos|design mechanical": 1796072381,
@@ -9448,5 +9449,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 566
+"sweep_n": 567
 }
