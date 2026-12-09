@@ -74725,5 +74725,43 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:35c5a706-6256-460d-aa63-7292cf68b6a6",
 "_ts": 1796782142
+},
+{
+"role_title": "Machine Learning Research Engineer Intern - AI Agent Security",
+"company": "Samsung Research America",
+"posted_at": "2026-12-08 19:32 ET",
+"link": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8971522002",
+"detected_at": "2026-12-08 21:33 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Mountain View, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "feed:simplify",
+"id": "fd:simplify:8383d2e6-d632-42ce-a63a-7b25c42295fd",
+"_ts": 1796783606
+},
+{
+"role_title": "Computer Science/Data Engineering Intern - Datacentric Platforms and Architectures Department - Information Systems and Cyber Division",
+"company": "The Aerospace Corporation",
+"posted_at": "2026-12-07 19:00 ET",
+"link": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Computer-Science-Data-Engineering-Grad-Intern_R017436",
+"detected_at": "2026-12-08 21:33 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "El Segundo, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:simplify",
+"id": "fd:simplify:8ce759df-3cb0-40d4-b500-41dbd93e5a00",
+"_ts": 1796783606
 }
 ]

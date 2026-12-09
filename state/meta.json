@@ -5808,7 +5808,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 100,
-"ashby:cursor": 133,
+"ashby:cursor": 134,
 "ashby:limble": 23,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
@@ -5851,25 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796776423,
 "last_run": {
-"boards": 915,
-"duration_s": 189.5,
+"boards": 4924,
+"duration_s": 278.9,
 "errors": {
-"0": 43,
+"0": 33,
 "404": 1,
-"429": 305
+"429": 893
 },
 "excluded_citizen_only": 0,
-"failed": 349,
-"immediate": 0,
-"interns": 3397,
-"jobs": 55944,
-"new_alerts": 0,
-"ok": 566,
-"ran_at": "2026-12-08 21:29 ET",
-"throttled": 348,
+"failed": 927,
+"immediate": 2,
+"interns": 8623,
+"jobs": 182672,
+"new_alerts": 2,
+"ok": 3997,
+"ran_at": "2026-12-08 21:33 ET",
+"throttled": 926,
 "top_boards": 408,
-"top_ok": 375,
-"tracked_intern_postings": 22366
+"top_ok": 362,
+"tracked_intern_postings": 22368
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5950,6 +5950,7 @@
 "aerospace|analog circuit engineering power undergrad": 1796366457,
 "aerospace|analysis architectures communication engineering grad modeling": 1796377167,
 "aerospace|analysis architectures communication engineering modeling undergraduate": 1796331405,
+"aerospace|architectures computer cyber data datacentric department division engineering information platforms science systems": 1796783606,
 "aerospace|cloud engineer grad reliability site solutions": 1796662982,
 "aerospace|cloud engineer reliability site solutions undergrad": 1796296711,
 "aerospace|computer data engineering grad science": 1796781600,
@@ -8588,6 +8589,7 @@
 "samsung research internship|memory personalization": 1796693761,
 "samsung research|3d computational designer specialist": 1796757593,
 "samsung research|6g ai algorithm communication design wireless": 1796161493,
+"samsung research|agent ai engineer learning machine research security": 1796783606,
 "samsung research|agent ai engineer ml research security": 1796776423,
 "samsung research|ai research wireless": 1796254462,
 "samsung research|computational designer": 1796757593,
@@ -9411,5 +9413,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 542
+"sweep_n": 543
 }
