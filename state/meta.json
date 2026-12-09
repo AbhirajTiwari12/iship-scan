@@ -5815,11 +5815,11 @@
 "greenhouse:amca": 10,
 "greenhouse:apolloio": 28,
 "greenhouse:auctane": 21,
-"greenhouse:cribl": 13,
+"greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 18,
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
-"greenhouse:udemy": 119,
+"greenhouse:udemy": 121,
 "greenhouse:xai": 131,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "workable:twgai": 15,
@@ -5851,25 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 913,
-"duration_s": 196.9,
+"boards": 5115,
+"duration_s": 317.1,
 "errors": {
-"0": 41,
-"404": 1,
-"429": 312
+"0": 13,
+"429": 1038
 },
 "excluded_citizen_only": 0,
-"failed": 354,
+"failed": 1051,
 "immediate": 0,
-"interns": 3330,
-"jobs": 55634,
-"new_alerts": 0,
-"ok": 559,
-"ran_at": "2026-12-08 23:51 ET",
-"throttled": 353,
-"top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 22430
+"interns": 8872,
+"jobs": 184348,
+"new_alerts": 1,
+"ok": 4064,
+"ran_at": "2026-12-09 00:12 ET",
+"throttled": 1051,
+"top_boards": 407,
+"top_ok": 384,
+"tracked_intern_postings": 22432
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6906,7 +6905,7 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1796706789,
+"fedex freight|apprentice city driver": 1796793121,
 "fedex freight|apprentice driver road": 1796661254,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|data development quantitative science": 1796318833,
@@ -9428,5 +9427,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 552
+"sweep_n": 554
 }

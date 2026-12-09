@@ -75048,5 +75048,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:1da967f0-7a5b-4bb3-962b-ca1abf65a5a7",
 "_ts": 1796789903
+},
+{
+"role_title": "Driver Apprentice-City",
+"company": "FedEx Freight",
+"posted_at": "2026-12-09 00:12 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFHSGHarrisburg/Driver-Apprentice-City_RC6881",
+"detected_at": "2026-12-09 00:12 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFHSG/Harrisburg",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC6881",
+"_ts": 1796793121
 }
 ]
