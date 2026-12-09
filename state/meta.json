@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 913,
-"duration_s": 196.8,
+"boards": 5115,
+"duration_s": 314.1,
 "errors": {
-"0": 315,
-"429": 81
+"0": 33,
+"429": 1058
 },
 "excluded_citizen_only": 0,
-"failed": 396,
+"failed": 1091,
 "immediate": 1,
-"interns": 2183,
-"jobs": 52477,
+"interns": 8726,
+"jobs": 182768,
 "new_alerts": 1,
-"ok": 517,
-"ran_at": "2026-12-08 22:37 ET",
-"throttled": 396,
+"ok": 4024,
+"ran_at": "2026-12-08 22:50 ET",
+"throttled": 1091,
 "top_boards": 407,
-"top_ok": 378,
-"tracked_intern_postings": 22391
+"top_ok": 365,
+"tracked_intern_postings": 22413
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7675,6 +7675,7 @@
 "lucid motors|ai engineering it": 1796755571,
 "lucid motors|ai governance strategy": 1796755159,
 "lucid motors|ai realization strategy value": 1796754979,
+"lucid motors|engineer industrializatio n supplier": 1796788237,
 "lucid motors|engineer industrialization supplier": 1796773022,
 "lucid motors|infrastructure it": 1796152309,
 "lux aeterna|engineering ground operations software": 1796424156,
@@ -9425,5 +9426,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 547
+"sweep_n": 548
 }
