@@ -5852,23 +5852,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 913,
-"duration_s": 198.5,
+"duration_s": 196.1,
 "errors": {
-"0": 305,
-"429": 83
+"0": 53,
+"429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 388,
+"failed": 367,
 "immediate": 0,
-"interns": 2260,
-"jobs": 52705,
-"new_alerts": 0,
-"ok": 525,
-"ran_at": "2026-12-09 00:20 ET",
-"throttled": 388,
+"interns": 3280,
+"jobs": 54977,
+"new_alerts": 1,
+"ok": 546,
+"ran_at": "2026-12-09 00:38 ET",
+"throttled": 367,
 "top_boards": 407,
-"top_ok": 385,
-"tracked_intern_postings": 22433
+"top_ok": 364,
+"tracked_intern_postings": 22434
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8251,6 +8251,7 @@
 "pma companies|cyber security": 1796586270,
 "pnc bank|innovation product undergraduate": 1796507293,
 "pnc financial services|analytics data modeling": 1796693761,
+"pnc financial services|analytics data modeling undergraduate": 1796794680,
 "pnc financial services|innovation product": 1796340908,
 "pnc financial services|innovation product undergraduate": 1796336590,
 "pnc|analytics data modeling undergraduate": 1796770521,
@@ -9427,5 +9428,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 554
+"sweep_n": 555
 }

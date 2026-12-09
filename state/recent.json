@@ -75067,5 +75067,24 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC6881",
 "_ts": 1796793121
+},
+{
+"role_title": "Data, Modeling, and Analytics Undergraduate Intern",
+"company": "PNC Financial Services",
+"posted_at": "2026-12-08",
+"link": "https://zapply.jobs/l/d/workday-pnc-external-R243877?s=gh-internships-2027",
+"detected_at": "2026-12-09 00:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "NJ East Brunswick",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-pnc-external-R243877",
+"_ts": 1796794680
 }
 ]
