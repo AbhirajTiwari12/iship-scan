@@ -78240,5 +78240,43 @@
 "source": "workday",
 "id": "wd:nc:NC_Careers:JR-129851",
 "_ts": 1796841930
+},
+{
+"role_title": "Security Analyst Intern",
+"company": "Johns Hopkins Applied Physics Laboratory",
+"posted_at": "2026-12-08 16:37 ET",
+"link": "https://go.vansh.nyc/1W5",
+"detected_at": "2026-12-09 13:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Laurel, MD",
+"dc_area": "VA/MD",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "feed:vansh",
+"id": "fd:vansh:1f312634-8c4c-450e-a94f-46080559f20e",
+"_ts": 1796842334
+},
+{
+"role_title": "Data Science Intern",
+"company": "Bayesian Health",
+"posted_at": "2026-12-09 12:14 ET",
+"link": "https://go.vansh.nyc/1W6",
+"detected_at": "2026-12-09 13:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Remote | United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:ba7fab37-e53f-4de1-9619-188635c92295",
+"_ts": 1796842334
 }
 ]

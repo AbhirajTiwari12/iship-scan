@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796839509,
 "last_run": {
-"boards": 5113,
-"duration_s": 399.9,
+"boards": 913,
+"duration_s": 198.4,
 "errors": {
-"0": 28,
-"429": 987
+"0": 33,
+"429": 317
 },
 "excluded_citizen_only": 0,
-"failed": 1015,
-"immediate": 0,
-"interns": 8907,
-"jobs": 184530,
+"failed": 350,
+"immediate": 1,
+"interns": 3444,
+"jobs": 55973,
 "new_alerts": 2,
-"ok": 4098,
-"ran_at": "2026-12-09 13:45 ET",
-"throttled": 1015,
+"ok": 563,
+"ran_at": "2026-12-09 13:52 ET",
+"throttled": 350,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 22860
+"top_ok": 368,
+"tracked_intern_postings": 22862
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6326,6 +6326,7 @@
 "baxter|d pharma r": 1796748629,
 "baxter|d r": 1796776423,
 "baxter|data science": 1796774741,
+"bayesian health|data science": 1796842334,
 "bcm one|ai automation": 1796081814,
 "bdo canada|administration brandon or": 1796409284,
 "bdo canada|cornwall fr i or": 1796417967,
@@ -7518,6 +7519,7 @@
 "jm family|content digital writing": 1796256397,
 "john deere|analytics data part science student time": 1796195790,
 "johns hopkins applied physics laboratory|analyst applications bmc2 engineer isrt": 1796052998,
+"johns hopkins applied physics laboratory|analyst security": 1796842334,
 "johns hopkins applied physics laboratory|awareness decision distributed group making tactical": 1796427284,
 "johns hopkins applied physics laboratory|engineering neural": 1796774741,
 "johnson and johnson|j manufacturing": 1796245137,
