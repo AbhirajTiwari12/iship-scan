@@ -76815,5 +76815,24 @@
 "source": "ashby",
 "id": "ab:persona.ai:bc92ddf0-dbdf-4a4f-af0b-6f321005eff5",
 "_ts": 1796831534
+},
+{
+"role_title": "Radiopharmaceutical Engineering and Design - Fall Co-op",
+"company": "Bristol Myers Squibb",
+"posted_at": "2026-12-09 10:57 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609417?s=gh-internships-2027",
+"detected_at": "2026-12-09 10:57 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Indianapolis - RayzeBio - IN",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609417",
+"_ts": 1796831845
 }
 ]

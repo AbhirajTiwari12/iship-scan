@@ -5852,25 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796828624,
 "last_run": {
-"boards": 5114,
-"duration_s": 307.0,
+"boards": 912,
+"duration_s": 207.4,
 "errors": {
-"0": 28,
-"404": 1,
-"429": 1018
+"0": 39,
+"429": 303
 },
-"excluded_citizen_only": 1,
-"failed": 1047,
-"immediate": 1,
-"interns": 8852,
-"jobs": 184070,
-"new_alerts": 9,
-"ok": 4067,
-"ran_at": "2026-12-09 10:52 ET",
-"throttled": 1046,
+"excluded_citizen_only": 0,
+"failed": 342,
+"immediate": 0,
+"interns": 3440,
+"jobs": 56053,
+"new_alerts": 1,
+"ok": 570,
+"ran_at": "2026-12-09 10:57 ET",
+"throttled": 342,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 22686
+"top_ok": 372,
+"tracked_intern_postings": 22689
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6492,6 +6491,7 @@
 "bristol myers squibb|deep discovery drug foundation learning models": 1796693761,
 "bristol myers squibb|deep discovery drug foundation learning models phd": 1796694302,
 "bristol myers squibb|derived development ipsc models neuronal translational": 1796738622,
+"bristol myers squibb|design engineering radiopharmaceutical": 1796831845,
 "bristol myers squibb|discovery immunology": 1796721506,
 "bristol myers squibb|msat process support": 1796653709,
 "bristolmyerssquibb|agentic ai automation enterprise workflow": 1796770521,
