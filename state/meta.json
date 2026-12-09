@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796828624,
 "last_run": {
-"boards": 912,
-"duration_s": 207.4,
+"boards": 4920,
+"duration_s": 390.2,
 "errors": {
-"0": 39,
-"429": 303
+"0": 6,
+"429": 860
 },
 "excluded_citizen_only": 0,
-"failed": 342,
-"immediate": 0,
-"interns": 3440,
-"jobs": 56053,
-"new_alerts": 1,
-"ok": 570,
-"ran_at": "2026-12-09 10:57 ET",
-"throttled": 342,
+"failed": 866,
+"immediate": 1,
+"interns": 8916,
+"jobs": 184570,
+"new_alerts": 7,
+"ok": 4054,
+"ran_at": "2026-12-09 11:01 ET",
+"throttled": 866,
 "top_boards": 407,
-"top_ok": 372,
-"tracked_intern_postings": 22689
+"top_ok": 395,
+"tracked_intern_postings": 22702
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5899,7 +5899,7 @@
 "abbvie|design development drug phd product": 1796663989,
 "abbvie|design development drug product": 1796662982,
 "abbvie|development mrna process": 1796400464,
-"abbvie|drug operations pilot plant product technical": 1796828395,
+"abbvie|drug operations pilot plant product technical": 1796832070,
 "abbvie|external oversight partner rdqa": 1796693761,
 "abbvie|genomic medicine phd": 1796246386,
 "abbvie|masters neurobehavioral pharmacology safety": 1796668672,
@@ -6065,6 +6065,7 @@
 "american family insurance|administration mac support": 1796738622,
 "american housing|engineering software": 1796760619,
 "american institutes for research|analytics fellow financing institute medicaid policy": 1796252147,
+"american university|assistant data oma program student": 1796832070,
 "americo were in this for life|cybersecurity": 1796586270,
 "ames construction|engineering": 1796415094,
 "ametek|02745 bedford engineering ma new": 1796210988,
@@ -6413,6 +6414,7 @@
 "booz allen|computing quantum research university": 1796659820,
 "booz allen|dayton developer games oh software university": 1796747394,
 "booz allen|developer games hi honolulu software university": 1796696603,
+"booz allen|engineer systems": 1796832070,
 "bosch home comfort|ai research": 1796254462,
 "bosch|ai automation creative diablo tools": 1796058959,
 "bosch|ai automation design diablo digital tools": 1796060044,
@@ -6864,6 +6866,8 @@
 "egis|transportation": 1796133823,
 "electric power engineers|cybersecurity": 1796397156,
 "elevance health companies|behavioral health management product": 1796507293,
+"elevance health|analytics clinical graduate": 1796832070,
+"elevance health|analytics clinical undergraduate": 1796832070,
 "elevance health|behavioral health management product": 1796331405,
 "elevance health|engineering graduate": 1796421610,
 "elevance health|engineering undergraduate": 1796421610,
@@ -8369,6 +8373,7 @@
 "pvh|business calvin controller hilfiger klein tommy": 1796492340,
 "qts data centers|devops engineering software": 1796207605,
 "qts|analytics delivery process team technology": 1796134482,
+"qts|development product software": 1796832070,
 "qts|devops engineering software": 1796134482,
 "qualcomm|embedded engineer hardware python systems": 1796709615,
 "qualitest|ai center data excellence": 1796256397,
@@ -9018,6 +9023,7 @@
 "synopsys|engineering technical": 1796166684,
 "synthomer|engineering": 1796267862,
 "systems engineering|information technology": 1796415094,
+"systems planning and analysis|ai developer full stack": 1796832070,
 "systems planning and analysis|software ui ux": 1796667672,
 "t d williamson|engineering": 1796437931,
 "t mobile|ai data engineering intelligence software": 1796402224,
@@ -9512,5 +9518,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 598
+"sweep_n": 599
 }
