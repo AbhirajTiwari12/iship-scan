@@ -74193,5 +74193,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:ab7db137-6bfb-44c8-b942-65fa917594d7",
 "_ts": 1796774741
+},
+{
+"role_title": "Intern",
+"company": "Sila Nanotechnologies",
+"posted_at": "2026-12-08 19:08 ET",
+"link": "https://job-boards.greenhouse.io/silananotechnologies/jobs/8454183",
+"detected_at": "2026-12-08 19:09 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Alameda, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "greenhouse",
+"id": "gh:silananotechnologies:8454183",
+"_ts": 1796774975
 }
 ]

@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796769114,
 "last_run": {
-"boards": 913,
-"duration_s": 187.8,
+"boards": 4922,
+"duration_s": 309.5,
 "errors": {
-"0": 43,
-"429": 317
+"0": 38,
+"429": 890
 },
-"excluded_citizen_only": 1,
-"failed": 360,
-"immediate": 9,
-"interns": 3246,
-"jobs": 55438,
-"new_alerts": 16,
-"ok": 553,
-"ran_at": "2026-12-08 19:05 ET",
-"throttled": 360,
+"excluded_citizen_only": 0,
+"failed": 928,
+"immediate": 0,
+"interns": 8664,
+"jobs": 182563,
+"new_alerts": 1,
+"ok": 3994,
+"ran_at": "2026-12-08 19:09 ET",
+"throttled": 928,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 22282
+"top_ok": 363,
+"tracked_intern_postings": 22284
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8666,6 +8666,7 @@
 "signet jewelers|information security": 1796065580,
 "signetjewelers|aws developer": 1796083678,
 "signetjewelers|developer": 1796083678,
+"sila nanotechnologies|": 1796774975,
 "sima ai|cad design methodologies vlsi": 1796342597,
 "simmons bank|investment round services year": 1796463656,
 "simons foundation|art magazine quanta": 1796100942,
@@ -9381,5 +9382,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 532
+"sweep_n": 533
 }
