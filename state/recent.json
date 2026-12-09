@@ -78183,5 +78183,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-zoetis-zoetis-JR00022126",
 "_ts": 1796841152
+},
+{
+"role_title": "2027 QTAS (Quantitative, Translational & ADME Sciences) Intern (PhD)",
+"company": "AbbVie",
+"posted_at": "2026-12-09 13:43 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017347686",
+"detected_at": "2026-12-09 13:42 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "South San Francisco, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 26,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017347686",
+"_ts": 1796841736
 }
 ]
