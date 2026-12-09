@@ -74269,5 +74269,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/amazon-f3c67447-d6b9-456e-adf6-e08b7fd66e22",
 "_ts": 1796775881
+},
+{
+"role_title": "Intern - Hardware Technical Project Management",
+"company": "RAVE Aerospace",
+"posted_at": "2026-12-09",
+"link": "https://apply.workable.com/j/94E5006A83",
+"detected_at": "2026-12-08 19:27 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "Brea, California, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workable",
+"id": "wk:raveaerospace:94E5006A83",
+"_ts": 1796776076
+},
+{
+"role_title": "Intern - Software Release Management",
+"company": "RAVE Aerospace",
+"posted_at": "2026-12-09",
+"link": "https://apply.workable.com/j/8991373FD4",
+"detected_at": "2026-12-08 19:27 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Brea, California, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workable",
+"id": "wk:raveaerospace:8991373FD4",
+"_ts": 1796776076
 }
 ]

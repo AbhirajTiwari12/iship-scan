@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796769114,
 "last_run": {
-"boards": 913,
-"duration_s": 191.8,
+"boards": 5115,
+"duration_s": 343.8,
 "errors": {
-"0": 222,
-"429": 134
+"0": 29,
+"429": 1063
 },
 "excluded_citizen_only": 0,
-"failed": 356,
-"immediate": 2,
-"interns": 3193,
-"jobs": 54963,
-"new_alerts": 3,
-"ok": 557,
-"ran_at": "2026-12-08 19:24 ET",
-"throttled": 356,
+"failed": 1092,
+"immediate": 0,
+"interns": 8727,
+"jobs": 183244,
+"new_alerts": 2,
+"ok": 4023,
+"ran_at": "2026-12-08 19:27 ET",
+"throttled": 1092,
 "top_boards": 407,
-"top_ok": 379,
-"tracked_intern_postings": 22294
+"top_ok": 369,
+"tracked_intern_postings": 22299
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8317,7 +8317,9 @@
 "rave aerospace|engineering qualification": 1796664709,
 "rave aerospace|engineering software": 1796693761,
 "rave aerospace|experience passenger": 1796666470,
+"rave aerospace|hardware management project technical": 1796776076,
 "rave aerospace|management product": 1796760619,
+"rave aerospace|management release software": 1796776076,
 "rave aerospace|program support": 1796693761,
 "raveaerospace|automation engineering software test": 1796695995,
 "raveaerospace|engineering software": 1796695995,
@@ -9386,5 +9388,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 533
+"sweep_n": 534
 }
