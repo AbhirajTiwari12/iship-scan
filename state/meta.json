@@ -5807,10 +5807,10 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 112,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 113,
 "ashby:cursor": 141,
 "ashby:lendable": 11,
-"ashby:limble": 25,
+"ashby:limble": 26,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
 "greenhouse:amca": 14,
@@ -5823,7 +5823,7 @@
 "greenhouse:shein": 36,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
-"rippling:citylogix": 2,
+"rippling:citylogix": 3,
 "workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5853,25 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796844701,
 "last_run": {
-"boards": 914,
-"duration_s": 194.8,
+"boards": 5115,
+"duration_s": 291.1,
 "errors": {
-"0": 53,
-"404": 1,
-"429": 290
+"0": 19,
+"404": 3,
+"429": 1037
 },
 "excluded_citizen_only": 0,
-"failed": 344,
-"immediate": 2,
-"interns": 3452,
-"jobs": 55947,
-"new_alerts": 2,
-"ok": 570,
-"ran_at": "2026-12-09 14:41 ET",
-"throttled": 343,
+"failed": 1059,
+"immediate": 1,
+"interns": 8887,
+"jobs": 183729,
+"new_alerts": 4,
+"ok": 4056,
+"ran_at": "2026-12-09 14:44 ET",
+"throttled": 1056,
 "top_boards": 407,
-"top_ok": 360,
-"tracked_intern_postings": 22893
+"top_ok": 379,
+"tracked_intern_postings": 22899
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7323,6 +7323,7 @@
 "hunton|automation building engineer graphics system": 1796202102,
 "huron|contact florida it onsite opportunity pensacola support": 1796712206,
 "hy vee|design instructional": 1796305108,
+"hypercubic|backend engineer founding software": 1796845493,
 "hyperquake|design experiences": 1796507293,
 "hyundai motor|adas engineer software": 1796340908,
 "hyundai motor|app mobile validation": 1796421610,
@@ -8026,7 +8027,7 @@
 "moog|engineering quality": 1796507293,
 "moog|engineering systems": 1796697135,
 "moog|manufacturing": 1796154318,
-"morgan stanley|": 1796844701,
+"morgan stanley|": 1796845493,
 "morningstar|": 1796156081,
 "morningstar|design": 1796151949,
 "morningstar|design link partner": 1796156563,
@@ -8998,6 +8999,7 @@
 "state of north carolina|boatingbuilding": 1796657833,
 "state of north carolina|camp family programs": 1796661254,
 "state of north carolina|clerk deputy part time": 1796055578,
+"state of north carolina|collections communicating history importance natural": 1796845493,
 "state of north carolina|collections conservation": 1796841930,
 "state of north carolina|collections dinolab secu": 1796659408,
 "state of north carolina|colonial digital exhibits history nc on research": 1796657833,
@@ -9496,6 +9498,7 @@
 "wolf trap foundation for the performing arts|33108 information technology": 1796507293,
 "wolverine world wide|ceo championed digital marketing": 1796654248,
 "wonderful|administration csr healthcare": 1796661254,
+"wonderful|family scholar wellness wonderful": 1796845493,
 "wonderful|high scholar school success wonderful": 1796764683,
 "wonder|analysis data engineer process": 1796738812,
 "woodmenlife|engineer software": 1796415094,
@@ -9595,5 +9598,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 613
+"sweep_n": 614
 }
