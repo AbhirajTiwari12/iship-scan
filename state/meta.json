@@ -5853,24 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796850159,
 "last_run": {
-"boards": 914,
-"duration_s": 205.4,
+"boards": 5113,
+"duration_s": 338.9,
 "errors": {
-"0": 32,
-"429": 319
+"0": 48,
+"429": 1011
 },
 "excluded_citizen_only": 0,
-"failed": 351,
+"failed": 1059,
 "immediate": 1,
-"interns": 3471,
-"jobs": 55929,
-"new_alerts": 1,
-"ok": 563,
-"ran_at": "2026-12-09 17:07 ET",
-"throttled": 351,
+"interns": 8806,
+"jobs": 183519,
+"new_alerts": 4,
+"ok": 4054,
+"ran_at": "2026-12-09 17:11 ET",
+"throttled": 1059,
 "top_boards": 407,
-"top_ok": 376,
-"tracked_intern_postings": 23058
+"top_ok": 348,
+"tracked_intern_postings": 23070
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6362,6 +6362,8 @@
 "beumer|engineer mechanical": 1796412796,
 "bge|beach development land palm site west": 1796763270,
 "bioagilytix|research scientific": 1796131086,
+"biogen|audit it sox": 1796854286,
+"biogen|biostatistics": 1796854286,
 "biomed realty|analytics diego hr human resources san systems": 1796693761,
 "biomed realty|asset cambridge investments management": 1796693761,
 "biomed realty|asset diego investments management san": 1796693761,
@@ -6509,6 +6511,7 @@
 "bristol myers squibb|assessment biology combination discovery quantitative target": 1796738622,
 "bristol myers squibb|based biomarkers blood cns epigenetic relevance undergraduate": 1796738622,
 "bristol myers squibb|binding computational genetics proteins rna splicing": 1796739756,
+"bristol myers squibb|bioanalytical medicine precision sciences translational undergraduate": 1796854286,
 "bristol myers squibb|bioinformatics computational genomics": 1796721506,
 "bristol myers squibb|biology discovery immunology neuroscience": 1796738622,
 "bristol myers squibb|biomarker discovery neuroscience or translational": 1796738622,
@@ -8694,6 +8697,7 @@
 "rocket mortgage|philanthropy research": 1796318833,
 "rocket mortgage|print technician": 1796223662,
 "rocket mortgage|servicing": 1796144546,
+"rockwell automation|analyst consulting lcs": 1796854286,
 "rockwell automation|dec embedded engineer jun software": 1796551930,
 "rockwell automation|design engineer mechanical": 1796014788,
 "rockwell automation|development firmware software test": 1796318833,
@@ -9667,5 +9671,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 623
+"sweep_n": 624
 }
