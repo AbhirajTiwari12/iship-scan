@@ -79969,5 +79969,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/eightfold-eaton-687240714828",
 "_ts": 1796853458
+},
+{
+"role_title": "Systems Engineering Intern",
+"company": "KLA Corporation",
+"posted_at": "2026-12-09 17:01 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/Systems-Engineering-Intern_2643794-1",
+"detected_at": "2026-12-09 17:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Milpitas, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:kla:search:2643794",
+"_ts": 1796853660
 }
 ]
