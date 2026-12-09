@@ -5853,24 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796850159,
 "last_run": {
-"boards": 914,
-"duration_s": 209.8,
+"boards": 5112,
+"duration_s": 346.7,
 "errors": {
-"0": 55,
-"429": 316
+"0": 16,
+"429": 1015
 },
 "excluded_citizen_only": 0,
-"failed": 371,
-"immediate": 1,
-"interns": 3353,
-"jobs": 55124,
-"new_alerts": 1,
-"ok": 543,
-"ran_at": "2026-12-09 16:35 ET",
-"throttled": 371,
+"failed": 1031,
+"immediate": 0,
+"interns": 8895,
+"jobs": 184548,
+"new_alerts": 3,
+"ok": 4081,
+"ran_at": "2026-12-09 16:42 ET",
+"throttled": 1031,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 23031
+"top_ok": 381,
+"tracked_intern_postings": 23040
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7350,6 +7350,7 @@
 "hyundai|design hdca integrated solutions": 1796232149,
 "i 3 corps|engineering software": 1796402224,
 "i3 corps|engineering software": 1796507293,
+"icapital network|ai": 1796852574,
 "icapital network|analytics data engineering governance": 1796661864,
 "icapital network|assurance quality": 1796693761,
 "icapital network|business solutions": 1796826425,
@@ -8871,6 +8872,7 @@
 "sharkninja|development january june product shark to": 1796737092,
 "sharkninja|development product": 1796745706,
 "shaw industries|chemistry": 1796319553,
+"shell|engineering operators power student": 1796852574,
 "shell|meteorology": 1796811255,
 "sherwin williams|architectural brecksville d gsc lab oh paint r": 1796154718,
 "shield ai|5815 engineering software": 1796152489,
@@ -9114,6 +9116,7 @@
 "stcu|community engagement": 1796847987,
 "stevens capital management|developer": 1796507293,
 "stifel|1919 investment team": 1796149432,
+"stifel|analyst data": 1796852574,
 "stryker|arizona engineering mechanical": 1796764459,
 "stryker|city columbia d engineer r": 1796342045,
 "stryker|d engineering r": 1796331405,
@@ -9656,5 +9659,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 621
+"sweep_n": 622
 }
