@@ -74611,5 +74611,43 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers2:2604989",
 "_ts": 1796780941
+},
+{
+"role_title": "2027 Data Engineer Undergrad Intern",
+"company": "Aerospace Corporation",
+"posted_at": "2026-12-08 21:00 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-aero-external-R017396?s=gh-internships-2027",
+"detected_at": "2026-12-08 21:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Chantilly, VA",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 88,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-aero-external-R017396",
+"_ts": 1796781600
+},
+{
+"role_title": "2027 Computer Science/Data Engineering Grad Intern",
+"company": "Aerospace Corporation",
+"posted_at": "2026-12-08 21:00 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-aero-external-R017436?s=gh-internships-2027",
+"detected_at": "2026-12-08 21:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "El Segundo, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-aero-external-R017436",
+"_ts": 1796781600
 }
 ]

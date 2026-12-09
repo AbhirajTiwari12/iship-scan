@@ -5808,12 +5808,12 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 100,
-"ashby:cursor": 124,
+"ashby:cursor": 125,
 "ashby:limble": 23,
-"ashby:the-robotics-company": 23,
+"ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
 "greenhouse:amca": 10,
-"greenhouse:apolloio": 27,
+"greenhouse:apolloio": 28,
 "greenhouse:auctane": 21,
 "greenhouse:cribl": 10,
 "greenhouse:hankooktireamericacorp": 18,
@@ -5851,24 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796776423,
 "last_run": {
-"boards": 912,
-"duration_s": 198.8,
+"boards": 915,
+"duration_s": 207.0,
 "errors": {
-"0": 49,
-"429": 313
+"0": 50,
+"404": 1,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 362,
-"immediate": 1,
-"interns": 3310,
-"jobs": 55520,
-"new_alerts": 1,
-"ok": 550,
-"ran_at": "2026-12-08 20:49 ET",
+"failed": 363,
+"immediate": 2,
+"interns": 3251,
+"jobs": 55589,
+"new_alerts": 2,
+"ok": 552,
+"ran_at": "2026-12-08 21:00 ET",
 "throttled": 362,
-"top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 22348
+"top_boards": 408,
+"top_ok": 363,
+"tracked_intern_postings": 22356
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5951,9 +5952,11 @@
 "aerospace|analysis architectures communication engineering modeling undergraduate": 1796331405,
 "aerospace|cloud engineer grad reliability site solutions": 1796662982,
 "aerospace|cloud engineer reliability site solutions undergrad": 1796296711,
+"aerospace|computer data engineering grad science": 1796781600,
 "aerospace|cyber defensive operations undergrad": 1796258097,
 "aerospace|data engineer": 1796083678,
 "aerospace|data engineer grad": 1796076870,
+"aerospace|data engineer undergrad": 1796781600,
 "aerospace|effects electromagnetic environmental undergrad": 1796738622,
 "aerospace|engineering frequency grad radio rf spectrum": 1796377167,
 "aerospace|formal graduate methods researcher": 1796251788,
@@ -9404,5 +9407,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 539
+"sweep_n": 540
 }
