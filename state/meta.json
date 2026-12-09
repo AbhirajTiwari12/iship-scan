@@ -5854,23 +5854,23 @@
 "last_digest": 1796844701,
 "last_run": {
 "boards": 915,
-"duration_s": 212.1,
+"duration_s": 189.8,
 "errors": {
-"0": 293,
-"429": 103
+"0": 57,
+"429": 305
 },
-"excluded_citizen_only": 0,
-"failed": 396,
-"immediate": 1,
-"interns": 2221,
-"jobs": 52380,
-"new_alerts": 1,
-"ok": 519,
-"ran_at": "2026-12-09 15:31 ET",
-"throttled": 396,
+"excluded_citizen_only": 1,
+"failed": 362,
+"immediate": 0,
+"interns": 3437,
+"jobs": 55486,
+"new_alerts": 0,
+"ok": 553,
+"ran_at": "2026-12-09 15:35 ET",
+"throttled": 362,
 "top_boards": 407,
-"top_ok": 383,
-"tracked_intern_postings": 22957
+"top_ok": 366,
+"tracked_intern_postings": 22962
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6100,6 +6100,7 @@
 "analog devices|design engineer evaluation": 1796328680,
 "analog devices|design jan june pcb": 1796693761,
 "analog devices|design pcb": 1796693761,
+"analog devices|engineering manufacturing test": 1796848501,
 "analog devices|engineering test": 1796659408,
 "analysis|boston data date master s science start": 1796415094,
 "analysis|data science": 1796265476,
