@@ -5852,23 +5852,23 @@
 "last_digest": 1796776423,
 "last_run": {
 "boards": 912,
-"duration_s": 193.5,
+"duration_s": 198.8,
 "errors": {
-"0": 44,
-"429": 311
+"0": 49,
+"429": 313
 },
 "excluded_citizen_only": 0,
-"failed": 355,
-"immediate": 0,
-"interns": 3321,
-"jobs": 55677,
+"failed": 362,
+"immediate": 1,
+"interns": 3310,
+"jobs": 55520,
 "new_alerts": 1,
-"ok": 557,
-"ran_at": "2026-12-08 20:45 ET",
-"throttled": 355,
+"ok": 550,
+"ran_at": "2026-12-08 20:49 ET",
+"throttled": 362,
 "top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 22345
+"top_ok": 365,
+"tracked_intern_postings": 22348
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7718,6 +7718,7 @@
 "marvell|bs design digital ic": 1796283542,
 "marvell|bs design hardware verification": 1796317106,
 "marvell|bs design rtl": 1796664709,
+"marvell|bs engineer learning machine ms": 1796780941,
 "marvell|bs reliability": 1796141278,
 "marvell|bs sta synthesis": 1796670103,
 "marvell|design hardware verification": 1796340908,
