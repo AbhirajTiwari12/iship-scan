@@ -5808,7 +5808,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 100,
-"ashby:cursor": 125,
+"ashby:cursor": 126,
 "ashby:limble": 23,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
@@ -5851,25 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796776423,
 "last_run": {
-"boards": 915,
-"duration_s": 207.0,
+"boards": 4924,
+"duration_s": 313.5,
 "errors": {
-"0": 50,
+"0": 22,
 "404": 1,
-"429": 312
+"429": 882
 },
 "excluded_citizen_only": 0,
-"failed": 363,
+"failed": 905,
 "immediate": 2,
-"interns": 3251,
-"jobs": 55589,
+"interns": 8792,
+"jobs": 183404,
 "new_alerts": 2,
-"ok": 552,
-"ran_at": "2026-12-08 21:00 ET",
-"throttled": 362,
+"ok": 4019,
+"ran_at": "2026-12-08 21:03 ET",
+"throttled": 904,
 "top_boards": 408,
-"top_ok": 363,
-"tracked_intern_postings": 22356
+"top_ok": 375,
+"tracked_intern_postings": 22360
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7490,6 +7490,7 @@
 "kion|engineering mechanical": 1796049988,
 "kla|agentic ai engineering evaluation ml model scalability": 1796657215,
 "kla|ai analytics engineering robotics": 1796073224,
+"kla|ai analytics installation modernization opex systems": 1796781823,
 "kla|ai bonding induced informed learning machine modeling overlay physics shape wafer": 1796347215,
 "kla|ai engineering learning machine multiple teams": 1796661254,
 "kla|ai informed learning machine modeling physics shape wafer": 1796340908,
@@ -7498,6 +7499,7 @@
 "kla|application engineer software": 1796291507,
 "kla|chain network optimization supply": 1796491001,
 "kla|development engineer product": 1796185524,
+"kla|development lks npi products training": 1796781823,
 "kla|digital electron microscopy scanning twin": 1796347215,
 "kla|electrical engineer": 1796693761,
 "kla|electrical engineering": 1796669883,
@@ -9407,5 +9409,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 540
+"sweep_n": 541
 }

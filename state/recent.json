@@ -74649,5 +74649,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-aero-external-R017436",
 "_ts": 1796781600
+},
+{
+"role_title": "LKS Training Development Intern - NPI Products",
+"company": "KLA",
+"posted_at": "2026-12-08 21:03 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Phoenix-AZ/LKS-Training-Development-Intern---NPI-Products_2643692",
+"detected_at": "2026-12-08 21:03 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Phoenix, AZ",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:kla:UR:2643692",
+"_ts": 1796781823
+},
+{
+"role_title": "Installation OpEx Intern - Systems Modernization & AI Analytics",
+"company": "KLA",
+"posted_at": "2026-12-08 21:03 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Installation-OpEx-Intern---Systems-Modernization---AI-Analytics_2643745",
+"detected_at": "2026-12-08 21:03 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Ann Arbor, MI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:kla:UR:2643745",
+"_ts": 1796781823
 }
 ]
