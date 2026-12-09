@@ -78050,5 +78050,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/eightfold-micron-45501731",
 "_ts": 1796839509
+},
+{
+"role_title": "Advanced Technology AISS Engineering Intern (Summer 2027) (Onsite)",
+"company": "RTX",
+"posted_at": "2026-12-09 13:08 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893750?s=gh-internships-2027",
+"detected_at": "2026-12-09 13:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "MA-TEWKSBURY-TB2",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893750",
+"_ts": 1796839703
 }
 ]
