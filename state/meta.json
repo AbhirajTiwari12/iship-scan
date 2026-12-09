@@ -5823,7 +5823,7 @@
 "greenhouse:udemy": 121,
 "greenhouse:xai": 131,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
-"workable:twgai": 16,
+"workable:twgai": 17,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5852,24 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796817773,
 "last_run": {
-"boards": 912,
-"duration_s": 193.0,
+"boards": 4921,
+"duration_s": 325.7,
 "errors": {
-"0": 50,
-"429": 311
+"0": 45,
+"404": 1,
+"429": 889
 },
 "excluded_citizen_only": 0,
-"failed": 361,
-"immediate": 0,
-"interns": 3386,
-"jobs": 55521,
-"new_alerts": 0,
-"ok": 551,
-"ran_at": "2026-12-09 07:08 ET",
-"throttled": 361,
+"failed": 935,
+"immediate": 1,
+"interns": 8685,
+"jobs": 182205,
+"new_alerts": 1,
+"ok": 3986,
+"ran_at": "2026-12-09 07:11 ET",
+"throttled": 934,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 22569
+"top_ok": 350,
+"tracked_intern_postings": 22570
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6887,6 +6888,7 @@
 "equifax|engineer process": 1796068667,
 "erac|management product": 1796084464,
 "ericsson|cybersecurity": 1796247509,
+"ericsson|engineer integration": 1796818312,
 "erm|environmental health safety": 1796388455,
 "esri|arcgis engineering product": 1796195790,
 "esri|design product": 1796244098,
@@ -9463,5 +9465,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 582
+"sweep_n": 583
 }

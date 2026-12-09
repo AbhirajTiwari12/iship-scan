@@ -75827,5 +75827,24 @@
 "source": "oracle",
 "id": "or:ehpv:CX_1:28752",
 "_ts": 1796817773
+},
+{
+"role_title": "Integration Engineer Intern",
+"company": "Ericsson",
+"posted_at": "2026-12-07 16:30 ET",
+"link": "https://go.vansh.nyc/1VK",
+"detected_at": "2026-12-09 07:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Plano, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "feed:vansh",
+"id": "fd:vansh:83e4a30f-b01b-4a09-9a71-9b47b8fd5b68",
+"_ts": 1796818312
 }
 ]
