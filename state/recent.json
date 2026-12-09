@@ -79589,5 +79589,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-14126",
 "_ts": 1796849811
+},
+{
+"role_title": "Pharmacist Intern",
+"company": "Kroger",
+"posted_at": "2026-12-09 16:02 ET (first seen)",
+"link": "https://zapply.jobs/l/d/oracle-kroger-261270?s=gh-internships-2027",
+"detected_at": "2026-12-09 16:02 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Portland, OR, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-261270",
+"_ts": 1796850159
 }
 ]

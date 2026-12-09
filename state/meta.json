@@ -5852,28 +5852,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796844701,
+"last_digest": 1796850159,
 "last_run": {
-"boards": 4923,
-"duration_s": 343.7,
+"boards": 914,
+"duration_s": 196.3,
 "errors": {
-"0": 21,
-"404": 3,
-"429": 872,
-"504": 1
+"0": 59,
+"429": 331
 },
 "excluded_citizen_only": 0,
-"failed": 897,
-"immediate": 2,
-"interns": 8873,
-"jobs": 183579,
-"new_alerts": 2,
-"ok": 4026,
-"ran_at": "2026-12-09 15:56 ET",
-"throttled": 893,
+"failed": 390,
+"immediate": 0,
+"interns": 3322,
+"jobs": 54494,
+"new_alerts": 1,
+"ok": 524,
+"ran_at": "2026-12-09 16:02 ET",
+"throttled": 390,
 "top_boards": 407,
-"top_ok": 376,
-"tracked_intern_postings": 22994
+"top_ok": 352,
+"tracked_intern_postings": 22995
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7648,6 +7646,7 @@
 "kroger|dayton pharmacy": 1796763473,
 "kroger|graduate pharmacist pharmacy": 1796327609,
 "kroger|kentucky northern pharmacy": 1796763473,
+"kroger|pharmacist": 1796850159,
 "kroger|pharmacist pharmacy": 1796779409,
 "kroger|pharmacist pharmacy student": 1796136965,
 "kroger|pharmacy": 1796761722,
