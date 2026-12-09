@@ -75618,5 +75618,43 @@
 "source": "workday",
 "id": "wd:philips:jobs-and-careers:596534",
 "_ts": 1796811003
+},
+{
+"role_title": "Molding Intern: Automated vision for molding",
+"company": "Philips",
+"posted_at": "2026-12-09 05:14 ET (first seen)",
+"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Drachten/Molding-Intern--Automated-vision-for-molding_596592",
+"detected_at": "2026-12-09 05:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Drachten",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "workday",
+"id": "wd:philips:jobs-and-careers:596592",
+"_ts": 1796811255
+},
+{
+"role_title": "Meteorology Intern",
+"company": "Shell",
+"posted_at": "2026-12-09 05:14 ET (first seen)",
+"link": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---One-Thousand-Main/Intern_R216223",
+"detected_at": "2026-12-09 05:14 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Texas - Houston - One Thousand Main",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:shell:ShellCareers:R216223",
+"_ts": 1796811255
 }
 ]

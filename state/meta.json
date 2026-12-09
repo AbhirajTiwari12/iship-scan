@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 912,
-"duration_s": 235.7,
+"boards": 4920,
+"duration_s": 317.3,
 "errors": {
-"0": 43,
-"429": 291
+"0": 2,
+"429": 867
 },
 "excluded_citizen_only": 0,
-"failed": 334,
+"failed": 869,
 "immediate": 1,
-"interns": 3471,
-"jobs": 56350,
-"new_alerts": 1,
-"ok": 578,
-"ran_at": "2026-12-09 05:10 ET",
-"throttled": 334,
+"interns": 8946,
+"jobs": 184473,
+"new_alerts": 2,
+"ok": 4051,
+"ran_at": "2026-12-09 05:14 ET",
+"throttled": 869,
 "top_boards": 407,
-"top_ok": 378,
-"tracked_intern_postings": 22526
+"top_ok": 401,
+"tracked_intern_postings": 22529
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8236,6 +8236,7 @@
 "philips|all genders planning site": 1796725941,
 "philips|apprentice d r": 1796091630,
 "philips|at ct ra suzhou": 1796283117,
+"philips|automated molding vision": 1796811255,
 "philips|bedford ma operations service": 1796598017,
 "philips|biotechnology chemistry costa microbiology philips program rica": 1796695995,
 "philips|cambridge digital ma marketing": 1796343124,
@@ -8699,6 +8700,7 @@
 "sharkninja|development january june product shark to": 1796737092,
 "sharkninja|development product": 1796745706,
 "shaw industries|chemistry": 1796319553,
+"shell|meteorology": 1796811255,
 "sherwin williams|architectural brecksville d gsc lab oh paint r": 1796154718,
 "shield ai|5815 engineering software": 1796152489,
 "shield ai|6342 engineering hardware software test": 1796232149,
@@ -9453,5 +9455,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 574
+"sweep_n": 575
 }
