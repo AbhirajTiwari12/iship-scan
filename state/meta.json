@@ -5817,7 +5817,7 @@
 "greenhouse:apolloio": 28,
 "greenhouse:auctane": 25,
 "greenhouse:cribl": 14,
-"greenhouse:hankooktireamericacorp": 19,
+"greenhouse:hankooktireamericacorp": 20,
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
@@ -5853,23 +5853,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 912,
-"duration_s": 207.9,
+"duration_s": 189.7,
 "errors": {
-"0": 52,
-"429": 309
+"0": 64,
+"429": 313
 },
 "excluded_citizen_only": 0,
-"failed": 361,
+"failed": 377,
 "immediate": 0,
-"interns": 3427,
-"jobs": 55422,
-"new_alerts": 0,
-"ok": 551,
-"ran_at": "2026-12-09 06:10 ET",
-"throttled": 361,
+"interns": 3360,
+"jobs": 54880,
+"new_alerts": 1,
+"ok": 535,
+"ran_at": "2026-12-09 06:22 ET",
+"throttled": 377,
 "top_boards": 407,
-"top_ok": 356,
-"tracked_intern_postings": 22548
+"top_ok": 351,
+"tracked_intern_postings": 22550
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9084,6 +9084,7 @@
 "tokio marine services|information technology": 1796141278,
 "tolmar careers|analytics data digital mf onsite transformation": 1796415094,
 "tolmar|analytics data digital mf transformation": 1796421610,
+"tools for humanity|engineering fellow software": 1796815349,
 "torch technologies|electrical engineer": 1796693761,
 "torch technologies|electrical engineering": 1796693761,
 "torch technologies|electrical engineering interns only returning": 1796670103,
@@ -9457,5 +9458,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 578
+"sweep_n": 579
 }

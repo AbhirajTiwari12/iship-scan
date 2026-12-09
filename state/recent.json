@@ -75694,5 +75694,24 @@
 "source": "workday",
 "id": "wd:amat:External:R2634014",
 "_ts": 1796814087
+},
+{
+"role_title": "Software Engineering Fellow",
+"company": "Tools for Humanity",
+"posted_at": "2026-12-09 06:17 ET",
+"link": "https://go.vansh.nyc/1VJ",
+"detected_at": "2026-12-09 06:22 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "San Francisco, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:955997da-eba9-4c30-a92d-554456a77a2c",
+"_ts": 1796815349
 }
 ]
