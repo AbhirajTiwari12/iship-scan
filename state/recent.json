@@ -76967,5 +76967,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:f50e3cfd-df5c-4bc2-9567-4e34542494a6",
 "_ts": 1796832070
+},
+{
+"role_title": "2027 Summer Intern - Research and Development - Computational Materials Science: Continuum Scales and Materials Discovery",
+"company": "General Motors",
+"posted_at": "2026-12-09 11:11 ET (first seen)",
+"link": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Computational-Materials-Science--Continuum-Scales-and-Materials-Discovery_JR-202621642",
+"detected_at": "2026-12-09 11:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Warren, Michigan, United States of America",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:generalmotors:Careers_GM:JR-202621642",
+"_ts": 1796832663
+},
+{
+"role_title": "2027 Summer Intern - Research and Development - Connected Experience and Agentic Systems Research",
+"company": "General Motors",
+"posted_at": "2026-12-09 11:11 ET (first seen)",
+"link": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Research-and-Development---Connected-Experience-and-Agentic-Systems-Research_JR-202624575",
+"detected_at": "2026-12-09 11:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Warren, Michigan, United States of America",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:generalmotors:Careers_GM:JR-202624575",
+"_ts": 1796832663
 }
 ]
