@@ -5821,7 +5821,8 @@
 "greenhouse:lucidbots": 18,
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
-"greenhouse:xai": 139,
+"greenhouse:xai": 140,
+"icims:careers-kingfisher2.icims.com": 1,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
@@ -5852,25 +5853,26 @@
 "fails_v": 2,
 "last_digest": 1796823108,
 "last_run": {
-"boards": 914,
-"duration_s": 206.0,
+"boards": 4922,
+"duration_s": 304.2,
 "errors": {
-"0": 52,
+"0": 32,
 "404": 1,
-"429": 304
+"429": 911,
+"502": 1
 },
 "excluded_citizen_only": 0,
-"failed": 357,
-"immediate": 1,
-"interns": 3388,
-"jobs": 55670,
-"new_alerts": 1,
-"ok": 557,
-"ran_at": "2026-12-09 09:32 ET",
-"throttled": 356,
+"failed": 945,
+"immediate": 0,
+"interns": 8720,
+"jobs": 182263,
+"new_alerts": 2,
+"ok": 3977,
+"ran_at": "2026-12-09 09:35 ET",
+"throttled": 943,
 "top_boards": 408,
-"top_ok": 369,
-"tracked_intern_postings": 22608
+"top_ok": 363,
+"tracked_intern_postings": 22610
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9236,6 +9238,8 @@
 "valmont|engineering structural": 1796738812,
 "valstad|3d applications engineering manufacturing software": 1796264549,
 "valstad|manipulation robotics simulation software": 1796264549,
+"vanasse hangen brustlin vhb|architect landscape": 1796826958,
+"vanasse hangen brustlin vhb|design landscape": 1796826958,
 "vanasse hangen brustlin vhb|resources water": 1796757276,
 "vanderbilt health|knowledge management": 1796332126,
 "vanderbilt mortgage|analytics business": 1796586270,
@@ -9478,5 +9482,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 592
+"sweep_n": 593
 }
