@@ -5853,24 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796855505,
 "last_run": {
-"boards": 914,
-"duration_s": 195.3,
+"boards": 5112,
+"duration_s": 323.2,
 "errors": {
-"0": 61,
-"429": 309
+"0": 28,
+"429": 1066
 },
 "excluded_citizen_only": 0,
-"failed": 370,
-"immediate": 9,
-"interns": 3381,
-"jobs": 55142,
-"new_alerts": 16,
-"ok": 544,
-"ran_at": "2026-12-09 18:31 ET",
-"throttled": 370,
+"failed": 1094,
+"immediate": 0,
+"interns": 8817,
+"jobs": 182561,
+"new_alerts": 3,
+"ok": 4018,
+"ran_at": "2026-12-09 18:38 ET",
+"throttled": 1094,
 "top_boards": 407,
-"top_ok": 359,
-"tracked_intern_postings": 23144
+"top_ok": 368,
+"tracked_intern_postings": 23148
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7554,6 +7554,7 @@
 "jbt marel|engineering mechanical": 1796764073,
 "jbt marel|hourly i": 1796694924,
 "jbtm|controls engineering software": 1796767804,
+"jcc greater boston|advocate camp children counselor disabilities jcc sports w": 1796859488,
 "jefferson health|": 1796060659,
 "jencap|houston insurance tx": 1796412796,
 "jencap|insurance ma worcester": 1796412796,
@@ -8342,6 +8343,7 @@
 "onemain financial|technology": 1796437931,
 "opensesame|ai": 1796166108,
 "opensesame|curation": 1796345449,
+"opusclip|chief staff": 1796859488,
 "oracle|cloud cose engineer launch nashville solution tn": 1796774545,
 "oracle|conversion engineer full nashville oci software time tn undergrad": 1796321285,
 "oracle|engineer software": 1796403696,
@@ -9545,6 +9547,7 @@
 "w w grainger|data science": 1796166684,
 "wabtec|3d drafting modeling": 1796229884,
 "wabtec|welding": 1796053358,
+"wade trim|3217 planner": 1796859488,
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1796747585,
 "walmart|grad pharmacy pre wm": 1796760218,
@@ -9699,5 +9702,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 629
+"sweep_n": 630
 }
