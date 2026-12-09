@@ -5853,23 +5853,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 912,
-"duration_s": 187.3,
+"duration_s": 183.0,
 "errors": {
-"0": 43,
-"429": 308
+"0": 46,
+"429": 306
 },
 "excluded_citizen_only": 0,
-"failed": 351,
+"failed": 352,
 "immediate": 1,
-"interns": 3409,
-"jobs": 55619,
+"interns": 3463,
+"jobs": 55632,
 "new_alerts": 1,
-"ok": 561,
-"ran_at": "2026-12-09 06:49 ET",
-"throttled": 351,
+"ok": 560,
+"ran_at": "2026-12-09 06:52 ET",
+"throttled": 352,
 "top_boards": 407,
-"top_ok": 375,
-"tracked_intern_postings": 22567
+"top_ok": 371,
+"tracked_intern_postings": 22568
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5943,7 +5943,7 @@
 "aecom|engineering": 1796050557,
 "aecom|engineering highway": 1796222439,
 "aecom|engineering mechanical": 1796241567,
-"aecom|engineering resources water": 1796155721,
+"aecom|engineering resources water": 1796817178,
 "aecom|engineering structural": 1796693761,
 "aecom|engineering transportation": 1796406309,
 "aecom|permitting planning selection site": 1796739396,
