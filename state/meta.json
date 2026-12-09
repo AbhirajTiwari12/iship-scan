@@ -5852,25 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796817773,
 "last_run": {
-"boards": 4923,
-"duration_s": 299.4,
+"boards": 913,
+"duration_s": 190.3,
 "errors": {
-"0": 24,
-"403": 1,
-"429": 913
+"0": 306,
+"429": 97
 },
 "excluded_citizen_only": 0,
-"failed": 938,
-"immediate": 0,
-"interns": 8774,
-"jobs": 182265,
+"failed": 403,
+"immediate": 1,
+"interns": 2248,
+"jobs": 51981,
 "new_alerts": 1,
-"ok": 3985,
-"ran_at": "2026-12-09 08:09 ET",
-"throttled": 937,
+"ok": 510,
+"ran_at": "2026-12-09 08:14 ET",
+"throttled": 403,
 "top_boards": 407,
-"top_ok": 372,
-"tracked_intern_postings": 22579
+"top_ok": 383,
+"tracked_intern_postings": 22581
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5933,7 +5932,7 @@
 "adobe|design experience": 1796090737,
 "adobe|design product": 1796190731,
 "advanced energy|engineer firmware": 1796258097,
-"aecom|aecom construction hunt": 1796422890,
+"aecom|aecom construction hunt": 1796822075,
 "aecom|aecom construction tishman": 1796079625,
 "aecom|aecom coral engineering event fl gables hiring with": 1796767295,
 "aecom|civil engineering": 1796659208,
