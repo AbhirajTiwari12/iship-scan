@@ -79760,5 +79760,43 @@
 "source": "smartrecruiters",
 "id": "sr:Carlisle:3743990017352306",
 "_ts": 1796851450
+},
+{
+"role_title": "Internship - Mechatronics Engineer",
+"company": "ASML",
+"posted_at": "2026-12-09 16:29 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechatronics-Engineer_J-00360554",
+"detected_at": "2026-12-09 16:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00360554",
+"_ts": 1796851776
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "General Dynamics Mission Systems",
+"posted_at": "2026-12-09",
+"link": "https://careers-gdms.icims.com/jobs/88962/software-engineering-intern/job",
+"detected_at": "2026-12-09 16:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "US, MA-Dedham",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "icims",
+"id": "ic:careers-gdms:88962",
+"_ts": 1796851776
 }
 ]
