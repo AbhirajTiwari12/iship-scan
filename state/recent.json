@@ -77784,5 +77784,43 @@
 "source": "workday",
 "id": "wd:rbc:rbcglobal1:R-0000194628",
 "_ts": 1796837954
+},
+{
+"role_title": "Co-op, Mechanical Lifecycle: January - June 2027 (Onsite)",
+"company": "Insulet",
+"posted_at": "2026-12-09 12:45 ET (first seen)",
+"link": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Acton-Massachusetts/Co-op--Mechanical-Lifecycle--January---June-2027--Onsite-_REQ-2026-18155",
+"detected_at": "2026-12-09 12:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Acton, Massachusetts",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:insulet:insuletcareers:REQ-2026-18155",
+"_ts": 1796838350
+},
+{
+"role_title": "Information Security Intern",
+"company": "Zotec Partners",
+"posted_at": "2026-12-09 12:08 ET",
+"link": "https://go.vansh.nyc/1W2",
+"detected_at": "2026-12-09 12:45 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Carmel, IN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:6cdd4552-7fd1-42c0-b429-ee3657f44d74",
+"_ts": 1796838350
 }
 ]
