@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 100,
 "ashby:cursor": 141,
-"ashby:lendable": 2,
+"ashby:lendable": 4,
 "ashby:limble": 23,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
@@ -5822,7 +5822,6 @@
 "greenhouse:shein": 31,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 131,
-"oracle:ebwg.fa.us2.oraclecloud.com|CX": 1,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "workable:twgai": 15,
 "workday:23andme|wd5|23": 6,
@@ -5854,23 +5853,23 @@
 "last_digest": 1796785334,
 "last_run": {
 "boards": 912,
-"duration_s": 186.6,
+"duration_s": 211.1,
 "errors": {
-"0": 45,
-"429": 287
+"0": 47,
+"429": 318
 },
 "excluded_citizen_only": 0,
-"failed": 332,
+"failed": 365,
 "immediate": 0,
-"interns": 3493,
-"jobs": 56317,
-"new_alerts": 1,
-"ok": 580,
-"ran_at": "2026-12-09 04:11 ET",
-"throttled": 332,
+"interns": 3371,
+"jobs": 55236,
+"new_alerts": 0,
+"ok": 547,
+"ran_at": "2026-12-09 04:40 ET",
+"throttled": 365,
 "top_boards": 407,
-"top_ok": 375,
-"tracked_intern_postings": 22508
+"top_ok": 370,
+"tracked_intern_postings": 22512
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9453,5 +9452,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 570
+"sweep_n": 572
 }
