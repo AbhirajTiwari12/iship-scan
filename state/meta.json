@@ -5854,23 +5854,23 @@
 "last_digest": 1796844701,
 "last_run": {
 "boards": 915,
-"duration_s": 202.7,
+"duration_s": 219.7,
 "errors": {
-"0": 265,
-"429": 115
+"0": 330,
+"429": 39
 },
 "excluded_citizen_only": 0,
-"failed": 380,
+"failed": 369,
 "immediate": 1,
-"interns": 2258,
-"jobs": 53141,
+"interns": 2347,
+"jobs": 53508,
 "new_alerts": 1,
-"ok": 535,
-"ran_at": "2026-12-09 15:06 ET",
-"throttled": 380,
+"ok": 546,
+"ran_at": "2026-12-09 15:09 ET",
+"throttled": 369,
 "top_boards": 407,
-"top_ok": 379,
-"tracked_intern_postings": 22926
+"top_ok": 390,
+"tracked_intern_postings": 22929
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7316,6 +7316,7 @@
 "hp|automation finance process robotic": 1796759827,
 "hp|engineering hp hps roles solutions technical": 1796696205,
 "hp|engineering imaging print roles software": 1796353455,
+"hp|engineering manufacturing": 1796846967,
 "hp|engineering personal systems": 1796086198,
 "hrl laboratories|embedded engineer gnc software": 1796752170,
 "hubinternational|security vulnerability": 1796305108,

@@ -78981,5 +78981,24 @@
 "source": "smartrecruiters",
 "id": "sr:RenesasElectronics:744000166304909",
 "_ts": 1796846760
+},
+{
+"role_title": "Manufacturing Engineering Intern",
+"company": "HP",
+"posted_at": "2026-12-09 15:09 ET (first seen)",
+"link": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Vancouver-Washington-United-States-of-America/Manufacturing-Engineering-Intern_UNI4603-1",
+"detected_at": "2026-12-09 15:09 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Vancouver, Washington, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:hp:ExternalCareerSite:UNI4603",
+"_ts": 1796846967
 }
 ]
