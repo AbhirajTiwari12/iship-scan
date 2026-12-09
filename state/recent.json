@@ -78563,5 +78563,43 @@
 "source": "greenhouse",
 "id": "gh:samsungresearchamericainternship:8971836002",
 "_ts": 1796844913
+},
+{
+"role_title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+"company": "Waymo",
+"posted_at": "2026-12-09 14:38 ET",
+"link": "https://careers.withwaymo.com/jobs?gh_jid=8465430",
+"detected_at": "2026-12-09 14:41 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A-",
+"category": "SWE",
+"location": "Mountain View, California, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 102,
+"source": "greenhouse",
+"id": "gh:waymo:8465430",
+"_ts": 1796845294
+},
+{
+"role_title": "Civil Engineering Fall Co-Op",
+"company": "Ameren",
+"posted_at": "2026-12-09 14:41 ET (first seen)",
+"link": "https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Civil-Engineering-Fall-Co-Op_034021-1",
+"detected_at": "2026-12-09 14:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "St. Louis, MO",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:ameren:External:034021",
+"_ts": 1796845294
 }
 ]

@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 110,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 112,
 "ashby:cursor": 141,
 "ashby:lendable": 11,
 "ashby:limble": 25,
@@ -5854,24 +5854,24 @@
 "last_digest": 1796844701,
 "last_run": {
 "boards": 914,
-"duration_s": 187.6,
+"duration_s": 194.8,
 "errors": {
-"0": 59,
+"0": 53,
 "404": 1,
-"429": 298
+"429": 290
 },
 "excluded_citizen_only": 0,
-"failed": 358,
-"immediate": 1,
-"interns": 3491,
-"jobs": 55483,
-"new_alerts": 1,
-"ok": 556,
-"ran_at": "2026-12-09 14:35 ET",
-"throttled": 357,
+"failed": 344,
+"immediate": 2,
+"interns": 3452,
+"jobs": 55947,
+"new_alerts": 2,
+"ok": 570,
+"ran_at": "2026-12-09 14:41 ET",
+"throttled": 343,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 22889
+"top_ok": 360,
+"tracked_intern_postings": 22893
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6054,6 +6054,7 @@
 "amentum|protection systems thermal tps": 1796131662,
 "ameren|ai development ot robotics software": 1796772301,
 "ameren|application development": 1796281100,
+"ameren|civil engineering": 1796845294,
 "ameren|effectiveness leadership organizational": 1796051493,
 "ameresco|energy renewable": 1796662982,
 "ameresco|engineering": 1796662982,
@@ -9460,6 +9461,7 @@
 "wavestone|3 6 consultant cybersecurity from months to": 1796044785,
 "wawa|engineering operations": 1796402224,
 "waymo|": 1796774741,
+"waymo|bs engineer infrastructure simulation software": 1796845294,
 "waymo|bs engineer learning machine ms": 1796760218,
 "waymo|engineer learning machine": 1796762669,
 "waymo|engineer learning machine ms phd planner technology waymo": 1796693761,
