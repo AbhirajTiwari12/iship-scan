@@ -5854,23 +5854,23 @@
 "last_digest": 1796844701,
 "last_run": {
 "boards": 915,
-"duration_s": 189.8,
+"duration_s": 175.7,
 "errors": {
-"0": 57,
-"429": 305
+"0": 46,
+"429": 304
 },
-"excluded_citizen_only": 1,
-"failed": 362,
-"immediate": 0,
-"interns": 3437,
-"jobs": 55486,
-"new_alerts": 0,
-"ok": 553,
-"ran_at": "2026-12-09 15:35 ET",
-"throttled": 362,
+"excluded_citizen_only": 0,
+"failed": 350,
+"immediate": 1,
+"interns": 3418,
+"jobs": 55847,
+"new_alerts": 2,
+"ok": 565,
+"ran_at": "2026-12-09 15:38 ET",
+"throttled": 350,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 22962
+"top_ok": 374,
+"tracked_intern_postings": 22964
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5891,6 +5891,7 @@
 "abbvie|analytical biologics d multiple r teams": 1796254462,
 "abbvie|analytical biologics development research": 1796654503,
 "abbvie|analytical d peptide phd r science": 1796847192,
+"abbvie|approach methodologies nams new pharmacology safety translational": 1796848694,
 "abbvie|bio chemistry cmc control drug manufacturing substance": 1796072381,
 "abbvie|biocmc chemistry control developability manufacturing": 1796407709,
 "abbvie|center excellence factors human": 1796665373,
@@ -7796,6 +7797,7 @@
 "lucid motors|ai realization strategy value": 1796754979,
 "lucid motors|engineer industrializatio n supplier": 1796788237,
 "lucid motors|engineer industrialization supplier": 1796773022,
+"lucid motors|engineering it salesforce": 1796848694,
 "lucid motors|infrastructure it": 1796152309,
 "lux aeterna|engineering ground operations software": 1796424156,
 "m and t bank|banking business corporate program": 1796738622,

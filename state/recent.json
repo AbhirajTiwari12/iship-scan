@@ -79342,5 +79342,43 @@
 "source": "greenhouse",
 "id": "gh:lightmatter:5506048008",
 "_ts": 1796848284
+},
+{
+"role_title": "Intern, IT Salesforce Engineering, Summer 2027",
+"company": "Lucid Motors",
+"posted_at": "2026-12-09 15:37 ET",
+"link": "https://lucidmotors.com/careers/search/5290774007?gh_jid=5290774007",
+"detected_at": "2026-12-09 15:38 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Newark, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "greenhouse",
+"id": "gh:lucidmotors:5290774007",
+"_ts": 1796848694
+},
+{
+"role_title": "2027 Translational Safety Pharmacology New Approach Methodologies (NAMs) Intern",
+"company": "AbbVie",
+"posted_at": "2026-12-09 15:39 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017350567",
+"detected_at": "2026-12-09 15:38 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017350567",
+"_ts": 1796848694
 }
 ]
