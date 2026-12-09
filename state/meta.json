@@ -5853,23 +5853,23 @@
 "last_digest": 1796833904,
 "last_run": {
 "boards": 912,
-"duration_s": 198.2,
+"duration_s": 206.0,
 "errors": {
-"0": 43,
-"429": 295
+"0": 49,
+"429": 309
 },
-"excluded_citizen_only": 1,
-"failed": 338,
-"immediate": 2,
-"interns": 3482,
-"jobs": 56062,
-"new_alerts": 3,
-"ok": 574,
-"ran_at": "2026-12-09 11:37 ET",
-"throttled": 338,
+"excluded_citizen_only": 0,
+"failed": 358,
+"immediate": 1,
+"interns": 3409,
+"jobs": 55325,
+"new_alerts": 1,
+"ok": 554,
+"ran_at": "2026-12-09 11:44 ET",
+"throttled": 358,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 22740
+"top_ok": 366,
+"tracked_intern_postings": 22743
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7532,6 +7532,7 @@
 "keybank|cleveland insights oh research": 1796158872,
 "keysight technologies|agents ai applied rag": 1796081814,
 "keysight technologies|ai analytics business": 1796766150,
+"keysight technologies|ai automation process": 1796834651,
 "keysight technologies|ai d developer engineer r software tooling": 1796062643,
 "keysight technologies|engineer learning machine": 1796351771,
 "keysight technologies|engineer software": 1796166684,

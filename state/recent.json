@@ -77233,5 +77233,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:64fc9e4f-45be-4e8b-96fc-534ec549c7dd",
 "_ts": 1796834252
+},
+{
+"role_title": "Process AI Automation Intern",
+"company": "Keysight Technologies",
+"posted_at": "2026-12-08 19:00 ET",
+"link": "https://go.vansh.nyc/1VW",
+"detected_at": "2026-12-09 11:44 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Austin, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "feed:vansh",
+"id": "fd:vansh:c679f2a9-7c63-4cb7-be92-33faaea11d25",
+"_ts": 1796834651
 }
 ]
