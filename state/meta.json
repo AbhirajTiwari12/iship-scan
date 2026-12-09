@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 913,
-"duration_s": 198.9,
+"boards": 4922,
+"duration_s": 306.4,
 "errors": {
-"0": 45,
-"429": 319
+"0": 28,
+"429": 883
 },
-"excluded_citizen_only": 0,
-"failed": 364,
-"immediate": 0,
-"interns": 3300,
-"jobs": 55295,
-"new_alerts": 0,
-"ok": 549,
-"ran_at": "2026-12-09 00:49 ET",
-"throttled": 364,
+"excluded_citizen_only": 1,
+"failed": 911,
+"immediate": 2,
+"interns": 8649,
+"jobs": 182992,
+"new_alerts": 2,
+"ok": 4011,
+"ran_at": "2026-12-09 00:53 ET",
+"throttled": 911,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 22439
+"top_ok": 369,
+"tracked_intern_postings": 22443
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5952,11 +5952,11 @@
 "aerospace|architectures computer cyber data datacentric department division engineering information platforms science systems": 1796783606,
 "aerospace|cloud engineer grad reliability site solutions": 1796662982,
 "aerospace|cloud engineer reliability site solutions undergrad": 1796296711,
-"aerospace|computer data engineering grad science": 1796781600,
+"aerospace|computer data engineering grad science": 1796795585,
 "aerospace|cyber defensive operations undergrad": 1796258097,
 "aerospace|data engineer": 1796083678,
 "aerospace|data engineer grad": 1796076870,
-"aerospace|data engineer undergrad": 1796781600,
+"aerospace|data engineer undergrad": 1796795585,
 "aerospace|effects electromagnetic environmental undergrad": 1796738622,
 "aerospace|engineering frequency grad radio rf spectrum": 1796377167,
 "aerospace|formal graduate methods researcher": 1796251788,
@@ -7032,7 +7032,7 @@
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
 "ge vernova|application consulting engineer": 1796393550,
-"ge vernova|engineer field": 1796412616,
+"ge vernova|engineer field": 1796795585,
 "ge vernova|ge lean materials vernova": 1796713056,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|ge manufacturing schenectady vernova": 1796769653,
@@ -9429,5 +9429,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 556
+"sweep_n": 557
 }
