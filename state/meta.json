@@ -5853,23 +5853,23 @@
 "last_digest": 1796817773,
 "last_run": {
 "boards": 913,
-"duration_s": 190.3,
+"duration_s": 191.9,
 "errors": {
-"0": 306,
-"429": 97
+"0": 53,
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 403,
+"failed": 364,
 "immediate": 1,
-"interns": 2248,
-"jobs": 51981,
+"interns": 3362,
+"jobs": 55056,
 "new_alerts": 1,
-"ok": 510,
-"ran_at": "2026-12-09 08:14 ET",
-"throttled": 403,
+"ok": 549,
+"ran_at": "2026-12-09 08:17 ET",
+"throttled": 364,
 "top_boards": 407,
-"top_ok": 383,
-"tracked_intern_postings": 22581
+"top_ok": 362,
+"tracked_intern_postings": 22582
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7603,6 +7603,7 @@
 "leidos|delivery engineering power": 1796187932,
 "leidos|design mechanical": 1796072381,
 "leidos|design network site": 1796713453,
+"leidos|developer software": 1796822270,
 "leidos|disaster it recovery specialist": 1796072381,
 "leidos|engineer integration software systems": 1796713453,
 "leidos|engineer missile systems": 1796424156,

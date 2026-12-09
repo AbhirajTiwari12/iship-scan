@@ -75941,5 +75941,24 @@
 "source": "smartrecruiters",
 "id": "sr:AECOM2:744000166223546",
 "_ts": 1796822075
+},
+{
+"role_title": "Software Developer Intern",
+"company": "Leidos",
+"posted_at": "2026-12-07",
+"link": "https://zapply.jobs/l/d/workday-leidos-external-R-00197399?s=gh-internships-2027",
+"detected_at": "2026-12-09 08:17 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Fort Belvoir, VA",
+"dc_area": "VA/MD",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-leidos-external-R-00197399",
+"_ts": 1796822270
 }
 ]
