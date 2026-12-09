@@ -77993,5 +77993,24 @@
 "source": "workday",
 "id": "wd:nc:NC_Careers:JR-129786",
 "_ts": 1796838576
+},
+{
+"role_title": "Student Intern 1 - 3 (098000)",
+"company": "Wayne County",
+"posted_at": "2026-12-09",
+"link": "https://emqz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3465",
+"detected_at": "2026-12-09 12:58 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "MI, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:emqz:CX_1:3465",
+"_ts": 1796839132
 }
 ]

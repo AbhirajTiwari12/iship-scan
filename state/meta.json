@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 100,
 "ashby:cursor": 141,
-"ashby:lendable": 10,
+"ashby:lendable": 11,
 "ashby:limble": 23,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
@@ -5819,8 +5819,8 @@
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 22,
 "greenhouse:lucidbots": 22,
-"greenhouse:qgenda": 5,
-"greenhouse:shein": 35,
+"greenhouse:qgenda": 6,
+"greenhouse:shein": 36,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
 "workable:twgai": 19,
@@ -5831,7 +5831,7 @@
 "workday:gen|wd1|careers": 15,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 94,
+"workday:gtsgbu|wd3|Careers": 95,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 27,
 "workday:liveramp|wd5|LiveRampCareers": 6,
@@ -5852,25 +5852,26 @@
 "fails_v": 2,
 "last_digest": 1796833904,
 "last_run": {
-"boards": 914,
-"duration_s": 202.9,
+"boards": 4924,
+"duration_s": 372.9,
 "errors": {
-"0": 45,
+"0": 33,
 "403": 1,
-"429": 300
+"404": 3,
+"429": 874
 },
 "excluded_citizen_only": 0,
-"failed": 346,
+"failed": 911,
 "immediate": 0,
-"interns": 3436,
-"jobs": 56074,
-"new_alerts": 0,
-"ok": 568,
-"ran_at": "2026-12-09 12:55 ET",
-"throttled": 345,
+"interns": 8753,
+"jobs": 183060,
+"new_alerts": 1,
+"ok": 4013,
+"ran_at": "2026-12-09 12:58 ET",
+"throttled": 907,
 "top_boards": 407,
-"top_ok": 377,
-"tracked_intern_postings": 22828
+"top_ok": 367,
+"tracked_intern_postings": 22830
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9441,6 +9442,7 @@
 "waymo|generative phd sensor simulation": 1796061542,
 "waymo|llm multimodal phd research": 1796062104,
 "waymo|multiple teams": 1796081814,
+"wayne county|098000 1 3 student": 1796839132,
 "wayve|": 1796139070,
 "wayve|ai spatial": 1796134912,
 "wayve|forge": 1796219640,
@@ -9565,5 +9567,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 606
+"sweep_n": 607
 }
