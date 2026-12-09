@@ -80919,5 +80919,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549789",
 "_ts": 1796859814
+},
+{
+"role_title": "Software Engineer Intern - Summer 2027 Internship",
+"company": "GreenLancer Energy, Inc.",
+"posted_at": "2026-12-09",
+"link": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+"detected_at": "2026-12-09 18:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Detroit, MI",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:applyguy",
+"id": "fd:applyguy:23d0fd52-978a-4399-8e85-bd2fa809ea57",
+"_ts": 1796860212
+},
+{
+"role_title": "2027 Summer Intern - Process Engineering",
+"company": "Roche",
+"posted_at": "2026-12-09 18:50 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Process-Engineering_202611-130697",
+"detected_at": "2026-12-09 18:50 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Tucson",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:roche:roche-ext:202611-130697",
+"_ts": 1796860212
 }
 ]

@@ -5853,24 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796855505,
 "last_run": {
-"boards": 914,
-"duration_s": 182.4,
+"boards": 4920,
+"duration_s": 302.7,
 "errors": {
-"0": 61,
-"429": 304
+"0": 21,
+"429": 887
 },
 "excluded_citizen_only": 0,
-"failed": 365,
+"failed": 908,
 "immediate": 0,
-"interns": 3443,
-"jobs": 55381,
-"new_alerts": 0,
-"ok": 549,
-"ran_at": "2026-12-09 18:46 ET",
-"throttled": 365,
+"interns": 8937,
+"jobs": 183046,
+"new_alerts": 2,
+"ok": 4012,
+"ran_at": "2026-12-09 18:50 ET",
+"throttled": 908,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 23164
+"top_ok": 379,
+"tracked_intern_postings": 23168
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7240,6 +7240,7 @@
 "granite construction|analytics data engineering people": 1796254462,
 "great american insurance|analyst asset it management": 1796331585,
 "great american insurance|hosting it": 1796058959,
+"greenlancer energy|engineer software": 1796860212,
 "grow financial federal credit union|analyst systems": 1796693761,
 "grvty|ai scientist": 1796668891,
 "gsk|apprentice associate control laboratory merion program quality upper": 1796738622,
@@ -8709,6 +8710,7 @@
 "roche|development engineer instrument systems": 1796320476,
 "roche|development hardware systems": 1796319013,
 "roche|digital excellence oe s": 1796292100,
+"roche|engineering process": 1796860212,
 "roche|optimization workforce": 1796205715,
 "rocket companies|automation marketing specialist": 1796758708,
 "rocket companies|desk pricing": 1796409284,
@@ -9707,5 +9709,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 630
+"sweep_n": 631
 }
