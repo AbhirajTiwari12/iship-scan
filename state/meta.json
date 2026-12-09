@@ -5852,24 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796839509,
 "last_run": {
-"boards": 913,
-"duration_s": 199.7,
+"boards": 4920,
+"duration_s": 337.5,
 "errors": {
-"0": 58,
-"429": 313
+"0": 18,
+"429": 869
 },
 "excluded_citizen_only": 0,
-"failed": 371,
+"failed": 887,
 "immediate": 0,
-"interns": 3336,
-"jobs": 55226,
-"new_alerts": 0,
-"ok": 542,
-"ran_at": "2026-12-09 13:23 ET",
-"throttled": 371,
+"interns": 8858,
+"jobs": 183731,
+"new_alerts": 2,
+"ok": 4033,
+"ran_at": "2026-12-09 13:26 ET",
+"throttled": 887,
 "top_boards": 407,
-"top_ok": 359,
-"tracked_intern_postings": 22845
+"top_ok": 383,
+"tracked_intern_postings": 22848
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6754,6 +6754,7 @@
 "costar|data science": 1796398971,
 "costar|product": 1796661254,
 "costar|product richmond va": 1796661864,
+"cowboy space|engineering software": 1796840811,
 "cranecompany|engineer software": 1796693761,
 "cranecompany|engineering software": 1796439111,
 "crane|1 engineering part time": 1796159412,
@@ -9225,7 +9226,7 @@
 "tranetechnologies|design mechanical": 1796835666,
 "tranetechnologies|electronics technician": 1796159412,
 "tranetechnologies|engineering": 1796420476,
-"tranetechnologies|equipment sales technical": 1796314932,
+"tranetechnologies|equipment sales technical": 1796840811,
 "tranetechnologies|information technology": 1796406530,
 "tranetechnologies|sales services technical": 1796771436,
 "tranetechnologies|student technical trane": 1796401151,
@@ -9572,5 +9573,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 608
+"sweep_n": 609
 }

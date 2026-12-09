@@ -78126,5 +78126,43 @@
 "source": "workday",
 "id": "wd:boseallaboutme:Bose_Careers:R29446",
 "_ts": 1796840089
+},
+{
+"role_title": "2027 Technical Sales Intern - Equipment",
+"company": "Tranetechnologies",
+"posted_at": "2026-12-09 13:26 ET (first seen)",
+"link": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Atlanta-Georgia/XMLNAME-2027-Technical-Sales-Intern---Equipment_JR-15276-1",
+"detected_at": "2026-12-09 13:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Atlanta, Georgia",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:tranetechnologies:trane_technologies_careers:JR-15276",
+"_ts": 1796840811
+},
+{
+"role_title": "Intern, Software Engineering, 2027",
+"company": "Cowboy Space Corp.",
+"posted_at": "2026-12-09",
+"link": "https://jobs.ashbyhq.com/cowboyspace/56d1d7e4-fa7e-4c25-aa8b-6828447fc64a",
+"detected_at": "2026-12-09 13:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "San Carlos, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:df560867-4394-4a10-b1ee-5e6663d4d74c",
+"_ts": 1796840811
 }
 ]
