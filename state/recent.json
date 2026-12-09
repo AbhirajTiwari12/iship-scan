@@ -76606,5 +76606,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/oracle-kent-building-supplies-12010",
 "_ts": 1796830711
+},
+{
+"role_title": "Intern - Materials Modeling Engineering",
+"company": "General Atomics",
+"posted_at": "2026-12-09 10:45 ET (first seen)",
+"link": "https://zapply.jobs/l/d/brassring-general-atomics-5238297?s=gh-internships-2027",
+"detected_at": "2026-12-09 10:45 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "San Diego, California",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/brassring-general-atomics-5238297",
+"_ts": 1796831124
 }
 ]

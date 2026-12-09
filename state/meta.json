@@ -5853,23 +5853,23 @@
 "last_digest": 1796828624,
 "last_run": {
 "boards": 912,
-"duration_s": 205.9,
+"duration_s": 201.4,
 "errors": {
 "0": 40,
-"429": 314
+"429": 316
 },
 "excluded_citizen_only": 0,
-"failed": 354,
-"immediate": 2,
-"interns": 3423,
-"jobs": 55713,
-"new_alerts": 5,
-"ok": 558,
-"ran_at": "2026-12-09 10:38 ET",
-"throttled": 354,
+"failed": 356,
+"immediate": 0,
+"interns": 3424,
+"jobs": 55468,
+"new_alerts": 1,
+"ok": 556,
+"ran_at": "2026-12-09 10:45 ET",
+"throttled": 356,
 "top_boards": 407,
 "top_ok": 368,
-"tracked_intern_postings": 22670
+"tracked_intern_postings": 22673
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7081,6 +7081,7 @@
 "generac|ai engineering": 1796755377,
 "general atlantic|analyst class wavebreak": 1796073584,
 "general atomics|development research": 1796226271,
+"general atomics|engineering materials modeling": 1796831124,
 "general dynamics information technology|ai estimation": 1796318833,
 "general dynamics information technology|analysis associate business": 1796398350,
 "general dynamics information technology|analysis assurance business enterprise it process quality": 1796398350,
