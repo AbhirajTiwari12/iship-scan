@@ -5851,25 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 4924,
-"duration_s": 297.8,
+"boards": 914,
+"duration_s": 194.9,
 "errors": {
-"0": 51,
-"404": 1,
-"429": 912
+"0": 58,
+"429": 319
 },
 "excluded_citizen_only": 0,
-"failed": 964,
+"failed": 377,
 "immediate": 0,
-"interns": 8542,
-"jobs": 181376,
+"interns": 3253,
+"jobs": 54864,
 "new_alerts": 1,
-"ok": 3960,
-"ran_at": "2026-12-09 01:22 ET",
-"throttled": 963,
+"ok": 537,
+"ran_at": "2026-12-09 01:37 ET",
+"throttled": 377,
 "top_boards": 407,
-"top_ok": 345,
-"tracked_intern_postings": 22451
+"top_ok": 357,
+"tracked_intern_postings": 22453
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8258,6 +8257,7 @@
 "pnc bank|innovation product undergraduate": 1796507293,
 "pnc financial services|analytics data modeling": 1796693761,
 "pnc financial services|analytics data modeling undergraduate": 1796794680,
+"pnc financial services|asset group management undergraduate": 1796798237,
 "pnc financial services|innovation product": 1796340908,
 "pnc financial services|innovation product undergraduate": 1796336590,
 "pnc|analytics data modeling undergraduate": 1796770521,

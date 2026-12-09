@@ -75238,5 +75238,24 @@
 "source": "icims",
 "id": "ic:careers-centricbrands:24638",
 "_ts": 1796797344
+},
+{
+"role_title": "Asset Management Group Undergraduate Intern",
+"company": "PNC Financial Services",
+"posted_at": "2026-12-09 01:37 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-pnc-external-R242550?s=gh-internships-2027",
+"detected_at": "2026-12-09 01:37 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "PA Philadelphia",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-pnc-external-R242550",
+"_ts": 1796798237
 }
 ]
