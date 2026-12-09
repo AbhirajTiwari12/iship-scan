@@ -5807,10 +5807,10 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 102,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 107,
 "ashby:cursor": 141,
 "ashby:lendable": 11,
-"ashby:limble": 23,
+"ashby:limble": 24,
 "ashby:the-robotics-company": 24,
 "greenhouse:abnormalsecurity": 19,
 "greenhouse:amca": 14,
@@ -5823,6 +5823,7 @@
 "greenhouse:shein": 36,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
+"rippling:citylogix": 1,
 "workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5853,24 +5854,24 @@
 "last_digest": 1796839509,
 "last_run": {
 "boards": 914,
-"duration_s": 195.1,
+"duration_s": 205.4,
 "errors": {
-"0": 355,
+"0": 48,
 "404": 1,
-"429": 35
+"429": 309
 },
 "excluded_citizen_only": 0,
-"failed": 391,
-"immediate": 3,
-"interns": 2250,
-"jobs": 52572,
-"new_alerts": 3,
-"ok": 523,
-"ran_at": "2026-12-09 14:04 ET",
-"throttled": 390,
+"failed": 358,
+"immediate": 1,
+"interns": 3403,
+"jobs": 55664,
+"new_alerts": 2,
+"ok": 556,
+"ran_at": "2026-12-09 14:22 ET",
+"throttled": 357,
 "top_boards": 407,
-"top_ok": 378,
-"tracked_intern_postings": 22876
+"top_ok": 362,
+"tracked_intern_postings": 22882
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6082,6 +6083,7 @@
 "amgen|biostatistics grad": 1796747585,
 "amgen|business d insights performance r": 1796774741,
 "amgen|business d insights performance r undergrad": 1796780065,
+"amgen|global health impact inclusive undergrad": 1796844149,
 "amh|field services": 1796749232,
 "analog devices|advanced engineer mechanical robotics": 1796743347,
 "analog devices|analog design engineer": 1796340908,
@@ -8165,6 +8167,7 @@
 "northrop grumman|analyst computer systems": 1796315526,
 "northrop grumman|automation network": 1796368848,
 "northrop grumman|az chandler engineering software": 1796242990,
+"northrop grumman|baltimore engineer facilities industrial md": 1796844149,
 "northrop grumman|beach ca engineer material process redondo": 1796780065,
 "northrop grumman|business management": 1796756866,
 "northrop grumman|ca design engineer mechanical sunnyvale": 1796331405,
@@ -9586,5 +9589,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 611
+"sweep_n": 612
 }
