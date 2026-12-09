@@ -74421,5 +74421,24 @@
 "source": "workday",
 "id": "wd:micron:External:JR114108",
 "_ts": 1796777314
+},
+{
+"role_title": "Tool Design Engineering Intern (Summer 2027)",
+"company": "RTX",
+"posted_at": "2026-12-08 20:02 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893061?s=gh-internships-2027",
+"detected_at": "2026-12-08 20:02 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "CT-WINDSOR LOCKS-B1",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893061",
+"_ts": 1796778150
 }
 ]

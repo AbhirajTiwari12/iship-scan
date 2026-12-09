@@ -5851,24 +5851,24 @@
 "fails_v": 2,
 "last_digest": 1796776423,
 "last_run": {
-"boards": 913,
-"duration_s": 185.0,
+"boards": 912,
+"duration_s": 189.2,
 "errors": {
-"0": 67,
-"429": 304
+"0": 63,
+"429": 320
 },
 "excluded_citizen_only": 0,
-"failed": 371,
+"failed": 383,
 "immediate": 1,
-"interns": 3275,
-"jobs": 55130,
+"interns": 3222,
+"jobs": 54747,
 "new_alerts": 1,
-"ok": 542,
-"ran_at": "2026-12-08 19:48 ET",
-"throttled": 371,
+"ok": 529,
+"ran_at": "2026-12-08 20:02 ET",
+"throttled": 383,
 "top_boards": 407,
-"top_ok": 353,
-"tracked_intern_postings": 22323
+"top_ok": 351,
+"tracked_intern_postings": 22329
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8511,6 +8511,7 @@
 "rtx|asic engineer fpga": 1796143742,
 "rtx|closed engineer part software time": 1796309775,
 "rtx|contracts": 1796662205,
+"rtx|design engineering tool": 1796778150,
 "rtx|developer software": 1796054615,
 "rtx|development software": 1796049808,
 "rtx|digital enablement engineer factory": 1796274686,
@@ -9394,5 +9395,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 535
+"sweep_n": 536
 }
