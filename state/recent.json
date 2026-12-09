@@ -75390,5 +75390,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:23ea0c88-6c4a-40e3-b961-b506a58cf873",
 "_ts": 1796801702
+},
+{
+"role_title": "Service Intern",
+"company": "KION Group",
+"posted_at": "2026-12-09 02:38 ET (first seen)",
+"link": "https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Service-Intern_JR-0100227-1",
+"detected_at": "2026-12-09 02:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Grand Rapids, MI, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:kiongroup:kiongroup:JR-0100227",
+"_ts": 1796801929
+},
+{
+"role_title": "Advanced Surgery R&D Intern - NMI",
+"company": "Baxter International",
+"posted_at": "2026-12-09 02:38 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214804?s=gh-internships-2027",
+"detected_at": "2026-12-09 02:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Deerfield, Illinois",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-baxter-baxter-JR-214804",
+"_ts": 1796801929
 }
 ]

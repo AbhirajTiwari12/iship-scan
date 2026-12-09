@@ -5814,7 +5814,7 @@
 "greenhouse:abnormalsecurity": 19,
 "greenhouse:amca": 14,
 "greenhouse:apolloio": 28,
-"greenhouse:auctane": 23,
+"greenhouse:auctane": 24,
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 18,
 "greenhouse:lucidbots": 18,
@@ -5851,24 +5851,25 @@
 "fails_v": 2,
 "last_digest": 1796785334,
 "last_run": {
-"boards": 913,
-"duration_s": 224.3,
+"boards": 5116,
+"duration_s": 343.6,
 "errors": {
-"0": 53,
-"429": 313
+"0": 29,
+"404": 1,
+"429": 989
 },
 "excluded_citizen_only": 0,
-"failed": 366,
+"failed": 1019,
 "immediate": 0,
-"interns": 3322,
-"jobs": 55082,
+"interns": 8841,
+"jobs": 184809,
 "new_alerts": 2,
-"ok": 547,
-"ran_at": "2026-12-09 02:35 ET",
-"throttled": 366,
+"ok": 4097,
+"ran_at": "2026-12-09 02:38 ET",
+"throttled": 1018,
 "top_boards": 407,
-"top_ok": 354,
-"tracked_intern_postings": 22469
+"top_ok": 370,
+"tracked_intern_postings": 22475
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6300,6 +6301,7 @@
 "bass pro shops|architecture design": 1796507293,
 "bass pro shops|big cedar lodge program": 1796738812,
 "bass pro shops|golf management pga": 1796411618,
+"baxter|advanced d nmi r surgery": 1796801929,
 "baxter|analytical chemistry": 1796776423,
 "baxter|associate data scientist": 1796402224,
 "baxter|connected monitoring": 1796439111,
@@ -7499,7 +7501,7 @@
 "kion|1 apprentice electrical": 1796654878,
 "kion|controls engineering": 1796048823,
 "kion|engineering mechanical": 1796049988,
-"kion|service": 1796796494,
+"kion|service": 1796801929,
 "kla|agentic ai engineering evaluation ml model scalability": 1796657215,
 "kla|ai analytics engineering robotics": 1796073224,
 "kla|ai analytics installation modernization opex systems": 1796781823,
@@ -9441,5 +9443,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 563
+"sweep_n": 564
 }
