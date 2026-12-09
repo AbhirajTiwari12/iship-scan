@@ -5849,26 +5849,25 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796776423,
+"last_digest": 1796785334,
 "last_run": {
-"boards": 915,
-"duration_s": 202.7,
+"boards": 4922,
+"duration_s": 312.2,
 "errors": {
-"0": 44,
-"404": 1,
-"429": 301
+"0": 36,
+"429": 891
 },
 "excluded_citizen_only": 0,
-"failed": 346,
+"failed": 927,
 "immediate": 0,
-"interns": 3320,
-"jobs": 55676,
+"interns": 8683,
+"jobs": 182728,
 "new_alerts": 0,
-"ok": 569,
-"ran_at": "2026-12-08 21:58 ET",
-"throttled": 345,
-"top_boards": 408,
-"top_ok": 381,
+"ok": 3995,
+"ran_at": "2026-12-08 22:02 ET",
+"throttled": 927,
+"top_boards": 407,
+"top_ok": 362,
 "tracked_intern_postings": 22382
 },
 "sigs": {
@@ -9420,5 +9419,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 544
+"sweep_n": 545
 }
