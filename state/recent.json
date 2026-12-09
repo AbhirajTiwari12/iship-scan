@@ -77499,5 +77499,43 @@
 "source": "workday",
 "id": "wd:tranetechnologies:trane_technologies_careers:JR-14126",
 "_ts": 1796835666
+},
+{
+"role_title": "System Engineer Intern",
+"company": "Cerebras",
+"posted_at": "2026-12-09 12:02 ET",
+"link": "https://jobs.ashbyhq.com/cerebras/088ea695-e264-447a-a5ce-b1534b0bac6b",
+"detected_at": "2026-12-09 12:07 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A-",
+"category": "SWE",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 102,
+"source": "ashby",
+"id": "ab:cerebras:088ea695-e264-447a-a5ce-b1534b0bac6b",
+"_ts": 1796836046
+},
+{
+"role_title": "SI/PI Intern",
+"company": "Cerebras",
+"posted_at": "2026-12-09 12:05 ET",
+"link": "https://jobs.ashbyhq.com/cerebras/fa3909e6-fae5-4c10-a7c1-2d0a02f7db75",
+"detected_at": "2026-12-09 12:07 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A-",
+"category": "General",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 95,
+"source": "ashby",
+"id": "ab:cerebras:fa3909e6-fae5-4c10-a7c1-2d0a02f7db75",
+"_ts": 1796836046
 }
 ]
