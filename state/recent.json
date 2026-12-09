@@ -76036,5 +76036,43 @@
 "source": "workday",
 "id": "wd:gevernova:only_confidential_executive_recruiting:R5057806",
 "_ts": 1796824282
+},
+{
+"role_title": "Security Analyst Co-op",
+"company": "Schneider Electric",
+"posted_at": "2026-12-06 19:00 ET",
+"link": "https://go.vansh.nyc/1VL",
+"detected_at": "2026-12-09 08:58 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Andover, MA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "feed:vansh",
+"id": "fd:vansh:cfb9ac2e-0968-4582-9521-64842b98f8fd",
+"_ts": 1796824681
+},
+{
+"role_title": "H.O.M.E Optimization Intern",
+"company": "City of Philadelphia",
+"posted_at": "2026-12-09 09:00 ET",
+"link": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000166232267",
+"detected_at": "2026-12-09 08:58 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Philadelphia, PA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:CityofPhiladelphia:744000166232267",
+"_ts": 1796824681
 }
 ]

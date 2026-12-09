@@ -5828,7 +5828,7 @@
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
 "workday:gensler|wd1|genslercareers": 6,
-"workday:gen|wd1|careers": 14,
+"workday:gen|wd1|careers": 15,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 85,
@@ -5852,25 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796823108,
 "last_run": {
-"boards": 913,
-"duration_s": 203.3,
+"boards": 5114,
+"duration_s": 444.2,
 "errors": {
-"0": 296,
-"403": 1,
-"429": 36
+"0": 8,
+"429": 1000
 },
-"excluded_citizen_only": 0,
-"failed": 333,
+"excluded_citizen_only": 1,
+"failed": 1008,
 "immediate": 1,
-"interns": 2392,
-"jobs": 54443,
-"new_alerts": 1,
-"ok": 580,
-"ran_at": "2026-12-09 08:51 ET",
-"throttled": 332,
+"interns": 8961,
+"jobs": 185486,
+"new_alerts": 2,
+"ok": 4106,
+"ran_at": "2026-12-09 08:58 ET",
+"throttled": 1008,
 "top_boards": 407,
-"top_ok": 400,
-"tracked_intern_postings": 22591
+"top_ok": 392,
+"tracked_intern_postings": 22601
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6501,6 +6500,7 @@
 "bytedance|engineer graduate software": 1796123222,
 "c h robinson|": 1796073584,
 "caci|ai automation finance operations": 1796661864,
+"caci|analyst intelligence": 1796824681,
 "caci|cleared engineer software": 1796055385,
 "caci|development engineer software": 1796066508,
 "caci|digital processing signal": 1796319553,
@@ -6657,6 +6657,7 @@
 "city of new york|design engineer": 1796305108,
 "city of oklahoma city|city part round time year": 1796106182,
 "city of philadelphia|development housing income mixed planning": 1796757795,
+"city of philadelphia|e h m o optimization": 1796824681,
 "city utilities of springfield|admin database it": 1796319553,
 "cityofnewyork|design engineer": 1796586270,
 "civil and environmental consultants|architecture landscape": 1796149863,
@@ -8687,6 +8688,7 @@
 "sba communications|": 1796133823,
 "sc johnson|aug entomology intake march": 1796739936,
 "sc johnson|august engineering intake march packaging": 1796739936,
+"schneider electric|analyst security": 1796824681,
 "schneider electric|digital security": 1796180967,
 "schweitzer engineering laboratories|application engineering": 1796150547,
 "scor|data science": 1796053358,
@@ -9471,5 +9473,5 @@
 "zushealth|acquisition data engineering software": 1796507293,
 "zynga|ai production": 1796324584
 },
-"sweep_n": 589
+"sweep_n": 590
 }
