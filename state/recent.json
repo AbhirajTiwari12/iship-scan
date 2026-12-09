@@ -80330,5 +80330,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-baxter-baxter-JR-214585",
 "_ts": 1796856583
+},
+{
+"role_title": "Edge AI Engineering Intern (Summer 2027)",
+"company": "Motorola Solutions",
+"posted_at": "2026-12-09 17:58 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71568?s=gh-awesome-ml-internships-2027",
+"detected_at": "2026-12-09 17:58 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Plantation, FL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:zapply-ml",
+"id": "fd:zapply-ml:https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71568",
+"_ts": 1796857091
 }
 ]
