@@ -78506,5 +78506,43 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017349156",
 "_ts": 1796844372
+},
+{
+"role_title": "2027 Summer Internship (US) - Software Engineer",
+"company": "Zebra Technologies",
+"posted_at": "2026-12-09 14:31 ET (first seen)",
+"link": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103626",
+"detected_at": "2026-12-09 14:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Holtsville, New York",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:zebra:Zebra_careers:JR103626",
+"_ts": 1796844701
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-09 14:31 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Minneapolis-Minnesota-United-States-of-America/Intern_JR047386",
+"detected_at": "2026-12-09 14:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Minneapolis, Minnesota, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 85,
+"source": "workday",
+"id": "wd:ms:private:JR047386",
+"_ts": 1796844701
 }
 ]

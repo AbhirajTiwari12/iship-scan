@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 108,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 109,
 "ashby:cursor": 141,
 "ashby:lendable": 11,
 "ashby:limble": 25,
@@ -5851,27 +5851,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796839509,
+"last_digest": 1796844701,
 "last_run": {
-"boards": 4922,
-"duration_s": 325.4,
+"boards": 914,
+"duration_s": 207.1,
 "errors": {
-"0": 47,
-"404": 3,
-"429": 881
+"0": 55,
+"404": 1,
+"429": 307
 },
 "excluded_citizen_only": 0,
-"failed": 931,
-"immediate": 0,
-"interns": 8717,
-"jobs": 182142,
+"failed": 363,
+"immediate": 2,
+"interns": 3410,
+"jobs": 55255,
 "new_alerts": 2,
-"ok": 3991,
-"ran_at": "2026-12-09 14:26 ET",
-"throttled": 928,
+"ok": 551,
+"ran_at": "2026-12-09 14:31 ET",
+"throttled": 362,
 "top_boards": 407,
-"top_ok": 349,
-"tracked_intern_postings": 22886
+"top_ok": 367,
+"tracked_intern_postings": 22888
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8025,7 +8025,7 @@
 "moog|engineering quality": 1796507293,
 "moog|engineering systems": 1796697135,
 "moog|manufacturing": 1796154318,
-"morgan stanley|": 1796837396,
+"morgan stanley|": 1796844701,
 "morningstar|": 1796156081,
 "morningstar|design": 1796151949,
 "morningstar|design link partner": 1796156563,
@@ -9555,6 +9555,7 @@
 "zebra technologies|digital marketing projects": 1796663989,
 "zebra technologies|electrical engineer": 1796334115,
 "zebra technologies|engineer firmware software": 1796693761,
+"zebra technologies|engineer software": 1796844701,
 "zebra|ai gen management product": 1796084464,
 "zebra|application engineer machine vision": 1796695786,
 "zebra|computing engineer mobile wlan": 1796343736,
