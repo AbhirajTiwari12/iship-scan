@@ -5852,25 +5852,24 @@
 "fails_v": 2,
 "last_digest": 1796828624,
 "last_run": {
-"boards": 5114,
-"duration_s": 313.9,
+"boards": 912,
+"duration_s": 187.3,
 "errors": {
-"0": 17,
-"404": 1,
-"429": 1069
+"0": 289,
+"429": 123
 },
-"excluded_citizen_only": 0,
-"failed": 1087,
-"immediate": 1,
-"interns": 8799,
-"jobs": 183405,
-"new_alerts": 3,
-"ok": 4027,
-"ran_at": "2026-12-09 10:23 ET",
-"throttled": 1086,
+"excluded_citizen_only": 1,
+"failed": 412,
+"immediate": 0,
+"interns": 2245,
+"jobs": 51785,
+"new_alerts": 0,
+"ok": 500,
+"ran_at": "2026-12-09 10:29 ET",
+"throttled": 412,
 "top_boards": 407,
-"top_ok": 379,
-"tracked_intern_postings": 22656
+"top_ok": 357,
+"tracked_intern_postings": 22658
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7091,6 +7090,7 @@
 "general dynamics information technology|security technical": 1796447571,
 "general dynamics mission systems|analytics data engineering": 1796267502,
 "general dynamics mission systems|asset data enterprise management quality software": 1796224538,
+"general dynamics mission systems|cross crypto domain engineer software solutions": 1796830157,
 "general dynamics mission systems|cybersecurity defense resilience": 1796224718,
 "general dynamics mission systems|december engineering may mechanical": 1796059684,
 "general dynamics mission systems|design electrical engineer hardware": 1795999879,
