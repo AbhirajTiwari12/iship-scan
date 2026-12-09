@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 100,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 101,
 "ashby:cursor": 141,
 "ashby:lendable": 11,
 "ashby:limble": 23,
@@ -5852,24 +5852,25 @@
 "fails_v": 2,
 "last_digest": 1796839509,
 "last_run": {
-"boards": 4920,
-"duration_s": 317.5,
+"boards": 914,
+"duration_s": 190.7,
 "errors": {
-"0": 28,
-"429": 880
+"0": 46,
+"404": 1,
+"429": 292
 },
 "excluded_citizen_only": 0,
-"failed": 908,
-"immediate": 0,
-"interns": 8821,
-"jobs": 183064,
-"new_alerts": 2,
-"ok": 4012,
-"ran_at": "2026-12-09 13:55 ET",
-"throttled": 908,
+"failed": 339,
+"immediate": 2,
+"interns": 3450,
+"jobs": 56270,
+"new_alerts": 3,
+"ok": 575,
+"ran_at": "2026-12-09 14:01 ET",
+"throttled": 338,
 "top_boards": 407,
-"top_ok": 372,
-"tracked_intern_postings": 22866
+"top_ok": 373,
+"tracked_intern_postings": 22872
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5881,7 +5882,7 @@
 "abbott|engineering": 1796725538,
 "abbott|science": 1796727030,
 "abbvie|acceleration advanced ai capabilities global patient safety": 1796759442,
-"abbvie|adme phd qtas quantitative sciences translational": 1796841736,
+"abbvie|adme phd qtas quantitative sciences translational": 1796842869,
 "abbvie|agentic ai phd": 1796325346,
 "abbvie|ai analytical applications biologics d data ml r science": 1796229164,
 "abbvie|ai rdqa tools": 1796758502,
@@ -6407,6 +6408,7 @@
 "boeing|conversion engineering program to": 1796152309,
 "boeing|engineering": 1796156081,
 "boler hendrickson anchor harvey|engineering product": 1796305108,
+"booz allen hamilton|27 contracts university": 1796842869,
 "booz allen hamilton|ai corporate data growth intelligence": 1796762669,
 "booz allen hamilton|albuquerque developer games nm software university": 1796693761,
 "booz allen hamilton|co colorado engineer games springs systems university": 1796693761,
@@ -7674,6 +7676,7 @@
 "leidos|engineer integration software systems": 1796713453,
 "leidos|engineer missile systems": 1796424156,
 "leidos|engineer systems": 1796734782,
+"leidos|engineering software": 1796842869,
 "leidos|execution migration": 1796713453,
 "leidos|gas utilities": 1796403696,
 "leidos|generation power": 1796403696,
