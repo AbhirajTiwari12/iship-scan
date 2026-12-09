@@ -76131,5 +76131,24 @@
 "source": "greenhouse",
 "id": "gh:icapitalnetwork:8974579002",
 "_ts": 1796826425
+},
+{
+"role_title": "Supplier Quality Intern",
+"company": "Boston Dynamics",
+"posted_at": "2026-12-09 09:32 ET (first seen)",
+"link": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Supplier-Quality-Intern_R3494",
+"detected_at": "2026-12-09 09:32 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Other Eng",
+"location": "Waltham Office (POST)",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 86,
+"source": "workday",
+"id": "wd:bostondynamics:Boston_Dynamics:R3494",
+"_ts": 1796826736
 }
 ]
