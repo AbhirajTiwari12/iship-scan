@@ -81679,5 +81679,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-statestreet-global-R-801273",
 "_ts": 1796865055
+},
+{
+"role_title": "Intern - Design Assurance (Summer 2027)",
+"company": "Plexus",
+"posted_at": "2026-12-09 20:36 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-plexus-plexus-careers-R044366?s=gh-internships-2027",
+"detected_at": "2026-12-09 20:36 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Raleigh, NC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-plexus-plexus-careers-R044366",
+"_ts": 1796866562
 }
 ]

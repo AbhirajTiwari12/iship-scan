@@ -5812,10 +5812,10 @@
 "ashby:lendable": 11,
 "ashby:limble": 27,
 "ashby:parabola-io": 6,
-"ashby:the-robotics-company": 25,
+"ashby:the-robotics-company": 27,
 "greenhouse:abnormalsecurity": 23,
 "greenhouse:amca": 14,
-"greenhouse:apolloio": 29,
+"greenhouse:apolloio": 31,
 "greenhouse:auctane": 25,
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 22,
@@ -5853,24 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796862724,
 "last_run": {
-"boards": 914,
-"duration_s": 176.0,
+"boards": 5114,
+"duration_s": 281.4,
 "errors": {
-"0": 53,
-"429": 313
+"0": 34,
+"404": 2,
+"429": 1047
 },
 "excluded_citizen_only": 0,
-"failed": 366,
-"immediate": 0,
-"interns": 3411,
-"jobs": 55323,
-"new_alerts": 0,
-"ok": 548,
-"ran_at": "2026-12-09 20:14 ET",
-"throttled": 366,
+"failed": 1083,
+"immediate": 1,
+"interns": 8892,
+"jobs": 183071,
+"new_alerts": 1,
+"ok": 4031,
+"ran_at": "2026-12-09 20:36 ET",
+"throttled": 1081,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 23290
+"top_ok": 367,
+"tracked_intern_postings": 23294
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8468,6 +8469,7 @@
 "planet|engineer spacecraft systems": 1796770521,
 "planet|engineering spacecraft systems": 1796770521,
 "plante moran|go market to": 1796251037,
+"plexus|assurance design": 1796866562,
 "plexus|assurance design engineer": 1796122194,
 "plexus|centered design user": 1796851450,
 "plexus|engineer hardware": 1796122194,
@@ -9744,5 +9746,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 636
+"sweep_n": 638
 }
