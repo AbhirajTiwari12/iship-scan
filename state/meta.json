@@ -5857,23 +5857,23 @@
 "last_digest": 1796936602,
 "last_run": {
 "boards": 914,
-"duration_s": 194.7,
+"duration_s": 198.0,
 "errors": {
-"0": 58,
+"0": 53,
 "429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 372,
-"immediate": 1,
-"interns": 3659,
-"jobs": 55326,
-"new_alerts": 1,
-"ok": 542,
-"ran_at": "2026-12-10 16:55 ET",
-"throttled": 372,
+"failed": 367,
+"immediate": 2,
+"interns": 3628,
+"jobs": 55583,
+"new_alerts": 2,
+"ok": 547,
+"ran_at": "2026-12-10 17:04 ET",
+"throttled": 367,
 "top_boards": 407,
-"top_ok": 355,
-"tracked_intern_postings": 24275
+"top_ok": 357,
+"tracked_intern_postings": 24284
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7085,6 +7085,7 @@
 "esri|design product": 1796244098,
 "esri|development software": 1796195790,
 "essentia health|community health": 1796142476,
+"etched|architecture datapath": 1796940258,
 "eulerity|ai automation marketing product": 1796248580,
 "eurofins|3 6 it month opportunity or": 1796137326,
 "eurofins|6 ai engineering month software": 1796733654,
@@ -9178,6 +9179,7 @@
 "samsung research|ai connectivity incubation research wireless": 1796844913,
 "samsung research|ai research wireless": 1796254462,
 "samsung research|computational designer": 1796757593,
+"samsung research|engineer knox security software": 1796940258,
 "samsung research|memory personalization": 1796666885,
 "samsung semiconductor|ai engineer generative software": 1796710191,
 "samsung semiconductor|ai engineering storage systems": 1796173909,
@@ -10112,5 +10114,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 722
+"sweep_n": 723
 }

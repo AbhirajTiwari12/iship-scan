@@ -88785,5 +88785,43 @@
 "source": "oracle",
 "id": "or:iawmqy:careers:302202",
 "_ts": 1796939707
+},
+{
+"role_title": "Datapath Architecture Intern",
+"company": "Etched",
+"posted_at": "2026-12-10 17:01 ET",
+"link": "https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187",
+"detected_at": "2026-12-10 17:04 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Hardware/Chips",
+"location": "San Jose",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 98,
+"source": "ashby",
+"id": "ab:etched:953b6f2c-2c63-41d4-8d4b-0bffe36fb187",
+"_ts": 1796940258
+},
+{
+"role_title": "2027 Summer Intern, Software Engineer, Knox Security",
+"company": "Samsung Research America",
+"posted_at": "2026-12-10 17:03 ET",
+"link": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8976875002",
+"detected_at": "2026-12-10 17:04 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "665 Clyde Avenue, Mountain View,  CA, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "greenhouse",
+"id": "gh:samsungresearchamericainternship:8976875002",
+"_ts": 1796940258
 }
 ]
