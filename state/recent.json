@@ -83807,5 +83807,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000166377958",
 "_ts": 1796884884
+},
+{
+"role_title": "Hardware Engineer Intern",
+"company": "Danaher",
+"posted_at": "2026-12-08 19:00 ET",
+"link": "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/Irvine-California-United-States/Hardware-Engineer-Intern_R1322349",
+"detected_at": "2026-12-10 02:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "Irvine, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:simplify",
+"id": "fd:simplify:66d450d2-ffd0-458d-990b-a4e317c115b9",
+"_ts": 1796888256
 }
 ]
