@@ -5857,23 +5857,23 @@
 "last_digest": 1796941865,
 "last_run": {
 "boards": 914,
-"duration_s": 199.0,
+"duration_s": 191.6,
 "errors": {
-"0": 45,
-"429": 312
+"0": 53,
+"429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 357,
-"immediate": 1,
-"interns": 3707,
-"jobs": 55973,
+"failed": 367,
+"immediate": 0,
+"interns": 3690,
+"jobs": 55640,
 "new_alerts": 1,
-"ok": 557,
-"ran_at": "2026-12-10 18:04 ET",
-"throttled": 357,
+"ok": 547,
+"ran_at": "2026-12-10 18:08 ET",
+"throttled": 367,
 "top_boards": 407,
-"top_ok": 368,
-"tracked_intern_postings": 24344
+"top_ok": 361,
+"tracked_intern_postings": 24346
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9190,6 +9190,7 @@
 "samsung research internship|ai connectivity incubation research wireless": 1796849058,
 "samsung research internship|ai research wireless": 1796258097,
 "samsung research internship|computational designer": 1796760619,
+"samsung research internship|engineer knox security software": 1796944086,
 "samsung research internship|memory personalization": 1796693761,
 "samsung research|3d computational designer specialist": 1796757593,
 "samsung research|6g ai algorithm communication design wireless": 1796161493,

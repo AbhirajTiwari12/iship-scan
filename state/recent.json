@@ -89412,5 +89412,24 @@
 "source": "workday",
 "id": "wd:trimble:TrimbleCareers:R58077",
 "_ts": 1796943882
+},
+{
+"role_title": "2027 Summer Intern, Software Engineer, Knox Security",
+"company": "Samsung Research America Internship",
+"posted_at": "2026-12-10 18:08 ET (first seen)",
+"link": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8976875002?s=gh-internships-2027",
+"detected_at": "2026-12-10 18:08 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "665 Clyde Avenue, Mountain...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8976875002",
+"_ts": 1796944086
 }
 ]
