@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 122,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 123,
 "ashby:context": 8,
 "ashby:cursor": 156,
 "ashby:lendable": 15,
@@ -5856,24 +5856,24 @@
 "last_digest": 1796925783,
 "last_run": {
 "boards": 915,
-"duration_s": 204.1,
+"duration_s": 183.1,
 "errors": {
-"0": 42,
+"0": 308,
 "404": 1,
-"429": 303
+"429": 95
 },
-"excluded_citizen_only": 0,
-"failed": 346,
+"excluded_citizen_only": 1,
+"failed": 404,
 "immediate": 0,
-"interns": 3771,
-"jobs": 56261,
-"new_alerts": 1,
-"ok": 569,
-"ran_at": "2026-12-10 14:24 ET",
-"throttled": 345,
+"interns": 2174,
+"jobs": 52114,
+"new_alerts": 0,
+"ok": 511,
+"ran_at": "2026-12-10 14:27 ET",
+"throttled": 403,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 24053
+"top_ok": 368,
+"tracked_intern_postings": 24054
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5952,6 +5952,7 @@
 "aecom|civil engineering remediation": 1796238325,
 "aecom|consulting services": 1796228343,
 "aecom|dam engineer safety structural": 1796919368,
+"aecom|dam engineering safety": 1796930869,
 "aecom|electrical": 1796766150,
 "aecom|engineering": 1796050557,
 "aecom|engineering environment sustainability": 1796906253,
