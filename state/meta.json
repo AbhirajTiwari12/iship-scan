@@ -5823,7 +5823,7 @@
 "greenhouse:qgenda": 10,
 "greenhouse:shein": 36,
 "greenhouse:udemy": 136,
-"greenhouse:xai": 152,
+"greenhouse:xai": 153,
 "icims:careers-uwmcareers.icims.com": 6,
 "rippling:citylogix": 8,
 "workable:twgai": 23,
@@ -5854,25 +5854,25 @@
 "fails_v": 2,
 "last_digest": 1796909419,
 "last_run": {
-"boards": 916,
-"duration_s": 194.6,
+"boards": 4920,
+"duration_s": 333.7,
 "errors": {
-"0": 283,
+"0": 30,
 "404": 1,
-"429": 116
+"429": 912
 },
 "excluded_citizen_only": 0,
-"failed": 400,
+"failed": 943,
 "immediate": 0,
-"interns": 2210,
-"jobs": 52382,
-"new_alerts": 0,
-"ok": 516,
-"ran_at": "2026-12-10 09:23 ET",
-"throttled": 399,
+"interns": 9068,
+"jobs": 182080,
+"new_alerts": 1,
+"ok": 3977,
+"ran_at": "2026-12-10 09:26 ET",
+"throttled": 942,
 "top_boards": 408,
-"top_ok": 368,
-"tracked_intern_postings": 23797
+"top_ok": 372,
+"tracked_intern_postings": 23802
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6962,6 +6962,7 @@
 "ecolab|engineering mining sales technical": 1796331405,
 "ecolab|planning tamheer": 1796279464,
 "egis|architect designer junior or": 1796309230,
+"egis|construction inspector": 1796912803,
 "egis|transportation": 1796133823,
 "electric power engineers|cybersecurity": 1796397156,
 "elevance health companies|behavioral health management product": 1796507293,
@@ -9900,5 +9901,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 690
+"sweep_n": 691
 }
