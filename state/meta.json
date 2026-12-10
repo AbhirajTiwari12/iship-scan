@@ -5854,25 +5854,24 @@
 "fails_v": 2,
 "last_digest": 1796871708,
 "last_run": {
-"boards": 5113,
-"duration_s": 337.3,
+"boards": 916,
+"duration_s": 200.3,
 "errors": {
-"0": 33,
-"404": 1,
-"429": 1061
+"0": 50,
+"429": 325
 },
 "excluded_citizen_only": 0,
-"failed": 1095,
-"immediate": 0,
-"interns": 8982,
-"jobs": 182975,
-"new_alerts": 2,
-"ok": 4018,
-"ran_at": "2026-12-10 02:59 ET",
-"throttled": 1094,
+"failed": 375,
+"immediate": 1,
+"interns": 3652,
+"jobs": 55330,
+"new_alerts": 1,
+"ok": 541,
+"ran_at": "2026-12-10 03:04 ET",
+"throttled": 375,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 23648
+"top_ok": 365,
+"tracked_intern_postings": 23649
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8356,6 +8355,7 @@
 "northrop grumman|control dulles guidance navigation va": 1796775881,
 "northrop grumman|critical development skills": 1796059864,
 "northrop grumman|cyber engineer fl systems tampa": 1796238325,
+"northrop grumman|electronics engineering hardware": 1796889896,
 "northrop grumman|elkridge engineering industrial md": 1796847192,
 "northrop grumman|engineer fl melbourne network": 1796173502,
 "northrop grumman|engineer il meadows rolling test": 1796401670,
