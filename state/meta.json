@@ -5808,7 +5808,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 116,
-"ashby:context": 1,
+"ashby:context": 2,
 "ashby:cursor": 156,
 "ashby:lendable": 11,
 "ashby:limble": 27,
@@ -5819,7 +5819,7 @@
 "greenhouse:apolloio": 32,
 "greenhouse:auctane": 29,
 "greenhouse:cribl": 18,
-"greenhouse:drivewealth": 2,
+"greenhouse:drivewealth": 3,
 "greenhouse:hankooktireamericacorp": 26,
 "greenhouse:lucidbots": 26,
 "greenhouse:qgenda": 10,
@@ -5855,24 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796920325,
 "last_run": {
-"boards": 914,
-"duration_s": 188.9,
+"boards": 4919,
+"duration_s": 345.7,
 "errors": {
-"0": 29,
-"429": 287
+"0": 39,
+"404": 2,
+"429": 843
 },
-"excluded_citizen_only": 0,
-"failed": 316,
-"immediate": 1,
-"interns": 3869,
-"jobs": 57479,
+"excluded_citizen_only": 1,
+"failed": 884,
+"immediate": 0,
+"interns": 9209,
+"jobs": 183650,
 "new_alerts": 1,
-"ok": 598,
-"ran_at": "2026-12-10 11:44 ET",
-"throttled": 316,
+"ok": 4035,
+"ran_at": "2026-12-10 11:48 ET",
+"throttled": 882,
 "top_boards": 407,
-"top_ok": 392,
-"tracked_intern_postings": 23916
+"top_ok": 360,
+"tracked_intern_postings": 23925
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9018,6 +9019,7 @@
 "saint leo university|accessibility mentor nfws peer student worker": 1796758915,
 "saint leo university|center fws student wellness worker": 1796151086,
 "salesforce|delivery demand": 1796910359,
+"salesforce|devops engineer government security": 1796921283,
 "salesforce|innovation q2c": 1796910171,
 "sallie mae|analytics": 1796056506,
 "sallie mae|college lending management product student": 1796830711,
@@ -9485,6 +9487,7 @@
 "texas instruments|ai analog design engineering ic ml": 1796918411,
 "texas instruments|ai edge engineer systems": 1796083678,
 "texas instruments|ai edge engineering systems": 1796063947,
+"texas instruments|analysis digital failure lehi ms phd ut": 1796921283,
 "texas instruments|atd engineer product test": 1796311273,
 "texas instruments|austin engineering sales tx": 1796414868,
 "texas instruments|design digital engineering verification": 1796153155,
@@ -9950,5 +9953,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 700
+"sweep_n": 701
 }
