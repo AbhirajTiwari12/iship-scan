@@ -87170,5 +87170,43 @@
 "source": "feed:zapply-ml",
 "id": "fd:zapply-ml:https://zapply.jobs/l/d/eightfold-micron-45530213",
 "_ts": 1796932343
+},
+{
+"role_title": "Summer 2027 Internship/Co-op",
+"company": "SpaceX",
+"posted_at": "2026-12-10 14:54 ET",
+"link": "https://boards.greenhouse.io/spacex/jobs/8694573002?gh_jid=8694573002",
+"detected_at": "2026-12-10 14:55 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "General",
+"location": "Flexible - Any SpaceX Site",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 99,
+"source": "greenhouse",
+"id": "gh:spacex:8694573002",
+"_ts": 1796932534
+},
+{
+"role_title": "Internship - Electrical Engineer",
+"company": "ASML",
+"posted_at": "2026-12-10 14:55 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Electrical-Engineer_J-00357000",
+"detected_at": "2026-12-10 14:55 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "EE/ECE",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 92,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00357000",
+"_ts": 1796932534
 }
 ]

@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 129,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 130,
 "ashby:context": 10,
 "ashby:cursor": 156,
 "ashby:lendable": 15,
@@ -5857,24 +5857,24 @@
 "last_digest": 1796931055,
 "last_run": {
 "boards": 915,
-"duration_s": 186.8,
+"duration_s": 201.7,
 "errors": {
-"0": 47,
+"0": 56,
 "404": 1,
-"429": 312
+"429": 318
 },
 "excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 1,
-"interns": 3660,
-"jobs": 55785,
-"new_alerts": 1,
-"ok": 555,
-"ran_at": "2026-12-10 14:52 ET",
-"throttled": 359,
+"failed": 375,
+"immediate": 2,
+"interns": 3665,
+"jobs": 55338,
+"new_alerts": 2,
+"ok": 540,
+"ran_at": "2026-12-10 14:55 ET",
+"throttled": 374,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 24085
+"top_ok": 356,
+"tracked_intern_postings": 24087
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6229,7 +6229,7 @@
 "asml|development training virtual": 1796169894,
 "asml|duv end to": 1796058959,
 "asml|efficiency engineer operational": 1796169894,
-"asml|electrical engineer": 1796074545,
+"asml|electrical engineer": 1796932534,
 "asml|electrical engineer facilities measurement test": 1796920730,
 "asml|engineer euv metrology optical": 1796231184,
 "asml|engineer factory quality": 1796702713,
@@ -9313,6 +9313,7 @@
 "southstate bank|": 1796411618,
 "space dynamics laboratory|ai applied learning machine scientific": 1796313864,
 "space dynamics laboratory|optical quantum technician": 1796083678,
+"spacex|": 1796932534,
 "splc|data development integrity systems": 1796083678,
 "spotify|city content new phd platform research scientist york": 1796406309,
 "spotify|city new personalization phd research scientist york": 1796406309,
