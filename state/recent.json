@@ -83598,5 +83598,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266233",
 "_ts": 1796878822
+},
+{
+"role_title": "Driver Apprentice-Road",
+"company": "FedEx Freight",
+"posted_at": "2026-12-10 00:03 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFSTNStaunton/Driver-Apprentice-Road_RC6843",
+"detected_at": "2026-12-10 00:03 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFSTN/Staunton",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC6843",
+"_ts": 1796879031
 }
 ]
