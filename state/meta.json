@@ -5855,23 +5855,23 @@
 "last_digest": 1796871708,
 "last_run": {
 "boards": 914,
-"duration_s": 212.6,
+"duration_s": 191.2,
 "errors": {
-"0": 178,
-"429": 187
+"0": 44,
+"429": 306
 },
 "excluded_citizen_only": 0,
-"failed": 365,
+"failed": 350,
 "immediate": 1,
-"interns": 3247,
-"jobs": 54877,
+"interns": 3807,
+"jobs": 56261,
 "new_alerts": 1,
-"ok": 549,
-"ran_at": "2026-12-10 05:12 ET",
-"throttled": 365,
+"ok": 564,
+"ran_at": "2026-12-10 05:19 ET",
+"throttled": 350,
 "top_boards": 407,
-"top_ok": 376,
-"tracked_intern_postings": 23670
+"top_ok": 372,
+"tracked_intern_postings": 23674
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8315,6 +8315,7 @@
 "nokia|engineering industrial mfg optics": 1796693761,
 "nokia|engineering support": 1796220981,
 "nokia|fi research wi": 1796263830,
+"nokia|information quantum research": 1796897956,
 "nokia|network optical passive": 1796651143,
 "nordson|engineer manufacturing": 1796075807,
 "nordson|engineering tooling": 1796659408,

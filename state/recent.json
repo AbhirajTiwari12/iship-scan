@@ -83940,5 +83940,24 @@
 "source": "workday",
 "id": "wd:philips:jobs-and-careers:596526",
 "_ts": 1796897543
+},
+{
+"role_title": "Quantum Information Research Intern",
+"company": "Nokia",
+"posted_at": "2026-12-10",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688",
+"detected_at": "2026-12-10 05:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:42688",
+"_ts": 1796897956
 }
 ]
