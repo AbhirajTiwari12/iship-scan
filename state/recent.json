@@ -86581,5 +86581,24 @@
 "source": "workday",
 "id": "wd:bah:bah_jobs:R0248384",
 "_ts": 1796928515
+},
+{
+"role_title": "Post-Production Intern - Summer 2027",
+"company": "Rocket Companies",
+"posted_at": "2026-12-10 13:58 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084726?s=gh-internships-2027",
+"detected_at": "2026-12-10 13:58 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Detroit, MI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084726",
+"_ts": 1796929097
 }
 ]
