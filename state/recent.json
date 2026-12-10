@@ -89127,5 +89127,24 @@
 "source": "workday",
 "id": "wd:trimble:TrimbleCareers:R57840",
 "_ts": 1796942256
+},
+{
+"role_title": "Global Collections Analyst Intern",
+"company": "Dropbox",
+"posted_at": "2026-12-10 17:39 ET",
+"link": "https://jobs.dropbox.com/listing/8471857?gh_jid=8471857",
+"detected_at": "2026-12-10 17:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Remote - Ireland",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "greenhouse",
+"id": "gh:dropbox:8471857",
+"_ts": 1796942457
 }
 ]

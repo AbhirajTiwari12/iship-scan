@@ -5857,23 +5857,23 @@
 "last_digest": 1796941865,
 "last_run": {
 "boards": 914,
-"duration_s": 197.2,
+"duration_s": 183.2,
 "errors": {
-"0": 40,
-"429": 310
+"0": 48,
+"429": 320
 },
 "excluded_citizen_only": 0,
-"failed": 350,
+"failed": 368,
 "immediate": 1,
-"interns": 3725,
-"jobs": 56214,
+"interns": 3648,
+"jobs": 55462,
 "new_alerts": 1,
-"ok": 564,
-"ran_at": "2026-12-10 17:37 ET",
-"throttled": 350,
+"ok": 546,
+"ran_at": "2026-12-10 17:40 ET",
+"throttled": 368,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 24315
+"top_ok": 364,
+"tracked_intern_postings": 24316
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7010,6 +7010,7 @@
 "draper|gnc space": 1796055578,
 "draper|integration systems test": 1796669666,
 "draper|intelligence machine": 1796411404,
+"dropbox|analyst collections global": 1796942457,
 "due to several reasons|opportunities research students university ux": 1796202102,
 "duetti|employee experience": 1796331585,
 "duolingo|animator technical thrive": 1796693761,
