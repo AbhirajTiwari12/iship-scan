@@ -83769,5 +83769,43 @@
 "source": "workday",
 "id": "wd:rbc:rbcglobal1:R-0000183270",
 "_ts": 1796882882
+},
+{
+"role_title": "Internship 2027,PS-GH/ENG5-TH Test & Software Engineer (R&D Engineering Laboratory)",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-10 01:33 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000166377818",
+"detected_at": "2026-12-10 01:41 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Hemaraj Eastern Seaboard Industrial Estate, RAYONG, TH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000166377818",
+"_ts": 1796884884
+},
+{
+"role_title": "Internship 2027, Engineering in Manufacturing (Injection Molding), Power Solution (HmjP/MOE1.1)",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-10 01:36 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000166377958",
+"detected_at": "2026-12-10 01:41 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Hemaraj Eastern Seaboard Industrial Estate, RAYONG, TH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000166377958",
+"_ts": 1796884884
 }
 ]
