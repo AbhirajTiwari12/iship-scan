@@ -85764,5 +85764,43 @@
 "source": "icims",
 "id": "ic:careers-heart:18273",
 "_ts": 1796922407
+},
+{
+"role_title": "2027 Summer Student Opportunities Technology & Operations - Business Support, 8-12 Months",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-10 12:13 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Business-Support--8-12-Months_R-0000194784-3",
+"detected_at": "2026-12-10 12:13 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:rbc:ExternalPrivatePostingStudents:R-0000194784",
+"_ts": 1796922789
+},
+{
+"role_title": "Internship - Mechanical Engineer",
+"company": "ASML",
+"posted_at": "2026-12-10 12:13 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Mechanical-Engineer_J-00356680",
+"detected_at": "2026-12-10 12:13 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00356680",
+"_ts": 1796922789
 }
 ]
