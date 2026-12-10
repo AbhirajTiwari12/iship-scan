@@ -5856,24 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796941865,
 "last_run": {
-"boards": 914,
-"duration_s": 204.3,
+"boards": 5109,
+"duration_s": 282.7,
 "errors": {
-"0": 52,
-"429": 313
+"0": 46,
+"429": 1062
 },
 "excluded_citizen_only": 0,
-"failed": 365,
-"immediate": 4,
-"interns": 3700,
-"jobs": 55595,
-"new_alerts": 8,
-"ok": 549,
-"ran_at": "2026-12-10 18:34 ET",
-"throttled": 365,
+"failed": 1108,
+"immediate": 0,
+"interns": 9033,
+"jobs": 182470,
+"new_alerts": 1,
+"ok": 4001,
+"ran_at": "2026-12-10 18:43 ET",
+"throttled": 1108,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 24385
+"top_ok": 350,
+"tracked_intern_postings": 24386
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7284,6 +7284,7 @@
 "geico|ai software tdp": 1796747394,
 "gelbergroup|graduation infrastructure part school time year": 1796507293,
 "gelber|graduation infrastructure part school time year": 1796414405,
+"genentech|agentic ai discovery drug": 1796946239,
 "genentech|ai aibt biology clinical translation": 1796924123,
 "genentech|ai aibt biology systems translation": 1796304764,
 "genentech|ai aibt biology translation": 1796934458,
@@ -10158,5 +10159,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 729
+"sweep_n": 730
 }

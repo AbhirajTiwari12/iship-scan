@@ -89754,5 +89754,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:344a5721-caef-4009-ad22-b1bb652897ff",
 "_ts": 1796945665
+},
+{
+"role_title": "2027 Summer Intern - Agentic AI | AI for Drug Discovery",
+"company": "Genentech",
+"posted_at": "2026-12-10 18:43 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/New-York/XMLNAME-2027-Summer-Intern---Agentic-AI---AI-for-Drug-Discovery_202612-131324",
+"detected_at": "2026-12-10 18:43 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "New York",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202612-131324",
+"_ts": 1796946239
 }
 ]
