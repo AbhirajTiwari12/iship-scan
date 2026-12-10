@@ -5856,24 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796936602,
 "last_run": {
-"boards": 914,
-"duration_s": 199.1,
+"boards": 4916,
+"duration_s": 311.7,
 "errors": {
 "0": 35,
-"429": 296
+"429": 904
 },
 "excluded_citizen_only": 0,
-"failed": 331,
-"immediate": 0,
-"interns": 3800,
-"jobs": 56857,
-"new_alerts": 0,
-"ok": 583,
-"ran_at": "2026-12-10 16:27 ET",
-"throttled": 331,
+"failed": 939,
+"immediate": 1,
+"interns": 8969,
+"jobs": 182267,
+"new_alerts": 2,
+"ok": 3977,
+"ran_at": "2026-12-10 16:31 ET",
+"throttled": 939,
 "top_boards": 407,
-"top_ok": 378,
-"tracked_intern_postings": 24251
+"top_ok": 361,
+"tracked_intern_postings": 24255
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6908,6 +6908,7 @@
 "crowdstrike|engineering falcon guardian product": 1796317311,
 "crowdstrike|global launch public sector": 1796660459,
 "crowdstrike|intelligence launch": 1796355372,
+"crowdstrike|it launch": 1796938278,
 "crowdstrike|launch ops": 1796693761,
 "crowdstrike|sales tech": 1796412076,
 "crowe|ai engineering": 1796744718,
@@ -9312,6 +9313,7 @@
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
 "sk hynix|design ecc engineering": 1796259186,
+"skanska|": 1796938278,
 "skanska|data": 1796430963,
 "skf|engineering product": 1796867566,
 "skidmore owings and merrill|architecture": 1796305108,
@@ -10103,5 +10105,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 720
+"sweep_n": 721
 }

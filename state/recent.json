@@ -88595,5 +88595,43 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000166537239",
 "_ts": 1796937760
+},
+{
+"role_title": "IT Launch Intern (Summer 2027)",
+"company": "Crowdstrike",
+"posted_at": "2026-12-10 16:31 ET (first seen)",
+"link": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046",
+"detected_at": "2026-12-10 16:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "workday",
+"id": "wd:crowdstrike:crowdstrikecareers:R31046",
+"_ts": 1796938278
+},
+{
+"role_title": "Intern",
+"company": "Skanska",
+"posted_at": "2026-12-10 16:31 ET (first seen)",
+"link": "https://careers-skanska.icims.com/jobs/11017/intern/job",
+"detected_at": "2026-12-10 16:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "US, WA-Seattle",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "icims",
+"id": "ic:careers-skanska:11017",
+"_ts": 1796938278
 }
 ]
