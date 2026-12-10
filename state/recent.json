@@ -84624,5 +84624,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/phenom-bae-systems-131949BR",
 "_ts": 1796914244
+},
+{
+"role_title": "Business Systems Analyst Intern",
+"company": "Arconic",
+"posted_at": "2026-12-10",
+"link": "https://hdnn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/114456",
+"detected_at": "2026-12-10 09:54 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Massena, NY, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:hdnn:CX:114456",
+"_ts": 1796914470
 }
 ]
