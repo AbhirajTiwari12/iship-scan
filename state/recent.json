@@ -86809,5 +86809,24 @@
 "source": "icims",
 "id": "ic:careers-stifel:13391",
 "_ts": 1796929907
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Winklevoss Capital",
+"posted_at": "2026-12-10 10:59 ET",
+"link": "https://go.vansh.nyc/1X3",
+"detected_at": "2026-12-10 14:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:9033b9cd-11ea-4d1e-a604-db4e2a97ea0e",
+"_ts": 1796930261
 }
 ]

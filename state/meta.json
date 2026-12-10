@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 119,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 120,
 "ashby:context": 8,
 "ashby:cursor": 156,
 "ashby:lendable": 15,
@@ -5855,25 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796925783,
 "last_run": {
-"boards": 4920,
-"duration_s": 351.4,
+"boards": 915,
+"duration_s": 191.2,
 "errors": {
-"0": 20,
-"404": 3,
-"429": 896
+"0": 54,
+"404": 1,
+"429": 306
 },
-"excluded_citizen_only": 1,
-"failed": 919,
+"excluded_citizen_only": 0,
+"failed": 361,
 "immediate": 0,
-"interns": 8987,
-"jobs": 182960,
+"interns": 3654,
+"jobs": 55729,
 "new_alerts": 1,
-"ok": 4001,
-"ran_at": "2026-12-10 14:11 ET",
-"throttled": 916,
+"ok": 554,
+"ran_at": "2026-12-10 14:17 ET",
+"throttled": 360,
 "top_boards": 407,
-"top_ok": 377,
-"tracked_intern_postings": 24044
+"top_ok": 365,
+"tracked_intern_postings": 24046
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9895,6 +9895,7 @@
 "william and mary|aquaculture oyster program training": 1796333162,
 "william and mary|field lab": 1796319553,
 "williams|developer full stack": 1796772828,
+"winklevoss capital|engineering software": 1796930261,
 "withum|innovation technology": 1796694924,
 "wm|data science": 1796202102,
 "wolf trap foundation for the performing arts|33096 part photography time": 1796507293,
