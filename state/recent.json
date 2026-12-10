@@ -86372,5 +86372,43 @@
 "source": "oracle",
 "id": "or:epyc:CX_1001:166664",
 "_ts": 1796926411
+},
+{
+"role_title": "Engineering Intern",
+"company": "Rockwell Automation",
+"posted_at": "2026-12-10 13:19 ET (first seen)",
+"link": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/India-Pune-Mississippi-Building/Engineering-Intern_R26-9262",
+"detected_at": "2026-12-10 13:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "India Pune (Mississippi Building)",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "workday",
+"id": "wd:rockwellautomation:External-Rockwell-Automation-Early-Careers:R26-9262",
+"_ts": 1796926745
+},
+{
+"role_title": "Intern - GN&C Graduate Spring Intern",
+"company": "Amentum",
+"posted_at": "2026-12-10 13:19 ET (first seen)",
+"link": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-AL-Huntsville/Intern---GN-C-Graduate-Spring-Intern_R0174245",
+"detected_at": "2026-12-10 13:19 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "General",
+"location": "US-AL-Huntsville",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 53,
+"source": "workday",
+"id": "wd:pae:amentum_careers:R0174245",
+"_ts": 1796926745
 }
 ]
