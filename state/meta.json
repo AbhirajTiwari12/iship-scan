@@ -5829,8 +5829,8 @@
 "rippling:citylogix": 8,
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
+"workday:accenture|wd103|AccentureCareers": 1,
 "workday:amplify|wd1|Amplify_Careers": 6,
-"workday:bestbuycanada|wd3|BestBuyCA_Career": 1,
 "workday:boarshead|wd1|BHC": 7,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 15,
@@ -5856,24 +5856,25 @@
 "fails_v": 2,
 "last_digest": 1796925783,
 "last_run": {
-"boards": 914,
-"duration_s": 194.9,
+"boards": 4917,
+"duration_s": 357.5,
 "errors": {
-"0": 45,
-"429": 306
+"0": 14,
+"429": 866,
+"502": 1
 },
-"excluded_citizen_only": 0,
-"failed": 351,
-"immediate": 1,
-"interns": 3724,
-"jobs": 56124,
-"new_alerts": 1,
-"ok": 563,
-"ran_at": "2026-12-10 13:39 ET",
-"throttled": 351,
+"excluded_citizen_only": 1,
+"failed": 881,
+"immediate": 0,
+"interns": 9080,
+"jobs": 184095,
+"new_alerts": 3,
+"ok": 4036,
+"ran_at": "2026-12-10 13:42 ET",
+"throttled": 880,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 24015
+"top_ok": 388,
+"tracked_intern_postings": 24020
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6840,6 +6841,7 @@
 "constellation brands|data governance": 1796252460,
 "constellation energy|ai analyst": 1796631310,
 "continental|automatization engineering industrial": 1796740993,
+"contoro robotics|engineer mechanical robotics": 1796928154,
 "contoro|engineer mechanical robotics": 1796924689,
 "cooper standard|advanced development product": 1796748629,
 "cooper standard|ai development digital fluids product tools": 1796662982,
@@ -7255,6 +7257,7 @@
 "general dynamics information technology|analysis assurance business enterprise it process quality": 1796398350,
 "general dynamics information technology|analyst analytics data technical writer": 1796332126,
 "general dynamics information technology|associate assurance quality": 1796318833,
+"general dynamics information technology|cloud developer": 1796928154,
 "general dynamics information technology|development software": 1796312451,
 "general dynamics information technology|enterprise gdit it program": 1796161077,
 "general dynamics information technology|security technical": 1796447571,
@@ -7359,7 +7362,7 @@
 "hartford|ai management model risk": 1796156081,
 "hartford|charlotte data engineer program tech": 1796352149,
 "hartford|chicago data engineer program tech": 1796405901,
-"harvard university|associate development division faculty predoctoral research": 1796755571,
+"harvard university|associate development division faculty predoctoral research": 1796928154,
 "haskell|analytics system": 1796731993,
 "haskell|architectural cultural religious": 1796867566,
 "haskell|architecture": 1796415094,
@@ -9671,6 +9674,7 @@
 "uline|development software": 1796139070,
 "umb|analytics reporting risk": 1796066689,
 "umb|corporate trust": 1796332126,
+"umb|data management product": 1796928154,
 "underwriters laboratories|data fire institute research safety science": 1796739936,
 "underwriters laboratories|data science": 1796693761,
 "underwriters laboratories|fire heat institute research safety science transfer": 1796319553,
@@ -9997,5 +10001,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 708
+"sweep_n": 709
 }
