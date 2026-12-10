@@ -81546,5 +81546,24 @@
 "source": "workday",
 "id": "wd:spgi:SPGI_Careers:333198",
 "_ts": 1796863453
+},
+{
+"role_title": "Summer 2027 Research Assistant – AI Drug Discovery in Preclinical Hematology",
+"company": "AstraZeneca",
+"posted_at": "2026-12-09 19:47 ET (first seen)",
+"link": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232",
+"detected_at": "2026-12-09 19:47 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "US - Cambridge Kendall SQ - MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "workday",
+"id": "wd:astrazeneca:Careers:R-266232",
+"_ts": 1796863650
 }
 ]

@@ -5820,7 +5820,7 @@
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 22,
 "greenhouse:lucidbots": 22,
-"greenhouse:qgenda": 9,
+"greenhouse:qgenda": 10,
 "greenhouse:shein": 36,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
@@ -5853,24 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796862724,
 "last_run": {
-"boards": 915,
-"duration_s": 184.6,
+"boards": 4921,
+"duration_s": 327.8,
 "errors": {
-"0": 118,
-"429": 258
+"0": 4,
+"404": 1,
+"429": 879
 },
 "excluded_citizen_only": 0,
-"failed": 376,
-"immediate": 4,
-"interns": 3310,
-"jobs": 54241,
-"new_alerts": 4,
-"ok": 539,
-"ran_at": "2026-12-09 19:44 ET",
-"throttled": 376,
+"failed": 884,
+"immediate": 0,
+"interns": 8926,
+"jobs": 183466,
+"new_alerts": 1,
+"ok": 4037,
+"ran_at": "2026-12-09 19:47 ET",
+"throttled": 883,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 23261
+"top_ok": 398,
+"tracked_intern_postings": 23262
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6219,6 +6220,7 @@
 "asml|optical researcher sensor": 1796835666,
 "asm|asm global internships": 1796699205,
 "associated bank|analyst business corporate data reporting": 1796070038,
+"astrazeneca|ai assistant discovery drug hematology preclinical research": 1796863650,
 "astrazeneca|analysis trace": 1796270775,
 "astrazeneca|antibody conjugates drug oncology vitro": 1796748449,
 "astrazeneca|assistant cancer drug hematological novel research": 1796858413,
@@ -9741,5 +9743,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 634
+"sweep_n": 635
 }
