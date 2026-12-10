@@ -5824,7 +5824,6 @@
 "greenhouse:shein": 36,
 "greenhouse:udemy": 136,
 "greenhouse:xai": 160,
-"icims:careers-uwmcareers.icims.com": 6,
 "rippling:citylogix": 8,
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
@@ -5854,24 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796914814,
 "last_run": {
-"boards": 914,
-"duration_s": 220.6,
+"boards": 5112,
+"duration_s": 322.0,
 "errors": {
-"0": 71,
-"429": 299
+"0": 36,
+"429": 1032
 },
 "excluded_citizen_only": 0,
-"failed": 370,
-"immediate": 3,
-"interns": 3688,
-"jobs": 54995,
-"new_alerts": 4,
-"ok": 544,
-"ran_at": "2026-12-10 11:06 ET",
-"throttled": 370,
+"failed": 1068,
+"immediate": 2,
+"interns": 9150,
+"jobs": 183642,
+"new_alerts": 5,
+"ok": 4044,
+"ran_at": "2026-12-10 11:10 ET",
+"throttled": 1068,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 23867
+"top_ok": 362,
+"tracked_intern_postings": 23876
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6233,6 +6232,7 @@
 "associated bank|analyst business corporate data reporting": 1796070038,
 "astrazeneca|ai assistant discovery drug hematology preclinical research": 1796863650,
 "astrazeneca|analysis trace": 1796270775,
+"astrazeneca|antibody biologics engineering multispecific": 1796919042,
 "astrazeneca|antibody conjugates drug oncology vitro": 1796748449,
 "astrazeneca|assistant cancer drug hematological novel research": 1796858413,
 "astrazeneca|ca city internships redwood undergraduate": 1796410444,
@@ -7211,6 +7211,7 @@
 "gelber|graduation infrastructure part school time year": 1796414405,
 "genentech|ai aibt biology systems translation": 1796304764,
 "genentech|ai aidd discovery drug": 1796285946,
+"genentech|ai automation lab multimodal": 1796919042,
 "genentech|ai discovery drug": 1796285000,
 "genentech|analytical development digital pharmaceutical sciences technical": 1796846200,
 "genentech|banking bioprocess cell culture development operations pharma technical": 1796841930,
@@ -8614,7 +8615,9 @@
 "podium|product": 1796160357,
 "poet|engineering plant": 1796439111,
 "polaris|assets fixed": 1796655175,
+"polaris|controls systems technical": 1796919042,
 "polaris|engineering": 1796149432,
+"polaris|maintenance planning technical": 1796919042,
 "populous|americas architecture offices various": 1796586270,
 "populous|architecture event": 1796586270,
 "populous|architecture landscape offices ojb studios various": 1796586270,
@@ -8819,6 +8822,7 @@
 "robert bosch venture capital|ai embedded system": 1796693761,
 "robert bosch venture capital|ai research": 1796230471,
 "robert bosch venture capital|assistant hrbp": 1796696603,
+"robert bosch venture capital|at belgium bosch brussels opportunities": 1796919042,
 "robert bosch venture capital|bosch connected design ebike mandatory products prototyping systems ui ux": 1796133823,
 "robert bosch venture capital|bosch facility hcp management": 1796697135,
 "robert bosch venture capital|care contract customer fixed term": 1796300709,
@@ -9928,5 +9932,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 697
+"sweep_n": 698
 }
