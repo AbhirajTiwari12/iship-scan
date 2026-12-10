@@ -87056,5 +87056,43 @@
 "source": "workday",
 "id": "wd:menasha:menashacorp:R16631",
 "_ts": 1796931055
+},
+{
+"role_title": "Summer 2027 RF Deployment Internship",
+"company": "T-Mobile",
+"posted_at": "2026-12-10 14:37 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-tmobile-external-REQ385174?s=gh-internships-2027",
+"detected_at": "2026-12-10 14:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "Charlotte, North Carolina",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-tmobile-external-REQ385174",
+"_ts": 1796931421
+},
+{
+"role_title": "Grad Co-op - EH&S",
+"company": "Amgen",
+"posted_at": "2026-12-10 14:37 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-amgen-careers-R-263684?s=gh-internships-2027",
+"detected_at": "2026-12-10 14:37 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Puerto Rico - Juncos",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-amgen-careers-R-263684",
+"_ts": 1796931421
 }
 ]

@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 124,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 125,
 "ashby:context": 9,
 "ashby:cursor": 156,
 "ashby:lendable": 15,
@@ -5855,25 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796931055,
 "last_run": {
-"boards": 5113,
-"duration_s": 359.9,
+"boards": 915,
+"duration_s": 194.1,
 "errors": {
-"0": 25,
-"404": 3,
-"429": 1025
+"0": 59,
+"404": 1,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 1053,
-"immediate": 0,
-"interns": 9099,
-"jobs": 184046,
-"new_alerts": 10,
-"ok": 4060,
-"ran_at": "2026-12-10 14:30 ET",
-"throttled": 1050,
+"failed": 372,
+"immediate": 1,
+"interns": 3622,
+"jobs": 55546,
+"new_alerts": 2,
+"ok": 543,
+"ran_at": "2026-12-10 14:37 ET",
+"throttled": 371,
 "top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 24069
+"top_ok": 358,
+"tracked_intern_postings": 24079
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6109,6 +6109,7 @@
 "amgen|biostatistics grad": 1796747585,
 "amgen|business d insights performance r": 1796774741,
 "amgen|business d insights performance r undergrad": 1796780065,
+"amgen|eh grad s": 1796931421,
 "amgen|global health impact inclusive undergrad": 1796844149,
 "amh|field services": 1796749232,
 "analog devices|advanced engineer mechanical robotics": 1796743347,
@@ -9483,6 +9484,7 @@
 "t mobile|ai engineering platform": 1796162785,
 "t mobile|chain engineering reliability site supply technology": 1796156563,
 "t mobile|data science": 1796331405,
+"t mobile|deployment rf": 1796931421,
 "t mobile|engineer reliability systems": 1796331405,
 "t mobile|engineer rf": 1796877262,
 "t mobile|engineer software": 1796258097,
