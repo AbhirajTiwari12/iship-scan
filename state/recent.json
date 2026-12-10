@@ -89450,5 +89450,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-labcorp-external-2643722",
 "_ts": 1796944281
+},
+{
+"role_title": "IT Launch Intern (Summer 2027)",
+"company": "Crowdstrike",
+"posted_at": "2026-12-10 18:14 ET (first seen)",
+"link": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31035",
+"detected_at": "2026-12-10 18:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "workday",
+"id": "wd:crowdstrike:crowdstrikecareers:R31035",
+"_ts": 1796944473
+},
+{
+"role_title": "Controls Engineering Intern/Co-Op",
+"company": "KION Group",
+"posted_at": "2026-12-10 18:14 ET (first seen)",
+"link": "https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Henrietta-NY-United-States/Controls-Engineering-Intern-Co-Op_JR-0100104-1",
+"detected_at": "2026-12-10 18:14 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Henrietta, NY, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:kiongroup:kiongroup:JR-0100104",
+"_ts": 1796944473
 }
 ]
