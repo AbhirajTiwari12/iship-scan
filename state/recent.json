@@ -84472,5 +84472,43 @@
 "source": "workday",
 "id": "wd:roche:roche-ext:202612-131938",
 "_ts": 1796911056
+},
+{
+"role_title": "Technology-Intern, BlackRock",
+"company": "BlackRock",
+"posted_at": "2026-12-10 09:07 ET (first seen)",
+"link": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Gurugram-India/Technology-Intern--BlackRock_R266314-1",
+"detected_at": "2026-12-10 09:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:blackrock:BlackRock_Professional:R266314",
+"_ts": 1796911640
+},
+{
+"role_title": "GE Vernova- Grid Engineering Internship - Summer 2026",
+"company": "GE Vernova",
+"posted_at": "2026-12-10 09:07 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Bellevue/GE-Vernova--Grid-Engineering-Internship---Summer-2026_R5056822-2",
+"detected_at": "2026-12-10 09:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Bellevue",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:R5056822",
+"_ts": 1796911640
 }
 ]
