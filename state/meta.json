@@ -5857,23 +5857,23 @@
 "last_digest": 1796931055,
 "last_run": {
 "boards": 915,
-"duration_s": 202.2,
+"duration_s": 203.6,
 "errors": {
-"0": 41,
-"429": 316
+"0": 50,
+"429": 315
 },
-"excluded_citizen_only": 1,
-"failed": 357,
+"excluded_citizen_only": 0,
+"failed": 365,
 "immediate": 1,
-"interns": 3692,
-"jobs": 56041,
+"interns": 3649,
+"jobs": 55695,
 "new_alerts": 1,
-"ok": 558,
-"ran_at": "2026-12-10 15:13 ET",
-"throttled": 357,
+"ok": 550,
+"ran_at": "2026-12-10 15:17 ET",
+"throttled": 365,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 24110
+"top_ok": 365,
+"tracked_intern_postings": 24112
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6823,6 +6823,7 @@
 "clyde companies|business enterprise solutions": 1796620675,
 "cme|analytics data": 1796332442,
 "cme|cyber defense monitoring": 1796144102,
+"cme|otc products rates": 1796933837,
 "coco robotics|engineer ml": 1796083678,
 "coco|engineer ml": 1796074175,
 "code metal|formal methods research": 1796429146,
