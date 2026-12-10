@@ -5855,23 +5855,23 @@
 "last_digest": 1796871708,
 "last_run": {
 "boards": 915,
-"duration_s": 194.8,
+"duration_s": 198.7,
 "errors": {
-"0": 36,
-"429": 311
+"0": 49,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 347,
-"immediate": 0,
-"interns": 3610,
-"jobs": 56203,
-"new_alerts": 0,
-"ok": 568,
-"ran_at": "2026-12-10 00:40 ET",
-"throttled": 347,
+"failed": 361,
+"immediate": 1,
+"interns": 3633,
+"jobs": 55649,
+"new_alerts": 1,
+"ok": 554,
+"ran_at": "2026-12-10 00:56 ET",
+"throttled": 361,
 "top_boards": 407,
-"top_ok": 380,
-"tracked_intern_postings": 23594
+"top_ok": 366,
+"tracked_intern_postings": 23600
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6283,6 +6283,7 @@
 "axcelis technologies|data scientist": 1796739936,
 "axcelis technologies|engineering introduction new npi product": 1796319553,
 "badger meter|desk service": 1796166108,
+"bae systems|austin engineering ii industrial tx": 1796882169,
 "bae systems|ca diego engineering iii quality san": 1796852924,
 "bae systems|engineering ii manufacturing": 1796274326,
 "bah|developer games mclean software university va": 1796869747,
@@ -9858,5 +9859,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 654
+"sweep_n": 655
 }

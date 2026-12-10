@@ -83693,5 +83693,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549760",
 "_ts": 1796880922
+},
+{
+"role_title": "Industrial Engineering Intern II, Summer 2027 - Austin, TX",
+"company": "BAE Systems",
+"posted_at": "2026-12-08",
+"link": "https://zapply.jobs/l/d/phenom-bae-systems-131671BR?s=gh-internships-2027",
+"detected_at": "2026-12-10 00:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Austin, Texas",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/phenom-bae-systems-131671BR",
+"_ts": 1796882169
 }
 ]
