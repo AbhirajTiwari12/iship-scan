@@ -5857,23 +5857,23 @@
 "last_digest": 1796936602,
 "last_run": {
 "boards": 914,
-"duration_s": 193.7,
+"duration_s": 189.1,
 "errors": {
-"0": 44,
-"429": 314
+"0": 45,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 358,
+"failed": 360,
 "immediate": 1,
-"interns": 3711,
-"jobs": 56022,
-"new_alerts": 3,
-"ok": 556,
-"ran_at": "2026-12-10 16:43 ET",
-"throttled": 358,
+"interns": 3674,
+"jobs": 55859,
+"new_alerts": 1,
+"ok": 554,
+"ran_at": "2026-12-10 16:46 ET",
+"throttled": 360,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 24267
+"top_ok": 370,
+"tracked_intern_postings": 24270
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6518,6 +6518,7 @@
 "booz allen|quantum research university": 1796837756,
 "borgwarner|quality": 1796918817,
 "bosch home comfort|ai research": 1796254462,
+"bosch|a i integration": 1796939200,
 "bosch|ai automation creative diablo tools": 1796058959,
 "bosch|ai automation design diablo digital tools": 1796060044,
 "bosch|ai automation diablo digital marketing tools": 1796057257,

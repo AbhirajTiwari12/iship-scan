@@ -88728,5 +88728,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-cranecompany-careers-JR103098",
 "_ts": 1796939001
+},
+{
+"role_title": "A.I. Integration Intern",
+"company": "Bosch",
+"posted_at": "2026-12-10 16:11 ET",
+"link": "https://go.vansh.nyc/1X8",
+"detected_at": "2026-12-10 16:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Albion, IN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "feed:vansh",
+"id": "fd:vansh:4bd059cd-bd84-4b19-ad9d-966baa779913",
+"_ts": 1796939200
 }
 ]
