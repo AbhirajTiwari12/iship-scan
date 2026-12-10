@@ -5819,7 +5819,7 @@
 "greenhouse:auctane": 29,
 "greenhouse:cribl": 18,
 "greenhouse:hankooktireamericacorp": 26,
-"greenhouse:lucidbots": 22,
+"greenhouse:lucidbots": 23,
 "greenhouse:qgenda": 10,
 "greenhouse:shein": 36,
 "greenhouse:udemy": 136,
@@ -5854,24 +5854,25 @@
 "fails_v": 2,
 "last_digest": 1796914814,
 "last_run": {
-"boards": 914,
-"duration_s": 191.5,
+"boards": 5112,
+"duration_s": 366.9,
 "errors": {
-"0": 60,
-"429": 313
+"0": 33,
+"404": 1,
+"429": 1075
 },
 "excluded_citizen_only": 0,
-"failed": 373,
-"immediate": 0,
-"interns": 3705,
-"jobs": 55463,
-"new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-10 10:00 ET",
-"throttled": 373,
+"failed": 1109,
+"immediate": 3,
+"interns": 9066,
+"jobs": 182587,
+"new_alerts": 4,
+"ok": 4003,
+"ran_at": "2026-12-10 10:13 ET",
+"throttled": 1108,
 "top_boards": 407,
-"top_ok": 350,
-"tracked_intern_postings": 23817
+"top_ok": 361,
+"tracked_intern_postings": 23824
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6859,6 +6860,7 @@
 "crowe|improvement performance": 1796067589,
 "crusoe|design digital": 1796343327,
 "cryptic vector|cyber engineering": 1796421610,
+"cummins|chemical positions systems": 1796915601,
 "curtiss wright|engineer systems": 1796169894,
 "curtiss wright|engineering mechanical": 1796327996,
 "curtiss wright|engineering systems": 1796140004,
@@ -7045,7 +7047,7 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1796889556,
+"fedex freight|apprentice city driver": 1796915601,
 "fedex freight|apprentice driver road": 1796889556,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|data development quantitative science": 1796318833,
@@ -8216,6 +8218,7 @@
 "motorola solutions|chicago cyber hybrid security": 1796258097,
 "motorola solutions|data program scientist": 1796336195,
 "motorola solutions|data scientist": 1796342597,
+"motorola solutions|embedded software": 1796915601,
 "motorola solutions|engineer presales systems": 1796251967,
 "motorola solutions|engineer software": 1796388249,
 "motorolasolutions|audio engineering software": 1796851450,
@@ -8223,6 +8226,7 @@
 "motorola|analyst soc": 1796165016,
 "motorola|audio engineering software": 1796846538,
 "motorola|data program scientist": 1796335427,
+"motorola|embedded software": 1796915601,
 "motorola|engineer presales systems": 1796279284,
 "motorola|engineer software": 1796388039,
 "msig|cyber underwriting": 1796149432,
@@ -9903,5 +9907,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 693
+"sweep_n": 694
 }
