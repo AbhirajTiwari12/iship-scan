@@ -5808,7 +5808,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 116,
-"ashby:cursor": 141,
+"ashby:cursor": 144,
 "ashby:lendable": 11,
 "ashby:limble": 27,
 "ashby:parabola-io": 6,
@@ -5853,24 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796862724,
 "last_run": {
-"boards": 914,
-"duration_s": 199.3,
+"boards": 917,
+"duration_s": 198.3,
 "errors": {
-"0": 40,
-"429": 307
+"0": 45,
+"404": 1,
+"429": 302
 },
-"excluded_citizen_only": 5,
-"failed": 347,
-"immediate": 8,
-"interns": 3694,
-"jobs": 56163,
-"new_alerts": 75,
-"ok": 567,
-"ran_at": "2026-12-09 20:52 ET",
+"excluded_citizen_only": 0,
+"failed": 348,
+"immediate": 0,
+"interns": 3663,
+"jobs": 56153,
+"new_alerts": 1,
+"ok": 569,
+"ran_at": "2026-12-09 21:11 ET",
 "throttled": 347,
-"top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 23477
+"top_boards": 408,
+"top_ok": 374,
+"tracked_intern_postings": 23480
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8600,6 +8601,7 @@
 "qualcomm|embedded engineer hardware python systems": 1796709615,
 "qualitest|ai center data excellence": 1796256397,
 "quality technology services|devops engineering software": 1796305108,
+"quinstreet|analytics graduates marketing performance program undergraduate": 1796868671,
 "r e mason|it opportunity part student time": 1796202102,
 "rabobank|commodities gem": 1796738192,
 "racetrac|ai data energy fuels": 1796157647,
@@ -9825,5 +9827,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 639
+"sweep_n": 640
 }
