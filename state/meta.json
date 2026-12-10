@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 120,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 121,
 "ashby:context": 8,
 "ashby:cursor": 156,
 "ashby:lendable": 15,
@@ -5856,24 +5856,24 @@
 "last_digest": 1796925783,
 "last_run": {
 "boards": 915,
-"duration_s": 191.2,
+"duration_s": 201.2,
 "errors": {
-"0": 54,
+"0": 48,
 "404": 1,
-"429": 306
+"429": 317
 },
 "excluded_citizen_only": 0,
-"failed": 361,
-"immediate": 0,
-"interns": 3654,
-"jobs": 55729,
+"failed": 366,
+"immediate": 1,
+"interns": 3703,
+"jobs": 55532,
 "new_alerts": 1,
-"ok": 554,
-"ran_at": "2026-12-10 14:17 ET",
-"throttled": 360,
+"ok": 549,
+"ran_at": "2026-12-10 14:20 ET",
+"throttled": 365,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 24046
+"top_ok": 369,
+"tracked_intern_postings": 24048
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8970,6 +8970,7 @@
 "royal bank of canada|12 4 data months operations opportunities specialists student technology": 1796919368,
 "royal bank of canada|12 8 business months operations opportunities student support technology": 1796922789,
 "royal bank of canada|12 8 developer months operations opportunities software student technology": 1796921078,
+"royal bank of canada|4 8 automation engineering months operations opportunities quality student technology": 1796930457,
 "royal bank of canada|advisor banking client greater personal region student vancouver": 1796861665,
 "royal bank of canada|advisor banking client manitoba personal": 1796878232,
 "royal bank of canada|advisor banking client nova personal scotia student": 1796878232,
