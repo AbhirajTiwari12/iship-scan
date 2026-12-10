@@ -5816,7 +5816,7 @@
 "greenhouse:abnormalsecurity": 23,
 "greenhouse:amca": 19,
 "greenhouse:apolloio": 32,
-"greenhouse:auctane": 27,
+"greenhouse:auctane": 29,
 "greenhouse:cribl": 18,
 "greenhouse:hankooktireamericacorp": 22,
 "greenhouse:lucidbots": 22,
@@ -5854,24 +5854,25 @@
 "fails_v": 2,
 "last_digest": 1796871708,
 "last_run": {
-"boards": 915,
-"duration_s": 184.0,
+"boards": 5113,
+"duration_s": 337.3,
 "errors": {
-"0": 53,
-"429": 322
+"0": 33,
+"404": 1,
+"429": 1061
 },
 "excluded_citizen_only": 0,
-"failed": 375,
-"immediate": 1,
-"interns": 3650,
-"jobs": 55366,
-"new_alerts": 1,
-"ok": 540,
-"ran_at": "2026-12-10 02:37 ET",
-"throttled": 375,
+"failed": 1095,
+"immediate": 0,
+"interns": 8982,
+"jobs": 182975,
+"new_alerts": 2,
+"ok": 4018,
+"ran_at": "2026-12-10 02:59 ET",
+"throttled": 1094,
 "top_boards": 407,
-"top_ok": 358,
-"tracked_intern_postings": 23641
+"top_ok": 363,
+"tracked_intern_postings": 23648
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7033,8 +7034,8 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1796882576,
-"fedex freight|apprentice driver road": 1796879031,
+"fedex freight|apprentice city driver": 1796889556,
+"fedex freight|apprentice driver road": 1796889556,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|data development quantitative science": 1796318833,
 "fieldpulse|ai manager product": 1796667083,
@@ -9863,5 +9864,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 662
+"sweep_n": 664
 }

@@ -83826,5 +83826,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:66d450d2-ffd0-458d-990b-a4e317c115b9",
 "_ts": 1796888256
+},
+{
+"role_title": "Driver Apprentice-City",
+"company": "FedEx Freight",
+"posted_at": "2026-12-10 02:59 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFSACSacramento/Driver-Apprentice-City_RC6855",
+"detected_at": "2026-12-10 02:59 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFSAC/Sacramento | FXF-US/USA/FXFRNO/Reno",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC6855",
+"_ts": 1796889556
+},
+{
+"role_title": "Driver Apprentice-Road",
+"company": "FedEx Freight",
+"posted_at": "2026-12-10 02:59 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFSPOSpokane/Driver-Apprentice-Road_RC6821",
+"detected_at": "2026-12-10 02:59 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFSPO/Spokane | FXF-US/USA/FXFPFI/POST FALLS",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC6821",
+"_ts": 1796889556
 }
 ]
