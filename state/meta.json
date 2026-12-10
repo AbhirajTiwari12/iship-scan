@@ -5826,7 +5826,7 @@
 "greenhouse:shein": 40,
 "greenhouse:udemy": 136,
 "greenhouse:xai": 160,
-"lever:3pillarglobal": 5,
+"lever:3pillarglobal": 6,
 "rippling:duku-ai": 6,
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
@@ -5854,26 +5854,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796931055,
+"last_digest": 1796936602,
 "last_run": {
-"boards": 915,
-"duration_s": 191.6,
+"boards": 4917,
+"duration_s": 359.6,
 "errors": {
-"0": 49,
-"429": 315
+"0": 11,
+"404": 1,
+"429": 891
 },
 "excluded_citizen_only": 0,
-"failed": 364,
+"failed": 903,
 "immediate": 1,
-"interns": 3646,
-"jobs": 55755,
-"new_alerts": 1,
-"ok": 551,
-"ran_at": "2026-12-10 15:59 ET",
-"throttled": 364,
+"interns": 9076,
+"jobs": 183379,
+"new_alerts": 4,
+"ok": 4014,
+"ran_at": "2026-12-10 16:03 ET",
+"throttled": 902,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 24182
+"top_ok": 386,
+"tracked_intern_postings": 24200
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7032,6 +7033,7 @@
 "eli lilly and|ai data discovery phd science": 1796202102,
 "eli lilly and|analytics customer data engineering insights": 1796216814,
 "eli lilly and|technology": 1796216814,
+"elk valley resources|may responsibility social": 1796936602,
 "emcor|co electric gibson inc": 1796853128,
 "emcor|it": 1796226631,
 "emcor|safety": 1796229884,
@@ -7495,6 +7497,7 @@
 "hucks|b it m office student": 1796586270,
 "humanscale|design electrical engineer": 1796693761,
 "humanscale|design electrical engineering": 1796662982,
+"humble robotics|autonomy data engineer": 1796936602,
 "hunt oil|operator real time": 1796833324,
 "huntington bancshares|capstone partners": 1796101462,
 "hunton|automation building engineer graphics system": 1796202102,
@@ -8337,7 +8340,7 @@
 "motorolasolutions|embedded software": 1796916754,
 "motorola|analyst program soc": 1796161077,
 "motorola|analyst soc": 1796165016,
-"motorola|audio engineering software": 1796846538,
+"motorola|audio engineering software": 1796936602,
 "motorola|data program scientist": 1796335427,
 "motorola|embedded software": 1796915601,
 "motorola|engineer presales systems": 1796279284,
@@ -8914,6 +8917,7 @@
 "rivian|design fpga": 1796173909,
 "rivian|design fpga park research uiuc": 1796232149,
 "robert bosch venture capital|1 engineering hmjp injection manufacturing moe1 molding power solution": 1796884884,
+"robert bosch venture capital|a i integration": 1796936602,
 "robert bosch venture capital|ai automation": 1796699998,
 "robert bosch venture capital|ai automation creative diablo tools": 1796054974,
 "robert bosch venture capital|ai automation design diablo digital tools": 1796056686,
@@ -10073,5 +10077,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 718
+"sweep_n": 719
 }
