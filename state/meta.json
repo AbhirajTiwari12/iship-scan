@@ -5838,7 +5838,7 @@
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 28,
 "workday:liveramp|wd5|LiveRampCareers": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 18,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 19,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
@@ -5852,26 +5852,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796904151,
+"last_digest": 1796909419,
 "last_run": {
-"boards": 915,
-"duration_s": 203.2,
+"boards": 4921,
+"duration_s": 342.1,
 "errors": {
-"0": 64,
-"429": 312
+"0": 26,
+"403": 1,
+"429": 904
 },
 "excluded_citizen_only": 0,
-"failed": 376,
-"immediate": 0,
-"interns": 3700,
-"jobs": 55500,
-"new_alerts": 0,
-"ok": 539,
-"ran_at": "2026-12-10 08:26 ET",
-"throttled": 376,
+"failed": 931,
+"immediate": 1,
+"interns": 9045,
+"jobs": 182773,
+"new_alerts": 1,
+"ok": 3990,
+"ran_at": "2026-12-10 08:30 ET",
+"throttled": 930,
 "top_boards": 407,
-"top_ok": 350,
-"tracked_intern_postings": 23768
+"top_ok": 374,
+"tracked_intern_postings": 23772
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8425,7 +8426,7 @@
 "nvidia|ai engineering inference software systems": 1796281910,
 "nvidia|ai local manager marketing mba product": 1796730681,
 "nvidia|algorithm applied autonomous deep driving learning": 1796363261,
-"nvidia|algorithm deep engineering learning": 1796908882,
+"nvidia|algorithm deep engineering learning": 1796909419,
 "nvidia|analog circuit designer mixed rdss signal": 1796095108,
 "nvidia|automotive developer drive management nvidia relationship": 1796102885,
 "nvidia|business innovation operations services software": 1796102885,
@@ -9890,5 +9891,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 686
+"sweep_n": 687
 }
