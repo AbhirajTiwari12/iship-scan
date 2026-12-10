@@ -5826,7 +5826,7 @@
 "greenhouse:xai": 146,
 "icims:careers-uwmcareers.icims.com": 6,
 "rippling:citylogix": 8,
-"workable:twgai": 22,
+"workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5855,23 +5855,23 @@
 "last_digest": 1796904151,
 "last_run": {
 "boards": 914,
-"duration_s": 212.4,
+"duration_s": 192.2,
 "errors": {
-"0": 51,
-"429": 311
+"0": 52,
+"429": 310
 },
 "excluded_citizen_only": 0,
 "failed": 362,
-"immediate": 1,
-"interns": 3748,
-"jobs": 55763,
-"new_alerts": 1,
+"immediate": 0,
+"interns": 3746,
+"jobs": 55813,
+"new_alerts": 0,
 "ok": 552,
-"ran_at": "2026-12-10 07:37 ET",
+"ran_at": "2026-12-10 07:59 ET",
 "throttled": 362,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 23760
+"top_ok": 362,
+"tracked_intern_postings": 23761
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9887,5 +9887,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 683
+"sweep_n": 684
 }
