@@ -5808,9 +5808,9 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 116,
-"ashby:context": 3,
+"ashby:context": 4,
 "ashby:cursor": 156,
-"ashby:lendable": 12,
+"ashby:lendable": 13,
 "ashby:limble": 27,
 "ashby:parabola-io": 10,
 "ashby:the-robotics-company": 28,
@@ -5819,11 +5819,11 @@
 "greenhouse:apolloio": 32,
 "greenhouse:auctane": 29,
 "greenhouse:cribl": 18,
-"greenhouse:drivewealth": 4,
+"greenhouse:drivewealth": 5,
 "greenhouse:hankooktireamericacorp": 26,
 "greenhouse:lucidbots": 26,
 "greenhouse:qgenda": 10,
-"greenhouse:shein": 37,
+"greenhouse:shein": 38,
 "greenhouse:udemy": 136,
 "greenhouse:xai": 160,
 "rippling:citylogix": 8,
@@ -5835,7 +5835,7 @@
 "workday:gen|wd1|careers": 15,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 98,
+"workday:gtsgbu|wd3|Careers": 101,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 28,
 "workday:liveramp|wd5|LiveRampCareers": 6,
@@ -5856,24 +5856,24 @@
 "last_digest": 1796920325,
 "last_run": {
 "boards": 915,
-"duration_s": 209.7,
+"duration_s": 217.2,
 "errors": {
-"0": 58,
+"0": 53,
 "403": 1,
-"429": 313
+"429": 309
 },
 "excluded_citizen_only": 0,
-"failed": 372,
-"immediate": 2,
-"interns": 3708,
-"jobs": 55486,
+"failed": 363,
+"immediate": 1,
+"interns": 3649,
+"jobs": 55771,
 "new_alerts": 2,
-"ok": 543,
-"ran_at": "2026-12-10 12:13 ET",
-"throttled": 371,
+"ok": 552,
+"ran_at": "2026-12-10 12:25 ET",
+"throttled": 362,
 "top_boards": 407,
-"top_ok": 351,
-"tracked_intern_postings": 23949
+"top_ok": 361,
+"tracked_intern_postings": 23953
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7661,6 +7661,7 @@
 "jbt marel|hourly i": 1796694924,
 "jbtm|controls engineering software": 1796767804,
 "jcc greater boston|advocate camp children counselor disabilities jcc sports w": 1796859488,
+"jci|engineering software": 1796923526,
 "jefferson health|": 1796060659,
 "jencap|houston insurance tx": 1796412796,
 "jencap|insurance ma worcester": 1796412796,
@@ -8957,6 +8958,7 @@
 "rtx raytheon|development software": 1796202102,
 "rtx raytheon|engineer part software time": 1796415094,
 "rtx raytheon|engineering software": 1796202102,
+"rtx|1 e2d engineering software": 1796923526,
 "rtx|1st administration avionics customer portal shift": 1796318833,
 "rtx|administrator systems": 1796274686,
 "rtx|advanced aiss engineering onsite technology": 1796839703,
@@ -9962,5 +9964,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 702
+"sweep_n": 703
 }

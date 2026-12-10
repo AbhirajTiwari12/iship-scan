@@ -85802,5 +85802,43 @@
 "source": "workday",
 "id": "wd:asml:asmlext1:J-00356680",
 "_ts": 1796922789
+},
+{
+"role_title": "Software Engineering Intern (E2D-IN-1)",
+"company": "RTX",
+"posted_at": "2026-12-10",
+"link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-VA-STERLING-291--22640-Davis-Dr--DAVIS/Software-Engineering-Intern--E2D-IN-1-_01888020",
+"detected_at": "2026-12-10 12:25 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Sterling, VA",
+"dc_area": "VA/MD",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:applyguy",
+"id": "fd:applyguy:e42aa36c-c3c2-450e-9ad2-1b8c4947a720",
+"_ts": 1796923526
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Jci",
+"posted_at": "2026-12-10",
+"link": "https://jci.wd5.myworkdayjobs.com/jci/job/Glendale-Wisconsin-United-States-of-America/Software-Engineering-Intern_WD30287196",
+"detected_at": "2026-12-10 12:25 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Glendale-Wisconsin-United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:4999cb05-4ac1-4f9e-947d-bbf8c9528fd4",
+"_ts": 1796923526
 }
 ]
