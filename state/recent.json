@@ -85023,5 +85023,43 @@
 "source": "workday",
 "id": "wd:analogdevices:External:R269925",
 "_ts": 1796918203
+},
+{
+"role_title": "Analog IC Design (AI/ML) Engineering Intern",
+"company": "Texas Instruments",
+"posted_at": "2026-12-10",
+"link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020320",
+"detected_at": "2026-12-10 11:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "Dallas, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "oracle",
+"id": "or:edbz:CX:25020320",
+"_ts": 1796918411
+},
+{
+"role_title": "Internship- Customer Support Engineer",
+"company": "ASML",
+"posted_at": "2026-12-10 11:00 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Fishkill-NY-USA/Internship--Customer-Support-Engineer_J-00359019",
+"detected_at": "2026-12-10 11:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Fishkill NY, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00359019",
+"_ts": 1796918411
 }
 ]

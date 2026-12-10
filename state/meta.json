@@ -5855,23 +5855,23 @@
 "last_digest": 1796914814,
 "last_run": {
 "boards": 914,
-"duration_s": 202.8,
+"duration_s": 203.4,
 "errors": {
-"0": 369,
-"429": 27
+"0": 294,
+"429": 101
 },
 "excluded_citizen_only": 1,
-"failed": 396,
+"failed": 395,
 "immediate": 2,
-"interns": 2191,
-"jobs": 52328,
+"interns": 2237,
+"jobs": 52439,
 "new_alerts": 2,
-"ok": 518,
-"ran_at": "2026-12-10 10:56 ET",
-"throttled": 396,
+"ok": 519,
+"ran_at": "2026-12-10 11:00 ET",
+"throttled": 395,
 "top_boards": 407,
-"top_ok": 374,
-"tracked_intern_postings": 23854
+"top_ok": 381,
+"tracked_intern_postings": 23857
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6203,6 +6203,7 @@
 "asml|competency engineer mechatronics test": 1796694924,
 "asml|connectivity design development electrical electronics engineering": 1796398971,
 "asml|cs uir": 1796771901,
+"asml|customer engineer support": 1796918411,
 "asml|data engineer": 1796662593,
 "asml|database repair reuse": 1796405689,
 "asml|design engineer": 1796762127,
@@ -8902,6 +8903,7 @@
 "rockwool|engineering": 1796754434,
 "rodriguez services|engineer full software stack": 1796152669,
 "rolls royce|electrical": 1796282917,
+"rolls royce|engineering facility test": 1796918411,
 "rolls royce|information isso officer security system": 1796231184,
 "rolls royce|operations security": 1796231184,
 "royal bank of canada|advisor banking client greater personal region student vancouver": 1796861665,
@@ -9458,6 +9460,7 @@
 "texas a and m university|recs student tennis worker": 1796267862,
 "texas capital bank|analyst class ib": 1796281910,
 "texas capital bank|technology": 1796281910,
+"texas instruments|ai analog design engineering ic ml": 1796918411,
 "texas instruments|ai edge engineer systems": 1796083678,
 "texas instruments|ai edge engineering systems": 1796063947,
 "texas instruments|atd engineer product test": 1796311273,
