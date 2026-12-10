@@ -86562,5 +86562,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/ashby-contoro-64b2ecb3-4136-47a1-af89-5a3b984d6645",
 "_ts": 1796928154
+},
+{
+"role_title": "University - 2027 Summer Games Systems Engineer Intern - Annapolis Junction, MD",
+"company": "Booz Allen",
+"posted_at": "2026-12-10 13:48 ET (first seen)",
+"link": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Annapolis-Junction-MD/University---2027-Summer-Games-Systems-Engineer-Intern---Annapolis-Junction--MD_R0248384",
+"detected_at": "2026-12-10 13:48 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Annapolis Junction, MD",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 88,
+"source": "workday",
+"id": "wd:bah:bah_jobs:R0248384",
+"_ts": 1796928515
 }
 ]
