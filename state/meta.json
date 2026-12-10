@@ -5854,25 +5854,24 @@
 "fails_v": 2,
 "last_digest": 1796904151,
 "last_run": {
-"boards": 4921,
-"duration_s": 365.4,
+"boards": 5112,
+"duration_s": 309.4,
 "errors": {
-"0": 46,
-"403": 1,
-"429": 903
+"0": 44,
+"429": 1054
 },
-"excluded_citizen_only": 0,
-"failed": 950,
-"immediate": 0,
-"interns": 9029,
-"jobs": 182234,
-"new_alerts": 1,
-"ok": 3971,
-"ran_at": "2026-12-10 08:02 ET",
-"throttled": 949,
+"excluded_citizen_only": 1,
+"failed": 1098,
+"immediate": 1,
+"interns": 9098,
+"jobs": 183048,
+"new_alerts": 2,
+"ok": 4014,
+"ran_at": "2026-12-10 08:21 ET",
+"throttled": 1098,
 "top_boards": 407,
-"top_ok": 350,
-"tracked_intern_postings": 23762
+"top_ok": 354,
+"tracked_intern_postings": 23768
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7137,7 +7136,7 @@
 "frost|analyst security": 1796548796,
 "fussball club cincinnati fc cincinnati|activation day game partnerships": 1796764073,
 "g2|ai engineering": 1796693761,
-"gannett fleming|engineering roadway": 1796228343,
+"gannett fleming|engineering roadway": 1796908882,
 "gannett fleming|engineering substation": 1796149432,
 "garmin|audio embedded engineer products software": 1796062643,
 "garmin|cmf designer": 1796202102,
@@ -8426,6 +8425,7 @@
 "nvidia|ai engineering inference software systems": 1796281910,
 "nvidia|ai local manager marketing mba product": 1796730681,
 "nvidia|algorithm applied autonomous deep driving learning": 1796363261,
+"nvidia|algorithm deep engineering learning": 1796908882,
 "nvidia|analog circuit designer mixed rdss signal": 1796095108,
 "nvidia|automotive developer drive management nvidia relationship": 1796102885,
 "nvidia|business innovation operations services software": 1796102885,
@@ -8657,6 +8657,7 @@
 "racetrac|development software": 1796094132,
 "racetrac|gulf trading": 1796319553,
 "racetrac|it operations": 1796156563,
+"radiance technologies|engineering technician": 1796908882,
 "rakuten|ai engineer experience software user": 1796835450,
 "ralliant|applications engineering": 1796168322,
 "ralliant|architecture software": 1796158331,
@@ -9889,5 +9890,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 685
+"sweep_n": 686
 }
