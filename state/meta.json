@@ -5856,24 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796936602,
 "last_run": {
-"boards": 914,
-"duration_s": 199.9,
+"boards": 4916,
+"duration_s": 295.1,
 "errors": {
-"0": 36,
-"429": 299
+"0": 41,
+"429": 901
 },
 "excluded_citizen_only": 0,
-"failed": 335,
-"immediate": 0,
-"interns": 3757,
-"jobs": 56705,
-"new_alerts": 3,
-"ok": 579,
-"ran_at": "2026-12-10 17:22 ET",
-"throttled": 335,
+"failed": 942,
+"immediate": 1,
+"interns": 8964,
+"jobs": 182063,
+"new_alerts": 2,
+"ok": 3974,
+"ran_at": "2026-12-10 17:26 ET",
+"throttled": 942,
 "top_boards": 407,
-"top_ok": 374,
-"tracked_intern_postings": 24309
+"top_ok": 355,
+"tracked_intern_postings": 24311
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7001,6 +7001,7 @@
 "draper|a fp": 1796411404,
 "draper|concepts design systems": 1796744718,
 "draper|cyber effects engineering": 1796424156,
+"draper|electro instrument mechanical": 1796941566,
 "draper|electronics manufacturing microelectronics packaging technician": 1796048823,
 "draper|engineer systems": 1796340908,
 "draper|engineering software": 1796918203,
@@ -9735,6 +9736,7 @@
 "tranetechnologies|excellence operational": 1796931634,
 "tranetechnologies|information technology": 1796406530,
 "tranetechnologies|operations": 1796931634,
+"tranetechnologies|product support": 1796941566,
 "tranetechnologies|sales services technical": 1796771436,
 "tranetechnologies|student technical trane": 1796401151,
 "tranetechnologies|technical trane": 1796401151,
@@ -10122,5 +10124,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 724
+"sweep_n": 725
 }

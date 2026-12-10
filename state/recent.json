@@ -89013,5 +89013,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-uline-uline-careers-R268243",
 "_ts": 1796941345
+},
+{
+"role_title": "Electro-Mechanical Instrument Co-op (Spring 2027)",
+"company": "Draper",
+"posted_at": "2026-12-10 17:26 ET (first seen)",
+"link": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electro-Mechanical-Instrument-Co-op--Spring-2027-_JR002883-1",
+"detected_at": "2026-12-10 17:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "EE/ECE",
+"location": "Cambridge, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:draper:Draper_Careers:JR002883",
+"_ts": 1796941566
+},
+{
+"role_title": "Product Support Co-op",
+"company": "Tranetechnologies",
+"posted_at": "2026-12-10 17:26 ET (first seen)",
+"link": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Columbia-South-Carolina/Product-Support-Co-op_JR-8554",
+"detected_at": "2026-12-10 17:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Columbia, South Carolina",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:tranetechnologies:trane_technologies_careers:JR-8554",
+"_ts": 1796941566
 }
 ]
