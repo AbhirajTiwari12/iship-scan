@@ -5808,7 +5808,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 116,
-"ashby:cursor": 152,
+"ashby:cursor": 153,
 "ashby:lendable": 11,
 "ashby:limble": 27,
 "ashby:parabola-io": 6,
@@ -5853,25 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796862724,
 "last_run": {
-"boards": 917,
-"duration_s": 195.2,
+"boards": 4922,
+"duration_s": 322.8,
 "errors": {
-"0": 44,
+"0": 32,
 "404": 1,
-"429": 322
+"429": 921
 },
-"excluded_citizen_only": 0,
-"failed": 367,
+"excluded_citizen_only": 1,
+"failed": 954,
 "immediate": 0,
-"interns": 3625,
-"jobs": 55627,
-"new_alerts": 0,
-"ok": 550,
-"ran_at": "2026-12-09 21:43 ET",
-"throttled": 366,
+"interns": 8932,
+"jobs": 182130,
+"new_alerts": 6,
+"ok": 3968,
+"ran_at": "2026-12-09 21:47 ET",
+"throttled": 953,
 "top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 23501
+"top_ok": 362,
+"tracked_intern_postings": 23540
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7918,6 +7918,7 @@
 "manulife financial|engineering operations security software": 1796320191,
 "manulife|engineering operations security software": 1796295103,
 "marathon petroleum|digital information technology": 1796519723,
+"marel|controls engineering software": 1796870825,
 "mariner finance|developer net": 1796077993,
 "marmon|accounts automation finance payable systems": 1796399428,
 "marmon|acs engineering": 1796408163,
@@ -8478,6 +8479,7 @@
 "pdt partners|phd postdoctoral quantitative research": 1796709615,
 "peak energy|design mechanical": 1796586270,
 "pella|engineer plant process": 1796076870,
+"penlink|software support": 1796870825,
 "penn state university|controls estimation navigation": 1796238325,
 "pennsylvania state university|college developer grant ist student teaching": 1796738812,
 "pennsylvania state university|conservation creek greenway s shaver": 1796332126,
@@ -8551,6 +8553,7 @@
 "populous|americas architecture offices various": 1796586270,
 "populous|architecture event": 1796586270,
 "populous|architecture landscape offices ojb studios various": 1796586270,
+"portage learning|development software": 1796870825,
 "portland state university foundation|assistant data technology": 1796110275,
 "post|analytics applied": 1796859104,
 "ppg industries|data management master": 1796144102,
@@ -8593,6 +8596,7 @@
 "protiviti|chicago consulting technology": 1796319013,
 "publicis groupe|engineering software": 1796195790,
 "pvh|business calvin controller hilfiger klein tommy": 1796492340,
+"qts data centers|development product software team": 1796870825,
 "qts data centers|devops engineering software": 1796207605,
 "qts|analytics delivery process team technology": 1796134482,
 "qts|development product software": 1796832070,
@@ -9037,6 +9041,7 @@
 "sigma defense|1801 engineering mechanical technician": 1796830360,
 "signet jewelers|akron analyst hybrid incentive it management sap": 1796068129,
 "signet jewelers|analytics documentation improvement process sds": 1796155721,
+"signet jewelers|application management software": 1796870825,
 "signet jewelers|aws developer": 1796065580,
 "signet jewelers|commerce digital engineering software": 1796207605,
 "signet jewelers|developer": 1796065580,
@@ -9099,6 +9104,7 @@
 "smartsheet|engineering software table team": 1796693761,
 "smartsheet|engineering software vsactual": 1796697135,
 "smartsheet|management product team vsactual": 1796863139,
+"smith+nephew|engineering robotics software": 1796870825,
 "smith+nephew|machining": 1796237149,
 "smithfield foods|3 jamesport osu production sc": 1796747585,
 "smiths detection|customer engineer pt reliability": 1796319553,
@@ -9502,6 +9508,7 @@
 "twitch interactive|engineering software": 1796370136,
 "tyson foods|1st clarksville maintenance mg01 plant shift": 1796653709,
 "tyson foods|operations round transportation year": 1796058959,
+"u haul|development software": 1796870825,
 "u s bank|apprentice engineer mainframe software": 1796653709,
 "uber freight|engineer software": 1796087326,
 "ucar the university for atmospheric research|engineering eol program research super undergraduate": 1796341487,
@@ -9829,5 +9836,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 642
+"sweep_n": 643
 }
