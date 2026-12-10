@@ -5820,7 +5820,7 @@
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 22,
 "greenhouse:lucidbots": 22,
-"greenhouse:qgenda": 6,
+"greenhouse:qgenda": 7,
 "greenhouse:shein": 36,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
@@ -5854,23 +5854,23 @@
 "last_digest": 1796855505,
 "last_run": {
 "boards": 915,
-"duration_s": 204.1,
+"duration_s": 224.1,
 "errors": {
-"0": 48,
-"429": 307
+"0": 53,
+"429": 303
 },
 "excluded_citizen_only": 0,
-"failed": 355,
-"immediate": 6,
-"interns": 3467,
-"jobs": 55747,
-"new_alerts": 14,
-"ok": 560,
-"ran_at": "2026-12-09 19:04 ET",
-"throttled": 355,
+"failed": 356,
+"immediate": 1,
+"interns": 3415,
+"jobs": 55244,
+"new_alerts": 1,
+"ok": 559,
+"ran_at": "2026-12-09 19:14 ET",
+"throttled": 356,
 "top_boards": 407,
-"top_ok": 372,
-"tracked_intern_postings": 23206
+"top_ok": 370,
+"tracked_intern_postings": 23213
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8753,6 +8753,7 @@
 "rolls royce|electrical": 1796282917,
 "rolls royce|information isso officer security system": 1796231184,
 "rolls royce|operations security": 1796231184,
+"royal bank of canada|advisor banking client greater personal region student vancouver": 1796861665,
 "royal bank of canada|british columbia indigenous student": 1796060659,
 "royal bank of canada|indigenous quebec student": 1796838576,
 "royal electric|cybersecurity": 1796180967,
@@ -9721,5 +9722,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 631
+"sweep_n": 632
 }
