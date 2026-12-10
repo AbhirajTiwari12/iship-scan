@@ -5814,7 +5814,7 @@
 "ashby:parabola-io": 6,
 "ashby:the-robotics-company": 28,
 "greenhouse:abnormalsecurity": 23,
-"greenhouse:amca": 18,
+"greenhouse:amca": 19,
 "greenhouse:apolloio": 32,
 "greenhouse:auctane": 25,
 "greenhouse:cribl": 18,
@@ -5854,25 +5854,24 @@
 "fails_v": 2,
 "last_digest": 1796871708,
 "last_run": {
-"boards": 4921,
-"duration_s": 322.9,
+"boards": 915,
+"duration_s": 186.0,
 "errors": {
-"0": 54,
-"404": 1,
-"429": 926
+"0": 73,
+"429": 331
 },
 "excluded_citizen_only": 0,
-"failed": 981,
+"failed": 404,
 "immediate": 0,
-"interns": 8842,
-"jobs": 180812,
-"new_alerts": 2,
-"ok": 3940,
-"ran_at": "2026-12-10 01:41 ET",
-"throttled": 980,
+"interns": 3471,
+"jobs": 54363,
+"new_alerts": 0,
+"ok": 511,
+"ran_at": "2026-12-10 02:07 ET",
+"throttled": 404,
 "top_boards": 407,
 "top_ok": 340,
-"tracked_intern_postings": 23614
+"tracked_intern_postings": 23615
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9863,5 +9862,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 659
+"sweep_n": 660
 }
