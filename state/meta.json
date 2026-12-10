@@ -5838,7 +5838,7 @@
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 28,
 "workday:liveramp|wd5|LiveRampCareers": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 17,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 18,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
@@ -5854,24 +5854,25 @@
 "fails_v": 2,
 "last_digest": 1796904151,
 "last_run": {
-"boards": 914,
-"duration_s": 192.2,
+"boards": 4921,
+"duration_s": 365.4,
 "errors": {
-"0": 52,
-"429": 310
+"0": 46,
+"403": 1,
+"429": 903
 },
 "excluded_citizen_only": 0,
-"failed": 362,
+"failed": 950,
 "immediate": 0,
-"interns": 3746,
-"jobs": 55813,
-"new_alerts": 0,
-"ok": 552,
-"ran_at": "2026-12-10 07:59 ET",
-"throttled": 362,
+"interns": 9029,
+"jobs": 182234,
+"new_alerts": 1,
+"ok": 3971,
+"ran_at": "2026-12-10 08:02 ET",
+"throttled": 949,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 23761
+"top_ok": 350,
+"tracked_intern_postings": 23762
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7793,6 +7794,7 @@
 "lazard|data governance": 1796417967,
 "lcs|developer software": 1796867566,
 "lego|central execution sourcing student worker": 1796094725,
+"legrand|electrical engineering part time": 1796907749,
 "legrand|engineering mechanical": 1796744159,
 "legrand|engineering quality": 1796080345,
 "legrand|maintenance tooling": 1796668891,
@@ -9887,5 +9889,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 684
+"sweep_n": 685
 }

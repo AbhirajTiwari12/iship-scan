@@ -84320,5 +84320,24 @@
 "source": "smartrecruiters",
 "id": "sr:AECOM2:744000166437289",
 "_ts": 1796906253
+},
+{
+"role_title": "Electrical Engineering Intern (Part Time, Spring 2027)",
+"company": "Legrand",
+"posted_at": "2026-12-10",
+"link": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2139",
+"detected_at": "2026-12-10 08:02 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "EE/ECE",
+"location": "Syracuse, NY, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "oracle",
+"id": "or:iadugs:CX_1001:2139",
+"_ts": 1796907749
 }
 ]
