@@ -5857,23 +5857,23 @@
 "last_digest": 1796931055,
 "last_run": {
 "boards": 915,
-"duration_s": 200.6,
+"duration_s": 200.5,
 "errors": {
-"0": 41,
-"429": 311
+"0": 48,
+"429": 321
 },
 "excluded_citizen_only": 0,
-"failed": 352,
-"immediate": 3,
-"interns": 3652,
-"jobs": 56210,
-"new_alerts": 3,
-"ok": 563,
-"ran_at": "2026-12-10 15:20 ET",
-"throttled": 352,
+"failed": 369,
+"immediate": 1,
+"interns": 3676,
+"jobs": 55438,
+"new_alerts": 1,
+"ok": 546,
+"ran_at": "2026-12-10 15:24 ET",
+"throttled": 369,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 24121
+"top_ok": 364,
+"tracked_intern_postings": 24122
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8021,6 +8021,7 @@
 "magna|engineering software": 1796653516,
 "magna|hse student term": 1796310881,
 "magna|it": 1796853876,
+"magna|recruiting": 1796934250,
 "magna|technician test": 1796827448,
 "mainehealth|business transformation": 1796305108,
 "mainehealth|collaboration it systems": 1796305108,
