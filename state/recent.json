@@ -88747,5 +88747,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:4bd059cd-bd84-4b19-ad9d-966baa779913",
 "_ts": 1796939200
+},
+{
+"role_title": "Summernaut Program - AI & Management Consulting (Value Engineering) Summer Intern",
+"company": "Celonis",
+"posted_at": "2026-12-10 16:37 ET",
+"link": "https://job-boards.greenhouse.io/celonis/jobs/8225282003?gh_jid=8225282003",
+"detected_at": "2026-12-10 16:49 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "New York, US, New York",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "greenhouse",
+"id": "gh:celonis:8225282003",
+"_ts": 1796939393
 }
 ]

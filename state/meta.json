@@ -5856,24 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796936602,
 "last_run": {
-"boards": 914,
-"duration_s": 189.1,
+"boards": 5109,
+"duration_s": 310.8,
 "errors": {
-"0": 45,
-"429": 315
+"0": 32,
+"429": 1057
 },
 "excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 1,
-"interns": 3674,
-"jobs": 55859,
+"failed": 1089,
+"immediate": 0,
+"interns": 9050,
+"jobs": 182731,
 "new_alerts": 1,
-"ok": 554,
-"ran_at": "2026-12-10 16:46 ET",
-"throttled": 360,
+"ok": 4020,
+"ran_at": "2026-12-10 16:49 ET",
+"throttled": 1089,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 24270
+"top_ok": 365,
+"tracked_intern_postings": 24272
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6706,6 +6706,7 @@
 "ccc intelligent solutions|security": 1796437931,
 "cccis|security": 1796507293,
 "celestica|development engineer": 1796184367,
+"celonis|ai consulting engineering management program summernaut value": 1796939393,
 "cencora|": 1796653709,
 "centene management|analyst data undergraduate": 1796305108,
 "centene management|analytics data pharmacy services undergraduate": 1796305108,
@@ -10111,5 +10112,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 721
+"sweep_n": 722
 }
