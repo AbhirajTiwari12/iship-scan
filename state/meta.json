@@ -5818,7 +5818,7 @@
 "greenhouse:apolloio": 32,
 "greenhouse:auctane": 29,
 "greenhouse:cribl": 18,
-"greenhouse:hankooktireamericacorp": 22,
+"greenhouse:hankooktireamericacorp": 23,
 "greenhouse:lucidbots": 22,
 "greenhouse:qgenda": 10,
 "greenhouse:shein": 36,
@@ -5854,24 +5854,25 @@
 "fails_v": 2,
 "last_digest": 1796871708,
 "last_run": {
-"boards": 914,
-"duration_s": 197.2,
+"boards": 4920,
+"duration_s": 336.4,
 "errors": {
-"0": 28,
-"429": 303
+"0": 4,
+"404": 1,
+"429": 842
 },
 "excluded_citizen_only": 0,
-"failed": 331,
-"immediate": 0,
-"interns": 3913,
-"jobs": 56873,
-"new_alerts": 0,
-"ok": 583,
-"ran_at": "2026-12-10 06:01 ET",
-"throttled": 331,
+"failed": 847,
+"immediate": 1,
+"interns": 9239,
+"jobs": 185346,
+"new_alerts": 1,
+"ok": 4073,
+"ran_at": "2026-12-10 06:04 ET",
+"throttled": 846,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 23728
+"top_ok": 399,
+"tracked_intern_postings": 23735
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7650,6 +7651,7 @@
 "johns hopkins applied physics laboratory|awareness decision distributed group making tactical": 1796427284,
 "johns hopkins applied physics laboratory|engineering neural": 1796774741,
 "johnson and johnson|j manufacturing": 1796245137,
+"johnson and johnson|jjt": 1796900684,
 "johnson controls|apprentice security service": 1796318833,
 "johnson controls|controls tech": 1796140184,
 "johnson controls|digital engineering": 1796318833,
@@ -9881,5 +9883,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 676
+"sweep_n": 677
 }

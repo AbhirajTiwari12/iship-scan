@@ -84206,5 +84206,24 @@
 "source": "smartrecruiters",
 "id": "sr:Wavestone1:744000166418879",
 "_ts": 1796899932
+},
+{
+"role_title": "JJT Intern",
+"company": "Johnson & Johnson",
+"posted_at": "2026-12-10 06:04 ET (first seen)",
+"link": "https://jj.wd5.myworkdayjobs.com/JJ/job/PENJERLA-Telangana-India/JJT-Intern_R-115240",
+"detected_at": "2026-12-10 06:04 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:jj:JJ:R-115240",
+"_ts": 1796900684
 }
 ]
