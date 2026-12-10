@@ -83655,5 +83655,43 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:de810b5b-ef2f-49b0-bb7f-d231da131c87",
 "_ts": 1796879759
+},
+{
+"role_title": "Consulting Analyst Intern (LCS)",
+"company": "Rockwell Automation",
+"posted_at": "2026-12-10 00:35 ET (first seen)",
+"link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Colorado-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-1",
+"detected_at": "2026-12-10 00:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:rockwellautomation:External_Rockwell_Automation:R26-5073",
+"_ts": 1796880922
+},
+{
+"role_title": "PDS Summer 2027 Internship - Lincoln, NE",
+"company": "JLL",
+"posted_at": "2026-12-10 00:35 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549760?s=gh-internships-2027",
+"detected_at": "2026-12-10 00:35 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549760",
+"_ts": 1796880922
 }
 ]

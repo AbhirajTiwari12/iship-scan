@@ -5854,25 +5854,24 @@
 "fails_v": 2,
 "last_digest": 1796871708,
 "last_run": {
-"boards": 4920,
-"duration_s": 325.4,
+"boards": 5112,
+"duration_s": 313.0,
 "errors": {
-"0": 21,
-"429": 905,
-"520": 1
+"0": 15,
+"429": 1037
 },
-"excluded_citizen_only": 0,
-"failed": 927,
-"immediate": 0,
-"interns": 8958,
-"jobs": 182726,
-"new_alerts": 1,
-"ok": 3993,
-"ran_at": "2026-12-10 00:15 ET",
-"throttled": 926,
+"excluded_citizen_only": 3,
+"failed": 1052,
+"immediate": 1,
+"interns": 9136,
+"jobs": 184386,
+"new_alerts": 2,
+"ok": 4060,
+"ran_at": "2026-12-10 00:35 ET",
+"throttled": 1052,
 "top_boards": 407,
-"top_ok": 376,
-"tracked_intern_postings": 23584
+"top_ok": 385,
+"tracked_intern_postings": 23594
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7627,6 +7626,7 @@
 "jll|hvac technician": 1796238325,
 "jll|jersey new nj pds": 1796849058,
 "jll|leasing pa pittsburgh": 1796058168,
+"jll|lincoln ne pds": 1796880922,
 "jll|new ny pds york": 1796849058,
 "jm family enterprises|content digital writing": 1796255536,
 "jm family|content digital writing": 1796256397,
@@ -8331,7 +8331,10 @@
 "northrop grumman|al analyst huntsville information systems": 1796173502,
 "northrop grumman|analyst baltimore computer md systems": 1796311273,
 "northrop grumman|analyst computer systems": 1796315526,
+"northrop grumman|apopka electronics engineering fl h w": 1796880922,
+"northrop grumman|apopka engineering fl h mechanical w": 1796880922,
 "northrop grumman|apopka engineering fl quality": 1796862724,
+"northrop grumman|apopka engineering fl systems": 1796880922,
 "northrop grumman|automation network": 1796368848,
 "northrop grumman|az chandler engineering software": 1796242990,
 "northrop grumman|baltimore engineer facilities industrial md": 1796844149,
@@ -8831,7 +8834,7 @@
 "rocket mortgage|philanthropy research": 1796318833,
 "rocket mortgage|print technician": 1796223662,
 "rocket mortgage|servicing": 1796144546,
-"rockwell automation|analyst consulting lcs": 1796854286,
+"rockwell automation|analyst consulting lcs": 1796880922,
 "rockwell automation|dec embedded engineer jun software": 1796551930,
 "rockwell automation|design engineer mechanical": 1796014788,
 "rockwell automation|development firmware software test": 1796318833,
@@ -9855,5 +9858,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 653
+"sweep_n": 654
 }
