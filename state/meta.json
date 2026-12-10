@@ -5818,7 +5818,7 @@
 "greenhouse:apolloio": 32,
 "greenhouse:auctane": 29,
 "greenhouse:cribl": 18,
-"greenhouse:hankooktireamericacorp": 24,
+"greenhouse:hankooktireamericacorp": 26,
 "greenhouse:lucidbots": 22,
 "greenhouse:qgenda": 10,
 "greenhouse:shein": 36,
@@ -5854,24 +5854,25 @@
 "fails_v": 2,
 "last_digest": 1796871708,
 "last_run": {
-"boards": 914,
-"duration_s": 194.4,
+"boards": 5112,
+"duration_s": 418.3,
 "errors": {
-"0": 109,
-"429": 240
+"0": 1,
+"404": 1,
+"429": 963
 },
 "excluded_citizen_only": 0,
-"failed": 349,
-"immediate": 0,
-"interns": 3620,
-"jobs": 55549,
-"new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-10 06:29 ET",
-"throttled": 349,
+"failed": 965,
+"immediate": 1,
+"interns": 9378,
+"jobs": 186898,
+"new_alerts": 3,
+"ok": 4147,
+"ran_at": "2026-12-10 06:51 ET",
+"throttled": 964,
 "top_boards": 407,
-"top_ok": 378,
-"tracked_intern_postings": 23742
+"top_ok": 400,
+"tracked_intern_postings": 23751
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6671,6 +6672,7 @@
 "centene|analytics quality undergraduate": 1796056686,
 "centene|assurance qa quality undergraduate": 1796158331,
 "centene|care graduate managed pharmacy": 1796738622,
+"centene|communications it specialist undergraduate": 1796903519,
 "centene|community data impact reporting": 1796166684,
 "centene|community data impact reporting undergraduate": 1796146428,
 "centene|design digital master operations s ux": 1796867566,
@@ -6679,6 +6681,7 @@
 "centene|engineer learning machine": 1796166684,
 "centene|engineer software undergraduate": 1796161684,
 "centene|graduate pharmacy quality": 1796205715,
+"centene|it management portfolio strategic undergraduate": 1796903519,
 "centene|management medical portfolio program undergraduate": 1796400464,
 "centene|strategy technology undergraduate": 1796319013,
 "center for internet security cis|member support": 1796739936,
@@ -9728,6 +9731,7 @@
 "walmart|grad hrly pharmacy": 1796747585,
 "walmart|grad pharmacy pre wm": 1796760218,
 "walt disney|abc internships new news production york": 1796137861,
+"walt disney|antipiracy technical": 1796903519,
 "walter p moore|structural": 1796061722,
 "waste management|data science": 1796140724,
 "waste management|engineering environmental": 1796147996,
@@ -9883,5 +9887,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 678
+"sweep_n": 680
 }
