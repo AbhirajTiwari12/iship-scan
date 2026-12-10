@@ -87151,5 +87151,24 @@
 "source": "workday",
 "id": "wd:tranetechnologies:trane_technologies_careers:JR-21419",
 "_ts": 1796931634
+},
+{
+"role_title": "Intern - Data Science, SMAI",
+"company": "Micron",
+"posted_at": "2026-12-10 14:52 ET (first seen)",
+"link": "https://zapply.jobs/l/d/eightfold-micron-45530213?s=gh-awesome-ml-internships-2027",
+"detected_at": "2026-12-10 14:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Boise, Idaho, United States of...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply-ml",
+"id": "fd:zapply-ml:https://zapply.jobs/l/d/eightfold-micron-45530213",
+"_ts": 1796932343
 }
 ]

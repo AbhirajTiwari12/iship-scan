@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 126,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 129,
 "ashby:context": 10,
 "ashby:cursor": 156,
 "ashby:lendable": 15,
@@ -5856,25 +5856,25 @@
 "fails_v": 2,
 "last_digest": 1796931055,
 "last_run": {
-"boards": 4920,
-"duration_s": 319.7,
+"boards": 915,
+"duration_s": 186.8,
 "errors": {
-"0": 28,
-"404": 4,
-"429": 902
+"0": 47,
+"404": 1,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 934,
-"immediate": 0,
-"interns": 9004,
-"jobs": 182582,
-"new_alerts": 3,
-"ok": 3986,
-"ran_at": "2026-12-10 14:40 ET",
-"throttled": 930,
+"failed": 360,
+"immediate": 1,
+"interns": 3660,
+"jobs": 55785,
+"new_alerts": 1,
+"ok": 555,
+"ran_at": "2026-12-10 14:52 ET",
+"throttled": 359,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 24082
+"top_ok": 367,
+"tracked_intern_postings": 24085
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8183,6 +8183,7 @@
 "micron|asic validation": 1796148187,
 "micron|ate engineer id1 process": 1796839509,
 "micron|cmbu management product": 1796693761,
+"micron|data science smai": 1796932343,
 "micron|design engineer hbm layout": 1796122194,
 "micron|dram engineer product": 1796925380,
 "micron|dram pi": 1796244098,
