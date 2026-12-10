@@ -83560,5 +83560,43 @@
 "source": "workday",
 "id": "wd:rbc:ExternalPrivatePostingStudents:R-0000194734",
 "_ts": 1796878232
+},
+{
+"role_title": "RBC T&O Student Quest (Co-op)",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-10 00:00 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/RBC-T-O-Student-Quest--Co-op-_R-0000183270-3",
+"detected_at": "2026-12-10 00:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "workday",
+"id": "wd:rbc:RBCEARLYTALENT1:R-0000183270",
+"_ts": 1796878822
+},
+{
+"role_title": "Summer 2027 Engineering & Facilities Operations Project Support Intern",
+"company": "AstraZeneca",
+"posted_at": "2026-12-10 00:00 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266233?s=gh-internships-2027",
+"detected_at": "2026-12-10 00:00 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Cambridge Kendall SQ - MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-astrazeneca-careers-R-266233",
+"_ts": 1796878822
 }
 ]
