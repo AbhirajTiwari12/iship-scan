@@ -84605,5 +84605,24 @@
 "source": "workday",
 "id": "wd:sanofi:SanofiCareers:R2873938",
 "_ts": 1796913916
+},
+{
+"role_title": "Manufacturing Engineering Intern III (Summer 2027), Greenlawn, NY",
+"company": "BAE Systems",
+"posted_at": "2026-12-08",
+"link": "https://zapply.jobs/l/d/phenom-bae-systems-131949BR?s=gh-internships-2027",
+"detected_at": "2026-12-10 09:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Greenlawn, New York",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/phenom-bae-systems-131949BR",
+"_ts": 1796914244
 }
 ]
