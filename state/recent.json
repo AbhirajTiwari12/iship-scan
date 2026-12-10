@@ -84434,5 +84434,43 @@
 "source": "workday",
 "id": "wd:salesforce:Futureforce_Internships:JR370170",
 "_ts": 1796910359
+},
+{
+"role_title": "Intern – Patient Access & Digital Operations (6 months, Basel)",
+"company": "Roche",
+"posted_at": "2026-12-10 08:57 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Intern---Patient-Access---Digital-Operations--6-months--Basel-_202612-131435",
+"detected_at": "2026-12-10 08:57 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Basel",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "workday",
+"id": "wd:roche:roche-ext:202612-131435",
+"_ts": 1796911056
+},
+{
+"role_title": "R&D Associate Intern",
+"company": "Roche",
+"posted_at": "2026-12-10 08:57 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Sant-Cugat-del-Valls/R-D-Associate-Intern_202612-131938",
+"detected_at": "2026-12-10 08:57 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Sant Cugat del Vallès",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "workday",
+"id": "wd:roche:roche-ext:202612-131938",
+"_ts": 1796911056
 }
 ]

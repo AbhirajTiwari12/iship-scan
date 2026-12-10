@@ -5838,7 +5838,7 @@
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 28,
 "workday:liveramp|wd5|LiveRampCareers": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 19,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 20,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
@@ -5854,24 +5854,25 @@
 "fails_v": 2,
 "last_digest": 1796909419,
 "last_run": {
-"boards": 915,
-"duration_s": 190.5,
+"boards": 4921,
+"duration_s": 379.6,
 "errors": {
-"0": 282,
-"429": 129
+"0": 14,
+"403": 1,
+"429": 879
 },
 "excluded_citizen_only": 0,
-"failed": 411,
+"failed": 894,
 "immediate": 0,
-"interns": 2161,
-"jobs": 51982,
-"new_alerts": 0,
-"ok": 504,
-"ran_at": "2026-12-10 08:54 ET",
-"throttled": 411,
+"interns": 9171,
+"jobs": 184110,
+"new_alerts": 2,
+"ok": 4027,
+"ran_at": "2026-12-10 08:57 ET",
+"throttled": 893,
 "top_boards": 407,
-"top_ok": 360,
-"tracked_intern_postings": 23782
+"top_ok": 387,
+"tracked_intern_postings": 23784
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8827,12 +8828,14 @@
 "roche|12 6 biorepository months rotkreuz": 1796205715,
 "roche|12 commercialization consumer months rotkreuz team": 1796205715,
 "roche|12 international manager months neurology product rotkreuz": 1796661864,
+"roche|6 access basel digital months operations patient": 1796911056,
 "roche|6 ai as basel march months patient simulation": 1796383370,
 "roche|6 ai basel discovery drug learning machine months": 1796719852,
 "roche|6 antibody d development f m month": 1796317893,
 "roche|acid d development f gene m nucleic sciences technical therapy": 1796292100,
 "roche|antibody bioconjugation conjugates d expression f m master novel oligonucleotide s strategies thesis": 1796306428,
 "roche|applications sequencing workflows": 1796440769,
+"roche|associate d r": 1796911056,
 "roche|campus english portuguese program spanish trilingual university": 1796661864,
 "roche|chapter network rds sequencing software": 1796838576,
 "roche|computational csi definition diagnostic informatics lab pathology product rds roche science solution": 1796292100,
@@ -9892,5 +9895,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 688
+"sweep_n": 689
 }
