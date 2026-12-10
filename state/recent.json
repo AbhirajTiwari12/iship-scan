@@ -84510,5 +84510,43 @@
 "source": "workday",
 "id": "wd:gevernova:vernova_externalsite:R5056822",
 "_ts": 1796911640
+},
+{
+"role_title": "Additive Manufacturing Intern II, Summer 2027 (Onsite)",
+"company": "BAE Systems",
+"posted_at": "2026-12-10 09:10 ET (first seen)",
+"link": "https://zapply.jobs/l/d/phenom-bae-systems-129369BR?s=gh-internships-2027",
+"detected_at": "2026-12-10 09:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Hudson, New Hampshire",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/phenom-bae-systems-129369BR",
+"_ts": 1796911847
+},
+{
+"role_title": "University Intern-CALA- Finanzas y recepción",
+"company": "Marriott International",
+"posted_at": "2026-12-10",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26160791",
+"detected_at": "2026-12-10 09:10 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "El Salvador",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:ejwl:CX:26160791",
+"_ts": 1796911847
 }
 ]
