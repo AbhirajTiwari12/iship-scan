@@ -84187,5 +84187,24 @@
 "source": "workday",
 "id": "wd:imerys:imerys-careers:REQ - 12362",
 "_ts": 1796898366
+},
+{
+"role_title": "Internship Wavestone Luxembourg - Cybersecurity & Artificial Intelligence Consulting",
+"company": "Wavestone",
+"posted_at": "2026-12-10 05:49 ET",
+"link": "https://jobs.smartrecruiters.com/Wavestone1/744000166418879",
+"detected_at": "2026-12-10 05:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Leideleng, Distrikt Luxemburg, LU",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:Wavestone1:744000166418879",
+"_ts": 1796899932
 }
 ]

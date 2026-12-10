@@ -5854,24 +5854,24 @@
 "fails_v": 2,
 "last_digest": 1796871708,
 "last_run": {
-"boards": 914,
-"duration_s": 179.3,
+"boards": 5111,
+"duration_s": 349.4,
 "errors": {
-"0": 48,
-"429": 310
+"0": 31,
+"429": 938
 },
 "excluded_citizen_only": 0,
-"failed": 358,
+"failed": 969,
 "immediate": 0,
-"interns": 3779,
-"jobs": 56178,
-"new_alerts": 0,
-"ok": 556,
-"ran_at": "2026-12-10 05:32 ET",
-"throttled": 358,
+"interns": 9307,
+"jobs": 185900,
+"new_alerts": 1,
+"ok": 4142,
+"ran_at": "2026-12-10 05:52 ET",
+"throttled": 969,
 "top_boards": 407,
-"top_ok": 358,
-"tracked_intern_postings": 23723
+"top_ok": 369,
+"tracked_intern_postings": 23728
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9735,6 +9735,7 @@
 "watts water|engineering": 1796319553,
 "watts water|gps student worker": 1796147598,
 "wavestone|3 6 consultant cybersecurity from months to": 1796044785,
+"wavestone|artificial consulting cybersecurity intelligence luxembourg wavestone": 1796899932,
 "wawa|engineering operations": 1796402224,
 "waymo|": 1796774741,
 "waymo|bs engineer infrastructure simulation software": 1796845294,
@@ -9880,5 +9881,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 674
+"sweep_n": 676
 }
