@@ -85555,5 +85555,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-cranecompany-careers-JR103119",
 "_ts": 1796920730
+},
+{
+"role_title": "2027 Summer Student Opportunities Technology & Operations - Software Developer, 8-12 Months",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-10 11:44 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Software-Developer--8-Months_R-0000194627",
+"detected_at": "2026-12-10 11:44 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "5 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:rbc:ExternalPrivatePostingStudents:R-0000194627",
+"_ts": 1796921078
 }
 ]

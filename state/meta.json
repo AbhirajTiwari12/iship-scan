@@ -5855,25 +5855,24 @@
 "fails_v": 2,
 "last_digest": 1796920325,
 "last_run": {
-"boards": 5112,
-"duration_s": 343.2,
+"boards": 914,
+"duration_s": 188.9,
 "errors": {
-"0": 12,
-"404": 2,
-"429": 1029
+"0": 29,
+"429": 287
 },
 "excluded_citizen_only": 0,
-"failed": 1043,
-"immediate": 2,
-"interns": 9208,
-"jobs": 184718,
-"new_alerts": 4,
-"ok": 4069,
-"ran_at": "2026-12-10 11:38 ET",
-"throttled": 1041,
+"failed": 316,
+"immediate": 1,
+"interns": 3869,
+"jobs": 57479,
+"new_alerts": 1,
+"ok": 598,
+"ran_at": "2026-12-10 11:44 ET",
+"throttled": 316,
 "top_boards": 407,
-"top_ok": 388,
-"tracked_intern_postings": 23908
+"top_ok": 392,
+"tracked_intern_postings": 23916
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8928,6 +8927,7 @@
 "rolls royce|information isso officer security system": 1796231184,
 "rolls royce|operations security": 1796231184,
 "royal bank of canada|12 4 data months operations opportunities specialists student technology": 1796919368,
+"royal bank of canada|12 8 developer months operations opportunities software student technology": 1796921078,
 "royal bank of canada|advisor banking client greater personal region student vancouver": 1796861665,
 "royal bank of canada|advisor banking client manitoba personal": 1796878232,
 "royal bank of canada|advisor banking client nova personal scotia student": 1796878232,
