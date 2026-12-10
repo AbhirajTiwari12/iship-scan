@@ -5830,6 +5830,7 @@
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
+"workday:bestbuycanada|wd3|BestBuyCA_Career": 1,
 "workday:boarshead|wd1|BHC": 7,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 15,
@@ -5855,24 +5856,25 @@
 "fails_v": 2,
 "last_digest": 1796925783,
 "last_run": {
-"boards": 914,
-"duration_s": 210.2,
+"boards": 5110,
+"duration_s": 339.1,
 "errors": {
-"0": 65,
-"429": 306
+"0": 34,
+"400": 1,
+"429": 992
 },
 "excluded_citizen_only": 0,
-"failed": 371,
+"failed": 1027,
 "immediate": 1,
-"interns": 3621,
-"jobs": 55433,
-"new_alerts": 1,
-"ok": 543,
-"ran_at": "2026-12-10 13:26 ET",
-"throttled": 371,
+"interns": 9112,
+"jobs": 184482,
+"new_alerts": 2,
+"ok": 4083,
+"ran_at": "2026-12-10 13:33 ET",
+"throttled": 1026,
 "top_boards": 407,
-"top_ok": 350,
-"tracked_intern_postings": 24005
+"top_ok": 370,
+"tracked_intern_postings": 24014
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6466,6 +6468,7 @@
 "booz allen hamilton|27 contracts university": 1796842869,
 "booz allen hamilton|ai corporate data growth intelligence": 1796762669,
 "booz allen hamilton|albuquerque developer games nm software university": 1796693761,
+"booz allen hamilton|atlanta developer ga games software university": 1796927601,
 "booz allen hamilton|co colorado engineer games springs systems university": 1796693761,
 "booz allen hamilton|computing quantum research university": 1796666470,
 "booz allen hamilton|cybersecurity enterprise execution": 1796238325,
@@ -7799,6 +7802,7 @@
 "kroger|chain engineering supply": 1796058348,
 "kroger|cincinnati pharmacy": 1796763473,
 "kroger|dayton pharmacy": 1796763473,
+"kroger|engineering facility king soopers": 1796927601,
 "kroger|enterprise sourcing": 1796921632,
 "kroger|graduate pharmacist pharmacy": 1796327609,
 "kroger|kentucky northern pharmacy": 1796763473,
@@ -9993,5 +9997,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 707
+"sweep_n": 708
 }

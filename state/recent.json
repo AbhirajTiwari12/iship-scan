@@ -86448,5 +86448,43 @@
 "source": "workday",
 "id": "wd:bostondynamics:Boston_Dynamics:R3498",
 "_ts": 1796927184
+},
+{
+"role_title": "University - 2027 Summer Games Software Developer Intern - Atlanta, GA",
+"company": "Booz Allen Hamilton",
+"posted_at": "2026-12-10 13:33 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248138?s=gh-internships-2027",
+"detected_at": "2026-12-10 13:33 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Atlanta, GA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248138",
+"_ts": 1796927601
+},
+{
+"role_title": "Summer 2027 Facility Engineering Intern - King Soopers",
+"company": "Kroger",
+"posted_at": "2026-12-10 13:33 ET (first seen)",
+"link": "https://zapply.jobs/l/d/oracle-kroger-261527?s=gh-internships-2027",
+"detected_at": "2026-12-10 13:33 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Denver, CO, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-261527",
+"_ts": 1796927601
 }
 ]
