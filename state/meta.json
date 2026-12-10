@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 121,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 122,
 "ashby:context": 8,
 "ashby:cursor": 156,
 "ashby:lendable": 15,
@@ -5856,24 +5856,24 @@
 "last_digest": 1796925783,
 "last_run": {
 "boards": 915,
-"duration_s": 201.2,
+"duration_s": 204.1,
 "errors": {
-"0": 48,
+"0": 42,
 "404": 1,
-"429": 317
+"429": 303
 },
 "excluded_citizen_only": 0,
-"failed": 366,
-"immediate": 1,
-"interns": 3703,
-"jobs": 55532,
+"failed": 346,
+"immediate": 0,
+"interns": 3771,
+"jobs": 56261,
 "new_alerts": 1,
-"ok": 549,
-"ran_at": "2026-12-10 14:20 ET",
-"throttled": 365,
+"ok": 569,
+"ran_at": "2026-12-10 14:24 ET",
+"throttled": 345,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 24048
+"top_ok": 367,
+"tracked_intern_postings": 24053
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6244,6 +6244,7 @@
 "asml|optical researcher sensor": 1796835666,
 "asm|asm global internships": 1796699205,
 "associated bank|analyst business corporate data reporting": 1796070038,
+"astrazeneca|ai antibody benchmarking biologics bispecific characterization design engineering guided": 1796930662,
 "astrazeneca|ai assistant discovery drug hematology preclinical research": 1796863650,
 "astrazeneca|analysis trace": 1796270775,
 "astrazeneca|antibody biologics engineering multispecific": 1796919042,

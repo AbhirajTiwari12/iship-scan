@@ -86847,5 +86847,24 @@
 "source": "workday",
 "id": "wd:rbc:ExternalPrivatePostingStudents:R-0000194816",
 "_ts": 1796930457
+},
+{
+"role_title": "Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization",
+"company": "AstraZeneca",
+"posted_at": "2026-12-10 14:24 ET (first seen)",
+"link": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern--Benchmarking-AI-Guided-Bispecific-Antibody-Design-and-Characterization_R-266326",
+"detected_at": "2026-12-10 14:24 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "US - Gaithersburg - MD",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 60,
+"source": "workday",
+"id": "wd:astrazeneca:Careers:R-266326",
+"_ts": 1796930662
 }
 ]
