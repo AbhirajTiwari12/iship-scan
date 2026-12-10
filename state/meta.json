@@ -5807,11 +5807,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 118,
-"ashby:context": 7,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 119,
+"ashby:context": 8,
 "ashby:cursor": 156,
 "ashby:lendable": 15,
-"ashby:limble": 28,
+"ashby:limble": 29,
 "ashby:parabola-io": 10,
 "ashby:the-robotics-company": 28,
 "greenhouse:abnormalsecurity": 23,
@@ -5855,25 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796925783,
 "last_run": {
-"boards": 915,
-"duration_s": 204.5,
+"boards": 4920,
+"duration_s": 351.4,
 "errors": {
-"0": 55,
-"404": 1,
-"429": 312
+"0": 20,
+"404": 3,
+"429": 896
 },
-"excluded_citizen_only": 0,
-"failed": 368,
-"immediate": 1,
-"interns": 3644,
-"jobs": 55547,
+"excluded_citizen_only": 1,
+"failed": 919,
+"immediate": 0,
+"interns": 8987,
+"jobs": 182960,
 "new_alerts": 1,
-"ok": 547,
-"ran_at": "2026-12-10 14:08 ET",
-"throttled": 367,
+"ok": 4001,
+"ran_at": "2026-12-10 14:11 ET",
+"throttled": 916,
 "top_boards": 407,
-"top_ok": 360,
-"tracked_intern_postings": 24041
+"top_ok": 377,
+"tracked_intern_postings": 24044
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7272,7 +7272,7 @@
 "general dynamics mission systems|developer network": 1796224899,
 "general dynamics mission systems|electrical engineer": 1796327415,
 "general dynamics mission systems|electrical engineering": 1796267323,
-"general dynamics mission systems|engineer": 1796834252,
+"general dynamics mission systems|engineer": 1796929907,
 "general dynamics mission systems|engineer mechanical": 1796224178,
 "general dynamics mission systems|engineer servicenow sre": 1796754765,
 "general dynamics mission systems|engineer software": 1796861099,
@@ -9430,6 +9430,7 @@
 "stevens capital management|developer": 1796507293,
 "stifel|1919 investment team": 1796149432,
 "stifel|analyst data": 1796852574,
+"stifel|branch": 1796929907,
 "stryker|arizona engineering mechanical": 1796764459,
 "stryker|city columbia d engineer r": 1796342045,
 "stryker|d engineering r": 1796331405,
@@ -10007,5 +10008,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 710
+"sweep_n": 711
 }

@@ -86790,5 +86790,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-micron-external-JR119794",
 "_ts": 1796929686
+},
+{
+"role_title": "Branch Intern",
+"company": "Stifel",
+"posted_at": "2026-12-10 14:11 ET (first seen)",
+"link": "https://careers-stifel.icims.com/jobs/13391/branch-intern/job",
+"detected_at": "2026-12-10 14:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "US, NY-Garden City",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "icims",
+"id": "ic:careers-stifel:13391",
+"_ts": 1796929907
 }
 ]
