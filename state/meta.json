@@ -5820,7 +5820,7 @@
 "greenhouse:cribl": 14,
 "greenhouse:hankooktireamericacorp": 22,
 "greenhouse:lucidbots": 22,
-"greenhouse:qgenda": 7,
+"greenhouse:qgenda": 8,
 "greenhouse:shein": 36,
 "greenhouse:udemy": 121,
 "greenhouse:xai": 146,
@@ -5853,24 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796855505,
 "last_run": {
-"boards": 915,
-"duration_s": 224.1,
+"boards": 4921,
+"duration_s": 322.5,
 "errors": {
-"0": 53,
-"429": 303
+"0": 44,
+"404": 1,
+"429": 900
 },
-"excluded_citizen_only": 0,
-"failed": 356,
-"immediate": 1,
-"interns": 3415,
-"jobs": 55244,
+"excluded_citizen_only": 1,
+"failed": 945,
+"immediate": 0,
+"interns": 8635,
+"jobs": 181547,
 "new_alerts": 1,
-"ok": 559,
-"ran_at": "2026-12-09 19:14 ET",
-"throttled": 356,
+"ok": 3976,
+"ran_at": "2026-12-09 19:19 ET",
+"throttled": 944,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 23213
+"top_ok": 355,
+"tracked_intern_postings": 23217
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6445,6 +6446,7 @@
 "booz allen|computing quantum research university": 1796659820,
 "booz allen|dayton developer games oh software university": 1796747394,
 "booz allen|developer games hi honolulu software university": 1796696603,
+"booz allen|developer games mclean software university va": 1796861985,
 "booz allen|developer software": 1796859104,
 "booz allen|engineer systems": 1796832070,
 "booz allen|quantum research university": 1796837756,
@@ -7575,6 +7577,7 @@
 "jll|ct hartford pds": 1796849058,
 "jll|dc pds washington": 1796751973,
 "jll|development fl jacksonville project services": 1796859814,
+"jll|engineer mechanical new ny york": 1796861985,
 "jll|hvac technician": 1796238325,
 "jll|jersey new nj pds": 1796849058,
 "jll|leasing pa pittsburgh": 1796058168,
@@ -9722,5 +9725,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 632
+"sweep_n": 633
 }

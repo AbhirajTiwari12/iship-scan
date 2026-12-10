@@ -81242,5 +81242,24 @@
 "source": "workday",
 "id": "wd:rbc:ExternalPrivatePostingStudents:R-0000194721",
 "_ts": 1796861665
+},
+{
+"role_title": "Mechanical Engineer, Summer 2027 Internship -  New York, NY",
+"company": "JLL",
+"posted_at": "2026-12-09 19:19 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-jll-jllcareers-REQ551311?s=gh-internships-2027",
+"detected_at": "2026-12-09 19:19 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-jll-jllcareers-REQ551311",
+"_ts": 1796861985
 }
 ]
