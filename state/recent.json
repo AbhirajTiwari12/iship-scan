@@ -83389,5 +83389,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/eightfold-lockheedmartin-996478147457",
 "_ts": 1796872604
+},
+{
+"role_title": "Summer 2027, Personal Banking- Client Advisor Student Intern, South Western Ontario",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-09 22:54 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/108-SILVERCREEK-PKY-NGUELPH/Summer-2027--Personal-Banking--Client-Advisor-Student-Intern--South-Western-Ontario_R-0000194731",
+"detected_at": "2026-12-09 22:54 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "11 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "workday",
+"id": "wd:rbc:ExternalPrivatePostingStudents:R-0000194731",
+"_ts": 1796874879
 }
 ]

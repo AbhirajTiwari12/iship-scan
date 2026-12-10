@@ -5854,23 +5854,23 @@
 "last_digest": 1796871708,
 "last_run": {
 "boards": 915,
-"duration_s": 183.5,
+"duration_s": 211.9,
 "errors": {
-"0": 293,
-"429": 125
+"0": 58,
+"429": 320
 },
 "excluded_citizen_only": 0,
-"failed": 418,
-"immediate": 0,
-"interns": 2175,
-"jobs": 51668,
-"new_alerts": 0,
-"ok": 497,
-"ran_at": "2026-12-09 22:43 ET",
-"throttled": 418,
+"failed": 378,
+"immediate": 1,
+"interns": 3668,
+"jobs": 55244,
+"new_alerts": 1,
+"ok": 537,
+"ran_at": "2026-12-09 22:54 ET",
+"throttled": 378,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 23560
+"top_ok": 356,
+"tracked_intern_postings": 23561
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8841,6 +8841,7 @@
 "rolls royce|information isso officer security system": 1796231184,
 "rolls royce|operations security": 1796231184,
 "royal bank of canada|advisor banking client greater personal region student vancouver": 1796861665,
+"royal bank of canada|advisor banking client ontario personal south student western": 1796874879,
 "royal bank of canada|british columbia indigenous student": 1796060659,
 "royal bank of canada|indigenous quebec student": 1796838576,
 "royal electric|cybersecurity": 1796180967,
@@ -9840,5 +9841,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 646
+"sweep_n": 647
 }
