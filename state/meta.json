@@ -5856,25 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796925783,
 "last_run": {
-"boards": 5110,
-"duration_s": 339.1,
+"boards": 914,
+"duration_s": 194.9,
 "errors": {
-"0": 34,
-"400": 1,
-"429": 992
+"0": 45,
+"429": 306
 },
 "excluded_citizen_only": 0,
-"failed": 1027,
+"failed": 351,
 "immediate": 1,
-"interns": 9112,
-"jobs": 184482,
-"new_alerts": 2,
-"ok": 4083,
-"ran_at": "2026-12-10 13:33 ET",
-"throttled": 1026,
+"interns": 3724,
+"jobs": 56124,
+"new_alerts": 1,
+"ok": 563,
+"ran_at": "2026-12-10 13:39 ET",
+"throttled": 351,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 24014
+"top_ok": 364,
+"tracked_intern_postings": 24015
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6219,6 +6218,7 @@
 "asml|data engineer": 1796662593,
 "asml|database repair reuse": 1796405689,
 "asml|design engineer": 1796762127,
+"asml|design engineer optical": 1796927944,
 "asml|design thermal": 1796658810,
 "asml|development droplet experimental generator measurement physics": 1796281100,
 "asml|development electronics": 1796394545,

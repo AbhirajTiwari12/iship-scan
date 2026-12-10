@@ -86486,5 +86486,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-261527",
 "_ts": 1796927601
+},
+{
+"role_title": "Internship - Optical Design Engineer",
+"company": "ASML",
+"posted_at": "2026-12-10 13:39 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Design-Engineer_J-00358233",
+"detected_at": "2026-12-10 13:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00358233",
+"_ts": 1796927944
 }
 ]
