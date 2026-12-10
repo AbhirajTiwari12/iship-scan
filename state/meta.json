@@ -5808,7 +5808,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 116,
-"ashby:cursor": 148,
+"ashby:cursor": 150,
 "ashby:lendable": 11,
 "ashby:limble": 27,
 "ashby:parabola-io": 6,
@@ -5853,26 +5853,25 @@
 "fails_v": 2,
 "last_digest": 1796862724,
 "last_run": {
-"boards": 917,
-"duration_s": 204.3,
+"boards": 5116,
+"duration_s": 284.3,
 "errors": {
-"0": 53,
+"0": 26,
 "404": 1,
-"422": 1,
-"429": 315
+"429": 1073
 },
 "excluded_citizen_only": 0,
-"failed": 370,
+"failed": 1100,
 "immediate": 0,
-"interns": 3574,
-"jobs": 55454,
+"interns": 8967,
+"jobs": 183036,
 "new_alerts": 1,
-"ok": 547,
-"ran_at": "2026-12-09 21:29 ET",
-"throttled": 368,
+"ok": 4016,
+"ran_at": "2026-12-09 21:35 ET",
+"throttled": 1099,
 "top_boards": 408,
-"top_ok": 360,
-"tracked_intern_postings": 23485
+"top_ok": 370,
+"tracked_intern_postings": 23491
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9757,6 +9756,7 @@
 "wtw|actuarial careers delivery early group pa philadelphia": 1796243530,
 "wtw|actuarial careers early midwest retirement": 1796244098,
 "wtw|actuarial careers early northeast retirement": 1796244098,
+"wtw|analyst careers conversion early global integrated solutions": 1796870139,
 "wtw|benefits careers early health midwest": 1796665373,
 "wtw|benefits careers early health west": 1796319553,
 "wtw|careers compensation early new rewards work york": 1796837396,
@@ -9829,5 +9829,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 641
+"sweep_n": 642
 }

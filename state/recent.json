@@ -83161,5 +83161,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:582fea1e-2288-42bc-899c-adb95900572c",
 "_ts": 1796869747
+},
+{
+"role_title": "Early Careers: Intern conversion: Integrated & Global Solutions Analyst 2027",
+"company": "WTW",
+"posted_at": "2026-12-10",
+"link": "https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1003/job/202607789",
+"detected_at": "2026-12-09 21:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "New York, NY, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:eedu:CX_1003:202607789",
+"_ts": 1796870139
 }
 ]
