@@ -5856,24 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796936602,
 "last_run": {
-"boards": 914,
-"duration_s": 192.4,
+"boards": 5109,
+"duration_s": 302.1,
 "errors": {
-"0": 42,
-"429": 295
+"0": 14,
+"429": 1031
 },
 "excluded_citizen_only": 0,
-"failed": 337,
-"immediate": 3,
-"interns": 3836,
-"jobs": 56605,
-"new_alerts": 3,
-"ok": 577,
-"ran_at": "2026-12-10 16:19 ET",
-"throttled": 337,
+"failed": 1045,
+"immediate": 0,
+"interns": 9181,
+"jobs": 184415,
+"new_alerts": 2,
+"ok": 4064,
+"ran_at": "2026-12-10 16:22 ET",
+"throttled": 1045,
 "top_boards": 407,
-"top_ok": 380,
-"tracked_intern_postings": 24244
+"top_ok": 388,
+"tracked_intern_postings": 24250
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7107,7 +7107,7 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1796915601,
+"fedex freight|apprentice city driver": 1796937760,
 "fedex freight|apprentice driver road": 1796889556,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|corporate services support undergraduate": 1796937563,
@@ -8966,6 +8966,7 @@
 "robert bosch venture capital|diablo marketing npd technical tools": 1796755571,
 "robert bosch venture capital|engineer project purchasing": 1796828074,
 "robert bosch venture capital|engineering manufacturing operations": 1796414405,
+"robert bosch venture capital|engineering motorsport": 1796937760,
 "robert bosch venture capital|engineering quality": 1796736516,
 "robert bosch venture capital|firmware scalable systems update": 1796833324,
 "robert bosch venture capital|governance it security so": 1796283754,
@@ -10102,5 +10103,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 719
+"sweep_n": 720
 }

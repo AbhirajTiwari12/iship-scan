@@ -88557,5 +88557,43 @@
 "source": "workday",
 "id": "wd:fmr:targeted:2134897",
 "_ts": 1796937563
+},
+{
+"role_title": "Driver Apprentice-City",
+"company": "FedEx Freight",
+"posted_at": "2026-12-10 16:22 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFROWRoswell/Driver-Apprentice-City_RC6327",
+"detected_at": "2026-12-10 16:22 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFROW/Roswell",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC6327",
+"_ts": 1796937760
+},
+{
+"role_title": "Motorsport Engineering Internship - 2027",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-10 16:22 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000166537239",
+"detected_at": "2026-12-10 16:22 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Farmington Hills, MI, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000166537239",
+"_ts": 1796937760
 }
 ]
