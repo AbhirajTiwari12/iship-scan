@@ -5856,24 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796936602,
 "last_run": {
-"boards": 914,
-"duration_s": 174.8,
+"boards": 5110,
+"duration_s": 306.1,
 "errors": {
-"0": 319,
-"429": 92
+"0": 29,
+"429": 1030
 },
 "excluded_citizen_only": 0,
-"failed": 411,
-"immediate": 3,
-"interns": 2128,
-"jobs": 51718,
+"failed": 1059,
+"immediate": 0,
+"interns": 9112,
+"jobs": 183777,
 "new_alerts": 3,
-"ok": 503,
-"ran_at": "2026-12-10 17:14 ET",
-"throttled": 411,
+"ok": 4051,
+"ran_at": "2026-12-10 17:17 ET",
+"throttled": 1059,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 24288
+"top_ok": 369,
+"tracked_intern_postings": 24296
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6169,6 +6169,7 @@
 "applied materials|line management product": 1796437931,
 "aptiv|engineering": 1796089444,
 "aqr capital management|arbitrage micro": 1796195790,
+"arcadis|bim design structural": 1796941036,
 "arcadis|geologist": 1796934950,
 "arch capital|analytics data": 1796319553,
 "arch capital|digital management product": 1796319553,
@@ -7277,6 +7278,7 @@
 "genentech|ai aibt biology translation": 1796934458,
 "genentech|ai aidd discovery drug": 1796285946,
 "genentech|ai automation lab multimodal": 1796919042,
+"genentech|ai biology computational drug medicine modeling response": 1796941036,
 "genentech|ai discovery drug": 1796922407,
 "genentech|analytical development digital pharmaceutical sciences technical": 1796846200,
 "genentech|banking bioprocess cell culture development operations pharma technical": 1796841930,
@@ -7953,6 +7955,7 @@
 "levi strauss and|analyst trading wholesale": 1796319013,
 "levi strauss and|merchandising omnichannel s women": 1796319013,
 "lexington medical|engineering manufacturing": 1796924123,
+"lexington medical|engineering mechanical": 1796941036,
 "lexisnexis risk solutions|insurance management product": 1796050557,
 "lgc|instrument production": 1796660044,
 "life time|ai engineer software": 1796439111,
@@ -10116,5 +10119,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 723
+"sweep_n": 724
 }
