@@ -5857,23 +5857,23 @@
 "last_digest": 1796941865,
 "last_run": {
 "boards": 914,
-"duration_s": 204.3,
+"duration_s": 197.2,
 "errors": {
-"0": 51,
-"429": 322
+"0": 40,
+"429": 310
 },
 "excluded_citizen_only": 0,
-"failed": 373,
-"immediate": 3,
-"interns": 3716,
-"jobs": 55330,
-"new_alerts": 3,
-"ok": 541,
-"ran_at": "2026-12-10 17:31 ET",
-"throttled": 373,
+"failed": 350,
+"immediate": 1,
+"interns": 3725,
+"jobs": 56214,
+"new_alerts": 1,
+"ok": 564,
+"ran_at": "2026-12-10 17:37 ET",
+"throttled": 350,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 24314
+"top_ok": 370,
+"tracked_intern_postings": 24315
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9755,6 +9755,7 @@
 "trekbikes|delivery software": 1796408672,
 "trek|engineer manufacturing": 1796439111,
 "trek|it security": 1796586270,
+"trimble|ai assurance quality": 1796942256,
 "trimble|ai developer": 1796752699,
 "trimble|electrical engineer": 1796083678,
 "trimble|electrical engineering": 1796059684,

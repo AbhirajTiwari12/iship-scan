@@ -89108,5 +89108,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/sr-BoschGroup-744000166537239",
 "_ts": 1796941865
+},
+{
+"role_title": "AI Quality Assurance Intern",
+"company": "Trimble",
+"posted_at": "2026-12-10 17:37 ET (first seen)",
+"link": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/AI-Quality-Assurance-Intern_R57840",
+"detected_at": "2026-12-10 17:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "US - OR, Lake Oswego",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:trimble:TrimbleCareers:R57840",
+"_ts": 1796942256
 }
 ]
