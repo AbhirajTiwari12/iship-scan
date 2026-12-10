@@ -83408,5 +83408,24 @@
 "source": "workday",
 "id": "wd:rbc:ExternalPrivatePostingStudents:R-0000194731",
 "_ts": 1796874879
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "nLIGHT",
+"posted_at": "2026-12-09 21:07 ET",
+"link": "https://go.vansh.nyc/1WI",
+"detected_at": "2026-12-09 23:13 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Camas, WA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (US Person)",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:7597ac24-1828-47fd-8c03-ba14b9b94c6f",
+"_ts": 1796876010
 }
 ]
