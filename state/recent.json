@@ -83712,5 +83712,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/phenom-bae-systems-131671BR",
 "_ts": 1796882169
+},
+{
+"role_title": "Driver Apprentice-City",
+"company": "FedEx Freight",
+"posted_at": "2026-12-10 01:02 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFSMNSouth-Minneapolis-MN/Driver-Apprentice-City_RC6901-1",
+"detected_at": "2026-12-10 01:02 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFSMN/South Minneapolis MN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC6901",
+"_ts": 1796882576
 }
 ]
