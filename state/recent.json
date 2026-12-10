@@ -87531,5 +87531,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1322584",
 "_ts": 1796933095
+},
+{
+"role_title": "Large Language Models (LLM) Testing and Analysis Intern",
+"company": "Idaho National Laboratory",
+"posted_at": "2026-12-09 19:00 ET",
+"link": "https://go.vansh.nyc/1X5",
+"detected_at": "2026-12-10 15:13 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "Idaho Falls, ID",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:vansh",
+"id": "fd:vansh:88c8c890-40f4-4bf1-ae75-b6726ab1676c",
+"_ts": 1796933631
 }
 ]

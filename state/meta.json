@@ -5814,7 +5814,7 @@
 "ashby:limble": 32,
 "ashby:parabola-io": 10,
 "ashby:the-robotics-company": 28,
-"greenhouse:abnormalsecurity": 23,
+"greenhouse:abnormalsecurity": 24,
 "greenhouse:amca": 19,
 "greenhouse:apolloio": 32,
 "greenhouse:auctane": 29,
@@ -5826,9 +5826,8 @@
 "greenhouse:shein": 40,
 "greenhouse:udemy": 136,
 "greenhouse:xai": 160,
-"lever:3pillarglobal": 1,
-"rippling:citylogix": 8,
-"rippling:duku-ai": 2,
+"lever:3pillarglobal": 2,
+"rippling:duku-ai": 3,
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5858,23 +5857,23 @@
 "last_digest": 1796931055,
 "last_run": {
 "boards": 915,
-"duration_s": 188.5,
+"duration_s": 202.2,
 "errors": {
-"0": 51,
+"0": 41,
 "429": 316
 },
-"excluded_citizen_only": 0,
-"failed": 367,
-"immediate": 2,
-"interns": 3632,
-"jobs": 55602,
-"new_alerts": 2,
-"ok": 548,
-"ran_at": "2026-12-10 15:04 ET",
-"throttled": 367,
+"excluded_citizen_only": 1,
+"failed": 357,
+"immediate": 1,
+"interns": 3692,
+"jobs": 56041,
+"new_alerts": 1,
+"ok": 558,
+"ran_at": "2026-12-10 15:13 ET",
+"throttled": 357,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 24105
+"top_ok": 370,
+"tracked_intern_postings": 24110
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5955,7 +5954,7 @@
 "aecom|dam engineer safety structural": 1796919368,
 "aecom|dam engineering safety": 1796930869,
 "aecom|electrical": 1796766150,
-"aecom|engineering": 1796050557,
+"aecom|engineering": 1796933631,
 "aecom|engineering environment sustainability": 1796906253,
 "aecom|engineering highway": 1796222439,
 "aecom|engineering mechanical": 1796241567,
@@ -7507,6 +7506,7 @@
 "icf|md operations program va": 1796846200,
 "iconiq capital|ai engineering": 1796054974,
 "idaho national laboratory|ai computational science si": 1796318293,
+"idaho national laboratory|analysis language large llm models testing": 1796933631,
 "idaho national laboratory|development digital twin": 1796091281,
 "idaho power|fisheries science": 1796739936,
 "idemia|credentialing engineering enrollment services software": 1796507293,
@@ -10045,5 +10045,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 714
+"sweep_n": 715
 }
