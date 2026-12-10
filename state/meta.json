@@ -5854,25 +5854,24 @@
 "fails_v": 2,
 "last_digest": 1796909419,
 "last_run": {
-"boards": 4921,
-"duration_s": 342.1,
+"boards": 915,
+"duration_s": 183.7,
 "errors": {
-"0": 26,
-"403": 1,
-"429": 904
+"0": 47,
+"429": 316
 },
 "excluded_citizen_only": 0,
-"failed": 931,
+"failed": 363,
 "immediate": 1,
-"interns": 9045,
-"jobs": 182773,
+"interns": 3744,
+"jobs": 55874,
 "new_alerts": 1,
-"ok": 3990,
-"ran_at": "2026-12-10 08:30 ET",
-"throttled": 930,
+"ok": 552,
+"ran_at": "2026-12-10 08:42 ET",
+"throttled": 363,
 "top_boards": 407,
-"top_ok": 374,
-"tracked_intern_postings": 23772
+"top_ok": 363,
+"tracked_intern_postings": 23774
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8967,6 +8966,7 @@
 "saic|engineer mechanical": 1796414868,
 "saint leo university|accessibility mentor nfws peer student worker": 1796758915,
 "saint leo university|center fws student wellness worker": 1796151086,
+"salesforce|innovation q2c": 1796910171,
 "sallie mae|analytics": 1796056506,
 "sallie mae|college lending management product student": 1796830711,
 "sallie mae|engineering software": 1796088915,
