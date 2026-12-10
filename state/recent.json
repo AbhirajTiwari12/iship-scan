@@ -85346,5 +85346,24 @@
 "source": "workday",
 "id": "wd:roche:roche-ext:202610-126055",
 "_ts": 1796919570
+},
+{
+"role_title": "2027 Internship- Hardware Engineer (FPGA)",
+"company": "Virtu Financial",
+"posted_at": "2026-12-10 11:21 ET",
+"link": "https://job-boards.greenhouse.io/virturecruitinghidden/jobs/8869070002",
+"detected_at": "2026-12-10 11:25 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Hardware/Chips",
+"location": "Austin",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 98,
+"source": "greenhouse",
+"id": "gh:virturecruitinghidden:8869070002",
+"_ts": 1796919930
 }
 ]
