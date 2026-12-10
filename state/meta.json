@@ -5857,23 +5857,23 @@
 "last_digest": 1796936602,
 "last_run": {
 "boards": 914,
-"duration_s": 198.0,
+"duration_s": 195.2,
 "errors": {
-"0": 53,
+"0": 32,
 "429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 367,
-"immediate": 2,
-"interns": 3628,
-"jobs": 55583,
-"new_alerts": 2,
-"ok": 547,
-"ran_at": "2026-12-10 17:04 ET",
-"throttled": 367,
+"failed": 346,
+"immediate": 0,
+"interns": 3726,
+"jobs": 56445,
+"new_alerts": 1,
+"ok": 568,
+"ran_at": "2026-12-10 17:07 ET",
+"throttled": 346,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 24284
+"top_ok": 372,
+"tracked_intern_postings": 24285
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9970,6 +9970,7 @@
 "waymo|": 1796774741,
 "waymo|bs engineer infrastructure simulation software": 1796845294,
 "waymo|bs engineer learning machine ms": 1796760218,
+"waymo|dynamics modeling ms phd simulation vehicle": 1796940460,
 "waymo|engineer infrastructure simulation software": 1796847192,
 "waymo|engineer learning machine": 1796762669,
 "waymo|engineer learning machine ms phd planner technology waymo": 1796693761,

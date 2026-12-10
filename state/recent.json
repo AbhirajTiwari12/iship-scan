@@ -88823,5 +88823,24 @@
 "source": "greenhouse",
 "id": "gh:samsungresearchamericainternship:8976875002",
 "_ts": 1796940258
+},
+{
+"role_title": "2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation",
+"company": "Waymo",
+"posted_at": "2026-12-10 17:06 ET",
+"link": "https://careers.withwaymo.com/jobs?gh_jid=8471060",
+"detected_at": "2026-12-10 17:07 ET",
+"priority": "DIGEST",
+"group": 0,
+"tier": "A-",
+"category": "General",
+"location": "Mountain View, CA, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 80,
+"source": "greenhouse",
+"id": "gh:waymo:8471060",
+"_ts": 1796940460
 }
 ]
