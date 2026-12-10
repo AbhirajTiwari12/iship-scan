@@ -87816,5 +87816,24 @@
 "source": "oracle",
 "id": "or:ebcs:CX_1:46600",
 "_ts": 1796934950
+},
+{
+"role_title": "Maintenance Intern (1st Shift)- Broken Bow, OK",
+"company": "Tyson Foods",
+"posted_at": "2026-12-10 15:41 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501660?s=gh-internships-2027",
+"detected_at": "2026-12-10 15:41 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Broken Bow Plant - Broken Bow,...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0501660",
+"_ts": 1796935278
 }
 ]

@@ -5856,25 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796931055,
 "last_run": {
-"boards": 4920,
-"duration_s": 324.5,
+"boards": 915,
+"duration_s": 193.5,
 "errors": {
-"0": 18,
-"404": 3,
-"429": 884
+"0": 48,
+"429": 318
 },
-"excluded_citizen_only": 2,
-"failed": 905,
+"excluded_citizen_only": 0,
+"failed": 366,
 "immediate": 0,
-"interns": 9008,
-"jobs": 183416,
-"new_alerts": 3,
-"ok": 4015,
-"ran_at": "2026-12-10 15:35 ET",
-"throttled": 902,
+"interns": 3697,
+"jobs": 55709,
+"new_alerts": 1,
+"ok": 549,
+"ran_at": "2026-12-10 15:41 ET",
+"throttled": 366,
 "top_boards": 407,
-"top_ok": 378,
-"tracked_intern_postings": 24139
+"top_ok": 361,
+"tracked_intern_postings": 24142
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9717,6 +9716,7 @@
 "turtle and hughes|data services": 1796415094,
 "twin labs|core engineer platform research": 1796256397,
 "twitch interactive|engineering software": 1796370136,
+"tyson foods|1st bow broken maintenance ok shift": 1796935278,
 "tyson foods|1st clarksville maintenance mg01 plant shift": 1796653709,
 "tyson foods|operations round transportation year": 1796058959,
 "u haul|development software": 1796870825,
