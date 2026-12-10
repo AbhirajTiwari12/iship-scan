@@ -5807,11 +5807,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 123,
-"ashby:context": 8,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 124,
+"ashby:context": 9,
 "ashby:cursor": 156,
 "ashby:lendable": 15,
-"ashby:limble": 29,
+"ashby:limble": 30,
 "ashby:parabola-io": 10,
 "ashby:the-robotics-company": 28,
 "greenhouse:abnormalsecurity": 23,
@@ -5853,27 +5853,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796925783,
+"last_digest": 1796931055,
 "last_run": {
-"boards": 915,
-"duration_s": 183.1,
+"boards": 5113,
+"duration_s": 359.9,
 "errors": {
-"0": 308,
-"404": 1,
-"429": 95
+"0": 25,
+"404": 3,
+"429": 1025
 },
-"excluded_citizen_only": 1,
-"failed": 404,
+"excluded_citizen_only": 0,
+"failed": 1053,
 "immediate": 0,
-"interns": 2174,
-"jobs": 52114,
-"new_alerts": 0,
-"ok": 511,
-"ran_at": "2026-12-10 14:27 ET",
-"throttled": 403,
+"interns": 9099,
+"jobs": 184046,
+"new_alerts": 10,
+"ok": 4060,
+"ran_at": "2026-12-10 14:30 ET",
+"throttled": 1050,
 "top_boards": 407,
-"top_ok": 368,
-"tracked_intern_postings": 24054
+"top_ok": 371,
+"tracked_intern_postings": 24069
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6951,6 +6951,7 @@
 "diablo tools|ai automation diablo production tools video": 1796202102,
 "diamond foundry|device engineering": 1796256397,
 "diamond foundry|end engineering front team": 1796250094,
+"diamond foundry|metrology optical spectroscopy": 1796931055,
 "diebold nixdorf|apprentice": 1796375374,
 "digital control|engineering manufacturing": 1796430963,
 "direct agents|ai development": 1796166684,
@@ -8084,6 +8085,7 @@
 "mbda|6 apprenticeship degree engineering level software": 1796737092,
 "mbda|engineer placement software undergraduate": 1796217902,
 "mcgough construction|data science": 1796507293,
+"mckesson|design qa system": 1796931055,
 "mckesson|engineer software": 1796168322,
 "mckinstry|ai": 1796427284,
 "mckinstry|ai development software": 1796427284,
@@ -8096,9 +8098,16 @@
 "meijer|chicago management retail sw": 1796229884,
 "meijer|engineering industrial labor": 1796156081,
 "member solutions|engineer software": 1796080345,
+"menasha|analyst data": 1796931055,
+"menasha|analytics chain supply": 1796931055,
+"menasha|analytics data": 1796931055,
 "menasha|application": 1796049988,
+"menasha|business transformation": 1796931055,
+"menasha|continuous improvement": 1796931055,
 "menasha|data governance pricing": 1796829839,
+"menasha|engineering": 1796931055,
 "menasha|management operations": 1796829839,
+"menasha|operation": 1796931055,
 "merck and|automation future manufacturing program talent vaccine": 1796693761,
 "merck and|engineering future manufacturing program reliability talent": 1796694511,
 "merck|ai based cell data future genome lab program sciences sequencing single talent wet": 1796411618,
@@ -9745,6 +9754,7 @@
 "valstad|manipulation robotics simulation software": 1796264549,
 "vanasse hangen brustlin vhb|architect landscape": 1796826958,
 "vanasse hangen brustlin vhb|design landscape": 1796826958,
+"vanasse hangen brustlin vhb|development land": 1796931055,
 "vanasse hangen brustlin vhb|resources water": 1796757276,
 "vanderbilt health|knowledge management": 1796332126,
 "vanderbilt mortgage|analytics business": 1796586270,
@@ -10012,5 +10022,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 711
+"sweep_n": 712
 }
