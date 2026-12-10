@@ -5808,6 +5808,7 @@
 },
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 116,
+"ashby:context": 1,
 "ashby:cursor": 156,
 "ashby:lendable": 11,
 "ashby:limble": 27,
@@ -5818,7 +5819,7 @@
 "greenhouse:apolloio": 32,
 "greenhouse:auctane": 29,
 "greenhouse:cribl": 18,
-"greenhouse:drivewealth": 1,
+"greenhouse:drivewealth": 2,
 "greenhouse:hankooktireamericacorp": 26,
 "greenhouse:lucidbots": 26,
 "greenhouse:qgenda": 10,
@@ -5854,24 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796920325,
 "last_run": {
-"boards": 914,
-"duration_s": 208.9,
+"boards": 5112,
+"duration_s": 343.2,
 "errors": {
-"0": 36,
-"429": 300
+"0": 12,
+"404": 2,
+"429": 1029
 },
 "excluded_citizen_only": 0,
-"failed": 336,
+"failed": 1043,
 "immediate": 2,
-"interns": 3823,
-"jobs": 56837,
-"new_alerts": 5,
-"ok": 578,
-"ran_at": "2026-12-10 11:35 ET",
-"throttled": 336,
+"interns": 9208,
+"jobs": 184718,
+"new_alerts": 4,
+"ok": 4069,
+"ran_at": "2026-12-10 11:38 ET",
+"throttled": 1041,
 "top_boards": 407,
-"top_ok": 384,
-"tracked_intern_postings": 23896
+"top_ok": 388,
+"tracked_intern_postings": 23908
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6217,6 +6219,7 @@
 "asml|duv end to": 1796058959,
 "asml|efficiency engineer operational": 1796169894,
 "asml|electrical engineer": 1796074545,
+"asml|electrical engineer facilities measurement test": 1796920730,
 "asml|engineer euv metrology optical": 1796231184,
 "asml|engineer factory quality": 1796702713,
 "asml|engineer field service": 1796694511,
@@ -6847,6 +6850,7 @@
 "crane|analytics data it programs": 1796149432,
 "crane|electrical electronics engineer power": 1796243530,
 "crane|electrical electronics engineering power": 1796416736,
+"crane|engineer manufacturing": 1796920730,
 "crane|engineer software": 1796429146,
 "crane|engineer test": 1796871708,
 "crane|engineering": 1796251788,
@@ -7158,7 +7162,7 @@
 "frost|analyst security": 1796548796,
 "fussball club cincinnati fc cincinnati|activation day game partnerships": 1796764073,
 "g2|ai engineering": 1796693761,
-"gannett fleming|engineering roadway": 1796908882,
+"gannett fleming|engineering roadway": 1796920730,
 "gannett fleming|engineering substation": 1796149432,
 "garmin|audio embedded engineer products software": 1796062643,
 "garmin|cmf designer": 1796202102,
@@ -8105,7 +8109,7 @@
 "michael kors|capri corporate holdings information program technology": 1796137861,
 "michaels stores|development merchandising product": 1796747585,
 "michelin|michelin student waterville": 1796151086,
-"microchip technology|electronics engineering power": 1796920516,
+"microchip technology|electronics engineering power": 1796920730,
 "microchip technology|engineer high power solutions": 1796254462,
 "microchip technology|engineering hps": 1796274146,
 "microchip technology|engineering product technician yield": 1796752170,
@@ -9946,5 +9950,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 699
+"sweep_n": 700
 }
