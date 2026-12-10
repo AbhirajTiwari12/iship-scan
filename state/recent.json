@@ -83351,5 +83351,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:2b316c6c-284c-4ad3-b34f-858a9bffd772",
 "_ts": 1796871708
+},
+{
+"role_title": "Test Engineering Intern",
+"company": "Crane Co.",
+"posted_at": "2026-12-09 22:05 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024?s=gh-internships-2027",
+"detected_at": "2026-12-09 22:05 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Lynnwood, Washington",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-cranecompany-careers-JR103024",
+"_ts": 1796871900
 }
 ]
