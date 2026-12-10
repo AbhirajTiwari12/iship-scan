@@ -83731,5 +83731,43 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC6901",
 "_ts": 1796882576
+},
+{
+"role_title": "Advanced Manufacturing Engineering Intern (Jul-Dec 2027)",
+"company": "GlobalFoundries",
+"posted_at": "2026-12-10 01:08 ET (first seen)",
+"link": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Advanced-Manufacturing-Engineering-Intern--Jul-Dec-2027-_JR-2603744",
+"detected_at": "2026-12-10 01:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "SGP - Woodlands",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:globalfoundries:External:JR-2603744",
+"_ts": 1796882882
+},
+{
+"role_title": "RBC T&O Student Quest (Co-op)",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-10 01:08 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/rbcglobal1/job/TORONTO-Ontario-Canada/RBC-T-O-Student-Quest--Co-op-_R-0000183270-2",
+"detected_at": "2026-12-10 01:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:rbc:rbcglobal1:R-0000183270",
+"_ts": 1796882882
 }
 ]
