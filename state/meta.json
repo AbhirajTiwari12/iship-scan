@@ -5857,23 +5857,23 @@
 "last_digest": 1796931055,
 "last_run": {
 "boards": 915,
-"duration_s": 195.8,
+"duration_s": 206.6,
 "errors": {
-"0": 41,
-"429": 300
+"0": 47,
+"429": 317
 },
-"excluded_citizen_only": 1,
-"failed": 341,
-"immediate": 0,
-"interns": 3771,
-"jobs": 56576,
-"new_alerts": 0,
-"ok": 574,
-"ran_at": "2026-12-10 15:47 ET",
-"throttled": 341,
+"excluded_citizen_only": 0,
+"failed": 364,
+"immediate": 1,
+"interns": 3649,
+"jobs": 55690,
+"new_alerts": 1,
+"ok": 551,
+"ran_at": "2026-12-10 15:51 ET",
+"throttled": 364,
 "top_boards": 407,
-"top_ok": 374,
-"tracked_intern_postings": 24143
+"top_ok": 366,
+"tracked_intern_postings": 24144
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9014,6 +9014,7 @@
 "royal bank of canada|12 8 business months operations opportunities student support technology": 1796922789,
 "royal bank of canada|12 8 developer months operations opportunities software student technology": 1796921078,
 "royal bank of canada|4 8 automation engineering months operations opportunities quality student technology": 1796930457,
+"royal bank of canada|4 business months operations opportunities student support technology": 1796935866,
 "royal bank of canada|advisor banking client greater personal region student vancouver": 1796861665,
 "royal bank of canada|advisor banking client manitoba personal": 1796878232,
 "royal bank of canada|advisor banking client nova personal scotia student": 1796878232,
