@@ -5807,11 +5807,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 125,
-"ashby:context": 9,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 126,
+"ashby:context": 10,
 "ashby:cursor": 156,
 "ashby:lendable": 15,
-"ashby:limble": 30,
+"ashby:limble": 31,
 "ashby:parabola-io": 10,
 "ashby:the-robotics-company": 28,
 "greenhouse:abnormalsecurity": 23,
@@ -5827,6 +5827,7 @@
 "greenhouse:udemy": 136,
 "greenhouse:xai": 160,
 "rippling:citylogix": 8,
+"rippling:duku-ai": 1,
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5855,25 +5856,25 @@
 "fails_v": 2,
 "last_digest": 1796931055,
 "last_run": {
-"boards": 915,
-"duration_s": 194.1,
+"boards": 4920,
+"duration_s": 319.7,
 "errors": {
-"0": 59,
-"404": 1,
-"429": 312
+"0": 28,
+"404": 4,
+"429": 902
 },
 "excluded_citizen_only": 0,
-"failed": 372,
-"immediate": 1,
-"interns": 3622,
-"jobs": 55546,
-"new_alerts": 2,
-"ok": 543,
-"ran_at": "2026-12-10 14:37 ET",
-"throttled": 371,
+"failed": 934,
+"immediate": 0,
+"interns": 9004,
+"jobs": 182582,
+"new_alerts": 3,
+"ok": 3986,
+"ran_at": "2026-12-10 14:40 ET",
+"throttled": 930,
 "top_boards": 407,
-"top_ok": 358,
-"tracked_intern_postings": 24079
+"top_ok": 366,
+"tracked_intern_postings": 24082
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9640,8 +9641,10 @@
 "tranetechnologies|design mechanical": 1796835666,
 "tranetechnologies|electronics technician": 1796159412,
 "tranetechnologies|engineering": 1796420476,
-"tranetechnologies|equipment sales technical": 1796840811,
+"tranetechnologies|equipment sales technical": 1796931634,
+"tranetechnologies|excellence operational": 1796931634,
 "tranetechnologies|information technology": 1796406530,
+"tranetechnologies|operations": 1796931634,
 "tranetechnologies|sales services technical": 1796771436,
 "tranetechnologies|student technical trane": 1796401151,
 "tranetechnologies|technical trane": 1796401151,
@@ -10024,5 +10027,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 712
+"sweep_n": 713
 }
