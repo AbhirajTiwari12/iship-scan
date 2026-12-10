@@ -5856,25 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796931055,
 "last_run": {
-"boards": 5113,
-"duration_s": 309.6,
+"boards": 915,
+"duration_s": 191.6,
 "errors": {
-"0": 26,
-"404": 3,
-"429": 1032
+"0": 49,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 1061,
-"immediate": 2,
-"interns": 9142,
-"jobs": 183844,
-"new_alerts": 10,
-"ok": 4052,
-"ran_at": "2026-12-10 15:54 ET",
-"throttled": 1058,
+"failed": 364,
+"immediate": 1,
+"interns": 3646,
+"jobs": 55755,
+"new_alerts": 1,
+"ok": 551,
+"ran_at": "2026-12-10 15:59 ET",
+"throttled": 364,
 "top_boards": 407,
-"top_ok": 372,
-"tracked_intern_postings": 24168
+"top_ok": 364,
+"tracked_intern_postings": 24182
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8207,6 +8206,7 @@
 "micron technology|ate engineer id1 process": 1796164102,
 "micron technology|ate id1 ph process": 1796163742,
 "micron technology|cmbu management product": 1796694511,
+"micron technology|data science smai": 1796936391,
 "micron technology|design engineer hbm layout": 1796076870,
 "micron technology|dram engineer product": 1796929686,
 "micron technology|dram pi": 1796252147,

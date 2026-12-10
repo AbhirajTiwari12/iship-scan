@@ -88044,5 +88044,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-barrywehmiller-bwcareers-R023445",
 "_ts": 1796936077
+},
+{
+"role_title": "Intern - Data Science, SMAI",
+"company": "Micron Technology",
+"posted_at": "2026-12-10 15:59 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-micron-external-JR117444?s=gh-awesome-ml-internships-2027",
+"detected_at": "2026-12-10 15:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Boise, ID - Main Site",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply-ml",
+"id": "fd:zapply-ml:https://zapply.jobs/l/d/workday-micron-external-JR117444",
+"_ts": 1796936391
 }
 ]
