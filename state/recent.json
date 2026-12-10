@@ -81565,5 +81565,24 @@
 "source": "workday",
 "id": "wd:astrazeneca:Careers:R-266232",
 "_ts": 1796863650
+},
+{
+"role_title": "2027 Summer Intern, Natural Resources (Southern California)",
+"company": "ICF International",
+"posted_at": "2026-12-09 19:53 ET (first seen)",
+"link": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Irvine-CA/XMLNAME-2027-Summer-Intern--Natural-Resources--Southern-California-_R2603520",
+"detected_at": "2026-12-09 19:53 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "General",
+"location": "4 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 55,
+"source": "workday",
+"id": "wd:icf:icfexternal_career_site:R2603520",
+"_ts": 1796863981
 }
 ]

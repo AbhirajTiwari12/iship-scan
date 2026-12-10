@@ -5853,25 +5853,24 @@
 "fails_v": 2,
 "last_digest": 1796862724,
 "last_run": {
-"boards": 4921,
-"duration_s": 327.8,
+"boards": 915,
+"duration_s": 186.2,
 "errors": {
-"0": 4,
-"404": 1,
-"429": 879
+"0": 268,
+"429": 118
 },
 "excluded_citizen_only": 0,
-"failed": 884,
+"failed": 386,
 "immediate": 0,
-"interns": 8926,
-"jobs": 183466,
+"interns": 2206,
+"jobs": 52768,
 "new_alerts": 1,
-"ok": 4037,
-"ran_at": "2026-12-09 19:47 ET",
-"throttled": 883,
+"ok": 529,
+"ran_at": "2026-12-09 19:53 ET",
+"throttled": 386,
 "top_boards": 407,
-"top_ok": 398,
-"tracked_intern_postings": 23262
+"top_ok": 383,
+"tracked_intern_postings": 23263
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7396,7 +7395,7 @@
 "icd|corporate": 1796245137,
 "icf|biologist tx wildlife": 1796696205,
 "icf|california energy engineer southern": 1796313057,
-"icf|california natural resources southern": 1796856583,
+"icf|california natural resources southern": 1796863981,
 "icf|md operations program va": 1796846200,
 "iconiq capital|ai engineering": 1796054974,
 "idaho national laboratory|ai computational science si": 1796318293,
