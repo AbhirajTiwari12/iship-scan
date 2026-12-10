@@ -5857,22 +5857,22 @@
 "last_digest": 1796941865,
 "last_run": {
 "boards": 914,
-"duration_s": 176.1,
+"duration_s": 200.9,
 "errors": {
-"0": 56,
-"429": 309
+"0": 59,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 365,
-"immediate": 4,
-"interns": 3632,
-"jobs": 55598,
-"new_alerts": 4,
-"ok": 549,
-"ran_at": "2026-12-10 18:48 ET",
-"throttled": 365,
+"failed": 371,
+"immediate": 0,
+"interns": 3664,
+"jobs": 55451,
+"new_alerts": 0,
+"ok": 543,
+"ran_at": "2026-12-10 18:51 ET",
+"throttled": 371,
 "top_boards": 407,
-"top_ok": 363,
+"top_ok": 357,
 "tracked_intern_postings": 24395
 },
 "sigs": {
