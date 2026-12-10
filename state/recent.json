@@ -85232,5 +85232,43 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000166482517",
 "_ts": 1796919042
+},
+{
+"role_title": "2027 Summer Student Opportunities Technology & Operations - Data Specialists, 4-12 months",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-10 11:16 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer-Student-Opportunities-Technology---Operations---Data-Specialists--4-12-months_R-0000194764",
+"detected_at": "2026-12-10 11:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:rbc:ExternalPrivatePostingStudents:R-0000194764",
+"_ts": 1796919368
+},
+{
+"role_title": "Construction Intern - AECOM Hunt",
+"company": "AECOM",
+"posted_at": "2026-12-10 11:14 ET",
+"link": "https://jobs.smartrecruiters.com/AECOM2/744000166486400",
+"detected_at": "2026-12-10 11:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Philadelphia, PA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "smartrecruiters",
+"id": "sr:AECOM2:744000166486400",
+"_ts": 1796919368
 }
 ]
