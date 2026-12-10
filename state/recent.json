@@ -89146,5 +89146,24 @@
 "source": "greenhouse",
 "id": "gh:dropbox:8471857",
 "_ts": 1796942457
+},
+{
+"role_title": "Integration Engineer Intern",
+"company": "Tactile Medical",
+"posted_at": "2026-12-10 17:32 ET",
+"link": "https://job-boards.greenhouse.io/tactilemedical/jobs/4547461009",
+"detected_at": "2026-12-10 17:44 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Minneapolis, Minnesota",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "greenhouse",
+"id": "gh:tactilemedical:4547461009",
+"_ts": 1796942644
 }
 ]
