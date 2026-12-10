@@ -83142,5 +83142,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/greenhouse-quinstreet-8471771",
 "_ts": 1796868671
+},
+{
+"role_title": "University, 2027 Summer Games Software Developer Intern - McLean, VA",
+"company": "Bah",
+"posted_at": "2026-12-10",
+"link": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern---McLean--VA_R0255033",
+"detected_at": "2026-12-09 21:29 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "McLean, VA",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 50,
+"source": "feed:applyguy",
+"id": "fd:applyguy:582fea1e-2288-42bc-899c-adb95900572c",
+"_ts": 1796869747
 }
 ]
