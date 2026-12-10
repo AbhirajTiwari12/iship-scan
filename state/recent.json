@@ -89393,5 +89393,24 @@
 "source": "workday",
 "id": "wd:slihrms:careers:R-172495",
 "_ts": 1796943374
+},
+{
+"role_title": "Software Testing Engineer Intern",
+"company": "Trimble",
+"posted_at": "2026-12-10 18:04 ET (first seen)",
+"link": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Testing-Engineer-Intern_R58077",
+"detected_at": "2026-12-10 18:04 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "US - CO, Westminster",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:trimble:TrimbleCareers:R58077",
+"_ts": 1796943882
 }
 ]

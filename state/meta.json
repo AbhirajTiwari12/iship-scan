@@ -5856,24 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796941865,
 "last_run": {
-"boards": 4916,
-"duration_s": 318.8,
+"boards": 914,
+"duration_s": 199.0,
 "errors": {
-"0": 30,
-"429": 881
+"0": 45,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 911,
-"immediate": 0,
-"interns": 9079,
-"jobs": 182972,
-"new_alerts": 4,
-"ok": 4005,
-"ran_at": "2026-12-10 17:56 ET",
-"throttled": 911,
+"failed": 357,
+"immediate": 1,
+"interns": 3707,
+"jobs": 55973,
+"new_alerts": 1,
+"ok": 557,
+"ran_at": "2026-12-10 18:04 ET",
+"throttled": 357,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 24343
+"top_ok": 368,
+"tracked_intern_postings": 24344
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9774,6 +9774,7 @@
 "trimble|electrical engineering": 1796059684,
 "trimble|engineer firmware": 1796083678,
 "trimble|engineer software": 1796023757,
+"trimble|engineer software testing": 1796943882,
 "trimble|engineering firmware": 1796059684,
 "trimble|engineering mechanical": 1796059684,
 "trimble|engineering software": 1796749038,
