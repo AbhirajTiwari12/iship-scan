@@ -5856,24 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796941865,
 "last_run": {
-"boards": 914,
-"duration_s": 200.7,
+"boards": 4917,
+"duration_s": 272.9,
 "errors": {
-"0": 55,
-"429": 314
+"0": 44,
+"429": 889
 },
 "excluded_citizen_only": 0,
-"failed": 369,
-"immediate": 3,
-"interns": 3660,
-"jobs": 55554,
-"new_alerts": 3,
-"ok": 545,
-"ran_at": "2026-12-10 18:22 ET",
-"throttled": 369,
+"failed": 933,
+"immediate": 0,
+"interns": 9018,
+"jobs": 182260,
+"new_alerts": 2,
+"ok": 3984,
+"ran_at": "2026-12-10 18:26 ET",
+"throttled": 933,
 "top_boards": 407,
-"top_ok": 355,
-"tracked_intern_postings": 24357
+"top_ok": 354,
+"tracked_intern_postings": 24360
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7932,6 +7932,7 @@
 "legend biotech|sap validation": 1796932740,
 "legend biotech|science": 1796932740,
 "lego|central execution sourcing student worker": 1796094725,
+"legrand|copper engineering": 1796945195,
 "legrand|electrical engineering part time": 1796907749,
 "legrand|engineering mechanical": 1796744159,
 "legrand|engineering quality": 1796080345,
@@ -9988,6 +9989,7 @@
 "walmart|grad pharmacy pre wm": 1796760218,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
+"walter p moore|civil engineering mme": 1796945195,
 "walter p moore|structural": 1796061722,
 "waste management|data science": 1796140724,
 "waste management|engineering environmental": 1796147996,
@@ -10147,5 +10149,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 728
+"sweep_n": 729
 }

@@ -89545,5 +89545,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-8554",
 "_ts": 1796944978
+},
+{
+"role_title": "Civil Engineering Intern- MME",
+"company": "Walter P Moore",
+"posted_at": "2026-12-10 18:26 ET (first seen)",
+"link": "https://careers-walterpmoore.icims.com/jobs/5360/civil-engineering-intern--mme/job",
+"detected_at": "2026-12-10 18:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "US, TX-Dallas | US, TX-Austin",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "icims",
+"id": "ic:careers-walterpmoore:5360",
+"_ts": 1796945195
+},
+{
+"role_title": "Copper Engineering Intern",
+"company": "Legrand",
+"posted_at": "2026-12-10",
+"link": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2224",
+"detected_at": "2026-12-10 18:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "New London, CT, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:iadugs:CX_1001:2224",
+"_ts": 1796945195
 }
 ]
