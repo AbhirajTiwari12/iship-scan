@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 117,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 118,
 "ashby:context": 7,
 "ashby:cursor": 156,
 "ashby:lendable": 15,
@@ -5855,25 +5855,25 @@
 "fails_v": 2,
 "last_digest": 1796925783,
 "last_run": {
-"boards": 5113,
-"duration_s": 397.3,
+"boards": 915,
+"duration_s": 204.5,
 "errors": {
-"0": 38,
-"404": 3,
-"429": 1025
+"0": 55,
+"404": 1,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 1066,
-"immediate": 3,
-"interns": 9019,
-"jobs": 183413,
-"new_alerts": 9,
-"ok": 4047,
-"ran_at": "2026-12-10 14:01 ET",
-"throttled": 1063,
+"failed": 368,
+"immediate": 1,
+"interns": 3644,
+"jobs": 55547,
+"new_alerts": 1,
+"ok": 547,
+"ran_at": "2026-12-10 14:08 ET",
+"throttled": 367,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 24040
+"top_ok": 360,
+"tracked_intern_postings": 24041
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8157,6 +8157,7 @@
 "micron technology|ate id1 ph process": 1796163742,
 "micron technology|cmbu management product": 1796694511,
 "micron technology|design engineer hbm layout": 1796076870,
+"micron technology|dram engineer product": 1796929686,
 "micron technology|dram pi": 1796252147,
 "micron technology|engineer hbm verification": 1796076870,
 "micron technology|engineer it software": 1796344843,
