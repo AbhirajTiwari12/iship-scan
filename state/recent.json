@@ -88766,5 +88766,24 @@
 "source": "greenhouse",
 "id": "gh:celonis:8225282003",
 "_ts": 1796939393
+},
+{
+"role_title": "Undergraduate Intern",
+"company": "Dell Technologies",
+"posted_at": "2026-12-10",
+"link": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/302202",
+"detected_at": "2026-12-10 16:55 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Panama",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "oracle",
+"id": "or:iawmqy:careers:302202",
+"_ts": 1796939707
 }
 ]

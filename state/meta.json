@@ -5856,24 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796936602,
 "last_run": {
-"boards": 5109,
-"duration_s": 310.8,
+"boards": 914,
+"duration_s": 194.7,
 "errors": {
-"0": 32,
-"429": 1057
+"0": 58,
+"429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 1089,
-"immediate": 0,
-"interns": 9050,
-"jobs": 182731,
+"failed": 372,
+"immediate": 1,
+"interns": 3659,
+"jobs": 55326,
 "new_alerts": 1,
-"ok": 4020,
-"ran_at": "2026-12-10 16:49 ET",
-"throttled": 1089,
+"ok": 542,
+"ran_at": "2026-12-10 16:55 ET",
+"throttled": 372,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 24272
+"top_ok": 355,
+"tracked_intern_postings": 24275
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6962,7 +6962,7 @@
 "deckers brands|ecommerce hoka na": 1796175612,
 "dell technologies|engineering oem sales solutions undergraduate": 1796665147,
 "dell technologies|insights qualitative research user": 1796055578,
-"dell technologies|undergraduate": 1796917151,
+"dell technologies|undergraduate": 1796939707,
 "democratic governors association|digital": 1796245817,
 "democratic governors association|fundraising": 1796248580,
 "democratic governors association|research": 1796248580,
