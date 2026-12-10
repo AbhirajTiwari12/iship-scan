@@ -84586,5 +84586,24 @@
 "source": "smartrecruiters",
 "id": "sr:EgisGroup:744000166459679",
 "_ts": 1796912803
+},
+{
+"role_title": "internship 6 months data and ia engineer",
+"company": "Sanofi",
+"posted_at": "2026-12-10 09:45 ET (first seen)",
+"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Lyon/internship-6-months-data-and-ia-engineer_R2873938",
+"detected_at": "2026-12-10 09:45 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Lyon",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "workday",
+"id": "wd:sanofi:SanofiCareers:R2873938",
+"_ts": 1796913916
 }
 ]

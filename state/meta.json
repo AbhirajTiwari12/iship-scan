@@ -5823,7 +5823,7 @@
 "greenhouse:qgenda": 10,
 "greenhouse:shein": 36,
 "greenhouse:udemy": 136,
-"greenhouse:xai": 154,
+"greenhouse:xai": 158,
 "icims:careers-uwmcareers.icims.com": 6,
 "rippling:citylogix": 8,
 "workable:twgai": 23,
@@ -5854,25 +5854,25 @@
 "fails_v": 2,
 "last_digest": 1796909419,
 "last_run": {
-"boards": 916,
-"duration_s": 187.1,
+"boards": 5113,
+"duration_s": 325.1,
 "errors": {
-"0": 45,
+"0": 26,
 "404": 1,
-"429": 311
+"429": 1050
 },
-"excluded_citizen_only": 1,
-"failed": 357,
+"excluded_citizen_only": 0,
+"failed": 1077,
 "immediate": 0,
-"interns": 3750,
-"jobs": 55998,
-"new_alerts": 0,
-"ok": 559,
-"ran_at": "2026-12-10 09:32 ET",
-"throttled": 356,
+"interns": 9154,
+"jobs": 183648,
+"new_alerts": 1,
+"ok": 4036,
+"ran_at": "2026-12-10 09:45 ET",
+"throttled": 1076,
 "top_boards": 408,
-"top_ok": 378,
-"tracked_intern_postings": 23806
+"top_ok": 371,
+"tracked_intern_postings": 23813
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9002,6 +9002,7 @@
 "samsung|computational designer": 1796867566,
 "sandia national laboratories|cyber initiatives security undergraduate": 1795995225,
 "sanofi|6 ai content data months science": 1796828074,
+"sanofi|6 data engineer ia months": 1796913916,
 "sanofi|6 diseases months pharmacovigilance rare": 1796395612,
 "sanofi|accelerating ai by cambridge doctoral fellow identification impurity lcms level low ma post tools with": 1796049808,
 "sanofi|affairs medical oncology student worker": 1796124872,
@@ -9901,5 +9902,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 691
+"sweep_n": 692
 }
