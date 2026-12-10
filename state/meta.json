@@ -5817,14 +5817,14 @@
 "greenhouse:amca": 14,
 "greenhouse:apolloio": 32,
 "greenhouse:auctane": 25,
-"greenhouse:cribl": 17,
+"greenhouse:cribl": 18,
 "greenhouse:hankooktireamericacorp": 22,
 "greenhouse:lucidbots": 22,
 "greenhouse:qgenda": 10,
 "greenhouse:shein": 36,
-"greenhouse:udemy": 132,
+"greenhouse:udemy": 134,
 "greenhouse:xai": 146,
-"icims:careers-uwmcareers.icims.com": 3,
+"icims:careers-uwmcareers.icims.com": 4,
 "rippling:citylogix": 8,
 "workable:twgai": 19,
 "workday:23andme|wd5|23": 6,
@@ -5855,24 +5855,24 @@
 "last_digest": 1796871708,
 "last_run": {
 "boards": 915,
-"duration_s": 179.6,
+"duration_s": 199.1,
 "errors": {
-"0": 50,
+"0": 72,
 "404": 1,
-"429": 318
+"429": 321
 },
 "excluded_citizen_only": 0,
-"failed": 369,
-"immediate": 0,
-"interns": 3603,
-"jobs": 55603,
-"new_alerts": 0,
-"ok": 546,
-"ran_at": "2026-12-09 23:42 ET",
-"throttled": 368,
+"failed": 394,
+"immediate": 4,
+"interns": 3594,
+"jobs": 54686,
+"new_alerts": 4,
+"ok": 521,
+"ran_at": "2026-12-09 23:50 ET",
+"throttled": 393,
 "top_boards": 408,
-"top_ok": 364,
-"tracked_intern_postings": 23570
+"top_ok": 342,
+"tracked_intern_postings": 23574
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8846,7 +8846,11 @@
 "rolls royce|information isso officer security system": 1796231184,
 "rolls royce|operations security": 1796231184,
 "royal bank of canada|advisor banking client greater personal region student vancouver": 1796861665,
+"royal bank of canada|advisor banking client manitoba personal": 1796878232,
+"royal bank of canada|advisor banking client nova personal scotia student": 1796878232,
 "royal bank of canada|advisor banking client ontario personal south student western": 1796874879,
+"royal bank of canada|advisor banking client personal saskatchewan": 1796878232,
+"royal bank of canada|banking north ontario personal western": 1796878232,
 "royal bank of canada|british columbia indigenous student": 1796060659,
 "royal bank of canada|indigenous quebec student": 1796838576,
 "royal electric|cybersecurity": 1796180967,
@@ -9847,5 +9851,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 650
+"sweep_n": 651
 }
