@@ -5852,26 +5852,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796914814,
+"last_digest": 1796920325,
 "last_run": {
 "boards": 914,
-"duration_s": 194.9,
+"duration_s": 182.6,
 "errors": {
-"0": 31,
-"429": 287
+"0": 51,
+"429": 308
 },
 "excluded_citizen_only": 0,
-"failed": 318,
+"failed": 359,
 "immediate": 1,
-"interns": 3852,
-"jobs": 57295,
+"interns": 3705,
+"jobs": 55499,
 "new_alerts": 1,
-"ok": 596,
-"ran_at": "2026-12-10 11:25 ET",
-"throttled": 318,
+"ok": 555,
+"ran_at": "2026-12-10 11:32 ET",
+"throttled": 359,
 "top_boards": 407,
-"top_ok": 391,
-"tracked_intern_postings": 23888
+"top_ok": 377,
+"tracked_intern_postings": 23890
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9894,6 +9894,7 @@
 "yazaki|ei engineer software": 1796305108,
 "zachry|civil engineer": 1796323656,
 "zachry|electrical": 1796310881,
+"zebra technologies|advanced capture data management product": 1796920325,
 "zebra technologies|ai gen management product": 1796080345,
 "zebra technologies|application engineer machine vision": 1796693761,
 "zebra technologies|computing engineer learning machine mobile wlan": 1796340908,

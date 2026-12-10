@@ -85365,5 +85365,24 @@
 "source": "greenhouse",
 "id": "gh:virturecruitinghidden:8869070002",
 "_ts": 1796919930
+},
+{
+"role_title": "2027 Summer Internship (US) - Product Management, Advanced Data Capture",
+"company": "Zebra Technologies",
+"posted_at": "2026-12-10 11:32 ET (first seen)",
+"link": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
+"detected_at": "2026-12-10 11:32 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Holtsville, New York",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:zebra:Zebra_careers:JR103648",
+"_ts": 1796920325
 }
 ]
