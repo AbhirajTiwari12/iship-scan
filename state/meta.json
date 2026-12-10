@@ -5835,7 +5835,7 @@
 "workday:gen|wd1|careers": 15,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 95,
+"workday:gtsgbu|wd3|Careers": 96,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 28,
 "workday:liveramp|wd5|LiveRampCareers": 6,
@@ -5855,24 +5855,24 @@
 "fails_v": 2,
 "last_digest": 1796920325,
 "last_run": {
-"boards": 914,
-"duration_s": 188.9,
+"boards": 915,
+"duration_s": 200.7,
 "errors": {
-"0": 57,
-"429": 296
+"0": 319,
+"429": 95
 },
 "excluded_citizen_only": 0,
-"failed": 353,
+"failed": 414,
 "immediate": 0,
-"interns": 3814,
-"jobs": 56174,
+"interns": 2188,
+"jobs": 51784,
 "new_alerts": 1,
-"ok": 561,
-"ran_at": "2026-12-10 11:53 ET",
-"throttled": 353,
+"ok": 501,
+"ran_at": "2026-12-10 12:03 ET",
+"throttled": 414,
 "top_boards": 407,
-"top_ok": 360,
-"tracked_intern_postings": 23930
+"top_ok": 367,
+"tracked_intern_postings": 23934
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6067,6 +6067,7 @@
 "amentum|environment health safety": 1796398758,
 "amentum|hls visualization": 1796064866,
 "amentum|ii maintenance mechanical technician": 1796857289,
+"amentum|programmer software": 1796922203,
 "amentum|protection systems thermal tps": 1796131662,
 "ameren|ai development ot robotics software": 1796772301,
 "ameren|application development": 1796281100,

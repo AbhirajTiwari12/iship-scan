@@ -85612,5 +85612,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-261453",
 "_ts": 1796921632
+},
+{
+"role_title": "Software Programmer Intern",
+"company": "Amentum",
+"posted_at": "2026-12-10 12:03 ET (first seen)",
+"link": "https://pae.wd1.myworkdayjobs.com/amentum_careers/job/US-TN-Tullahoma/Software-Programmer-Intern_R0177692",
+"detected_at": "2026-12-10 12:03 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "SWE",
+"location": "US-TN-Tullahoma",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 60,
+"source": "workday",
+"id": "wd:pae:amentum_careers:R0177692",
+"_ts": 1796922203
 }
 ]
