@@ -81337,5 +81337,43 @@
 "source": "workday",
 "id": "wd:generalmotors:Careers_GM:JR-202619290",
 "_ts": 1796862503
+},
+{
+"role_title": "2027 Summer Intern - Research and Development - Computational Materials Science: Continuum...",
+"company": "General Motors",
+"posted_at": "2026-12-09 19:32 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621642?s=gh-internships-2027",
+"detected_at": "2026-12-09 19:32 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Warren, Michigan, United States...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621642",
+"_ts": 1796862724
+},
+{
+"role_title": "CarelonRx Business & Data Services Intern – Summer 2027",
+"company": "Elevance Health",
+"posted_at": "2026-12-09 19:32 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-elevancehealth-ant-JR211120?s=gh-internships-2027",
+"detected_at": "2026-12-09 19:32 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "FL-LAKE MARY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-elevancehealth-ant-JR211120",
+"_ts": 1796862724
 }
 ]
