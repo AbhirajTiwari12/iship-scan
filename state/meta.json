@@ -5826,7 +5826,7 @@
 "greenhouse:xai": 146,
 "icims:careers-uwmcareers.icims.com": 6,
 "rippling:citylogix": 8,
-"workable:twgai": 21,
+"workable:twgai": 22,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5855,23 +5855,23 @@
 "last_digest": 1796904151,
 "last_run": {
 "boards": 914,
-"duration_s": 190.3,
+"duration_s": 212.4,
 "errors": {
-"0": 57,
-"429": 301
+"0": 51,
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 358,
-"immediate": 0,
-"interns": 3738,
-"jobs": 55827,
-"new_alerts": 0,
-"ok": 556,
-"ran_at": "2026-12-10 07:29 ET",
-"throttled": 358,
+"failed": 362,
+"immediate": 1,
+"interns": 3748,
+"jobs": 55763,
+"new_alerts": 1,
+"ok": 552,
+"ran_at": "2026-12-10 07:37 ET",
+"throttled": 362,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 23758
+"top_ok": 370,
+"tracked_intern_postings": 23760
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5951,6 +5951,7 @@
 "aecom|consulting services": 1796228343,
 "aecom|electrical": 1796766150,
 "aecom|engineering": 1796050557,
+"aecom|engineering environment sustainability": 1796906253,
 "aecom|engineering highway": 1796222439,
 "aecom|engineering mechanical": 1796241567,
 "aecom|engineering resources water": 1796817178,
@@ -9886,5 +9887,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 682
+"sweep_n": 683
 }
