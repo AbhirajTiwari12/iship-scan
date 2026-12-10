@@ -87493,5 +87493,43 @@
 "source": "workday",
 "id": "wd:menasha:menashacorp:R16684",
 "_ts": 1796932740
+},
+{
+"role_title": "Classified Cyber Security Intern- Orlando, FL",
+"company": "Lockheed Martin",
+"posted_at": "2026-12-10 15:04 ET (first seen)",
+"link": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996478364883?s=gh-internships-2027",
+"detected_at": "2026-12-10 15:04 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Orlando, FL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/eightfold-lockheedmartin-996478364883",
+"_ts": 1796933095
+},
+{
+"role_title": "Product Management Intern",
+"company": "Danaher",
+"posted_at": "2026-12-10 15:04 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1322584?s=gh-internships-2027",
+"detected_at": "2026-12-10 15:04 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Logan, Utah, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-danaher-danaherjobs-R1322584",
+"_ts": 1796933095
 }
 ]
