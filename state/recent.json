@@ -84225,5 +84225,24 @@
 "source": "workday",
 "id": "wd:jj:JJ:R-115240",
 "_ts": 1796900684
+},
+{
+"role_title": "Power Systems Intern",
+"company": "GE Vernova",
+"posted_at": "2026-12-10 06:13 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Hyderabad/Power-Systems-Intern_R5049954-1",
+"detected_at": "2026-12-10 06:13 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "EE/ECE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:R5049954",
+"_ts": 1796901226
 }
 ]

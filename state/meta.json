@@ -5854,25 +5854,24 @@
 "fails_v": 2,
 "last_digest": 1796871708,
 "last_run": {
-"boards": 4920,
-"duration_s": 336.4,
+"boards": 914,
+"duration_s": 201.2,
 "errors": {
-"0": 4,
-"404": 1,
-"429": 842
+"0": 269,
+"429": 105
 },
 "excluded_citizen_only": 0,
-"failed": 847,
+"failed": 374,
 "immediate": 1,
-"interns": 9239,
-"jobs": 185346,
+"interns": 2284,
+"jobs": 53239,
 "new_alerts": 1,
-"ok": 4073,
-"ran_at": "2026-12-10 06:04 ET",
-"throttled": 846,
+"ok": 540,
+"ran_at": "2026-12-10 06:13 ET",
+"throttled": 374,
 "top_boards": 407,
-"top_ok": 399,
-"tracked_intern_postings": 23735
+"top_ok": 387,
+"tracked_intern_postings": 23737
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7182,6 +7181,7 @@
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|ge manufacturing schenectady vernova": 1796769653,
 "ge vernova|itr operations services": 1796669883,
+"ge vernova|power systems": 1796901226,
 "ge vernova|services": 1796120921,
 "ge vernova|sourcing strategic": 1796653709,
 "geico|ai software tdp": 1796747394,
