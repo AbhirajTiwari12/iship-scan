@@ -5855,23 +5855,23 @@
 "last_digest": 1796914814,
 "last_run": {
 "boards": 914,
-"duration_s": 200.0,
+"duration_s": 190.4,
 "errors": {
-"0": 31,
-"429": 292
+"0": 42,
+"429": 289
 },
 "excluded_citizen_only": 0,
-"failed": 323,
-"immediate": 0,
-"interns": 3882,
-"jobs": 57239,
-"new_alerts": 1,
-"ok": 591,
-"ran_at": "2026-12-10 10:32 ET",
-"throttled": 323,
+"failed": 331,
+"immediate": 1,
+"interns": 3824,
+"jobs": 56937,
+"new_alerts": 2,
+"ok": 583,
+"ran_at": "2026-12-10 10:35 ET",
+"throttled": 331,
 "top_boards": 407,
-"top_ok": 388,
-"tracked_intern_postings": 23835
+"top_ok": 383,
+"tracked_intern_postings": 23837
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6060,6 +6060,7 @@
 "amentum|digital management pgs project records support": 1796248580,
 "amentum|dod engineering skillbridge software": 1796135272,
 "amentum|engineering mechanical": 1796767493,
+"amentum|engineering technician": 1796916957,
 "amentum|environment health safety": 1796398758,
 "amentum|hls visualization": 1796064866,
 "amentum|ii maintenance mechanical technician": 1796857289,
@@ -6900,6 +6901,7 @@
 "deckers brands|ecommerce hoka na": 1796175612,
 "dell technologies|engineering oem sales solutions undergraduate": 1796665147,
 "dell technologies|insights qualitative research user": 1796055578,
+"dell technologies|undergraduate": 1796916957,
 "democratic governors association|digital": 1796245817,
 "democratic governors association|fundraising": 1796248580,
 "democratic governors association|research": 1796248580,
