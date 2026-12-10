@@ -5856,24 +5856,24 @@
 "fails_v": 2,
 "last_digest": 1796936602,
 "last_run": {
-"boards": 4916,
-"duration_s": 311.7,
+"boards": 914,
+"duration_s": 207.5,
 "errors": {
 "0": 35,
-"429": 904
+"429": 322
 },
 "excluded_citizen_only": 0,
-"failed": 939,
-"immediate": 1,
-"interns": 8969,
-"jobs": 182267,
+"failed": 357,
+"immediate": 0,
+"interns": 3703,
+"jobs": 55943,
 "new_alerts": 2,
-"ok": 3977,
-"ran_at": "2026-12-10 16:31 ET",
-"throttled": 939,
+"ok": 557,
+"ran_at": "2026-12-10 16:36 ET",
+"throttled": 357,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 24255
+"top_ok": 371,
+"tracked_intern_postings": 24261
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5991,6 +5991,7 @@
 "aerospace|thermostructures undergraduate": 1796087326,
 "aerovironment|ai analytics data generative": 1796693761,
 "aerovironment|analytics data genai": 1796739936,
+"aerovironment|assurance engineering quality software": 1796938595,
 "aerovironment|engineering mechanical titan": 1796240011,
 "aero|cloud engineer grad reliability site solutions": 1796693761,
 "aero|cloud engineer reliability site solutions undergrad": 1796250454,
@@ -8545,6 +8546,7 @@
 "northwell health|executive healthcare island staten": 1796058348,
 "northwestern energy|analyst geospatial": 1796586270,
 "northwestern medicine|information services": 1796248580,
+"nosearch|analyst associate conversion hester product": 1796938595,
 "nov|engineering gas industry oil": 1796144102,
 "nrel|5g cyber graduate research security undergraduate": 1796100942,
 "nrel|analysis graduate grid integration mining vehicle": 1796252147,

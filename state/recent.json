@@ -88633,5 +88633,43 @@
 "source": "icims",
 "id": "ic:careers-skanska:11017",
 "_ts": 1796938278
+},
+{
+"role_title": "Software Quality Assurance Engineering Intern",
+"company": "AeroVironment",
+"posted_at": "2026-12-10",
+"link": "https://avav.wd1.myworkdayjobs.com/avav/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586",
+"detected_at": "2026-12-10 16:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Melbourne, FL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:a2f57994-613d-43ee-b4cf-bcde25daa544",
+"_ts": 1796938595
+},
+{
+"role_title": "Associate Product Analyst - Intern/Co-op Conversion 2027 (Hester)",
+"company": "Nosearch",
+"posted_at": "2026-12-10",
+"link": "https://dukeenergy.wd1.myworkdayjobs.com/nosearch/job/Charlotte-NC/Associate-Product-Analyst---Intern-Co-op-Conversion-2027--Hester-_R42735",
+"detected_at": "2026-12-10 16:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Charlotte, NC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:applyguy",
+"id": "fd:applyguy:3d7f749e-68e1-4b67-8552-5b684ac3f57f",
+"_ts": 1796938595
 }
 ]
