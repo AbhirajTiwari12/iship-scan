@@ -84415,5 +84415,24 @@
 "source": "workday",
 "id": "wd:salesforce:Futureforce_Internships:JR366377",
 "_ts": 1796910171
+},
+{
+"role_title": "Summer 2027 Intern - Demand & Delivery",
+"company": "Salesforce",
+"posted_at": "2026-12-10 08:45 ET (first seen)",
+"link": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Demand---Delivery-Intern_JR370170",
+"detected_at": "2026-12-10 08:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Indiana - Indianapolis",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:salesforce:Futureforce_Internships:JR370170",
+"_ts": 1796910359
 }
 ]
