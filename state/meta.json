@@ -5819,7 +5819,7 @@
 "greenhouse:auctane": 29,
 "greenhouse:cribl": 18,
 "greenhouse:hankooktireamericacorp": 26,
-"greenhouse:lucidbots": 25,
+"greenhouse:lucidbots": 26,
 "greenhouse:qgenda": 10,
 "greenhouse:shein": 36,
 "greenhouse:udemy": 136,
@@ -5854,24 +5854,25 @@
 "fails_v": 2,
 "last_digest": 1796914814,
 "last_run": {
-"boards": 914,
-"duration_s": 193.5,
+"boards": 4919,
+"duration_s": 283.9,
 "errors": {
-"0": 313,
-"429": 77
+"0": 33,
+"404": 1,
+"429": 899
 },
 "excluded_citizen_only": 0,
-"failed": 390,
+"failed": 933,
 "immediate": 0,
-"interns": 2215,
-"jobs": 52656,
-"new_alerts": 0,
-"ok": 524,
-"ran_at": "2026-12-10 10:48 ET",
-"throttled": 390,
+"interns": 9018,
+"jobs": 182387,
+"new_alerts": 1,
+"ok": 3986,
+"ran_at": "2026-12-10 10:51 ET",
+"throttled": 932,
 "top_boards": 407,
-"top_ok": 378,
-"tracked_intern_postings": 23847
+"top_ok": 363,
+"tracked_intern_postings": 23849
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9604,6 +9605,7 @@
 "underwriters laboratories|fire institute research safety science wui": 1796319553,
 "unilever|27 account category customer development management": 1796273662,
 "unilever|27 customer development": 1796273662,
+"united educators|data scientist": 1796917916,
 "united educators|management product": 1796166684,
 "united rentals|diesel mechanic paid": 1796654878,
 "united rentals|operations support": 1796259892,
@@ -9917,5 +9919,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 696
+"sweep_n": 697
 }

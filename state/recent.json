@@ -84966,5 +84966,24 @@
 "source": "greenhouse",
 "id": "gh:olsson:5464364008",
 "_ts": 1796917355
+},
+{
+"role_title": "Data Scientist Intern",
+"company": "United Educators",
+"posted_at": "2026-12-10 08:52 ET",
+"link": "https://go.vansh.nyc/1WU",
+"detected_at": "2026-12-10 10:51 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Bethesda, MD",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 52,
+"source": "feed:vansh",
+"id": "fd:vansh:8b1bf5f4-ec5e-4898-a6a2-9047fd5019ef",
+"_ts": 1796917916
 }
 ]
