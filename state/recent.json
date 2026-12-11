@@ -92604,5 +92604,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1457438700",
 "_ts": 1796971100
+},
+{
+"role_title": "[Bosch HcP - Internship] Quality Intern - BQMS",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-11 02:09 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000166589389",
+"detected_at": "2026-12-11 02:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "An Phuoc Commune, Dong Nai, VN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000166589389",
+"_ts": 1796973306
+},
+{
+"role_title": "[Bosch HcP - Internship] Quality Intern - Project",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-11 02:09 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000166589299",
+"detected_at": "2026-12-11 02:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "An Phuoc Commune, Dong Nai, VN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000166589299",
+"_ts": 1796973306
 }
 ]
