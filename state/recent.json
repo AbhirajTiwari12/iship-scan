@@ -91046,5 +91046,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:f6922c6c-c6de-4955-8617-ed66b1eea2a6",
 "_ts": 1796958437
+},
+{
+"role_title": "Cloud Developer Intern",
+"company": "Hpe",
+"posted_at": "2026-12-11",
+"link": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074",
+"detected_at": "2026-12-10 22:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:applyguy",
+"id": "fd:applyguy:d5448837-9e95-4a4d-9287-3fb197fb0ac7",
+"_ts": 1796958635
+},
+{
+"role_title": "Internship - Manufacturing Engineer",
+"company": "ASML",
+"posted_at": "2026-12-10 22:10 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360678",
+"detected_at": "2026-12-10 22:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00360678",
+"_ts": 1796958635
 }
 ]

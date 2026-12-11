@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 915,
-"duration_s": 194.8,
+"boards": 5109,
+"duration_s": 321.8,
 "errors": {
-"0": 48,
-"429": 315
+"0": 26,
+"429": 1032
 },
 "excluded_citizen_only": 0,
-"failed": 363,
-"immediate": 0,
-"interns": 3677,
-"jobs": 55911,
-"new_alerts": 1,
-"ok": 552,
-"ran_at": "2026-12-10 22:07 ET",
-"throttled": 363,
+"failed": 1058,
+"immediate": 2,
+"interns": 9160,
+"jobs": 183906,
+"new_alerts": 2,
+"ok": 4051,
+"ran_at": "2026-12-10 22:10 ET",
+"throttled": 1058,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 24578
+"top_ok": 370,
+"tracked_intern_postings": 24581
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6264,6 +6264,7 @@
 "asml|engineer field service": 1796694511,
 "asml|engineer firmware": 1796151086,
 "asml|engineer industrial mechanical": 1796068667,
+"asml|engineer manufacturing": 1796958635,
 "asml|engineer mechanical": 1796922789,
 "asml|engineer mechatronics": 1796851776,
 "asml|engineer operations proto": 1796748089,
@@ -7560,6 +7561,7 @@
 "hpe university|associate hpe labs research": 1796355372,
 "hpe university|cloud engagement security": 1796355372,
 "hpe university|engineering systems": 1796720373,
+"hpe|cloud developer": 1796958635,
 "hp|agentic ai focus insight marketing portfolio product strategy": 1796331405,
 "hp|analysis engineering fluidics group modeling thermal": 1796436162,
 "hp|automation finance process robotic": 1796759827,
@@ -10225,5 +10227,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 743
+"sweep_n": 744
 }
