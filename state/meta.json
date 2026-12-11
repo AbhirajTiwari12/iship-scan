@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 140,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 141,
 "ashby:context": 13,
 "ashby:cursor": 171,
 "ashby:lendable": 19,
@@ -5858,24 +5858,24 @@
 "last_digest": 1797017459,
 "last_run": {
 "boards": 915,
-"duration_s": 191.5,
+"duration_s": 197.4,
 "errors": {
-"0": 61,
+"0": 53,
 "404": 1,
 "429": 319
 },
 "excluded_citizen_only": 0,
-"failed": 381,
-"immediate": 0,
-"interns": 3852,
-"jobs": 55523,
-"new_alerts": 0,
-"ok": 534,
-"ran_at": "2026-12-11 14:30 ET",
-"throttled": 380,
+"failed": 373,
+"immediate": 2,
+"interns": 3814,
+"jobs": 55719,
+"new_alerts": 2,
+"ok": 542,
+"ran_at": "2026-12-11 14:34 ET",
+"throttled": 372,
 "top_boards": 407,
-"top_ok": 348,
-"tracked_intern_postings": 25329
+"top_ok": 354,
+"tracked_intern_postings": 25333
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5983,6 +5983,7 @@
 "aerospace|cloud engineer reliability site solutions undergrad": 1796296711,
 "aerospace|communications network space systems undergrad": 1796946526,
 "aerospace|components electronic grad": 1796956236,
+"aerospace|components electronic lab undergrad": 1797017654,
 "aerospace|computer data engineering grad science": 1796795585,
 "aerospace|cyber defensive operations undergrad": 1796258097,
 "aerospace|data engineer": 1796083678,
@@ -6285,6 +6286,7 @@
 "asml|efficiency engineer operational": 1796169894,
 "asml|electrical engineer": 1796932534,
 "asml|electrical engineer facilities measurement test": 1796920730,
+"asml|end euv industrialization to": 1797017654,
 "asml|engineer euv metrology optical": 1796231184,
 "asml|engineer factory quality": 1796702713,
 "asml|engineer field service": 1796694511,

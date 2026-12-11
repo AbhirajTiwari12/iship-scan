@@ -95986,5 +95986,43 @@
 "source": "workday",
 "id": "wd:tapestry:Tapestry_Careers:JR24689",
 "_ts": 1797017274
+},
+{
+"role_title": "Internship - EUV End to End Industrialization",
+"company": "ASML",
+"posted_at": "2026-12-11 14:34 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship---EUV-End-to-End-Industrialization_J-00360929",
+"detected_at": "2026-12-11 14:34 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Hillsboro, OR, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 85,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00360929",
+"_ts": 1797017654
+},
+{
+"role_title": "2027 Electronic Components Lab Undergrad Intern",
+"company": "Aerospace Corporation",
+"posted_at": "2026-12-10",
+"link": "https://zapply.jobs/l/d/workday-aero-external-R017285?s=gh-internships-2027",
+"detected_at": "2026-12-11 14:34 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "EE/ECE",
+"location": "El Segundo, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 74,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-aero-external-R017285",
+"_ts": 1797017654
 }
 ]
