@@ -94181,5 +94181,24 @@
 "source": "workday",
 "id": "wd:gevernova:only_confidential_executive_recruiting:R5050202",
 "_ts": 1797003793
+},
+{
+"role_title": "Summer 2027 Software Engineering Development Program (3 Months - Path to Hire)",
+"company": "Space Kinetic",
+"posted_at": "2026-12-11 10:49 ET",
+"link": "https://job-boards.greenhouse.io/spacekinetic/jobs/5493997008",
+"detected_at": "2026-12-11 10:49 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "El Segundo, California",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 40,
+"source": "greenhouse",
+"id": "gh:spacekinetic:5493997008",
+"_ts": 1797004193
 }
 ]

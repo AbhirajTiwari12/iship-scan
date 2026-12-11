@@ -5821,7 +5821,7 @@
 "greenhouse:cribl": 22,
 "greenhouse:drivewealth": 7,
 "greenhouse:hankooktireamericacorp": 30,
-"greenhouse:lucidbots": 29,
+"greenhouse:lucidbots": 30,
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
 "greenhouse:udemy": 152,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1797001391,
 "last_run": {
-"boards": 914,
-"duration_s": 187.0,
+"boards": 5109,
+"duration_s": 301.8,
 "errors": {
-"0": 105,
-"429": 271
+"0": 34,
+"404": 1,
+"429": 1045
 },
-"excluded_citizen_only": 0,
-"failed": 376,
-"immediate": 2,
-"interns": 3821,
-"jobs": 54893,
-"new_alerts": 2,
-"ok": 538,
-"ran_at": "2026-12-11 10:43 ET",
-"throttled": 376,
+"excluded_citizen_only": 1,
+"failed": 1080,
+"immediate": 0,
+"interns": 9347,
+"jobs": 183560,
+"new_alerts": 1,
+"ok": 4029,
+"ran_at": "2026-12-11 10:49 ET",
+"throttled": 1079,
 "top_boards": 407,
 "top_ok": 365,
-"tracked_intern_postings": 25107
+"tracked_intern_postings": 25115
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9616,6 +9617,8 @@
 "southwest power pool|applications corporate developer it programmer": 1796945665,
 "space dynamics laboratory|ai applied learning machine scientific": 1796313864,
 "space dynamics laboratory|optical quantum technician": 1796083678,
+"space kinetic|3 development engineering firmware hire months path program software to": 1797004193,
+"space kinetic|3 development engineering hire months path program software to": 1797004193,
 "spacex|": 1796932534,
 "sphere entertainment|associate graduate operations student technology": 1796947619,
 "splc|data development integrity systems": 1796083678,
@@ -10375,5 +10378,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 795
+"sweep_n": 796
 }
