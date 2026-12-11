@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 144,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 145,
 "ashby:context": 14,
 "ashby:cursor": 171,
 "ashby:lendable": 19,
@@ -5858,24 +5858,24 @@
 "last_digest": 1797017459,
 "last_run": {
 "boards": 915,
-"duration_s": 199.8,
+"duration_s": 200.0,
 "errors": {
-"0": 47,
+"0": 44,
 "404": 1,
-"429": 315
+"429": 316
 },
 "excluded_citizen_only": 0,
-"failed": 363,
-"immediate": 1,
-"interns": 3896,
-"jobs": 56087,
-"new_alerts": 2,
-"ok": 552,
-"ran_at": "2026-12-11 14:45 ET",
-"throttled": 362,
+"failed": 361,
+"immediate": 0,
+"interns": 3823,
+"jobs": 56146,
+"new_alerts": 0,
+"ok": 554,
+"ran_at": "2026-12-11 14:49 ET",
+"throttled": 360,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 25351
+"top_ok": 366,
+"tracked_intern_postings": 25353
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
