@@ -91103,5 +91103,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:bb9b8b6a-84f2-45f8-9581-47ed7395b15b",
 "_ts": 1796959159
+},
+{
+"role_title": "Automation Engineering Intern",
+"company": "HPE (University)",
+"posted_at": "2026-12-10 22:22 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213075?s=gh-internships-2027",
+"detected_at": "2026-12-10 22:22 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Chippewa Falls, Wisconsin,...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1213075",
+"_ts": 1796959376
+},
+{
+"role_title": "Cloud Developer Intern",
+"company": "HPE (University)",
+"posted_at": "2026-12-10 22:22 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1214074?s=gh-internships-2027",
+"detected_at": "2026-12-10 22:22 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Sunnyvale, California, United...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1214074",
+"_ts": 1796959376
 }
 ]

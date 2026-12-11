@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 915,
-"duration_s": 202.4,
+"boards": 4916,
+"duration_s": 320.5,
 "errors": {
-"0": 50,
-"429": 317
+"0": 19,
+"429": 864
 },
 "excluded_citizen_only": 0,
-"failed": 367,
-"immediate": 1,
-"interns": 3667,
-"jobs": 55689,
-"new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-10 22:19 ET",
-"throttled": 367,
+"failed": 883,
+"immediate": 2,
+"interns": 9187,
+"jobs": 183927,
+"new_alerts": 2,
+"ok": 4033,
+"ran_at": "2026-12-10 22:22 ET",
+"throttled": 883,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 24583
+"top_ok": 379,
+"tracked_intern_postings": 24586
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7559,6 +7559,8 @@
 "hpe university|ai hpc sales specialist": 1796274326,
 "hpe university|analytics planning supply": 1796784926,
 "hpe university|associate hpe labs research": 1796355372,
+"hpe university|automation engineering": 1796959376,
+"hpe university|cloud developer": 1796959376,
 "hpe university|cloud engagement security": 1796355372,
 "hpe university|engineering systems": 1796720373,
 "hpe|cloud developer": 1796958635,
@@ -10228,5 +10230,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 744
+"sweep_n": 745
 }
