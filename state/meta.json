@@ -5817,7 +5817,7 @@
 "greenhouse:abnormalsecurity": 27,
 "greenhouse:amca": 23,
 "greenhouse:apolloio": 36,
-"greenhouse:auctane": 31,
+"greenhouse:auctane": 32,
 "greenhouse:cribl": 22,
 "greenhouse:drivewealth": 7,
 "greenhouse:hankooktireamericacorp": 26,
@@ -5826,7 +5826,6 @@
 "greenhouse:shein": 40,
 "greenhouse:udemy": 152,
 "greenhouse:xai": 160,
-"icims:careers-usa-titanmaterials.icims.com": 1,
 "lever:3pillarglobal": 10,
 "lever:gravie": 6,
 "rippling:duku-ai": 6,
@@ -5858,26 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 4917,
-"duration_s": 343.8,
+"boards": 915,
+"duration_s": 183.5,
 "errors": {
-"0": 24,
-"404": 1,
-"429": 866,
-"502": 1
+"0": 50,
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 892,
+"failed": 361,
 "immediate": 0,
-"interns": 9292,
-"jobs": 182818,
-"new_alerts": 2,
-"ok": 4025,
-"ran_at": "2026-12-11 02:15 ET",
-"throttled": 890,
+"interns": 3907,
+"jobs": 56030,
+"new_alerts": 1,
+"ok": 554,
+"ran_at": "2026-12-11 02:38 ET",
+"throttled": 361,
 "top_boards": 407,
-"top_ok": 372,
-"tracked_intern_postings": 24837
+"top_ok": 360,
+"tracked_intern_postings": 24840
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5895,6 +5892,7 @@
 "abbvie|ai rdqa tools": 1796758502,
 "abbvie|aims analytical biologics development research": 1796241026,
 "abbvie|aims bioard": 1796173909,
+"abbvie|all chemistry genders medicinal organic technology": 1796974710,
 "abbvie|analytical biologics d multiple r teams": 1796254462,
 "abbvie|analytical biologics development research": 1796654503,
 "abbvie|analytical d peptide phd r science": 1796847192,
@@ -10311,5 +10309,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 761
+"sweep_n": 762
 }
