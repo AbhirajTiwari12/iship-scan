@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 131,
 "ashby:context": 11,
-"ashby:cursor": 165,
+"ashby:cursor": 169,
 "ashby:lendable": 15,
 "ashby:limble": 32,
 "ashby:parabola-io": 10,
@@ -5858,24 +5858,24 @@
 "last_digest": 1796949194,
 "last_run": {
 "boards": 917,
-"duration_s": 201.1,
+"duration_s": 187.4,
 "errors": {
-"0": 48,
+"0": 56,
 "404": 1,
-"429": 309
+"429": 305
 },
 "excluded_citizen_only": 0,
-"failed": 358,
-"immediate": 1,
-"interns": 3843,
-"jobs": 56058,
+"failed": 362,
+"immediate": 0,
+"interns": 3749,
+"jobs": 55800,
 "new_alerts": 1,
-"ok": 559,
-"ran_at": "2026-12-10 21:33 ET",
-"throttled": 357,
+"ok": 555,
+"ran_at": "2026-12-10 21:49 ET",
+"throttled": 361,
 "top_boards": 408,
-"top_ok": 363,
-"tracked_intern_postings": 24569
+"top_ok": 361,
+"tracked_intern_postings": 24572
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6060,6 +6060,7 @@
 "altera|embedded solutions": 1796427640,
 "amazon com services|admin engineer robotics system": 1796338225,
 "amazon com services|air applied design flight modeling prime sciences scientist test vehicle": 1796775881,
+"amazon com services|application asic circut engineer integrated leo project specific": 1796957356,
 "amazon|admin engineer robotics system": 1796337675,
 "amazon|air applied design dev flight modeling prime sciences scientist test vehicle": 1796774075,
 "amazon|application asic circut engineer integrated leo project specific": 1796956236,
@@ -10224,5 +10225,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 741
+"sweep_n": 742
 }
