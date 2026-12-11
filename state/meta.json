@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797022937,
 "last_run": {
-"boards": 914,
-"duration_s": 213.2,
+"boards": 4915,
+"duration_s": 396.6,
 "errors": {
-"0": 46,
-"429": 318
+"0": 13,
+"429": 854
 },
 "excluded_citizen_only": 0,
-"failed": 364,
-"immediate": 2,
-"interns": 3883,
-"jobs": 56110,
+"failed": 867,
+"immediate": 1,
+"interns": 9307,
+"jobs": 184657,
 "new_alerts": 2,
-"ok": 550,
-"ran_at": "2026-12-11 16:14 ET",
-"throttled": 364,
+"ok": 4048,
+"ran_at": "2026-12-11 16:18 ET",
+"throttled": 867,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 25438
+"top_ok": 384,
+"tracked_intern_postings": 25442
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7418,6 +7418,7 @@
 "genentech|agents design prescient reasoning scientific": 1797001391,
 "genentech|agents reasoning scientific": 1797004886,
 "genentech|ai aibt biology clinical translation": 1796924123,
+"genentech|ai aibt biology generative reasoning scientific translation": 1797023887,
 "genentech|ai aibt biology systems translation": 1796304764,
 "genentech|ai aibt biology translation": 1796934458,
 "genentech|ai aidd discovery drug": 1796285946,
@@ -8027,7 +8028,7 @@
 "kla|electrical engineer": 1796693761,
 "kla|electrical engineering": 1796669883,
 "kla|engineer field service": 1796281100,
-"kla|engineer software": 1796513816,
+"kla|engineer software": 1797023887,
 "kla|engineer system": 1796859104,
 "kla|engineering mechanical": 1796055578,
 "kla|engineering quality software": 1796077993,
@@ -10490,5 +10491,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 818
+"sweep_n": 819
 }
