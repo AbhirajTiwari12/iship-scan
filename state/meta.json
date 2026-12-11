@@ -5828,7 +5828,7 @@
 "greenhouse:xai": 160,
 "lever:3pillarglobal": 10,
 "lever:gravie": 6,
-"rippling:duku-ai": 7,
+"rippling:duku-ai": 9,
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 916,
-"duration_s": 200.9,
+"boards": 5111,
+"duration_s": 319.6,
 "errors": {
-"0": 42,
-"429": 316
+"0": 16,
+"404": 1,
+"429": 1010
 },
 "excluded_citizen_only": 0,
-"failed": 358,
-"immediate": 0,
-"interns": 3893,
-"jobs": 56368,
-"new_alerts": 0,
-"ok": 558,
-"ran_at": "2026-12-11 03:13 ET",
-"throttled": 358,
+"failed": 1027,
+"immediate": 3,
+"interns": 9395,
+"jobs": 185007,
+"new_alerts": 4,
+"ok": 4084,
+"ran_at": "2026-12-11 03:34 ET",
+"throttled": 1026,
 "top_boards": 407,
-"top_ok": 356,
-"tracked_intern_postings": 24848
+"top_ok": 382,
+"tracked_intern_postings": 24864
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6516,6 +6517,7 @@
 "bmw|engineer infrastructure it": 1796693761,
 "bmw|engineering software": 1796693761,
 "bmw|it security": 1796693761,
+"bnsf railway|tech": 1796978087,
 "boeing|all business conversion entry functions level program to": 1796049628,
 "boeing|all business conversion functions program to": 1796319373,
 "boeing|boeing digital idt information paid program s security technology": 1796137861,
@@ -9851,7 +9853,10 @@
 "tiktok|creation eco project social": 1796355372,
 "tiktok|data model operations product project search": 1796429146,
 "tiktok|data phd scientist": 1796776423,
+"tiktok|engineer global learning machine monetization product project technology": 1796978087,
 "tiktok|engineer global learning machine monetization product technology": 1796962582,
+"tiktok|engineer learning machine": 1796978087,
+"tiktok|engineer learning machine privacy security tiktok": 1796978087,
 "titan materials|engineer mining": 1796693761,
 "tjx|business development product": 1796411618,
 "tjx|design development product": 1796411618,
@@ -10311,5 +10316,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 764
+"sweep_n": 766
 }
