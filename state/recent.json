@@ -91293,5 +91293,43 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:38cb798a-c127-4ed3-adaa-88cfcfc2a377",
 "_ts": 1796960529
+},
+{
+"role_title": "Wireless Hardware Engineer Intern - Summer 2027",
+"company": "Skydio",
+"posted_at": "2026-12-10 22:52 ET (first seen)",
+"link": "https://zapply.jobs/l/d/ashby-skydio-1ac972b1-8094-4765-8869-63e1c4d50dea?s=gh-internships-2027",
+"detected_at": "2026-12-10 22:52 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Hardware/Chips",
+"location": "San Mateo, California, United...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 96,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/ashby-skydio-1ac972b1-8094-4765-8869-63e1c4d50dea",
+"_ts": 1796961130
+},
+{
+"role_title": "Systems Engineering Intern",
+"company": "Skydio",
+"posted_at": "2026-12-10 22:52 ET (first seen)",
+"link": "https://zapply.jobs/l/d/ashby-skydio-33f1f123-8cec-4e6a-b125-e8831603a62a?s=gh-internships-2027",
+"detected_at": "2026-12-10 22:52 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Other Eng",
+"location": "San Mateo, California, United...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 86,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/ashby-skydio-33f1f123-8cec-4e6a-b125-e8831603a62a",
+"_ts": 1796961130
 }
 ]
