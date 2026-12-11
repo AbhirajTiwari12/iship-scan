@@ -89849,5 +89849,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-aero-external-R016755",
 "_ts": 1796946526
+},
+{
+"role_title": "Intern – Control Systems Engineer",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-10 18:56 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000166550129",
+"detected_at": "2026-12-10 18:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Clayton, VIC, AU",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000166550129",
+"_ts": 1796946921
 }
 ]
