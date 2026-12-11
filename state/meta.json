@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 131,
 "ashby:context": 11,
-"ashby:cursor": 162,
+"ashby:cursor": 164,
 "ashby:lendable": 15,
 "ashby:limble": 32,
 "ashby:parabola-io": 10,
@@ -5858,25 +5858,24 @@
 "last_digest": 1796949194,
 "last_run": {
 "boards": 917,
-"duration_s": 196.0,
+"duration_s": 198.2,
 "errors": {
-"0": 39,
+"0": 30,
 "404": 1,
-"422": 1,
-"429": 312
+"429": 318
 },
 "excluded_citizen_only": 0,
-"failed": 353,
-"immediate": 0,
-"interns": 3749,
-"jobs": 56208,
-"new_alerts": 0,
-"ok": 564,
-"ran_at": "2026-12-10 21:21 ET",
-"throttled": 351,
+"failed": 349,
+"immediate": 7,
+"interns": 3847,
+"jobs": 56379,
+"new_alerts": 7,
+"ok": 568,
+"ran_at": "2026-12-10 21:30 ET",
+"throttled": 348,
 "top_boards": 408,
-"top_ok": 370,
-"tracked_intern_postings": 24545
+"top_ok": 376,
+"tracked_intern_postings": 24561
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5978,6 +5977,7 @@
 "aerospace|cloud engineer grad reliability site solutions": 1796662982,
 "aerospace|cloud engineer reliability site solutions undergrad": 1796296711,
 "aerospace|communications network space systems undergrad": 1796946526,
+"aerospace|components electronic grad": 1796956236,
 "aerospace|computer data engineering grad science": 1796795585,
 "aerospace|cyber defensive operations undergrad": 1796258097,
 "aerospace|data engineer": 1796083678,
@@ -5987,6 +5987,8 @@
 "aerospace|dynamic environments undergraduate": 1796846200,
 "aerospace|dynamics flight graduate loads structural": 1796946526,
 "aerospace|effects electromagnetic environmental undergrad": 1796738622,
+"aerospace|electro engineering grad optical": 1796956236,
+"aerospace|electro engineering optical undergrad": 1796956236,
 "aerospace|engineer learning machine undergrad": 1796846200,
 "aerospace|engineering frequency grad radio rf spectrum": 1796377167,
 "aerospace|engineering grad processing rf signal": 1796946526,
@@ -6060,6 +6062,7 @@
 "amazon com services|air applied design flight modeling prime sciences scientist test vehicle": 1796775881,
 "amazon|admin engineer robotics system": 1796337675,
 "amazon|air applied design dev flight modeling prime sciences scientist test vehicle": 1796774075,
+"amazon|application asic circut engineer integrated leo project specific": 1796956236,
 "amazon|applied scientist": 1796947619,
 "amazon|asic engineer": 1796772828,
 "amazon|developer engineer software": 1796081814,
@@ -6513,12 +6516,14 @@
 "booz allen hamilton|albuquerque developer games nm software university": 1796693761,
 "booz allen hamilton|annapolis engineer games junction md systems university": 1796936077,
 "booz allen hamilton|atlanta developer ga games software university": 1796927601,
+"booz allen hamilton|beach engineer fl ft games systems university walton": 1796956236,
 "booz allen hamilton|co colorado engineer games springs systems university": 1796693761,
 "booz allen hamilton|computing quantum research university": 1796666470,
 "booz allen hamilton|cybersecurity enterprise execution": 1796238325,
 "booz allen hamilton|dayton developer games oh software university": 1796755377,
 "booz allen hamilton|developer games hi honolulu software university": 1796693761,
 "booz allen hamilton|developer games mclean software university va": 1796863453,
+"booz allen hamilton|engineer games mclean systems university va": 1796956236,
 "booz allen hamilton|quantum research university": 1796837954,
 "booz allen|27 contracts university": 1796837756,
 "booz allen|ai corporate data growth intelligence": 1796753994,
@@ -9805,6 +9810,7 @@
 "trane technologies|design mechanical": 1796849811,
 "trane technologies|electronics technician": 1796170330,
 "trane technologies|engineering": 1796244098,
+"trane technologies|engineering quality": 1796956236,
 "trane technologies|equipment sales technical": 1796170330,
 "trane technologies|excellence operational": 1796944978,
 "trane technologies|information technology": 1796417967,
@@ -10217,5 +10223,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 740
+"sweep_n": 741
 }
