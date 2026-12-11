@@ -91350,5 +91350,24 @@
 "source": "oracle",
 "id": "or:edyy:CX_2002:17765",
 "_ts": 1796962265
+},
+{
+"role_title": "Machine Learning Engineer Intern, Global Monetization Product and Technology",
+"company": "TikTok",
+"posted_at": "2026-12-10 22:08 ET",
+"link": "https://go.vansh.nyc/1XH",
+"detected_at": "2026-12-10 23:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "feed:vansh",
+"id": "fd:vansh:965e21f4-e577-4919-9d6f-559ea65439a8",
+"_ts": 1796962582
 }
 ]
