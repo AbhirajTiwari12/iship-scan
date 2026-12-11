@@ -92566,5 +92566,24 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2733879",
 "_ts": 1796970243
+},
+{
+"role_title": "San Diego Engineering Automation and AI Intern CA 92121",
+"company": "AMETEK",
+"posted_at": "2026-12-10",
+"link": "https://zapply.jobs/l/d/successfactors-ametek-1457438800?s=gh-awesome-ml-internships-2027",
+"detected_at": "2026-12-11 01:33 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "San Diego, US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply-ml",
+"id": "fd:zapply-ml:https://zapply.jobs/l/d/successfactors-ametek-1457438800",
+"_ts": 1796970824
 }
 ]

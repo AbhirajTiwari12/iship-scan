@@ -5815,7 +5815,7 @@
 "ashby:parabola-io": 10,
 "ashby:the-robotics-company": 32,
 "greenhouse:abnormalsecurity": 27,
-"greenhouse:amca": 21,
+"greenhouse:amca": 22,
 "greenhouse:apolloio": 36,
 "greenhouse:auctane": 29,
 "greenhouse:cribl": 22,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 916,
-"duration_s": 182.5,
+"boards": 5111,
+"duration_s": 272.1,
 "errors": {
-"0": 70,
-"429": 312
+"0": 36,
+"404": 1,
+"429": 1051
 },
 "excluded_citizen_only": 0,
-"failed": 382,
-"immediate": 0,
-"interns": 3797,
-"jobs": 55458,
+"failed": 1088,
+"immediate": 1,
+"interns": 9201,
+"jobs": 183184,
 "new_alerts": 1,
-"ok": 534,
-"ran_at": "2026-12-11 01:24 ET",
-"throttled": 382,
+"ok": 4023,
+"ran_at": "2026-12-11 01:33 ET",
+"throttled": 1087,
 "top_boards": 407,
-"top_ok": 346,
-"tracked_intern_postings": 24823
+"top_ok": 360,
+"tracked_intern_postings": 24825
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6127,6 +6128,7 @@
 "ametek|30339 atlanta engineering ga": 1796054974,
 "ametek|60504 aurora excellence il operational": 1796635079,
 "ametek|77064 ai analytics houston tx": 1796210988,
+"ametek|92121 ai automation ca diego engineering san": 1796970824,
 "ametek|engineering fpga": 1796898152,
 "amgen|ai allocation cpso enabled staff undergrad": 1796653709,
 "amgen|biology computational graduate": 1796738622,
@@ -10304,5 +10306,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 757
+"sweep_n": 758
 }
