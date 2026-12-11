@@ -92851,5 +92851,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:9d6c18e1-096b-4bd8-a10b-d4762649ac8b",
 "_ts": 1796980436
+},
+{
+"role_title": "Oncology Fellow, AI Expert",
+"company": "Weekday AI",
+"posted_at": "2026-12-11",
+"link": "https://apply.workable.com/j/F1C31D3984",
+"detected_at": "2026-12-11 04:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "United States (Remote)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workable",
+"id": "wk:weekday-1:F1C31D3984",
+"_ts": 1796980666
 }
 ]

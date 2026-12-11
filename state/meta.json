@@ -5812,7 +5812,7 @@
 "ashby:cursor": 171,
 "ashby:lendable": 15,
 "ashby:limble": 32,
-"ashby:parabola-io": 11,
+"ashby:parabola-io": 12,
 "ashby:the-robotics-company": 32,
 "greenhouse:abnormalsecurity": 27,
 "greenhouse:amca": 23,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 914,
-"duration_s": 214.7,
+"boards": 4917,
+"duration_s": 310.5,
 "errors": {
-"0": 42,
-"429": 314
+"0": 15,
+"404": 1,
+"429": 851
 },
 "excluded_citizen_only": 0,
-"failed": 356,
-"immediate": 1,
-"interns": 3980,
-"jobs": 56125,
+"failed": 867,
+"immediate": 0,
+"interns": 9377,
+"jobs": 184417,
 "new_alerts": 1,
-"ok": 558,
-"ran_at": "2026-12-11 04:13 ET",
-"throttled": 356,
+"ok": 4050,
+"ran_at": "2026-12-11 04:17 ET",
+"throttled": 866,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 24877
+"top_ok": 382,
+"tracked_intern_postings": 24885
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10183,6 +10184,7 @@
 "wayve|ai spatial": 1796134912,
 "wayve|forge": 1796219640,
 "wayve|mega": 1796135092,
+"weekday ai|ai expert fellow oncology": 1796980666,
 "weld county|pretrial services student unc": 1796738812,
 "west bend insurance|engineer it software": 1796132203,
 "west bend|engineer it software": 1796142116,
@@ -10318,5 +10320,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 768
+"sweep_n": 769
 }
