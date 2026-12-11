@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797012008,
 "last_run": {
-"boards": 914,
-"duration_s": 216.8,
+"boards": 5108,
+"duration_s": 389.1,
 "errors": {
-"0": 91,
-"429": 255
+"0": 7,
+"429": 1031
 },
-"excluded_citizen_only": 1,
-"failed": 346,
+"excluded_citizen_only": 0,
+"failed": 1038,
 "immediate": 1,
-"interns": 3845,
-"jobs": 56071,
-"new_alerts": 1,
-"ok": 568,
-"ran_at": "2026-12-11 13:35 ET",
-"throttled": 346,
+"interns": 9389,
+"jobs": 185010,
+"new_alerts": 5,
+"ok": 4070,
+"ran_at": "2026-12-11 13:42 ET",
+"throttled": 1038,
 "top_boards": 407,
-"top_ok": 386,
-"tracked_intern_postings": 25275
+"top_ok": 390,
+"tracked_intern_postings": 25285
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6429,6 +6429,7 @@
 "barnes and thornburg|2l associate": 1796136203,
 "barrows|design industrial": 1796963518,
 "barry wehmiller|6 architecture construction engineering month or": 1796747585,
+"barry wehmiller|analytics marketing": 1797014551,
 "barry wehmiller|electrical engineering": 1796936077,
 "barry wehmiller|engineer quality": 1796747585,
 "barry wehmiller|engineering industrial": 1796771039,
@@ -7893,6 +7894,7 @@
 "jll|dc pds washington": 1796751973,
 "jll|development fl jacksonville project services": 1796859814,
 "jll|engineer mechanical new ny york": 1796861985,
+"jll|facility louis mo reliability st": 1797014551,
 "jll|hvac technician": 1796238325,
 "jll|jersey new nj pds": 1796849058,
 "jll|leasing pa pittsburgh": 1796058168,
@@ -7981,6 +7983,7 @@
 "kla|analytics d data materials r science": 1796492568,
 "kla|application engineer software": 1796291507,
 "kla|chain network optimization supply": 1796491001,
+"kla|design engineer mechanical": 1797014551,
 "kla|development engineer product": 1796185524,
 "kla|development lks npi products training": 1796781823,
 "kla|digital electron microscopy scanning twin": 1796347215,
@@ -10347,6 +10350,7 @@
 "wsp|electrical engineering substation": 1796932740,
 "wsp|engineering geotechnical": 1796660044,
 "wsp|engineering mechanical": 1796660044,
+"wsp|engineering resources water": 1797014551,
 "wsp|engineering structural": 1796757795,
 "wsp|engineering traffic": 1796743563,
 "wsp|environmental planning": 1796757276,
@@ -10413,6 +10417,7 @@
 "zoetis|ai assistant development": 1796244098,
 "zoetis|animal behavior laboratory veterinarian": 1796740993,
 "zoetis|ehs environmental health safety": 1796841152,
+"zoetis|global manufacturing technology": 1797014551,
 "zoetis|information security": 1796244098,
 "zoetis|managed services": 1796144102,
 "zoll medical|application it": 1796738812,
@@ -10431,5 +10436,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 807
+"sweep_n": 808
 }
