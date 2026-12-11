@@ -93687,5 +93687,43 @@
 "source": "oracle",
 "id": "or:hdhl:CX_1:1009204",
 "_ts": 1796995736
+},
+{
+"role_title": "Summer Intern, Americas Client Coverage",
+"company": "S&P Global",
+"posted_at": "2026-12-11 08:43 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-spgi-spgi-careers-332673?s=gh-internships-2027",
+"detected_at": "2026-12-11 08:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-spgi-spgi-careers-332673",
+"_ts": 1796996625
+},
+{
+"role_title": "Water Resources Engineering Intern",
+"company": "AECOM",
+"posted_at": "2026-12-11 08:42 ET",
+"link": "https://jobs.smartrecruiters.com/AECOM2/744000166658030",
+"detected_at": "2026-12-11 08:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Mississauga, ON, CA | Markham, ON, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "smartrecruiters",
+"id": "sr:AECOM2:744000166658030",
+"_ts": 1796996625
 }
 ]
