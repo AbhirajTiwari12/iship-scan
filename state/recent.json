@@ -93820,5 +93820,43 @@
 "source": "greenhouse",
 "id": "gh:proconex:6289446004",
 "_ts": 1796999659
+},
+{
+"role_title": "AI Intern — Education",
+"company": "Proofpoint",
+"posted_at": "2026-12-11 09:40 ET (first seen)",
+"link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/AI-Intern---Education_R15115",
+"detected_at": "2026-12-11 09:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:proofpoint:proofpointcareers:R15115",
+"_ts": 1797000026
+},
+{
+"role_title": "Technical Program Manager Intern",
+"company": "Proofpoint",
+"posted_at": "2026-12-11 09:40 ET (first seen)",
+"link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Technical-Program-Manager-Intern_R15116",
+"detected_at": "2026-12-11 09:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:proofpoint:proofpointcareers:R15116",
+"_ts": 1797000026
 }
 ]
