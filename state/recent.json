@@ -94143,5 +94143,43 @@
 "source": "workday",
 "id": "wd:kla:UR:2642011",
 "_ts": 1797002850
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-11 10:43 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Intern_JR047610",
+"detected_at": "2026-12-11 10:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "New York, New York, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR047610",
+"_ts": 1797003793
+},
+{
+"role_title": "GE Vernova Hitachi - Nuclear Licensing Intern - Summer 2027",
+"company": "GE Vernova",
+"posted_at": "2026-12-11 10:43 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Wilmington-NC-USA/GE-Vernova-Hitachi---Nuclear-Licensing-Intern---Summer-2027_R5050202-3",
+"detected_at": "2026-12-11 10:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Wilmington NC USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:gevernova:only_confidential_executive_recruiting:R5050202",
+"_ts": 1797003793
 }
 ]

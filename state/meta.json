@@ -5821,7 +5821,7 @@
 "greenhouse:cribl": 22,
 "greenhouse:drivewealth": 7,
 "greenhouse:hankooktireamericacorp": 30,
-"greenhouse:lucidbots": 28,
+"greenhouse:lucidbots": 29,
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
 "greenhouse:udemy": 152,
@@ -5858,23 +5858,23 @@
 "last_digest": 1797001391,
 "last_run": {
 "boards": 914,
-"duration_s": 201.7,
+"duration_s": 187.0,
 "errors": {
-"0": 51,
-"429": 316
+"0": 105,
+"429": 271
 },
 "excluded_citizen_only": 0,
-"failed": 367,
-"immediate": 1,
-"interns": 3925,
-"jobs": 55743,
-"new_alerts": 1,
-"ok": 547,
-"ran_at": "2026-12-11 10:27 ET",
-"throttled": 367,
+"failed": 376,
+"immediate": 2,
+"interns": 3821,
+"jobs": 54893,
+"new_alerts": 2,
+"ok": 538,
+"ran_at": "2026-12-11 10:43 ET",
+"throttled": 376,
 "top_boards": 407,
-"top_ok": 358,
-"tracked_intern_postings": 25094
+"top_ok": 365,
+"tracked_intern_postings": 25107
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7356,6 +7356,7 @@
 "ge vernova|engineering ge grid vernova": 1796911640,
 "ge vernova|engineering manufacturing": 1796847757,
 "ge vernova|gas ge greenville manufacturing power vernova": 1796859814,
+"ge vernova|ge hitachi licensing nuclear vernova": 1797003793,
 "ge vernova|ge lean materials vernova": 1796713056,
 "ge vernova|ge licensing team vernova": 1796824282,
 "ge vernova|ge manufacturing nuclear vernova": 1796057066,
@@ -8495,7 +8496,7 @@
 "moog|engineering systems": 1796697135,
 "moog|manufacturing": 1796154318,
 "moog|systems test": 1796951604,
-"morgan stanley|": 1796916180,
+"morgan stanley|": 1797003793,
 "morgan street|security": 1796867566,
 "morningstar|": 1796156081,
 "morningstar|design": 1796151949,
@@ -10374,5 +10375,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 794
+"sweep_n": 795
 }
