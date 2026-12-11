@@ -5821,7 +5821,7 @@
 "greenhouse:cribl": 22,
 "greenhouse:drivewealth": 7,
 "greenhouse:hankooktireamericacorp": 30,
-"greenhouse:lucidbots": 26,
+"greenhouse:lucidbots": 27,
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
 "greenhouse:udemy": 152,
@@ -5855,27 +5855,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796996084,
+"last_digest": 1797001391,
 "last_run": {
-"boards": 916,
-"duration_s": 184.1,
+"boards": 4916,
+"duration_s": 393.1,
 "errors": {
-"0": 46,
+"0": 19,
 "404": 1,
-"429": 304
+"429": 907
 },
-"excluded_citizen_only": 1,
-"failed": 351,
+"excluded_citizen_only": 0,
+"failed": 927,
 "immediate": 0,
-"interns": 3988,
-"jobs": 56592,
-"new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-11 09:59 ET",
-"throttled": 350,
-"top_boards": 408,
-"top_ok": 374,
-"tracked_intern_postings": 25074
+"interns": 9256,
+"jobs": 182900,
+"new_alerts": 3,
+"ok": 3989,
+"ran_at": "2026-12-11 10:03 ET",
+"throttled": 926,
+"top_boards": 407,
+"top_ok": 377,
+"tracked_intern_postings": 25081
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7368,6 +7368,7 @@
 "gelbergroup|graduation infrastructure part school time year": 1796507293,
 "gelber|graduation infrastructure part school time year": 1796414405,
 "genentech|agentic ai discovery drug": 1796946239,
+"genentech|agents design prescient reasoning scientific": 1797001391,
 "genentech|ai aibt biology clinical translation": 1796924123,
 "genentech|ai aibt biology systems translation": 1796304764,
 "genentech|ai aibt biology translation": 1796934458,
@@ -8713,6 +8714,7 @@
 "northwestern medicine|assistant hospital memorial northwestern physician pre program undergraduate": 1797000848,
 "northwestern medicine|information services": 1796248580,
 "northwestern medicine|med pre program undergraduate": 1797000848,
+"northwestern medicine|pre program psychology undergraduate": 1797001391,
 "nosearch|analyst associate conversion hester product": 1796938595,
 "nov|engineering gas industry oil": 1796144102,
 "nrel|5g cyber graduate research security undergraduate": 1796100942,
@@ -9958,7 +9960,7 @@
 "tranetechnologies|controls technician": 1796833904,
 "tranetechnologies|design mechanical": 1796835666,
 "tranetechnologies|electronics technician": 1796159412,
-"tranetechnologies|engineering": 1796420476,
+"tranetechnologies|engineering": 1797001391,
 "tranetechnologies|engineering quality": 1796948879,
 "tranetechnologies|equipment sales technical": 1796931634,
 "tranetechnologies|excellence operational": 1796931634,
@@ -10368,5 +10370,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 792
+"sweep_n": 793
 }
