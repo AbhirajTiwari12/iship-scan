@@ -94485,5 +94485,43 @@
 "source": "oracle",
 "id": "or:ebwb:CX:12917",
 "_ts": 1797005737
+},
+{
+"role_title": "Intern, Manufacturing/Industrial Engineering",
+"company": "Moog",
+"posted_at": "2026-12-11 11:18 ET (first seen)",
+"link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Manufacturing-Industrial_R-26-21965",
+"detected_at": "2026-12-11 11:18 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Other Eng",
+"location": "Buffalo, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 52,
+"source": "workday",
+"id": "wd:moog:moog_external_career_site:R-26-21965",
+"_ts": 1797005935
+},
+{
+"role_title": "Intern, Facilities Engineering",
+"company": "Moog",
+"posted_at": "2026-12-11 11:18 ET (first seen)",
+"link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Salt-Lake-City-UT/Intern--Facilities-Engineering_R-26-21781",
+"detected_at": "2026-12-11 11:18 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Other Eng",
+"location": "Salt Lake City, UT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 52,
+"source": "workday",
+"id": "wd:moog:moog_external_career_site:R-26-21781",
+"_ts": 1797005935
 }
 ]

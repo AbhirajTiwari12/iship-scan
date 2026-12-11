@@ -5858,23 +5858,23 @@
 "last_digest": 1797001391,
 "last_run": {
 "boards": 914,
-"duration_s": 193.0,
+"duration_s": 195.2,
 "errors": {
-"0": 308,
-"429": 46
+"0": 326,
+"429": 39
 },
 "excluded_citizen_only": 0,
-"failed": 354,
-"immediate": 1,
-"interns": 2318,
-"jobs": 53928,
-"new_alerts": 1,
-"ok": 560,
-"ran_at": "2026-12-11 11:15 ET",
-"throttled": 354,
+"failed": 365,
+"immediate": 0,
+"interns": 2257,
+"jobs": 53384,
+"new_alerts": 2,
+"ok": 549,
+"ran_at": "2026-12-11 11:18 ET",
+"throttled": 365,
 "top_boards": 407,
-"top_ok": 402,
-"tracked_intern_postings": 25150
+"top_ok": 385,
+"tracked_intern_postings": 25152
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8494,8 +8494,8 @@
 "moog|design engineering": 1796951604,
 "moog|ehs": 1796400284,
 "moog|electrical engineering": 1796861099,
-"moog|engineering facilities": 1797005539,
-"moog|engineering industrial manufacturing": 1797005539,
+"moog|engineering facilities": 1797005935,
+"moog|engineering industrial manufacturing": 1797005935,
 "moog|engineering manufacturing": 1796142977,
 "moog|engineering product": 1796861099,
 "moog|engineering project": 1796331405,
