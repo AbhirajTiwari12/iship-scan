@@ -96651,5 +96651,43 @@
 "source": "smartrecruiters",
 "id": "sr:NorthwesternMedicine:744000166739229",
 "_ts": 1797023330
+},
+{
+"role_title": "Internship-EUV Software Engineer",
+"company": "ASML",
+"posted_at": "2026-12-11 16:14 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439",
+"detected_at": "2026-12-11 16:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "San Diego, CA, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00359439",
+"_ts": 1797023658
+},
+{
+"role_title": "UX Designer Intern",
+"company": "Cboe",
+"posted_at": "2026-12-11 16:14 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-cboe-external-career-cboe-R-4654?s=gh-internships-2027",
+"detected_at": "2026-12-11 16:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Chicago, IL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-cboe-external-career-cboe-R-4654",
+"_ts": 1797023658
 }
 ]
