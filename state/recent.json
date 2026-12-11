@@ -96955,5 +96955,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/ashby-antares-47ed8dfd-130d-4b5c-9e08-52b0152022c1",
 "_ts": 1797025379
+},
+{
+"role_title": "UX Designer Intern",
+"company": "Cboe",
+"posted_at": "2026-12-11 16:46 ET (first seen)",
+"link": "https://cboe.wd1.myworkdayjobs.com/External_Career_CBOE/job/Chicago-IL/Software-Engineer-Intern_R-4654",
+"detected_at": "2026-12-11 16:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:cboe:External_Career_CBOE:R-4654",
+"_ts": 1797025610
+},
+{
+"role_title": "Full-Time Internship - Customs Brokerage",
+"company": "Expeditors",
+"posted_at": "2026-12-11 16:48 ET",
+"link": "https://jobs.smartrecruiters.com/Expeditors/744000166745109",
+"detected_at": "2026-12-11 16:46 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Hawthorne, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:Expeditors:744000166745109",
+"_ts": 1797025610
 }
 ]

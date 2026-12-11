@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797022937,
 "last_run": {
-"boards": 914,
-"duration_s": 215.3,
+"boards": 4915,
+"duration_s": 294.1,
 "errors": {
-"0": 43,
-"429": 325
+"0": 33,
+"429": 889
 },
 "excluded_citizen_only": 0,
-"failed": 368,
-"immediate": 2,
-"interns": 3825,
-"jobs": 55819,
-"new_alerts": 3,
-"ok": 546,
-"ran_at": "2026-12-11 16:42 ET",
-"throttled": 368,
+"failed": 922,
+"immediate": 1,
+"interns": 9157,
+"jobs": 182961,
+"new_alerts": 2,
+"ok": 3993,
+"ran_at": "2026-12-11 16:46 ET",
+"throttled": 922,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 25466
+"top_ok": 361,
+"tracked_intern_postings": 25468
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6794,7 +6794,7 @@
 "caterpillar|information technology": 1796067225,
 "caterpillar|recruitment": 1796198495,
 "caterpillar|software": 1796198495,
-"cboe|designer ux": 1797023658,
+"cboe|designer ux": 1797025610,
 "cboe|equities program rotational": 1796768302,
 "ccc intelligent solutions|security": 1796437931,
 "cccis|security": 1796507293,
@@ -7237,6 +7237,7 @@
 "expedia|career college discovery north program seattle": 1796058348,
 "expeditors|5pm 8am senior sun thur": 1796237149,
 "expeditors|air export full time": 1797019907,
+"expeditors|brokerage customs full time": 1797025610,
 "expeditors|senior": 1796596857,
 "exp|mechanical": 1796420032,
 "external dennis jobs|designer production systems": 1796867566,
@@ -10501,5 +10502,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 820
+"sweep_n": 821
 }
