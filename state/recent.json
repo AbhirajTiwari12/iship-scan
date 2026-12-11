@@ -95587,5 +95587,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-jll-jllcareers-REQ553351",
 "_ts": 1797014551
+},
+{
+"role_title": "Electrical Engineering Intern",
+"company": "Atoms",
+"posted_at": "2026-12-11 13:52 ET",
+"link": "https://job-boards.greenhouse.io/atoms/jobs/8980582002",
+"detected_at": "2026-12-11 13:53 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "EE/ECE",
+"location": "San Francisco, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "greenhouse",
+"id": "gh:atoms:8980582002",
+"_ts": 1797015183
+},
+{
+"role_title": "Application Developer Internship",
+"company": "APEX Analytix",
+"posted_at": "2026-12-11 13:53 ET (first seen)",
+"link": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a",
+"detected_at": "2026-12-11 13:53 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Greensboro, NC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "rippling",
+"id": "rp:apexanalytix-careers:e3635442-1882-49d9-b0d3-b8343a7c062a",
+"_ts": 1797015183
 }
 ]
