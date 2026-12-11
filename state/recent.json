@@ -95131,5 +95131,24 @@
 "source": "smartrecruiters",
 "id": "sr:Ramboll3:744000166709359",
 "_ts": 1797010042
+},
+{
+"role_title": "GE Aerospace Research - 2027 Internship:  Power Controls & Systems",
+"company": "GE Aerospace",
+"posted_at": "2026-12-11 12:32 ET (first seen)",
+"link": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Niskayuna/GE-Aerospace-Research---2027-Internship---Power-Controls---Systems_R5044534-1",
+"detected_at": "2026-12-11 12:32 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Embedded/Firmware",
+"location": "Niskayuna",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:geaerospace:ge_externalsite:R5044534",
+"_ts": 1797010374
 }
 ]
