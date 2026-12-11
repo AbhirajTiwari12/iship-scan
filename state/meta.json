@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797022937,
 "last_run": {
-"boards": 914,
-"duration_s": 187.8,
+"boards": 5108,
+"duration_s": 313.7,
 "errors": {
-"0": 53,
-"429": 310
+"0": 27,
+"429": 1028
 },
-"excluded_citizen_only": 0,
-"failed": 363,
-"immediate": 0,
-"interns": 3821,
-"jobs": 56016,
-"new_alerts": 1,
-"ok": 551,
-"ran_at": "2026-12-11 16:34 ET",
-"throttled": 363,
+"excluded_citizen_only": 1,
+"failed": 1055,
+"immediate": 1,
+"interns": 9222,
+"jobs": 184072,
+"new_alerts": 2,
+"ok": 4053,
+"ran_at": "2026-12-11 16:37 ET",
+"throttled": 1055,
 "top_boards": 407,
-"top_ok": 358,
-"tracked_intern_postings": 25458
+"top_ok": 370,
+"tracked_intern_postings": 25462
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6847,6 +6847,7 @@
 "cerebras|engineer system": 1796836046,
 "cerebras|integrity power signal": 1796859104,
 "cerebras|pi si": 1796836046,
+"cesiumastro|gnc": 1797025061,
 "chanel|january merchandising start visual": 1796053909,
 "chanel|merchandising visual": 1796831534,
 "chanel|vm": 1796028939,
@@ -7203,6 +7204,7 @@
 "epri|analytics data energy science student supply": 1796801702,
 "epri|cyber energy operational ot security student supply technology": 1796963518,
 "equifax|agentic developer": 1796071012,
+"equifax|agentic developer rpa": 1797025061,
 "equifax|analyst billing": 1796694924,
 "equifax|engineer process": 1796068667,
 "erac|management product": 1796084464,
@@ -9690,7 +9692,7 @@
 "snorkel ai|benchmarks open red research team": 1796088735,
 "snorkel ai|research": 1796178661,
 "snorkel ai|research rl": 1796169894,
-"socotec|construction engineering materials technician": 1797023330,
+"socotec|construction engineering materials technician": 1797025061,
 "solar turbines|engineering": 1796411618,
 "solidigm|ai engineer software": 1796314932,
 "solidigm|competitive intelligence undergraduate": 1796161077,
@@ -10497,5 +10499,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 819
+"sweep_n": 820
 }
