@@ -94884,5 +94884,43 @@
 "source": "greenhouse",
 "id": "gh:woolpert:4507306009",
 "_ts": 1797008355
+},
+{
+"role_title": "Flight Software Intern Summer 2027",
+"company": "Rocket Lab USA",
+"posted_at": "2026-12-11 12:04 ET",
+"link": "https://job-boards.greenhouse.io/rocketlab/jobs/8232634003",
+"detected_at": "2026-12-11 12:05 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Embedded/Firmware",
+"location": "Long Beach, CA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 94,
+"source": "greenhouse",
+"id": "gh:rocketlab:8232634003",
+"_ts": 1797008747
+},
+{
+"role_title": "Internship - Manufacturing & Engineering Associate",
+"company": "General Mills",
+"posted_at": "2026-12-11 12:05 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-genmills-gmi-external-careers-10128707?s=gh-internships-2027",
+"detected_at": "2026-12-11 12:05 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Belvidere, IL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-genmills-gmi-external-careers-10128707",
+"_ts": 1797008747
 }
 ]
