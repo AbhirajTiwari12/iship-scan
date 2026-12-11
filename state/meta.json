@@ -5820,14 +5820,14 @@
 "greenhouse:auctane": 33,
 "greenhouse:cribl": 22,
 "greenhouse:drivewealth": 7,
-"greenhouse:hankooktireamericacorp": 26,
+"greenhouse:hankooktireamericacorp": 27,
 "greenhouse:lucidbots": 26,
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
 "greenhouse:udemy": 152,
 "greenhouse:xai": 160,
 "lever:3pillarglobal": 10,
-"lever:gravie": 9,
+"lever:gravie": 10,
 "rippling:duku-ai": 10,
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 914,
-"duration_s": 185.5,
+"boards": 5109,
+"duration_s": 308.8,
 "errors": {
-"0": 269,
-"429": 112
+"0": 45,
+"404": 1,
+"429": 1033
 },
 "excluded_citizen_only": 0,
-"failed": 381,
+"failed": 1079,
 "immediate": 0,
-"interns": 2231,
-"jobs": 52906,
-"new_alerts": 0,
-"ok": 533,
-"ran_at": "2026-12-11 05:41 ET",
-"throttled": 381,
+"interns": 9375,
+"jobs": 183474,
+"new_alerts": 1,
+"ok": 4030,
+"ran_at": "2026-12-11 06:02 ET",
+"throttled": 1078,
 "top_boards": 407,
-"top_ok": 380,
-"tracked_intern_postings": 24922
+"top_ok": 351,
+"tracked_intern_postings": 24925
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10072,7 +10073,7 @@
 "veolia|": 1796693761,
 "veolia|apprentice field representative service": 1796075264,
 "veolia|assemblies engineering": 1796349603,
-"veolia|assistant marcom nordics student": 1796657833,
+"veolia|assistant marcom nordics student": 1796986936,
 "veolia|competitive intelligence market": 1796152669,
 "veolia|coordination de en et fleet flotte gestion management stagiaire": 1796660044,
 "veolia|coordinator part process time": 1796762877,
@@ -10323,5 +10324,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 774
+"sweep_n": 776
 }

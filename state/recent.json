@@ -93003,5 +93003,24 @@
 "source": "workday",
 "id": "wd:lego:LEGO_External:Shanghai",
 "_ts": 1796985353
+},
+{
+"role_title": "Student Assistant, MarCom Nordics",
+"company": "Veolia",
+"posted_at": "2026-12-11 06:04 ET",
+"link": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000166629809",
+"detected_at": "2026-12-11 06:02 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Gladsaxe, DK",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:VeoliaEnvironnementSA:744000166629809",
+"_ts": 1796986936
 }
 ]
