@@ -96024,5 +96024,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-aero-external-R017285",
 "_ts": 1797017654
+},
+{
+"role_title": "2027 Summer Intern - Biochemical and Cellular Pharmacology",
+"company": "Genentech",
+"posted_at": "2026-12-11 14:40 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Biochemical-and-Cellular-Pharmacology_202612-131209",
+"detected_at": "2026-12-11 14:40 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "South San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202612-131209",
+"_ts": 1797018047
+},
+{
+"role_title": "2027 Summer Intern - CS-CoE CBM-Ophthamology",
+"company": "Genentech",
+"posted_at": "2026-12-11 14:40 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CS-CoE-CBM-Ophthamology_202612-131033-1",
+"detected_at": "2026-12-11 14:40 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "South San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202612-131033",
+"_ts": 1797018047
 }
 ]

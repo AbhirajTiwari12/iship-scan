@@ -5807,11 +5807,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 141,
-"ashby:context": 13,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 143,
+"ashby:context": 14,
 "ashby:cursor": 171,
 "ashby:lendable": 19,
-"ashby:limble": 34,
+"ashby:limble": 35,
 "ashby:parabola-io": 14,
 "ashby:the-robotics-company": 32,
 "greenhouse:abnormalsecurity": 27,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1797017459,
 "last_run": {
-"boards": 915,
-"duration_s": 197.4,
+"boards": 5111,
+"duration_s": 305.7,
 "errors": {
-"0": 53,
-"404": 1,
-"429": 319
+"0": 34,
+"404": 3,
+"429": 1071
 },
 "excluded_citizen_only": 0,
-"failed": 373,
-"immediate": 2,
-"interns": 3814,
-"jobs": 55719,
+"failed": 1108,
+"immediate": 0,
+"interns": 9198,
+"jobs": 182230,
 "new_alerts": 2,
-"ok": 542,
-"ran_at": "2026-12-11 14:34 ET",
-"throttled": 372,
+"ok": 4003,
+"ran_at": "2026-12-11 14:40 ET",
+"throttled": 1105,
 "top_boards": 407,
-"top_ok": 354,
-"tracked_intern_postings": 25333
+"top_ok": 366,
+"tracked_intern_postings": 25344
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7416,8 +7416,10 @@
 "genentech|analytical development digital pharmaceutical sciences technical": 1796846200,
 "genentech|banking bioprocess cell culture development operations pharma technical": 1796841930,
 "genentech|bioanalytical sciences": 1796285946,
+"genentech|biochemical cellular pharmacology": 1797018047,
 "genentech|biology cbm computational immunology medicine": 1796951820,
 "genentech|cardiovascular diseases metabolic modeling pharmacodynamics pharmacokinetics qsp renal tpkpd translational": 1796437091,
+"genentech|cbm coe cs ophthamology": 1797018047,
 "genentech|cell development gene pharma process technical therapy": 1797004886,
 "genentech|cell development gene pharma technical therapy": 1796855880,
 "genentech|computer development engineering focus pharma science technical": 1797010042,
@@ -10458,5 +10460,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 811
+"sweep_n": 812
 }
