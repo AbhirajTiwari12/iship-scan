@@ -92908,5 +92908,24 @@
 "source": "workday",
 "id": "wd:danaher:DanaherJobs:R1322362",
 "_ts": 1796984721
+},
+{
+"role_title": "Intern",
+"company": "Danaher",
+"posted_at": "2026-12-11 05:28 ET (first seen)",
+"link": "https://danaher.wd1.myworkdayjobs.com/danaherjobs/job/FRA---Marseille-Cedex---Multiple-OpCo/Intern_R1322362",
+"detected_at": "2026-12-11 05:28 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "FRA - Marseille Cedex - Multiple OpCo",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:danaher:danaherjobs:R1322362",
+"_ts": 1796984927
 }
 ]
