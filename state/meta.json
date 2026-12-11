@@ -5812,7 +5812,7 @@
 "ashby:cursor": 171,
 "ashby:lendable": 15,
 "ashby:limble": 32,
-"ashby:parabola-io": 10,
+"ashby:parabola-io": 11,
 "ashby:the-robotics-company": 32,
 "greenhouse:abnormalsecurity": 27,
 "greenhouse:amca": 23,
@@ -5828,7 +5828,7 @@
 "greenhouse:xai": 160,
 "lever:3pillarglobal": 10,
 "lever:gravie": 6,
-"rippling:duku-ai": 9,
+"rippling:duku-ai": 10,
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 916,
-"duration_s": 195.4,
+"boards": 914,
+"duration_s": 213.4,
 "errors": {
-"0": 20,
-"429": 312
+"0": 50,
+"429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 332,
-"immediate": 1,
-"interns": 4049,
-"jobs": 57224,
+"failed": 364,
+"immediate": 0,
+"interns": 3930,
+"jobs": 55992,
 "new_alerts": 1,
-"ok": 584,
-"ran_at": "2026-12-11 03:43 ET",
-"throttled": 332,
+"ok": 550,
+"ran_at": "2026-12-11 04:10 ET",
+"throttled": 364,
 "top_boards": 407,
-"top_ok": 380,
-"tracked_intern_postings": 24867
+"top_ok": 361,
+"tracked_intern_postings": 24873
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5912,6 +5912,7 @@
 "abbvie|drug operations pilot plant product technical": 1796832070,
 "abbvie|external oversight partner rdqa": 1796693761,
 "abbvie|genomic medicine phd": 1796246386,
+"abbvie|immunology product specialist": 1796980219,
 "abbvie|masters neurobehavioral pharmacology safety": 1796668672,
 "abbvie|materials science tissue": 1796070605,
 "abb|": 1796754765,
@@ -10316,5 +10317,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 766
+"sweep_n": 768
 }
