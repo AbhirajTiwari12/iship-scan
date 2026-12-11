@@ -90818,5 +90818,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-guidehouse-external-44923",
 "_ts": 1796954492
+},
+{
+"role_title": "2027 Intern - Design Program Manager",
+"company": "Adobe",
+"posted_at": "2026-12-10 21:08 ET (first seen)",
+"link": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Program-Manager_R173614",
+"detected_at": "2026-12-10 21:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:adobe:external_experienced:R173614",
+"_ts": 1796954887
 }
 ]
