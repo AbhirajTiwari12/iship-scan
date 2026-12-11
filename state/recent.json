@@ -94808,5 +94808,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:90d5a843-34f1-46a2-a189-55a67e3d860a",
 "_ts": 1797007255
+},
+{
+"role_title": "Customer Engagement Intern",
+"company": "AstraZeneca",
+"posted_at": "2026-12-11 11:47 ET (first seen)",
+"link": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Customer-Engagement-Intern_R-266417",
+"detected_at": "2026-12-11 11:47 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "US - Wilmington - DE",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:astrazeneca:Careers:R-266417",
+"_ts": 1797007659
 }
 ]

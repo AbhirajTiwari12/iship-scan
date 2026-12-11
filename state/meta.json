@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797006862,
 "last_run": {
-"boards": 914,
-"duration_s": 203.9,
+"boards": 5108,
+"duration_s": 296.5,
 "errors": {
-"0": 51,
-"429": 309
+"0": 27,
+"429": 1037
 },
 "excluded_citizen_only": 0,
-"failed": 360,
+"failed": 1064,
 "immediate": 0,
-"interns": 3923,
-"jobs": 56025,
+"interns": 9410,
+"jobs": 184151,
 "new_alerts": 1,
-"ok": 554,
-"ran_at": "2026-12-11 11:40 ET",
-"throttled": 360,
+"ok": 4044,
+"ran_at": "2026-12-11 11:47 ET",
+"throttled": 1064,
 "top_boards": 407,
-"top_ok": 372,
-"tracked_intern_postings": 25184
+"top_ok": 369,
+"tracked_intern_postings": 25191
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6310,6 +6310,7 @@
 "astrazeneca|compliance quality training": 1796156081,
 "astrazeneca|contract operations": 1796849593,
 "astrazeneca|coppell internships tx undergraduate": 1796405901,
+"astrazeneca|customer engagement": 1797007659,
 "astrazeneca|de internships newark": 1796407709,
 "astrazeneca|discovery doctoral level oncology targeted": 1796831328,
 "astrazeneca|discovery oncology targeted undergraduate": 1796759442,
@@ -10396,5 +10397,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 799
+"sweep_n": 800
 }
