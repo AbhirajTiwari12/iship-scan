@@ -97829,5 +97829,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:7d30bb9c-bc4c-4c83-b641-ab37fee643a1",
 "_ts": 1797031911
+},
+{
+"role_title": "Electrical Engineering Intern",
+"company": "Base Power",
+"posted_at": "2026-12-11 18:32 ET",
+"link": "https://jobs.ashbyhq.com/base-power/5b89ac7c-732a-460a-bf28-ed729ee057af",
+"detected_at": "2026-12-11 18:41 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "EE/ECE",
+"location": "San Carlos, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "ashby",
+"id": "ab:base-power:5b89ac7c-732a-460a-bf28-ed729ee057af",
+"_ts": 1797032471
 }
 ]

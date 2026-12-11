@@ -5828,6 +5828,7 @@
 "greenhouse:xai": 175,
 "lever:3pillarglobal": 10,
 "lever:gravie": 10,
+"oracle:jpmc.fa.oraclecloud.com|CX_1001": 1,
 "rippling:duku-ai": 10,
 "workable:twgai": 27,
 "workday:23andme|wd5|23": 6,
@@ -5857,24 +5858,25 @@
 "fails_v": 2,
 "last_digest": 1797028318,
 "last_run": {
-"boards": 914,
-"duration_s": 201.5,
+"boards": 4916,
+"duration_s": 316.1,
 "errors": {
-"0": 36,
-"429": 316
+"0": 22,
+"403": 1,
+"429": 866
 },
 "excluded_citizen_only": 0,
-"failed": 352,
+"failed": 889,
 "immediate": 0,
-"interns": 3895,
-"jobs": 56472,
-"new_alerts": 0,
-"ok": 562,
-"ran_at": "2026-12-11 18:37 ET",
-"throttled": 352,
+"interns": 9277,
+"jobs": 183580,
+"new_alerts": 1,
+"ok": 4027,
+"ran_at": "2026-12-11 18:41 ET",
+"throttled": 888,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 25565
+"top_ok": 373,
+"tracked_intern_postings": 25567
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6463,6 +6465,7 @@
 "barr|civil engineer hybrid": 1796159412,
 "barr|engineer hybrid structural": 1796738812,
 "base power|developer quantitative": 1796786933,
+"base power|electrical engineering": 1797032471,
 "base power|embedded engineering software": 1796786933,
 "base power|engineering hardware": 1797031911,
 "base power|engineering industrialization supplier": 1796745329,
@@ -10545,5 +10548,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 828
+"sweep_n": 829
 }
