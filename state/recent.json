@@ -93212,5 +93212,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:6f447642-ee1c-4555-959c-ac12be73db57",
 "_ts": 1796987248
+},
+{
+"role_title": "Software QA Intern",
+"company": "VITALL",
+"posted_at": "2026-12-09 23:32 ET",
+"link": "https://go.vansh.nyc/1Y0",
+"detected_at": "2026-12-11 06:14 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Remote | Canada | Toronto, Canada",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:26307248-c09c-41b3-831d-9e9fbfcb9abc",
+"_ts": 1796987651
 }
 ]

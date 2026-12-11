@@ -5820,7 +5820,7 @@
 "greenhouse:auctane": 33,
 "greenhouse:cribl": 22,
 "greenhouse:drivewealth": 7,
-"greenhouse:hankooktireamericacorp": 27,
+"greenhouse:hankooktireamericacorp": 28,
 "greenhouse:lucidbots": 26,
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 914,
-"duration_s": 184.7,
+"boards": 4917,
+"duration_s": 280.5,
 "errors": {
-"0": 50,
-"429": 318
+"0": 30,
+"404": 1,
+"429": 905
 },
 "excluded_citizen_only": 0,
-"failed": 368,
+"failed": 936,
 "immediate": 0,
-"interns": 3930,
-"jobs": 55861,
-"new_alerts": 0,
-"ok": 546,
-"ran_at": "2026-12-11 06:10 ET",
-"throttled": 368,
+"interns": 9234,
+"jobs": 182436,
+"new_alerts": 1,
+"ok": 3981,
+"ran_at": "2026-12-11 06:14 ET",
+"throttled": 935,
 "top_boards": 407,
-"top_ok": 359,
-"tracked_intern_postings": 24936
+"top_ok": 366,
+"tracked_intern_postings": 24939
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10149,6 +10150,7 @@
 "visa|engineering network security": 1796148187,
 "vistra|": 1796662982,
 "vistra|undergraduate": 1796662982,
+"vitall|qa software": 1796987651,
 "vizient|commit program purchased services": 1796058959,
 "voya financial|finance strategy technology": 1796319013,
 "w j deutsch and sons|cybersecurity": 1796415094,
@@ -10333,5 +10335,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 776
+"sweep_n": 777
 }
