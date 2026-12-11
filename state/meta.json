@@ -5828,6 +5828,7 @@
 "greenhouse:xai": 175,
 "lever:3pillarglobal": 10,
 "lever:gravie": 10,
+"oracle:jpmc.fa.oraclecloud.com|CX_1001": 2,
 "rippling:duku-ai": 10,
 "workable:twgai": 27,
 "workday:23andme|wd5|23": 6,
@@ -5857,24 +5858,25 @@
 "fails_v": 2,
 "last_digest": 1797028318,
 "last_run": {
-"boards": 4915,
-"duration_s": 274.7,
+"boards": 914,
+"duration_s": 199.5,
 "errors": {
-"0": 35,
-"429": 868
+"0": 51,
+"302": 1,
+"429": 304
 },
 "excluded_citizen_only": 0,
-"failed": 903,
-"immediate": 0,
-"interns": 9189,
-"jobs": 183294,
-"new_alerts": 3,
-"ok": 4012,
-"ran_at": "2026-12-11 17:43 ET",
-"throttled": 903,
+"failed": 356,
+"immediate": 1,
+"interns": 3814,
+"jobs": 56114,
+"new_alerts": 1,
+"ok": 558,
+"ran_at": "2026-12-11 18:05 ET",
+"throttled": 355,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 25514
+"top_ok": 365,
+"tracked_intern_postings": 25520
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7408,6 +7410,7 @@
 "ge vernova|11 3 analyst category decarbonization sbti scope": 1796859814,
 "ge vernova|advanced coating fellow ge materials modeling research vernova": 1796085611,
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
+"ge vernova|advisor field ge technical vernova": 1797030341,
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
 "ge vernova|application consulting engineer": 1796393550,
 "ge vernova|conversion engineering power storage": 1797022211,
@@ -10523,5 +10526,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 825
+"sweep_n": 826
 }
