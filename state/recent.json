@@ -90723,5 +90723,24 @@
 "source": "workday",
 "id": "wd:nvidia:NVIDIAExternalCareerSite:JR2030956",
 "_ts": 1796952170
+},
+{
+"role_title": "GE Vernova GridOS  Software Test Engineer - Intern - Summer 2027",
+"company": "GE Vernova",
+"posted_at": "2026-12-10 20:31 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Atlanta/GE-Vernova-GridOS--Software-Test-Engineer---Intern---Summer-2027_R5049907-2",
+"detected_at": "2026-12-10 20:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Hardware/Chips",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:R5049907",
+"_ts": 1796952677
 }
 ]
