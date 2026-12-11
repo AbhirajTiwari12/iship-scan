@@ -90989,5 +90989,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21442",
 "_ts": 1796956236
+},
+{
+"role_title": "Software Engineer Intern - Enterprise AI",
+"company": "Planet Labs",
+"posted_at": "2026-12-10 20:14 ET",
+"link": "https://job-boards.greenhouse.io/planetlabs/jobs/8448489",
+"detected_at": "2026-12-10 21:33 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "SF",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "feed:simplify",
+"id": "fd:simplify:fddb03c4-5ab3-4b23-9752-167fada38094",
+"_ts": 1796956438
 }
 ]

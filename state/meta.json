@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 131,
 "ashby:context": 11,
-"ashby:cursor": 164,
+"ashby:cursor": 165,
 "ashby:lendable": 15,
 "ashby:limble": 32,
 "ashby:parabola-io": 10,
@@ -5858,24 +5858,24 @@
 "last_digest": 1796949194,
 "last_run": {
 "boards": 917,
-"duration_s": 198.2,
+"duration_s": 201.1,
 "errors": {
-"0": 30,
+"0": 48,
 "404": 1,
-"429": 318
+"429": 309
 },
 "excluded_citizen_only": 0,
-"failed": 349,
-"immediate": 7,
-"interns": 3847,
-"jobs": 56379,
-"new_alerts": 7,
-"ok": 568,
-"ran_at": "2026-12-10 21:30 ET",
-"throttled": 348,
+"failed": 358,
+"immediate": 1,
+"interns": 3843,
+"jobs": 56058,
+"new_alerts": 1,
+"ok": 559,
+"ran_at": "2026-12-10 21:33 ET",
+"throttled": 357,
 "top_boards": 408,
-"top_ok": 376,
-"tracked_intern_postings": 24561
+"top_ok": 363,
+"tracked_intern_postings": 24569
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8788,6 +8788,7 @@
 "pinterest|ai enablement engineer software": 1796663483,
 "pinterest|engineer software": 1796693761,
 "planate management|fl it operations orlando": 1796661254,
+"planet labs|ai engineer enterprise software": 1796956438,
 "planet labs|engineer spacecraft systems": 1796798912,
 "planet|ai engineer enterprise software": 1796951820,
 "planet|engineer spacecraft systems": 1796770521,
