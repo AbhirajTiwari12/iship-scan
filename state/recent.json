@@ -90742,5 +90742,43 @@
 "source": "workday",
 "id": "wd:gevernova:vernova_externalsite:R5049907",
 "_ts": 1796952677
+},
+{
+"role_title": "Cloud Developer Intern",
+"company": "Hewlett Packard Enterprise",
+"posted_at": "2026-12-10 20:34 ET (first seen)",
+"link": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Cloud-Developer-Intern_1214074",
+"detected_at": "2026-12-10 20:34 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Sunnyvale, California, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:hpe:jobsathpe:1214074",
+"_ts": 1796952873
+},
+{
+"role_title": "Automation Engineering Intern",
+"company": "Hewlett Packard Enterprise",
+"posted_at": "2026-12-10 20:34 ET (first seen)",
+"link": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Automation-Engineering-Intern_1213075",
+"detected_at": "2026-12-10 20:34 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Chippewa Falls, Wisconsin, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:hpe:jobsathpe:1213075",
+"_ts": 1796952873
 }
 ]
