@@ -5807,11 +5807,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 132,
-"ashby:context": 11,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 135,
+"ashby:context": 12,
 "ashby:cursor": 171,
 "ashby:lendable": 19,
-"ashby:limble": 32,
+"ashby:limble": 33,
 "ashby:parabola-io": 14,
 "ashby:the-robotics-company": 32,
 "greenhouse:abnormalsecurity": 27,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1797012008,
 "last_run": {
-"boards": 915,
-"duration_s": 202.5,
+"boards": 5111,
+"duration_s": 282.7,
 "errors": {
-"0": 61,
-"404": 1,
-"429": 313
+"0": 48,
+"404": 3,
+"429": 1070
 },
 "excluded_citizen_only": 0,
-"failed": 375,
+"failed": 1121,
 "immediate": 2,
-"interns": 3833,
-"jobs": 55671,
-"new_alerts": 5,
-"ok": 540,
-"ran_at": "2026-12-11 14:00 ET",
-"throttled": 374,
+"interns": 9107,
+"jobs": 182171,
+"new_alerts": 4,
+"ok": 3990,
+"ran_at": "2026-12-11 14:10 ET",
+"throttled": 1118,
 "top_boards": 407,
-"top_ok": 352,
-"tracked_intern_postings": 25300
+"top_ok": 347,
+"tracked_intern_postings": 25312
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6349,6 +6349,8 @@
 "atomic semi|engineering fab software": 1796259702,
 "atomic semi|engineering infrastructure software": 1796259702,
 "atoms|electrical engineering": 1797015183,
+"atoms|manufacturing": 1797016253,
+"atoms|mba operations strategy technical": 1797016253,
 "atsg|acquisition analytics system talent": 1796867566,
 "atsg|ai analytics atg data": 1796415094,
 "atsg|atg cybersecurity": 1796415094,
@@ -8784,7 +8786,7 @@
 "nvidia|agent ai engineer platform software": 1796985353,
 "nvidia|agent ai evaluation generation research": 1796952170,
 "nvidia|agentic ai engineer": 1796435410,
-"nvidia|agentic automation management program technical tools workflows": 1797015658,
+"nvidia|agentic automation management program technical tools workflows": 1797016253,
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
 "nvidia|ai content creation gaming management mba pc product": 1796747394,
@@ -8792,7 +8794,7 @@
 "nvidia|ai engineer inference software systems": 1796254462,
 "nvidia|ai engineering inference software systems": 1796281910,
 "nvidia|ai local manager marketing mba product": 1796730681,
-"nvidia|ai management operations program technical": 1797015658,
+"nvidia|ai management operations program technical": 1797016253,
 "nvidia|algorithm applied autonomous deep driving learning": 1796363261,
 "nvidia|algorithm deep engineering learning": 1796909419,
 "nvidia|analog circuit designer mixed rdss signal": 1796095108,
@@ -10444,5 +10446,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 809
+"sweep_n": 810
 }
