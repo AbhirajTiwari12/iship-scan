@@ -5858,23 +5858,23 @@
 "last_digest": 1796958048,
 "last_run": {
 "boards": 914,
-"duration_s": 204.8,
+"duration_s": 214.3,
 "errors": {
-"0": 247,
-"429": 112
+"0": 232,
+"429": 132
 },
 "excluded_citizen_only": 0,
-"failed": 359,
-"immediate": 1,
-"interns": 2346,
-"jobs": 53702,
-"new_alerts": 1,
-"ok": 555,
-"ran_at": "2026-12-11 05:28 ET",
-"throttled": 359,
+"failed": 364,
+"immediate": 0,
+"interns": 3771,
+"jobs": 54807,
+"new_alerts": 2,
+"ok": 550,
+"ran_at": "2026-12-11 05:32 ET",
+"throttled": 364,
 "top_boards": 407,
-"top_ok": 384,
-"tracked_intern_postings": 24910
+"top_ok": 390,
+"tracked_intern_postings": 24915
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6322,6 +6322,8 @@
 "atlantic health system|information support tech technology": 1796932740,
 "atlantic health system|laboratory medical scientist": 1796936077,
 "atlantic health system|orthopedic pediatric": 1796934458,
+"atlas copco|ai applications engineer": 1796985136,
+"atlas copco|business intelligence": 1796985136,
 "atlas copco|engineer it onsite": 1796507293,
 "atlas sp|aspire origination": 1796048238,
 "atomic semi|automation engineering software": 1796259702,

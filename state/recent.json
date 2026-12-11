@@ -92927,5 +92927,43 @@
 "source": "workday",
 "id": "wd:danaher:danaherjobs:R1322362",
 "_ts": 1796984927
+},
+{
+"role_title": "Applications Engineer Intern - AI",
+"company": "Atlas Copco Group",
+"posted_at": "2026-12-11 05:18 ET",
+"link": "https://www.jobs.atlascopcogroup.com/job/Houston-Texas-Applications-Engineer-(AI)-Intern-Texa/1455817433/?ats=successfactors",
+"detected_at": "2026-12-11 05:32 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Houston, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:77e65a94-151e-41d8-b704-d774a496fa6d",
+"_ts": 1796985136
+},
+{
+"role_title": "Business Intelligence Intern",
+"company": "Atlas Copco Group",
+"posted_at": "2026-12-11 05:18 ET",
+"link": "https://www.jobs.atlascopcogroup.com/job/Rock-Hill,-SC-Business-Intelligence-Intern-Rock-Hill,-SC-Sout/1455207933/?ats=successfactors",
+"detected_at": "2026-12-11 05:32 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Rock Hill, SC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:simplify",
+"id": "fd:simplify:521dca87-5b35-4077-9bcb-82ffe7104757",
+"_ts": 1796985136
 }
 ]
