@@ -91331,5 +91331,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/ashby-skydio-33f1f123-8cec-4e6a-b125-e8831603a62a",
 "_ts": 1796961130
+},
+{
+"role_title": "Engineering Intern (The National News Desk) (Spring 2027)",
+"company": "Sinclair",
+"posted_at": "2026-12-11",
+"link": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17765",
+"detected_at": "2026-12-10 23:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Arlington, VA, United States",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 42,
+"source": "oracle",
+"id": "or:edyy:CX_2002:17765",
+"_ts": 1796962265
 }
 ]
