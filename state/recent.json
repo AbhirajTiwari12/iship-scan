@@ -95473,5 +95473,24 @@
 "source": "workday",
 "id": "wd:spgi:SPGI_Careers:332673",
 "_ts": 1797013717
+},
+{
+"role_title": "Engineering Intern - Power Conversion and Storage Summer 2027",
+"company": "GE Vernova",
+"posted_at": "2026-12-11 13:35 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Findlay-Township/Engineering-Intern---Power-Conversion-and-Storage-Summer-2027_R5061655-2",
+"detected_at": "2026-12-11 13:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Findlay Township",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:R5061655",
+"_ts": 1797014133
 }
 ]

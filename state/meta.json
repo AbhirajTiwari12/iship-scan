@@ -5858,23 +5858,23 @@
 "last_digest": 1797012008,
 "last_run": {
 "boards": 914,
-"duration_s": 213.0,
+"duration_s": 216.8,
 "errors": {
-"0": 33,
-"429": 304
+"0": 91,
+"429": 255
 },
 "excluded_citizen_only": 1,
-"failed": 337,
+"failed": 346,
 "immediate": 1,
-"interns": 3965,
-"jobs": 57047,
+"interns": 3845,
+"jobs": 56071,
 "new_alerts": 1,
-"ok": 577,
-"ran_at": "2026-12-11 13:28 ET",
-"throttled": 337,
+"ok": 568,
+"ran_at": "2026-12-11 13:35 ET",
+"throttled": 346,
 "top_boards": 407,
-"top_ok": 384,
-"tracked_intern_postings": 25273
+"top_ok": 386,
+"tracked_intern_postings": 25275
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7361,6 +7361,7 @@
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
 "ge vernova|application consulting engineer": 1796393550,
+"ge vernova|conversion engineering power storage": 1797014133,
 "ge vernova|culture inclusion jan may to": 1796937168,
 "ge vernova|development digital program technology": 1796992963,
 "ge vernova|engineer field": 1796803012,
@@ -9397,6 +9398,7 @@
 "saab|engineering systems": 1796437931,
 "sagesure|design": 1796415094,
 "saic|aerospace engineering": 1796996810,
+"saic|ai cybersecurity soc": 1797014133,
 "saic|engineer mechanical": 1796913141,
 "saic|ii technical": 1797001193,
 "saint leo university|accessibility mentor nfws peer student worker": 1796758915,
