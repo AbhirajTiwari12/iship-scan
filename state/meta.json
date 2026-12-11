@@ -5858,23 +5858,23 @@
 "last_digest": 1796958048,
 "last_run": {
 "boards": 915,
-"duration_s": 199.8,
+"duration_s": 201.6,
 "errors": {
-"0": 50,
-"429": 310
+"0": 63,
+"429": 319
 },
-"excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 0,
-"interns": 3855,
-"jobs": 56038,
-"new_alerts": 0,
-"ok": 555,
-"ran_at": "2026-12-11 00:13 ET",
-"throttled": 360,
+"excluded_citizen_only": 2,
+"failed": 382,
+"immediate": 2,
+"interns": 3839,
+"jobs": 55293,
+"new_alerts": 6,
+"ok": 533,
+"ran_at": "2026-12-11 00:39 ET",
+"throttled": 382,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 24773
+"top_ok": 350,
+"tracked_intern_postings": 24816
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6953,6 +6953,7 @@
 "crane|quality supplier": 1796939001,
 "crawford county memorial|information it technology": 1796867566,
 "create music|studio": 1796759442,
+"cross insurance|development software": 1796967558,
 "crowdstrike|ai launch research": 1796053358,
 "crowdstrike|analytics data explorer sales": 1796382785,
 "crowdstrike|detection engineering product threat": 1796382785,
@@ -7377,6 +7378,7 @@
 "general dynamics information technology|enterprise gdit it program": 1796161077,
 "general dynamics information technology|security technical": 1796447571,
 "general dynamics mission systems|analytics data engineering": 1796267502,
+"general dynamics mission systems|application development full stack": 1796967558,
 "general dynamics mission systems|asset data enterprise management quality software": 1796224538,
 "general dynamics mission systems|automation engineering test": 1796834252,
 "general dynamics mission systems|cross crypto domain engineer software solutions": 1796830157,
@@ -7392,6 +7394,7 @@
 "general dynamics mission systems|engineer software": 1796861099,
 "general dynamics mission systems|engineer systems": 1796945665,
 "general dynamics mission systems|engineering": 1796759232,
+"general dynamics mission systems|engineering full software stack": 1796967558,
 "general dynamics mission systems|engineering manufacturing": 1796224178,
 "general dynamics mission systems|engineering software": 1796851776,
 "general dynamics mission systems|engineering software test": 1796937369,
@@ -7988,6 +7991,7 @@
 "langan engineering and environmental services|cyber security": 1796324584,
 "langan engineering and environmental services|engineering geotechnical": 1796761192,
 "langan engineering and environmental services|gis": 1796256397,
+"lanteris space|300 engineering flight software": 1796967558,
 "lanteris space|ai analytics data engineering integration quality": 1796693761,
 "lanteris space|computer flight icu integrated software unit": 1796849058,
 "lanteris space|engineering flight software": 1796849058,
@@ -8160,6 +8164,7 @@
 "m and t bank|banking business corporate program": 1796738622,
 "m and t bank|technology": 1796270595,
 "m c dean|engineer software": 1796861099,
+"m c dean|engineer software tysons va": 1796967558,
 "madison realty|analytics business": 1796745706,
 "maersk|analytics insights": 1796693761,
 "magna|ai business improvement process": 1796853458,
@@ -8988,6 +8993,7 @@
 "raveaerospace|management product": 1796782142,
 "raveaerospace|management release software": 1796782142,
 "raymond james financial|associate technology": 1796254462,
+"raytheon|1 e2d engineering software": 1796967558,
 "raytheon|advanced aiss engineering onsite technology": 1796898152,
 "raytheon|agile development engineering onsite software": 1796507293,
 "raytheon|development software": 1796088915,
@@ -9300,6 +9306,7 @@
 "sallie mae|analytics": 1796056506,
 "sallie mae|college lending management product student": 1796830711,
 "sallie mae|engineering software": 1796088915,
+"samsung ai research center|engineer knox security software": 1796967558,
 "samsung research internship|3d computational designer specialist": 1796760619,
 "samsung research internship|6g ai algorithm communication design wireless": 1796165748,
 "samsung research internship|agent ai engineer ml research security": 1796780545,
@@ -9725,6 +9732,7 @@
 "t mobile|ai engineering platform": 1796162785,
 "t mobile|chain engineering reliability site supply technology": 1796156563,
 "t mobile|data science": 1796331405,
+"t mobile|database engineering platform reliability site sre": 1796967558,
 "t mobile|deployment rf": 1796931421,
 "t mobile|engineer reliability systems": 1796331405,
 "t mobile|engineer rf": 1796877262,
@@ -10296,5 +10304,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 752
+"sweep_n": 754
 }
