@@ -5810,7 +5810,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 131,
 "ashby:context": 11,
 "ashby:cursor": 171,
-"ashby:lendable": 17,
+"ashby:lendable": 18,
 "ashby:limble": 32,
 "ashby:parabola-io": 14,
 "ashby:the-robotics-company": 32,
@@ -5819,11 +5819,11 @@
 "greenhouse:apolloio": 36,
 "greenhouse:auctane": 33,
 "greenhouse:cribl": 22,
-"greenhouse:drivewealth": 9,
+"greenhouse:drivewealth": 10,
 "greenhouse:hankooktireamericacorp": 30,
 "greenhouse:lucidbots": 30,
 "greenhouse:qgenda": 14,
-"greenhouse:shein": 42,
+"greenhouse:shein": 43,
 "greenhouse:udemy": 152,
 "greenhouse:xai": 175,
 "lever:3pillarglobal": 10,
@@ -5837,7 +5837,7 @@
 "workday:gen|wd1|careers": 15,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 114,
+"workday:gtsgbu|wd3|Careers": 117,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 29,
 "workday:liveramp|wd5|LiveRampCareers": 6,
@@ -5858,23 +5858,24 @@
 "last_digest": 1797006862,
 "last_run": {
 "boards": 915,
-"duration_s": 202.4,
+"duration_s": 196.9,
 "errors": {
-"0": 264,
-"429": 122
+"0": 54,
+"403": 1,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 386,
-"immediate": 1,
-"interns": 2257,
-"jobs": 52809,
-"new_alerts": 1,
-"ok": 529,
-"ran_at": "2026-12-11 12:39 ET",
-"throttled": 386,
+"failed": 370,
+"immediate": 0,
+"interns": 3830,
+"jobs": 55963,
+"new_alerts": 0,
+"ok": 545,
+"ran_at": "2026-12-11 12:51 ET",
+"throttled": 369,
 "top_boards": 407,
-"top_ok": 377,
-"tracked_intern_postings": 25228
+"top_ok": 356,
+"tracked_intern_postings": 25232
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10413,5 +10414,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 803
+"sweep_n": 804
 }
