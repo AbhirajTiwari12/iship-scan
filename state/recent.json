@@ -97316,5 +97316,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1052378",
 "_ts": 1797028133
+},
+{
+"role_title": "Technical Field Intern",
+"company": "Syngenta Group",
+"posted_at": "2026-12-11 17:20 ET",
+"link": "https://jobs.smartrecruiters.com/SyngentaGroup/744000166748728",
+"detected_at": "2026-12-11 17:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Saskatoon, SK, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:SyngentaGroup:744000166748728",
+"_ts": 1797028318
+},
+{
+"role_title": "Mechanical Engineering Internship - Summer 2027",
+"company": "Vital Lyfe",
+"posted_at": "2026-12-11 17:26 ET",
+"link": "https://jobs.ashbyhq.com/vital-lyfe/47fae5bd-29f1-4c67-ab09-071a34d5247a",
+"detected_at": "2026-12-11 17:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Los Angeles - Greater Area",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "ashby",
+"id": "ab:vital-lyfe:47fae5bd-29f1-4c67-ab09-071a34d5247a",
+"_ts": 1797028318
 }
 ]

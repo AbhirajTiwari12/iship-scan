@@ -5855,26 +5855,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1797022937,
+"last_digest": 1797028318,
 "last_run": {
-"boards": 914,
-"duration_s": 181.6,
+"boards": 5109,
+"duration_s": 260.4,
 "errors": {
-"0": 57,
-"429": 312
+"0": 32,
+"429": 1054
 },
 "excluded_citizen_only": 0,
-"failed": 369,
+"failed": 1086,
 "immediate": 0,
-"interns": 3834,
-"jobs": 55736,
-"new_alerts": 1,
-"ok": 545,
-"ran_at": "2026-12-11 17:28 ET",
-"throttled": 369,
+"interns": 9157,
+"jobs": 183263,
+"new_alerts": 2,
+"ok": 4023,
+"ran_at": "2026-12-11 17:31 ET",
+"throttled": 1086,
 "top_boards": 407,
-"top_ok": 356,
-"tracked_intern_postings": 25502
+"top_ok": 363,
+"tracked_intern_postings": 25504
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9902,6 +9902,7 @@
 "symbotic|end engineer front software": 1796757593,
 "symbotic|perception robot": 1796222090,
 "syngenta|breeding early stage wheat": 1796318496,
+"syngenta|field technical": 1797028318,
 "synopsys|agentic ai assisted hardware verification": 1796947619,
 "synopsys|ai d driven fpga r": 1796693761,
 "synopsys|asic design rtl soc": 1796333562,
@@ -10329,6 +10330,7 @@
 "visa|engineering network security": 1796148187,
 "vistra|": 1796662982,
 "vistra|undergraduate": 1796662982,
+"vital lyfe|engineering mechanical": 1797028318,
 "vitall|qa software": 1796987651,
 "vizient|commit program purchased services": 1796058959,
 "voya financial|finance strategy technology": 1796319013,
@@ -10518,5 +10520,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 823
+"sweep_n": 824
 }
