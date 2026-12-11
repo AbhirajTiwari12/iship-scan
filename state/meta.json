@@ -5858,23 +5858,23 @@
 "last_digest": 1797017459,
 "last_run": {
 "boards": 915,
-"duration_s": 186.8,
+"duration_s": 183.5,
 "errors": {
-"0": 49,
-"429": 322
+"0": 60,
+"429": 323
 },
 "excluded_citizen_only": 0,
-"failed": 371,
-"immediate": 7,
-"interns": 3824,
-"jobs": 55687,
-"new_alerts": 7,
-"ok": 544,
-"ran_at": "2026-12-11 15:25 ET",
-"throttled": 371,
+"failed": 383,
+"immediate": 0,
+"interns": 3784,
+"jobs": 55403,
+"new_alerts": 3,
+"ok": 532,
+"ran_at": "2026-12-11 15:28 ET",
+"throttled": 383,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 25403
+"top_ok": 355,
+"tracked_intern_postings": 25407
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6766,6 +6766,9 @@
 "cariad|engineer infrastructure optimization triage vla": 1796340908,
 "carlisle companies|analytical d r semester": 1796234959,
 "carlisle companies|building energy modeling science": 1796851450,
+"carmax|ai engineering software": 1797020932,
+"carmax|engineering hr platform software": 1797020932,
+"carmax|engineering pay platform software": 1797020932,
 "carollo engineers|engineering epic": 1796659408,
 "carpenter technology|design engineer": 1796963518,
 "carpenter technology|engineering mechanical": 1796411618,
