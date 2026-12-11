@@ -92832,5 +92832,24 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017387906",
 "_ts": 1796980219
+},
+{
+"role_title": "Application-Specific Integrated Circuit (ASIC) Engineer Intern, Project Leo",
+"company": "Amazon",
+"posted_at": "2026-12-10 19:00 ET",
+"link": "https://go.vansh.nyc/1XU",
+"detected_at": "2026-12-11 04:13 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Hardware/Chips",
+"location": "Redmond, WA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 94,
+"source": "feed:vansh",
+"id": "fd:vansh:9d6c18e1-096b-4bd8-a10b-d4762649ac8b",
+"_ts": 1796980436
 }
 ]

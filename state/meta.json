@@ -5858,23 +5858,23 @@
 "last_digest": 1796958048,
 "last_run": {
 "boards": 914,
-"duration_s": 213.4,
+"duration_s": 214.7,
 "errors": {
-"0": 50,
+"0": 42,
 "429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 364,
-"immediate": 0,
-"interns": 3930,
-"jobs": 55992,
+"failed": 356,
+"immediate": 1,
+"interns": 3980,
+"jobs": 56125,
 "new_alerts": 1,
-"ok": 550,
-"ran_at": "2026-12-11 04:10 ET",
-"throttled": 364,
+"ok": 558,
+"ran_at": "2026-12-11 04:13 ET",
+"throttled": 356,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 24873
+"top_ok": 362,
+"tracked_intern_postings": 24877
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6067,6 +6067,7 @@
 "amazon com services|application asic circut engineer integrated leo project specific": 1796957356,
 "amazon|admin engineer robotics system": 1796337675,
 "amazon|air applied design dev flight modeling prime sciences scientist test vehicle": 1796774075,
+"amazon|application asic circuit engineer integrated leo project specific": 1796980436,
 "amazon|application asic circut engineer integrated leo project specific": 1796956236,
 "amazon|applied scientist": 1796947619,
 "amazon|asic engineer": 1796772828,
