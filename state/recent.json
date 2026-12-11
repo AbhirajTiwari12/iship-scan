@@ -96727,5 +96727,24 @@
 "source": "workday",
 "id": "wd:roche:ROG-A2O-GENE:202612-131185",
 "_ts": 1797023887
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "KLA",
+"posted_at": "2026-12-11 16:24 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/Software-Engineer-Intern_2643014",
+"detected_at": "2026-12-11 16:24 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Ann Arbor, MI",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:kla:UR:2643014",
+"_ts": 1797024287
 }
 ]
