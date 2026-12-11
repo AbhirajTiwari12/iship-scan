@@ -5858,23 +5858,23 @@
 "last_digest": 1797012008,
 "last_run": {
 "boards": 914,
-"duration_s": 188.6,
+"duration_s": 198.8,
 "errors": {
-"0": 59,
-"429": 308
+"0": 62,
+"429": 314
 },
 "excluded_citizen_only": 1,
-"failed": 367,
+"failed": 376,
 "immediate": 0,
-"interns": 3881,
-"jobs": 55834,
+"interns": 3834,
+"jobs": 55514,
 "new_alerts": 0,
-"ok": 547,
-"ran_at": "2026-12-11 13:00 ET",
-"throttled": 367,
+"ok": 538,
+"ran_at": "2026-12-11 13:06 ET",
+"throttled": 376,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 25245
+"top_ok": 359,
+"tracked_intern_postings": 25246
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8541,6 +8541,7 @@
 "motorola|analyst program soc": 1796161077,
 "motorola|analyst soc": 1796165016,
 "motorola|audio engineering software": 1796936602,
+"motorola|cybersecurity engineer services software": 1797012393,
 "motorola|data program scientist": 1796335427,
 "motorola|embedded software": 1796915601,
 "motorola|engineer presales systems": 1796279284,
