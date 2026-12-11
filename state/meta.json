@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 915,
-"duration_s": 213.8,
+"boards": 5109,
+"duration_s": 385.2,
 "errors": {
-"0": 268,
-"429": 116
+"0": 15,
+"429": 1027
 },
 "excluded_citizen_only": 0,
-"failed": 384,
-"immediate": 0,
-"interns": 2230,
-"jobs": 53043,
-"new_alerts": 1,
-"ok": 531,
-"ran_at": "2026-12-10 22:38 ET",
-"throttled": 384,
+"failed": 1042,
+"immediate": 5,
+"interns": 9307,
+"jobs": 184655,
+"new_alerts": 6,
+"ok": 4067,
+"ran_at": "2026-12-10 22:42 ET",
+"throttled": 1042,
 "top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 24589
+"top_ok": 383,
+"tracked_intern_postings": 24608
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5943,6 +5943,7 @@
 "activision blizzard|activision analytics data health internships physical safety": 1796867566,
 "activision blizzard|engineering reliability site": 1796066328,
 "adobe|acquisition adobe ai com growth manager product": 1796153155,
+"adobe|design engineer": 1796960529,
 "adobe|design experience": 1796090737,
 "adobe|design manager program": 1796954887,
 "adobe|design product": 1796190731,
@@ -7402,6 +7403,7 @@
 "geosyntec consultants|civil engineer environmental": 1796044785,
 "geosyntec consultants|engineering geotechnical": 1796693761,
 "geosyntec consultants|resources water": 1796161077,
+"gevernova|engineer ge gridos software test vernova": 1796960529,
 "globalfoundries|advanced capability engineering fab manufacturing readiness": 1796318496,
 "globalfoundries|advanced dec engineering jul manufacturing": 1796882882,
 "globalfoundries|advanced dec engineering manufacturing may": 1796259702,
@@ -9324,6 +9326,7 @@
 "schneider electric|electrical engineer": 1796830711,
 "schneider electric|engineer firmware software": 1796830711,
 "schweitzer engineering laboratories|application engineering": 1796150547,
+"schweitzer engineering laboratories|electrical engineering": 1796960529,
 "scor|data science": 1796053358,
 "scout ai|embedded engineer software": 1796770717,
 "sea alaska|cyber sealaska security": 1796867566,
@@ -9332,7 +9335,10 @@
 "seaworldentertainment|it technician": 1796084464,
 "securian financial|application apprentice data development engineering": 1796774741,
 "semianalysis|ai tokenomics": 1796591814,
+"semtech|applications engineer placement university year": 1796960529,
 "semtech|engineering test": 1796091810,
+"semtech|integrity placement signal university validation year": 1796960529,
+"semtech|planning": 1796960529,
 "sentinel technologies|network operations": 1796932740,
 "seven research|engineer learning machine": 1796468245,
 "sevenresearch|engineer learning machine": 1796507293,
@@ -10230,5 +10236,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 745
+"sweep_n": 746
 }
