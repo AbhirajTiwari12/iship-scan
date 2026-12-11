@@ -5820,7 +5820,7 @@
 "greenhouse:auctane": 33,
 "greenhouse:cribl": 22,
 "greenhouse:drivewealth": 7,
-"greenhouse:hankooktireamericacorp": 29,
+"greenhouse:hankooktireamericacorp": 30,
 "greenhouse:lucidbots": 26,
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
@@ -5829,7 +5829,7 @@
 "lever:3pillarglobal": 10,
 "lever:gravie": 10,
 "rippling:duku-ai": 10,
-"workable:twgai": 23,
+"workable:twgai": 24,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5855,26 +5855,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1796958048,
+"last_digest": 1796990456,
 "last_run": {
-"boards": 914,
-"duration_s": 204.1,
+"boards": 5111,
+"duration_s": 319.5,
 "errors": {
-"0": 59,
-"429": 312
+"0": 34,
+"404": 1,
+"429": 1056
 },
 "excluded_citizen_only": 0,
-"failed": 371,
-"immediate": 3,
-"interns": 3863,
-"jobs": 55721,
-"new_alerts": 4,
-"ok": 543,
-"ran_at": "2026-12-11 06:39 ET",
-"throttled": 371,
+"failed": 1091,
+"immediate": 0,
+"interns": 9267,
+"jobs": 183098,
+"new_alerts": 0,
+"ok": 4020,
+"ran_at": "2026-12-11 07:00 ET",
+"throttled": 1090,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 24965
+"top_ok": 362,
+"tracked_intern_postings": 24967
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10340,5 +10341,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 778
+"sweep_n": 780
 }
