@@ -5814,7 +5814,7 @@
 "ashby:limble": 36,
 "ashby:parabola-io": 14,
 "ashby:the-robotics-company": 32,
-"greenhouse:abnormalsecurity": 30,
+"greenhouse:abnormalsecurity": 31,
 "greenhouse:amca": 23,
 "greenhouse:apolloio": 36,
 "greenhouse:auctane": 33,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1797017459,
 "last_run": {
-"boards": 915,
-"duration_s": 182.8,
+"boards": 4917,
+"duration_s": 343.2,
 "errors": {
-"0": 40,
-"429": 311
+"0": 17,
+"404": 1,
+"429": 885
 },
-"excluded_citizen_only": 0,
-"failed": 351,
-"immediate": 0,
-"interns": 3845,
-"jobs": 56498,
-"new_alerts": 0,
-"ok": 564,
-"ran_at": "2026-12-11 15:46 ET",
-"throttled": 351,
+"excluded_citizen_only": 1,
+"failed": 903,
+"immediate": 1,
+"interns": 9206,
+"jobs": 183509,
+"new_alerts": 3,
+"ok": 4014,
+"ran_at": "2026-12-11 15:50 ET",
+"throttled": 902,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 25417
+"top_ok": 379,
+"tracked_intern_postings": 25425
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7391,7 +7392,7 @@
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
 "ge vernova|application consulting engineer": 1796393550,
-"ge vernova|conversion engineering power storage": 1797014133,
+"ge vernova|conversion engineering power storage": 1797022211,
 "ge vernova|culture inclusion jan may to": 1796937168,
 "ge vernova|development digital program technology": 1796992963,
 "ge vernova|engineer field": 1796803012,
@@ -7635,6 +7636,7 @@
 "home depot|engineering software": 1796924689,
 "homeoffice na urbn|anthropologie display visual": 1796415094,
 "honeywell aerospace|az engineering high persons school": 1796394206,
+"honeywell aerospace|engineering high persons school wa": 1797022211,
 "honeywell|access cyber iam identity management security": 1796769653,
 "honeywell|adv bachelos manufacturing": 1796057808,
 "honeywell|atlanta development engineer ga solution": 1796324767,
@@ -9680,7 +9682,7 @@
 "snorkel ai|benchmarks open red research team": 1796088735,
 "snorkel ai|research": 1796178661,
 "snorkel ai|research rl": 1796169894,
-"socotec|construction engineering materials technician": 1797021496,
+"socotec|construction engineering materials technician": 1797022211,
 "solar turbines|engineering": 1796411618,
 "solidigm|ai engineer software": 1796314932,
 "solidigm|competitive intelligence undergraduate": 1796161077,
@@ -10183,6 +10185,7 @@
 "untillabs|fabrication hardware instrument": 1796929284,
 "untillabs|robotics software": 1796863139,
 "until|robotics software": 1796879759,
+"upbound|developer servicenow": 1797022211,
 "usafacts|ai engineering software": 1796693761,
 "usafacts|ai product": 1796693761,
 "usafacts|analyst data graduate research": 1796415094,
@@ -10486,5 +10489,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 816
+"sweep_n": 817
 }
