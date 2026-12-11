@@ -91027,5 +91027,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/amazon-8065efcb-6be2-427a-bfef-b8e57a07a0b0",
 "_ts": 1796957356
+},
+{
+"role_title": "Data Management Science Intern",
+"company": "BioMarin",
+"posted_at": "2026-12-10 21:52 ET",
+"link": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
+"detected_at": "2026-12-10 22:07 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Remote in USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "feed:simplify",
+"id": "fd:simplify:f6922c6c-c6de-4955-8617-ed66b1eea2a6",
+"_ts": 1796958437
 }
 ]

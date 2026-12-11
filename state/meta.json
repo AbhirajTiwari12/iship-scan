@@ -5858,23 +5858,23 @@
 "last_digest": 1796958048,
 "last_run": {
 "boards": 915,
-"duration_s": 189.8,
+"duration_s": 194.8,
 "errors": {
-"0": 41,
-"429": 320
+"0": 48,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 361,
+"failed": 363,
 "immediate": 0,
-"interns": 3757,
-"jobs": 55965,
-"new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-10 22:00 ET",
-"throttled": 361,
+"interns": 3677,
+"jobs": 55911,
+"new_alerts": 1,
+"ok": 552,
+"ran_at": "2026-12-10 22:07 ET",
+"throttled": 363,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 24574
+"top_ok": 362,
+"tracked_intern_postings": 24578
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6451,6 +6451,7 @@
 "bioagilytix|research scientific": 1796131086,
 "biogen|audit it sox": 1796854286,
 "biogen|biostatistics": 1796854286,
+"biomarin|data management science": 1796958437,
 "biomed realty|analytics diego hr human resources san systems": 1796693761,
 "biomed realty|asset cambridge investments management": 1796693761,
 "biomed realty|asset diego investments management san": 1796693761,
