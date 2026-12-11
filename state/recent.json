@@ -90533,5 +90533,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609477",
 "_ts": 1796950251
+},
+{
+"role_title": "Pharmacy Grad Intern (Hrly)",
+"company": "Walmart",
+"posted_at": "2026-12-10 19:57 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-TN-SPRINGFIELD-00304-WM-SUPERCENTER/Pharmacy-Grad-Intern--Hrly-_R-2735105",
+"detected_at": "2026-12-10 19:57 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "(USA) TN SPRINGFIELD 00304 WM SUPERCENTER | (USA) TN NASHVILLE 04435 WM SUPERCENTER",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2735105",
+"_ts": 1796950657
 }
 ]
