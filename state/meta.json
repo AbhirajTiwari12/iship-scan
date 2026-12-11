@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797022937,
 "last_run": {
-"boards": 5109,
-"duration_s": 342.6,
+"boards": 914,
+"duration_s": 205.4,
 "errors": {
-"0": 43,
-"429": 1038
+"0": 338,
+"429": 83
 },
 "excluded_citizen_only": 0,
-"failed": 1081,
-"immediate": 2,
-"interns": 9233,
-"jobs": 183295,
-"new_alerts": 3,
-"ok": 4028,
-"ran_at": "2026-12-11 17:05 ET",
-"throttled": 1081,
+"failed": 421,
+"immediate": 1,
+"interns": 2108,
+"jobs": 51603,
+"new_alerts": 1,
+"ok": 493,
+"ran_at": "2026-12-11 17:10 ET",
+"throttled": 421,
 "top_boards": 407,
-"top_ok": 354,
-"tracked_intern_postings": 25485
+"top_ok": 355,
+"tracked_intern_postings": 25486
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7054,6 +7054,7 @@
 "cybernetic labs|engineer software": 1796076870,
 "cybertrust|analyst cybertrust soc": 1796202102,
 "daikin applied|introduction new technology": 1796145976,
+"daimler truck|analyst business technical": 1797027052,
 "daimler truck|drafting technician": 1796754765,
 "daimler truck|engineering strategy transportation": 1796278753,
 "daimler truck|health safety": 1796081454,
