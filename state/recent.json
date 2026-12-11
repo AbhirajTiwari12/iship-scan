@@ -97848,5 +97848,24 @@
 "source": "ashby",
 "id": "ab:base-power:5b89ac7c-732a-460a-bf28-ed729ee057af",
 "_ts": 1797032471
+},
+{
+"role_title": "Graduate Intern (Year Round) Grid Planning Modeling",
+"company": "NREL",
+"posted_at": "2026-12-11 18:49 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-nrel-nlr-R14651?s=gh-internships-2027",
+"detected_at": "2026-12-11 18:49 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Golden, CO",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "MS",
+"score": 69,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-nrel-nlr-R14651",
+"_ts": 1797032975
 }
 ]
