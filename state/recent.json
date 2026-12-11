@@ -89868,5 +89868,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000166550129",
 "_ts": 1796946921
+},
+{
+"role_title": "Intern, ADAS Product Benchmarking & Analytics, Summer 2027",
+"company": "Lucid Motors",
+"posted_at": "2026-12-10 19:02 ET",
+"link": "https://lucidmotors.com/careers/search/5290782007?gh_jid=5290782007",
+"detected_at": "2026-12-10 19:03 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Newark, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "greenhouse",
+"id": "gh:lucidmotors:5290782007",
+"_ts": 1796947421
 }
 ]

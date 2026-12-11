@@ -5856,24 +5856,25 @@
 "fails_v": 2,
 "last_digest": 1796941865,
 "last_run": {
-"boards": 4917,
-"duration_s": 307.6,
+"boards": 915,
+"duration_s": 193.3,
 "errors": {
-"0": 29,
-"429": 899
+"0": 56,
+"429": 319,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 928,
-"immediate": 0,
-"interns": 9041,
-"jobs": 182660,
+"failed": 376,
+"immediate": 1,
+"interns": 3619,
+"jobs": 55290,
 "new_alerts": 1,
-"ok": 3989,
-"ran_at": "2026-12-10 18:55 ET",
-"throttled": 928,
+"ok": 539,
+"ran_at": "2026-12-10 19:03 ET",
+"throttled": 376,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 24397
+"top_ok": 360,
+"tracked_intern_postings": 24402
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8073,6 +8074,7 @@
 "lowesfoods|analytics data development merchandising trend": 1796867566,
 "lowesfoods|customer digital experience": 1796867566,
 "lpl financial|government relations": 1796738622,
+"lucid motors|adas analytics benchmarking product": 1796947421,
 "lucid motors|ai engineering it": 1796755571,
 "lucid motors|ai governance strategy": 1796755159,
 "lucid motors|ai realization strategy value": 1796754979,
