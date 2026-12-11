@@ -5858,23 +5858,23 @@
 "last_digest": 1796958048,
 "last_run": {
 "boards": 915,
-"duration_s": 195.9,
+"duration_s": 213.8,
 "errors": {
-"0": 44,
-"429": 291
+"0": 268,
+"429": 116
 },
 "excluded_citizen_only": 0,
-"failed": 335,
-"immediate": 1,
-"interns": 3827,
-"jobs": 56425,
+"failed": 384,
+"immediate": 0,
+"interns": 2230,
+"jobs": 53043,
 "new_alerts": 1,
-"ok": 580,
-"ran_at": "2026-12-10 22:28 ET",
-"throttled": 335,
+"ok": 531,
+"ran_at": "2026-12-10 22:38 ET",
+"throttled": 384,
 "top_boards": 407,
-"top_ok": 377,
-"tracked_intern_postings": 24587
+"top_ok": 371,
+"tracked_intern_postings": 24589
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7448,7 +7448,7 @@
 "grvty|ai scientist": 1796668891,
 "gsk|apprentice associate control laboratory merion program quality upper": 1796738622,
 "guardian life|career early graduates guardian program": 1796238145,
-"guidehouse|agencies campus civilian federal": 1796954492,
+"guidehouse|agencies campus civilian federal": 1796960313,
 "guidewell mutual|ai fellow solutions": 1796693761,
 "gusto|engineer software": 1796062643,
 "haier|ai crowds insights lab synthetic": 1796415094,
