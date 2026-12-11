@@ -94048,5 +94048,43 @@
 "source": "workday",
 "id": "wd:tranetechnologies:trane_technologies_careers:JR-21397",
 "_ts": 1797001391
+},
+{
+"role_title": "Human-Centered AI Research Intern, Human Computer Interaction",
+"company": "Toyota Research Institute",
+"posted_at": "2026-12-11 10:10 ET",
+"link": "https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e",
+"detected_at": "2026-12-11 10:12 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Los Altos, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "lever",
+"id": "lv:tri:84e8a9b2-9835-4e89-ab1a-f7915341237e",
+"_ts": 1797001971
+},
+{
+"role_title": "Test & Development Engineering Intern",
+"company": "Oshkosh",
+"posted_at": "2026-12-11 10:12 ET (first seen)",
+"link": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Orrville-Ohio-United-States/Test---Development-Engineering-Intern_R49472",
+"detected_at": "2026-12-11 10:12 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Orrville, Ohio, United States",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:oshkoshcorporation:Oshkosh:R49472",
+"_ts": 1797001971
 }
 ]
