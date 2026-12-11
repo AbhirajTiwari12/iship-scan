@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797022937,
 "last_run": {
-"boards": 4915,
-"duration_s": 280.5,
+"boards": 914,
+"duration_s": 181.6,
 "errors": {
-"0": 30,
-"429": 889
+"0": 57,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 919,
-"immediate": 2,
-"interns": 9148,
-"jobs": 183049,
-"new_alerts": 5,
-"ok": 3996,
-"ran_at": "2026-12-11 17:14 ET",
-"throttled": 919,
+"failed": 369,
+"immediate": 0,
+"interns": 3834,
+"jobs": 55736,
+"new_alerts": 1,
+"ok": 545,
+"ran_at": "2026-12-11 17:28 ET",
+"throttled": 369,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 25497
+"top_ok": 356,
+"tracked_intern_postings": 25502
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7045,6 +7045,7 @@
 "cushman and wakefield|eic": 1796662982,
 "cushman and wakefield|transformation": 1796402224,
 "cvs health|accredited foreign graduate": 1796402224,
+"cvs health|analytics business corporate medicare undergraduate": 1797028133,
 "cvs health|analytics consulting corporate services undergraduate": 1796135632,
 "cvs health|applications engineering grad innovation platform software technology": 1796255536,
 "cvs health|applications engineering innovation platform software summer2027 technology undergrad": 1796265105,

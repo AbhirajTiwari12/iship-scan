@@ -97297,5 +97297,24 @@
 "source": "workday",
 "id": "wd:son:NebraskaStateCareers:JR2026-00031120",
 "_ts": 1797027276
+},
+{
+"role_title": "Medicare Business Analytics Corporate Internship – Summer 2027 (Undergraduate)",
+"company": "CVS Health",
+"posted_at": "2026-12-11 17:28 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1052378?s=gh-internships-2027",
+"detected_at": "2026-12-11 17:28 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "CT - Hartford",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-cvshealth-cvs-health-careers-R1052378",
+"_ts": 1797028133
 }
 ]
