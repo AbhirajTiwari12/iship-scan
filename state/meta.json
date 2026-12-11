@@ -5817,7 +5817,7 @@
 "greenhouse:abnormalsecurity": 27,
 "greenhouse:amca": 23,
 "greenhouse:apolloio": 36,
-"greenhouse:auctane": 32,
+"greenhouse:auctane": 33,
 "greenhouse:cribl": 22,
 "greenhouse:drivewealth": 7,
 "greenhouse:hankooktireamericacorp": 26,
@@ -5828,7 +5828,7 @@
 "greenhouse:xai": 160,
 "lever:3pillarglobal": 10,
 "lever:gravie": 6,
-"rippling:duku-ai": 6,
+"rippling:duku-ai": 7,
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 915,
-"duration_s": 194.1,
+"boards": 5111,
+"duration_s": 339.4,
 "errors": {
-"0": 40,
-"429": 312
+"0": 30,
+"404": 1,
+"429": 1009
 },
 "excluded_citizen_only": 0,
-"failed": 352,
-"immediate": 1,
-"interns": 3895,
-"jobs": 56299,
-"new_alerts": 1,
-"ok": 563,
-"ran_at": "2026-12-11 02:41 ET",
-"throttled": 352,
+"failed": 1040,
+"immediate": 0,
+"interns": 9317,
+"jobs": 184173,
+"new_alerts": 2,
+"ok": 4071,
+"ran_at": "2026-12-11 03:04 ET",
+"throttled": 1039,
 "top_boards": 407,
-"top_ok": 373,
-"tracked_intern_postings": 24842
+"top_ok": 365,
+"tracked_intern_postings": 24847
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7175,7 +7176,7 @@
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
 "fedex freight|apprentice city driver": 1796937760,
-"fedex freight|apprentice driver road": 1796889556,
+"fedex freight|apprentice driver road": 1796976251,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|corporate services support undergraduate": 1796937563,
 "fidelity investments|data development quantitative science": 1796318833,
@@ -9355,6 +9356,7 @@
 "sanofi|factory smart": 1796169894,
 "sanofi|manufacturing pa science swiftwater technology": 1796137861,
 "sanofi|manufacturing science technology": 1796169894,
+"sanofi|quality systems": 1796976251,
 "santander|analyst markets program sales trading": 1796065580,
 "saputo|assurance ops quality": 1796739936,
 "saputo|cheese sector services specialist technical": 1796402224,
@@ -10310,5 +10312,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 762
+"sweep_n": 764
 }
