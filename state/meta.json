@@ -5855,27 +5855,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1797006862,
+"last_digest": 1797012008,
 "last_run": {
-"boards": 4919,
-"duration_s": 316.9,
+"boards": 914,
+"duration_s": 188.6,
 "errors": {
-"0": 37,
-"404": 3,
-"429": 881
+"0": 59,
+"429": 308
 },
-"excluded_citizen_only": 0,
-"failed": 921,
-"immediate": 1,
-"interns": 9275,
-"jobs": 182697,
-"new_alerts": 3,
-"ok": 3998,
-"ran_at": "2026-12-11 12:54 ET",
-"throttled": 918,
+"excluded_citizen_only": 1,
+"failed": 367,
+"immediate": 0,
+"interns": 3881,
+"jobs": 55834,
+"new_alerts": 0,
+"ok": 547,
+"ran_at": "2026-12-11 13:00 ET",
+"throttled": 367,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 25244
+"top_ok": 363,
+"tracked_intern_postings": 25245
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7439,6 +7438,7 @@
 "general dynamics mission systems|electrical engineer": 1796327415,
 "general dynamics mission systems|electrical engineering": 1796267323,
 "general dynamics mission systems|engineer": 1796929907,
+"general dynamics mission systems|engineer guidance": 1797012008,
 "general dynamics mission systems|engineer mechanical": 1796224178,
 "general dynamics mission systems|engineer servicenow sre": 1796754765,
 "general dynamics mission systems|engineer software": 1796861099,
