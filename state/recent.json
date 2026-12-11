@@ -90780,5 +90780,43 @@
 "source": "workday",
 "id": "wd:hpe:jobsathpe:1213075",
 "_ts": 1796952873
+},
+{
+"role_title": "Intern Conversion - Applied Scientist",
+"company": "Oracle",
+"posted_at": "2026-12-11",
+"link": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353626",
+"detected_at": "2026-12-10 21:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "oracle",
+"id": "or:eeho:CX_45001:353626",
+"_ts": 1796954492
+},
+{
+"role_title": "Intern - Federal Civilian Agencies - Campus 2027",
+"company": "Guidehouse",
+"posted_at": "2026-12-10 21:01 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-guidehouse-external-44923?s=gh-internships-2027",
+"detected_at": "2026-12-10 21:01 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "General",
+"location": "VA Arlington",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 65,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-guidehouse-external-44923",
+"_ts": 1796954492
 }
 ]
