@@ -5858,23 +5858,23 @@
 "last_digest": 1797022937,
 "last_run": {
 "boards": 914,
-"duration_s": 192.9,
+"duration_s": 203.3,
 "errors": {
 "0": 62,
-"429": 311
+"429": 310
 },
 "excluded_citizen_only": 0,
-"failed": 373,
+"failed": 372,
 "immediate": 1,
-"interns": 3840,
-"jobs": 55704,
+"interns": 3759,
+"jobs": 55726,
 "new_alerts": 1,
-"ok": 541,
-"ran_at": "2026-12-11 16:58 ET",
-"throttled": 373,
+"ok": 542,
+"ran_at": "2026-12-11 17:01 ET",
+"throttled": 372,
 "top_boards": 407,
-"top_ok": 346,
-"tracked_intern_postings": 25479
+"top_ok": 349,
+"tracked_intern_postings": 25480
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7643,6 +7643,7 @@
 "hntb|central current division engineer field grad hntb i interns new only previous returning": 1796437931,
 "hntb|engineer": 1796424894,
 "hntb|environmental": 1796159980,
+"hologic|ai communications it project video": 1797026497,
 "hologic|development engineer new product": 1796949407,
 "hologic|electrical engineering": 1797005737,
 "hologic|engineer software": 1796949989,
