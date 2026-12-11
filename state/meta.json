@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797012008,
 "last_run": {
-"boards": 914,
-"duration_s": 198.8,
+"boards": 5108,
+"duration_s": 356.2,
 "errors": {
-"0": 62,
-"429": 314
+"0": 34,
+"429": 1025
 },
-"excluded_citizen_only": 1,
-"failed": 376,
+"excluded_citizen_only": 0,
+"failed": 1059,
 "immediate": 0,
-"interns": 3834,
-"jobs": 55514,
-"new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-11 13:06 ET",
-"throttled": 376,
+"interns": 9258,
+"jobs": 183761,
+"new_alerts": 6,
+"ok": 4049,
+"ran_at": "2026-12-11 13:13 ET",
+"throttled": 1059,
 "top_boards": 407,
-"top_ok": 359,
-"tracked_intern_postings": 25246
+"top_ok": 361,
+"tracked_intern_postings": 25257
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6059,6 +6059,7 @@
 "allianz|data graduate science": 1796987248,
 "allianz|data science": 1796987248,
 "allianz|digital platforms": 1796987248,
+"alliaxis|engineering project student": 1797012788,
 "allison transmission|engineering product": 1796248580,
 "allstate insurance|allstate foundation": 1796056686,
 "allstate insurance|analytics data management supply": 1796748629,
@@ -7210,7 +7211,7 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1796937760,
+"fedex freight|apprentice city driver": 1797012788,
 "fedex freight|apprentice driver road": 1796976251,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|corporate services support undergraduate": 1796937563,
@@ -7634,6 +7635,7 @@
 "howmet aerospace|engineering launch": 1796333162,
 "howmet aerospace|engineering manufacturing": 1796333162,
 "howmet aerospace|engineering process": 1796333162,
+"howmet aerospace|human resource": 1797012788,
 "hpe university|admin ai engineer hpc hw service sw system": 1796077278,
 "hpe university|ai efficiency": 1796937369,
 "hpe university|ai hpc sales specialist": 1796274326,
@@ -8378,6 +8380,7 @@
 "meta|metrology optical research scientist": 1796081814,
 "meta|optical phd research researcher scientist system": 1796867566,
 "meta|optical research researcher scientist system": 1796859104,
+"metox|engineering mechanical": 1797012788,
 "metron|applied computing electrical engineering technical": 1796330466,
 "metropolitan state university of denver|hourly navigator social temporary work": 1796739936,
 "metropolitan transportation authority|analytics data emerging management product talent": 1796202102,
@@ -9116,6 +9119,7 @@
 "rescue committee irc|case management resettlement spring2027": 1796134482,
 "rescue committee irc|immigration": 1796331585,
 "resonetics|engineering manufacturing": 1796418516,
+"respec|engineering geology student": 1797012788,
 "resultant|a chicago consulting hybrid m": 1796233245,
 "rettew|it technician": 1796507293,
 "revelyst|design": 1796319553,
@@ -10136,6 +10140,7 @@
 "vanasse hangen brustlin vhb|design landscape": 1796826958,
 "vanasse hangen brustlin vhb|development land": 1796931055,
 "vanasse hangen brustlin vhb|resources water": 1796757276,
+"vanasse hangen brustlin vhb|transportation": 1797012788,
 "vanderbilt health|knowledge management": 1796332126,
 "vanderbilt mortgage|analytics business": 1796586270,
 "vanderlande industries|analytics financial integrated sustainability": 1796320191,
@@ -10418,5 +10423,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 805
+"sweep_n": 806
 }
