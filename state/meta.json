@@ -5857,25 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 5111,
-"duration_s": 319.6,
+"boards": 916,
+"duration_s": 195.4,
 "errors": {
-"0": 16,
-"404": 1,
-"429": 1010
+"0": 20,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 1027,
-"immediate": 3,
-"interns": 9395,
-"jobs": 185007,
-"new_alerts": 4,
-"ok": 4084,
-"ran_at": "2026-12-11 03:34 ET",
-"throttled": 1026,
+"failed": 332,
+"immediate": 1,
+"interns": 4049,
+"jobs": 57224,
+"new_alerts": 1,
+"ok": 584,
+"ran_at": "2026-12-11 03:43 ET",
+"throttled": 332,
 "top_boards": 407,
-"top_ok": 382,
-"tracked_intern_postings": 24864
+"top_ok": 380,
+"tracked_intern_postings": 24867
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7004,6 +7003,7 @@
 "dairyland power cooperative|engineer software": 1796081814,
 "dairyland power cooperative|engineering software": 1796053358,
 "dairynet|engineering software": 1796067225,
+"danaher|": 1796978609,
 "danaher|access market": 1796155541,
 "danaher|d process r research": 1796693761,
 "danaher|engineer hardware": 1796888256,
