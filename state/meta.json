@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797022937,
 "last_run": {
-"boards": 914,
-"duration_s": 205.4,
+"boards": 4915,
+"duration_s": 280.5,
 "errors": {
-"0": 338,
-"429": 83
+"0": 30,
+"429": 889
 },
 "excluded_citizen_only": 0,
-"failed": 421,
-"immediate": 1,
-"interns": 2108,
-"jobs": 51603,
-"new_alerts": 1,
-"ok": 493,
-"ran_at": "2026-12-11 17:10 ET",
-"throttled": 421,
+"failed": 919,
+"immediate": 2,
+"interns": 9148,
+"jobs": 183049,
+"new_alerts": 5,
+"ok": 3996,
+"ran_at": "2026-12-11 17:14 ET",
+"throttled": 919,
 "top_boards": 407,
-"top_ok": 355,
-"tracked_intern_postings": 25486
+"top_ok": 369,
+"tracked_intern_postings": 25497
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6361,6 +6361,7 @@
 "atomic semi|embedded engineering software": 1796259702,
 "atomic semi|engineering fab software": 1796259702,
 "atomic semi|engineering infrastructure software": 1796259702,
+"atoms|ai bs ms research": 1797027276,
 "atoms|ai phd research": 1797026706,
 "atoms|electrical engineering": 1797015183,
 "atoms|manufacturing": 1797016253,
@@ -7054,7 +7055,7 @@
 "cybernetic labs|engineer software": 1796076870,
 "cybertrust|analyst cybertrust soc": 1796202102,
 "daikin applied|introduction new technology": 1796145976,
-"daimler truck|analyst business technical": 1797027052,
+"daimler truck|analyst business technical": 1797027276,
 "daimler truck|drafting technician": 1796754765,
 "daimler truck|engineering strategy transportation": 1796278753,
 "daimler truck|health safety": 1796081454,
@@ -7962,6 +7963,7 @@
 "johns hopkins applied physics laboratory|analyst security": 1796842334,
 "johns hopkins applied physics laboratory|autonomous controls design engineer navigation sensors simulation systems": 1796867566,
 "johns hopkins applied physics laboratory|awareness decision distributed group making tactical": 1796427284,
+"johns hopkins applied physics laboratory|development mission multi planning software": 1797027276,
 "johns hopkins applied physics laboratory|engineering neural": 1796774741,
 "johnson and johnson|j manufacturing": 1796245137,
 "johnson and johnson|jjt": 1796900684,
@@ -9682,6 +9684,7 @@
 "smartsheet job ads|engineering software vsactual": 1796699402,
 "smartsheet|agent engineer engineering software": 1796863139,
 "smartsheet|agent engineering software": 1796859814,
+"smartsheet|ai engineering experience software team": 1797027276,
 "smartsheet|ai experiences management product team": 1796693761,
 "smartsheet|engineer find software team": 1796697135,
 "smartsheet|engineer management resource software team": 1796945665,
@@ -9775,6 +9778,7 @@
 "starkey de mexico s a de c v|engineering systems": 1796332622,
 "starkey|analytics data engineering systems": 1796342597,
 "state of iowa|analytics data visualization": 1796415094,
+"state of nebraska|bridge designer highway": 1797027276,
 "state of nebraska|data": 1796145976,
 "state of nebraska|design engineering roadway": 1796406530,
 "state of north carolina|a production technology v": 1796657833,
@@ -10513,5 +10517,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 822
+"sweep_n": 823
 }
