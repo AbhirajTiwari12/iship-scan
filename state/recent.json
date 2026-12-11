@@ -93649,5 +93649,43 @@
 "source": "workday",
 "id": "wd:brownhealth:External_Careers:JR-117500",
 "_ts": 1796994642
+},
+{
+"role_title": "Environmental Engineering Intern",
+"company": "Arcadis",
+"posted_at": "2026-12-11",
+"link": "https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46550",
+"detected_at": "2026-12-11 08:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Tampa, FL, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:ebcs:CX_1:46550",
+"_ts": 1796995736
+},
+{
+"role_title": "Structural Engineering Intern - Mining (Summer 2027)",
+"company": "Stantec",
+"posted_at": "2026-12-11",
+"link": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009204",
+"detected_at": "2026-12-11 08:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Chandler, AZ, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:hdhl:CX_1:1009204",
+"_ts": 1796995736
 }
 ]

@@ -5857,25 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796990456,
 "last_run": {
-"boards": 4918,
-"duration_s": 303.9,
+"boards": 5109,
+"duration_s": 345.1,
 "errors": {
-"0": 44,
-"403": 1,
-"429": 887
+"0": 35,
+"429": 1019
 },
 "excluded_citizen_only": 0,
-"failed": 932,
-"immediate": 1,
-"interns": 9273,
-"jobs": 182467,
+"failed": 1054,
+"immediate": 0,
+"interns": 9368,
+"jobs": 184115,
 "new_alerts": 2,
-"ok": 3986,
-"ran_at": "2026-12-11 08:10 ET",
-"throttled": 931,
+"ok": 4055,
+"ran_at": "2026-12-11 08:28 ET",
+"throttled": 1054,
 "top_boards": 407,
-"top_ok": 355,
-"tracked_intern_postings": 25004
+"top_ok": 364,
+"tracked_intern_postings": 25009
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6203,6 +6202,7 @@
 "aptiv|engineering": 1796089444,
 "aqr capital management|arbitrage micro": 1796195790,
 "arcadis|bim design structural": 1796941036,
+"arcadis|engineering environmental": 1796995736,
 "arcadis|geologist": 1796934950,
 "arch capital|analytics data": 1796319553,
 "arch capital|digital management product": 1796319553,
@@ -9626,6 +9626,7 @@
 "stantec|civil engineering transportation": 1796228343,
 "stantec|civil engineering water": 1796327039,
 "stantec|electrical engineering water": 1796329843,
+"stantec|engineering mining structural": 1796995736,
 "stantec|engineering structural": 1796743563,
 "stantec|environmental": 1796336590,
 "staples|ai chain data supply": 1796056686,
@@ -10357,5 +10358,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 785
+"sweep_n": 786
 }
