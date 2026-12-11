@@ -5828,7 +5828,7 @@
 "greenhouse:xai": 175,
 "lever:3pillarglobal": 10,
 "lever:gravie": 10,
-"oracle:jpmc.fa.oraclecloud.com|CX_1001": 3,
+"oracle:jpmc.fa.oraclecloud.com|CX_1001": 4,
 "rippling:duku-ai": 10,
 "workable:twgai": 27,
 "workday:23andme|wd5|23": 6,
@@ -5858,25 +5858,25 @@
 "fails_v": 2,
 "last_digest": 1797028318,
 "last_run": {
-"boards": 914,
-"duration_s": 182.5,
+"boards": 4916,
+"duration_s": 329.3,
 "errors": {
-"0": 57,
+"0": 29,
 "302": 1,
-"429": 314
+"429": 898
 },
 "excluded_citizen_only": 0,
-"failed": 372,
-"immediate": 0,
-"interns": 3847,
-"jobs": 55659,
-"new_alerts": 0,
-"ok": 542,
-"ran_at": "2026-12-11 18:09 ET",
-"throttled": 371,
+"failed": 928,
+"immediate": 1,
+"interns": 9087,
+"jobs": 182614,
+"new_alerts": 1,
+"ok": 3988,
+"ran_at": "2026-12-11 18:12 ET",
+"throttled": 927,
 "top_boards": 407,
-"top_ok": 348,
-"tracked_intern_postings": 25520
+"top_ok": 366,
+"tracked_intern_postings": 25523
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6173,6 +6173,7 @@
 "analog devices|business development discovery garage robotics solution": 1796837756,
 "analog devices|design engineer evaluation": 1796328680,
 "analog devices|design engineer verification": 1796918203,
+"analog devices|design engineering evaluation": 1797030741,
 "analog devices|design jan june pcb": 1796693761,
 "analog devices|design pcb": 1796693761,
 "analog devices|development engineering process": 1796918203,
@@ -10526,5 +10527,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 826
+"sweep_n": 827
 }
