@@ -96841,5 +96841,24 @@
 "source": "workday",
 "id": "wd:zebra:Zebra_careers:JR103651",
 "_ts": 1797024681
+},
+{
+"role_title": "Application Developer Internship",
+"company": "apexanalytix",
+"posted_at": "2026-12-11",
+"link": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a",
+"detected_at": "2026-12-11 16:34 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Greensboro, NC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:applyguy",
+"id": "fd:applyguy:805d4fcd-1136-4abc-8cc5-ce984d94d4ca",
+"_ts": 1797024870
 }
 ]

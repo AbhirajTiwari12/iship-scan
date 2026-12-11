@@ -5858,23 +5858,23 @@
 "last_digest": 1797022937,
 "last_run": {
 "boards": 914,
-"duration_s": 184.4,
+"duration_s": 187.8,
 "errors": {
-"0": 42,
-"429": 307
+"0": 53,
+"429": 310
 },
 "excluded_citizen_only": 0,
-"failed": 349,
-"immediate": 1,
-"interns": 3913,
-"jobs": 56493,
+"failed": 363,
+"immediate": 0,
+"interns": 3821,
+"jobs": 56016,
 "new_alerts": 1,
-"ok": 565,
-"ran_at": "2026-12-11 16:31 ET",
-"throttled": 349,
+"ok": 551,
+"ran_at": "2026-12-11 16:34 ET",
+"throttled": 363,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 25457
+"top_ok": 358,
+"tracked_intern_postings": 25458
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6197,6 +6197,7 @@
 "anyware robotics|infrastructure robotics software": 1796207605,
 "apex analytix|application developer": 1797015183,
 "apex companies|engineering": 1796924689,
+"apexanalytix|application developer": 1797024870,
 "apm terminals|training transformation": 1796297915,
 "apple|analog design ic or rf student working": 1795999879,
 "applied fluid power|": 1796314932,
