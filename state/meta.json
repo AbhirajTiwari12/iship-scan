@@ -5858,23 +5858,23 @@
 "last_digest": 1796958048,
 "last_run": {
 "boards": 915,
-"duration_s": 183.5,
+"duration_s": 194.1,
 "errors": {
-"0": 50,
-"429": 311
+"0": 40,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 361,
-"immediate": 0,
-"interns": 3907,
-"jobs": 56030,
+"failed": 352,
+"immediate": 1,
+"interns": 3895,
+"jobs": 56299,
 "new_alerts": 1,
-"ok": 554,
-"ran_at": "2026-12-11 02:38 ET",
-"throttled": 361,
+"ok": 563,
+"ran_at": "2026-12-11 02:41 ET",
+"throttled": 352,
 "top_boards": 407,
-"top_ok": 360,
-"tracked_intern_postings": 24840
+"top_ok": 373,
+"tracked_intern_postings": 24842
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7430,6 +7430,7 @@
 "geosyntec consultants|engineering geotechnical": 1796693761,
 "geosyntec consultants|resources water": 1796161077,
 "gevernova|engineer ge gridos software test vernova": 1796960529,
+"globalfoundries|advanced aug engineering manufacturing mar": 1796974897,
 "globalfoundries|advanced capability engineering fab manufacturing readiness": 1796318496,
 "globalfoundries|advanced dec engineering jul manufacturing": 1796882882,
 "globalfoundries|advanced dec engineering manufacturing may": 1796259702,

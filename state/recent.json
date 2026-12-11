@@ -92661,5 +92661,24 @@
 "source": "smartrecruiters",
 "id": "sr:AbbVie:3743990017387176",
 "_ts": 1796974710
+},
+{
+"role_title": "Advanced Manufacturing Engineering Intern (Mar-Aug 2027)",
+"company": "GlobalFoundries",
+"posted_at": "2026-12-11 02:41 ET (first seen)",
+"link": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Advanced-Manufacturing-Engineering-Intern--Mar-Aug-2027-_JR-2603848",
+"detected_at": "2026-12-11 02:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "SGP - Woodlands",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "workday",
+"id": "wd:globalfoundries:External:JR-2603848",
+"_ts": 1796974897
 }
 ]
