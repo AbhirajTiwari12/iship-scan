@@ -97449,5 +97449,43 @@
 "source": "workday",
 "id": "wd:analogdevices:External:R267483",
 "_ts": 1797030741
+},
+{
+"role_title": "Research Intern - OneDrive and SharePoint",
+"company": "Microsoft",
+"posted_at": "2026-12-11 18:01 ET",
+"link": "https://apply.careers.microsoft.com/careers/job/1970393557136624",
+"detected_at": "2026-12-11 18:17 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "United States, Washington, Redmond",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "microsoft",
+"id": "msft:1970393557136624",
+"_ts": 1797031074
+},
+{
+"role_title": "Strategic Sourcing Co-Op",
+"company": "Ameren",
+"posted_at": "2026-12-11 18:17 ET (first seen)",
+"link": "https://ameren.wd1.myworkdayjobs.com/External/job/St-Louis-MO/Strategic-Sourcing-Co-Op_034701",
+"detected_at": "2026-12-11 18:17 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "St. Louis, MO",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ameren:External:034701",
+"_ts": 1797031074
 }
 ]
