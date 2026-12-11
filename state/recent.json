@@ -94200,5 +94200,24 @@
 "source": "greenhouse",
 "id": "gh:spacekinetic:5493997008",
 "_ts": 1797004193
+},
+{
+"role_title": "Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-11 10:54 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-TN-NASHVILLE-00659-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2735108",
+"detected_at": "2026-12-11 10:54 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "(USA) TN NASHVILLE 00659 WM SUPERCENTER",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2735108",
+"_ts": 1797004498
 }
 ]
