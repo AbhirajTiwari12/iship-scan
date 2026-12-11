@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 146,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 147,
 "ashby:context": 15,
 "ashby:cursor": 171,
 "ashby:lendable": 19,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1797017459,
 "last_run": {
-"boards": 4918,
-"duration_s": 341.7,
+"boards": 915,
+"duration_s": 190.5,
 "errors": {
-"0": 26,
-"404": 3,
-"429": 874
+"0": 43,
+"404": 1,
+"429": 298
 },
-"excluded_citizen_only": 1,
-"failed": 903,
+"excluded_citizen_only": 0,
+"failed": 342,
 "immediate": 2,
-"interns": 9202,
-"jobs": 182977,
-"new_alerts": 5,
-"ok": 4015,
-"ran_at": "2026-12-11 14:52 ET",
-"throttled": 900,
+"interns": 3850,
+"jobs": 56753,
+"new_alerts": 3,
+"ok": 573,
+"ran_at": "2026-12-11 14:58 ET",
+"throttled": 341,
 "top_boards": 407,
-"top_ok": 373,
-"tracked_intern_postings": 25363
+"top_ok": 372,
+"tracked_intern_postings": 25374
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7434,6 +7434,7 @@
 "genentech|multiple teams": 1796859104,
 "genentech|oncology research": 1796934458,
 "generac|ai engineering": 1796755377,
+"generac|engineering operations": 1797019120,
 "general atlantic|analyst class wavebreak": 1796073584,
 "general atomics|development research": 1796226271,
 "general atomics|engineering materials modeling": 1796831124,
@@ -7676,6 +7677,7 @@
 "hp|agentic ai focus insight marketing portfolio product strategy": 1796331405,
 "hp|analysis engineering fluidics group modeling thermal": 1796436162,
 "hp|automation finance process robotic": 1796759827,
+"hp|cmf personal systems trends": 1797019120,
 "hp|engineering hp hps roles solutions technical": 1796696205,
 "hp|engineering imaging print roles software": 1796353455,
 "hp|engineering manufacturing": 1796846967,
@@ -8453,6 +8455,7 @@
 "micron|ate engineer id1 process": 1796839509,
 "micron|cmbu management product": 1796693761,
 "micron|data science smai": 1796932343,
+"micron|design dram engineering layout structure test": 1797019120,
 "micron|design engineer": 1796936967,
 "micron|design engineer hbm layout": 1796122194,
 "micron|dram engineer product": 1796925380,
