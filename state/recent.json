@@ -93592,5 +93592,24 @@
 "source": "feed:quant-scraper-bigtech",
 "id": "fd:quant-scraper-bigtech:https://job-boards.greenhouse.io/doordashusa/jobs/8233953",
 "_ts": 1796991668
+},
+{
+"role_title": "Digital Technology Development Program Intern",
+"company": "GE Vernova",
+"posted_at": "2026-12-11 07:42 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Budapest-HU-26/Digital-Technology-Development-Program-Intern_R5061039",
+"detected_at": "2026-12-11 07:42 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:R5061039",
+"_ts": 1796992963
 }
 ]

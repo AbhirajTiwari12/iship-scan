@@ -5829,7 +5829,7 @@
 "lever:3pillarglobal": 10,
 "lever:gravie": 10,
 "rippling:duku-ai": 10,
-"workable:twgai": 26,
+"workable:twgai": 27,
 "workday:23andme|wd5|23": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796990456,
 "last_run": {
-"boards": 914,
-"duration_s": 192.3,
+"boards": 4916,
+"duration_s": 338.7,
 "errors": {
-"0": 62,
-"429": 302
+"0": 7,
+"404": 1,
+"429": 865
 },
 "excluded_citizen_only": 0,
-"failed": 364,
-"immediate": 0,
-"interns": 3967,
-"jobs": 55990,
-"new_alerts": 0,
-"ok": 550,
-"ran_at": "2026-12-11 07:39 ET",
-"throttled": 364,
+"failed": 873,
+"immediate": 1,
+"interns": 9390,
+"jobs": 184600,
+"new_alerts": 1,
+"ok": 4043,
+"ran_at": "2026-12-11 07:42 ET",
+"throttled": 872,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 24996
+"top_ok": 394,
+"tracked_intern_postings": 24998
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7345,6 +7346,7 @@
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
 "ge vernova|application consulting engineer": 1796393550,
 "ge vernova|culture inclusion jan may to": 1796937168,
+"ge vernova|development digital program technology": 1796992963,
 "ge vernova|engineer field": 1796803012,
 "ge vernova|engineer ge gridos software test vernova": 1796952677,
 "ge vernova|engineering ge grid vernova": 1796911640,
@@ -10353,5 +10355,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 782
+"sweep_n": 783
 }
