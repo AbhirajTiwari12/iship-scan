@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 131,
 "ashby:context": 11,
-"ashby:cursor": 160,
+"ashby:cursor": 162,
 "ashby:lendable": 15,
 "ashby:limble": 32,
 "ashby:parabola-io": 10,
@@ -5839,7 +5839,7 @@
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 109,
 "workday:jabil|wd5|Jabil_Careers": 12,
-"workday:lendingclub|wd1|external": 28,
+"workday:lendingclub|wd1|external": 29,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 20,
 "workday:mgmresorts|wd5|MGMCareers": 6,
@@ -5858,24 +5858,25 @@
 "last_digest": 1796949194,
 "last_run": {
 "boards": 917,
-"duration_s": 198.9,
+"duration_s": 196.0,
 "errors": {
-"0": 40,
+"0": 39,
 "404": 1,
-"429": 307
+"422": 1,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 348,
+"failed": 353,
 "immediate": 0,
-"interns": 3796,
-"jobs": 56449,
-"new_alerts": 1,
-"ok": 569,
-"ran_at": "2026-12-10 21:11 ET",
-"throttled": 347,
+"interns": 3749,
+"jobs": 56208,
+"new_alerts": 0,
+"ok": 564,
+"ran_at": "2026-12-10 21:21 ET",
+"throttled": 351,
 "top_boards": 408,
-"top_ok": 371,
-"tracked_intern_postings": 24542
+"top_ok": 370,
+"tracked_intern_postings": 24545
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10216,5 +10217,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 739
+"sweep_n": 740
 }
