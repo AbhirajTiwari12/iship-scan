@@ -96632,5 +96632,24 @@
 "source": "oracle",
 "id": "or:icfcjb:Aerospace:121344",
 "_ts": 1797022211
+},
+{
+"role_title": "Pre-Med Undergraduate Intern Program - Summer 2027",
+"company": "Northwestern Medicine",
+"posted_at": "2026-12-11 16:00 ET",
+"link": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000166739229",
+"detected_at": "2026-12-11 16:08 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:NorthwesternMedicine:744000166739229",
+"_ts": 1797023330
 }
 ]

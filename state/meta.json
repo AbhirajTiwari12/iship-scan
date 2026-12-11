@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797022937,
 "last_run": {
-"boards": 914,
-"duration_s": 205.4,
+"boards": 5108,
+"duration_s": 324.9,
 "errors": {
-"0": 45,
-"429": 315
+"0": 35,
+"429": 1038
 },
-"excluded_citizen_only": 0,
-"failed": 360,
+"excluded_citizen_only": 1,
+"failed": 1073,
 "immediate": 0,
-"interns": 3821,
-"jobs": 56066,
-"new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-11 16:02 ET",
-"throttled": 360,
+"interns": 9183,
+"jobs": 183337,
+"new_alerts": 1,
+"ok": 4035,
+"ran_at": "2026-12-11 16:08 ET",
+"throttled": 1073,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 25432
+"top_ok": 360,
+"tracked_intern_postings": 25434
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8788,7 +8788,7 @@
 "northwestern medicine|assistant forest hospital lake medicine northwestern physician pre program undergraduate": 1797000848,
 "northwestern medicine|assistant hospital memorial northwestern physician pre program undergraduate": 1797000848,
 "northwestern medicine|information services": 1796248580,
-"northwestern medicine|med pre program undergraduate": 1797000848,
+"northwestern medicine|med pre program undergraduate": 1797023330,
 "northwestern medicine|pre program psychology undergraduate": 1797001391,
 "nosearch|analyst associate conversion hester product": 1796938595,
 "nov|engineering gas industry oil": 1796144102,
@@ -9681,7 +9681,7 @@
 "snorkel ai|benchmarks open red research team": 1796088735,
 "snorkel ai|research": 1796178661,
 "snorkel ai|research rl": 1796169894,
-"socotec|construction engineering materials technician": 1797022211,
+"socotec|construction engineering materials technician": 1797023330,
 "solar turbines|engineering": 1796411618,
 "solidigm|ai engineer software": 1796314932,
 "solidigm|competitive intelligence undergraduate": 1796161077,
@@ -10488,5 +10488,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 817
+"sweep_n": 818
 }
