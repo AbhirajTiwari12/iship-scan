@@ -5807,11 +5807,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 145,
-"ashby:context": 14,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 146,
+"ashby:context": 15,
 "ashby:cursor": 171,
 "ashby:lendable": 19,
-"ashby:limble": 35,
+"ashby:limble": 36,
 "ashby:parabola-io": 14,
 "ashby:the-robotics-company": 32,
 "greenhouse:abnormalsecurity": 27,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1797017459,
 "last_run": {
-"boards": 915,
-"duration_s": 200.0,
+"boards": 4918,
+"duration_s": 341.7,
 "errors": {
-"0": 44,
-"404": 1,
-"429": 316
+"0": 26,
+"404": 3,
+"429": 874
 },
-"excluded_citizen_only": 0,
-"failed": 361,
-"immediate": 0,
-"interns": 3823,
-"jobs": 56146,
-"new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-11 14:49 ET",
-"throttled": 360,
+"excluded_citizen_only": 1,
+"failed": 903,
+"immediate": 2,
+"interns": 9202,
+"jobs": 182977,
+"new_alerts": 5,
+"ok": 4015,
+"ran_at": "2026-12-11 14:52 ET",
+"throttled": 900,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 25353
+"top_ok": 373,
+"tracked_intern_postings": 25363
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6259,6 +6259,7 @@
 "asml|ai computational science": 1796083678,
 "asml|ai computational science source virtual": 1796074175,
 "asml|ai devops engineer": 1796839509,
+"asml|ai planning supply": 1797018774,
 "asml|algorithm deep learning": 1796832886,
 "asml|alignment competency engineer metrology optical": 1796698850,
 "asml|analyst data production": 1796699998,
@@ -7203,6 +7204,7 @@
 "essentia health|community health": 1796142476,
 "etched|architecture datapath": 1796940258,
 "eulerity|ai automation marketing product": 1796248580,
+"eulerity|development engineer web": 1797018774,
 "eurofins|3 6 it month opportunity or": 1796137326,
 "eurofins|6 ai engineering month software": 1796733654,
 "eurofins|6 benefits compensation month": 1796633628,
@@ -7800,6 +7802,7 @@
 "intact|4 actuariat automne en hiver mois stage stagiaire t": 1796319553,
 "integration innovation i3|cybersecurity": 1796195790,
 "integration innovation i3|engineering software": 1796398971,
+"integration innovation i3|linux": 1797018774,
 "intel|ai chain planning scpo supply": 1796762669,
 "intel|ai gpu graduate research": 1796657833,
 "intel|ai gpu research undergraduate": 1796657007,
@@ -8005,7 +8008,7 @@
 "kla|analytics d data materials r science": 1796492568,
 "kla|application engineer software": 1796291507,
 "kla|chain network optimization supply": 1796491001,
-"kla|design engineer mechanical": 1797014551,
+"kla|design engineer mechanical": 1797018774,
 "kla|development engineer product": 1796185524,
 "kla|development lks npi products training": 1796781823,
 "kla|digital electron microscopy scanning twin": 1796347215,
@@ -10105,6 +10108,7 @@
 "ufp industries|ap": 1796402919,
 "uhaul|development software": 1796748629,
 "ul research institutes|data fire institute research safety science": 1796867566,
+"ul solutions|apprentice automation laboratory process technician": 1797018774,
 "ul solutions|laboratory sar": 1796644488,
 "uline|development software": 1796139070,
 "uline|digital marketing": 1796941345,
@@ -10351,7 +10355,7 @@
 "wolverine world wide|ceo championed digital marketing": 1796654248,
 "wonderful|administration csr healthcare": 1796661254,
 "wonderful|family scholar wellness wonderful": 1796845493,
-"wonderful|high scholar school success wonderful": 1796943374,
+"wonderful|high scholar school success wonderful": 1797018774,
 "wonder|analysis data engineer process": 1796738812,
 "woocheen|cyber sealaska security": 1796867566,
 "woodmenlife|engineer software": 1796415094,
@@ -10462,5 +10466,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 812
+"sweep_n": 813
 }
