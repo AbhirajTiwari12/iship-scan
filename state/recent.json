@@ -97088,5 +97088,24 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers2:2604519",
 "_ts": 1797026099
+},
+{
+"role_title": "Key Account Intern (all genders)",
+"company": "Philips",
+"posted_at": "2026-12-11 16:58 ET (first seen)",
+"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Warszawa/Key-Account-Intern--all-genders-_592831",
+"detected_at": "2026-12-11 16:58 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Warszawa",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:philips:jobs-and-careers:592831",
+"_ts": 1797026300
 }
 ]

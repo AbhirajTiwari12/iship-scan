@@ -5858,23 +5858,23 @@
 "last_digest": 1797022937,
 "last_run": {
 "boards": 914,
-"duration_s": 197.1,
+"duration_s": 192.9,
 "errors": {
-"0": 68,
-"429": 312
+"0": 62,
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 380,
+"failed": 373,
 "immediate": 1,
-"interns": 3818,
-"jobs": 55419,
+"interns": 3840,
+"jobs": 55704,
 "new_alerts": 1,
-"ok": 534,
-"ran_at": "2026-12-11 16:54 ET",
-"throttled": 380,
+"ok": 541,
+"ran_at": "2026-12-11 16:58 ET",
+"throttled": 373,
 "top_boards": 407,
-"top_ok": 350,
-"tracked_intern_postings": 25476
+"top_ok": 346,
+"tracked_intern_postings": 25479
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8958,6 +8958,7 @@
 "persona ai|manipulation robotics software": 1796747058,
 "philadelphia gas works|data engineering science services": 1797009532,
 "philips|": 1796026937,
+"philips|account all genders key": 1797026300,
 "philips|acoustics bothell engineering ultrasound wa": 1796831534,
 "philips|adoption fi healthcare li non thesis": 1796657833,
 "philips|advanced engineer manufacturing mn plymouth": 1796082174,
