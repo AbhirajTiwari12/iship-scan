@@ -92965,5 +92965,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:521dca87-5b35-4077-9bcb-82ffe7104757",
 "_ts": 1796985136
+},
+{
+"role_title": "Software Engineer Intern, AI Agent Platform - Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-11 05:35 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineer-Intern--AI-Agent-Platform---Summer-2027_JR2031453",
+"detected_at": "2026-12-11 05:35 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "AI/ML",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 104,
+"source": "workday",
+"id": "wd:nvidia:NVIDIAExternalCareerSite:JR2031453",
+"_ts": 1796985353
+},
+{
+"role_title": "Student worker",
+"company": "LEGO",
+"posted_at": "2026-12-11 05:35 ET (first seen)",
+"link": "https://lego.wd103.myworkdayjobs.com/LEGO_External/job/Shanghai/Student-worker_0000039533",
+"detected_at": "2026-12-11 05:35 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:lego:LEGO_External:Shanghai",
+"_ts": 1796985353
 }
 ]

@@ -5827,7 +5827,7 @@
 "greenhouse:udemy": 152,
 "greenhouse:xai": 160,
 "lever:3pillarglobal": 10,
-"lever:gravie": 8,
+"lever:gravie": 9,
 "rippling:duku-ai": 10,
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 914,
-"duration_s": 214.3,
+"boards": 5109,
+"duration_s": 337.5,
 "errors": {
-"0": 232,
-"429": 132
+"0": 10,
+"404": 1,
+"429": 1019
 },
 "excluded_citizen_only": 0,
-"failed": 364,
-"immediate": 0,
-"interns": 3771,
-"jobs": 54807,
+"failed": 1030,
+"immediate": 1,
+"interns": 9487,
+"jobs": 185100,
 "new_alerts": 2,
-"ok": 550,
-"ran_at": "2026-12-11 05:32 ET",
-"throttled": 364,
+"ok": 4079,
+"ran_at": "2026-12-11 05:35 ET",
+"throttled": 1029,
 "top_boards": 407,
-"top_ok": 390,
-"tracked_intern_postings": 24915
+"top_ok": 389,
+"tracked_intern_postings": 24922
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8029,6 +8030,7 @@
 "legendcareers|data omics science": 1796963518,
 "legendcareers|data science translational": 1796963518,
 "lego|central execution sourcing student worker": 1796094725,
+"lego|student worker": 1796985353,
 "legrand|copper engineering": 1796945195,
 "legrand|electrical engineering part time": 1796907749,
 "legrand|engineering mechanical": 1796744159,
@@ -8701,7 +8703,7 @@
 "nvent|buyer": 1796209196,
 "nvent|engineering mechanical": 1796331585,
 "nvidia|advanced data generation phd research simulation synthetic user": 1796363261,
-"nvidia|agent ai engineer platform software": 1796984148,
+"nvidia|agent ai engineer platform software": 1796985353,
 "nvidia|agent ai evaluation generation research": 1796952170,
 "nvidia|agentic ai engineer": 1796435410,
 "nvidia|ai applications engineer hardware physical": 1796094132,
@@ -10322,5 +10324,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 773
+"sweep_n": 774
 }
