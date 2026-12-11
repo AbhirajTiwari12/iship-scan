@@ -5858,23 +5858,23 @@
 "last_digest": 1797028318,
 "last_run": {
 "boards": 914,
-"duration_s": 217.6,
+"duration_s": 205.1,
 "errors": {
-"0": 47,
-"429": 312
+"0": 42,
+"429": 310
 },
 "excluded_citizen_only": 0,
-"failed": 359,
-"immediate": 2,
-"interns": 3806,
-"jobs": 56064,
-"new_alerts": 2,
-"ok": 555,
-"ran_at": "2026-12-11 18:17 ET",
-"throttled": 359,
+"failed": 352,
+"immediate": 1,
+"interns": 3877,
+"jobs": 56481,
+"new_alerts": 1,
+"ok": 562,
+"ran_at": "2026-12-11 18:21 ET",
+"throttled": 352,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 25526
+"top_ok": 366,
+"tracked_intern_postings": 25527
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7084,6 +7084,7 @@
 "daycos|engineer software": 1796126893,
 "deckers brands|ecommerce hoka na": 1796175612,
 "dell technologies|engineering oem sales solutions undergraduate": 1796665147,
+"dell technologies|graduate isg management product": 1797031296,
 "dell technologies|insights qualitative research user": 1796055578,
 "dell technologies|undergraduate": 1796939707,
 "delta faucet of tennessee|design industrial": 1796963518,
