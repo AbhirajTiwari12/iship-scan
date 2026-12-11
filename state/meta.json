@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 4916,
-"duration_s": 320.5,
+"boards": 915,
+"duration_s": 195.9,
 "errors": {
-"0": 19,
-"429": 864
+"0": 44,
+"429": 291
 },
 "excluded_citizen_only": 0,
-"failed": 883,
-"immediate": 2,
-"interns": 9187,
-"jobs": 183927,
-"new_alerts": 2,
-"ok": 4033,
-"ran_at": "2026-12-10 22:22 ET",
-"throttled": 883,
+"failed": 335,
+"immediate": 1,
+"interns": 3827,
+"jobs": 56425,
+"new_alerts": 1,
+"ok": 580,
+"ran_at": "2026-12-10 22:28 ET",
+"throttled": 335,
 "top_boards": 407,
-"top_ok": 379,
-"tracked_intern_postings": 24586
+"top_ok": 377,
+"tracked_intern_postings": 24587
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6264,7 +6264,7 @@
 "asml|engineer field service": 1796694511,
 "asml|engineer firmware": 1796151086,
 "asml|engineer industrial mechanical": 1796068667,
-"asml|engineer manufacturing": 1796958635,
+"asml|engineer manufacturing": 1796959701,
 "asml|engineer mechanical": 1796922789,
 "asml|engineer mechatronics": 1796851776,
 "asml|engineer operations proto": 1796748089,

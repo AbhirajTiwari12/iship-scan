@@ -91141,5 +91141,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-hpe-jobsathpe-1214074",
 "_ts": 1796959376
+},
+{
+"role_title": "Internship - Manufacturing Engineer",
+"company": "ASML",
+"posted_at": "2026-12-10 22:28 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Manufacturing-Engineer_J-00360676",
+"detected_at": "2026-12-10 22:28 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00360676",
+"_ts": 1796959701
 }
 ]
