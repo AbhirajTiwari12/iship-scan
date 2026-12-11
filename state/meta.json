@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797012008,
 "last_run": {
-"boards": 914,
-"duration_s": 184.6,
+"boards": 4915,
+"duration_s": 365.1,
 "errors": {
-"0": 58,
-"429": 317
+"0": 15,
+"429": 877
 },
 "excluded_citizen_only": 0,
-"failed": 375,
-"immediate": 1,
-"interns": 3866,
-"jobs": 55454,
+"failed": 892,
+"immediate": 2,
+"interns": 9314,
+"jobs": 183933,
 "new_alerts": 3,
-"ok": 539,
-"ran_at": "2026-12-11 13:19 ET",
-"throttled": 375,
+"ok": 4023,
+"ran_at": "2026-12-11 13:22 ET",
+"throttled": 892,
 "top_boards": 407,
-"top_ok": 352,
-"tracked_intern_postings": 25263
+"top_ok": 385,
+"tracked_intern_postings": 25267
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7787,6 +7787,7 @@
 "intel|compiler engineer gpu": 1796554997,
 "intel|compiler engineer graduate": 1796115399,
 "intel|compiler engineering gpu": 1796619627,
+"intel|design engineer rtl": 1797013347,
 "intel|design engineer verification": 1796342597,
 "intel|design engineering ip student worker": 1796655919,
 "intel|design gpu integration student worker": 1796771219,
@@ -8501,6 +8502,7 @@
 "mom s meals|coordinator project": 1796314932,
 "momentive|development hardcoat research": 1796056686,
 "mongodb|ai nyc people transformation": 1796738192,
+"monolithic power systems|applications engineer field": 1797013347,
 "monolithic power systems|engineer marketing product": 1796085611,
 "monolithic power systems|helpdesk it": 1796769114,
 "montage|beverage food supervisor": 1796320191,
@@ -9573,7 +9575,7 @@
 "sinclair|arc ksnv news": 1796397156,
 "sinclair|arc news wham": 1796397156,
 "sinclair|desk engineering national news": 1796962265,
-"sinclair|news": 1796395311,
+"sinclair|news": 1797013347,
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
 "sk hynix|design ecc engineering": 1796259186,
@@ -10426,5 +10428,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 806
+"sweep_n": 807
 }
