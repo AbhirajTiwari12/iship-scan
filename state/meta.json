@@ -5858,23 +5858,23 @@
 "last_digest": 1797001391,
 "last_run": {
 "boards": 914,
-"duration_s": 194.6,
+"duration_s": 193.0,
 "errors": {
-"0": 34,
-"429": 296
+"0": 308,
+"429": 46
 },
 "excluded_citizen_only": 0,
-"failed": 330,
-"immediate": 0,
-"interns": 4034,
-"jobs": 57236,
-"new_alerts": 2,
-"ok": 584,
-"ran_at": "2026-12-11 11:12 ET",
-"throttled": 330,
+"failed": 354,
+"immediate": 1,
+"interns": 2318,
+"jobs": 53928,
+"new_alerts": 1,
+"ok": 560,
+"ran_at": "2026-12-11 11:15 ET",
+"throttled": 354,
 "top_boards": 407,
-"top_ok": 388,
-"tracked_intern_postings": 25149
+"top_ok": 402,
+"tracked_intern_postings": 25150
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7579,6 +7579,7 @@
 "hntb|engineer": 1796424894,
 "hntb|environmental": 1796159980,
 "hologic|development engineer new product": 1796949407,
+"hologic|electrical engineering": 1797005737,
 "hologic|engineer software": 1796949989,
 "home depot|engineering software": 1796924689,
 "homeoffice na urbn|anthropologie display visual": 1796415094,

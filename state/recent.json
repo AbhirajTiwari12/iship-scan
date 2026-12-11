@@ -94466,5 +94466,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-moog-moog-external-career-site-R-26-21781",
 "_ts": 1797005539
+},
+{
+"role_title": "Electrical Engineering Co-op",
+"company": "Hologic",
+"posted_at": "2026-12-11",
+"link": "https://ebwb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12917",
+"detected_at": "2026-12-11 11:15 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "EE/ECE",
+"location": "Marlborough, MA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "oracle",
+"id": "or:ebwb:CX:12917",
+"_ts": 1797005737
 }
 ]
