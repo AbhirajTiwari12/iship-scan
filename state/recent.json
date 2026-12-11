@@ -93231,5 +93231,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:26307248-c09c-41b3-831d-9e9fbfcb9abc",
 "_ts": 1796987651
+},
+{
+"role_title": "Photonic Integrated Circuits Test Coop",
+"company": "Nokia",
+"posted_at": "2026-12-10",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42065",
+"detected_at": "2026-12-11 06:28 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:42065",
+"_ts": 1796988510
 }
 ]

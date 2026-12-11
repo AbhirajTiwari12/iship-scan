@@ -5857,25 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 4917,
-"duration_s": 280.5,
+"boards": 914,
+"duration_s": 188.0,
 "errors": {
-"0": 30,
-"404": 1,
-"429": 905
+"0": 47,
+"429": 311
 },
 "excluded_citizen_only": 0,
-"failed": 936,
-"immediate": 0,
-"interns": 9234,
-"jobs": 182436,
+"failed": 358,
+"immediate": 1,
+"interns": 3904,
+"jobs": 56028,
 "new_alerts": 1,
-"ok": 3981,
-"ran_at": "2026-12-11 06:14 ET",
-"throttled": 935,
+"ok": 556,
+"ran_at": "2026-12-11 06:28 ET",
+"throttled": 358,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 24939
+"top_ok": 365,
+"tracked_intern_postings": 24940
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8619,6 +8618,7 @@
 "noblis|computer hardware integration": 1796744159,
 "nokia|6g bell labs radio systems": 1796748089,
 "nokia|asic bell labs platform research": 1796666276,
+"nokia|circuits integrated photonic test": 1796988510,
 "nokia|documentation technical writer": 1796764996,
 "nokia|electronic intl opto subsystems": 1796244098,
 "nokia|electronic opto subsystems": 1796244417,
