@@ -96518,5 +96518,43 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:4161c100-ae86-440d-9f09-532209002c13",
 "_ts": 1797020932
+},
+{
+"role_title": "Directed Energy Intern - Summer 2027",
+"company": "Antares Nuclear",
+"posted_at": "2026-12-11 15:31 ET",
+"link": "https://jobs.ashbyhq.com/Antares/47ed8dfd-130d-4b5c-9e08-52b0152022c1",
+"detected_at": "2026-12-11 15:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Los Angeles",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 33,
+"source": "ashby",
+"id": "ab:Antares:47ed8dfd-130d-4b5c-9e08-52b0152022c1",
+"_ts": 1797021496
+},
+{
+"role_title": "Energy Engineering & Auditing Intern",
+"company": "Verdantas",
+"posted_at": "2026-12-11 15:38 ET (first seen)",
+"link": "https://verdantas.wd108.myworkdayjobs.com/Verdantas/job/New-York-NY-En-Power/Energy-Engineering---Auditing-Intern_R-101293-1",
+"detected_at": "2026-12-11 15:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "New York, NY (En-Power)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:verdantas:Verdantas:R-101293",
+"_ts": 1797021496
 }
 ]
