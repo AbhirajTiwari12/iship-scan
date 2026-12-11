@@ -96309,5 +96309,24 @@
 "source": "smartrecruiters",
 "id": "sr:Expeditors:744000166731790",
 "_ts": 1797019907
+},
+{
+"role_title": "ML PhD Intern - LLMs & Generative AI",
+"company": "Truveta",
+"posted_at": "2026-12-11 15:17 ET",
+"link": "https://job-boards.greenhouse.io/truveta/jobs/6290567004",
+"detected_at": "2026-12-11 15:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Seattle, WA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 25,
+"source": "greenhouse",
+"id": "gh:truveta:6290567004",
+"_ts": 1797020433
 }
 ]
