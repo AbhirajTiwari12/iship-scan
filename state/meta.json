@@ -5837,7 +5837,7 @@
 "workday:gen|wd1|careers": 15,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 11,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 113,
+"workday:gtsgbu|wd3|Careers": 114,
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 29,
 "workday:liveramp|wd5|LiveRampCareers": 6,
@@ -5858,24 +5858,23 @@
 "last_digest": 1797006862,
 "last_run": {
 "boards": 915,
-"duration_s": 207.2,
+"duration_s": 202.4,
 "errors": {
-"0": 49,
-"403": 1,
-"429": 296
+"0": 264,
+"429": 122
 },
 "excluded_citizen_only": 0,
-"failed": 346,
+"failed": 386,
 "immediate": 1,
-"interns": 3879,
-"jobs": 56219,
+"interns": 2257,
+"jobs": 52809,
 "new_alerts": 1,
-"ok": 569,
-"ran_at": "2026-12-11 12:32 ET",
-"throttled": 345,
+"ok": 529,
+"ran_at": "2026-12-11 12:39 ET",
+"throttled": 386,
 "top_boards": 407,
-"top_ok": 368,
-"tracked_intern_postings": 25226
+"top_ok": 377,
+"tracked_intern_postings": 25228
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7418,6 +7417,7 @@
 "general dynamics information technology|analytics associate data": 1796949407,
 "general dynamics information technology|analytics associate data gdit program": 1796937168,
 "general dynamics information technology|artificial associate intelligence learning machine": 1796937168,
+"general dynamics information technology|artificial developer intelligence software": 1797010781,
 "general dynamics information technology|associate assurance quality": 1796318833,
 "general dynamics information technology|cloud developer": 1796928154,
 "general dynamics information technology|cloud services": 1796937168,

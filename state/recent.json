@@ -95150,5 +95150,24 @@
 "source": "workday",
 "id": "wd:geaerospace:ge_externalsite:R5044534",
 "_ts": 1797010374
+},
+{
+"role_title": "Summer 2027 Artificial Intelligence / Software Developer Internship",
+"company": "General Dynamics Information Technology",
+"posted_at": "2026-12-11 12:39 ET (first seen)",
+"link": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1",
+"detected_at": "2026-12-11 12:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "USA VA Sterling",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:gdit:gdit_earlytalent:RQ233477",
+"_ts": 1797010781
 }
 ]
