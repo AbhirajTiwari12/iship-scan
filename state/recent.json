@@ -90704,5 +90704,24 @@
 "source": "workday",
 "id": "wd:roche:ROG-A2O-GENE:202611-129665",
 "_ts": 1796951820
+},
+{
+"role_title": "Research Intern, AI Agent Evaluation and Generation - Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-10 20:22 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Intern--AI-Agent-Evaluation-and-Generation---Summer-2027_JR2030956",
+"detected_at": "2026-12-10 20:22 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "AI/ML",
+"location": "US, CA, Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 106,
+"source": "workday",
+"id": "wd:nvidia:NVIDIAExternalCareerSite:JR2030956",
+"_ts": 1796952170
 }
 ]

@@ -5857,25 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796949194,
 "last_run": {
-"boards": 5111,
-"duration_s": 345.1,
+"boards": 914,
+"duration_s": 205.5,
 "errors": {
-"0": 34,
-"404": 3,
-"429": 1037
+"0": 316,
+"429": 102
 },
 "excluded_citizen_only": 0,
-"failed": 1074,
-"immediate": 3,
-"interns": 9046,
-"jobs": 183626,
-"new_alerts": 4,
-"ok": 4037,
-"ran_at": "2026-12-10 20:17 ET",
-"throttled": 1071,
+"failed": 418,
+"immediate": 1,
+"interns": 2120,
+"jobs": 51708,
+"new_alerts": 1,
+"ok": 496,
+"ran_at": "2026-12-10 20:22 ET",
+"throttled": 418,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 24521
+"top_ok": 360,
+"tracked_intern_postings": 24523
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8628,6 +8627,7 @@
 "nvent|buyer": 1796209196,
 "nvent|engineering mechanical": 1796331585,
 "nvidia|advanced data generation phd research simulation synthetic user": 1796363261,
+"nvidia|agent ai evaluation generation research": 1796952170,
 "nvidia|agentic ai engineer": 1796435410,
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
