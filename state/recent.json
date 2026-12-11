@@ -94979,5 +94979,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:1a868e18-bfa7-4bb3-ba33-37d612990ce7",
 "_ts": 1797009331
+},
+{
+"role_title": "Intern - Software Engineer, Agent Platform",
+"company": "Rescale",
+"posted_at": "2026-12-11 12:18 ET",
+"link": "https://jobs.ashbyhq.com/rescale/e8cc3cce-efc0-4d25-82a1-da198842248f",
+"detected_at": "2026-12-11 12:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Remote (United States)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "ashby",
+"id": "ab:rescale:e8cc3cce-efc0-4d25-82a1-da198842248f",
+"_ts": 1797009532
+},
+{
+"role_title": "Summer Intern - Engineering Services - Data Science",
+"company": "Philadelphia Gas Works",
+"posted_at": "2026-12-11 12:18 ET (first seen)",
+"link": "https://careers-pgworks.icims.com/jobs/2226/summer-intern---engineering-services---data-science/job",
+"detected_at": "2026-12-11 12:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "icims",
+"id": "ic:careers-pgworks:2226",
+"_ts": 1797009532
 }
 ]

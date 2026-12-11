@@ -5810,7 +5810,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 131,
 "ashby:context": 11,
 "ashby:cursor": 171,
-"ashby:lendable": 15,
+"ashby:lendable": 16,
 "ashby:limble": 32,
 "ashby:parabola-io": 14,
 "ashby:the-robotics-company": 32,
@@ -5819,11 +5819,11 @@
 "greenhouse:apolloio": 36,
 "greenhouse:auctane": 33,
 "greenhouse:cribl": 22,
-"greenhouse:drivewealth": 7,
+"greenhouse:drivewealth": 8,
 "greenhouse:hankooktireamericacorp": 30,
 "greenhouse:lucidbots": 30,
 "greenhouse:qgenda": 14,
-"greenhouse:shein": 40,
+"greenhouse:shein": 41,
 "greenhouse:udemy": 152,
 "greenhouse:xai": 175,
 "lever:3pillarglobal": 10,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1797006862,
 "last_run": {
-"boards": 915,
-"duration_s": 196.4,
+"boards": 5112,
+"duration_s": 308.7,
 "errors": {
-"0": 60,
-"429": 319
+"0": 26,
+"404": 3,
+"429": 1068
 },
 "excluded_citizen_only": 0,
-"failed": 379,
-"immediate": 1,
-"interns": 3897,
-"jobs": 55456,
-"new_alerts": 3,
-"ok": 536,
-"ran_at": "2026-12-11 12:15 ET",
-"throttled": 379,
+"failed": 1097,
+"immediate": 0,
+"interns": 9260,
+"jobs": 183040,
+"new_alerts": 2,
+"ok": 4015,
+"ran_at": "2026-12-11 12:18 ET",
+"throttled": 1094,
 "top_boards": 407,
-"top_ok": 355,
-"tracked_intern_postings": 25209
+"top_ok": 371,
+"tracked_intern_postings": 25213
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8882,6 +8883,7 @@
 "persona ai|engineer mechanical": 1796831534,
 "persona ai|engineer perception": 1796831534,
 "persona ai|manipulation robotics software": 1796747058,
+"philadelphia gas works|data engineering science services": 1797009532,
 "philips|": 1796026937,
 "philips|acoustics bothell engineering ultrasound wa": 1796831534,
 "philips|adoption fi healthcare li non thesis": 1796657833,
@@ -9098,6 +9100,7 @@
 "renesaselectronics|analog design": 1796867566,
 "renesaselectronics|design mixed signal system": 1796867566,
 "republic services|": 1796164462,
+"rescale|agent engineer platform software": 1797009532,
 "rescale|agentic ai solutions": 1796429146,
 "rescale|ai engineer software": 1796421610,
 "rescale|engineer hpc services": 1796548796,
@@ -10405,5 +10408,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 801
+"sweep_n": 802
 }
