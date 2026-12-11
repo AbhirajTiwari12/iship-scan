@@ -5824,7 +5824,7 @@
 "greenhouse:lucidbots": 26,
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
-"greenhouse:udemy": 149,
+"greenhouse:udemy": 152,
 "greenhouse:xai": 160,
 "lever:3pillarglobal": 10,
 "lever:gravie": 6,
@@ -5857,25 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 4917,
-"duration_s": 303.5,
+"boards": 5109,
+"duration_s": 291.9,
 "errors": {
-"0": 27,
-"404": 2,
-"429": 880
+"0": 39,
+"429": 1058
 },
 "excluded_citizen_only": 0,
-"failed": 909,
+"failed": 1097,
 "immediate": 0,
-"interns": 9188,
-"jobs": 183181,
-"new_alerts": 2,
-"ok": 4008,
-"ran_at": "2026-12-10 23:47 ET",
-"throttled": 907,
-"top_boards": 408,
-"top_ok": 369,
-"tracked_intern_postings": 24756
+"interns": 9161,
+"jobs": 182711,
+"new_alerts": 4,
+"ok": 4012,
+"ran_at": "2026-12-11 00:05 ET",
+"throttled": 1097,
+"top_boards": 407,
+"top_ok": 355,
+"tracked_intern_postings": 24770
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7097,8 +7096,11 @@
 "emcor|it": 1796226631,
 "emcor|safety": 1796229884,
 "emergent|experience patient": 1796081814,
+"emerson collective|ai crm enablement technology": 1796965539,
 "emerson collective|chicago cred data": 1796963518,
+"emerson collective|cyber operations technology": 1796965539,
 "emerson collective|data": 1796861099,
+"emerson collective|education institute programming xq": 1796965539,
 "emerson electric|advanced engineering manufacturing": 1796053718,
 "emerson electric|cloud engineer software": 1796803604,
 "emerson electric|cloud engineering software": 1796797153,
@@ -9499,6 +9501,7 @@
 "smartsheet|engineer management resource software team": 1796945665,
 "smartsheet|engineering find software team": 1796772301,
 "smartsheet|engineering graph knowledge software team": 1796773681,
+"smartsheet|engineering management resource software team": 1796965539,
 "smartsheet|engineering software subscriptions team": 1796693761,
 "smartsheet|engineering software table team": 1796693761,
 "smartsheet|engineering software vsactual": 1796697135,
@@ -10293,5 +10296,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 751
+"sweep_n": 752
 }
