@@ -5807,11 +5807,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 137,
-"ashby:context": 12,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 138,
+"ashby:context": 13,
 "ashby:cursor": 171,
 "ashby:lendable": 19,
-"ashby:limble": 33,
+"ashby:limble": 34,
 "ashby:parabola-io": 14,
 "ashby:the-robotics-company": 32,
 "greenhouse:abnormalsecurity": 27,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1797012008,
 "last_run": {
-"boards": 915,
-"duration_s": 185.8,
+"boards": 4918,
+"duration_s": 330.2,
 "errors": {
-"0": 58,
-"404": 1,
-"429": 315
+"0": 44,
+"404": 3,
+"429": 910
 },
 "excluded_citizen_only": 0,
-"failed": 374,
+"failed": 957,
 "immediate": 0,
-"interns": 3833,
-"jobs": 55725,
-"new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-11 14:18 ET",
-"throttled": 373,
+"interns": 9065,
+"jobs": 181905,
+"new_alerts": 7,
+"ok": 3961,
+"ran_at": "2026-12-11 14:22 ET",
+"throttled": 954,
 "top_boards": 407,
-"top_ok": 353,
-"tracked_intern_postings": 25315
+"top_ok": 354,
+"tracked_intern_postings": 25325
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6145,7 +6145,9 @@
 "ametek|92121 ai automation ca diego engineering san": 1796970824,
 "ametek|92121 ca diego engineering fpga san": 1796971100,
 "ametek|engineering fpga": 1796898152,
+"amgen|affairs graduate obesity regulatory": 1797016941,
 "amgen|ai allocation cpso enabled staff undergrad": 1796653709,
+"amgen|albany new oh operations undergrad": 1797016941,
 "amgen|biology computational graduate": 1796738622,
 "amgen|biostatistics grad": 1796747585,
 "amgen|business d insights performance r": 1796774741,
@@ -6845,7 +6847,10 @@
 "charter manufacturing|engineer process round year": 1796256397,
 "charter manufacturing|engineer quality": 1796256397,
 "chemours|analyst data visualization": 1796757795,
+"chemours|cheme": 1797016941,
 "chemours|chemical engineering": 1796068309,
+"chemours|electrical engineer": 1797016941,
+"chemours|engineer mechanical": 1797016941,
 "chevron|civil engineering facilities": 1797006133,
 "chevron|construction engineering facilities operations turnarounds": 1797006133,
 "chicago mercantile exchange|analytics data": 1796507293,
@@ -7284,6 +7289,7 @@
 "formfactor|engineering semiconductor": 1796898152,
 "formlabsinternships|build team": 1796223159,
 "formlabs|business engineer systems": 1796162785,
+"formlabs|design industrial": 1797016941,
 "formlabs|hardware integration systems": 1796507293,
 "formlabs|operations technology": 1796156081,
 "formlabs|print production": 1796233808,
@@ -9109,6 +9115,7 @@
 "rbi|fl miami program rbi undergraduate": 1796147598,
 "re build manufacturing|design engineer harness wire": 1796936077,
 "re build manufacturing|engineering mechanical": 1796166684,
+"re spec|engineering geology student": 1797016941,
 "red bull|analytics crm data": 1796226631,
 "red bull|category international": 1796407709,
 "red bull|commerce international q": 1796046505,
@@ -10448,5 +10455,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 810
+"sweep_n": 811
 }
