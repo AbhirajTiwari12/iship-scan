@@ -5827,7 +5827,7 @@
 "greenhouse:udemy": 152,
 "greenhouse:xai": 160,
 "lever:3pillarglobal": 10,
-"lever:gravie": 7,
+"lever:gravie": 8,
 "rippling:duku-ai": 10,
 "workable:twgai": 23,
 "workday:23andme|wd5|23": 6,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 914,
-"duration_s": 207.8,
+"boards": 4916,
+"duration_s": 370.4,
 "errors": {
-"0": 57,
-"429": 308
+"0": 3,
+"404": 1,
+"429": 840
 },
 "excluded_citizen_only": 0,
-"failed": 365,
-"immediate": 0,
-"interns": 3935,
-"jobs": 55990,
-"new_alerts": 0,
-"ok": 549,
-"ran_at": "2026-12-11 05:12 ET",
-"throttled": 365,
+"failed": 844,
+"immediate": 1,
+"interns": 9428,
+"jobs": 185189,
+"new_alerts": 1,
+"ok": 4072,
+"ran_at": "2026-12-11 05:15 ET",
+"throttled": 843,
 "top_boards": 407,
-"top_ok": 351,
-"tracked_intern_postings": 24902
+"top_ok": 398,
+"tracked_intern_postings": 24906
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8699,6 +8700,7 @@
 "nvent|buyer": 1796209196,
 "nvent|engineering mechanical": 1796331585,
 "nvidia|advanced data generation phd research simulation synthetic user": 1796363261,
+"nvidia|agent ai engineer platform software": 1796984148,
 "nvidia|agent ai evaluation generation research": 1796952170,
 "nvidia|agentic ai engineer": 1796435410,
 "nvidia|ai applications engineer hardware physical": 1796094132,
@@ -10319,5 +10321,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 772
+"sweep_n": 773
 }
