@@ -94713,5 +94713,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51695",
 "_ts": 1797006133
+},
+{
+"role_title": "Apprentice HVAC Controls Technician",
+"company": "Tranetechnologies",
+"posted_at": "2026-12-11 11:28 ET (first seen)",
+"link": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Birmingham-Alabama/Apprentice-HVAC-Controls-Technician_JR-21368-1",
+"detected_at": "2026-12-11 11:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Birmingham, Alabama",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:tranetechnologies:trane_technologies_careers:JR-21368",
+"_ts": 1797006523
 }
 ]
