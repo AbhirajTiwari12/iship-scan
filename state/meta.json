@@ -5825,7 +5825,7 @@
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
 "greenhouse:udemy": 152,
-"greenhouse:xai": 168,
+"greenhouse:xai": 169,
 "lever:3pillarglobal": 10,
 "lever:gravie": 10,
 "rippling:duku-ai": 10,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796996084,
 "last_run": {
-"boards": 916,
-"duration_s": 191.9,
+"boards": 4917,
+"duration_s": 363.2,
 "errors": {
-"0": 58,
+"0": 13,
 "404": 1,
-"429": 302
+"429": 878
 },
-"excluded_citizen_only": 1,
-"failed": 361,
+"excluded_citizen_only": 0,
+"failed": 892,
 "immediate": 0,
-"interns": 3916,
-"jobs": 56119,
-"new_alerts": 0,
-"ok": 555,
-"ran_at": "2026-12-11 09:30 ET",
-"throttled": 360,
+"interns": 9324,
+"jobs": 183953,
+"new_alerts": 3,
+"ok": 4025,
+"ran_at": "2026-12-11 09:34 ET",
+"throttled": 891,
 "top_boards": 408,
-"top_ok": 356,
-"tracked_intern_postings": 25042
+"top_ok": 388,
+"tracked_intern_postings": 25048
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6874,7 +6874,7 @@
 "city of oklahoma city|city part round time year": 1796106182,
 "city of philadelphia|archival development planning": 1796922407,
 "city of philadelphia|development housing income mixed planning": 1796757795,
-"city of philadelphia|e h m o optimization": 1796824681,
+"city of philadelphia|e h m o optimization": 1796999659,
 "city of philadelphia|housing income mixed": 1796919570,
 "city of sioux falls|architecture ascend landscape": 1796867566,
 "city utilities of springfield|admin database it": 1796319553,
@@ -8944,6 +8944,7 @@
 "prior labs|associate new visiting york": 1796275559,
 "prizepicks|data science": 1796247509,
 "proarch|consulting cybersecurity security": 1796586270,
+"proconex|december": 1796999659,
 "procter and gamble|analytics data engineering it program": 1796738622,
 "procter and gamble|apprentice automation technician": 1796319013,
 "procter and gamble|associate cincinnati researcher state": 1796748449,
@@ -9435,6 +9436,7 @@
 "seagate technology|client edge engineering software": 1796951604,
 "seattle sounders fc|educational fc performance reign": 1796076870,
 "seaworldentertainment|it technician": 1796084464,
+"secretariat|engineering sciences": 1796999659,
 "securian financial|application apprentice data development engineering": 1796774741,
 "semianalysis|ai tokenomics": 1796591814,
 "semtech|applications engineer placement university year": 1796960529,
@@ -10362,5 +10364,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 790
+"sweep_n": 791
 }
