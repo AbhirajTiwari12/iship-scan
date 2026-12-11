@@ -96062,5 +96062,43 @@
 "source": "workday",
 "id": "wd:roche:ROG-A2O-GENE:202612-131033",
 "_ts": 1797018047
+},
+{
+"role_title": "Applied AI Research Internship - Year Round",
+"company": "CME Group",
+"posted_at": "2026-12-11 14:45 ET (first seen)",
+"link": "https://cmegroup.wd1.myworkdayjobs.com/cme_careers/job/Chicago---20-S-Wacker/Applied-AI-Research-Internship---Year-Round_35121",
+"detected_at": "2026-12-11 14:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Chicago - 20 S. Wacker",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:cmegroup:cme_careers:35121",
+"_ts": 1797018355
+},
+{
+"role_title": "Infrastructure Intern, Windows & Unix Security Vulnerability Management",
+"company": "The Clearing House",
+"posted_at": "2026-12-11 14:07 ET",
+"link": "https://go.vansh.nyc/1Yl",
+"detected_at": "2026-12-11 14:45 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Winston-Salem, NC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:5e2aade9-ffaa-4caf-8854-b099879b54f8",
+"_ts": 1797018355
 }
 ]

@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 143,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 144,
 "ashby:context": 14,
 "ashby:cursor": 171,
 "ashby:lendable": 19,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1797017459,
 "last_run": {
-"boards": 5111,
-"duration_s": 305.7,
+"boards": 915,
+"duration_s": 199.8,
 "errors": {
-"0": 34,
-"404": 3,
-"429": 1071
+"0": 47,
+"404": 1,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 1108,
-"immediate": 0,
-"interns": 9198,
-"jobs": 182230,
+"failed": 363,
+"immediate": 1,
+"interns": 3896,
+"jobs": 56087,
 "new_alerts": 2,
-"ok": 4003,
-"ran_at": "2026-12-11 14:40 ET",
-"throttled": 1105,
+"ok": 552,
+"ran_at": "2026-12-11 14:45 ET",
+"throttled": 362,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 25344
+"top_ok": 362,
+"tracked_intern_postings": 25351
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6926,6 +6926,7 @@
 "clearing house|access identity management": 1796963518,
 "clearing house|ai data": 1797016540,
 "clearing house|devops technology": 1797016540,
+"clearing house|infrastructure management security unix vulnerability windows": 1797018355,
 "clera|associate founder": 1796836860,
 "clera|engineer mobile product": 1797010042,
 "clera|gtm": 1796836860,
@@ -6935,6 +6936,7 @@
 "cleveland clinic|surgical technology": 1796134482,
 "clovernook center for blind and visually impaired|design makerspace": 1796867566,
 "clyde companies|business enterprise solutions": 1796620675,
+"cme|ai applied research round year": 1797018355,
 "cme|analytics data": 1796332442,
 "cme|cyber defense monitoring": 1796144102,
 "cme|otc products rates": 1796933837,
