@@ -94086,5 +94086,24 @@
 "source": "workday",
 "id": "wd:oshkoshcorporation:Oshkosh:R49472",
 "_ts": 1797001971
+},
+{
+"role_title": "Field Applications Engineer Intern",
+"company": "Renesas Electronics",
+"posted_at": "2026-12-11 10:16 ET",
+"link": "https://jobs.smartrecruiters.com/RenesasElectronics/744000166683439",
+"detected_at": "2026-12-11 10:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Bridgewater, NJ, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "smartrecruiters",
+"id": "sr:RenesasElectronics:744000166683439",
+"_ts": 1797002355
 }
 ]
