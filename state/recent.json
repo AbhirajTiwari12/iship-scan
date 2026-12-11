@@ -93725,5 +93725,43 @@
 "source": "smartrecruiters",
 "id": "sr:AECOM2:744000166658030",
 "_ts": 1796996625
+},
+{
+"role_title": "Aerospace Engineering Intern",
+"company": "SAIC",
+"posted_at": "2026-12-11",
+"link": "https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2619791",
+"detected_at": "2026-12-11 08:46 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Other Eng",
+"location": "El Segundo, CA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 52,
+"source": "oracle",
+"id": "or:eihu:CX:2619791",
+"_ts": 1796996810
+},
+{
+"role_title": "Application Billing Center Developer Intern",
+"company": "American Family Insurance Group",
+"posted_at": "2026-12-10 19:00 ET",
+"link": "https://go.vansh.nyc/1Y9",
+"detected_at": "2026-12-11 08:46 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Madison, WI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:vansh",
+"id": "fd:vansh:5a4e74eb-4c5b-4930-b2ec-b198a057bd07",
+"_ts": 1796996810
 }
 ]

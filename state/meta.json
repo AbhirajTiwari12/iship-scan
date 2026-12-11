@@ -5858,23 +5858,23 @@
 "last_digest": 1796996084,
 "last_run": {
 "boards": 915,
-"duration_s": 181.1,
+"duration_s": 181.4,
 "errors": {
-"0": 36,
-"429": 313
+"0": 45,
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 349,
-"immediate": 2,
-"interns": 4013,
-"jobs": 56528,
+"failed": 360,
+"immediate": 0,
+"interns": 3974,
+"jobs": 56133,
 "new_alerts": 2,
-"ok": 566,
-"ran_at": "2026-12-11 08:43 ET",
-"throttled": 349,
+"ok": 555,
+"ran_at": "2026-12-11 08:46 ET",
+"throttled": 360,
 "top_boards": 407,
-"top_ok": 376,
-"tracked_intern_postings": 25017
+"top_ok": 372,
+"tracked_intern_postings": 25022
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6124,6 +6124,7 @@
 "american electric power|forester utility": 1796074175,
 "american electric power|project solutions": 1796071732,
 "american family insurance|administration mac support": 1796738622,
+"american family insurance|application billing center developer": 1796996810,
 "american heart association|grants research": 1796922407,
 "american housing|engineering software": 1796760619,
 "american institutes for research|analytics fellow financing institute medicaid policy": 1796252147,
@@ -9341,6 +9342,7 @@
 "s and t bank|pmo": 1796048238,
 "saab|engineering systems": 1796437931,
 "sagesure|design": 1796415094,
+"saic|aerospace engineering": 1796996810,
 "saic|engineer mechanical": 1796913141,
 "saic|ii technical": 1796926177,
 "saint leo university|accessibility mentor nfws peer student worker": 1796758915,
