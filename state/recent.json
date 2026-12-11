@@ -97069,5 +97069,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD51689",
 "_ts": 1797025909
+},
+{
+"role_title": "Advanced Packaging Intern, MS - Summer 2027",
+"company": "Marvell",
+"posted_at": "2026-12-11 16:54 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Advanced-Packaging-Intern--MS---Summer-2027_2604519",
+"detected_at": "2026-12-11 16:54 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "6 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "MS",
+"score": 80,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers2:2604519",
+"_ts": 1797026099
 }
 ]

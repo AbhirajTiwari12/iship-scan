@@ -5858,23 +5858,23 @@
 "last_digest": 1797022937,
 "last_run": {
 "boards": 914,
-"duration_s": 183.5,
+"duration_s": 197.1,
 "errors": {
-"0": 46,
-"429": 308
+"0": 68,
+"429": 312
 },
 "excluded_citizen_only": 0,
-"failed": 354,
-"immediate": 2,
-"interns": 3822,
-"jobs": 56282,
-"new_alerts": 4,
-"ok": 560,
-"ran_at": "2026-12-11 16:51 ET",
-"throttled": 354,
+"failed": 380,
+"immediate": 1,
+"interns": 3818,
+"jobs": 55419,
+"new_alerts": 1,
+"ok": 534,
+"ran_at": "2026-12-11 16:54 ET",
+"throttled": 380,
 "top_boards": 407,
-"top_ok": 365,
-"tracked_intern_postings": 25475
+"top_ok": 350,
+"tracked_intern_postings": 25476
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8344,6 +8344,7 @@
 "mars|manufacturing mars snacking": 1796847401,
 "martin marietta|production": 1796738812,
 "marvell technology|bs design rtl": 1796867566,
+"marvell|advanced ms packaging": 1797026099,
 "marvell|ai applied ml ms research scientist": 1796080345,
 "marvell|ai ba bs enablement legal": 1796856583,
 "marvell|ai enablement legal": 1796859104,
