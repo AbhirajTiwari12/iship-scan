@@ -92547,5 +92547,24 @@
 "source": "feed:speedyapply",
 "id": "fd:speedyapply:bs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--300-Flight-Software-Engineering_R24632",
 "_ts": 1796967558
+},
+{
+"role_title": "Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-11 01:24 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-TX-PEARLAND-00872-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2733879",
+"detected_at": "2026-12-11 01:24 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "(USA) TX PEARLAND 00872 WM SUPERCENTER",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2733879",
+"_ts": 1796970243
 }
 ]
