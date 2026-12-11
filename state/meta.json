@@ -5818,13 +5818,13 @@
 "greenhouse:amca": 19,
 "greenhouse:apolloio": 36,
 "greenhouse:auctane": 29,
-"greenhouse:cribl": 19,
+"greenhouse:cribl": 20,
 "greenhouse:drivewealth": 7,
 "greenhouse:hankooktireamericacorp": 26,
 "greenhouse:lucidbots": 26,
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
-"greenhouse:udemy": 141,
+"greenhouse:udemy": 142,
 "greenhouse:xai": 160,
 "lever:3pillarglobal": 10,
 "lever:gravie": 6,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 915,
-"duration_s": 193.8,
+"boards": 4917,
+"duration_s": 309.1,
 "errors": {
-"0": 43,
-"404": 1,
-"429": 309
+"0": 16,
+"404": 2,
+"429": 849
 },
 "excluded_citizen_only": 0,
-"failed": 353,
-"immediate": 1,
-"interns": 3776,
-"jobs": 56063,
-"new_alerts": 1,
-"ok": 562,
-"ran_at": "2026-12-10 23:16 ET",
-"throttled": 352,
+"failed": 867,
+"immediate": 2,
+"interns": 9163,
+"jobs": 184319,
+"new_alerts": 2,
+"ok": 4050,
+"ran_at": "2026-12-10 23:19 ET",
+"throttled": 865,
 "top_boards": 408,
-"top_ok": 370,
-"tracked_intern_postings": 24617
+"top_ok": 386,
+"tracked_intern_postings": 24621
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7507,7 +7507,8 @@
 "hitachi|ai developer productivity software tooling": 1796747394,
 "hitachi|component engineering": 1796753776,
 "hitachi|engineer manufacturing": 1796747394,
-"hitachi|environmental health safety": 1796945665,
+"hitachi|engineer manufacturing production": 1796962791,
+"hitachi|environmental health safety": 1796962791,
 "hitachi|planner project": 1796747394,
 "hmh|engineering mechanical": 1796844372,
 "hntb|architect": 1796268549,
@@ -10241,5 +10242,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 748
+"sweep_n": 749
 }
