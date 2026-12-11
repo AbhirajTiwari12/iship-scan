@@ -5825,7 +5825,7 @@
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
 "greenhouse:udemy": 152,
-"greenhouse:xai": 172,
+"greenhouse:xai": 174,
 "lever:3pillarglobal": 10,
 "lever:gravie": 10,
 "rippling:duku-ai": 10,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796996084,
 "last_run": {
-"boards": 916,
-"duration_s": 203.0,
+"boards": 5110,
+"duration_s": 341.3,
 "errors": {
-"0": 46,
+"0": 25,
 "404": 1,
-"429": 299
+"429": 1046
 },
 "excluded_citizen_only": 0,
-"failed": 346,
-"immediate": 2,
-"interns": 3957,
-"jobs": 56603,
-"new_alerts": 4,
-"ok": 570,
-"ran_at": "2026-12-11 09:47 ET",
-"throttled": 345,
+"failed": 1072,
+"immediate": 0,
+"interns": 9364,
+"jobs": 183795,
+"new_alerts": 3,
+"ok": 4038,
+"ran_at": "2026-12-11 09:54 ET",
+"throttled": 1071,
 "top_boards": 408,
-"top_ok": 373,
-"tracked_intern_postings": 25062
+"top_ok": 374,
+"tracked_intern_postings": 25072
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8709,7 +8709,10 @@
 "northwell health|corporate health pharmacy vivo": 1796835666,
 "northwell health|executive healthcare island staten": 1796058348,
 "northwestern energy|analyst geospatial": 1796586270,
+"northwestern medicine|assistant forest hospital lake medicine northwestern physician pre program undergraduate": 1797000848,
+"northwestern medicine|assistant hospital memorial northwestern physician pre program undergraduate": 1797000848,
 "northwestern medicine|information services": 1796248580,
+"northwestern medicine|med pre program undergraduate": 1797000848,
 "nosearch|analyst associate conversion hester product": 1796938595,
 "nov|engineering gas industry oil": 1796144102,
 "nrel|5g cyber graduate research security undergraduate": 1796100942,
@@ -10365,5 +10368,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 791
+"sweep_n": 792
 }
