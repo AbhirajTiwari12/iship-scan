@@ -5857,25 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797017459,
 "last_run": {
-"boards": 5110,
-"duration_s": 306.5,
+"boards": 915,
+"duration_s": 200.7,
 "errors": {
-"0": 37,
-"404": 1,
-"429": 1054
+"0": 47,
+"429": 320
 },
-"excluded_citizen_only": 2,
-"failed": 1092,
-"immediate": 0,
-"interns": 9226,
-"jobs": 183157,
-"new_alerts": 2,
-"ok": 4018,
-"ran_at": "2026-12-11 15:38 ET",
-"throttled": 1091,
+"excluded_citizen_only": 0,
+"failed": 367,
+"immediate": 1,
+"interns": 3904,
+"jobs": 55892,
+"new_alerts": 1,
+"ok": 548,
+"ran_at": "2026-12-11 15:43 ET",
+"throttled": 367,
 "top_boards": 407,
-"top_ok": 358,
-"tracked_intern_postings": 25415
+"top_ok": 363,
+"tracked_intern_postings": 25417
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8957,6 +8956,7 @@
 "philips|costa electromechanical engineering mechatronics philips program rica": 1796668672,
 "philips|costa philips program rica": 1796695995,
 "philips|engineering january june murrysville pa procurement": 1796147996,
+"philips|engineering manufacturing": 1797021805,
 "philips|engineering manufacturing support": 1796695995,
 "philips|equipment": 1796283117,
 "philips|function pd people": 1796811003,
