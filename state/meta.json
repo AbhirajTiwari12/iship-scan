@@ -5858,23 +5858,23 @@
 "last_digest": 1797006862,
 "last_run": {
 "boards": 914,
-"duration_s": 198.9,
+"duration_s": 203.9,
 "errors": {
-"0": 58,
-"429": 291
+"0": 51,
+"429": 309
 },
 "excluded_citizen_only": 0,
-"failed": 349,
-"immediate": 3,
-"interns": 3975,
-"jobs": 56570,
-"new_alerts": 3,
-"ok": 565,
-"ran_at": "2026-12-11 11:34 ET",
-"throttled": 349,
+"failed": 360,
+"immediate": 0,
+"interns": 3923,
+"jobs": 56025,
+"new_alerts": 1,
+"ok": 554,
+"ran_at": "2026-12-11 11:40 ET",
+"throttled": 360,
 "top_boards": 407,
-"top_ok": 368,
-"tracked_intern_postings": 25182
+"top_ok": 372,
+"tracked_intern_postings": 25184
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10065,6 +10065,7 @@
 "united wholesale mortgage|engagement grads program": 1796833324,
 "united wholesale mortgage|enterprise program technology": 1796762877,
 "united wholesale mortgage|program videography": 1796767493,
+"universal health services|analyst information security": 1797007255,
 "universal health services|engineer software": 1796920516,
 "university for atmospheric research|api application benchmark engineering eol interface products program programming radar research super undergraduate weather": 1796076870,
 "university for atmospheric research|api application benchmark engineering interface products program programming radar research super undergraduate weather": 1796079077,
