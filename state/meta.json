@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 131,
 "ashby:context": 11,
-"ashby:cursor": 159,
+"ashby:cursor": 160,
 "ashby:lendable": 15,
 "ashby:limble": 32,
 "ashby:parabola-io": 10,
@@ -5858,24 +5858,24 @@
 "last_digest": 1796949194,
 "last_run": {
 "boards": 917,
-"duration_s": 212.0,
+"duration_s": 198.9,
 "errors": {
-"0": 41,
+"0": 40,
 "404": 1,
-"429": 313
+"429": 307
 },
 "excluded_citizen_only": 0,
-"failed": 355,
-"immediate": 1,
-"interns": 3775,
-"jobs": 56239,
+"failed": 348,
+"immediate": 0,
+"interns": 3796,
+"jobs": 56449,
 "new_alerts": 1,
-"ok": 562,
-"ran_at": "2026-12-10 21:08 ET",
-"throttled": 354,
+"ok": 569,
+"ran_at": "2026-12-10 21:11 ET",
+"throttled": 347,
 "top_boards": 408,
-"top_ok": 365,
-"tracked_intern_postings": 24536
+"top_ok": 371,
+"tracked_intern_postings": 24542
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6414,6 +6414,7 @@
 "baxter|applications digital sw systems": 1796859104,
 "baxter|associate data scientist": 1796402224,
 "baxter|connected monitoring": 1796439111,
+"baxter|d development materials r": 1796955103,
 "baxter|d engineering mechanical r": 1796147598,
 "baxter|d engineering r": 1796768302,
 "baxter|d pharma r": 1796748629,

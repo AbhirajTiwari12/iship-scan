@@ -90837,5 +90837,24 @@
 "source": "workday",
 "id": "wd:adobe:external_experienced:R173614",
 "_ts": 1796954887
+},
+{
+"role_title": "Materials Development R&D Intern",
+"company": "Baxter International",
+"posted_at": "2026-12-10 21:11 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214296?s=gh-internships-2027",
+"detected_at": "2026-12-10 21:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Round Lake, Illinois",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-baxter-baxter-JR-214296",
+"_ts": 1796955103
 }
 ]
