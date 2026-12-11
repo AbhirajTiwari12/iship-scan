@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 136,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 137,
 "ashby:context": 12,
 "ashby:cursor": 171,
 "ashby:lendable": 19,
@@ -5858,23 +5858,23 @@
 "last_digest": 1797012008,
 "last_run": {
 "boards": 915,
-"duration_s": 187.9,
+"duration_s": 185.8,
 "errors": {
-"0": 47,
+"0": 58,
 "404": 1,
-"429": 318
+"429": 315
 },
 "excluded_citizen_only": 0,
-"failed": 366,
+"failed": 374,
 "immediate": 0,
-"interns": 3835,
-"jobs": 55941,
-"new_alerts": 2,
-"ok": 549,
-"ran_at": "2026-12-11 14:15 ET",
-"throttled": 365,
+"interns": 3833,
+"jobs": 55725,
+"new_alerts": 0,
+"ok": 541,
+"ran_at": "2026-12-11 14:18 ET",
+"throttled": 373,
 "top_boards": 407,
-"top_ok": 366,
+"top_ok": 353,
 "tracked_intern_postings": 25315
 },
 "sigs": {
