@@ -5841,7 +5841,7 @@
 "workday:jabil|wd5|Jabil_Careers": 12,
 "workday:lendingclub|wd1|external": 29,
 "workday:liveramp|wd5|LiveRampCareers": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 20,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 21,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
@@ -5857,24 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796990456,
 "last_run": {
-"boards": 915,
-"duration_s": 199.5,
+"boards": 4918,
+"duration_s": 303.9,
 "errors": {
-"0": 65,
-"429": 320
+"0": 44,
+"403": 1,
+"429": 887
 },
 "excluded_citizen_only": 0,
-"failed": 385,
-"immediate": 0,
-"interns": 3876,
-"jobs": 55285,
-"new_alerts": 0,
-"ok": 530,
-"ran_at": "2026-12-11 08:07 ET",
-"throttled": 385,
+"failed": 932,
+"immediate": 1,
+"interns": 9273,
+"jobs": 182467,
+"new_alerts": 2,
+"ok": 3986,
+"ran_at": "2026-12-11 08:10 ET",
+"throttled": 931,
 "top_boards": 407,
-"top_ok": 352,
-"tracked_intern_postings": 25001
+"top_ok": 355,
+"tracked_intern_postings": 25004
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6668,6 +6669,7 @@
 "broadridge|broadridge program technology": 1796005186,
 "broadview federal credit union|auto buying concierge": 1796159412,
 "brown and brown insurance|": 1795995225,
+"brown university health|perioperative services": 1796994642,
 "brown university health|pharmacy": 1796129311,
 "bsa lifestructures|architecture austin": 1796867566,
 "bsa lifestructures|architecture charlotte": 1796867566,
@@ -6847,6 +6849,7 @@
 "cisco|ai ii researcher": 1796073584,
 "cisco|antenna engineer hardware phd": 1796185884,
 "cisco|backend engineer full i software stack": 1796867566,
+"cisco|consulting engineer i software": 1796994642,
 "cisco|data engineer i": 1796062643,
 "cisco|engineer hardware i": 1796325722,
 "cisco|engineer hardware ii": 1796414405,
@@ -10354,5 +10357,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 784
+"sweep_n": 785
 }

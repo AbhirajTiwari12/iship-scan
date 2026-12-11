@@ -93611,5 +93611,43 @@
 "source": "workday",
 "id": "wd:gevernova:vernova_externalsite:R5061039",
 "_ts": 1796992963
+},
+{
+"role_title": "Software Consulting Engineer I (Intern) United States",
+"company": "Cisco",
+"posted_at": "2026-12-10",
+"link": "https://zapply.jobs/l/d/phenom-cisco-2025180?s=gh-internships-2027",
+"detected_at": "2026-12-11 08:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "RESEARCH_TRIANGLE_PARK, North...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/phenom-cisco-2025180",
+"_ts": 1796994642
+},
+{
+"role_title": "Perioperative Services Intern",
+"company": "Brown University Health",
+"posted_at": "2026-12-11 08:10 ET (first seen)",
+"link": "https://brownhealth.wd12.myworkdayjobs.com/External_Careers/job/Rhode-Island-Hospital/Perioperative-Services-Intern_JR-117500",
+"detected_at": "2026-12-11 08:10 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Rhode Island Hospital",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:brownhealth:External_Careers:JR-117500",
+"_ts": 1796994642
 }
 ]
