@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 135,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 136,
 "ashby:context": 12,
 "ashby:cursor": 171,
 "ashby:lendable": 19,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1797012008,
 "last_run": {
-"boards": 5111,
-"duration_s": 282.7,
+"boards": 915,
+"duration_s": 187.9,
 "errors": {
-"0": 48,
-"404": 3,
-"429": 1070
+"0": 47,
+"404": 1,
+"429": 318
 },
 "excluded_citizen_only": 0,
-"failed": 1121,
-"immediate": 2,
-"interns": 9107,
-"jobs": 182171,
-"new_alerts": 4,
-"ok": 3990,
-"ran_at": "2026-12-11 14:10 ET",
-"throttled": 1118,
+"failed": 366,
+"immediate": 0,
+"interns": 3835,
+"jobs": 55941,
+"new_alerts": 2,
+"ok": 549,
+"ran_at": "2026-12-11 14:15 ET",
+"throttled": 365,
 "top_boards": 407,
-"top_ok": 347,
-"tracked_intern_postings": 25312
+"top_ok": 366,
+"tracked_intern_postings": 25315
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6917,6 +6917,8 @@
 "clean harbors|chemist receiving": 1796926411,
 "clearedge|artificial engineer intelligence learning machine software": 1796918817,
 "clearing house|access identity management": 1796963518,
+"clearing house|ai data": 1797016540,
+"clearing house|devops technology": 1797016540,
 "clera|associate founder": 1796836860,
 "clera|engineer mobile product": 1797010042,
 "clera|gtm": 1796836860,

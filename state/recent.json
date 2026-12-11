@@ -95796,5 +95796,43 @@
 "source": "greenhouse",
 "id": "gh:atoms:8980588002",
 "_ts": 1797016253
+},
+{
+"role_title": "Technology DevOps Intern",
+"company": "The Clearing House",
+"posted_at": "2026-12-11 14:07 ET",
+"link": "https://go.vansh.nyc/1Yj",
+"detected_at": "2026-12-11 14:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York, NY | Winston-Salem, NC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:937214db-c340-412f-b4bd-48b41a7dfa8a",
+"_ts": 1797016540
+},
+{
+"role_title": "Data & AI Intern",
+"company": "The Clearing House",
+"posted_at": "2026-12-11 14:07 ET",
+"link": "https://go.vansh.nyc/1Yk",
+"detected_at": "2026-12-11 14:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:9b9b6685-06b1-443d-95ac-d0c05014b933",
+"_ts": 1797016540
 }
 ]
