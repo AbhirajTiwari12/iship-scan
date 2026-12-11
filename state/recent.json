@@ -91084,5 +91084,24 @@
 "source": "workday",
 "id": "wd:asml:asmlext1:J-00360678",
 "_ts": 1796958635
+},
+{
+"role_title": "System Test Automation Engineer Intern",
+"company": "ViaSat",
+"posted_at": "2026-12-10 22:08 ET",
+"link": "https://go.vansh.nyc/1XE",
+"detected_at": "2026-12-10 22:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Carlsbad, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "feed:vansh",
+"id": "fd:vansh:bb9b8b6a-84f2-45f8-9581-47ed7395b15b",
+"_ts": 1796959159
 }
 ]

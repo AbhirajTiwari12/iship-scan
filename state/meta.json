@@ -5857,24 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 5109,
-"duration_s": 321.8,
+"boards": 915,
+"duration_s": 202.4,
 "errors": {
-"0": 26,
-"429": 1032
+"0": 50,
+"429": 317
 },
 "excluded_citizen_only": 0,
-"failed": 1058,
-"immediate": 2,
-"interns": 9160,
-"jobs": 183906,
-"new_alerts": 2,
-"ok": 4051,
-"ran_at": "2026-12-10 22:10 ET",
-"throttled": 1058,
+"failed": 367,
+"immediate": 1,
+"interns": 3667,
+"jobs": 55689,
+"new_alerts": 1,
+"ok": 548,
+"ran_at": "2026-12-10 22:19 ET",
+"throttled": 367,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 24581
+"top_ok": 362,
+"tracked_intern_postings": 24583
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10024,6 +10024,7 @@
 "vertex pharmaceuticals|programming statistical": 1796669883,
 "vertiv|engineering software": 1796329048,
 "vertiv|engineering test": 1796843064,
+"viasat|automation engineer system test": 1796959159,
 "viasat|cybersecurity engineer software": 1796702713,
 "viasat|engineer full software stack": 1796863139,
 "viasat|engineer software": 1796772828,
