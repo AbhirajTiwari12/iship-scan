@@ -5831,7 +5831,6 @@
 "rippling:duku-ai": 10,
 "workable:twgai": 27,
 "workday:23andme|wd5|23": 6,
-"workday:accenture|wd103|AccentureCareers": 1,
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:boarshead|wd1|BHC": 7,
 "workday:gensler|wd1|genslercareers": 6,
@@ -5858,25 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797028318,
 "last_run": {
-"boards": 5108,
-"duration_s": 339.6,
+"boards": 914,
+"duration_s": 201.5,
 "errors": {
-"0": 21,
-"429": 1025,
-"502": 1
+"0": 36,
+"429": 316
 },
 "excluded_citizen_only": 0,
-"failed": 1047,
-"immediate": 9,
-"interns": 9221,
-"jobs": 184367,
-"new_alerts": 17,
-"ok": 4061,
-"ran_at": "2026-12-11 18:31 ET",
-"throttled": 1046,
+"failed": 352,
+"immediate": 0,
+"interns": 3895,
+"jobs": 56472,
+"new_alerts": 0,
+"ok": 562,
+"ran_at": "2026-12-11 18:37 ET",
+"throttled": 352,
 "top_boards": 407,
-"top_ok": 375,
-"tracked_intern_postings": 25560
+"top_ok": 367,
+"tracked_intern_postings": 25565
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
