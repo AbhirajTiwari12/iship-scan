@@ -96822,5 +96822,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:9700e6bd-d30c-48ee-80e5-7d7c4c89545b",
 "_ts": 1797024483
+},
+{
+"role_title": "2027 Summer Internship (US) - Software Engineer",
+"company": "Zebra Technologies",
+"posted_at": "2026-12-11 16:31 ET (first seen)",
+"link": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651",
+"detected_at": "2026-12-11 16:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Lincolnshire, Illinois",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:zebra:Zebra_careers:JR103651",
+"_ts": 1797024681
 }
 ]
