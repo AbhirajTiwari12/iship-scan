@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 138,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 139,
 "ashby:context": 13,
 "ashby:cursor": 171,
 "ashby:lendable": 19,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1797012008,
 "last_run": {
-"boards": 4918,
-"duration_s": 330.2,
+"boards": 915,
+"duration_s": 181.2,
 "errors": {
-"0": 44,
-"404": 3,
-"429": 910
+"0": 59,
+"404": 1,
+"429": 320
 },
 "excluded_citizen_only": 0,
-"failed": 957,
+"failed": 380,
 "immediate": 0,
-"interns": 9065,
-"jobs": 181905,
-"new_alerts": 7,
-"ok": 3961,
-"ran_at": "2026-12-11 14:22 ET",
-"throttled": 954,
+"interns": 3802,
+"jobs": 55433,
+"new_alerts": 1,
+"ok": 535,
+"ran_at": "2026-12-11 14:27 ET",
+"throttled": 379,
 "top_boards": 407,
-"top_ok": 354,
-"tracked_intern_postings": 25325
+"top_ok": 358,
+"tracked_intern_postings": 25328
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9888,6 +9888,7 @@
 "talentmanagementsolution|engineer software": 1796080880,
 "tanium|management product": 1796409284,
 "tapestry|analyst data": 1796280751,
+"tapestry|dallas field kate leadership spade tx": 1797017274,
 "tapestry|engineering": 1796280751,
 "tapestry|merchandising wholesale": 1796313864,
 "target|apprentice technology": 1796655355,

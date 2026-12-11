@@ -95967,5 +95967,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/greenhouse-formlabs-8474744",
 "_ts": 1797016941
+},
+{
+"role_title": "Kate Spade Field Leadership Intern - Dallas, TX",
+"company": "Tapestry",
+"posted_at": "2026-12-11 14:27 ET (first seen)",
+"link": "https://tapestry.wd108.myworkdayjobs.com/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Kate-Spade-Field-Leadership-Intern---Dallas--TX_JR24689",
+"detected_at": "2026-12-11 14:27 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "New York, New York, USA (Corporate Headquarters)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:tapestry:Tapestry_Careers:JR24689",
+"_ts": 1797017274
 }
 ]
