@@ -5857,25 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1797001391,
 "last_run": {
-"boards": 5109,
-"duration_s": 300.6,
+"boards": 914,
+"duration_s": 201.7,
 "errors": {
-"0": 35,
-"404": 1,
-"429": 1058
+"0": 51,
+"429": 316
 },
 "excluded_citizen_only": 0,
-"failed": 1094,
-"immediate": 0,
-"interns": 9284,
-"jobs": 182944,
+"failed": 367,
+"immediate": 1,
+"interns": 3925,
+"jobs": 55743,
 "new_alerts": 1,
-"ok": 4015,
-"ran_at": "2026-12-11 10:22 ET",
-"throttled": 1093,
+"ok": 547,
+"ran_at": "2026-12-11 10:27 ET",
+"throttled": 367,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 25091
+"top_ok": 358,
+"tracked_intern_postings": 25094
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7971,6 +7970,7 @@
 "kla|engineering systems": 1796854629,
 "kla|human resource": 1796539282,
 "kla|operations research simulation": 1796834252,
+"kla|reliability": 1797002850,
 "kla|research scientist": 1796141278,
 "kleinfelder|engineering wastewater water": 1796395999,
 "kleinfelder|resources water": 1796316126,
