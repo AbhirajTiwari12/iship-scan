@@ -5825,7 +5825,7 @@
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
 "greenhouse:udemy": 152,
-"greenhouse:xai": 161,
+"greenhouse:xai": 168,
 "lever:3pillarglobal": 10,
 "lever:gravie": 10,
 "rippling:duku-ai": 10,
@@ -5858,24 +5858,24 @@
 "last_digest": 1796996084,
 "last_run": {
 "boards": 916,
-"duration_s": 193.3,
+"duration_s": 191.9,
 "errors": {
-"0": 45,
+"0": 58,
 "404": 1,
-"429": 320
+"429": 302
 },
-"excluded_citizen_only": 0,
-"failed": 366,
+"excluded_citizen_only": 1,
+"failed": 361,
 "immediate": 0,
-"interns": 3934,
-"jobs": 55908,
+"interns": 3916,
+"jobs": 56119,
 "new_alerts": 0,
-"ok": 550,
-"ran_at": "2026-12-11 09:02 ET",
-"throttled": 365,
+"ok": 555,
+"ran_at": "2026-12-11 09:30 ET",
+"throttled": 360,
 "top_boards": 408,
-"top_ok": 368,
-"tracked_intern_postings": 25025
+"top_ok": 356,
+"tracked_intern_postings": 25042
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9917,7 +9917,7 @@
 "tools for humanity|engineering fellow software": 1796815349,
 "torch technologies|electrical engineer": 1796693761,
 "torch technologies|electrical engineering": 1796693761,
-"torch technologies|electrical engineering interns only returning": 1796670103,
+"torch technologies|electrical engineering interns only returning": 1796999453,
 "toro|automation company engineering toro": 1796149432,
 "toro|company engineering manufacturing toro": 1796320191,
 "toro|ditch ehs environment health safety witch": 1796147598,
@@ -10362,5 +10362,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 788
+"sweep_n": 790
 }
