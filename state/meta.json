@@ -5818,13 +5818,13 @@
 "greenhouse:amca": 19,
 "greenhouse:apolloio": 36,
 "greenhouse:auctane": 29,
-"greenhouse:cribl": 21,
+"greenhouse:cribl": 22,
 "greenhouse:drivewealth": 7,
 "greenhouse:hankooktireamericacorp": 26,
 "greenhouse:lucidbots": 26,
 "greenhouse:qgenda": 14,
 "greenhouse:shein": 40,
-"greenhouse:udemy": 148,
+"greenhouse:udemy": 149,
 "greenhouse:xai": 160,
 "lever:3pillarglobal": 10,
 "lever:gravie": 6,
@@ -5857,25 +5857,25 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 915,
-"duration_s": 203.0,
+"boards": 4917,
+"duration_s": 303.5,
 "errors": {
-"0": 46,
-"404": 1,
-"429": 298
+"0": 27,
+"404": 2,
+"429": 880
 },
 "excluded_citizen_only": 0,
-"failed": 345,
+"failed": 909,
 "immediate": 0,
-"interns": 3879,
-"jobs": 56655,
-"new_alerts": 0,
-"ok": 570,
-"ran_at": "2026-12-10 23:43 ET",
-"throttled": 344,
+"interns": 9188,
+"jobs": 183181,
+"new_alerts": 2,
+"ok": 4008,
+"ran_at": "2026-12-10 23:47 ET",
+"throttled": 907,
 "top_boards": 408,
-"top_ok": 371,
-"tracked_intern_postings": 24754
+"top_ok": 369,
+"tracked_intern_postings": 24756
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7901,7 +7901,8 @@
 "kinetic|continuous improvement remington": 1796254462,
 "king technology|ai analyst data": 1796415094,
 "kion|1 apprentice electrical": 1796654878,
-"kion|controls engineering": 1796944473,
+"kion|consulting service solution": 1796964448,
+"kion|controls engineering": 1796964448,
 "kion|engineering mechanical": 1796049988,
 "kion|service": 1796801929,
 "kla|agentic ai engineering evaluation ml model scalability": 1796657215,
@@ -10292,5 +10293,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 750
+"sweep_n": 751
 }
