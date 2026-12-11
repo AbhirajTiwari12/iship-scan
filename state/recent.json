@@ -93250,5 +93250,24 @@
 "source": "oracle",
 "id": "or:fa-evmr-saasfaprod1:CX_1:42065",
 "_ts": 1796988510
+},
+{
+"role_title": "GIS Intern",
+"company": "Mott MacDonald",
+"posted_at": "2026-12-11 06:22 ET",
+"link": "https://apply.mottmac.com/job/Charleston-GIS-Internship-2027-WV-25301/1370482957/?ats=successfactors",
+"detected_at": "2026-12-11 06:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Charleston, WV",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:simplify",
+"id": "fd:simplify:a61c521f-3582-4b4f-a2f0-eea742a75834",
+"_ts": 1796988972
 }
 ]
