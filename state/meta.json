@@ -5857,25 +5857,24 @@
 "fails_v": 2,
 "last_digest": 1796958048,
 "last_run": {
-"boards": 5111,
-"duration_s": 272.1,
+"boards": 916,
+"duration_s": 178.0,
 "errors": {
-"0": 36,
-"404": 1,
-"429": 1051
+"0": 56,
+"429": 303
 },
 "excluded_citizen_only": 0,
-"failed": 1088,
+"failed": 359,
 "immediate": 1,
-"interns": 9201,
-"jobs": 183184,
+"interns": 3916,
+"jobs": 56203,
 "new_alerts": 1,
-"ok": 4023,
-"ran_at": "2026-12-11 01:33 ET",
-"throttled": 1087,
+"ok": 557,
+"ran_at": "2026-12-11 01:38 ET",
+"throttled": 359,
 "top_boards": 407,
-"top_ok": 360,
-"tracked_intern_postings": 24825
+"top_ok": 367,
+"tracked_intern_postings": 24829
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6129,6 +6128,7 @@
 "ametek|60504 aurora excellence il operational": 1796635079,
 "ametek|77064 ai analytics houston tx": 1796210988,
 "ametek|92121 ai automation ca diego engineering san": 1796970824,
+"ametek|92121 ca diego engineering fpga san": 1796971100,
 "ametek|engineering fpga": 1796898152,
 "amgen|ai allocation cpso enabled staff undergrad": 1796653709,
 "amgen|biology computational graduate": 1796738622,
