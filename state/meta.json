@@ -5858,25 +5858,24 @@
 "fails_v": 2,
 "last_digest": 1797028318,
 "last_run": {
-"boards": 4917,
-"duration_s": 299.5,
+"boards": 914,
+"duration_s": 187.9,
 "errors": {
-"0": 33,
-"404": 2,
-"429": 901
+"0": 337,
+"429": 75
 },
 "excluded_citizen_only": 0,
-"failed": 936,
-"immediate": 0,
-"interns": 9081,
-"jobs": 182436,
+"failed": 412,
+"immediate": 1,
+"interns": 2159,
+"jobs": 51825,
 "new_alerts": 1,
-"ok": 3981,
-"ran_at": "2026-12-11 19:12 ET",
-"throttled": 934,
+"ok": 502,
+"ran_at": "2026-12-11 19:17 ET",
+"throttled": 412,
 "top_boards": 407,
 "top_ok": 365,
-"tracked_intern_postings": 25598
+"tracked_intern_postings": 25599
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9019,6 +9018,7 @@
 "pine rest|level master s social worker": 1796424894,
 "pinterest|ai enablement engineer software": 1796663483,
 "pinterest|engineer software": 1796693761,
+"pinterest|manager product": 1797034631,
 "planate management|fl it operations orlando": 1796661254,
 "planet labs|ai engineer enterprise software": 1796956438,
 "planet labs|engineer spacecraft systems": 1796798912,
