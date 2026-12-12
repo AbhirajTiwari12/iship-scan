@@ -98570,5 +98570,43 @@
 "source": "workday",
 "id": "wd:hp:ExternalCareerSite:3171770",
 "_ts": 1797045786
+},
+{
+"role_title": "Software Engineering Intern",
+"company": "Winklevoss Capital Management",
+"posted_at": "2026-12-10",
+"link": "https://jobs.ashbyhq.com/winklevosscapital/993a02c3-0169-40e9-90d9-89ab73a4ec28",
+"detected_at": "2026-12-11 22:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York City, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:cf50cb2c-889a-4500-90f9-ecf9afe8d8d0",
+"_ts": 1797045997
+},
+{
+"role_title": "Product Management Internship, vsActual Team",
+"company": "Smartsheet (University)",
+"posted_at": "2026-12-09",
+"link": "https://job-boards.greenhouse.io/smartsheetur/jobs/8471315",
+"detected_at": "2026-12-11 22:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Bellevue, WA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:applyguy",
+"id": "fd:applyguy:f0bf2a9d-dab9-4017-976c-c187b1dd96fd",
+"_ts": 1797045997
 }
 ]

@@ -5828,6 +5828,7 @@
 "greenhouse:xai": 175,
 "lever:3pillarglobal": 14,
 "lever:gravie": 10,
+"oracle:fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com|CX_2001": 1,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 10,
 "workable:twgai": 27,
@@ -5858,24 +5859,26 @@
 "fails_v": 2,
 "last_digest": 1797044429,
 "last_run": {
-"boards": 914,
-"duration_s": 206.6,
+"boards": 5108,
+"duration_s": 341.1,
 "errors": {
-"0": 336,
-"429": 40
+"0": 7,
+"302": 1,
+"429": 992,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 376,
-"immediate": 1,
-"interns": 2230,
-"jobs": 53203,
-"new_alerts": 1,
-"ok": 538,
-"ran_at": "2026-12-11 22:23 ET",
-"throttled": 376,
+"failed": 1001,
+"immediate": 0,
+"interns": 9246,
+"jobs": 185447,
+"new_alerts": 2,
+"ok": 4107,
+"ran_at": "2026-12-11 22:26 ET",
+"throttled": 1000,
 "top_boards": 407,
-"top_ok": 390,
-"tracked_intern_postings": 25715
+"top_ok": 394,
+"tracked_intern_postings": 25719
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9729,6 +9732,7 @@
 "smartsheet job ads|engineering management resource software team": 1796936967,
 "smartsheet job ads|engineering software table team": 1796693761,
 "smartsheet job ads|engineering software vsactual": 1796699402,
+"smartsheet university|management product team vsactual": 1797045997,
 "smartsheet|agent engineer engineering software": 1796863139,
 "smartsheet|agent engineering software": 1796859814,
 "smartsheet|ai engineer experience software team": 1797031911,
@@ -10463,6 +10467,7 @@
 "william and mary|aquaculture oyster program training": 1796333162,
 "william and mary|field lab": 1796319553,
 "williams|developer full stack": 1796772828,
+"winklevoss capital management|engineering software": 1797045997,
 "winklevoss capital|engineer software": 1796947619,
 "winklevoss capital|engineering software": 1796930261,
 "withum|innovation technology": 1796694924,
@@ -10584,5 +10589,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 843
+"sweep_n": 844
 }
