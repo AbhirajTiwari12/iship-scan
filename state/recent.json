@@ -99862,5 +99862,24 @@
 "source": "workday",
 "id": "wd:gdit:gdit_earlytalent:RQ232949",
 "_ts": 1797077221
+},
+{
+"role_title": "Summer Intern - Software Test Engineering",
+"company": "Echodyne",
+"posted_at": "2026-12-12 07:08 ET",
+"link": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734264006",
+"detected_at": "2026-12-12 07:10 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Kirkland, WA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (green card)",
+"level": "",
+"score": 40,
+"source": "feed:zshah",
+"id": "fd:zshah:greenhouse:echodyneinternships:4734264006",
+"_ts": 1797077411
 }
 ]
