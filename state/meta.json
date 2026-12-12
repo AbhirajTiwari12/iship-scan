@@ -5859,23 +5859,23 @@
 "last_digest": 1797035403,
 "last_run": {
 "boards": 914,
-"duration_s": 177.7,
+"duration_s": 182.3,
 "errors": {
-"0": 58,
-"429": 314
+"0": 67,
+"429": 315
 },
-"excluded_citizen_only": 0,
-"failed": 372,
+"excluded_citizen_only": 1,
+"failed": 382,
 "immediate": 0,
-"interns": 3731,
-"jobs": 55540,
-"new_alerts": 1,
-"ok": 542,
-"ran_at": "2026-12-11 19:49 ET",
-"throttled": 372,
+"interns": 3744,
+"jobs": 55222,
+"new_alerts": 0,
+"ok": 532,
+"ran_at": "2026-12-11 19:52 ET",
+"throttled": 382,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 25627
+"top_ok": 344,
+"tracked_intern_postings": 25628
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9504,6 +9504,7 @@
 "saic|ai cybersecurity soc": 1797014133,
 "saic|engineer mechanical": 1796913141,
 "saic|ii technical": 1797001193,
+"saic|technical": 1797036756,
 "saint leo university|accessibility mentor nfws peer student worker": 1796758915,
 "saint leo university|center fws student wellness worker": 1796151086,
 "salesforce|delivery demand": 1796910359,
