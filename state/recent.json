@@ -98437,5 +98437,43 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:dd6a2385-e2a5-4aa5-ad8f-63dd80550d26",
 "_ts": 1797039336
+},
+{
+"role_title": "IT Assistant C (Web Development Intern)",
+"company": "McGill University",
+"posted_at": "2026-12-11 20:57 ET (first seen)",
+"link": "https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Stewart-Biology-Bldg/IT-Assistant-C--Web-Development-Intern-_JR0000083960",
+"detected_at": "2026-12-11 20:57 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Stewart Biology Bldg",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (us person)",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:mcgill:McGill_Careers:JR0000083960",
+"_ts": 1797040666
+},
+{
+"role_title": "2027 Co-Op: Product Chemistry, Preformulation Modeling (6 Months, Jan. start)",
+"company": "Haleon",
+"posted_at": "2026-12-11 20:57 ET (first seen)",
+"link": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/USA---Virginia---Richmond/XMLNAME-2027-Co-Op--Product-Chemistry--Preformulation-Modeling--6-Months--Jan-start-_548426",
+"detected_at": "2026-12-11 20:57 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "USA - Virginia - Richmond",
+"dc_area": "VA/MD",
+"eligibility": "OK",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:gsknch:GSKCareers:548426",
+"_ts": 1797040666
 }
 ]
