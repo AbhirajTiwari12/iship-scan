@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 147,
 "ashby:context": 15,
-"ashby:cursor": 181,
+"ashby:cursor": 186,
 "ashby:lendable": 19,
 "ashby:limble": 36,
 "ashby:parabola-io": 14,
@@ -5856,26 +5856,25 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1797035403,
+"last_digest": 1797044429,
 "last_run": {
-"boards": 4917,
-"duration_s": 292.4,
+"boards": 914,
+"duration_s": 193.0,
 "errors": {
-"0": 25,
-"404": 1,
-"429": 908
+"0": 45,
+"429": 317
 },
 "excluded_citizen_only": 0,
-"failed": 934,
+"failed": 362,
 "immediate": 0,
-"interns": 9064,
-"jobs": 182526,
-"new_alerts": 1,
-"ok": 3983,
-"ran_at": "2026-12-11 21:38 ET",
-"throttled": 933,
-"top_boards": 408,
-"top_ok": 370,
+"interns": 3715,
+"jobs": 55921,
+"new_alerts": 0,
+"ok": 552,
+"ran_at": "2026-12-11 22:00 ET",
+"throttled": 362,
+"top_boards": 407,
+"top_ok": 366,
 "tracked_intern_postings": 25700
 },
 "sigs": {
@@ -10583,5 +10582,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 841
+"sweep_n": 842
 }
