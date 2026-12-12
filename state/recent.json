@@ -99311,5 +99311,24 @@
 "source": "workday",
 "id": "wd:kiongroup:kiongroup:JR-0100355",
 "_ts": 1797058115
+},
+{
+"role_title": "2027 Contract Administration Intern - Oklahoma City (OK)",
+"company": "Northrop Grumman",
+"posted_at": "2026-12-12 02:53 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466?s=gh-internships-2027",
+"detected_at": "2026-12-12 02:53 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "United States-Oklahoma-Oklahoma...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466",
+"_ts": 1797061980
 }
 ]
