@@ -6034,21 +6034,21 @@
 "fails_v": 2,
 "last_digest": 1797114838,
 "last_run": {
-"boards": 4945,
-"duration_s": 321.0,
+"boards": 753,
+"duration_s": 186.0,
 "errors": {
-"0": 4,
-"429": 886
+"0": 7,
+"429": 181
 },
 "excluded_citizen_only": 0,
-"failed": 890,
-"immediate": 2,
-"interns": 8986,
-"jobs": 183431,
-"new_alerts": 2,
-"ok": 4055,
-"ran_at": "2026-12-12 18:22 ET",
-"throttled": 890,
+"failed": 188,
+"immediate": 0,
+"interns": 3716,
+"jobs": 56297,
+"new_alerts": 0,
+"ok": 565,
+"ran_at": "2026-12-12 18:31 ET",
+"throttled": 188,
 "top_boards": 377,
 "top_ok": 362,
 "tracked_intern_postings": 25989
