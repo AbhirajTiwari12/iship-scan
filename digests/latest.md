@@ -1,8 +1,25 @@
-# Internship digest — Sat Dec 12, 11:31 AM ET
+# Internship digest — Sat Dec 12, 01:02 PM ET
 
-**0 new** since the last digest · 38 more from the past 12h still worth applying to.
+**5 new** since the last digest · 36 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 0 · Reach (A+ to B+) — 1 new
+
+- **Neuralink** — [Software Engineer Intern, Internal Apps](https://swejoblists.com/jobs/software-engineer-intern-internal-apps-neuralink-43971?utm_source=github&utm_medium=readme&utm_campaign=internships)  
+  Austin, Texas, United States; South San Francis… · posted 2026-12-13 · A- · SWE
+
+## Group 3 · Smaller / lesser-known companies — 3 new
+
+- **Hubcareers Docusign** — [Software Engineer Intern](https://go.vansh.nyc/1YR)  
+  Chicago, IL · posted 2026-12-12 12:08 ET · SWE
+- **WGU** — [Software Product Intern](https://go.vansh.nyc/1YP)  
+  Salt Lake City, UT · posted 2026-12-10 19:00 ET · SWE · ❔ eligibility unverified
+- **Terranova** — [Mechanical/Test Engineering Intern – Summer 2027](https://jobs.ashbyhq.com/Terranova/9839405f-c1f8-4a98-8801-0ec5bf603ccf)  
+  Berkeley · posted 2026-12-12 12:16 ET · Other Eng
+
+## Group 4 · Big-name non-tech companies with software teams — 1 new
+
+- **Bristol Myers Squibb** — [Data Science Intern (MS/PhD)-Summer 2027](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Remote---United-States---US/Data-Science-Intern--MS-PhD--Summer-2027_R1608664)  
+  Remote - United States - US · posted 2026-12-12 12:23 ET (first seen) · G4 · AI/ML · PhD
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -47,8 +64,6 @@ _No new postings since the last digest._
   New York, NY · posted 2026-12-10 11:08 ET · SWE
 - **HarbourVest** — [Cyber Defense Intern](https://harbourvest.wd5.myworkdayjobs.com/hvp/job/Boston/Cyber-Defense-Intern_R2638)  
   Boston · posted 2026-12-12 04:51 ET (first seen) · SWE · ❔ eligibility unverified
-- **Zayo** — [Summer 2027 Internship – Engineering, Technology & Operations](https://zapply.jobs/l/d/workday-zayo-zayo-careers-R0017870?s=gh-internships-2027)  
-  CO - Denver · posted 2026-12-11 23:34 ET (first seen) · SWE · ❔ eligibility unverified
 - **Arizona State University** — [Affinity Programs Student Assistant](https://asuep.wd5.myworkdayjobs.com/ASUEP/job/Tempe-AZ/Affinity-Programs-Student-Assistant_R1608)  
   ASU Enterprise Partners Outreach Hub · posted 2026-12-12 06:31 ET (first seen) · General
 - **Brookfield Properties** — [Leasing Intern (Summer Internship 6/7/2027 - 8/13/2027)](https://brookfield.wd5.myworkdayjobs.com/brookfieldproperties/job/Frisco-Texas/Leasing-Intern--Summer-Internship-6-7-2027---8-13-2027-_R2054018-1)  
@@ -80,8 +95,6 @@ _No new postings since the last digest._
   Atlanta, GA · posted 2026-12-12 04:40 ET (first seen) · G4 · SWE
 - **Tiffany & Co.** — [Digital Product Analytics Intern](https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207)  
   NYC · posted 2026-12-12 02:57 ET · G4 · SWE · ❔ eligibility unverified
-- **American Family Insurance** — [Summer 2027 Intern - Software Engineering - Hybrid](https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666)  
-  Madison, WI +1 · posted 2026-12-10 · G4 · SWE · ❔ eligibility unverified
 - **Amgen** — [Graduate Intern - Regulatory Affairs - Obesity](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Graduate-Intern---Regulatory-Affairs---Obesity_R-263453)  
   United States - Remote · posted 2026-12-12 07:37 ET (first seen) · G4 · General · MS
 - **Amgen** — [Undergrad Intern - Operations - New Albany, OH (Summer 2027)](https://amgen.wd1.myworkdayjobs.com/careers/job/US---Ohio---New-Albany/Undergrad-Intern---Operations---New-Albany--OH--Summer-2027-_R-254609)  
