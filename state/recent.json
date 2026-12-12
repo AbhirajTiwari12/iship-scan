@@ -100375,5 +100375,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:7b938c3d-28dd-4288-a77a-4a69cb46c20d",
 "_ts": 1797099998
+},
+{
+"role_title": "Food & Beverage Intern (The Ritz-Carlton, Aruba)",
+"company": "Marriott International",
+"posted_at": "2026-12-12",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26161737",
+"detected_at": "2026-12-12 13:47 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Palm Beach, Aruba, Aruba",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:ejwl:CX:26161737",
+"_ts": 1797101241
 }
 ]

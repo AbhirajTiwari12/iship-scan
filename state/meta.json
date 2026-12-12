@@ -6088,23 +6088,22 @@
 "last_digest": 1797098534,
 "last_run": {
 "boards": 703,
-"duration_s": 161.7,
+"duration_s": 177.9,
 "errors": {
-"0": 9,
-"429": 159
+"429": 162
 },
 "excluded_citizen_only": 0,
-"failed": 168,
+"failed": 162,
 "immediate": 0,
-"interns": 3691,
-"jobs": 55293,
-"new_alerts": 18,
-"ok": 535,
-"ran_at": "2026-12-12 13:26 ET",
-"throttled": 168,
+"interns": 3647,
+"jobs": 55680,
+"new_alerts": 1,
+"ok": 541,
+"ran_at": "2026-12-12 13:47 ET",
+"throttled": 162,
 "top_boards": 360,
-"top_ok": 340,
-"tracked_intern_postings": 25957
+"top_ok": 350,
+"tracked_intern_postings": 25958
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8635,6 +8634,7 @@
 "marriott|104 b club f residences w": 1796819699,
 "marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
+"marriott|aruba beverage carlton food ritz": 1797101241,
 "marriott|b f": 1796134482,
 "marriott|b f service": 1796623228,
 "marriott|b f university": 1796647181,
@@ -10901,5 +10901,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 907
+"sweep_n": 908
 }
