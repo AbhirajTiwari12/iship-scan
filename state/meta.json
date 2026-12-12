@@ -5822,11 +5822,11 @@
 "greenhouse:drivewealth": 11,
 "greenhouse:hankooktireamericacorp": 30,
 "greenhouse:lucidbots": 30,
-"greenhouse:qgenda": 15,
+"greenhouse:qgenda": 16,
 "greenhouse:shein": 44,
 "greenhouse:udemy": 152,
 "greenhouse:xai": 175,
-"lever:3pillarglobal": 11,
+"lever:3pillarglobal": 12,
 "lever:gravie": 10,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 10,
@@ -5840,7 +5840,6 @@
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 117,
 "workday:jabil|wd5|Jabil_Careers": 12,
-"workday:lego|wd103|lego_executive": 1,
 "workday:lendingclub|wd1|external": 29,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 22,
@@ -5857,26 +5856,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1797028318,
+"last_digest": 1797035403,
 "last_run": {
-"boards": 914,
-"duration_s": 189.4,
+"boards": 5110,
+"duration_s": 268.5,
 "errors": {
-"0": 70,
-"429": 329,
-"500": 1
+"0": 52,
+"404": 2,
+"429": 1063
 },
 "excluded_citizen_only": 0,
-"failed": 400,
-"immediate": 1,
-"interns": 3695,
-"jobs": 54708,
-"new_alerts": 1,
-"ok": 514,
-"ran_at": "2026-12-11 19:26 ET",
-"throttled": 399,
+"failed": 1117,
+"immediate": 0,
+"interns": 9057,
+"jobs": 182226,
+"new_alerts": 0,
+"ok": 3993,
+"ran_at": "2026-12-11 19:30 ET",
+"throttled": 1115,
 "top_boards": 407,
-"top_ok": 339,
+"top_ok": 342,
 "tracked_intern_postings": 25607
 },
 "sigs": {
@@ -10565,5 +10564,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 831
+"sweep_n": 832
 }
