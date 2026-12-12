@@ -99672,5 +99672,24 @@
 "source": "workday",
 "id": "wd:kiongroup:KION_SCS:JR-0100355",
 "_ts": 1797070739
+},
+{
+"role_title": "Quality Engineering Intern",
+"company": "First Quality",
+"posted_at": "2026-12-12 05:35 ET (first seen)",
+"link": "https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-Lewistown/Quality-Engineering-Intern_R12377",
+"detected_at": "2026-12-12 05:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "US PA Lewistown",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:firstquality:firstquality:R12377",
+"_ts": 1797071743
 }
 ]
