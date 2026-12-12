@@ -5840,6 +5840,7 @@
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 117,
 "workday:jabil|wd5|Jabil_Careers": 12,
+"workday:lego|wd103|lego_executive": 1,
 "workday:lendingclub|wd1|external": 29,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 22,
@@ -5859,23 +5860,24 @@
 "last_digest": 1797028318,
 "last_run": {
 "boards": 914,
-"duration_s": 194.0,
+"duration_s": 189.4,
 "errors": {
-"0": 286,
-"429": 118
+"0": 70,
+"429": 329,
+"500": 1
 },
 "excluded_citizen_only": 0,
-"failed": 404,
-"immediate": 0,
-"interns": 2193,
-"jobs": 52282,
-"new_alerts": 2,
-"ok": 510,
-"ran_at": "2026-12-11 19:23 ET",
-"throttled": 404,
+"failed": 400,
+"immediate": 1,
+"interns": 3695,
+"jobs": 54708,
+"new_alerts": 1,
+"ok": 514,
+"ran_at": "2026-12-11 19:26 ET",
+"throttled": 399,
 "top_boards": 407,
-"top_ok": 360,
-"tracked_intern_postings": 25604
+"top_ok": 339,
+"tracked_intern_postings": 25607
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7841,6 +7843,7 @@
 "innovative defense technologies|engineer software tactical": 1796745706,
 "insulet|august hybrid june management product": 1796182490,
 "insulet|embedded engineering january june onsite software": 1796063363,
+"insulet|engineering quality supplier": 1797035210,
 "insulet|january june lifecycle mechanical onsite": 1796838350,
 "insulet|management product": 1796198855,
 "insulet|quality supplier": 1796789505,

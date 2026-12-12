@@ -98095,5 +98095,24 @@
 "source": "workday",
 "id": "wd:moog:moog_external_career_site:R-26-21458",
 "_ts": 1797035013
+},
+{
+"role_title": "Co-op, Supplier Quality Engineering",
+"company": "Insulet Corporation",
+"posted_at": "2026-12-11 19:26 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19298?s=gh-internships-2027",
+"detected_at": "2026-12-11 19:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Acton, Massachusetts",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-insulet-insuletcareers-REQ-2026-19298",
+"_ts": 1797035210
 }
 ]
