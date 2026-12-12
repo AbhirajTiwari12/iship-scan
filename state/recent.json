@@ -100432,5 +100432,24 @@
 "source": "ashby",
 "id": "ab:terranova:f4c1bbd8-da21-43a5-918f-bd25aa841656",
 "_ts": 1797106673
+},
+{
+"role_title": "Technology Intern, Cybersecurity",
+"company": "Genuine Parts Company",
+"posted_at": "2026-12-11 19:00 ET",
+"link": "https://go.vansh.nyc/1YS",
+"detected_at": "2026-12-12 16:19 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:vansh",
+"id": "fd:vansh:e2055e60-f13a-4414-8e8d-47756f8eac5c",
+"_ts": 1797110370
 }
 ]
