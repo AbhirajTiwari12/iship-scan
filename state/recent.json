@@ -98551,5 +98551,24 @@
 "source": "workday",
 "id": "wd:micron:External:JR110341",
 "_ts": 1797045185
+},
+{
+"role_title": "Intern - Personal Systems Trends & CMF",
+"company": "HP",
+"posted_at": "2026-12-11 22:23 ET (first seen)",
+"link": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Palo-Alto-California-United-States-of-America/Intern---Personal-Systems-Trends---CMF_3171770-1",
+"detected_at": "2026-12-11 22:23 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Palo Alto, California, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:hp:ExternalCareerSite:3171770",
+"_ts": 1797045786
 }
 ]
