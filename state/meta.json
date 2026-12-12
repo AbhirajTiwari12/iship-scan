@@ -6034,24 +6034,23 @@
 "fails_v": 2,
 "last_digest": 1797114838,
 "last_run": {
-"boards": 753,
-"duration_s": 186.0,
+"boards": 4754,
+"duration_s": 305.7,
 "errors": {
-"0": 7,
-"429": 181
+"429": 772
 },
 "excluded_citizen_only": 0,
-"failed": 188,
+"failed": 772,
 "immediate": 0,
-"interns": 3716,
-"jobs": 56297,
-"new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-12 18:31 ET",
-"throttled": 188,
+"interns": 8923,
+"jobs": 182492,
+"new_alerts": 1,
+"ok": 3982,
+"ran_at": "2026-12-12 18:34 ET",
+"throttled": 772,
 "top_boards": 377,
-"top_ok": 362,
-"tracked_intern_postings": 25989
+"top_ok": 365,
+"tracked_intern_postings": 25991
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10280,6 +10279,7 @@
 "teradyne|engineering or software teradyne tualatin": 1796415094,
 "teradyne|engineering software": 1796432059,
 "terranova|controls robotics": 1797106673,
+"terranova|embedded engineer systems": 1797118482,
 "terranova|embedded systems": 1797106673,
 "terranova|engineering mechanical test": 1797096230,
 "terrapower|ai developer finance": 1796430963,
@@ -10859,5 +10859,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 928
+"sweep_n": 929
 }

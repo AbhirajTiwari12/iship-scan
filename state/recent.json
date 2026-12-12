@@ -100584,5 +100584,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1457785100",
 "_ts": 1797117771
+},
+{
+"role_title": "Embedded Systems Engineer Intern - Summer 2027",
+"company": "Terranova",
+"posted_at": "2026-12-11 19:00 ET",
+"link": "https://jobs.ashbyhq.com/terranova/8d28627e-0828-4acc-833d-cf53c4cce31f/application?embed=true",
+"detected_at": "2026-12-12 18:34 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Berkeley, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:8d682f24-8036-4fc0-898b-0a505cfe4336",
+"_ts": 1797118482
 }
 ]
