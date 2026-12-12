@@ -99387,5 +99387,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:7f62be33-43b9-4e2a-864c-0e4b6fb3be30",
 "_ts": 1797063803
+},
+{
+"role_title": "Associate Engagement Manager Intern, AWS Professional Services",
+"company": "AWS",
+"posted_at": "2026-12-11",
+"link": "https://www.amazon.jobs/en/jobs/10627154/associate-engagement-manager-intern-aws-professional-services",
+"detected_at": "2026-12-12 04:06 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Arlington, New York",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 99,
+"source": "feed:quant-scraper-bigtech",
+"id": "fd:quant-scraper-bigtech:amazon.jobs/en/jobs/10627154/associate-engagement-manager-intern-aws-professional-services",
+"_ts": 1797066387
 }
 ]
