@@ -99938,5 +99938,24 @@
 "source": "workday",
 "id": "wd:richemont:richemont:JR136240",
 "_ts": 1797083426
+},
+{
+"role_title": "Software Engineer Intern, Internal Apps",
+"company": "Neuralink",
+"posted_at": "2026-12-13",
+"link": "https://swejoblists.com/jobs/software-engineer-intern-internal-apps-neuralink-43971?utm_source=github&utm_medium=readme&utm_campaign=internships",
+"detected_at": "2026-12-12 11:59 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A-",
+"category": "SWE",
+"location": "Austin, Texas, United States; South San Francis…",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 102,
+"source": "feed:theoxiong",
+"id": "fd:theoxiong:https://swejoblists.com/jobs/software-engineer-intern-internal-apps-neuralink-43971",
+"_ts": 1797094796
 }
 ]

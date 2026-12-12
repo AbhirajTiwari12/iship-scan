@@ -6120,22 +6120,23 @@
 "last_digest": 1797093080,
 "last_run": {
 "boards": 674,
-"duration_s": 147.4,
+"duration_s": 164.9,
 "errors": {
-"429": 108
+"0": 4,
+"429": 132
 },
 "excluded_citizen_only": 0,
-"failed": 108,
-"immediate": 0,
-"interns": 3755,
-"jobs": 56406,
-"new_alerts": 0,
-"ok": 566,
-"ran_at": "2026-12-12 11:51 ET",
-"throttled": 108,
+"failed": 136,
+"immediate": 1,
+"interns": 3672,
+"jobs": 55367,
+"new_alerts": 1,
+"ok": 538,
+"ran_at": "2026-12-12 11:59 ET",
+"throttled": 136,
 "top_boards": 353,
-"top_ok": 352,
-"tracked_intern_postings": 25926
+"top_ok": 336,
+"tracked_intern_postings": 25927
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9024,6 +9025,7 @@
 "netflix|artificial intelligence learning machine scientist": 1796169894,
 "netflix|engineer learning machine": 1796169894,
 "netic|engineer software": 1796079625,
+"neuralink|apps engineer internal software": 1797094796,
 "new balance|1 ai": 1796149432,
 "new balance|2 ai": 1796151521,
 "new balance|gtm": 1796320191,
@@ -10910,5 +10912,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 900
+"sweep_n": 901
 }
