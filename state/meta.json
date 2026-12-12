@@ -5820,7 +5820,7 @@
 "greenhouse:auctane": 38,
 "greenhouse:cribl": 26,
 "greenhouse:drivewealth": 11,
-"greenhouse:hankooktireamericacorp": 34,
+"greenhouse:hankooktireamericacorp": 35,
 "greenhouse:lucidbots": 30,
 "greenhouse:qgenda": 18,
 "greenhouse:shein": 44,
@@ -5925,7 +5925,6 @@
 "workday:cloudera|wd5|external_career": 6,
 "workday:cmegroup|wd1|cme_careers": 6,
 "workday:cognex|wd1|External_Career_Site": 15,
-"workday:cohesity|wd5|Cohesity_Careers": 6,
 "workday:coke|wd1|coca-cola-careers": 1,
 "workday:columbiasportswearcompany|wd5|Columbia_Career_Site": 1,
 "workday:comscore|wd5|External": 6,
@@ -6033,7 +6032,6 @@
 "workday:itw|wd5|external": 6,
 "workday:jabil|wd5|Jabil_Careers": 25,
 "workday:jabil|wd5|jabil_careers": 6,
-"workday:jci|wd5|JCI": 6,
 "workday:jci|wd5|JCI_Confidential": 6,
 "workday:jj|wd5|JJ": 15,
 "workday:jlp|wd3|JLPjobs_careers": 1,
@@ -6092,7 +6090,6 @@
 "workday:morningstar|wd5|Americas": 6,
 "workday:morningstar|wd5|Morningstar": 12,
 "workday:morningstar|wd5|MorningstarDBRS": 6,
-"workday:morningstar|wd5|confidential": 6,
 "workday:motorolasolutions|wd5|Careers": 6,
 "workday:motorolasolutions|wd5|careers": 6,
 "workday:mpc|wd1|MPCCareers": 3,
@@ -6103,7 +6100,6 @@
 "workday:munters|wd3|external_careers": 3,
 "workday:myhrabc|wd5|Global": 6,
 "workday:mymoose|wd1|careers": 6,
-"workday:myview|wd3|paradox_careers": 1,
 "workday:myview|wd3|sdm_careers": 1,
 "workday:nasdaq|wd1|Global_External_Site": 6,
 "workday:nationwide|wd1|Nationwide_Career": 6,
@@ -6210,7 +6206,6 @@
 "workday:trellix|wd1|EnterpriseCareers": 6,
 "workday:trimble|wd1|TrimbleCareers": 6,
 "workday:troweprice|wd5|TRowePrice": 15,
-"workday:truist|wd1|careers": 1,
 "workday:tsys|wd1|tsys": 6,
 "workday:tysonfoods|wd5|TYIT": 6,
 "workday:ukgrantt|wd3|careersgrantthornton": 6,
@@ -6218,10 +6213,7 @@
 "workday:unilever|wd3|Unilever_Experienced_Professionals": 6,
 "workday:unisys|wd5|External": 6,
 "workday:unitytech|wd1|Unity": 6,
-"workday:unum|wd1|external": 2,
 "workday:uottawa|wd3|uOttawa_External_Career_Site": 1,
-"workday:usbank|wd1|US_Bank_Careers": 2,
-"workday:usfoods|wd1|usfoodscareersExternal": 2,
 "workday:vanguard|wd5|contractors_restricted": 6,
 "workday:vanguard|wd5|vanguard_external": 6,
 "workday:vfc|wd5|vfc_careers": 6,
@@ -6248,25 +6240,25 @@
 "workdaysite:sysco|wd5|syscocareers": 6
 },
 "fails_v": 2,
-"last_digest": 1797044429,
+"last_digest": 1797077041,
 "last_run": {
-"boards": 607,
-"duration_s": 131.2,
+"boards": 621,
+"duration_s": 125.6,
 "errors": {
-"429": 76
+"429": 104
 },
 "excluded_citizen_only": 0,
-"failed": 76,
-"immediate": 3,
-"interns": 3661,
-"jobs": 55315,
-"new_alerts": 3,
-"ok": 531,
-"ran_at": "2026-12-12 06:52 ET",
-"throttled": 76,
-"top_boards": 339,
-"top_ok": 339,
-"tracked_intern_postings": 25909
+"failed": 104,
+"immediate": 0,
+"interns": 3636,
+"jobs": 54875,
+"new_alerts": 0,
+"ok": 517,
+"ran_at": "2026-12-12 07:04 ET",
+"throttled": 104,
+"top_boards": 340,
+"top_ok": 336,
+"tracked_intern_postings": 25910
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11039,5 +11031,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 879
+"sweep_n": 880
 }
