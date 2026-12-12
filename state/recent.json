@@ -100451,5 +100451,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:e2055e60-f13a-4414-8e8d-47756f8eac5c",
 "_ts": 1797110370
+},
+{
+"role_title": "Intern, Application Engineer",
+"company": "Marvell",
+"posted_at": "2026-12-12 17:06 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Kanagawa/Intern--Application-Engineer_2604625",
+"detected_at": "2026-12-12 17:06 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Kanagawa",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers:2604625",
+"_ts": 1797113202
 }
 ]
