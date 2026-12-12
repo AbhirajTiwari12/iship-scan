@@ -99292,5 +99292,24 @@
 "source": "oracle",
 "id": "or:eeho:CX_45001:353769",
 "_ts": 1797057512
+},
+{
+"role_title": "Engineering & Delivery Optimization Co-op Intern",
+"company": "KION Group",
+"posted_at": "2026-12-12 01:48 ET (first seen)",
+"link": "https://kiongroup.wd3.myworkdayjobs.com/kiongroup/job/Grand-Rapids-MI-United-States/Engineering---Delivery-Optimization-Co-op-Intern_JR-0100355",
+"detected_at": "2026-12-12 01:48 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Grand Rapids, MI, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:kiongroup:kiongroup:JR-0100355",
+"_ts": 1797058115
 }
 ]
