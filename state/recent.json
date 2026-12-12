@@ -99748,5 +99748,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ232949",
 "_ts": 1797074373
+},
+{
+"role_title": "Affinity Programs Student Assistant",
+"company": "Arizona State University",
+"posted_at": "2026-12-12 06:31 ET (first seen)",
+"link": "https://asuep.wd5.myworkdayjobs.com/ASUEP/job/Tempe-AZ/Affinity-Programs-Student-Assistant_R1608",
+"detected_at": "2026-12-12 06:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "ASU Enterprise Partners Outreach Hub",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:asuep:ASUEP:Posted 2 Days Ago",
+"_ts": 1797075093
 }
 ]
