@@ -6111,22 +6111,21 @@
 "last_digest": 1797093080,
 "last_run": {
 "boards": 692,
-"duration_s": 179.8,
+"duration_s": 147.1,
 "errors": {
-"0": 9,
-"429": 158
+"429": 150
 },
 "excluded_citizen_only": 0,
-"failed": 167,
+"failed": 150,
 "immediate": 0,
-"interns": 3570,
-"jobs": 55031,
-"new_alerts": 2,
-"ok": 525,
-"ran_at": "2026-12-12 12:17 ET",
-"throttled": 167,
+"interns": 3658,
+"jobs": 55638,
+"new_alerts": 0,
+"ok": 542,
+"ran_at": "2026-12-12 12:20 ET",
+"throttled": 150,
 "top_boards": 356,
-"top_ok": 338,
+"top_ok": 349,
 "tracked_intern_postings": 25931
 },
 "sigs": {
