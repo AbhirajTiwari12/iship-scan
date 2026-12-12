@@ -5910,7 +5910,6 @@
 "workday:gdit|wd5|external_career_site": 15,
 "workday:gehc|wd5|GEHC_ExternalSite": 6,
 "workday:geico|wd1|External": 6,
-"workday:generalmotors|wd5|Careers_GM": 6,
 "workday:genesys|wd1|Genesys": 6,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 21,
@@ -6043,22 +6042,23 @@
 "last_digest": 1797109269,
 "last_run": {
 "boards": 750,
-"duration_s": 196.0,
+"duration_s": 160.9,
 "errors": {
-"429": 179
+"0": 20,
+"429": 184
 },
 "excluded_citizen_only": 0,
-"failed": 179,
+"failed": 204,
 "immediate": 1,
-"interns": 3732,
-"jobs": 56480,
+"interns": 3681,
+"jobs": 55693,
 "new_alerts": 1,
-"ok": 571,
-"ran_at": "2026-12-12 17:06 ET",
-"throttled": 179,
+"ok": 546,
+"ran_at": "2026-12-12 17:18 ET",
+"throttled": 204,
 "top_boards": 377,
-"top_ok": 369,
-"tracked_intern_postings": 25974
+"top_ok": 347,
+"tracked_intern_postings": 25976
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7756,6 +7756,7 @@
 "general motors|computational continuum development discovery materials research scales science": 1796832663,
 "general motors|computational continuum development materials research science": 1796862724,
 "general motors|controls engineer manufacturing": 1796862503,
+"general motors|de desarrollo digitales software soluciones y": 1797113931,
 "general motors|development research safety system": 1796775487,
 "general motors|engineer environmental": 1796770717,
 "general motors|engineer manufacturing quality student": 1796862503,
@@ -10860,5 +10861,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 922
+"sweep_n": 923
 }

@@ -100470,5 +100470,24 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers:2604625",
 "_ts": 1797113202
+},
+{
+"role_title": "Intern de Desarrollo de Software y Soluciones Digitales",
+"company": "General Motors",
+"posted_at": "2026-12-12 17:18 ET (first seen)",
+"link": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Silao-Guanajuato-Mexico/Intern-de-Desarrollo-de-Software-y-Soluciones-Digitales_JR-202624964",
+"detected_at": "2026-12-12 17:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Silao, Guanajuato, Mexico",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:generalmotors:Careers_GM:JR-202624964",
+"_ts": 1797113931
 }
 ]
