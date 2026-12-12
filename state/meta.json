@@ -6254,24 +6254,23 @@
 "fails_v": 2,
 "last_digest": 1797044429,
 "last_run": {
-"boards": 4795,
-"duration_s": 264.0,
+"boards": 607,
+"duration_s": 98.2,
 "errors": {
-"404": 1,
-"429": 747
+"429": 87
 },
 "excluded_citizen_only": 0,
-"failed": 748,
+"failed": 87,
 "immediate": 0,
-"interns": 9013,
-"jobs": 183370,
+"interns": 3649,
+"jobs": 54949,
 "new_alerts": 1,
-"ok": 4047,
-"ran_at": "2026-12-12 06:31 ET",
-"throttled": 747,
+"ok": 520,
+"ran_at": "2026-12-12 06:36 ET",
+"throttled": 87,
 "top_boards": 339,
 "top_ok": 339,
-"tracked_intern_postings": 25899
+"tracked_intern_postings": 25900
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10727,6 +10726,7 @@
 "untillabs|robotics software": 1796863139,
 "until|robotics software": 1796879759,
 "upbound|developer servicenow": 1797022211,
+"ups|bayonne engineering industrial nj": 1797075360,
 "usafacts|ai engineering software": 1796693761,
 "usafacts|ai product": 1796693761,
 "usafacts|analyst data graduate research": 1796415094,

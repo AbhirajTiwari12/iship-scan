@@ -99767,5 +99767,24 @@
 "source": "workday",
 "id": "wd:asuep:ASUEP:Posted 2 Days Ago",
 "_ts": 1797075093
+},
+{
+"role_title": "2027 Industrial Engineering Summer Intern - Bayonne NJ",
+"company": "UPS",
+"posted_at": "2026-12-11",
+"link": "https://zapply.jobs/l/d/phenom-ups-R26030793?s=gh-internships-2027",
+"detected_at": "2026-12-12 06:36 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "BAYONNE, New Jersey",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/phenom-ups-R26030793",
+"_ts": 1797075360
 }
 ]
