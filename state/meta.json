@@ -5884,7 +5884,6 @@
 "workday:cw|wd1|external": 6,
 "workday:danaher|wd1|DanaherJobs": 6,
 "workday:danaher|wd1|danaherjobs": 13,
-"workday:disney|wd5|disneycareer": 6,
 "workday:draftkings|wd1|Campus_Career_Portal": 6,
 "workday:draftkings|wd1|Employee_Referral_Portal": 6,
 "workday:draper|wd5|Draper_Careers": 6,
@@ -5925,7 +5924,6 @@
 "workday:hitachi|wd1|hitachi": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:hpe|wd5|jobsathpe": 6,
-"workday:hp|wd5|ExternalCareerSite": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
 "workday:huron|wd1|huroncareers": 6,
 "workday:illumina|wd1|illumina-careers": 6,
@@ -6002,7 +6000,6 @@
 "workday:sec|wd3|Samsung_Careers": 6,
 "workday:semtech|wd1|SemtechCareers": 6,
 "workday:semtech|wd1|SemtechJobs": 6,
-"workday:silabs|wd1|SiliconlabsCareers": 6,
 "workday:smucker|wd5|US_External_Careers": 6,
 "workday:snapchat|wd1|snap": 6,
 "workday:snc|wd1|snc_external_career_site": 6,
@@ -6039,26 +6036,26 @@
 "workdaysite:snapchat|wd1|snap": 6
 },
 "fails_v": 2,
-"last_digest": 1797109269,
+"last_digest": 1797114838,
 "last_run": {
 "boards": 750,
-"duration_s": 160.9,
+"duration_s": 198.7,
 "errors": {
-"0": 20,
-"429": 184
+"0": 19,
+"429": 182
 },
 "excluded_citizen_only": 0,
-"failed": 204,
-"immediate": 1,
-"interns": 3681,
-"jobs": 55693,
-"new_alerts": 1,
-"ok": 546,
-"ran_at": "2026-12-12 17:18 ET",
-"throttled": 204,
+"failed": 201,
+"immediate": 0,
+"interns": 3629,
+"jobs": 55647,
+"new_alerts": 0,
+"ok": 549,
+"ran_at": "2026-12-12 17:33 ET",
+"throttled": 201,
 "top_boards": 377,
-"top_ok": 347,
-"tracked_intern_postings": 25976
+"top_ok": 349,
+"tracked_intern_postings": 25977
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10861,5 +10858,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 923
+"sweep_n": 924
 }
