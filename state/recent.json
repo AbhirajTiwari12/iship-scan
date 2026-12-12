@@ -98019,5 +98019,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:8fa29852-0880-499e-bf0e-1891690bd635",
 "_ts": 1797033945
+},
+{
+"role_title": "Intern, Power Electronics Engineering",
+"company": "Harbinger Motors",
+"posted_at": "2026-12-11 19:11 ET",
+"link": "https://job-boards.greenhouse.io/harbingermotors/jobs/5277649007",
+"detected_at": "2026-12-11 19:12 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "EE/ECE",
+"location": "Garden Grove, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "greenhouse",
+"id": "gh:harbingermotors:5277649007",
+"_ts": 1797034328
 }
 ]

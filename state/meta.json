@@ -5822,11 +5822,11 @@
 "greenhouse:drivewealth": 11,
 "greenhouse:hankooktireamericacorp": 30,
 "greenhouse:lucidbots": 30,
-"greenhouse:qgenda": 14,
+"greenhouse:qgenda": 15,
 "greenhouse:shein": 44,
 "greenhouse:udemy": 152,
 "greenhouse:xai": 175,
-"lever:3pillarglobal": 10,
+"lever:3pillarglobal": 11,
 "lever:gravie": 10,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 10,
@@ -5858,24 +5858,25 @@
 "fails_v": 2,
 "last_digest": 1797028318,
 "last_run": {
-"boards": 914,
-"duration_s": 221.3,
+"boards": 4917,
+"duration_s": 299.5,
 "errors": {
-"0": 36,
-"429": 304
+"0": 33,
+"404": 2,
+"429": 901
 },
-"excluded_citizen_only": 1,
-"failed": 340,
-"immediate": 1,
-"interns": 3885,
-"jobs": 56783,
-"new_alerts": 8,
-"ok": 574,
-"ran_at": "2026-12-11 19:05 ET",
-"throttled": 340,
+"excluded_citizen_only": 0,
+"failed": 936,
+"immediate": 0,
+"interns": 9081,
+"jobs": 182436,
+"new_alerts": 1,
+"ok": 3981,
+"ran_at": "2026-12-11 19:12 ET",
+"throttled": 934,
 "top_boards": 407,
-"top_ok": 378,
-"tracked_intern_postings": 25597
+"top_ok": 365,
+"tracked_intern_postings": 25598
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7601,6 +7602,7 @@
 "guidewell mutual|ai fellow solutions": 1796693761,
 "gusto|engineer software": 1796062643,
 "haier|ai crowds insights lab synthetic": 1796415094,
+"harbinger motors|electronics engineering power": 1797034328,
 "harbourvest|cyber defense": 1796867566,
 "harris williams|a analyst boston m": 1796149432,
 "harris williams|a analyst francisco m san": 1796111941,
@@ -10557,5 +10559,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 830
+"sweep_n": 831
 }
