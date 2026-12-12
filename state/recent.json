@@ -99729,5 +99729,24 @@
 "source": "workday",
 "id": "wd:ebi:ebicareers:REQ107687",
 "_ts": 1797074090
+},
+{
+"role_title": "Summer 2026 Artificial Intelligence/Machine Learning Associate Internship",
+"company": "GDIT",
+"posted_at": "2026-12-11",
+"link": "https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ232949?s=gh-internships-2027",
+"detected_at": "2026-12-12 06:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "USA VA Falls Church",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 88,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ232949",
+"_ts": 1797074373
 }
 ]
