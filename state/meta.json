@@ -5858,25 +5858,24 @@
 "fails_v": 2,
 "last_digest": 1797035403,
 "last_run": {
-"boards": 4917,
-"duration_s": 297.6,
+"boards": 914,
+"duration_s": 177.7,
 "errors": {
-"0": 40,
-"404": 2,
-"429": 881
+"0": 58,
+"429": 314
 },
 "excluded_citizen_only": 0,
-"failed": 923,
+"failed": 372,
 "immediate": 0,
-"interns": 9091,
-"jobs": 182661,
+"interns": 3731,
+"jobs": 55540,
 "new_alerts": 1,
-"ok": 3994,
-"ran_at": "2026-12-11 19:41 ET",
-"throttled": 921,
+"ok": 542,
+"ran_at": "2026-12-11 19:49 ET",
+"throttled": 372,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 25621
+"top_ok": 363,
+"tracked_intern_postings": 25627
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8572,6 +8571,7 @@
 "mkg productions|designer graphic": 1796305108,
 "modernatx|focus m maintenance o operations software": 1796415094,
 "moderna|design engineering mrna": 1796314932,
+"moderna|development technical": 1797036575,
 "moderna|engineering facilities plant project": 1796230471,
 "moderna|excellence operational": 1796235883,
 "moderna|focus m maintenance o operations software": 1796265105,

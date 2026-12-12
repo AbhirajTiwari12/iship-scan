@@ -98171,5 +98171,24 @@
 "source": "smartrecruiters",
 "id": "sr:CityAndCountyOfSanFrancisco1:3743990017412521",
 "_ts": 1797036087
+},
+{
+"role_title": "2027 Co-Op, Technical Development",
+"company": "Moderna",
+"posted_at": "2026-12-11 19:49 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-modernatx-m-tx-R20391?s=gh-internships-2027",
+"detected_at": "2026-12-11 19:49 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Norwood, Massachusetts,...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-modernatx-m-tx-R20391",
+"_ts": 1797036575
 }
 ]
