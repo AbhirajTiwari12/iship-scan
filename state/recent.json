@@ -99691,5 +99691,24 @@
 "source": "workday",
 "id": "wd:firstquality:firstquality:R12377",
 "_ts": 1797071743
+},
+{
+"role_title": "Project Engineering Co-Op Student, Winter 2027",
+"company": "IPEX",
+"posted_at": "2026-12-12 05:46 ET (first seen)",
+"link": "https://aliaxis.wd3.myworkdayjobs.com/IPEX/job/CA---Edmonton---Office/Project-Engineering-Co-Op-Student--Winter-2027_R-59504",
+"detected_at": "2026-12-12 05:46 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "CA - Edmonton - Office | CA - Clarkson - Office",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:aliaxis:IPEX:R-59504",
+"_ts": 1797072383
 }
 ]
