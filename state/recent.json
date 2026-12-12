@@ -99368,5 +99368,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:678cb0e1-9dee-45d8-a11c-dc774593d4f9",
 "_ts": 1797062642
+},
+{
+"role_title": "Business Analyst Intern, QA College Aide",
+"company": "City of New York",
+"posted_at": "2026-12-10 11:08 ET",
+"link": "https://go.vansh.nyc/1YJ",
+"detected_at": "2026-12-12 03:23 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:7f62be33-43b9-4e2a-864c-0e4b6fb3be30",
+"_ts": 1797063803
 }
 ]
