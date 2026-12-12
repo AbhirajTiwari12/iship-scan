@@ -99558,5 +99558,24 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1130074",
 "_ts": 1797069873
+},
+{
+"role_title": "Electrical Engineering Intern",
+"company": "Schweitzer Engineering Laboratories",
+"posted_at": "2026-12-12 05:15 ET (first seen)",
+"link": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Electrical-Engineering-Intern_2026-22773",
+"detected_at": "2026-12-12 05:15 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "EE/ECE",
+"location": "North Carolina - Charlotte",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:selinc:SEL:2026-22773",
+"_ts": 1797070541
 }
 ]
