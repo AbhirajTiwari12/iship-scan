@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 147,
 "ashby:context": 15,
-"ashby:cursor": 172,
+"ashby:cursor": 176,
 "ashby:lendable": 19,
 "ashby:limble": 36,
 "ashby:parabola-io": 14,
@@ -5826,6 +5826,12 @@
 "greenhouse:shein": 44,
 "greenhouse:udemy": 152,
 "greenhouse:xai": 175,
+"icims:careers-bandq.icims.com": 1,
+"icims:careers-changegrowlive.icims.com": 1,
+"icims:careers-ideagenuk.icims.com": 1,
+"icims:careers-magnera.icims.com": 1,
+"icims:careers-rssb.icims.com": 1,
+"icims:careers-usa-titanmaterials.icims.com": 1,
 "lever:3pillarglobal": 14,
 "lever:gravie": 10,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
@@ -5859,24 +5865,24 @@
 "last_digest": 1797035403,
 "last_run": {
 "boards": 916,
-"duration_s": 199.3,
+"duration_s": 200.9,
 "errors": {
-"0": 270,
+"0": 53,
 "404": 1,
-"429": 117
+"429": 301
 },
 "excluded_citizen_only": 0,
-"failed": 388,
-"immediate": 0,
-"interns": 2260,
-"jobs": 52790,
-"new_alerts": 0,
-"ok": 528,
-"ran_at": "2026-12-11 21:05 ET",
-"throttled": 387,
+"failed": 355,
+"immediate": 1,
+"interns": 3860,
+"jobs": 56298,
+"new_alerts": 1,
+"ok": 561,
+"ran_at": "2026-12-11 21:20 ET",
+"throttled": 354,
 "top_boards": 408,
-"top_ok": 380,
-"tracked_intern_postings": 25690
+"top_ok": 361,
+"tracked_intern_postings": 25697
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7431,7 +7437,7 @@
 "ge vernova|11 3 analyst category decarbonization sbti scope": 1796859814,
 "ge vernova|advanced coating fellow ge materials modeling research vernova": 1796085611,
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
-"ge vernova|advisor field ge technical vernova": 1797030341,
+"ge vernova|advisor field ge technical vernova": 1797042029,
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
 "ge vernova|application consulting engineer": 1796393550,
 "ge vernova|conversion engineering power storage": 1797022211,
@@ -10582,5 +10588,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 838
+"sweep_n": 839
 }

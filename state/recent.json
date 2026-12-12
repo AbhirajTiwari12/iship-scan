@@ -98475,5 +98475,24 @@
 "source": "workday",
 "id": "wd:gsknch:GSKCareers:548426",
 "_ts": 1797040666
+},
+{
+"role_title": "GE Vernova Technical Field Advisor Intern - 2027",
+"company": "GE Vernova",
+"posted_at": "2026-12-11 21:20 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/only_confidential_executive_recruiting/job/Remote/GE-Vernova-Technical-Field-Advisor-Intern---2027_R5058143-2",
+"detected_at": "2026-12-11 21:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Remote",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:gevernova:only_confidential_executive_recruiting:R5058143",
+"_ts": 1797042029
 }
 ]
