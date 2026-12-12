@@ -99330,5 +99330,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263466",
 "_ts": 1797061980
+},
+{
+"role_title": "Digital Product Analytics Intern",
+"company": "Tiffany & Co.",
+"posted_at": "2026-12-12 02:57 ET",
+"link": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64207",
+"detected_at": "2026-12-12 03:04 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "NYC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:simplify",
+"id": "fd:simplify:70f68552-0fd1-4469-a7bc-0a23b691b025",
+"_ts": 1797062642
+},
+{
+"role_title": "MBA Internship - Global Pricing & Product Reporting Analytics",
+"company": "Tiffany & Co.",
+"posted_at": "2026-12-12 02:57 ET",
+"link": "https://eljs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/64210",
+"detected_at": "2026-12-12 03:04 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "NYC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "MBA",
+"score": 31,
+"source": "feed:simplify",
+"id": "fd:simplify:678cb0e1-9dee-45d8-a11c-dc774593d4f9",
+"_ts": 1797062642
 }
 ]
