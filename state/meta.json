@@ -5859,23 +5859,24 @@
 "last_digest": 1797044429,
 "last_run": {
 "boards": 914,
-"duration_s": 193.0,
+"duration_s": 196.4,
 "errors": {
-"0": 45,
-"429": 317
+"0": 41,
+"429": 317,
+"503": 2
 },
 "excluded_citizen_only": 0,
-"failed": 362,
-"immediate": 0,
-"interns": 3715,
-"jobs": 55921,
-"new_alerts": 0,
-"ok": 552,
-"ran_at": "2026-12-11 22:00 ET",
-"throttled": 362,
+"failed": 360,
+"immediate": 1,
+"interns": 3676,
+"jobs": 55848,
+"new_alerts": 1,
+"ok": 554,
+"ran_at": "2026-12-11 22:03 ET",
+"throttled": 360,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 25700
+"top_ok": 370,
+"tracked_intern_postings": 25703
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10022,6 +10023,7 @@
 "terrapower|ai developer hr intelligence technology workforce": 1796430963,
 "terrapower|data operations technical": 1796437931,
 "terrapower|developer digital twin": 1796430963,
+"tesla|applications engineer engineering product": 1797044626,
 "tesla|architecture engineer lv systems": 1796774741,
 "tesla|audio design electronic engineer": 1796774741,
 "tesla|automated diagnostics": 1796774741,

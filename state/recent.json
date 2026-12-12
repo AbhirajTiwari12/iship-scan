@@ -98513,5 +98513,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:aeaab060-7a4f-416c-b880-15a875365837",
 "_ts": 1797043102
+},
+{
+"role_title": "Product Engineer Intern - Applications Engineering",
+"company": "Tesla",
+"posted_at": "2026-12-11 21:49 ET",
+"link": "https://www.tesla.com/careers/search/job/292724",
+"detected_at": "2026-12-11 22:03 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A-",
+"category": "Hardware/Chips",
+"location": "Fremont, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 100,
+"source": "feed:simplify",
+"id": "fd:simplify:b3403258-e475-413a-95d2-36c544895c93",
+"_ts": 1797044626
 }
 ]
