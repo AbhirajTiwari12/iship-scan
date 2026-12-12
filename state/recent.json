@@ -99216,5 +99216,24 @@
 "source": "feed:dreamwork",
 "id": "fd:dreamwork:05cd98af-65e1-4e8e-ac0c-482fbd5113b5",
 "_ts": 1797049694
+},
+{
+"role_title": "Summer 2027 Internship – Engineering, Technology & Operations",
+"company": "Zayo",
+"posted_at": "2026-12-11 23:34 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-zayo-zayo-careers-R0017870?s=gh-internships-2027",
+"detected_at": "2026-12-11 23:34 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "CO - Denver",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-zayo-zayo-careers-R0017870",
+"_ts": 1797050096
 }
 ]
