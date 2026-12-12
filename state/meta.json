@@ -5814,7 +5814,7 @@
 "ashby:limble": 40,
 "ashby:parabola-io": 18,
 "ashby:the-robotics-company": 36,
-"greenhouse:abnormalsecurity": 34,
+"greenhouse:abnormalsecurity": 35,
 "greenhouse:amca": 27,
 "greenhouse:apolloio": 40,
 "greenhouse:auctane": 38,
@@ -5872,7 +5872,6 @@
 "workday:cboe|wd1|External_Career_CBOE": 6,
 "workday:cbrands|wd5|CBI_External_Careers": 6,
 "workday:cdw|wd5|careers": 6,
-"workday:chewy|wd5|External": 6,
 "workday:circlek|wd3|circlekstorejobs": 6,
 "workday:cisco|wd5|Cisco_Careers": 6,
 "workday:cloudera|wd5|external_career": 6,
@@ -6014,11 +6013,9 @@
 "workday:rollsroyce|wd3|professional": 6,
 "workday:rsm|wd1|RSMCareers": 6,
 "workday:sabre|wd1|SabreJobs": 6,
-"workday:sanofi|wd3|SanofiCareers": 6,
 "workday:sec|wd3|Samsung_Careers": 6,
 "workday:semtech|wd1|SemtechCareers": 6,
 "workday:semtech|wd1|SemtechJobs": 6,
-"workday:sensata|wd1|Sensata-Careers": 6,
 "workday:silabs|wd1|SiliconlabsCareers": 6,
 "workday:smucker|wd5|US_External_Careers": 6,
 "workday:snapchat|wd1|snap": 6,
@@ -6055,31 +6052,30 @@
 "workday:xcelenergy|wd1|External": 6,
 "workday:zillow|wd5|Zillow_Group_External": 6,
 "workday:zoom|wd5|Zoom": 6,
-"workdaysite:chewy|wd5|External": 6,
 "workdaysite:guidewire|wd5|external": 6,
 "workdaysite:mdlz|wd3|External": 22,
 "workdaysite:snapchat|wd1|snap": 6
 },
 "fails_v": 2,
-"last_digest": 1797103874,
+"last_digest": 1797109269,
 "last_run": {
-"boards": 725,
-"duration_s": 181.8,
+"boards": 738,
+"duration_s": 167.7,
 "errors": {
-"0": 4,
-"429": 168
+"0": 5,
+"429": 186
 },
 "excluded_citizen_only": 0,
-"failed": 172,
+"failed": 191,
 "immediate": 0,
-"interns": 3631,
-"jobs": 55880,
+"interns": 3642,
+"jobs": 55677,
 "new_alerts": 0,
-"ok": 553,
-"ran_at": "2026-12-12 15:43 ET",
-"throttled": 172,
-"top_boards": 369,
-"top_ok": 355,
+"ok": 547,
+"ran_at": "2026-12-12 16:01 ET",
+"throttled": 191,
+"top_boards": 372,
+"top_ok": 359,
 "tracked_intern_postings": 25968
 },
 "sigs": {
@@ -10880,5 +10876,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 916
+"sweep_n": 917
 }
