@@ -6232,7 +6232,6 @@
 "workday:visa|wd5|Visa_Early_Careers": 6,
 "workday:visa|wd5|visa_talent_portal": 6,
 "workday:wawa|wd1|careers": 1,
-"workday:wf|wd1|WellsFargoJobs": 6,
 "workday:workday|wd5|Workday": 6,
 "workday:workday|wd5|Workday_Early_Career": 6,
 "workday:workday|wd5|Workday_Jobs": 6,
@@ -6255,19 +6254,19 @@
 "last_digest": 1797044429,
 "last_run": {
 "boards": 607,
-"duration_s": 98.2,
+"duration_s": 102.3,
 "errors": {
-"429": 87
+"429": 80
 },
 "excluded_citizen_only": 0,
-"failed": 87,
+"failed": 80,
 "immediate": 0,
-"interns": 3649,
-"jobs": 54949,
-"new_alerts": 1,
-"ok": 520,
-"ran_at": "2026-12-12 06:36 ET",
-"throttled": 87,
+"interns": 3656,
+"jobs": 55170,
+"new_alerts": 0,
+"ok": 527,
+"ran_at": "2026-12-12 06:39 ET",
+"throttled": 80,
 "top_boards": 339,
 "top_ok": 339,
 "tracked_intern_postings": 25900
