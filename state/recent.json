@@ -98494,5 +98494,24 @@
 "source": "workday",
 "id": "wd:gevernova:only_confidential_executive_recruiting:R5058143",
 "_ts": 1797042029
+},
+{
+"role_title": "Hardware Engineer Intern",
+"company": "Base Power",
+"posted_at": "2026-12-10 19:00 ET",
+"link": "https://jobs.ashbyhq.com/base-power/805b2e2d-d067-4b40-8284-35d6f2a313a4/application?embed=true",
+"detected_at": "2026-12-11 21:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "San Carlos, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:aeaab060-7a4f-416c-b880-15a875365837",
+"_ts": 1797043102
 }
 ]

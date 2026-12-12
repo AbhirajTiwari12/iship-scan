@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 147,
 "ashby:context": 15,
-"ashby:cursor": 180,
+"ashby:cursor": 181,
 "ashby:lendable": 19,
 "ashby:limble": 36,
 "ashby:parabola-io": 14,
@@ -5858,25 +5858,25 @@
 "fails_v": 2,
 "last_digest": 1797035403,
 "last_run": {
-"boards": 916,
-"duration_s": 192.2,
+"boards": 4917,
+"duration_s": 292.4,
 "errors": {
-"0": 57,
+"0": 25,
 "404": 1,
-"429": 319
+"429": 908
 },
 "excluded_citizen_only": 0,
-"failed": 377,
+"failed": 934,
 "immediate": 0,
-"interns": 3808,
-"jobs": 55598,
-"new_alerts": 0,
-"ok": 539,
-"ran_at": "2026-12-11 21:34 ET",
-"throttled": 376,
+"interns": 9064,
+"jobs": 182526,
+"new_alerts": 1,
+"ok": 3983,
+"ran_at": "2026-12-11 21:38 ET",
+"throttled": 933,
 "top_boards": 408,
-"top_ok": 358,
-"tracked_intern_postings": 25698
+"top_ok": 370,
+"tracked_intern_postings": 25700
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6469,6 +6469,7 @@
 "base power|developer quantitative": 1796786933,
 "base power|electrical engineering": 1797032471,
 "base power|embedded engineering software": 1796786933,
+"base power|engineer hardware": 1797043102,
 "base power|engineering hardware": 1797031911,
 "base power|engineering industrialization supplier": 1796745329,
 "base power|engineering software": 1796786933,
@@ -10582,5 +10583,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 840
+"sweep_n": 841
 }
