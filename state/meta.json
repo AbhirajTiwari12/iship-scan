@@ -5858,25 +5858,25 @@
 "fails_v": 2,
 "last_digest": 1797044429,
 "last_run": {
-"boards": 914,
-"duration_s": 196.4,
+"boards": 4915,
+"duration_s": 345.1,
 "errors": {
-"0": 41,
-"429": 317,
-"503": 2
+"0": 13,
+"429": 838,
+"503": 7
 },
-"excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 1,
-"interns": 3676,
-"jobs": 55848,
-"new_alerts": 1,
-"ok": 554,
-"ran_at": "2026-12-11 22:03 ET",
-"throttled": 360,
+"excluded_citizen_only": 1,
+"failed": 858,
+"immediate": 0,
+"interns": 9048,
+"jobs": 183981,
+"new_alerts": 0,
+"ok": 4057,
+"ran_at": "2026-12-11 22:07 ET",
+"throttled": 858,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 25703
+"top_ok": 387,
+"tracked_intern_postings": 25713
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9092,6 +9092,7 @@
 "pricewaterhousecoopers pwc|assurance east south": 1796146428,
 "pricewaterhousecoopers pwc|assurance midwest": 1796145976,
 "pricewaterhousecoopers pwc|brescia ots sap security": 1796320191,
+"pricewaterhousecoopers pwc|consulting may": 1797044838,
 "pricewaterhousecoopers pwc|data engineering local salt state tax": 1796144753,
 "pricewaterhousecoopers pwc|limassol nicosia programme": 1795995225,
 "pricewaterhousecoopers|data engineering local salt state tax": 1796285743,
@@ -10584,5 +10585,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 842
+"sweep_n": 843
 }
