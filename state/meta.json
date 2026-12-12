@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 147,
 "ashby:context": 15,
-"ashby:cursor": 176,
+"ashby:cursor": 180,
 "ashby:lendable": 19,
 "ashby:limble": 36,
 "ashby:parabola-io": 14,
@@ -5826,12 +5826,6 @@
 "greenhouse:shein": 44,
 "greenhouse:udemy": 152,
 "greenhouse:xai": 175,
-"icims:careers-bandq.icims.com": 1,
-"icims:careers-changegrowlive.icims.com": 1,
-"icims:careers-ideagenuk.icims.com": 1,
-"icims:careers-magnera.icims.com": 1,
-"icims:careers-rssb.icims.com": 1,
-"icims:careers-usa-titanmaterials.icims.com": 1,
 "lever:3pillarglobal": 14,
 "lever:gravie": 10,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
@@ -5865,24 +5859,24 @@
 "last_digest": 1797035403,
 "last_run": {
 "boards": 916,
-"duration_s": 200.9,
+"duration_s": 192.2,
 "errors": {
-"0": 53,
+"0": 57,
 "404": 1,
-"429": 301
+"429": 319
 },
 "excluded_citizen_only": 0,
-"failed": 355,
-"immediate": 1,
-"interns": 3860,
-"jobs": 56298,
-"new_alerts": 1,
-"ok": 561,
-"ran_at": "2026-12-11 21:20 ET",
-"throttled": 354,
+"failed": 377,
+"immediate": 0,
+"interns": 3808,
+"jobs": 55598,
+"new_alerts": 0,
+"ok": 539,
+"ran_at": "2026-12-11 21:34 ET",
+"throttled": 376,
 "top_boards": 408,
-"top_ok": 361,
-"tracked_intern_postings": 25697
+"top_ok": 358,
+"tracked_intern_postings": 25698
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10588,5 +10582,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 839
+"sweep_n": 840
 }
