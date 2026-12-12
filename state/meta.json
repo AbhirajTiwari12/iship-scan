@@ -5859,23 +5859,22 @@
 "last_digest": 1797044429,
 "last_run": {
 "boards": 914,
-"duration_s": 206.3,
+"duration_s": 190.2,
 "errors": {
-"0": 55,
-"404": 1,
-"429": 302
+"0": 50,
+"429": 322
 },
 "excluded_citizen_only": 0,
-"failed": 358,
+"failed": 372,
 "immediate": 0,
-"interns": 3794,
-"jobs": 56001,
+"interns": 3725,
+"jobs": 55631,
 "new_alerts": 0,
-"ok": 556,
-"ran_at": "2026-12-11 23:59 ET",
-"throttled": 357,
-"top_boards": 408,
-"top_ok": 366,
+"ok": 542,
+"ran_at": "2026-12-12 00:28 ET",
+"throttled": 372,
+"top_boards": 407,
+"top_ok": 359,
 "tracked_intern_postings": 25813
 },
 "sigs": {
@@ -10623,5 +10622,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 850
+"sweep_n": 852
 }
