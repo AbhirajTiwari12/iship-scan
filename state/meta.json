@@ -5858,25 +5858,24 @@
 "fails_v": 2,
 "last_digest": 1797035403,
 "last_run": {
-"boards": 5109,
-"duration_s": 410.0,
+"boards": 913,
+"duration_s": 202.2,
 "errors": {
-"0": 14,
-"404": 2,
-"429": 976
+"0": 28,
+"429": 306
 },
 "excluded_citizen_only": 0,
-"failed": 992,
+"failed": 334,
 "immediate": 0,
-"interns": 9316,
-"jobs": 185975,
-"new_alerts": 7,
-"ok": 4117,
-"ran_at": "2026-12-11 20:28 ET",
-"throttled": 990,
+"interns": 3904,
+"jobs": 57050,
+"new_alerts": 2,
+"ok": 579,
+"ran_at": "2026-12-11 20:35 ET",
+"throttled": 334,
 "top_boards": 407,
-"top_ok": 381,
-"tracked_intern_postings": 25678
+"top_ok": 383,
+"tracked_intern_postings": 25684
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10103,6 +10102,8 @@
 "tmna services|bala cynwyd full hybrid information pa technology time": 1796305108,
 "tmobile|ai data engineering intelligence software": 1796411618,
 "tmobile|chain engineering reliability site supply technology": 1796170330,
+"tmobile|engineer fintech platforms software": 1797039336,
+"tmobile|engineering reliability site": 1797039336,
 "tmobile|engineering software": 1796259186,
 "tmx|index research": 1796271315,
 "tokio marine services|information technology": 1796141278,

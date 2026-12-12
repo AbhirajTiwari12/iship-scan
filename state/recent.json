@@ -98399,5 +98399,43 @@
 "source": "workday",
 "id": "wd:freudenberg:freudenberg-group:Intern_R_00111100",
 "_ts": 1797038923
+},
+{
+"role_title": "Summer 2027 Site Reliability Engineering Intern",
+"company": "Tmobile",
+"posted_at": "2026-12-12",
+"link": "https://tmobile.wd1.myworkdayjobs.com/external/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621",
+"detected_at": "2026-12-11 20:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Atlanta, GA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:e532b58e-b829-4265-a169-f5d39edbffae",
+"_ts": 1797039336
+},
+{
+"role_title": "Summer 2027 FinTech Platforms Software Engineer Internship",
+"company": "Tmobile",
+"posted_at": "2026-12-12",
+"link": "https://tmobile.wd1.myworkdayjobs.com/external/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594",
+"detected_at": "2026-12-11 20:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Frisco, TX",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:dd6a2385-e2a5-4aa5-ad8f-63dd80550d26",
+"_ts": 1797039336
 }
 ]
