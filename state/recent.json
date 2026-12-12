@@ -99501,5 +99501,43 @@
 "source": "workday",
 "id": "wd:travelers:External:R-52879",
 "_ts": 1797068888
+},
+{
+"role_title": "Cyber Defense Intern",
+"company": "HarbourVest",
+"posted_at": "2026-12-12 04:51 ET (first seen)",
+"link": "https://harbourvest.wd5.myworkdayjobs.com/hvp/job/Boston/Cyber-Defense-Intern_R2638",
+"detected_at": "2026-12-12 04:51 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Boston",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:harbourvest:hvp:R2638",
+"_ts": 1797069079
+},
+{
+"role_title": "Construction Project Internship - Summer 2027",
+"company": "Auto-Owners Insurance",
+"posted_at": "2026-12-12 04:51 ET (first seen)",
+"link": "https://aoins.wd5.myworkdayjobs.com/AutoOwners/job/Lansing-MI/Construction-Project-Internship---Summer-2027_R_14382",
+"detected_at": "2026-12-12 04:51 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Lansing, MI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "workday",
+"id": "wd:aoins:AutoOwners:R_14382",
+"_ts": 1797069079
 }
 ]
