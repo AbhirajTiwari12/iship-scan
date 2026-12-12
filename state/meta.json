@@ -5822,11 +5822,11 @@
 "greenhouse:drivewealth": 11,
 "greenhouse:hankooktireamericacorp": 30,
 "greenhouse:lucidbots": 30,
-"greenhouse:qgenda": 16,
+"greenhouse:qgenda": 17,
 "greenhouse:shein": 44,
 "greenhouse:udemy": 152,
 "greenhouse:xai": 175,
-"lever:3pillarglobal": 12,
+"lever:3pillarglobal": 13,
 "lever:gravie": 10,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 10,
@@ -5858,24 +5858,25 @@
 "fails_v": 2,
 "last_digest": 1797035403,
 "last_run": {
-"boards": 914,
-"duration_s": 205.5,
+"boards": 4917,
+"duration_s": 297.6,
 "errors": {
-"0": 69,
-"429": 325
+"0": 40,
+"404": 2,
+"429": 881
 },
 "excluded_citizen_only": 0,
-"failed": 394,
+"failed": 923,
 "immediate": 0,
-"interns": 3658,
-"jobs": 54881,
-"new_alerts": 0,
-"ok": 520,
-"ran_at": "2026-12-11 19:37 ET",
-"throttled": 394,
+"interns": 9091,
+"jobs": 182661,
+"new_alerts": 1,
+"ok": 3994,
+"ran_at": "2026-12-11 19:41 ET",
+"throttled": 921,
 "top_boards": 407,
-"top_ok": 344,
-"tracked_intern_postings": 25617
+"top_ok": 357,
+"tracked_intern_postings": 25621
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6922,6 +6923,7 @@
 "citi|analyst banking capital city latam markets new york": 1796144753,
 "citi|analyst banking francisco investment san technology": 1796133823,
 "citi|c01 hermosa villa": 1796429548,
+"city and county of san francisco|5380 5381 5382 architecture construction engineering land landscape management program project public student surveying works": 1797036087,
 "city of austin|action air austin climate quality resilience": 1796412796,
 "city of burlington|forestry student": 1796582633,
 "city of burlington|rpf student": 1796828074,
@@ -10565,5 +10567,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 832
+"sweep_n": 833
 }
