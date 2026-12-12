@@ -5814,7 +5814,7 @@
 "ashby:limble": 40,
 "ashby:parabola-io": 18,
 "ashby:the-robotics-company": 36,
-"greenhouse:abnormalsecurity": 33,
+"greenhouse:abnormalsecurity": 34,
 "greenhouse:amca": 27,
 "greenhouse:apolloio": 40,
 "greenhouse:auctane": 38,
@@ -5846,7 +5846,6 @@
 "workday:argonne|wd1|Argonne_Careers": 6,
 "workday:astrazeneca|wd3|Careers": 6,
 "workday:astrazeneca|wd3|alexion": 6,
-"workday:att|wd1|ATTGeneral": 6,
 "workday:bakerhughes|wd5|BakerHughes": 6,
 "workday:bcbsnj|wd5|hc": 1,
 "workday:bdx|wd1|EXTERNAL_CAREER_SITE_USA": 6,
@@ -6064,24 +6063,24 @@
 "fails_v": 2,
 "last_digest": 1797103874,
 "last_run": {
-"boards": 4726,
-"duration_s": 277.5,
+"boards": 725,
+"duration_s": 181.8,
 "errors": {
-"404": 1,
-"429": 727
+"0": 4,
+"429": 168
 },
 "excluded_citizen_only": 0,
-"failed": 728,
+"failed": 172,
 "immediate": 0,
-"interns": 8938,
-"jobs": 182833,
-"new_alerts": 2,
-"ok": 3998,
-"ran_at": "2026-12-12 15:17 ET",
-"throttled": 727,
+"interns": 3631,
+"jobs": 55880,
+"new_alerts": 0,
+"ok": 553,
+"ran_at": "2026-12-12 15:43 ET",
+"throttled": 172,
 "top_boards": 369,
-"top_ok": 365,
-"tracked_intern_postings": 25966
+"top_ok": 355,
+"tracked_intern_postings": 25968
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10881,5 +10880,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 915
+"sweep_n": 916
 }
