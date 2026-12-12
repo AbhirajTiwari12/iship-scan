@@ -99482,5 +99482,24 @@
 "source": "workday",
 "id": "wd:hp:externalcareersite:3171770",
 "_ts": 1797068445
+},
+{
+"role_title": "Bond & Specialty Underwriting Professional Development Program (BSI UPDP) Internship",
+"company": "Travelers",
+"posted_at": "2026-12-12 04:48 ET (first seen)",
+"link": "https://travelers.wd5.myworkdayjobs.com/External/job/MA---Braintree/Bond---Specialty-Underwriting-Professional-Development-Program--BSI-UPDP--Internship_R-52879",
+"detected_at": "2026-12-12 04:48 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "MA - Braintree",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:travelers:External:R-52879",
+"_ts": 1797068888
 }
 ]
