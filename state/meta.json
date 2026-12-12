@@ -6336,21 +6336,20 @@
 "fails_v": 2,
 "last_digest": 1797044429,
 "last_run": {
-"boards": 4776,
-"duration_s": 264.5,
+"boards": 588,
+"duration_s": 96.9,
 "errors": {
-"404": 1,
-"429": 686
+"429": 60
 },
 "excluded_citizen_only": 0,
-"failed": 687,
+"failed": 60,
 "immediate": 0,
-"interns": 9083,
-"jobs": 184166,
-"new_alerts": 1,
-"ok": 4089,
-"ran_at": "2026-12-12 05:35 ET",
-"throttled": 686,
+"interns": 3673,
+"jobs": 55295,
+"new_alerts": 0,
+"ok": 528,
+"ran_at": "2026-12-12 05:43 ET",
+"throttled": 60,
 "top_boards": 336,
 "top_ok": 336,
 "tracked_intern_postings": 25887
