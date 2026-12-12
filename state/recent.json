@@ -99919,5 +99919,24 @@
 "source": "workday",
 "id": "wd:amgen:careers:R-254609",
 "_ts": 1797079073
+},
+{
+"role_title": "Intern DTC (100%)",
+"company": "Richemont",
+"posted_at": "2026-12-12 08:50 ET (first seen)",
+"link": "https://richemont.wd3.myworkdayjobs.com/richemont/job/SCHAFFHAUSEN/Intern-DTC--100--_JR136240",
+"detected_at": "2026-12-12 08:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "SCHAFFHAUSEN",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "workday",
+"id": "wd:richemont:richemont:JR136240",
+"_ts": 1797083426
 }
 ]

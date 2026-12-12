@@ -5976,7 +5976,7 @@
 "workday:genesys|wd1|2_genesys_jobs": 6,
 "workday:genesys|wd1|Genesys": 6,
 "workday:gensler|wd1|genslercareers": 6,
-"workday:gen|wd1|careers": 17,
+"workday:gen|wd1|careers": 19,
 "workday:gevernova|wd5|only_confidential_executive_recruiting": 6,
 "workday:ghr|wd1|Lateral-US": 6,
 "workday:ghr|wd1|us-emplsv": 6,
@@ -5999,8 +5999,6 @@
 "workday:hp|wd5|ExternalCareerSite": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
 "workday:huron|wd1|huroncareers": 6,
-"workday:ia|wd3|Professional_US": 1,
-"workday:iberdrola|wd3|iberdrola": 1,
 "workday:illumina|wd1|illumina-careers": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:insulet|wd5|insuletcareers": 6,
@@ -6027,17 +6025,15 @@
 "workday:landolakes|wd1|landolakes": 3,
 "workday:latticesemi|wd5|latticesemiconductorscareers": 13,
 "workday:leidos|wd5|External": 6,
-"workday:leidos|wd5|external": 6,
 "workday:lendingclub|wd1|external": 29,
 "workday:levistraussandco|wd5|external": 6,
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:logitech|wd5|Logitech": 6,
-"workday:lonza|wd3|lonza_careers": 3,
 "workday:lowes|wd5|LWS_External_CS": 6,
 "workday:lumentum|wd5|LITE": 6,
 "workday:magna|wd3|Magna": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 22,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 23,
 "workday:mars|wd3|external": 6,
 "workday:marvell|wd1|MarvellCareers2": 6,
 "workday:mastercard|wd1|Campus": 6,
@@ -6196,23 +6192,23 @@
 "fails_v": 2,
 "last_digest": 1797082256,
 "last_run": {
-"boards": 630,
-"duration_s": 136.1,
+"boards": 4817,
+"duration_s": 314.7,
 "errors": {
-"429": 100
+"429": 761
 },
 "excluded_citizen_only": 0,
-"failed": 100,
+"failed": 761,
 "immediate": 0,
-"interns": 3648,
-"jobs": 55246,
-"new_alerts": 0,
-"ok": 530,
-"ran_at": "2026-12-12 08:30 ET",
-"throttled": 100,
+"interns": 9080,
+"jobs": 183512,
+"new_alerts": 1,
+"ok": 4056,
+"ran_at": "2026-12-12 08:50 ET",
+"throttled": 761,
 "top_boards": 342,
-"top_ok": 338,
-"tracked_intern_postings": 25920
+"top_ok": 342,
+"tracked_intern_postings": 25923
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9632,6 +9628,7 @@
 "rga reinsurance|global technology": 1796548796,
 "rga reinsurance|underwriting": 1796063363,
 "richemont|02 collection product": 1796122194,
+"richemont|100 dtc": 1797083426,
 "richemont|analytics client int": 1796738192,
 "richmond national|data department it": 1796947619,
 "richmond national|data it": 1797049694,
@@ -10986,5 +10983,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 886
+"sweep_n": 888
 }
