@@ -99957,5 +99957,43 @@
 "source": "feed:theoxiong",
 "id": "fd:theoxiong:https://swejoblists.com/jobs/software-engineer-intern-internal-apps-neuralink-43971",
 "_ts": 1797094796
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Hubcareers Docusign",
+"posted_at": "2026-12-12 12:08 ET",
+"link": "https://go.vansh.nyc/1YR",
+"detected_at": "2026-12-12 12:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Chicago, IL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:e2beab96-a8fa-4554-9644-8c47d0b14d62",
+"_ts": 1797095855
+},
+{
+"role_title": "Software Product Intern",
+"company": "WGU",
+"posted_at": "2026-12-10 19:00 ET",
+"link": "https://go.vansh.nyc/1YP",
+"detected_at": "2026-12-12 12:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Salt Lake City, UT",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:a46d0d73-7ed1-4c3a-a78b-6464236788df",
+"_ts": 1797095855
 }
 ]
