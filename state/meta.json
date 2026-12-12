@@ -5937,7 +5937,6 @@
 "workday:jci|wd5|JCI_Confidential": 6,
 "workday:jj|wd5|JJ": 15,
 "workday:kbr|wd5|KBR_Careers": 6,
-"workday:kbr|wd5|kbr_careers": 6,
 "workday:keybank|wd5|External_Career_Site": 6,
 "workday:kla|wd1|annarbor": 6,
 "workday:kla|wd1|search": 6,
@@ -6037,24 +6036,24 @@
 "fails_v": 2,
 "last_digest": 1797114838,
 "last_run": {
-"boards": 750,
-"duration_s": 189.1,
+"boards": 753,
+"duration_s": 173.6,
 "errors": {
-"0": 7,
-"429": 178
+"0": 42,
+"429": 130
 },
 "excluded_citizen_only": 0,
-"failed": 185,
-"immediate": 3,
-"interns": 3679,
-"jobs": 56328,
-"new_alerts": 3,
-"ok": 565,
-"ran_at": "2026-12-12 17:42 ET",
-"throttled": 185,
+"failed": 172,
+"immediate": 0,
+"interns": 3702,
+"jobs": 56842,
+"new_alerts": 0,
+"ok": 581,
+"ran_at": "2026-12-12 18:01 ET",
+"throttled": 172,
 "top_boards": 377,
-"top_ok": 360,
-"tracked_intern_postings": 25985
+"top_ok": 375,
+"tracked_intern_postings": 25987
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10860,5 +10859,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 925
+"sweep_n": 926
 }
