@@ -5853,29 +5853,31 @@
 "workday:thomsonreuters|wd5|External_Career_Site": 6,
 "workday:troweprice|wd5|TRowePrice": 10,
 "workday:unisys|wd5|External": 6,
-"workday:vhr-otsuka|wd1|RecorExternal": 6
+"workday:vhr-otsuka|wd1|RecorExternal": 6,
+"workday:zebra|wd501|Zebra_careers": 2
 },
 "fails_v": 2,
 "last_digest": 1797044429,
 "last_run": {
 "boards": 914,
-"duration_s": 190.2,
+"duration_s": 200.2,
 "errors": {
-"0": 50,
-"429": 322
+"0": 47,
+"429": 320,
+"502": 1
 },
 "excluded_citizen_only": 0,
-"failed": 372,
+"failed": 368,
 "immediate": 0,
-"interns": 3725,
-"jobs": 55631,
-"new_alerts": 0,
-"ok": 542,
-"ran_at": "2026-12-12 00:28 ET",
-"throttled": 372,
+"interns": 3732,
+"jobs": 55647,
+"new_alerts": 1,
+"ok": 546,
+"ran_at": "2026-12-12 00:39 ET",
+"throttled": 367,
 "top_boards": 407,
-"top_ok": 359,
-"tracked_intern_postings": 25813
+"top_ok": 367,
+"tracked_intern_postings": 25825
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6137,6 +6139,7 @@
 "american electric power|project solutions": 1796071732,
 "american family insurance|administration mac support": 1796738622,
 "american family insurance|application billing center developer": 1796996810,
+"american family insurance|engineering hybrid software": 1797053986,
 "american heart association|grants research": 1796922407,
 "american housing|engineering software": 1796760619,
 "american institutes for research|analytics fellow financing institute medicaid policy": 1796252147,
@@ -10622,5 +10625,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 852
+"sweep_n": 853
 }

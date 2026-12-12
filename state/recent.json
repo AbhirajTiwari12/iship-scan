@@ -99235,5 +99235,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-zayo-zayo-careers-R0017870",
 "_ts": 1797050096
+},
+{
+"role_title": "Summer 2027 Intern - Software Engineering - Hybrid",
+"company": "American Family Insurance",
+"posted_at": "2026-12-10",
+"link": "https://amfam.wd1.myworkdayjobs.com/en-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666",
+"detected_at": "2026-12-12 00:39 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Madison, WI +1",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:speedyapply",
+"id": "fd:speedyapply:-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666",
+"_ts": 1797053986
 }
 ]
