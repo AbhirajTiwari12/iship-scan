@@ -5815,7 +5815,7 @@
 "ashby:parabola-io": 14,
 "ashby:the-robotics-company": 36,
 "greenhouse:abnormalsecurity": 31,
-"greenhouse:amca": 25,
+"greenhouse:amca": 26,
 "greenhouse:apolloio": 40,
 "greenhouse:auctane": 33,
 "greenhouse:cribl": 26,
@@ -5865,23 +5865,23 @@
 "last_digest": 1797044429,
 "last_run": {
 "boards": 915,
-"duration_s": 187.9,
+"duration_s": 192.7,
 "errors": {
-"0": 62,
-"429": 319
+"0": 56,
+"429": 320
 },
 "excluded_citizen_only": 0,
-"failed": 381,
-"immediate": 0,
-"interns": 3700,
-"jobs": 55312,
-"new_alerts": 0,
-"ok": 534,
-"ran_at": "2026-12-12 01:27 ET",
-"throttled": 381,
+"failed": 376,
+"immediate": 2,
+"interns": 3714,
+"jobs": 55731,
+"new_alerts": 2,
+"ok": 539,
+"ran_at": "2026-12-12 01:38 ET",
+"throttled": 376,
 "top_boards": 407,
-"top_ok": 356,
-"tracked_intern_postings": 25825
+"top_ok": 354,
+"tracked_intern_postings": 25827
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8954,9 +8954,11 @@
 "opensesame|ai": 1796166108,
 "opensesame|curation": 1796345449,
 "opusclip|chief staff": 1796859488,
+"oracle|application conversion engineer software": 1797057512,
 "oracle|applied conversion scientist": 1796954492,
 "oracle|cloud cose engineer launch nashville solution tn": 1796774545,
 "oracle|conversion engineer full nashville oci software time tn undergrad": 1796321285,
+"oracle|conversion engineer platform software": 1797057512,
 "oracle|engineer software": 1796403696,
 "oracle|oci return technical undergrad": 1796339848,
 "orange county transportation authority|contracted services": 1796439111,
@@ -10629,5 +10631,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 856
+"sweep_n": 857
 }

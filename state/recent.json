@@ -99254,5 +99254,43 @@
 "source": "feed:speedyapply",
 "id": "fd:speedyapply:-US/amfam-private/job/WI-Madison/Summer-2027-Intern---Software-Engineering--Hybrid-_R39666",
 "_ts": 1797053986
+},
+{
+"role_title": "Intern Conversion - Platform Software Engineer",
+"company": "Oracle",
+"posted_at": "2026-12-12",
+"link": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768",
+"detected_at": "2026-12-12 01:38 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "oracle",
+"id": "or:eeho:CX_45001:353768",
+"_ts": 1797057512
+},
+{
+"role_title": "Intern Conversion - Application Software Engineer",
+"company": "Oracle",
+"posted_at": "2026-12-12",
+"link": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769",
+"detected_at": "2026-12-12 01:38 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "oracle",
+"id": "or:eeho:CX_45001:353769",
+"_ts": 1797057512
 }
 ]
