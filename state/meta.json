@@ -5859,23 +5859,23 @@
 "last_digest": 1797035403,
 "last_run": {
 "boards": 913,
-"duration_s": 192.4,
+"duration_s": 189.0,
 "errors": {
-"0": 282,
-"429": 128
+"0": 148,
+"429": 169
 },
-"excluded_citizen_only": 7,
-"failed": 410,
-"immediate": 0,
-"interns": 2138,
-"jobs": 52079,
-"new_alerts": 0,
-"ok": 503,
-"ran_at": "2026-12-11 20:18 ET",
-"throttled": 410,
+"excluded_citizen_only": 0,
+"failed": 317,
+"immediate": 1,
+"interns": 3945,
+"jobs": 57638,
+"new_alerts": 1,
+"ok": 596,
+"ran_at": "2026-12-11 20:25 ET",
+"throttled": 317,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 25641
+"top_ok": 387,
+"tracked_intern_postings": 25665
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7846,7 +7846,7 @@
 "innovative defense technologies|engineer software tactical": 1796745706,
 "insulet|august hybrid june management product": 1796182490,
 "insulet|embedded engineering january june onsite software": 1796063363,
-"insulet|engineering quality supplier": 1797035210,
+"insulet|engineering quality supplier": 1797038730,
 "insulet|january june lifecycle mechanical onsite": 1796838350,
 "insulet|management product": 1796198855,
 "insulet|quality supplier": 1796789505,
