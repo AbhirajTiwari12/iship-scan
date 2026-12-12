@@ -5814,7 +5814,7 @@
 "ashby:limble": 40,
 "ashby:parabola-io": 18,
 "ashby:the-robotics-company": 36,
-"greenhouse:abnormalsecurity": 32,
+"greenhouse:abnormalsecurity": 33,
 "greenhouse:amca": 27,
 "greenhouse:apolloio": 40,
 "greenhouse:auctane": 38,
@@ -6064,24 +6064,24 @@
 "fails_v": 2,
 "last_digest": 1797103874,
 "last_run": {
-"boards": 725,
-"duration_s": 176.3,
+"boards": 4726,
+"duration_s": 277.5,
 "errors": {
-"0": 14,
-"429": 171
+"404": 1,
+"429": 727
 },
-"excluded_citizen_only": 2,
-"failed": 185,
+"excluded_citizen_only": 0,
+"failed": 728,
 "immediate": 0,
-"interns": 3609,
-"jobs": 55452,
-"new_alerts": 0,
-"ok": 540,
-"ran_at": "2026-12-12 15:14 ET",
-"throttled": 185,
+"interns": 8938,
+"jobs": 182833,
+"new_alerts": 2,
+"ok": 3998,
+"ran_at": "2026-12-12 15:17 ET",
+"throttled": 727,
 "top_boards": 369,
-"top_ok": 342,
-"tracked_intern_postings": 25964
+"top_ok": 365,
+"tracked_intern_postings": 25966
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10301,6 +10301,8 @@
 "teradyne|engineering ma north reading software teradyne": 1796867566,
 "teradyne|engineering or software teradyne tualatin": 1796415094,
 "teradyne|engineering software": 1796432059,
+"terranova|controls robotics": 1797106673,
+"terranova|embedded systems": 1797106673,
 "terranova|engineering mechanical test": 1797096230,
 "terrapower|ai developer finance": 1796430963,
 "terrapower|ai developer hr intelligence technology workforce": 1796430963,
@@ -10879,5 +10881,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 914
+"sweep_n": 915
 }

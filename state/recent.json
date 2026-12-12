@@ -100394,5 +100394,43 @@
 "source": "oracle",
 "id": "or:ejwl:CX:26161737",
 "_ts": 1797101241
+},
+{
+"role_title": "Embedded Systems Intern – Summer 2027",
+"company": "Terranova",
+"posted_at": "2026-12-12 15:06 ET",
+"link": "https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f",
+"detected_at": "2026-12-12 15:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Berkeley",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "ashby",
+"id": "ab:terranova:8d28627e-0828-4acc-833d-cf53c4cce31f",
+"_ts": 1797106673
+},
+{
+"role_title": "Controls/Robotics Intern – Summer 2027",
+"company": "Terranova",
+"posted_at": "2026-12-12 15:07 ET",
+"link": "https://jobs.ashbyhq.com/Terranova/f4c1bbd8-da21-43a5-918f-bd25aa841656",
+"detected_at": "2026-12-12 15:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Berkeley",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "ashby",
+"id": "ab:terranova:f4c1bbd8-da21-43a5-918f-bd25aa841656",
+"_ts": 1797106673
 }
 ]
