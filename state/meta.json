@@ -6023,7 +6023,6 @@
 "workday:unilever|wd3|Unilever_Early_Careers": 6,
 "workday:unilever|wd3|Unilever_Experienced_Professionals": 6,
 "workday:unisys|wd5|External": 6,
-"workday:unitytech|wd1|Unity": 6,
 "workday:vanguard|wd5|vanguard_external": 6,
 "workday:vfc|wd5|vfc_careers": 6,
 "workday:vhr-otsuka|wd1|RecorExternal": 6,
@@ -6039,23 +6038,23 @@
 "last_digest": 1797114838,
 "last_run": {
 "boards": 750,
-"duration_s": 198.7,
+"duration_s": 189.1,
 "errors": {
-"0": 19,
-"429": 182
+"0": 7,
+"429": 178
 },
 "excluded_citizen_only": 0,
-"failed": 201,
-"immediate": 0,
-"interns": 3629,
-"jobs": 55647,
-"new_alerts": 0,
-"ok": 549,
-"ran_at": "2026-12-12 17:33 ET",
-"throttled": 201,
+"failed": 185,
+"immediate": 3,
+"interns": 3679,
+"jobs": 56328,
+"new_alerts": 3,
+"ok": 565,
+"ran_at": "2026-12-12 17:42 ET",
+"throttled": 185,
 "top_boards": 377,
-"top_ok": 349,
-"tracked_intern_postings": 25977
+"top_ok": 360,
+"tracked_intern_postings": 25985
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7335,7 +7334,10 @@
 "dlhcorporation|1552 ai job support technology": 1796415094,
 "dlh|1552 ai job support technology": 1796408479,
 "dlh|ai support technology": 1796427284,
+"docusign|abuse manager product protection": 1797115371,
 "docusign|engineer observability platform software": 1796309563,
+"docusign|engineer software": 1797115371,
+"docusign|innovation manager product": 1797115371,
 "dodmg|embedded engineer gnc software": 1796867566,
 "doordash|date engineer entry graduation i level software": 1796991668,
 "doordash|design product": 1796991668,
@@ -10858,5 +10860,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 924
+"sweep_n": 925
 }
