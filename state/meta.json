@@ -5821,7 +5821,7 @@
 "greenhouse:cribl": 31,
 "greenhouse:drivewealth": 15,
 "greenhouse:hankooktireamericacorp": 39,
-"greenhouse:lucidbots": 37,
+"greenhouse:lucidbots": 38,
 "greenhouse:qgenda": 22,
 "greenhouse:shein": 48,
 "greenhouse:udemy": 183,
@@ -5945,23 +5945,23 @@
 "last_digest": 1797174109,
 "last_run": {
 "boards": 840,
-"duration_s": 201.7,
+"duration_s": 199.0,
 "errors": {
-"0": 200,
-"429": 97
+"0": 43,
+"429": 230
 },
 "excluded_citizen_only": 0,
-"failed": 297,
+"failed": 273,
 "immediate": 0,
-"interns": 3203,
-"jobs": 54169,
-"new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-13 10:40 ET",
-"throttled": 297,
+"interns": 3413,
+"jobs": 56164,
+"new_alerts": 1,
+"ok": 567,
+"ran_at": "2026-12-13 10:49 ET",
+"throttled": 273,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 26102
+"top_ok": 368,
+"tracked_intern_postings": 26107
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10620,7 +10620,7 @@
 "walmart|apd automation corporate engineer": 1796920516,
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1797000433,
-"walmart|grad pharmacy pre wm": 1797004498,
+"walmart|grad pharmacy pre wm": 1797176978,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
 "walt disney|edit espn post": 1796951820,
@@ -10805,5 +10805,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 994
+"sweep_n": 995
 }

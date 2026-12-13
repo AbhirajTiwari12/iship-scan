@@ -101230,5 +101230,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/phenom-ascension-21472",
 "_ts": 1797169733
+},
+{
+"role_title": "Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-13 10:49 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-MN-BURNSVILLE-05977-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2734308",
+"detected_at": "2026-12-13 10:49 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "(USA) MN BURNSVILLE 05977 WM SUPERCENTER",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2734308",
+"_ts": 1797176978
 }
 ]
