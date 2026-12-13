@@ -5911,7 +5911,6 @@
 "workday:pg|wd5|1000": 6,
 "workday:pitneybowes|wd1|pbcareers": 6,
 "workday:priceline|wd1|Priceline": 6,
-"workday:priceline|wd1|priceline-collegehiring": 6,
 "workday:redfin|wd1|redfin_careers": 13,
 "workday:regions|wd5|regions_careers": 6,
 "workday:relx|wd3|relx": 1,
@@ -5943,22 +5942,22 @@
 "last_digest": 1797195854,
 "last_run": {
 "boards": 843,
-"duration_s": 205.3,
+"duration_s": 190.2,
 "errors": {
-"0": 47,
-"429": 246
+"0": 50,
+"429": 236
 },
 "excluded_citizen_only": 0,
-"failed": 293,
+"failed": 286,
 "immediate": 0,
-"interns": 3225,
-"jobs": 55462,
+"interns": 3241,
+"jobs": 55445,
 "new_alerts": 0,
-"ok": 550,
-"ran_at": "2026-12-13 16:04 ET",
-"throttled": 293,
+"ok": 557,
+"ran_at": "2026-12-13 16:25 ET",
+"throttled": 286,
 "top_boards": 407,
-"top_ok": 362,
+"top_ok": 366,
 "tracked_intern_postings": 26122
 },
 "sigs": {
@@ -10809,5 +10808,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1017
+"sweep_n": 1018
 }
