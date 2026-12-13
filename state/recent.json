@@ -101173,5 +101173,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:a33ac699-2eec-4a1b-80bc-ca0336a0ab5b",
 "_ts": 1797163981
+},
+{
+"role_title": "Technology Intern, Auto Finance",
+"company": "CarMax",
+"posted_at": "2026-12-12 19:00 ET",
+"link": "https://go.vansh.nyc/1Zc",
+"detected_at": "2026-12-13 08:10 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Atlanta, GA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:vansh",
+"id": "fd:vansh:590eedae-eb6c-4c50-9b80-5c20d2174035",
+"_ts": 1797167459
+},
+{
+"role_title": "Vehicle Software and Diagnostics Engineer Intern",
+"company": "PACCAR Technical Center",
+"posted_at": "2026-12-10 15:52 ET",
+"link": "https://go.vansh.nyc/1Ze",
+"detected_at": "2026-12-13 08:10 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Mount Vernon, WA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:4e0189ff-c237-4b8d-afef-e35d5b0be7eb",
+"_ts": 1797167459
 }
 ]

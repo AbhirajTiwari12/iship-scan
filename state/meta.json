@@ -5829,7 +5829,7 @@
 "lever:3pillarglobal": 18,
 "lever:gravie": 18,
 "rippling:duku-ai": 18,
-"workable:twgai": 34,
+"workable:twgai": 35,
 "workday:23andme|wd5|23": 8,
 "workday:3m|wd1|Search": 6,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
@@ -5946,23 +5946,23 @@
 "last_digest": 1797163229,
 "last_run": {
 "boards": 839,
-"duration_s": 187.4,
+"duration_s": 196.6,
 "errors": {
-"0": 59,
-"429": 245
+"0": 57,
+"429": 249
 },
 "excluded_citizen_only": 0,
-"failed": 304,
+"failed": 306,
 "immediate": 0,
-"interns": 3316,
-"jobs": 54986,
-"new_alerts": 0,
-"ok": 535,
-"ran_at": "2026-12-13 07:41 ET",
-"throttled": 304,
+"interns": 3292,
+"jobs": 55113,
+"new_alerts": 2,
+"ok": 533,
+"ran_at": "2026-12-13 08:10 ET",
+"throttled": 306,
 "top_boards": 407,
-"top_ok": 352,
-"tracked_intern_postings": 26096
+"top_ok": 353,
+"tracked_intern_postings": 26099
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6902,6 +6902,7 @@
 "carlisle companies|building energy modeling science": 1796851450,
 "carmax|ai engineering software": 1797020932,
 "carmax|auto credit finance technology": 1797148217,
+"carmax|auto finance technology": 1797167459,
 "carmax|engineer hr platform software": 1797033945,
 "carmax|engineer pay platform software": 1797033945,
 "carmax|engineering hr platform software": 1797020932,
@@ -9112,6 +9113,7 @@
 "oshkosh|product safety training": 1796137146,
 "osttra|design index": 1796305108,
 "otto engineering|communications embedded software": 1796207605,
+"paccar technical center|diagnostics engineer software vehicle": 1797167459,
 "paccar|1 advanced automated controls diagnostics vehicle": 1796081814,
 "paccar|advanced automated controls diagnostics vehicle": 1796081814,
 "paccar|control engineering systems test": 1796333562,
@@ -10803,5 +10805,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 982
+"sweep_n": 984
 }
