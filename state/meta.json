@@ -5813,10 +5813,10 @@
 "ashby:lendable": 23,
 "ashby:limble": 40,
 "ashby:parabola-io": 18,
-"ashby:the-robotics-company": 39,
+"ashby:the-robotics-company": 40,
 "greenhouse:abnormalsecurity": 35,
 "greenhouse:amca": 27,
-"greenhouse:apolloio": 43,
+"greenhouse:apolloio": 44,
 "greenhouse:auctane": 38,
 "greenhouse:cribl": 26,
 "greenhouse:drivewealth": 15,
@@ -5867,7 +5867,6 @@
 "workday:countryfinancial|wd5|COUNTRYCorporateInternships": 1,
 "workday:criteo|wd3|Criteo_Career_Site": 24,
 "workday:cubic|wd1|cubic_global_careers": 6,
-"workday:curtisswright|wd1|cw_external_career_site": 6,
 "workday:cvshealth|wd1|CVS_Health_Careers": 6,
 "workday:cw|wd1|external": 6,
 "workday:danaher|wd1|danaherjobs": 13,
@@ -5953,7 +5952,6 @@
 "workday:northwesternmutual|wd5|corporate-careers": 6,
 "workday:oreillyauto|wd1|oreilly": 6,
 "workday:pae|wd1|amentum_careers": 6,
-"workday:paloaltonetworks|wd5|panwexternalcareers": 6,
 "workday:parsons|wd5|Search": 6,
 "workday:paypal|wd1|jobs": 6,
 "workday:pg|wd5|1000": 6,
@@ -6004,24 +6002,23 @@
 "fails_v": 2,
 "last_digest": 1797121948,
 "last_run": {
-"boards": 4785,
-"duration_s": 372.8,
+"boards": 783,
+"duration_s": 186.8,
 "errors": {
-"0": 8,
-"404": 2,
-"429": 701
+"0": 15,
+"429": 195
 },
 "excluded_citizen_only": 0,
-"failed": 711,
+"failed": 210,
 "immediate": 0,
-"interns": 8926,
-"jobs": 184457,
-"new_alerts": 1,
-"ok": 4074,
-"ran_at": "2026-12-12 20:31 ET",
-"throttled": 709,
+"interns": 3560,
+"jobs": 56368,
+"new_alerts": 0,
+"ok": 573,
+"ran_at": "2026-12-12 20:58 ET",
+"throttled": 210,
 "top_boards": 391,
-"top_ok": 377,
+"top_ok": 367,
 "tracked_intern_postings": 26009
 },
 "sigs": {
@@ -10835,5 +10832,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 937
+"sweep_n": 938
 }
