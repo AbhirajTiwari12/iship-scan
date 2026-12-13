@@ -5891,7 +5891,7 @@
 "workday:lendingclub|wd1|external": 33,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 24,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 25,
 "workday:mastercard|wd1|Public_Posting_Site": 6,
 "workday:mdlz|wd3|External": 17,
 "workday:medtronic|wd1|redeploymentmedtroniccareers": 6,
@@ -5946,23 +5946,23 @@
 "last_digest": 1797168752,
 "last_run": {
 "boards": 839,
-"duration_s": 190.1,
+"duration_s": 192.7,
 "errors": {
-"0": 44,
-"429": 243
+"0": 56,
+"429": 242
 },
 "excluded_citizen_only": 0,
-"failed": 287,
+"failed": 298,
 "immediate": 0,
-"interns": 3396,
-"jobs": 55569,
-"new_alerts": 0,
-"ok": 552,
-"ran_at": "2026-12-13 08:40 ET",
-"throttled": 287,
+"interns": 3351,
+"jobs": 55237,
+"new_alerts": 1,
+"ok": 541,
+"ran_at": "2026-12-13 08:48 ET",
+"throttled": 298,
 "top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 26099
+"top_ok": 351,
+"tracked_intern_postings": 26100
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6363,6 +6363,7 @@
 "asana|engineer software": 1796934458,
 "ascension|analyst technology": 1796816214,
 "ascension|data science": 1796947619,
+"ascension|medical rn student surgical": 1797169733,
 "ascension|respiratory therapy": 1796821202,
 "ashland|chemical engineer process": 1796932740,
 "asml|ai computational science": 1796083678,
@@ -10805,5 +10806,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 986
+"sweep_n": 987
 }

@@ -101211,5 +101211,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:4e0189ff-c237-4b8d-afef-e35d5b0be7eb",
 "_ts": 1797167459
+},
+{
+"role_title": "Student RN Intern Medical Surgical",
+"company": "Ascension",
+"posted_at": "2026-12-13 08:48 ET (first seen)",
+"link": "https://zapply.jobs/l/d/phenom-ascension-21472?s=gh-internships-2027",
+"detected_at": "2026-12-13 08:48 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Hoffman Estates, IL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/phenom-ascension-21472",
+"_ts": 1797169733
 }
 ]
