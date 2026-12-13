@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 164,
 "ashby:context": 19,
-"ashby:cursor": 192,
+"ashby:cursor": 193,
 "ashby:lendable": 23,
 "ashby:limble": 40,
 "ashby:parabola-io": 18,
@@ -6000,26 +6000,25 @@
 "fails_v": 2,
 "last_digest": 1797121948,
 "last_run": {
-"boards": 4983,
-"duration_s": 672.9,
+"boards": 4790,
+"duration_s": 302.4,
 "errors": {
-"0": 1015,
+"0": 15,
 "404": 1,
-"422": 1,
-"429": 312
+"429": 780
 },
 "excluded_citizen_only": 0,
-"failed": 1329,
+"failed": 796,
 "immediate": 1,
-"interns": 8441,
-"jobs": 167901,
+"interns": 8705,
+"jobs": 182402,
 "new_alerts": 1,
-"ok": 3654,
-"ran_at": "2026-12-12 21:20 ET",
-"throttled": 1327,
+"ok": 3994,
+"ran_at": "2026-12-12 21:31 ET",
+"throttled": 795,
 "top_boards": 393,
-"top_ok": 374,
-"tracked_intern_postings": 26010
+"top_ok": 365,
+"tracked_intern_postings": 26012
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10692,7 +10691,7 @@
 "western alliance|business columbus escrow oh services technology": 1796142476,
 "western alliance|cre houston residential tx": 1796241747,
 "western and southern financial|artificial developer full intelligence year": 1796149863,
-"western digital|bachelor degree engineer manufacturing master or s studying": 1797128426,
+"western digital|bachelor degree engineer manufacturing master or s studying": 1797129114,
 "western digital|d degree development engineering hardware master ph s senior studying technologist": 1797125512,
 "western digital|degree development engineering hardware master research s studying": 1797125289,
 "western digital|engineer film material processes scientist thin": 1796317701,
@@ -10833,5 +10832,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 940
+"sweep_n": 941
 }
