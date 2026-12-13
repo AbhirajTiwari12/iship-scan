@@ -101002,5 +101002,43 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers2:2604537",
 "_ts": 1797147706
+},
+{
+"role_title": "Technology Intern, Auto Finance Credit",
+"company": "CarMax",
+"posted_at": "2026-12-12 19:00 ET",
+"link": "https://go.vansh.nyc/1Z1",
+"detected_at": "2026-12-13 02:50 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Richmond, VA",
+"dc_area": "VA/MD",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 52,
+"source": "feed:vansh",
+"id": "fd:vansh:0e7ab930-0349-40d7-95f0-7cc5312fb690",
+"_ts": 1797148217
+},
+{
+"role_title": "Cyber Security Student Assistant Intern",
+"company": "Tarrant Regional Water District",
+"posted_at": "2026-12-11 19:00 ET",
+"link": "https://go.vansh.nyc/1Z0",
+"detected_at": "2026-12-13 02:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Fort Worth, TX",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:94242bc8-4cca-4335-94a4-83f8f0fe4d66",
+"_ts": 1797148217
 }
 ]
