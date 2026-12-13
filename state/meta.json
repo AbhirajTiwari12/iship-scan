@@ -5828,7 +5828,7 @@
 "greenhouse:xai": 192,
 "lever:3pillarglobal": 18,
 "lever:gravie": 14,
-"rippling:duku-ai": 15,
+"rippling:duku-ai": 17,
 "workable:twgai": 31,
 "workday:23andme|wd5|23": 8,
 "workday:3m|wd1|Search": 6,
@@ -5856,7 +5856,6 @@
 "workday:cubic|wd1|cubic_global_careers": 6,
 "workday:cvshealth|wd1|CVS_Health_Careers": 6,
 "workday:cw|wd1|external": 6,
-"workday:danaher|wd1|danaherjobs": 13,
 "workday:draftkings|wd1|Campus_Career_Portal": 6,
 "workday:draftkings|wd1|Employee_Referral_Portal": 6,
 "workday:dxctechnology|wd1|dxcjobs": 6,
@@ -5953,23 +5952,23 @@
 "last_digest": 1797130887,
 "last_run": {
 "boards": 844,
-"duration_s": 195.8,
+"duration_s": 192.3,
 "errors": {
 "0": 53,
-"429": 257
+"429": 255
 },
 "excluded_citizen_only": 0,
-"failed": 310,
+"failed": 308,
 "immediate": 0,
-"interns": 3363,
-"jobs": 54833,
+"interns": 3322,
+"jobs": 55012,
 "new_alerts": 0,
-"ok": 534,
-"ran_at": "2026-12-13 03:19 ET",
-"throttled": 310,
+"ok": 536,
+"ran_at": "2026-12-13 03:48 ET",
+"throttled": 308,
 "top_boards": 406,
-"top_ok": 355,
-"tracked_intern_postings": 26084
+"top_ok": 353,
+"tracked_intern_postings": 26087
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10803,5 +10802,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 964
+"sweep_n": 966
 }
