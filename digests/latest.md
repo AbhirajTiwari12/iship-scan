@@ -1,16 +1,19 @@
-# Internship digest — Sun Dec 13, 11:35 AM ET
+# Internship digest — Sun Dec 13, 01:00 PM ET
 
-**2 new** since the last digest · 14 more from the past 12h still worth applying to.
+**5 new** since the last digest · 15 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 1 new
+## Group 3 · Smaller / lesser-known companies — 5 new
 
-- **General Motors** — [2027 Summer Intern – Software Engineer, AV/AI Platform](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696?s=gh-internships-2027)  
-  3 Locations · posted 2026-12-13 11:07 ET (first seen) · C+ · AI/ML · ❔ eligibility unverified
-
-## Group 4 · Big-name non-tech companies with software teams — 1 new
-
-- **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-MN-BURNSVILLE-05977-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2734308)  
-  (USA) MN BURNSVILLE 05977 WM SUPERCENTER · posted 2026-12-13 10:49 ET (first seen) · G4 · General
+- **United Imaging** — [AI Engineer Intern](https://go.vansh.nyc/1Zg)  
+  Bellevue, WA · posted 2026-12-12 21:49 ET · AI/ML
+- **Siemens Digital Industries Software** — [Strategic Student Program Software Development Intern, Eda Hav](https://go.vansh.nyc/1Zh)  
+  Burlington, MA · posted 2026-12-13 12:07 ET · Hardware/Chips · ❔ eligibility unverified
+- **Siemens Digital Industries Software** — [Strategic Student Program Software Development Intern, Lcs](https://go.vansh.nyc/1Zi)  
+  Troy, MI · posted 2026-12-13 12:07 ET · SWE · ❔ eligibility unverified
+- **Siemens Digital Industries Software** — [Strategic Student Program Software Development Intern, Eda](https://go.vansh.nyc/1Zk)  
+  Burlington, MA · posted 2026-12-13 12:07 ET · Hardware/Chips · ❔ eligibility unverified
+- **Siemens Digital Industries Software** — [Strategic Student Program Software Quality Assurance Intern, Ebs](https://go.vansh.nyc/1Zl)  
+  Huntsville, AL · posted 2026-12-13 12:07 ET · SWE · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -19,6 +22,8 @@
 
 - **Siemens** — [Software & Quality Assurance Intern, EBS](https://go.vansh.nyc/1Z7)  
   Huntsville, AL · posted 2026-12-10 22:30 ET · B- · SWE
+- **General Motors** — [2027 Summer Intern – Software Engineer, AV/AI Platform](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696?s=gh-internships-2027)  
+  3 Locations · posted 2026-12-13 11:07 ET (first seen) · C+ · AI/ML · ❔ eligibility unverified
 - **Marvell** — [Test Engineering Intern, BS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537)  
   3 Locations · posted 2026-12-13 02:41 ET (first seen) · B- · Other Eng · ✅ US Person (PR ok)
 
@@ -30,8 +35,6 @@
   Superior Charter Township, MI · posted 2026-12-10 12:24 ET · Embedded/Firmware
 - **B. Braun Group** — [Software Engineering Intern](https://go.vansh.nyc/1Z5)  
   Allentown, PA · posted 2026-12-10 15:41 ET · SWE
-- **Port Authority NY NJ** — [Engineering Technology Solutions Intern](https://go.vansh.nyc/1YZ)  
-  Jersey City, NJ · posted 2026-12-11 09:46 ET · SWE
 - **Tarrant Regional Water District** — [Cyber Security Student Assistant Intern](https://go.vansh.nyc/1Z0)  
   Fort Worth, TX · posted 2026-12-11 19:00 ET · SWE · ❔ eligibility unverified
 - **M3 Insurance Solutions** — [Cybersecurity Intern](https://go.vansh.nyc/1Z8)  
@@ -51,4 +54,6 @@
   Wichita, KS · posted 2026-12-11 16:14 ET · G4 · SWE
 - **CarMax** — [Technology Intern, Auto Finance](https://go.vansh.nyc/1Zc)  
   Atlanta, GA · posted 2026-12-12 19:00 ET · G4 · SWE · ❔ eligibility unverified
+- **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-MN-BURNSVILLE-05977-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2734308)  
+  (USA) MN BURNSVILLE 05977 WM SUPERCENTER · posted 2026-12-13 10:49 ET (first seen) · G4 · General
 
