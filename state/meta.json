@@ -5821,7 +5821,7 @@
 "greenhouse:cribl": 31,
 "greenhouse:drivewealth": 15,
 "greenhouse:hankooktireamericacorp": 39,
-"greenhouse:lucidbots": 35,
+"greenhouse:lucidbots": 37,
 "greenhouse:qgenda": 22,
 "greenhouse:shein": 48,
 "greenhouse:udemy": 183,
@@ -5945,22 +5945,22 @@
 "last_digest": 1797174109,
 "last_run": {
 "boards": 840,
-"duration_s": 200.3,
+"duration_s": 201.7,
 "errors": {
-"0": 60,
-"429": 239
+"0": 200,
+"429": 97
 },
 "excluded_citizen_only": 0,
-"failed": 299,
+"failed": 297,
 "immediate": 0,
-"interns": 3321,
-"jobs": 55182,
+"interns": 3203,
+"jobs": 54169,
 "new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-13 10:10 ET",
-"throttled": 299,
+"ok": 543,
+"ran_at": "2026-12-13 10:40 ET",
+"throttled": 297,
 "top_boards": 407,
-"top_ok": 352,
+"top_ok": 370,
 "tracked_intern_postings": 26102
 },
 "sigs": {
@@ -10805,5 +10805,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 992
+"sweep_n": 994
 }
