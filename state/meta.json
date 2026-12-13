@@ -5820,7 +5820,7 @@
 "greenhouse:auctane": 42,
 "greenhouse:cribl": 31,
 "greenhouse:drivewealth": 15,
-"greenhouse:hankooktireamericacorp": 38,
+"greenhouse:hankooktireamericacorp": 39,
 "greenhouse:lucidbots": 34,
 "greenhouse:qgenda": 22,
 "greenhouse:shein": 48,
@@ -5850,7 +5850,6 @@
 "workday:conocophillips|wd1|External": 6,
 "workday:corteva|wd5|ctp": 1,
 "workday:countryfinancial|wd5|COUNTRYCorporateInternships": 1,
-"workday:cubic|wd1|cubic_global_careers": 6,
 "workday:cvshealth|wd1|CVS_Health_Careers": 6,
 "workday:cw|wd1|external": 6,
 "workday:draftkings|wd1|Campus_Career_Portal": 6,
@@ -5944,25 +5943,25 @@
 "workday:xcelenergy|wd1|External": 6
 },
 "fails_v": 2,
-"last_digest": 1797130887,
+"last_digest": 1797163229,
 "last_run": {
-"boards": 837,
-"duration_s": 215.1,
+"boards": 839,
+"duration_s": 205.1,
 "errors": {
-"0": 54,
-"429": 247
+"0": 46,
+"429": 239
 },
 "excluded_citizen_only": 0,
-"failed": 301,
+"failed": 285,
 "immediate": 0,
-"interns": 3357,
-"jobs": 55035,
+"interns": 3371,
+"jobs": 55672,
 "new_alerts": 0,
-"ok": 536,
-"ran_at": "2026-12-13 06:44 ET",
-"throttled": 301,
+"ok": 554,
+"ran_at": "2026-12-13 07:00 ET",
+"throttled": 285,
 "top_boards": 407,
-"top_ok": 357,
+"top_ok": 364,
 "tracked_intern_postings": 26089
 },
 "sigs": {
@@ -10797,5 +10796,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 978
+"sweep_n": 979
 }
