@@ -101363,5 +101363,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:2f9e6c5e-91bb-457a-984b-02de896662a7",
 "_ts": 1797182288
+},
+{
+"role_title": "Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-13 14:26 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-OH-CANAL-WINCHESTER-05184-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2736449-1",
+"detected_at": "2026-12-13 14:26 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "(USA) OH CANAL WINCHESTER 05184 WM SUPERCENTER",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2736449",
+"_ts": 1797189977
 }
 ]

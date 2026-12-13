@@ -5807,11 +5807,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 164,
-"ashby:context": 19,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 171,
+"ashby:context": 21,
 "ashby:cursor": 200,
 "ashby:lendable": 27,
-"ashby:limble": 40,
+"ashby:limble": 42,
 "ashby:parabola-io": 22,
 "ashby:the-robotics-company": 40,
 "greenhouse:abnormalsecurity": 35,
@@ -5943,24 +5943,25 @@
 "fails_v": 2,
 "last_digest": 1797184841,
 "last_run": {
-"boards": 840,
-"duration_s": 196.3,
+"boards": 842,
+"duration_s": 189.6,
 "errors": {
-"0": 44,
-"429": 240
+"0": 48,
+"404": 1,
+"429": 246
 },
 "excluded_citizen_only": 0,
-"failed": 284,
+"failed": 295,
 "immediate": 0,
-"interns": 3241,
-"jobs": 55656,
-"new_alerts": 0,
-"ok": 556,
-"ran_at": "2026-12-13 13:59 ET",
-"throttled": 284,
+"interns": 3244,
+"jobs": 55406,
+"new_alerts": 1,
+"ok": 547,
+"ran_at": "2026-12-13 14:26 ET",
+"throttled": 294,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 26118
+"top_ok": 360,
+"tracked_intern_postings": 26119
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10625,7 +10626,7 @@
 "walmart|apd automation corporate engineer": 1796920516,
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1797000433,
-"walmart|grad pharmacy pre wm": 1797176978,
+"walmart|grad pharmacy pre wm": 1797189977,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
 "walt disney|edit espn post": 1796951820,
@@ -10810,5 +10811,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1008
+"sweep_n": 1010
 }
