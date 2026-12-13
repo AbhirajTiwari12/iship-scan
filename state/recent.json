@@ -100983,5 +100983,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:1814b15f-9096-416c-ac50-a2fa9436c510",
 "_ts": 1797138926
+},
+{
+"role_title": "Test Engineering Intern, BS - Summer 2027",
+"company": "Marvell",
+"posted_at": "2026-12-13 02:41 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537",
+"detected_at": "2026-12-13 02:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 79,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers2:2604537",
+"_ts": 1797147706
 }
 ]
