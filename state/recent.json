@@ -101249,5 +101249,24 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2734308",
 "_ts": 1797176978
+},
+{
+"role_title": "2027 Summer Intern – Software Engineer, AV/AI Platform",
+"company": "General Motors",
+"posted_at": "2026-12-13 11:07 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696?s=gh-internships-2027",
+"detected_at": "2026-12-13 11:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696",
+"_ts": 1797178073
 }
 ]
