@@ -1,19 +1,11 @@
-# Internship digest — Sun Dec 13, 01:00 PM ET
+# Internship digest — Sun Dec 13, 02:32 PM ET
 
-**5 new** since the last digest · 15 more from the past 12h still worth applying to.
+**1 new** since the last digest · 20 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 5 new
+## Group 4 · Big-name non-tech companies with software teams — 1 new
 
-- **United Imaging** — [AI Engineer Intern](https://go.vansh.nyc/1Zg)  
-  Bellevue, WA · posted 2026-12-12 21:49 ET · AI/ML
-- **Siemens Digital Industries Software** — [Strategic Student Program Software Development Intern, Eda Hav](https://go.vansh.nyc/1Zh)  
-  Burlington, MA · posted 2026-12-13 12:07 ET · Hardware/Chips · ❔ eligibility unverified
-- **Siemens Digital Industries Software** — [Strategic Student Program Software Development Intern, Lcs](https://go.vansh.nyc/1Zi)  
-  Troy, MI · posted 2026-12-13 12:07 ET · SWE · ❔ eligibility unverified
-- **Siemens Digital Industries Software** — [Strategic Student Program Software Development Intern, Eda](https://go.vansh.nyc/1Zk)  
-  Burlington, MA · posted 2026-12-13 12:07 ET · Hardware/Chips · ❔ eligibility unverified
-- **Siemens Digital Industries Software** — [Strategic Student Program Software Quality Assurance Intern, Ebs](https://go.vansh.nyc/1Zl)  
-  Huntsville, AL · posted 2026-12-13 12:07 ET · SWE · ❔ eligibility unverified
+- **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-OH-CANAL-WINCHESTER-05184-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2736449-1)  
+  (USA) OH CANAL WINCHESTER 05184 WM SUPERCENTER · posted 2026-12-13 14:26 ET (first seen) · G4 · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -29,12 +21,22 @@
 
 ### Group 3 · Smaller / lesser-known companies
 
+- **United Imaging** — [AI Engineer Intern](https://go.vansh.nyc/1Zg)  
+  Bellevue, WA · posted 2026-12-12 21:49 ET · AI/ML
 - **PACCAR Technical Center** — [Vehicle Software and Diagnostics Engineer Intern](https://go.vansh.nyc/1Ze)  
   Mount Vernon, WA · posted 2026-12-10 15:52 ET · SWE
 - **Hyundai Motor Company** — [ADAS Perception & ML Engineering Intern](https://go.vansh.nyc/1Z4)  
   Superior Charter Township, MI · posted 2026-12-10 12:24 ET · Embedded/Firmware
 - **B. Braun Group** — [Software Engineering Intern](https://go.vansh.nyc/1Z5)  
   Allentown, PA · posted 2026-12-10 15:41 ET · SWE
+- **Siemens Digital Industries Software** — [Strategic Student Program Software Development Intern, Eda Hav](https://go.vansh.nyc/1Zh)  
+  Burlington, MA · posted 2026-12-13 12:07 ET · Hardware/Chips · ❔ eligibility unverified
+- **Siemens Digital Industries Software** — [Strategic Student Program Software Development Intern, Lcs](https://go.vansh.nyc/1Zi)  
+  Troy, MI · posted 2026-12-13 12:07 ET · SWE · ❔ eligibility unverified
+- **Siemens Digital Industries Software** — [Strategic Student Program Software Development Intern, Eda](https://go.vansh.nyc/1Zk)  
+  Burlington, MA · posted 2026-12-13 12:07 ET · Hardware/Chips · ❔ eligibility unverified
+- **Siemens Digital Industries Software** — [Strategic Student Program Software Quality Assurance Intern, Ebs](https://go.vansh.nyc/1Zl)  
+  Huntsville, AL · posted 2026-12-13 12:07 ET · SWE · ❔ eligibility unverified
 - **Tarrant Regional Water District** — [Cyber Security Student Assistant Intern](https://go.vansh.nyc/1Z0)  
   Fort Worth, TX · posted 2026-12-11 19:00 ET · SWE · ❔ eligibility unverified
 - **M3 Insurance Solutions** — [Cybersecurity Intern](https://go.vansh.nyc/1Z8)  
