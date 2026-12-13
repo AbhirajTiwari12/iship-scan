@@ -1,8 +1,11 @@
-# Internship digest — Sun Dec 13, 04:04 PM ET
+# Internship digest — Sun Dec 13, 05:30 PM ET
 
-**0 new** since the last digest · 18 more from the past 12h still worth applying to.
+**1 new** since the last digest · 18 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 3 · Smaller / lesser-known companies — 1 new
+
+- **Kroll** — [Intern, Go To Market](https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21015340)  
+  New York, NY, United States · posted 2026-12-13 · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
