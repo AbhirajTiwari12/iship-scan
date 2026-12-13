@@ -1,19 +1,22 @@
-# Internship digest — Sun Dec 13, 10:01 AM ET
+# Internship digest — Sun Dec 13, 11:35 AM ET
 
-**1 new** since the last digest · 16 more from the past 12h still worth applying to.
+**2 new** since the last digest · 14 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 1 new
+## Group 1 · Prestigious / high-signal (B to C) — 1 new
 
-- **Ascension** — [Student RN Intern Medical Surgical](https://zapply.jobs/l/d/phenom-ascension-21472?s=gh-internships-2027)  
-  Hoffman Estates, IL · posted 2026-12-13 08:48 ET (first seen) · General · ❔ eligibility unverified
+- **General Motors** — [2027 Summer Intern – Software Engineer, AV/AI Platform](https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696?s=gh-internships-2027)  
+  3 Locations · posted 2026-12-13 11:07 ET (first seen) · C+ · AI/ML · ❔ eligibility unverified
+
+## Group 4 · Big-name non-tech companies with software teams — 1 new
+
+- **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-MN-BURNSVILLE-05977-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2734308)  
+  (USA) MN BURNSVILLE 05977 WM SUPERCENTER · posted 2026-12-13 10:49 ET (first seen) · G4 · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
-- **Coinbase** — [Security Engineer Intern](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869)  
-  New York · posted 2026-12-12 · B · SWE
 - **Siemens** — [Software & Quality Assurance Intern, EBS](https://go.vansh.nyc/1Z7)  
   Huntsville, AL · posted 2026-12-10 22:30 ET · B- · SWE
 - **Marvell** — [Test Engineering Intern, BS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Test-Engineering-Intern--BS---Summer-2027_2604537)  
@@ -37,10 +40,8 @@
   Broomfield, CO · posted 2026-12-11 13:22 ET · General
 - **Crocs and HEYDUDE** — [Cybersecurity Intern](https://go.vansh.nyc/1Za)  
   Broomfield, CO · posted 2026-12-11 13:25 ET · General
-- **Zeiss** — [Internship Coating Development & Analysis (f/m/x)](https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Praktikum-in-der-Schichtentwicklung----analyse--m-w-x-_JR_1055321-1)  
-  Oberkochen · posted 2026-12-12 22:50 ET (first seen) · General
-- **Zeiss** — [Internship R&D (f/m/x)](https://zeissgroup.wd3.myworkdayjobs.com/External/job/Rodorf/Praktikum-R-D--m-w-x-_JR_1051091-3)  
-  Roßdorf · posted 2026-12-12 22:50 ET (first seen) · Other Eng · ❔ eligibility unverified
+- **Ascension** — [Student RN Intern Medical Surgical](https://zapply.jobs/l/d/phenom-ascension-21472?s=gh-internships-2027)  
+  Hoffman Estates, IL · posted 2026-12-13 08:48 ET (first seen) · General · ❔ eligibility unverified
 
 ### Group 4 · Big-name non-tech companies with software teams
 
