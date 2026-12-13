@@ -5829,7 +5829,7 @@
 "lever:3pillarglobal": 18,
 "lever:gravie": 18,
 "rippling:duku-ai": 18,
-"workable:twgai": 32,
+"workable:twgai": 34,
 "workday:23andme|wd5|23": 8,
 "workday:3m|wd1|Search": 6,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
@@ -5946,22 +5946,22 @@
 "last_digest": 1797163229,
 "last_run": {
 "boards": 839,
-"duration_s": 194.8,
+"duration_s": 187.4,
 "errors": {
-"0": 54,
-"429": 242
+"0": 59,
+"429": 245
 },
 "excluded_citizen_only": 0,
-"failed": 296,
-"immediate": 1,
-"interns": 3393,
-"jobs": 55338,
-"new_alerts": 7,
-"ok": 543,
-"ran_at": "2026-12-13 07:13 ET",
-"throttled": 296,
+"failed": 304,
+"immediate": 0,
+"interns": 3316,
+"jobs": 54986,
+"new_alerts": 0,
+"ok": 535,
+"ran_at": "2026-12-13 07:41 ET",
+"throttled": 304,
 "top_boards": 407,
-"top_ok": 354,
+"top_ok": 352,
 "tracked_intern_postings": 26096
 },
 "sigs": {
@@ -10803,5 +10803,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 980
+"sweep_n": 982
 }
