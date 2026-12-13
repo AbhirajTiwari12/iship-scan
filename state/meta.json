@@ -5813,10 +5813,10 @@
 "ashby:lendable": 23,
 "ashby:limble": 40,
 "ashby:parabola-io": 18,
-"ashby:the-robotics-company": 37,
+"ashby:the-robotics-company": 38,
 "greenhouse:abnormalsecurity": 35,
 "greenhouse:amca": 27,
-"greenhouse:apolloio": 41,
+"greenhouse:apolloio": 42,
 "greenhouse:auctane": 38,
 "greenhouse:cribl": 26,
 "greenhouse:drivewealth": 15,
@@ -5865,7 +5865,6 @@
 "workday:corteva|wd5|ctp": 1,
 "workday:costar|wd1|CoStarCareers": 6,
 "workday:countryfinancial|wd5|COUNTRYCorporateInternships": 1,
-"workday:cox|wd1|Cox_External_Career_Site_1": 6,
 "workday:criteo|wd3|Criteo_Career_Site": 24,
 "workday:cubic|wd1|cubic_global_careers": 6,
 "workday:curtisswright|wd1|cw_external_career_site": 6,
@@ -5876,7 +5875,6 @@
 "workday:draftkings|wd1|Employee_Referral_Portal": 6,
 "workday:dtna|wd5|dtna_affiliate": 6,
 "workday:dxctechnology|wd1|dxcjobs": 6,
-"workday:ebay|wd5|apply": 6,
 "workday:ecolab|wd1|ecolab_external": 6,
 "workday:edwards|wd5|edwardscareers": 6,
 "workday:elevancehealth|wd1|ELV-ET": 6,
@@ -6007,23 +6005,23 @@
 "last_digest": 1797121948,
 "last_run": {
 "boards": 783,
-"duration_s": 199.6,
+"duration_s": 208.8,
 "errors": {
-"0": 26,
-"429": 209
+"0": 16,
+"429": 195
 },
 "excluded_citizen_only": 0,
-"failed": 235,
-"immediate": 0,
-"interns": 3515,
-"jobs": 55563,
+"failed": 211,
+"immediate": 1,
+"interns": 3576,
+"jobs": 56202,
 "new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-12 20:12 ET",
-"throttled": 235,
+"ok": 572,
+"ran_at": "2026-12-12 20:28 ET",
+"throttled": 211,
 "top_boards": 391,
-"top_ok": 355,
-"tracked_intern_postings": 26007
+"top_ok": 363,
+"tracked_intern_postings": 26008
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10696,6 +10694,7 @@
 "western alliance|business columbus escrow oh services technology": 1796142476,
 "western alliance|cre houston residential tx": 1796241747,
 "western and southern financial|artificial developer full intelligence year": 1796149863,
+"western digital|degree development engineering hardware master research s studying": 1797125289,
 "western digital|engineer film material processes scientist thin": 1796317701,
 "western digital|engineer hdd test": 1796772828,
 "western digital|technical undergraduate": 1796728716,
@@ -10834,5 +10833,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 935
+"sweep_n": 936
 }
