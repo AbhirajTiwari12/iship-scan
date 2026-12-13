@@ -5821,11 +5821,11 @@
 "greenhouse:cribl": 31,
 "greenhouse:drivewealth": 15,
 "greenhouse:hankooktireamericacorp": 39,
-"greenhouse:lucidbots": 34,
+"greenhouse:lucidbots": 35,
 "greenhouse:qgenda": 22,
 "greenhouse:shein": 48,
 "greenhouse:udemy": 183,
-"greenhouse:xai": 203,
+"greenhouse:xai": 208,
 "lever:3pillarglobal": 18,
 "lever:gravie": 18,
 "rippling:duku-ai": 18,
@@ -5906,7 +5906,7 @@
 "workday:ncino|wd5|nCinoCareers": 6,
 "workday:ncratleos|wd1|ext_non_usalteos": 6,
 "workday:ncr|wd1|ext_us": 15,
-"workday:ngc|wd1|northrop_grumman_restricted_site": 48,
+"workday:ngc|wd1|northrop_grumman_restricted_site": 49,
 "workday:northwesternmutual|wd5|corporate-careers": 6,
 "workday:oreillyauto|wd1|oreilly": 6,
 "workday:paypal|wd1|jobs": 6,
@@ -5942,26 +5942,26 @@
 "workday:xcelenergy|wd1|External": 6
 },
 "fails_v": 2,
-"last_digest": 1797168752,
+"last_digest": 1797174109,
 "last_run": {
-"boards": 841,
-"duration_s": 207.1,
+"boards": 5034,
+"duration_s": 314.1,
 "errors": {
-"0": 41,
+"0": 33,
 "404": 1,
-"429": 234
+"429": 958
 },
 "excluded_citizen_only": 0,
-"failed": 276,
+"failed": 992,
 "immediate": 0,
-"interns": 3371,
-"jobs": 55621,
+"interns": 8793,
+"jobs": 183425,
 "new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-13 09:40 ET",
-"throttled": 275,
-"top_boards": 408,
-"top_ok": 373,
+"ok": 4042,
+"ran_at": "2026-12-13 10:01 ET",
+"throttled": 991,
+"top_boards": 407,
+"top_ok": 364,
 "tracked_intern_postings": 26102
 },
 "sigs": {
@@ -10806,5 +10806,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 990
+"sweep_n": 992
 }
