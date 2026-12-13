@@ -100907,5 +100907,24 @@
 "source": "feed:dreamwork",
 "id": "fd:dreamwork:17b3ec39-0094-4091-8f07-88b45d4939d0",
 "_ts": 1797130887
+},
+{
+"role_title": "Security Engineer Intern",
+"company": "Coinbase",
+"posted_at": "2026-12-12",
+"link": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869",
+"detected_at": "2026-12-12 22:21 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "New York",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "feed:quant-scraper-bigtech",
+"id": "fd:quant-scraper-bigtech:https://www.coinbase.com/careers/positions/8415869",
+"_ts": 1797132076
 }
 ]
