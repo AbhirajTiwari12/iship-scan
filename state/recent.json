@@ -100622,5 +100622,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/greenhouse-castelioncorporation-4545121009",
 "_ts": 1797123627
+},
+{
+"role_title": "IT Intern",
+"company": "Venerable",
+"posted_at": "2026-12-11 19:00 ET",
+"link": "https://go.vansh.nyc/1YV",
+"detected_at": "2026-12-12 20:12 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "West Chester, PA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:fd62b87d-3489-4e4d-832c-bcec95892a10",
+"_ts": 1797124361
 }
 ]
