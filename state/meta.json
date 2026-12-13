@@ -5940,22 +5940,22 @@
 "last_digest": 1797201021,
 "last_run": {
 "boards": 844,
-"duration_s": 199.1,
+"duration_s": 187.2,
 "errors": {
-"0": 57,
-"429": 242
+"0": 43,
+"429": 249
 },
 "excluded_citizen_only": 0,
-"failed": 299,
-"immediate": 1,
-"interns": 3228,
-"jobs": 55168,
-"new_alerts": 1,
-"ok": 545,
-"ran_at": "2026-12-13 18:31 ET",
-"throttled": 299,
+"failed": 292,
+"immediate": 0,
+"interns": 3223,
+"jobs": 55479,
+"new_alerts": 0,
+"ok": 552,
+"ran_at": "2026-12-13 18:49 ET",
+"throttled": 292,
 "top_boards": 407,
-"top_ok": 352,
+"top_ok": 366,
 "tracked_intern_postings": 26125
 },
 "sigs": {
@@ -10808,5 +10808,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1027
+"sweep_n": 1028
 }
