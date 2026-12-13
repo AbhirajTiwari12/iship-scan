@@ -5873,7 +5873,7 @@
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 13,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 128,
+"workday:gtsgbu|wd3|Careers": 130,
 "workday:guidewire|wd5|external": 6,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
@@ -5945,23 +5945,24 @@
 "last_digest": 1797179737,
 "last_run": {
 "boards": 838,
-"duration_s": 191.3,
+"duration_s": 201.6,
 "errors": {
-"0": 48,
-"429": 241
+"0": 47,
+"403": 1,
+"429": 237
 },
 "excluded_citizen_only": 0,
-"failed": 289,
+"failed": 285,
 "immediate": 0,
-"interns": 3341,
-"jobs": 55510,
+"interns": 3293,
+"jobs": 55554,
 "new_alerts": 0,
-"ok": 549,
-"ran_at": "2026-12-13 11:35 ET",
-"throttled": 289,
+"ok": 553,
+"ran_at": "2026-12-13 12:05 ET",
+"throttled": 284,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 26109
+"top_ok": 364,
+"tracked_intern_postings": 26110
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10806,5 +10807,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 998
+"sweep_n": 1000
 }
