@@ -5829,7 +5829,7 @@
 "lever:3pillarglobal": 18,
 "lever:gravie": 18,
 "rippling:duku-ai": 18,
-"workable:twgai": 31,
+"workable:twgai": 32,
 "workday:23andme|wd5|23": 8,
 "workday:3m|wd1|Search": 6,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
@@ -5946,23 +5946,23 @@
 "last_digest": 1797163229,
 "last_run": {
 "boards": 839,
-"duration_s": 205.1,
+"duration_s": 194.8,
 "errors": {
-"0": 46,
-"429": 239
+"0": 54,
+"429": 242
 },
 "excluded_citizen_only": 0,
-"failed": 285,
-"immediate": 0,
-"interns": 3371,
-"jobs": 55672,
-"new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-13 07:00 ET",
-"throttled": 285,
+"failed": 296,
+"immediate": 1,
+"interns": 3393,
+"jobs": 55338,
+"new_alerts": 7,
+"ok": 543,
+"ran_at": "2026-12-13 07:13 ET",
+"throttled": 296,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 26089
+"top_ok": 354,
+"tracked_intern_postings": 26096
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6500,6 +6500,7 @@
 "axalta|intelligence market": 1796739936,
 "axcelis technologies|data scientist": 1796739936,
 "axcelis technologies|engineering introduction new npi product": 1796319553,
+"b braun|engineering software": 1797163981,
 "badger meter|desk service": 1796166108,
 "bae systems|additive ii manufacturing onsite": 1796911847,
 "bae systems|austin engineering ii industrial tx": 1796882169,
@@ -7161,6 +7162,8 @@
 "crane|quality supplier": 1796939001,
 "crawford county memorial|information it technology": 1796867566,
 "create music|studio": 1796759442,
+"crocs and heydude|business intelligence": 1797163981,
+"crocs and heydude|cybersecurity": 1797163981,
 "cross insurance|development software": 1796967558,
 "crowdstrike|ai launch research": 1796053358,
 "crowdstrike|analytics data explorer sales": 1796382785,
@@ -7888,6 +7891,7 @@
 "hyperquake|design experiences": 1796507293,
 "hyundai motor|adas engineer software": 1796340908,
 "hyundai motor|adas engineering learning machine perception": 1796947619,
+"hyundai motor|adas engineering ml perception": 1797163981,
 "hyundai motor|app mobile validation": 1796421610,
 "hyundai motor|electrical engineer network validation": 1796947619,
 "hyundai motor|prototype ux": 1796256397,
@@ -8234,6 +8238,7 @@
 "kleinfelder|resources water": 1796316126,
 "klick|coordinator people practices": 1796917355,
 "koch industries|digital molex": 1796180967,
+"koch industries|engineer software": 1797163981,
 "komatsu|data science": 1796987248,
 "komatsu|hardware": 1796987248,
 "komatsu|robotics": 1796987248,
@@ -8470,6 +8475,7 @@
 "m and t bank|technology": 1796270595,
 "m c dean|engineer software": 1796861099,
 "m c dean|engineer software tysons va": 1796967558,
+"m3 insurance solutions|cybersecurity": 1797163981,
 "madison realty|analytics business": 1796745706,
 "maersk|analytics insights": 1796693761,
 "magna|ai business improvement process": 1796853458,
@@ -9831,6 +9837,7 @@
 "sia partners|advisory ai cio consultant data final year": 1796116412,
 "sia partners|banking consultant final year": 1796117126,
 "sia partners|consultant final management year": 1796132735,
+"siemens|assurance ebs quality software": 1797163981,
 "sierra nevada|electrical engineering": 1796079268,
 "sierra space|ai analytics infrastructure it": 1796319013,
 "sierra space|cybersecurity": 1796319013,
@@ -10796,5 +10803,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 979
+"sweep_n": 980
 }
