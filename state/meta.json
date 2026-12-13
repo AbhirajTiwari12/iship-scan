@@ -5828,15 +5828,6 @@
 "greenhouse:xai": 192,
 "lever:3pillarglobal": 18,
 "lever:gravie": 14,
-"oracle:eewl.fa.us6.oraclecloud.com|CX": 1,
-"oracle:ejhp.fa.us6.oraclecloud.com|CX_2": 1,
-"oracle:eodq.fa.us6.oraclecloud.com|CX": 1,
-"oracle:ewij.fa.us8.oraclecloud.com|CX_2": 1,
-"oracle:fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com|CX_1002": 1,
-"oracle:fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com|CSXCareers": 1,
-"oracle:hbbq.fa.us2.oraclecloud.com|CX_1": 1,
-"oracle:hcjy.fa.us2.oraclecloud.com|CX_1": 1,
-"oracle:hczw.fa.us2.oraclecloud.com|CX_1001": 1,
 "rippling:duku-ai": 14,
 "workable:twgai": 31,
 "workday:23andme|wd5|23": 8,
@@ -6001,26 +5992,25 @@
 "fails_v": 2,
 "last_digest": 1797130887,
 "last_run": {
-"boards": 794,
-"duration_s": 208.1,
+"boards": 4986,
+"duration_s": 409.8,
 "errors": {
-"0": 77,
-"302": 2,
-"429": 128,
+"0": 14,
+"429": 872,
 "503": 3
 },
 "excluded_citizen_only": 0,
-"failed": 210,
+"failed": 889,
 "immediate": 0,
-"interns": 3612,
-"jobs": 56434,
-"new_alerts": 0,
-"ok": 584,
-"ran_at": "2026-12-12 22:27 ET",
-"throttled": 208,
+"interns": 8882,
+"jobs": 184302,
+"new_alerts": 2,
+"ok": 4097,
+"ran_at": "2026-12-12 22:50 ET",
+"throttled": 889,
 "top_boards": 394,
-"top_ok": 376,
-"tracked_intern_postings": 26053
+"top_ok": 368,
+"tracked_intern_postings": 26056
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10815,8 +10805,10 @@
 "zebra|electrical engineer": 1796343736,
 "zebra|engineer firmware software": 1796693761,
 "zebra|engineer software": 1796853876,
+"zeiss|analysis coating development f m x": 1797133816,
 "zeiss|automation f flexible m platform robotics x": 1796738192,
 "zeiss|cfd effects f m simulation triboelectric x": 1796319553,
+"zeiss|d f m r x": 1797133816,
 "zeiss|data f m science x": 1796035985,
 "zeiss|f internal m venturing x": 1796113737,
 "zeiss|f m metrology optical x": 1796642123,
@@ -10848,5 +10840,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 944
+"sweep_n": 946
 }

@@ -100926,5 +100926,43 @@
 "source": "feed:quant-scraper-bigtech",
 "id": "fd:quant-scraper-bigtech:https://www.coinbase.com/careers/positions/8415869",
 "_ts": 1797132076
+},
+{
+"role_title": "Internship Coating Development & Analysis (f/m/x)",
+"company": "Zeiss",
+"posted_at": "2026-12-12 22:50 ET (first seen)",
+"link": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Praktikum-in-der-Schichtentwicklung----analyse--m-w-x-_JR_1055321-1",
+"detected_at": "2026-12-12 22:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Oberkochen",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:zeissgroup:External:JR_1055321",
+"_ts": 1797133816
+},
+{
+"role_title": "Internship R&D (f/m/x)",
+"company": "Zeiss",
+"posted_at": "2026-12-12 22:50 ET (first seen)",
+"link": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Rodorf/Praktikum-R-D--m-w-x-_JR_1051091-3",
+"detected_at": "2026-12-12 22:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Roßdorf",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "workday",
+"id": "wd:zeissgroup:External:JR_1051091",
+"_ts": 1797133816
 }
 ]
