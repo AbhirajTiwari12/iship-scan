@@ -101401,5 +101401,24 @@
 "source": "oracle",
 "id": "or:hcxs:CX_1:21015340",
 "_ts": 1797200178
+},
+{
+"role_title": "Summer Analyst Intern - Multiple Teams",
+"company": "Goldman Sachs",
+"posted_at": "2026-12-13 18:03 ET",
+"link": "https://higher.gs.com/roles/189893?type=students",
+"detected_at": "2026-12-13 18:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "NYC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "feed:simplify",
+"id": "fd:simplify:1caa9391-936f-4dc3-9df5-ce8e4ad58225",
+"_ts": 1797204712
 }
 ]
