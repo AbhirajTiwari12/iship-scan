@@ -5807,11 +5807,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 173,
-"ashby:context": 22,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 179,
+"ashby:context": 23,
 "ashby:cursor": 200,
 "ashby:lendable": 27,
-"ashby:limble": 43,
+"ashby:limble": 44,
 "ashby:parabola-io": 22,
 "ashby:the-robotics-company": 40,
 "greenhouse:abnormalsecurity": 35,
@@ -5943,25 +5943,25 @@
 "fails_v": 2,
 "last_digest": 1797190367,
 "last_run": {
-"boards": 4845,
-"duration_s": 330.6,
+"boards": 842,
+"duration_s": 219.4,
 "errors": {
-"0": 45,
-"404": 3,
-"429": 820
+"0": 41,
+"404": 1,
+"429": 230
 },
 "excluded_citizen_only": 0,
-"failed": 868,
+"failed": 272,
 "immediate": 0,
-"interns": 8513,
-"jobs": 181595,
+"interns": 3281,
+"jobs": 56049,
 "new_alerts": 0,
-"ok": 3977,
-"ran_at": "2026-12-13 14:32 ET",
-"throttled": 865,
+"ok": 570,
+"ran_at": "2026-12-13 14:57 ET",
+"throttled": 271,
 "top_boards": 407,
-"top_ok": 354,
-"tracked_intern_postings": 26119
+"top_ok": 375,
+"tracked_intern_postings": 26120
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10811,5 +10811,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1011
+"sweep_n": 1012
 }
