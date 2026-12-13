@@ -5831,7 +5831,6 @@
 "rippling:duku-ai": 18,
 "workable:twgai": 35,
 "workday:23andme|wd5|23": 8,
-"workday:3m|wd1|Search": 6,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
 "workday:allstate|wd5|sourcing_event": 6,
 "workday:ameresco|wd5|Ameresco": 1,
@@ -5940,24 +5939,24 @@
 "fails_v": 2,
 "last_digest": 1797195854,
 "last_run": {
-"boards": 843,
-"duration_s": 185.8,
+"boards": 5038,
+"duration_s": 317.0,
 "errors": {
-"0": 38,
-"429": 251
+"0": 21,
+"429": 965
 },
 "excluded_citizen_only": 0,
-"failed": 289,
+"failed": 986,
 "immediate": 0,
-"interns": 3215,
-"jobs": 55435,
-"new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-13 16:54 ET",
-"throttled": 289,
+"interns": 8586,
+"jobs": 183624,
+"new_alerts": 1,
+"ok": 4052,
+"ran_at": "2026-12-13 17:16 ET",
+"throttled": 986,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 26122
+"top_ok": 376,
+"tracked_intern_postings": 26123
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8264,6 +8263,7 @@
 "kroll bond rating agency|modeling quantitative": 1796745706,
 "kroll|acquisitions junior mergers": 1796050557,
 "kroll|acquisitions mergers": 1796142977,
+"kroll|go market to": 1797200178,
 "kroll|opinions transaction": 1796693761,
 "kroll|portfolio valuation": 1796297305,
 "kroll|services valuation": 1796052261,
@@ -10807,5 +10807,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1020
+"sweep_n": 1022
 }
