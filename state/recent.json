@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Systems Engineer Intern - Summer 2027, Austin, TX",
-"company": "Visa",
-"posted_at": "2026-11-30 14:42 ET (first seen)",
-"link": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Systems-Engineer-Intern---Summer-2027--Austin--TX_REF091124W-1",
-"detected_at": "2026-11-30 14:42 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "SWE",
-"location": "US - Austin, TX",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 84,
-"source": "workday",
-"id": "wd:visa:Visa:REF091124W",
-"_ts": 1796067769
-},
-{
 "role_title": "Data Engineer Intern (Summer 2027)",
 "company": "DraftKings",
 "posted_at": "2026-11-30 14:48 ET (first seen)",
@@ -101002,5 +100983,24 @@
 "source": "icims",
 "id": "ic:careers-dewberry:16253",
 "_ts": 1797277194
+},
+{
+"role_title": "Intern - Compute System Compatibility Engineer",
+"company": "Micron Technology",
+"posted_at": "2026-12-14 14:46 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Compute-System-Compatibility-Engineer_JR113627",
+"detected_at": "2026-12-14 14:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Boise, ID - Main Site",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:micron:External:JR113627",
+"_ts": 1797277581
 }
 ]

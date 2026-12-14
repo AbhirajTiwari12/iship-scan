@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 189,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 190,
 "ashby:context": 27,
 "ashby:cursor": 214,
 "ashby:lendable": 31,
@@ -5922,25 +5922,25 @@
 "fails_v": 2,
 "last_digest": 1797276629,
 "last_run": {
-"boards": 4860,
-"duration_s": 383.3,
+"boards": 859,
+"duration_s": 177.4,
 "errors": {
-"0": 1,
-"404": 3,
-"429": 808
+"0": 271,
+"404": 1,
+"429": 33
 },
-"excluded_citizen_only": 0,
-"failed": 812,
-"immediate": 0,
-"interns": 8283,
-"jobs": 182978,
+"excluded_citizen_only": 1,
+"failed": 305,
+"immediate": 1,
+"interns": 2295,
+"jobs": 53639,
 "new_alerts": 1,
-"ok": 4048,
-"ran_at": "2026-12-14 14:39 ET",
-"throttled": 809,
+"ok": 554,
+"ran_at": "2026-12-14 14:46 ET",
+"throttled": 304,
 "top_boards": 407,
-"top_ok": 399,
-"tracked_intern_postings": 27093
+"top_ok": 398,
+"tracked_intern_postings": 27096
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6718,6 +6718,7 @@
 "booz allen|ai corporate data growth intelligence": 1796753994,
 "booz allen|albuquerque developer games nm software university": 1796772301,
 "booz allen|annapolis engineer games junction md systems university": 1796928515,
+"booz allen|atlanta data ga games scientist university": 1797277581,
 "booz allen|atlanta developer ga games software university": 1796925589,
 "booz allen|beach engineer fl ft games systems university walton": 1796963104,
 "booz allen|co colorado engineer games springs systems university": 1796696603,
@@ -8801,6 +8802,7 @@
 "micron technology|ate engineer id1 process": 1796164102,
 "micron technology|ate id1 ph process": 1796163742,
 "micron technology|cmbu management product": 1796694511,
+"micron technology|compatibility compute engineer system": 1797277581,
 "micron technology|data science smai": 1796940855,
 "micron technology|design dram engineering layout structure test": 1797045185,
 "micron technology|design engineer": 1796940855,
