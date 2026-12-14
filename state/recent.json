@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Engineering AI Analytics for Robotics Intern",
-"company": "KLA",
-"posted_at": "2026-11-30 16:13 ET (first seen)",
-"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Engineering-AI-Analytics-for-Robotics-Intern_2643387",
-"detected_at": "2026-11-30 16:13 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "AI/ML",
-"location": "Milpitas, CA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:kla:UR:2643387",
-"_ts": 1796073224
-},
-{
 "role_title": "AI & Computer Vision Intern",
 "company": "Thornton Tomasetti",
 "posted_at": "2026-11-30 16:07 ET",
@@ -100622,5 +100603,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-bloomenergy-bloomenergycareers-JR-26107",
 "_ts": 1797282713
+},
+{
+"role_title": "Manufacturing Process Engineering Intern (Year-Round)",
+"company": "BorgWarner",
+"posted_at": "2026-12-14 16:15 ET (first seen)",
+"link": "https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Kokomo-Technical-Center---Indiana---USA/Manufacturing-Process-Engineering-Intern--Year-Round-_R2026-4913",
+"detected_at": "2026-12-14 16:15 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Kokomo Technical Center - Indiana - USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:borgwarner:BorgWarner_Careers:R2026-4913",
+"_ts": 1797282929
 }
 ]

@@ -5922,23 +5922,23 @@
 "last_digest": 1797282139,
 "last_run": {
 "boards": 859,
-"duration_s": 211.6,
+"duration_s": 203.3,
 "errors": {
-"0": 50,
-"429": 252
+"0": 40,
+"429": 251
 },
-"excluded_citizen_only": 1,
-"failed": 302,
-"immediate": 3,
-"interns": 2862,
-"jobs": 55091,
-"new_alerts": 4,
-"ok": 557,
-"ran_at": "2026-12-14 16:11 ET",
-"throttled": 302,
+"excluded_citizen_only": 0,
+"failed": 291,
+"immediate": 1,
+"interns": 2890,
+"jobs": 55426,
+"new_alerts": 1,
+"ok": 568,
+"ran_at": "2026-12-14 16:15 ET",
+"throttled": 291,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 27193
+"top_ok": 373,
+"tracked_intern_postings": 27200
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6740,6 +6740,7 @@
 "booz allen|quantum research university": 1796837756,
 "borgwarner|business development round technical year": 1797265093,
 "borgwarner|engineering manufacturing": 1797274833,
+"borgwarner|engineering manufacturing process round year": 1797282929,
 "borgwarner|quality": 1796918817,
 "bosch home comfort|ai integration": 1796947619,
 "bosch home comfort|ai research": 1796254462,
