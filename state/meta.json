@@ -5924,24 +5924,23 @@
 "last_digest": 1797265945,
 "last_run": {
 "boards": 856,
-"duration_s": 216.9,
+"duration_s": 202.4,
 "errors": {
-"0": 33,
-"403": 1,
-"429": 235
+"0": 57,
+"429": 262
 },
 "excluded_citizen_only": 0,
-"failed": 269,
-"immediate": 0,
-"interns": 2964,
-"jobs": 56209,
+"failed": 319,
+"immediate": 1,
+"interns": 2834,
+"jobs": 54412,
 "new_alerts": 1,
-"ok": 587,
-"ran_at": "2026-12-14 12:53 ET",
-"throttled": 268,
+"ok": 537,
+"ran_at": "2026-12-14 12:57 ET",
+"throttled": 319,
 "top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 26952
+"top_ok": 360,
+"tracked_intern_postings": 26959
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9794,6 +9793,7 @@
 "rtx|developer software": 1796054615,
 "rtx|development software": 1796049808,
 "rtx|digital enablement engineer factory": 1796274686,
+"rtx|digital management office operations project technologies": 1797271020,
 "rtx|digital technology": 1796134482,
 "rtx|disciplines engineering materials mechanical onsite processes": 1796663676,
 "rtx|dominance spectrum": 1796058168,

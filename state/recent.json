@@ -1,24 +1,5 @@
 [
 {
-"role_title": "2027 Business Systems Engineer Intern - AES",
-"company": "Anduril",
-"posted_at": "2026-11-30 12:54 ET",
-"link": "https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007",
-"detected_at": "2026-11-30 12:56 ET",
-"priority": "IMMEDIATE",
-"group": 0,
-"tier": "A-",
-"category": "SWE",
-"location": "Costa Mesa, California, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 102,
-"source": "greenhouse",
-"id": "gh:andurilindustries:5275848007",
-"_ts": 1796061362
-},
-{
 "role_title": "2027 Summer Intern, PhD, Generative Sensor Simulation",
 "company": "Waymo",
 "posted_at": "2026-11-30 12:57 ET",
@@ -101249,5 +101230,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:d465c315-43c3-4990-9ba7-14dc255a4343",
 "_ts": 1797270799
+},
+{
+"role_title": "Digital Technologies Project Management Office Operations Intern (Summer 2027)",
+"company": "RTX",
+"posted_at": "2026-12-14 12:57 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01884834?s=gh-internships-2027",
+"detected_at": "2026-12-14 12:57 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "IA-CEDAR RAPIDS",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01884834",
+"_ts": 1797271020
 }
 ]
