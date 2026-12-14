@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Automation & AI Solutions Intern (Student Agreement) KONE BUSINESS SERVICES F/M",
-"company": "KONE",
-"posted_at": "2026-11-30 04:04 ET (first seen)",
-"link": "https://kone.wd3.myworkdayjobs.com/careers/job/Bratislava/Automation---AI-Solutions-Intern--KONE-BUSINESS-SERVICES--F-M_R0663401",
-"detected_at": "2026-11-30 04:04 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "AI/ML",
-"location": "Bratislava",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 78,
-"source": "workday",
-"id": "wd:kone:careers:R0663401",
-"_ts": 1796029456
-},
-{
 "role_title": "Intern-Upstream-Process Engineer-AZ",
 "company": "BP",
 "posted_at": "2026-11-30 04:07 ET (first seen)",
@@ -101363,5 +101344,43 @@
 "source": "workday",
 "id": "wd:jbtm:jbt_marel_career_site:26119",
 "_ts": 1797238676
+},
+{
+"role_title": "Data Science Intern - Summer 2027",
+"company": "Beli",
+"posted_at": "2026-12-14 04:03 ET",
+"link": "https://beli.breezy.hr/p/7faefc00059e-data-science-intern-summer-2027",
+"detected_at": "2026-12-14 04:04 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:zshah",
+"id": "fd:zshah:breezy:beli:7faefc00059e",
+"_ts": 1797239058
+},
+{
+"role_title": "Software Engineer Intern - Summer 2027",
+"company": "Beli",
+"posted_at": "2026-12-14 04:03 ET",
+"link": "https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027",
+"detected_at": "2026-12-14 04:04 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:zshah",
+"id": "fd:zshah:breezy:beli:2fc40eefdc15",
+"_ts": 1797239058
 }
 ]
