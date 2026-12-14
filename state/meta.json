@@ -5920,24 +5920,24 @@
 "fails_v": 2,
 "last_digest": 1797282139,
 "last_run": {
-"boards": 4859,
-"duration_s": 334.9,
+"boards": 860,
+"duration_s": 197.2,
 "errors": {
-"0": 50,
-"429": 833
+"0": 65,
+"429": 266
 },
 "excluded_citizen_only": 0,
-"failed": 883,
-"immediate": 2,
-"interns": 7945,
-"jobs": 179625,
-"new_alerts": 4,
-"ok": 3976,
-"ran_at": "2026-12-14 17:04 ET",
-"throttled": 883,
+"failed": 331,
+"immediate": 0,
+"interns": 2780,
+"jobs": 54228,
+"new_alerts": 1,
+"ok": 529,
+"ran_at": "2026-12-14 17:16 ET",
+"throttled": 331,
 "top_boards": 407,
-"top_ok": 345,
-"tracked_intern_postings": 27247
+"top_ok": 349,
+"tracked_intern_postings": 27251
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10425,6 +10425,7 @@
 "synopsys|dme": 1796774741,
 "synopsys|engineering technical": 1796166684,
 "synthomer|engineering": 1796267862,
+"sysco|dev engineer software": 1797286606,
 "systems engineering|information technology": 1796415094,
 "systems planning and analysis|ai developer full stack": 1796832070,
 "systems planning and analysis|software ui ux": 1796667672,
