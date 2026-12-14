@@ -5928,25 +5928,24 @@
 "fails_v": 2,
 "last_digest": 1797260475,
 "last_run": {
-"boards": 4857,
-"duration_s": 413.0,
+"boards": 857,
+"duration_s": 194.7,
 "errors": {
-"0": 35,
-"404": 1,
-"429": 803
+"0": 231,
+"429": 92
 },
-"excluded_citizen_only": 0,
-"failed": 839,
+"excluded_citizen_only": 1,
+"failed": 323,
 "immediate": 0,
-"interns": 8168,
-"jobs": 180526,
-"new_alerts": 2,
-"ok": 4018,
-"ran_at": "2026-12-14 10:20 ET",
-"throttled": 838,
+"interns": 2209,
+"jobs": 53081,
+"new_alerts": 0,
+"ok": 534,
+"ran_at": "2026-12-14 10:27 ET",
+"throttled": 323,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 26469
+"top_ok": 379,
+"tracked_intern_postings": 26474
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6074,6 +6073,7 @@
 "aerospace|engineering grad processing rf signal": 1797038337,
 "aerospace|engineering graduate learning machine": 1796846200,
 "aerospace|engineering graduate power systems": 1797038337,
+"aerospace|enterprise graduate modeling performance simulation": 1797262071,
 "aerospace|formal graduate methods researcher": 1796251788,
 "aerospace|graduate structural technologies": 1796296711,
 "aerospace|graduate thermostructures": 1796086787,
