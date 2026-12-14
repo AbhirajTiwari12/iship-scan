@@ -101743,5 +101743,24 @@
 "source": "feed:dreamwork",
 "id": "fd:dreamwork:1a27fb18-0356-44ab-a14c-698a16d3baf0",
 "_ts": 1797217009
+},
+{
+"role_title": "Summer 2027, Personal Banking- Client Advisor Student Intern",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-13 22:55 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/ST-JOHNS-Newfoundland-and-Labrador-Canada/Summer-2027--Personal-Banking--Client-Advisor-Student-Intern_R-0000194738",
+"detected_at": "2026-12-13 22:55 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:rbc:RBCEARLYTALENT1:R-0000194738",
+"_ts": 1797220524
 }
 ]

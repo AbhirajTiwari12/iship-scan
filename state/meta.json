@@ -5936,23 +5936,23 @@
 "last_digest": 1797217201,
 "last_run": {
 "boards": 850,
-"duration_s": 191.8,
+"duration_s": 192.1,
 "errors": {
-"0": 47,
-"429": 260
+"0": 64,
+"429": 263
 },
 "excluded_citizen_only": 0,
-"failed": 307,
-"immediate": 0,
-"interns": 3065,
-"jobs": 55064,
-"new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-13 22:42 ET",
-"throttled": 307,
+"failed": 327,
+"immediate": 1,
+"interns": 3029,
+"jobs": 54375,
+"new_alerts": 1,
+"ok": 523,
+"ran_at": "2026-12-13 22:55 ET",
+"throttled": 327,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 26217
+"top_ok": 336,
+"tracked_intern_postings": 26218
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9620,7 +9620,7 @@
 "royal bank of canada|advisor banking client nova personal scotia student": 1796878232,
 "royal bank of canada|advisor banking client ontario personal south student western": 1796874879,
 "royal bank of canada|advisor banking client personal saskatchewan": 1796878232,
-"royal bank of canada|advisor banking client personal student": 1796879536,
+"royal bank of canada|advisor banking client personal student": 1797220524,
 "royal bank of canada|banking north ontario personal western": 1796878232,
 "royal bank of canada|british columbia indigenous student": 1796060659,
 "royal bank of canada|indigenous quebec student": 1796838576,
@@ -10840,5 +10840,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1044
+"sweep_n": 1045
 }
