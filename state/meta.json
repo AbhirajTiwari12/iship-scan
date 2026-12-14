@@ -5825,12 +5825,13 @@
 "greenhouse:qgenda": 26,
 "greenhouse:shein": 52,
 "greenhouse:udemy": 199,
-"greenhouse:workstream": 3,
+"greenhouse:workstream": 4,
 "greenhouse:xai": 208,
 "lever:3pillarglobal": 22,
 "lever:gravie": 18,
 "lever:zushealth": 6,
-"rippling:duku-ai": 19,
+"oracle:eofd.fa.us6.oraclecloud.com|CX_1001": 1,
+"rippling:duku-ai": 20,
 "workable:twgai": 35,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
@@ -5933,24 +5934,26 @@
 "fails_v": 2,
 "last_digest": 1797217201,
 "last_run": {
-"boards": 862,
-"duration_s": 195.8,
+"boards": 4863,
+"duration_s": 270.0,
 "errors": {
-"0": 55,
-"429": 271
+"0": 53,
+"403": 1,
+"404": 2,
+"429": 833
 },
 "excluded_citizen_only": 0,
-"failed": 326,
+"failed": 889,
 "immediate": 0,
-"interns": 2963,
-"jobs": 54743,
-"new_alerts": 0,
-"ok": 536,
-"ran_at": "2026-12-14 03:07 ET",
-"throttled": 326,
+"interns": 8190,
+"jobs": 181194,
+"new_alerts": 1,
+"ok": 3974,
+"ran_at": "2026-12-14 03:10 ET",
+"throttled": 886,
 "top_boards": 407,
-"top_ok": 359,
-"tracked_intern_postings": 26302
+"top_ok": 344,
+"tracked_intern_postings": 26303
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7097,6 +7100,7 @@
 "coherent|electrical engineer": 1796407518,
 "coherent|employee experience": 1796339469,
 "coinbase|engineer security": 1797132076,
+"colliers|rotterdam valuations": 1797235841,
 "colonial pipeline|cyber": 1797049694,
 "coloplast|design instructional": 1796202102,
 "colorfuel|developer software": 1796417557,
@@ -10852,5 +10856,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1062
+"sweep_n": 1063
 }

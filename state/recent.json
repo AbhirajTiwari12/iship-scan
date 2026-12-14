@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Pharmacy Intern",
-"company": "CVS Health",
-"posted_at": "2026-11-30 03:10 ET (first seen)",
-"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MD---Upper-Marlboro/Pharmacy-Intern_R1117047",
-"detected_at": "2026-11-30 03:10 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "MD - Upper Marlboro | WA - Spokane | MD - Baltimore | WV - Bluefield | NY - Hempstead | NJ - West Caldwell | PA - Bryn Mawr | OH - Marion | SC - Greenwood | NC ",
-"dc_area": "DC",
-"eligibility": "OK",
-"level": "",
-"score": 53,
-"source": "workday",
-"id": "wd:cvshealth:cvs_health_careers:R1117047",
-"_ts": 1796026212
-},
-{
-"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
-"company": "CVS Health",
-"posted_at": "2026-11-30 03:10 ET (first seen)",
-"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/NJ---Secaucus/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1117046",
-"detected_at": "2026-11-30 03:10 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "NJ - Secaucus | TX - Harker Heights | CA - Santa Barbara | TX - Brownwood | IN - Indianapolis",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:cvshealth:cvs_health_careers:R1117046",
-"_ts": 1796026212
-},
-{
 "role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
 "company": "CVS Health",
 "posted_at": "2026-11-30 03:16 ET (first seen)",
@@ -101800,5 +101762,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:3fb26f07-010e-4bee-a7c3-f7ffe02b8fe3",
 "_ts": 1797235279
+},
+{
+"role_title": "Internship Valuations | Rotterdam",
+"company": "Colliers",
+"posted_at": "2026-12-14 03:08 ET",
+"link": "https://jobs.smartrecruiters.com/ColliersInternationalEMEA/744000166887989",
+"detected_at": "2026-12-14 03:10 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Rotterdam, ZH, NL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:ColliersInternationalEMEA:744000166887989",
+"_ts": 1797235841
 }
 ]
