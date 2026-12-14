@@ -5918,26 +5918,26 @@
 "workday:visa|wd5|visa_talent_portal": 6
 },
 "fails_v": 2,
-"last_digest": 1797282139,
+"last_digest": 1797287524,
 "last_run": {
-"boards": 860,
-"duration_s": 198.6,
+"boards": 4859,
+"duration_s": 359.6,
 "errors": {
-"0": 76,
-"429": 268
+"0": 39,
+"429": 783
 },
 "excluded_citizen_only": 0,
-"failed": 344,
-"immediate": 2,
-"interns": 2742,
-"jobs": 53789,
-"new_alerts": 2,
-"ok": 516,
-"ran_at": "2026-12-14 17:28 ET",
-"throttled": 344,
+"failed": 822,
+"immediate": 0,
+"interns": 8061,
+"jobs": 181294,
+"new_alerts": 1,
+"ok": 4037,
+"ran_at": "2026-12-14 17:32 ET",
+"throttled": 822,
 "top_boards": 407,
-"top_ok": 338,
-"tracked_intern_postings": 27264
+"top_ok": 361,
+"tracked_intern_postings": 27270
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10559,7 +10559,7 @@
 "thornton tomasetti|ai computer vision": 1797010042,
 "thornton tomasetti|bridge engineer": 1796147238,
 "thornton tomasetti|engineer structrual": 1797259924,
-"thornton tomasetti|engineer structural": 1796319013,
+"thornton tomasetti|engineer structural": 1797287524,
 "thrivent|associate engineer junior software": 1796056686,
 "tiaa|credit energy infrastructure": 1796073584,
 "tiffany and|analytics digital product": 1797062642,
@@ -11117,5 +11117,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1122
+"sweep_n": 1123
 }

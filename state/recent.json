@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Pharmacy Intern",
-"company": "CVS Health",
-"posted_at": "2026-11-30 17:30 ET (first seen)",
-"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Tucson/Pharmacy-Intern_R1118213",
-"detected_at": "2026-11-30 17:30 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "AZ - Tucson",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:cvshealth:CVS_Health_Careers:R1118213",
-"_ts": 1796077814
-},
-{
 "role_title": "Software Quality Engineering Intern",
 "company": "KLA",
 "posted_at": "2026-11-30 17:33 ET (first seen)",
@@ -100318,5 +100299,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-leidos-external-R-00199153",
 "_ts": 1797287307
+},
+{
+"role_title": "Structural Engineer Intern",
+"company": "Thornton Tomasetti",
+"posted_at": "2026-12-14 17:32 ET (first seen)",
+"link": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Boston-MA-USA/Structural-Engineer-Intern_R7718",
+"detected_at": "2026-12-14 17:32 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Boston, MA, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:tt:thorntontomasetti:R7718",
+"_ts": 1797287524
 }
 ]
