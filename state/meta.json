@@ -5921,24 +5921,24 @@
 "fails_v": 2,
 "last_digest": 1797282139,
 "last_run": {
-"boards": 859,
-"duration_s": 199.7,
+"boards": 4858,
+"duration_s": 356.2,
 "errors": {
-"0": 37,
-"429": 250
+"0": 28,
+"429": 805
 },
-"excluded_citizen_only": 0,
-"failed": 287,
-"immediate": 1,
-"interns": 2963,
-"jobs": 55554,
-"new_alerts": 1,
-"ok": 572,
-"ran_at": "2026-12-14 16:02 ET",
-"throttled": 287,
+"excluded_citizen_only": 1,
+"failed": 833,
+"immediate": 0,
+"interns": 8008,
+"jobs": 181027,
+"new_alerts": 0,
+"ok": 4025,
+"ran_at": "2026-12-14 16:05 ET",
+"throttled": 833,
 "top_boards": 407,
 "top_ok": 373,
-"tracked_intern_postings": 27182
+"tracked_intern_postings": 27184
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10188,7 +10188,7 @@
 "snorkel ai|benchmarks open red research team": 1796088735,
 "snorkel ai|research": 1796178661,
 "snorkel ai|research rl": 1796169894,
-"socotec|construction engineering materials technician": 1797273046,
+"socotec|construction engineering materials technician": 1797282355,
 "solar turbines|ehs": 1797266831,
 "solar turbines|engineering": 1796411618,
 "solenis|": 1797267850,
@@ -11088,5 +11088,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1116
+"sweep_n": 1117
 }
