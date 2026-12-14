@@ -5926,26 +5926,26 @@
 "workday:xcelenergy|wd1|External": 6
 },
 "fails_v": 2,
-"last_digest": 1797260475,
+"last_digest": 1797265945,
 "last_run": {
 "boards": 855,
-"duration_s": 206.2,
+"duration_s": 189.3,
 "errors": {
-"0": 71,
-"429": 260
+"0": 69,
+"429": 257
 },
 "excluded_citizen_only": 0,
-"failed": 331,
+"failed": 326,
 "immediate": 0,
-"interns": 2863,
-"jobs": 54037,
+"interns": 2838,
+"jobs": 54281,
 "new_alerts": 1,
-"ok": 524,
-"ran_at": "2026-12-14 11:25 ET",
-"throttled": 331,
+"ok": 529,
+"ran_at": "2026-12-14 11:32 ET",
+"throttled": 326,
 "top_boards": 407,
-"top_ok": 349,
-"tracked_intern_postings": 26590
+"top_ok": 347,
+"tracked_intern_postings": 26595
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6417,6 +6417,7 @@
 "astrazeneca|antibody biologics engineering multispecific": 1796919042,
 "astrazeneca|antibody conjugates drug oncology vitro": 1796748449,
 "astrazeneca|assistant cancer drug hematological novel research": 1796858413,
+"astrazeneca|biochemistry protein science": 1797265945,
 "astrazeneca|ca city internships redwood undergraduate": 1796410444,
 "astrazeneca|cell development line therapy vector viral": 1796774261,
 "astrazeneca|compliance quality training": 1796156081,
