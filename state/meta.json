@@ -5924,23 +5924,23 @@
 "last_digest": 1797271226,
 "last_run": {
 "boards": 857,
-"duration_s": 210.7,
+"duration_s": 176.9,
 "errors": {
-"0": 31,
-"429": 250
+"0": 38,
+"429": 244
 },
-"excluded_citizen_only": 0,
-"failed": 281,
+"excluded_citizen_only": 1,
+"failed": 282,
 "immediate": 0,
-"interns": 2940,
-"jobs": 55778,
-"new_alerts": 1,
-"ok": 576,
-"ran_at": "2026-12-14 13:50 ET",
-"throttled": 281,
+"interns": 2933,
+"jobs": 55758,
+"new_alerts": 0,
+"ok": 575,
+"ran_at": "2026-12-14 13:54 ET",
+"throttled": 282,
 "top_boards": 407,
 "top_ok": 379,
-"tracked_intern_postings": 27021
+"tracked_intern_postings": 27024
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7728,7 +7728,7 @@
 "general dynamics mission systems|engineer mechanical": 1796224178,
 "general dynamics mission systems|engineer servicenow sre": 1796754765,
 "general dynamics mission systems|engineer software": 1796861099,
-"general dynamics mission systems|engineer systems": 1796945665,
+"general dynamics mission systems|engineer systems": 1797274458,
 "general dynamics mission systems|engineering": 1796759232,
 "general dynamics mission systems|engineering full software stack": 1796967558,
 "general dynamics mission systems|engineering manufacturing": 1796224178,
