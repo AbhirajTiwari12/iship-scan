@@ -101021,5 +101021,24 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1131338",
 "_ts": 1797267130
+},
+{
+"role_title": "Multifunctional IS Analyst - Intern",
+"company": "Lockheed Martin",
+"posted_at": "2026-12-14 11:55 ET (first seen)",
+"link": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477501057?s=gh-internships-2027",
+"detected_at": "2026-12-14 11:55 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Eielson AFB, AK",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/eightfold-lockheedmartin-996477501057",
+"_ts": 1797267310
 }
 ]
