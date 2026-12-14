@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Research Scientist Intern - PyTorch On-Device - PhD",
-"company": "Meta",
-"posted_at": "2026-11-29 18:46 ET",
-"link": "https://www.metacareers.com/jobs/1446699654285629",
-"detected_at": "2026-11-29 19:02 ET",
-"priority": "DIGEST",
-"group": 0,
-"tier": "A-",
-"category": "AI/ML",
-"location": "Menlo Park, CA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "PhD",
-"score": 85,
-"source": "aggregator",
-"id": "agg:b71d0248-c58c-4ea6-ac3f-a086a68eec41",
-"_ts": 1795996962
-},
-{
-"role_title": "Intern Mechanical Engineering Designer",
-"company": "Global Infrastructure",
-"posted_at": "2026-11-29 19:02 ET (first seen)",
-"link": "https://gi.wd1.myworkdayjobs.com/Global_Infrastructure/job/US--TX--Irving---5601-Executive-Drive/Intern-Mechanical-Engineering-Designer_6825",
-"detected_at": "2026-11-29 19:02 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "US | TX | Irving - 5601 Executive Drive",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "workday",
-"id": "wd:gi:Global_Infrastructure:6825",
-"_ts": 1795996962
-},
-{
 "role_title": "RF/Analog IC design (Internship or Working Student)",
 "company": "Apple",
 "posted_at": "2026-11-28 21:38 ET",
@@ -101344,5 +101306,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:1caa9391-936f-4dc3-9df5-ce8e4ad58225",
 "_ts": 1797204712
+},
+{
+"role_title": "Data & Analytics Intern",
+"company": "Connelly Partners",
+"posted_at": "2026-12-13 18:38 ET",
+"link": "https://connellypartners.bamboohr.com/careers/223/",
+"detected_at": "2026-12-13 19:04 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Boston, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:a693592d-f4d2-458c-8493-e0f948817450",
+"_ts": 1797206660
 }
 ]
