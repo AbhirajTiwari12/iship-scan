@@ -5920,24 +5920,24 @@
 "fails_v": 2,
 "last_digest": 1797287524,
 "last_run": {
-"boards": 4859,
-"duration_s": 359.6,
+"boards": 860,
+"duration_s": 186.5,
 "errors": {
-"0": 39,
-"429": 783
+"0": 47,
+"429": 265
 },
 "excluded_citizen_only": 0,
-"failed": 822,
+"failed": 312,
 "immediate": 0,
-"interns": 8061,
-"jobs": 181294,
+"interns": 2827,
+"jobs": 54863,
 "new_alerts": 1,
-"ok": 4037,
-"ran_at": "2026-12-14 17:32 ET",
-"throttled": 822,
+"ok": 548,
+"ran_at": "2026-12-14 17:41 ET",
+"throttled": 312,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 27270
+"top_ok": 357,
+"tracked_intern_postings": 27275
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10916,7 +10916,7 @@
 "walmart|apd automation corporate engineer": 1796920516,
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1797000433,
-"walmart|grad pharmacy pre wm": 1797275814,
+"walmart|grad pharmacy pre wm": 1797288075,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
 "walt disney|edit espn post": 1796951820,
