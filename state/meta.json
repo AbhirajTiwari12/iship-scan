@@ -5923,24 +5923,24 @@
 "fails_v": 2,
 "last_digest": 1797271226,
 "last_run": {
-"boards": 857,
-"duration_s": 191.4,
+"boards": 4856,
+"duration_s": 383.6,
 "errors": {
-"0": 52,
-"429": 259
+"0": 18,
+"429": 831
 },
 "excluded_citizen_only": 0,
-"failed": 311,
-"immediate": 0,
-"interns": 2827,
-"jobs": 54806,
-"new_alerts": 1,
-"ok": 546,
-"ran_at": "2026-12-14 13:36 ET",
-"throttled": 311,
+"failed": 849,
+"immediate": 2,
+"interns": 8016,
+"jobs": 180808,
+"new_alerts": 5,
+"ok": 4007,
+"ran_at": "2026-12-14 13:40 ET",
+"throttled": 849,
 "top_boards": 407,
-"top_ok": 359,
-"tracked_intern_postings": 27003
+"top_ok": 382,
+"tracked_intern_postings": 27014
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6001,6 +6001,7 @@
 "abb|environmental specialist": 1796742324,
 "abb|hse": 1796693761,
 "abb|operations project": 1796771705,
+"abb|quality": 1797273621,
 "abb|quotations support": 1796061002,
 "absci|ai antibody design research": 1796773230,
 "acadian ambulance|computer tech": 1796867566,
@@ -7034,6 +7035,7 @@
 "chubb|june nyc underwriting": 1796417369,
 "church of jesus christ of latter day saints|management product": 1796867566,
 "cibc|boston investment management manager mmip multi platform private wealth": 1796147598,
+"cibc|data reporting science": 1797273621,
 "cibc|engineer software": 1796081814,
 "cibc|engineering software": 1796320191,
 "cigna|accredo product": 1796740379,
@@ -7429,8 +7431,10 @@
 "eurofins|3 6 it month opportunity or": 1796137326,
 "eurofins|6 ai engineering month software": 1796733654,
 "eurofins|6 benefits compensation month": 1796633628,
+"eurofins|administration sample": 1797273621,
 "eurofins|chemistry development method validation": 1797271856,
 "eurofins|laboratory microbiology": 1797273046,
+"eurofins|sample storage": 1797273621,
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "eversource energy|artificial intelligence it security": 1796137326,
 "eversource energy|ct distribution engineering hybrid schedule": 1796166108,
@@ -8908,7 +8912,7 @@
 "moog|excellence operational": 1797266637,
 "moog|manufacturing": 1796154318,
 "moog|systems test": 1796951604,
-"morgan stanley|": 1797262665,
+"morgan stanley|": 1797273621,
 "morgan street|security": 1796867566,
 "morningstar|": 1796156081,
 "morningstar|design": 1796151949,
@@ -11030,5 +11034,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1106
+"sweep_n": 1107
 }
