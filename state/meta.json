@@ -5936,23 +5936,23 @@
 "last_digest": 1797217201,
 "last_run": {
 "boards": 850,
-"duration_s": 204.5,
+"duration_s": 202.5,
 "errors": {
-"0": 65,
-"429": 256
+"0": 35,
+"429": 242
 },
 "excluded_citizen_only": 0,
-"failed": 321,
+"failed": 277,
 "immediate": 0,
-"interns": 3045,
-"jobs": 54635,
+"interns": 3189,
+"jobs": 55910,
 "new_alerts": 0,
-"ok": 529,
-"ran_at": "2026-12-13 22:00 ET",
-"throttled": 321,
+"ok": 573,
+"ran_at": "2026-12-13 22:12 ET",
+"throttled": 277,
 "top_boards": 407,
-"top_ok": 341,
-"tracked_intern_postings": 26213
+"top_ok": 370,
+"tracked_intern_postings": 26214
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10840,5 +10840,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1041
+"sweep_n": 1042
 }
