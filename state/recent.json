@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Intern, Electrical Engineering",
-"company": "Moog",
-"posted_at": "2026-11-30 14:39 ET (first seen)",
-"link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering_R-26-21567",
-"detected_at": "2026-11-30 14:39 ET",
-"priority": "DIGEST",
-"group": 2,
-"tier": "C-",
-"category": "EE/ECE",
-"location": "Buffalo, NY",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 60,
-"source": "workday",
-"id": "wd:moog:moog_external_career_site:R-26-21567",
-"_ts": 1796067589
-},
-{
-"role_title": "Performance Improvement Intern",
-"company": "Crowe",
-"posted_at": "2026-11-30 14:39 ET (first seen)",
-"link": "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Nashville-TN-USA/Performance-Improvement-Intern_R-52426",
-"detected_at": "2026-11-30 14:39 ET",
-"priority": "DIGEST",
-"group": 2,
-"tier": "C-",
-"category": "General",
-"location": "Nashville TN USA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 55,
-"source": "workday",
-"id": "wd:crowe:external_careers:R-52426",
-"_ts": 1796067589
-},
-{
 "role_title": "Systems Engineer Intern - Summer 2027, Austin, TX",
 "company": "Visa",
 "posted_at": "2026-11-30 14:42 ET (first seen)",
@@ -101021,5 +100983,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893966",
 "_ts": 1797276982
+},
+{
+"role_title": "Landscape Architect Intern",
+"company": "Dewberry",
+"posted_at": "2026-12-14 14:39 ET (first seen)",
+"link": "https://careers-dewberry.icims.com/jobs/16253/landscape-architect-intern/job",
+"detected_at": "2026-12-14 14:39 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "US, MD-Lanham",
+"dc_area": "VA/MD",
+"eligibility": "OK",
+"level": "",
+"score": 39,
+"source": "icims",
+"id": "ic:careers-dewberry:16253",
+"_ts": 1797277194
 }
 ]
