@@ -5814,7 +5814,7 @@
 "ashby:limble": 49,
 "ashby:parabola-io": 26,
 "ashby:the-robotics-company": 44,
-"greenhouse:abnormalsecurity": 40,
+"greenhouse:abnormalsecurity": 41,
 "greenhouse:amca": 34,
 "greenhouse:apolloio": 47,
 "greenhouse:auctane": 46,
@@ -5921,24 +5921,24 @@
 "fails_v": 2,
 "last_digest": 1797276629,
 "last_run": {
-"boards": 5052,
-"duration_s": 471.1,
+"boards": 858,
+"duration_s": 190.2,
 "errors": {
-"404": 3,
-"429": 855
+"0": 43,
+"429": 245
 },
 "excluded_citizen_only": 0,
-"failed": 858,
+"failed": 288,
 "immediate": 2,
-"interns": 8491,
-"jobs": 185930,
-"new_alerts": 8,
-"ok": 4194,
-"ran_at": "2026-12-14 14:59 ET",
-"throttled": 855,
+"interns": 2875,
+"jobs": 55637,
+"new_alerts": 2,
+"ok": 570,
+"ran_at": "2026-12-14 15:17 ET",
+"throttled": 288,
 "top_boards": 407,
-"top_ok": 407,
-"tracked_intern_postings": 27125
+"top_ok": 374,
+"tracked_intern_postings": 27132
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6260,9 +6260,11 @@
 "analog devices|applications enterprise management": 1796750211,
 "analog devices|applications product": 1796242422,
 "analog devices|business development discovery garage robotics solution": 1796837756,
+"analog devices|design digital engineering": 1797279457,
 "analog devices|design engineer evaluation": 1796328680,
 "analog devices|design engineer verification": 1796918203,
 "analog devices|design engineering evaluation": 1797030741,
+"analog devices|design engineering verification": 1797279457,
 "analog devices|design jan june pcb": 1796693761,
 "analog devices|design pcb": 1796693761,
 "analog devices|development engineering process": 1796918203,
@@ -11067,5 +11069,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1112
+"sweep_n": 1113
 }
