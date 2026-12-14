@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 190,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 191,
 "ashby:context": 27,
 "ashby:cursor": 214,
 "ashby:lendable": 31,
@@ -5923,24 +5923,24 @@
 "last_digest": 1797276629,
 "last_run": {
 "boards": 859,
-"duration_s": 177.4,
+"duration_s": 197.2,
 "errors": {
-"0": 271,
+"0": 246,
 "404": 1,
-"429": 33
+"429": 77
 },
-"excluded_citizen_only": 1,
-"failed": 305,
+"excluded_citizen_only": 0,
+"failed": 324,
 "immediate": 1,
-"interns": 2295,
-"jobs": 53639,
+"interns": 2239,
+"jobs": 53003,
 "new_alerts": 1,
-"ok": 554,
-"ran_at": "2026-12-14 14:46 ET",
-"throttled": 304,
+"ok": 535,
+"ran_at": "2026-12-14 14:49 ET",
+"throttled": 323,
 "top_boards": 407,
-"top_ok": 398,
-"tracked_intern_postings": 27096
+"top_ok": 388,
+"tracked_intern_postings": 27097
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9353,6 +9353,7 @@
 "philips|acoustics bothell engineering ultrasound wa": 1796831534,
 "philips|adoption fi healthcare li non thesis": 1796657833,
 "philips|advanced engineer manufacturing mn plymouth": 1796082174,
+"philips|affairs minneapolis mn regulatory": 1797277762,
 "philips|all customer genders order": 1796343124,
 "philips|all fulfillment genders order": 1796343124,
 "philips|all genders planning site": 1796725941,

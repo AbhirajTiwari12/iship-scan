@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Data Engineer Intern (Summer 2027)",
-"company": "DraftKings",
-"posted_at": "2026-11-30 14:48 ET (first seen)",
-"link": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Engineer-Intern--Summer-2027-_JR15464",
-"detected_at": "2026-11-30 14:48 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "SWE",
-"location": "Boston, MA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 48,
-"source": "workday",
-"id": "wd:draftkings:Campus_Career_Portal:JR15464",
-"_ts": 1796068129
-},
-{
-"role_title": "IT Analyst Intern- SAP Incentive Management (Akron/Hybrid)",
-"company": "Signet Jewelers",
-"posted_at": "2026-11-30 14:48 ET (first seen)",
-"link": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/IT-Analyst-Intern--SAP-Incentive-Management--Akron-Hybrid-_REQ_84732",
-"detected_at": "2026-11-30 14:48 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "SWE",
-"location": "Support Center - Akron, OH",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 48,
-"source": "workday",
-"id": "wd:signetjewelers:SignetCorporateCareers:REQ_84732",
-"_ts": 1796068129
-},
-{
 "role_title": "Pharmacy Intern",
 "company": "Loblaw Companies",
 "posted_at": "2026-11-30 14:51 ET (first seen)",
@@ -101002,5 +100964,24 @@
 "source": "workday",
 "id": "wd:micron:External:JR113627",
 "_ts": 1797277581
+},
+{
+"role_title": "Intern - Regulatory Affairs - Minneapolis, MN – Summer 2027",
+"company": "Philips",
+"posted_at": "2026-12-14 14:49 ET (first seen)",
+"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Regulatory-Affairs---Minneapolis--MN---Summer-2027_592496",
+"detected_at": "2026-12-14 14:49 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Plymouth, Minnesota, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:philips:jobs-and-careers:592496",
+"_ts": 1797277762
 }
 ]
