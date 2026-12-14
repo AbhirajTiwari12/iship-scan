@@ -5921,23 +5921,23 @@
 "last_digest": 1797287524,
 "last_run": {
 "boards": 860,
-"duration_s": 181.1,
+"duration_s": 183.7,
 "errors": {
-"0": 70,
-"429": 265
+"0": 68,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 335,
+"failed": 340,
 "immediate": 0,
-"interns": 2870,
-"jobs": 54218,
+"interns": 2818,
+"jobs": 53795,
 "new_alerts": 1,
-"ok": 525,
-"ran_at": "2026-12-14 18:40 ET",
-"throttled": 335,
+"ok": 520,
+"ran_at": "2026-12-14 18:43 ET",
+"throttled": 340,
 "top_boards": 407,
 "top_ok": 344,
-"tracked_intern_postings": 27370
+"tracked_intern_postings": 27378
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7211,6 +7211,7 @@
 "costar|product": 1796661254,
 "costar|product richmond va": 1796661864,
 "costco|costco digital payment services": 1797291452,
+"costco|digital payment services": 1797291837,
 "cotiviti|analyst solutions technology temporary": 1796917355,
 "cowboy space|engineering software": 1796840811,
 "cranecompany|engineer software": 1796693761,
