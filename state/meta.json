@@ -5919,27 +5919,26 @@
 "workday:visa|wd5|visa_talent_portal": 6
 },
 "fails_v": 2,
-"last_digest": 1797276629,
+"last_digest": 1797282139,
 "last_run": {
-"boards": 5050,
-"duration_s": 352.8,
+"boards": 859,
+"duration_s": 199.7,
 "errors": {
-"0": 32,
-"404": 1,
-"429": 992
+"0": 37,
+"429": 250
 },
-"excluded_citizen_only": 1,
-"failed": 1025,
+"excluded_citizen_only": 0,
+"failed": 287,
 "immediate": 1,
-"interns": 8078,
-"jobs": 181199,
-"new_alerts": 2,
-"ok": 4025,
-"ran_at": "2026-12-14 15:56 ET",
-"throttled": 1024,
+"interns": 2963,
+"jobs": 55554,
+"new_alerts": 1,
+"ok": 572,
+"ran_at": "2026-12-14 16:02 ET",
+"throttled": 287,
 "top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 27175
+"top_ok": 373,
+"tracked_intern_postings": 27182
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9881,6 +9880,7 @@
 "rtx|engineering mechanical onsite": 1796318833,
 "rtx|engineering onsite operations specialist": 1796693761,
 "rtx|engineering onsite systems": 1796235446,
+"rtx|engineering plant": 1797282139,
 "rtx|engineering quality": 1796229344,
 "rtx|engineering software": 1796147598,
 "rtx|execution manufacturing mes system": 1796943156,
