@@ -5818,13 +5818,13 @@
 "greenhouse:amca": 30,
 "greenhouse:apolloio": 47,
 "greenhouse:auctane": 42,
-"greenhouse:cribl": 33,
+"greenhouse:cribl": 34,
 "greenhouse:drivewealth": 19,
 "greenhouse:hankooktireamericacorp": 39,
 "greenhouse:lucidbots": 38,
 "greenhouse:qgenda": 26,
 "greenhouse:shein": 52,
-"greenhouse:udemy": 192,
+"greenhouse:udemy": 195,
 "greenhouse:xai": 208,
 "lever:3pillarglobal": 22,
 "lever:gravie": 18,
@@ -5936,24 +5936,24 @@
 "last_digest": 1797217201,
 "last_run": {
 "boards": 851,
-"duration_s": 210.0,
+"duration_s": 203.0,
 "errors": {
-"0": 44,
+"0": 37,
 "404": 1,
-"429": 239
+"429": 256
 },
 "excluded_citizen_only": 0,
-"failed": 284,
-"immediate": 1,
-"interns": 3150,
-"jobs": 55643,
-"new_alerts": 1,
-"ok": 567,
-"ran_at": "2026-12-13 23:31 ET",
-"throttled": 283,
+"failed": 294,
+"immediate": 0,
+"interns": 3047,
+"jobs": 55626,
+"new_alerts": 0,
+"ok": 557,
+"ran_at": "2026-12-13 23:43 ET",
+"throttled": 293,
 "top_boards": 408,
 "top_ok": 369,
-"tracked_intern_postings": 26226
+"tracked_intern_postings": 26227
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10842,5 +10842,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1047
+"sweep_n": 1048
 }
