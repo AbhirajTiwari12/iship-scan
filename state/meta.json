@@ -5928,25 +5928,24 @@
 "fails_v": 2,
 "last_digest": 1797260475,
 "last_run": {
-"boards": 4857,
-"duration_s": 381.3,
+"boards": 857,
+"duration_s": 204.4,
 "errors": {
-"0": 27,
-"404": 1,
-"429": 828
+"0": 89,
+"429": 218
 },
 "excluded_citizen_only": 0,
-"failed": 856,
+"failed": 307,
 "immediate": 0,
-"interns": 8118,
-"jobs": 181472,
-"new_alerts": 5,
-"ok": 4001,
-"ran_at": "2026-12-14 10:50 ET",
-"throttled": 855,
+"interns": 2812,
+"jobs": 54393,
+"new_alerts": 1,
+"ok": 550,
+"ran_at": "2026-12-14 10:57 ET",
+"throttled": 307,
 "top_boards": 407,
-"top_ok": 373,
-"tracked_intern_postings": 26531
+"top_ok": 369,
+"tracked_intern_postings": 26533
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7637,6 +7636,7 @@
 "genentech|multiple teams": 1796859104,
 "genentech|oncology research": 1796934458,
 "generac|ai engineering": 1796755377,
+"generac|consumer coordinator experience program": 1797263831,
 "generac|engineering operations": 1797019120,
 "general atlantic|analyst class wavebreak": 1796073584,
 "general atomics|development research": 1796226271,
