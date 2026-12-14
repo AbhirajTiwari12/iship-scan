@@ -5817,7 +5817,7 @@
 "greenhouse:abnormalsecurity": 40,
 "greenhouse:amca": 34,
 "greenhouse:apolloio": 47,
-"greenhouse:auctane": 43,
+"greenhouse:auctane": 44,
 "greenhouse:cribl": 35,
 "greenhouse:drivewealth": 19,
 "greenhouse:hankooktireamericacorp": 39,
@@ -5933,24 +5933,25 @@
 "fails_v": 2,
 "last_digest": 1797217201,
 "last_run": {
-"boards": 852,
-"duration_s": 197.8,
+"boards": 4853,
+"duration_s": 286.4,
 "errors": {
-"0": 37,
-"429": 249
+"0": 27,
+"404": 1,
+"429": 839
 },
 "excluded_citizen_only": 0,
-"failed": 286,
+"failed": 867,
 "immediate": 0,
-"interns": 3039,
-"jobs": 55787,
-"new_alerts": 0,
-"ok": 566,
-"ran_at": "2026-12-14 02:09 ET",
-"throttled": 286,
+"interns": 8268,
+"jobs": 181695,
+"new_alerts": 1,
+"ok": 3986,
+"ran_at": "2026-12-14 02:13 ET",
+"throttled": 866,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 26274
+"top_ok": 369,
+"tracked_intern_postings": 26275
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7265,6 +7266,7 @@
 "dow chemical|administration college consumer local solutions": 1796739936,
 "dow chemical|college data infrastructure local mapping michigan operations quality": 1796319553,
 "dow chemical|college development local research": 1796412796,
+"dp world|analytics business pmo": 1797232404,
 "dp world|contracts sourcing strategic": 1796817773,
 "draftkings|data engineer": 1796068129,
 "draper|a fp": 1796411404,
@@ -10846,5 +10848,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1058
+"sweep_n": 1059
 }
