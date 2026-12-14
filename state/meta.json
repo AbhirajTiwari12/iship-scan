@@ -5929,23 +5929,23 @@
 "last_digest": 1797260475,
 "last_run": {
 "boards": 857,
-"duration_s": 194.7,
+"duration_s": 197.3,
 "errors": {
-"0": 231,
-"429": 92
+"0": 38,
+"429": 244
 },
-"excluded_citizen_only": 1,
-"failed": 323,
-"immediate": 0,
-"interns": 2209,
-"jobs": 53081,
-"new_alerts": 0,
-"ok": 534,
-"ran_at": "2026-12-14 10:27 ET",
-"throttled": 323,
+"excluded_citizen_only": 0,
+"failed": 282,
+"immediate": 1,
+"interns": 2928,
+"jobs": 55917,
+"new_alerts": 1,
+"ok": 575,
+"ran_at": "2026-12-14 10:31 ET",
+"throttled": 282,
 "top_boards": 407,
-"top_ok": 379,
-"tracked_intern_postings": 26474
+"top_ok": 374,
+"tracked_intern_postings": 26481
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6026,6 +6026,7 @@
 "aecom|aecom construction hunt": 1796919368,
 "aecom|aecom construction tishman": 1796079625,
 "aecom|aecom coral engineering event fl gables hiring with": 1796767295,
+"aecom|calpoly design la metro": 1797262268,
 "aecom|civil engineering": 1797020741,
 "aecom|civil engineering ii": 1796315922,
 "aecom|civil engineering remediation": 1796238325,
