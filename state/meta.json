@@ -5815,9 +5815,9 @@
 "ashby:parabola-io": 22,
 "ashby:the-robotics-company": 44,
 "greenhouse:abnormalsecurity": 40,
-"greenhouse:amca": 33,
+"greenhouse:amca": 34,
 "greenhouse:apolloio": 47,
-"greenhouse:auctane": 42,
+"greenhouse:auctane": 43,
 "greenhouse:cribl": 35,
 "greenhouse:drivewealth": 19,
 "greenhouse:hankooktireamericacorp": 39,
@@ -5839,7 +5839,6 @@
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:bakerhughes|wd5|BakerHughes": 6,
 "workday:bcbsnj|wd5|hc": 1,
-"workday:biibhr|wd3|external": 6,
 "workday:boarshead|wd1|BHC": 7,
 "workday:boeing|wd1|EXTERNAL_CAREERS": 7,
 "workday:brookfield|wd5|brookfieldprivate": 1,
@@ -5934,24 +5933,25 @@
 "fails_v": 2,
 "last_digest": 1797217201,
 "last_run": {
-"boards": 858,
-"duration_s": 196.1,
+"boards": 5045,
+"duration_s": 337.7,
 "errors": {
-"0": 49,
-"429": 254
+"0": 31,
+"404": 1,
+"429": 958
 },
 "excluded_citizen_only": 0,
-"failed": 303,
-"immediate": 0,
-"interns": 3003,
-"jobs": 55352,
-"new_alerts": 0,
-"ok": 555,
-"ran_at": "2026-12-14 01:42 ET",
-"throttled": 303,
+"failed": 990,
+"immediate": 2,
+"interns": 8368,
+"jobs": 183039,
+"new_alerts": 3,
+"ok": 4055,
+"ran_at": "2026-12-14 02:04 ET",
+"throttled": 989,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 26267
+"top_ok": 365,
+"tracked_intern_postings": 26274
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7406,7 +7406,7 @@
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|apprentice b class driver": 1796201448,
 "fedex freight|apprentice city driver": 1797224679,
-"fedex freight|apprentice driver road": 1797228258,
+"fedex freight|apprentice driver road": 1797231851,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|corporate services support undergraduate": 1796937563,
 "fidelity investments|data development quantitative science": 1796318833,
@@ -8488,6 +8488,7 @@
 "m3 insurance|cybersecurity m3": 1797217009,
 "madison realty|analytics business": 1796745706,
 "maersk|analytics insights": 1796693761,
+"magna|": 1797231851,
 "magna|ai business improvement process": 1796853458,
 "magna|ai learning machine student vision": 1796159980,
 "magna|engineer quality": 1796853876,
@@ -9205,6 +9206,7 @@
 "philips|costa development philips program rica software": 1796669883,
 "philips|costa electromechanical engineering mechatronics philips program rica": 1796668672,
 "philips|costa philips program rica": 1796695995,
+"philips|engineer software": 1797231851,
 "philips|engineering january june murrysville pa procurement": 1796147996,
 "philips|engineering manufacturing": 1797021805,
 "philips|engineering manufacturing support": 1796695995,
@@ -10845,5 +10847,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1056
+"sweep_n": 1058
 }
