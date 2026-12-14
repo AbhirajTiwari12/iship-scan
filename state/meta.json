@@ -5923,24 +5923,24 @@
 "fails_v": 2,
 "last_digest": 1797271226,
 "last_run": {
-"boards": 4856,
-"duration_s": 383.6,
+"boards": 857,
+"duration_s": 230.5,
 "errors": {
-"0": 18,
-"429": 831
+"0": 143,
+"429": 134
 },
 "excluded_citizen_only": 0,
-"failed": 849,
+"failed": 277,
 "immediate": 2,
-"interns": 8016,
-"jobs": 180808,
-"new_alerts": 5,
-"ok": 4007,
-"ran_at": "2026-12-14 13:40 ET",
-"throttled": 849,
+"interns": 2908,
+"jobs": 56019,
+"new_alerts": 2,
+"ok": 580,
+"ran_at": "2026-12-14 13:46 ET",
+"throttled": 277,
 "top_boards": 407,
-"top_ok": 382,
-"tracked_intern_postings": 27014
+"top_ok": 384,
+"tracked_intern_postings": 27017
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8116,6 +8116,7 @@
 "intel|development gpu software student worker": 1796305887,
 "intel|electrical validation": 1796659820,
 "intel|eng software solutions": 1796376761,
+"intel|engineer software undergraduate": 1797274009,
 "intel|engineering fabrication ocotillo process technology undergraduate": 1796203197,
 "intel|engineering industrial manufacturing": 1796058959,
 "intel|engineering kernel linux": 1796305887,
@@ -9904,6 +9905,7 @@
 "samsung|ai engineer generative software": 1796708257,
 "samsung|ai engineering storage systems": 1796171972,
 "samsung|computational designer": 1796867566,
+"samsung|marketing mobile networks strategy": 1797274009,
 "sandia national laboratories|cyber initiatives security undergraduate": 1795995225,
 "sanofi|3 4 ai data months science to": 1797263446,
 "sanofi|4 communication digital events months": 1797004886,

@@ -1,24 +1,5 @@
 [
 {
-"role_title": "HPC/AI System Admin HW/SW Service Engineer Intern",
-"company": "Hewlett Packard Enterprise",
-"posted_at": "2026-11-30 13:45 ET (first seen)",
-"link": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/All-Tennessee-United-States-of-America/HPC-AI-System-Admin-HW-SW-Service-Engineer-Intern_1213404",
-"detected_at": "2026-11-30 13:45 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "AI/ML",
-"location": "All, Tennessee, United States of America",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:hpe:jobsathpe:1213404",
-"_ts": 1796064326
-},
-{
 "role_title": "System Validation Engineering Intern",
 "company": "Rambus",
 "posted_at": "2026-11-30 13:54 ET (first seen)",
@@ -101097,5 +101078,43 @@
 "source": "smartrecruiters",
 "id": "sr:Eurofins:744000167017569",
 "_ts": 1797273621
+},
+{
+"role_title": "Software Engineer Undergraduate Intern",
+"company": "Intel",
+"posted_at": "2026-12-14 13:46 ET (first seen)",
+"link": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Engineer-Undergraduate-Intern_JR0290009",
+"detected_at": "2026-12-14 13:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "US, Oregon, Hillsboro",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:intel:External:JR0290009",
+"_ts": 1797274009
+},
+{
+"role_title": "Mobile Networks Marketing & Strategy Intern",
+"company": "Samsung",
+"posted_at": "2026-12-14 13:46 ET (first seen)",
+"link": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Mobile-Networks-Marketing---Strategy-Intern_R122864",
+"detected_at": "2026-12-14 13:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "6625 Excellence Way, Plano, TX, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:sec:Samsung_Careers:R122864",
+"_ts": 1797274009
 }
 ]
