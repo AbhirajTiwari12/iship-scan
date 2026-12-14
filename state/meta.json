@@ -5810,7 +5810,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 179,
 "ashby:context": 23,
 "ashby:cursor": 214,
-"ashby:lendable": 28,
+"ashby:lendable": 29,
 "ashby:limble": 44,
 "ashby:parabola-io": 26,
 "ashby:the-robotics-company": 44,
@@ -5819,11 +5819,11 @@
 "greenhouse:apolloio": 47,
 "greenhouse:auctane": 46,
 "greenhouse:cribl": 35,
-"greenhouse:drivewealth": 20,
+"greenhouse:drivewealth": 21,
 "greenhouse:hankooktireamericacorp": 43,
 "greenhouse:lucidbots": 42,
 "greenhouse:qgenda": 26,
-"greenhouse:shein": 53,
+"greenhouse:shein": 54,
 "greenhouse:udemy": 199,
 "greenhouse:workstream": 6,
 "greenhouse:xai": 223,
@@ -5923,24 +5923,25 @@
 "fails_v": 2,
 "last_digest": 1797265945,
 "last_run": {
-"boards": 856,
-"duration_s": 138.8,
+"boards": 4858,
+"duration_s": 322.2,
 "errors": {
-"403": 1,
-"429": 24
+"0": 32,
+"404": 3,
+"429": 858
 },
 "excluded_citizen_only": 0,
-"failed": 25,
+"failed": 893,
 "immediate": 0,
-"interns": 3491,
-"jobs": 64865,
-"new_alerts": 0,
-"ok": 831,
-"ran_at": "2026-12-14 12:11 ET",
-"throttled": 24,
+"interns": 8124,
+"jobs": 179967,
+"new_alerts": 2,
+"ok": 3965,
+"ran_at": "2026-12-14 12:15 ET",
+"throttled": 890,
 "top_boards": 407,
-"top_ok": 406,
-"tracked_intern_postings": 26930
+"top_ok": 363,
+"tracked_intern_postings": 26932
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6220,6 +6221,7 @@
 "american institutes for research|apprenticeship assistance based consultant learning technical work": 1797006133,
 "american university|assistant data oma program student": 1796832070,
 "americo were in this for life|cybersecurity": 1796586270,
+"ames construction|civil construction heavy program": 1797268503,
 "ames construction|engineering": 1796415094,
 "ametek|02745 bedford engineering ma new": 1796210988,
 "ametek|02891 engineering ri westerly": 1796445192,
@@ -8322,6 +8324,7 @@
 "kleinfelder|engineering wastewater water": 1796395999,
 "kleinfelder|resources water": 1796316126,
 "kleinfelder|wastewater water": 1797264624,
+"klick|analyst associate": 1797268503,
 "klick|coordinator people practices": 1796917355,
 "koch industries|digital molex": 1796180967,
 "koch industries|engineer software": 1797163981,
@@ -11003,5 +11006,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1100
+"sweep_n": 1101
 }
