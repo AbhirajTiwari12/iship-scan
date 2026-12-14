@@ -101078,5 +101078,24 @@
 "source": "workday",
 "id": "wd:cityofburlington:cob:JR0000001106",
 "_ts": 1797255900
+},
+{
+"role_title": "Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-14 08:56 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-OH-HOLLAND-03445-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2737341",
+"detected_at": "2026-12-14 08:56 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "(USA) OH HOLLAND 03445 WM SUPERCENTER",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2737341",
+"_ts": 1797256605
 }
 ]

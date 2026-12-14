@@ -5882,7 +5882,7 @@
 "workday:lendingclub|wd1|external": 34,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 26,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 27,
 "workday:medtronic|wd1|redeploymentmedtroniccareers": 6,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
@@ -5928,24 +5928,25 @@
 "fails_v": 2,
 "last_digest": 1797255117,
 "last_run": {
-"boards": 857,
-"duration_s": 194.1,
+"boards": 4858,
+"duration_s": 349.2,
 "errors": {
-"0": 73,
-"429": 258
+"0": 51,
+"403": 1,
+"429": 858
 },
 "excluded_citizen_only": 0,
-"failed": 331,
+"failed": 910,
 "immediate": 0,
-"interns": 2873,
-"jobs": 54357,
-"new_alerts": 0,
-"ok": 526,
-"ran_at": "2026-12-14 08:53 ET",
-"throttled": 331,
+"interns": 8051,
+"jobs": 180365,
+"new_alerts": 1,
+"ok": 3948,
+"ran_at": "2026-12-14 08:56 ET",
+"throttled": 909,
 "top_boards": 407,
-"top_ok": 343,
-"tracked_intern_postings": 26398
+"top_ok": 345,
+"tracked_intern_postings": 26399
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10672,7 +10673,7 @@
 "walmart|apd automation corporate engineer": 1796920516,
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1797000433,
-"walmart|grad pharmacy pre wm": 1797189977,
+"walmart|grad pharmacy pre wm": 1797256605,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
 "walt disney|edit espn post": 1796951820,
@@ -10861,5 +10862,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1086
+"sweep_n": 1087
 }
