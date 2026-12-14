@@ -100660,5 +100660,43 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2736728",
 "_ts": 1797258626
+},
+{
+"role_title": "Driver Apprentice-City",
+"company": "FedEx Freight",
+"posted_at": "2026-12-14 09:43 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFROARoanoke/Driver-Apprentice-City_RC5806",
+"detected_at": "2026-12-14 09:43 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFROA/Roanoke",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC5806",
+"_ts": 1797259389
+},
+{
+"role_title": "Intern - Regulatory Affairs",
+"company": "New York ISO",
+"posted_at": "2026-12-14 09:30 ET",
+"link": "https://job-boards.greenhouse.io/nyisointernships/jobs/5325994007",
+"detected_at": "2026-12-14 09:43 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Rensselaer, New York, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "greenhouse",
+"id": "gh:nyisointernships:5325994007",
+"_ts": 1797259389
 }
 ]
