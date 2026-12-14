@@ -101135,5 +101135,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/lever-pivotal-29781cde-7907-45fa-91d2-5e48518ebfdd",
 "_ts": 1797275209
+},
+{
+"role_title": "2027 Summer - Client Advisor Student Intern, Laval",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-14 14:10 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/LAVAL-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern--Laval_R-0000194956-1",
+"detected_at": "2026-12-14 14:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:rbc:RBCEARLYTALENT1:R-0000194956",
+"_ts": 1797275437
+},
+{
+"role_title": "2027 Summer - Client Advisor Student Intern",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-14 14:10 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/KIRKLAND-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000194944-1",
+"detected_at": "2026-12-14 14:10 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:rbc:RBCEARLYTALENT1:R-0000194944",
+"_ts": 1797275437
 }
 ]

@@ -5807,11 +5807,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 181,
-"ashby:context": 24,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 182,
+"ashby:context": 25,
 "ashby:cursor": 214,
 "ashby:lendable": 31,
-"ashby:limble": 45,
+"ashby:limble": 46,
 "ashby:parabola-io": 26,
 "ashby:the-robotics-company": 44,
 "greenhouse:abnormalsecurity": 40,
@@ -5923,25 +5923,25 @@
 "fails_v": 2,
 "last_digest": 1797271226,
 "last_run": {
-"boards": 859,
-"duration_s": 211.5,
+"boards": 4860,
+"duration_s": 373.2,
 "errors": {
-"0": 43,
-"404": 1,
-"429": 248
+"0": 26,
+"404": 3,
+"429": 854
 },
 "excluded_citizen_only": 0,
-"failed": 292,
-"immediate": 7,
-"interns": 2916,
-"jobs": 55386,
-"new_alerts": 12,
-"ok": 567,
-"ran_at": "2026-12-14 14:06 ET",
-"throttled": 291,
+"failed": 883,
+"immediate": 2,
+"interns": 8120,
+"jobs": 180719,
+"new_alerts": 2,
+"ok": 3977,
+"ran_at": "2026-12-14 14:10 ET",
+"throttled": 880,
 "top_boards": 407,
-"top_ok": 373,
-"tracked_intern_postings": 27049
+"top_ok": 374,
+"tracked_intern_postings": 27057
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9790,6 +9790,8 @@
 "royal bank of canada|advisor banking client ontario personal south student western": 1796874879,
 "royal bank of canada|advisor banking client personal saskatchewan": 1796878232,
 "royal bank of canada|advisor banking client personal student": 1797224679,
+"royal bank of canada|advisor client laval student": 1797275437,
+"royal bank of canada|advisor client student": 1797275437,
 "royal bank of canada|banking north ontario personal western": 1796878232,
 "royal bank of canada|banking operations pco personal": 1797224679,
 "royal bank of canada|british columbia indigenous student": 1796060659,
@@ -11053,5 +11055,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1108
+"sweep_n": 1109
 }
