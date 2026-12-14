@@ -5826,7 +5826,7 @@
 "greenhouse:shein": 52,
 "greenhouse:udemy": 199,
 "greenhouse:workstream": 6,
-"greenhouse:xai": 208,
+"greenhouse:xai": 213,
 "lever:3pillarglobal": 22,
 "lever:gravie": 22,
 "lever:zushealth": 6,
@@ -5928,25 +5928,25 @@
 "fails_v": 2,
 "last_digest": 1797255117,
 "last_run": {
-"boards": 4858,
-"duration_s": 349.2,
+"boards": 5049,
+"duration_s": 320.8,
 "errors": {
-"0": 51,
-"403": 1,
-"429": 858
+"0": 28,
+"404": 1,
+"429": 995
 },
 "excluded_citizen_only": 0,
-"failed": 910,
+"failed": 1024,
 "immediate": 0,
-"interns": 8051,
-"jobs": 180365,
-"new_alerts": 1,
-"ok": 3948,
-"ran_at": "2026-12-14 08:56 ET",
-"throttled": 909,
-"top_boards": 407,
-"top_ok": 345,
-"tracked_intern_postings": 26399
+"interns": 8194,
+"jobs": 182142,
+"new_alerts": 2,
+"ok": 4025,
+"ran_at": "2026-12-14 09:15 ET",
+"throttled": 1023,
+"top_boards": 408,
+"top_ok": 369,
+"tracked_intern_postings": 26407
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9783,6 +9783,7 @@
 "sanofi|analytics digital excellence operational": 1796834252,
 "sanofi|calibration metrology": 1796297305,
 "sanofi|cambridge consumer design experience ma product": 1797008355,
+"sanofi|cambridge large ma molecule research": 1797257736,
 "sanofi|ds manufacturing pa swiftwater": 1796135632,
 "sanofi|engineering pa process swiftwater": 1796749232,
 "sanofi|factory pa smart swiftwater": 1796145976,
@@ -9934,6 +9935,7 @@
 "sk hynix memory solution|design ecc engineering": 1796309775,
 "sk hynix|design ecc engineering": 1796259186,
 "skanska|": 1796938278,
+"skanska|26 27 civil heavy infrastructure": 1797257736,
 "skanska|data": 1796430963,
 "skf|engineering product": 1796867566,
 "skidmore owings and merrill|architecture": 1796305108,
@@ -10862,5 +10864,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1087
+"sweep_n": 1088
 }
