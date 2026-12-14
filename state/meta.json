@@ -5921,24 +5921,24 @@
 "fails_v": 2,
 "last_digest": 1797282139,
 "last_run": {
-"boards": 859,
-"duration_s": 190.9,
+"boards": 5050,
+"duration_s": 377.1,
 "errors": {
-"0": 52,
-"429": 264
+"0": 40,
+"429": 991
 },
-"excluded_citizen_only": 0,
-"failed": 316,
+"excluded_citizen_only": 1,
+"failed": 1031,
 "immediate": 0,
-"interns": 2827,
-"jobs": 54667,
-"new_alerts": 1,
-"ok": 543,
-"ran_at": "2026-12-14 16:22 ET",
-"throttled": 316,
+"interns": 8068,
+"jobs": 181120,
+"new_alerts": 4,
+"ok": 4019,
+"ran_at": "2026-12-14 16:25 ET",
+"throttled": 1031,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 27201
+"top_ok": 357,
+"tracked_intern_postings": 27208
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6253,6 +6253,7 @@
 "amgen|global health impact inclusive undergrad": 1796844149,
 "amh|field services": 1796749232,
 "amneal new jersey|49 control design engineering equipment pw troubleshooting": 1796963518,
+"amperesand|engineering quality": 1797283516,
 "analog devices|advanced engineer mechanical robotics": 1796743347,
 "analog devices|ai intelligence ml phd physical research": 1797275814,
 "analog devices|analog design engineer": 1796340908,
@@ -7454,11 +7455,12 @@
 "eurofins|6 ai engineering month software": 1796733654,
 "eurofins|6 benefits compensation month": 1796633628,
 "eurofins|administration sample": 1797273621,
-"eurofins|biosafety": 1797281781,
+"eurofins|biosafety": 1797283516,
 "eurofins|chemistry": 1797280059,
 "eurofins|chemistry development method validation": 1797271856,
 "eurofins|laboratory microbiology": 1797273046,
 "eurofins|sample storage": 1797273621,
+"eurofins|stability": 1797283516,
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "eversource energy|artificial intelligence it security": 1796137326,
 "eversource energy|ct distribution engineering hybrid schedule": 1796166108,
@@ -10000,7 +10002,7 @@
 "sargent and lundy|cad drafter nuclear": 1796075264,
 "sargent and lundy|controls engineering instrumentation nuclear": 1796048238,
 "sargent and lundy|design energy group industrial mechanical": 1796739936,
-"sargent and lundy|distribution engineer grid transmission": 1796063947,
+"sargent and lundy|distribution engineer grid transmission": 1797283516,
 "sargent and lundy|electrical engineering nuclear": 1796048238,
 "sargent and lundy|energy engineer group industrial structural": 1796856583,
 "sargent and lundy|engineer grid line transmission": 1796048238,
@@ -10999,6 +11001,7 @@
 "wsp|civil engineering": 1797004886,
 "wsp|construction engineering": 1796424894,
 "wsp|ecology restoration": 1796328680,
+"wsp|electrical engineering": 1797283516,
 "wsp|electrical engineering substation": 1796932740,
 "wsp|engineering geotechnical": 1796660044,
 "wsp|engineering mechanical": 1796660044,
@@ -11095,5 +11098,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1117
+"sweep_n": 1118
 }
