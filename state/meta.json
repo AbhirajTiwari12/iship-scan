@@ -5928,24 +5928,24 @@
 "fails_v": 2,
 "last_digest": 1797260475,
 "last_run": {
-"boards": 855,
-"duration_s": 205.1,
+"boards": 5046,
+"duration_s": 452.2,
 "errors": {
-"0": 63,
-"429": 254
+"0": 18,
+"429": 926
 },
-"excluded_citizen_only": 0,
-"failed": 317,
-"immediate": 1,
-"interns": 2868,
-"jobs": 54657,
-"new_alerts": 5,
-"ok": 538,
-"ran_at": "2026-12-14 11:06 ET",
-"throttled": 317,
+"excluded_citizen_only": 1,
+"failed": 944,
+"immediate": 2,
+"interns": 8376,
+"jobs": 183801,
+"new_alerts": 4,
+"ok": 4102,
+"ran_at": "2026-12-14 11:10 ET",
+"throttled": 944,
 "top_boards": 407,
-"top_ok": 356,
-"tracked_intern_postings": 26546
+"top_ok": 386,
+"tracked_intern_postings": 26570
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8260,6 +8260,7 @@
 "kla|engineer field service": 1796281100,
 "kla|engineer software": 1797025379,
 "kla|engineer system": 1796859104,
+"kla|engineering": 1797264624,
 "kla|engineering mechanical": 1796055578,
 "kla|engineering quality software": 1796077993,
 "kla|engineering software": 1796492340,
@@ -8271,6 +8272,7 @@
 "kla|research scientist": 1796141278,
 "kleinfelder|engineering wastewater water": 1796395999,
 "kleinfelder|resources water": 1796316126,
+"kleinfelder|wastewater water": 1797264624,
 "klick|coordinator people practices": 1796917355,
 "koch industries|digital molex": 1796180967,
 "koch industries|engineer software": 1797163981,
@@ -8807,6 +8809,7 @@
 "moloco|engineer software": 1796156081,
 "mom s meals|coordinator project": 1796314932,
 "momentive|development hardcoat research": 1796056686,
+"momentive|management product": 1797264624,
 "mongodb|ai nyc people transformation": 1796738192,
 "monolithic power systems|applications engineer field": 1797013347,
 "monolithic power systems|engineer marketing product": 1796085611,
@@ -9664,6 +9667,7 @@
 "royal bank of canada|12 8 developer months operations opportunities software student technology": 1797225872,
 "royal bank of canada|4 8 automation engineering months operations opportunities quality student technology": 1796930457,
 "royal bank of canada|4 8 borealis engineer learning machine months opportunities rbc software student": 1797225872,
+"royal bank of canada|4 analyst capital coo group markets months": 1797264624,
 "royal bank of canada|4 business months operations opportunities student support technology": 1797225872,
 "royal bank of canada|advisor banking client greater personal region student vancouver": 1796861665,
 "royal bank of canada|advisor banking client manitoba personal": 1796878232,
@@ -10035,7 +10039,7 @@
 "snorkel ai|benchmarks open red research team": 1796088735,
 "snorkel ai|research": 1796178661,
 "snorkel ai|research rl": 1796169894,
-"socotec|construction engineering materials technician": 1797025061,
+"socotec|construction engineering materials technician": 1797264624,
 "solar turbines|engineering": 1796411618,
 "solidigm|ai engineer software": 1796314932,
 "solidigm|competitive intelligence undergraduate": 1796161077,
@@ -10904,5 +10908,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1095
+"sweep_n": 1096
 }
