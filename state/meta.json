@@ -5877,7 +5877,6 @@
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 27,
-"workday:medtronic|wd1|redeploymentmedtroniccareers": 6,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:morningstar|wd5|Morningstar": 12,
@@ -5922,23 +5921,23 @@
 "last_digest": 1797282139,
 "last_run": {
 "boards": 859,
-"duration_s": 182.7,
+"duration_s": 189.5,
 "errors": {
-"0": 275,
-"429": 73
+"0": 50,
+"429": 245
 },
 "excluded_citizen_only": 0,
-"failed": 348,
-"immediate": 3,
-"interns": 2143,
-"jobs": 51970,
-"new_alerts": 3,
-"ok": 511,
-"ran_at": "2026-12-14 16:44 ET",
-"throttled": 348,
+"failed": 295,
+"immediate": 1,
+"interns": 2905,
+"jobs": 55403,
+"new_alerts": 1,
+"ok": 564,
+"ran_at": "2026-12-14 16:51 ET",
+"throttled": 295,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 27231
+"top_ok": 371,
+"tracked_intern_postings": 27234
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8855,6 +8854,7 @@
 "micron|dram pi": 1796244098,
 "micron|engineer hbm verification": 1796122194,
 "micron|engineer it software": 1796343736,
+"microsoft|accelerator data pathfinding research": 1797285068,
 "microsoft|account management": 1796388455,
 "microsoft|agility crypto hardware research root trust": 1796177219,
 "microsoft|ai architecture modeling performance research system": 1796424156,
