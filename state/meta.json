@@ -5821,7 +5821,7 @@
 "greenhouse:cribl": 35,
 "greenhouse:drivewealth": 19,
 "greenhouse:hankooktireamericacorp": 43,
-"greenhouse:lucidbots": 40,
+"greenhouse:lucidbots": 41,
 "greenhouse:qgenda": 26,
 "greenhouse:shein": 52,
 "greenhouse:udemy": 199,
@@ -5928,24 +5928,25 @@
 "fails_v": 2,
 "last_digest": 1797260475,
 "last_run": {
-"boards": 857,
-"duration_s": 202.4,
+"boards": 5049,
+"duration_s": 352.0,
 "errors": {
-"0": 61,
-"429": 252
+"0": 36,
+"404": 1,
+"429": 991
 },
 "excluded_citizen_only": 0,
-"failed": 313,
-"immediate": 2,
-"interns": 2915,
-"jobs": 54850,
-"new_alerts": 11,
-"ok": 544,
-"ran_at": "2026-12-14 10:37 ET",
-"throttled": 313,
+"failed": 1028,
+"immediate": 0,
+"interns": 8217,
+"jobs": 181733,
+"new_alerts": 5,
+"ok": 4021,
+"ran_at": "2026-12-14 10:41 ET",
+"throttled": 1027,
 "top_boards": 407,
-"top_ok": 356,
-"tracked_intern_postings": 26506
+"top_ok": 365,
+"tracked_intern_postings": 26513
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6406,6 +6407,7 @@
 "asm|asm global internships": 1796699205,
 "associated bank|analyst business corporate data reporting": 1796070038,
 "astrazeneca|3d assay cell development engagers models oncology t tumor": 1797002547,
+"astrazeneca|adc design mechanistic modeling phd": 1797262871,
 "astrazeneca|ai antibody benchmarking biologics bispecific characterization design engineering guided": 1796930662,
 "astrazeneca|ai assistant discovery drug hematology preclinical research": 1796863650,
 "astrazeneca|ai data development engineer process science": 1796945665,
@@ -7225,7 +7227,7 @@
 "datadog|phd research science": 1796052261,
 "datadog|research science": 1796056506,
 "daycos|engineer software": 1796126893,
-"dayton freight lines|management": 1797261654,
+"dayton freight lines|management": 1797262871,
 "deckers brands|ecommerce hoka na": 1796175612,
 "dell technologies|engineering oem sales solutions undergraduate": 1796665147,
 "dell technologies|graduate isg management product": 1797031296,
@@ -7608,6 +7610,7 @@
 "genentech|ai aibt biology systems translation": 1796304764,
 "genentech|ai aibt biology translation": 1796934458,
 "genentech|ai aidd discovery drug": 1796285946,
+"genentech|ai aidd discovery drug learning machine scientist": 1797262871,
 "genentech|ai automation lab multimodal": 1796919042,
 "genentech|ai biology computational drug medicine modeling response": 1796941036,
 "genentech|ai discovery drug": 1796922407,
@@ -7623,6 +7626,7 @@
 "genentech|cbm coe cs ophthamology": 1797018047,
 "genentech|cell development gene pharma process technical therapy": 1797004886,
 "genentech|cell development gene pharma technical therapy": 1796855880,
+"genentech|center computational excellence genentech gred sciences": 1797262871,
 "genentech|computer development engineering focus pharma science technical": 1797010042,
 "genentech|development microbiology pharma pmv purification technical virology": 1796846200,
 "genentech|discovery molecule pharmaceutics synthetic": 1796285946,
@@ -9575,6 +9579,7 @@
 "robinhood|engineering ios software": 1796112416,
 "robinhood|enterprise security": 1796112416,
 "robinhood|privacy product regulatory": 1796112416,
+"rochester institute of technology|career center manager ntid": 1797262871,
 "rochester regional health|applications rit web": 1796048823,
 "rochester regional health|applications web": 1796052998,
 "roche|": 1796919570,
@@ -10888,5 +10893,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1093
+"sweep_n": 1094
 }
