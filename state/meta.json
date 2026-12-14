@@ -5929,23 +5929,23 @@
 "last_digest": 1797265945,
 "last_run": {
 "boards": 855,
-"duration_s": 189.3,
+"duration_s": 204.8,
 "errors": {
-"0": 69,
-"429": 257
+"0": 70,
+"429": 258
 },
 "excluded_citizen_only": 0,
-"failed": 326,
-"immediate": 0,
-"interns": 2838,
-"jobs": 54281,
+"failed": 328,
+"immediate": 1,
+"interns": 2809,
+"jobs": 54080,
 "new_alerts": 1,
-"ok": 529,
-"ran_at": "2026-12-14 11:32 ET",
-"throttled": 326,
+"ok": 527,
+"ran_at": "2026-12-14 11:35 ET",
+"throttled": 328,
 "top_boards": 407,
-"top_ok": 347,
-"tracked_intern_postings": 26595
+"top_ok": 346,
+"tracked_intern_postings": 26596
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9032,6 +9032,7 @@
 "northrop grumman|automation network": 1796368848,
 "northrop grumman|az chandler engineering software": 1796242990,
 "northrop grumman|baltimore engineer facilities industrial md": 1796844149,
+"northrop grumman|baltimore engineer md software": 1797266138,
 "northrop grumman|beach ca engineer material process redondo": 1796780065,
 "northrop grumman|business management": 1796756866,
 "northrop grumman|ca design engineer mechanical sunnyvale": 1796331405,
