@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 187,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 188,
 "ashby:context": 26,
 "ashby:cursor": 214,
 "ashby:lendable": 31,
@@ -5923,25 +5923,25 @@
 "fails_v": 2,
 "last_digest": 1797276629,
 "last_run": {
-"boards": 5052,
-"duration_s": 347.6,
+"boards": 859,
+"duration_s": 197.8,
 "errors": {
-"0": 32,
-"404": 3,
-"429": 1004
+"0": 46,
+"404": 1,
+"429": 251
 },
 "excluded_citizen_only": 0,
-"failed": 1039,
+"failed": 298,
 "immediate": 1,
-"interns": 8026,
-"jobs": 180642,
+"interns": 2874,
+"jobs": 55310,
 "new_alerts": 1,
-"ok": 4013,
-"ran_at": "2026-12-14 14:30 ET",
-"throttled": 1036,
+"ok": 561,
+"ran_at": "2026-12-14 14:36 ET",
+"throttled": 297,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 27085
+"top_ok": 372,
+"tracked_intern_postings": 27087
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9820,6 +9820,7 @@
 "rtx|advanced integrated management product sensors surface": 1796852155,
 "rtx|agile development engineer software": 1796254462,
 "rtx|agile development engineering onsite software": 1796331405,
+"rtx|analysis chemical on site": 1797276982,
 "rtx|analytics data diagnostics engine engineer": 1796628941,
 "rtx|analytics data diagnostics engine engineer onsite": 1796613116,
 "rtx|analytics data statistics": 1796627825,
