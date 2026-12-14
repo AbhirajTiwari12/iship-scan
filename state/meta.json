@@ -5820,7 +5820,7 @@
 "greenhouse:auctane": 46,
 "greenhouse:cribl": 35,
 "greenhouse:drivewealth": 19,
-"greenhouse:hankooktireamericacorp": 40,
+"greenhouse:hankooktireamericacorp": 41,
 "greenhouse:lucidbots": 38,
 "greenhouse:qgenda": 26,
 "greenhouse:shein": 52,
@@ -5902,7 +5902,6 @@
 "workday:priceline|wd1|Priceline": 6,
 "workday:redfin|wd1|redfin_careers": 13,
 "workday:regions|wd5|regions_careers": 6,
-"workday:relx|wd3|relx": 1,
 "workday:roberthalf|wd1|protivitiexperiencedcareers": 6,
 "workday:rsm|wd1|RSMCareers": 6,
 "workday:sabre|wd1|SabreJobs": 6,
@@ -5929,25 +5928,25 @@
 "fails_v": 2,
 "last_digest": 1797217201,
 "last_run": {
-"boards": 4857,
-"duration_s": 357.6,
+"boards": 5048,
+"duration_s": 415.9,
 "errors": {
-"0": 27,
+"0": 18,
 "404": 1,
-"429": 817
+"429": 878
 },
 "excluded_citizen_only": 0,
-"failed": 845,
-"immediate": 0,
-"interns": 8259,
-"jobs": 182439,
-"new_alerts": 1,
-"ok": 4012,
-"ran_at": "2026-12-14 06:03 ET",
-"throttled": 844,
+"failed": 897,
+"immediate": 1,
+"interns": 8517,
+"jobs": 185528,
+"new_alerts": 3,
+"ok": 4151,
+"ran_at": "2026-12-14 06:23 ET",
+"throttled": 896,
 "top_boards": 407,
-"top_ok": 371,
-"tracked_intern_postings": 26355
+"top_ok": 383,
+"tracked_intern_postings": 26372
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7305,6 +7304,7 @@
 "egis|architect designer junior or": 1796309230,
 "egis|construction inspector": 1796912803,
 "egis|transportation": 1796133823,
+"eight sleep|design new york": 1797247380,
 "electric power engineers|cybersecurity": 1796397156,
 "elevance health companies|behavioral health management product": 1796507293,
 "elevance health|analytics clinical graduate": 1796832070,
@@ -9064,7 +9064,7 @@
 "nvidia|agent ai engineer platform software": 1796985353,
 "nvidia|agent ai evaluation generation research": 1796952170,
 "nvidia|agentic ai engineer": 1796435410,
-"nvidia|agentic ai khai platform": 1797235279,
+"nvidia|agentic ai khai platform": 1797247380,
 "nvidia|agentic automation management program technical tools workflows": 1797016253,
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
@@ -9874,6 +9874,7 @@
 "shure|embedded software": 1797099998,
 "sia partners|advisory ai cio consultant data final year": 1796116412,
 "sia partners|banking consultant final year": 1796117126,
+"sia partners|consultant energy utilities": 1797247380,
 "sia partners|consultant final management year": 1796132735,
 "siemens digital industries software|assurance ebs program quality software strategic student": 1797182288,
 "siemens digital industries software|development eda hav program software strategic student": 1797182288,
@@ -10857,5 +10858,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1075
+"sweep_n": 1076
 }
