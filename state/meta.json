@@ -5928,25 +5928,24 @@
 "fails_v": 2,
 "last_digest": 1797249668,
 "last_run": {
-"boards": 4857,
-"duration_s": 359.2,
+"boards": 857,
+"duration_s": 190.2,
 "errors": {
-"0": 34,
-"404": 1,
-"429": 843
+"0": 50,
+"429": 257
 },
 "excluded_citizen_only": 0,
-"failed": 878,
+"failed": 307,
 "immediate": 0,
-"interns": 8143,
-"jobs": 181414,
-"new_alerts": 0,
-"ok": 3979,
-"ran_at": "2026-12-14 07:01 ET",
-"throttled": 877,
+"interns": 2896,
+"jobs": 55038,
+"new_alerts": 1,
+"ok": 550,
+"ran_at": "2026-12-14 07:07 ET",
+"throttled": 307,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 26376
+"top_ok": 362,
+"tracked_intern_postings": 26377
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9156,6 +9155,7 @@
 "panduit|management product": 1796330995,
 "panera bread|it program support": 1796437271,
 "paradigm design|architectural": 1796867566,
+"parsons|": 1797250031,
 "parsons|computer engineering": 1796424156,
 "parsons|computer robotics vision": 1796149252,
 "parsons|control guidance missile systems": 1796424156,

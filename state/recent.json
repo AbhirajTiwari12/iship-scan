@@ -101287,5 +101287,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000166930595",
 "_ts": 1797249134
+},
+{
+"role_title": "Intern",
+"company": "Parsons",
+"posted_at": "2026-12-14 07:07 ET (first seen)",
+"link": "https://parsons.wd5.myworkdayjobs.com/Search/job/FR---Marseille/Intern_R189552",
+"detected_at": "2026-12-14 07:07 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "General",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 55,
+"source": "workday",
+"id": "wd:parsons:Search:FR - Marseille",
+"_ts": 1797250031
 }
 ]
