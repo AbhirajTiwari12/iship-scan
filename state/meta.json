@@ -5926,26 +5926,25 @@
 "workday:xcelenergy|wd1|External": 6
 },
 "fails_v": 2,
-"last_digest": 1797255117,
+"last_digest": 1797260475,
 "last_run": {
-"boards": 858,
-"duration_s": 194.2,
+"boards": 857,
+"duration_s": 195.5,
 "errors": {
-"0": 48,
-"404": 1,
-"429": 255
+"0": 52,
+"429": 252
 },
 "excluded_citizen_only": 0,
 "failed": 304,
 "immediate": 0,
-"interns": 2910,
-"jobs": 55212,
-"new_alerts": 1,
-"ok": 554,
-"ran_at": "2026-12-14 09:57 ET",
-"throttled": 303,
-"top_boards": 408,
-"top_ok": 366,
+"interns": 2940,
+"jobs": 55134,
+"new_alerts": 0,
+"ok": 553,
+"ran_at": "2026-12-14 10:01 ET",
+"throttled": 304,
+"top_boards": 407,
+"top_ok": 363,
 "tracked_intern_postings": 26452
 },
 "sigs": {
