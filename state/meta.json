@@ -5825,13 +5825,13 @@
 "greenhouse:qgenda": 26,
 "greenhouse:shein": 52,
 "greenhouse:udemy": 199,
-"greenhouse:workstream": 5,
+"greenhouse:workstream": 6,
 "greenhouse:xai": 208,
 "lever:3pillarglobal": 22,
 "lever:gravie": 18,
 "lever:zushealth": 6,
 "oracle:eofd.fa.us6.oraclecloud.com|CX_1001": 6,
-"rippling:duku-ai": 21,
+"rippling:duku-ai": 23,
 "workable:twgai": 35,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
@@ -5884,7 +5884,6 @@
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 25,
-"workday:mastercard|wd1|Public_Posting_Site": 6,
 "workday:medtronic|wd1|redeploymentmedtroniccareers": 6,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
@@ -5932,24 +5931,25 @@
 "fails_v": 2,
 "last_digest": 1797217201,
 "last_run": {
-"boards": 861,
-"duration_s": 188.2,
+"boards": 5053,
+"duration_s": 378.5,
 "errors": {
-"0": 73,
-"429": 268
+"0": 34,
+"404": 1,
+"429": 953
 },
 "excluded_citizen_only": 0,
-"failed": 341,
+"failed": 988,
 "immediate": 0,
-"interns": 2901,
-"jobs": 54170,
-"new_alerts": 0,
-"ok": 520,
-"ran_at": "2026-12-14 03:36 ET",
-"throttled": 341,
+"interns": 8325,
+"jobs": 183379,
+"new_alerts": 1,
+"ok": 4065,
+"ran_at": "2026-12-14 03:57 ET",
+"throttled": 987,
 "top_boards": 407,
-"top_ok": 340,
-"tracked_intern_postings": 26310
+"top_ok": 363,
+"tracked_intern_postings": 26313
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8112,6 +8112,7 @@
 "jbt marel|engineering manufacturing": 1796764073,
 "jbt marel|engineering mechanical": 1796764073,
 "jbt marel|hourly i": 1796694924,
+"jbt marel|samen sterk": 1797238676,
 "jbtm|controls engineering software": 1796767804,
 "jcc greater boston|advocate camp children counselor disabilities jcc sports w": 1796859488,
 "jci|engineering software": 1796923526,
@@ -10852,5 +10853,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1064
+"sweep_n": 1066
 }
