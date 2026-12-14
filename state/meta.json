@@ -5928,23 +5928,23 @@
 "fails_v": 2,
 "last_digest": 1797255117,
 "last_run": {
-"boards": 5048,
-"duration_s": 284.4,
+"boards": 857,
+"duration_s": 194.1,
 "errors": {
-"0": 46,
-"429": 1012
+"0": 73,
+"429": 258
 },
 "excluded_citizen_only": 0,
-"failed": 1058,
+"failed": 331,
 "immediate": 0,
-"interns": 8151,
-"jobs": 180849,
-"new_alerts": 1,
-"ok": 3990,
-"ran_at": "2026-12-14 08:45 ET",
-"throttled": 1058,
+"interns": 2873,
+"jobs": 54357,
+"new_alerts": 0,
+"ok": 526,
+"ran_at": "2026-12-14 08:53 ET",
+"throttled": 331,
 "top_boards": 407,
-"top_ok": 350,
+"top_ok": 343,
 "tracked_intern_postings": 26398
 },
 "sigs": {
