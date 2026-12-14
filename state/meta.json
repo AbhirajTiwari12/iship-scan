@@ -5928,24 +5928,23 @@
 "fails_v": 2,
 "last_digest": 1797265945,
 "last_run": {
-"boards": 855,
-"duration_s": 204.8,
+"boards": 5046,
+"duration_s": 285.0,
 "errors": {
-"0": 70,
-"429": 258
+"429": 965
 },
 "excluded_citizen_only": 0,
-"failed": 328,
+"failed": 965,
 "immediate": 1,
-"interns": 2809,
-"jobs": 54080,
-"new_alerts": 1,
-"ok": 527,
-"ran_at": "2026-12-14 11:35 ET",
-"throttled": 328,
+"interns": 8343,
+"jobs": 183640,
+"new_alerts": 3,
+"ok": 4081,
+"ran_at": "2026-12-14 11:39 ET",
+"throttled": 965,
 "top_boards": 407,
-"top_ok": 346,
-"tracked_intern_postings": 26596
+"top_ok": 407,
+"tracked_intern_postings": 26601
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7138,6 +7137,7 @@
 "cooper standard|cae": 1796662982,
 "cooper standard|engineering program": 1796741533,
 "cooper university health care|": 1796750424,
+"copart|accounts receivable": 1797266347,
 "copart|analyst product technology": 1796652451,
 "copeland|support technical": 1796437271,
 "corgan|development software": 1797099998,
@@ -7993,7 +7993,7 @@
 "imerys|minerals natural": 1796423303,
 "imh|analyst data": 1796202102,
 "impact com|fraud prevention": 1797261053,
-"indiana university foundation|c daniel fundraising philanthropy program smith": 1797265093,
+"indiana university foundation|c daniel fundraising philanthropy program smith": 1797266347,
 "indianapolis colts|analytics business season": 1797049694,
 "indianapolis colts|photographic season services": 1797217009,
 "infineon|ai ams automation div f level m simulation system": 1796122194,
@@ -8053,6 +8053,7 @@
 "intel|design engineering ip student worker": 1796655919,
 "intel|design gpu integration student worker": 1796771219,
 "intel|design soc verification": 1796312236,
+"intel|development engineer firmware undergraduate": 1797266347,
 "intel|development engineering graduate product": 1796149432,
 "intel|development gpu software student worker": 1796305887,
 "intel|electrical validation": 1796659820,
@@ -10915,5 +10916,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1097
+"sweep_n": 1098
 }
