@@ -101268,5 +101268,24 @@
 "source": "feed:zshah",
 "id": "fd:zshah:breezy:beli:2fc40eefdc15",
 "_ts": 1797239058
+},
+{
+"role_title": "Cyber Security Intern",
+"company": "Motorola Solutions",
+"posted_at": "2026-12-13 19:00 ET",
+"link": "https://go.vansh.nyc/1ZA",
+"detected_at": "2026-12-14 05:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Chicago, IL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:vansh",
+"id": "fd:vansh:c8469e20-cf0d-4a48-a0cf-43334111c13c",
+"_ts": 1797243100
 }
 ]
