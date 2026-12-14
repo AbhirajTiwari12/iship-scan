@@ -1,24 +1,5 @@
 [
 {
-"role_title": "IT Intern",
-"company": "Four Seasons",
-"posted_at": "2026-11-30 05:23 ET (first seen)",
-"link": "https://fourseasons.wd3.myworkdayjobs.com/search/job/Four-Seasons-Rabat/IT-Intern_REQ10399417",
-"detected_at": "2026-11-30 05:23 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Four Seasons Rabat",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "workday",
-"id": "wd:fourseasons:search:REQ10399417",
-"_ts": 1796034231
-},
-{
 "role_title": "Organisational Change Intern",
 "company": "Louis Dreyfus Company",
 "posted_at": "2026-11-30 05:29 ET",
@@ -101287,5 +101268,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:c8469e20-cf0d-4a48-a0cf-43334111c13c",
 "_ts": 1797243100
+},
+{
+"role_title": "Workforce Optimization / Strategies (Data Science) Intern",
+"company": "Roche",
+"posted_at": "2026-12-14 05:24 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Workforce-Optimization---Strategies--Data-Science--Intern_202609-124186",
+"detected_at": "2026-12-14 05:24 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "5 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:roche:roche-ext:202609-124186",
+"_ts": 1797243884
+},
+{
+"role_title": "Internship Opportunities at Bosch Belgium | Brussels",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-14 05:20 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000166911832",
+"detected_at": "2026-12-14 05:24 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Bruxelles, Bruxelles, BE",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000166911832",
+"_ts": 1797243884
 }
 ]

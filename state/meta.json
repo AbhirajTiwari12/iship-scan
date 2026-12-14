@@ -5828,7 +5828,7 @@
 "greenhouse:workstream": 6,
 "greenhouse:xai": 208,
 "lever:3pillarglobal": 22,
-"lever:gravie": 19,
+"lever:gravie": 20,
 "lever:zushealth": 6,
 "rippling:duku-ai": 23,
 "workable:twgai": 35,
@@ -5929,24 +5929,25 @@
 "fails_v": 2,
 "last_digest": 1797217201,
 "last_run": {
-"boards": 855,
-"duration_s": 208.8,
+"boards": 5047,
+"duration_s": 290.2,
 "errors": {
-"0": 50,
-"429": 249
+"0": 30,
+"404": 1,
+"429": 980
 },
 "excluded_citizen_only": 0,
-"failed": 299,
-"immediate": 1,
-"interns": 3018,
-"jobs": 55224,
-"new_alerts": 1,
-"ok": 556,
-"ran_at": "2026-12-14 05:11 ET",
-"throttled": 299,
+"failed": 1011,
+"immediate": 0,
+"interns": 8342,
+"jobs": 182779,
+"new_alerts": 2,
+"ok": 4036,
+"ran_at": "2026-12-14 05:24 ET",
+"throttled": 1010,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 26343
+"top_ok": 373,
+"tracked_intern_postings": 26348
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9508,7 +9509,7 @@
 "robert bosch venture capital|ai embedded system": 1796693761,
 "robert bosch venture capital|ai research": 1796230471,
 "robert bosch venture capital|assistant hrbp": 1796696603,
-"robert bosch venture capital|at belgium bosch brussels opportunities": 1796919042,
+"robert bosch venture capital|at belgium bosch brussels opportunities": 1797243884,
 "robert bosch venture capital|bosch bqms hcp quality": 1796973306,
 "robert bosch venture capital|bosch connected design ebike mandatory products prototyping systems ui ux": 1796133823,
 "robert bosch venture capital|bosch digitization hcp quality": 1797211304,
@@ -9573,6 +9574,7 @@
 "roche|computational science": 1796088915,
 "roche|computer development engineering focus pharma science technical": 1797130887,
 "roche|control processes quality technology": 1797008355,
+"roche|data optimization science strategies workforce": 1797243884,
 "roche|definition multiple product teams": 1796266751,
 "roche|development engineer hardware mechanical systems": 1796292100,
 "roche|development engineer instrument systems": 1796320476,
@@ -10853,5 +10855,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1071
+"sweep_n": 1072
 }
