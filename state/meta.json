@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 191,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 193,
 "ashby:context": 27,
 "ashby:cursor": 214,
 "ashby:lendable": 31,
@@ -5897,7 +5897,6 @@
 "workday:redfin|wd1|redfin_careers": 13,
 "workday:regions|wd5|regions_careers": 6,
 "workday:roberthalf|wd1|protivitiexperiencedcareers": 6,
-"workday:rsm|wd1|RSMCareers": 6,
 "workday:sabre|wd1|SabreJobs": 6,
 "workday:semtech|wd1|SemtechCareers": 6,
 "workday:smucker|wd5|US_External_Careers": 6,
@@ -5923,24 +5922,24 @@
 "last_digest": 1797276629,
 "last_run": {
 "boards": 859,
-"duration_s": 197.2,
+"duration_s": 196.5,
 "errors": {
-"0": 246,
+"0": 218,
 "404": 1,
-"429": 77
+"429": 80
 },
 "excluded_citizen_only": 0,
-"failed": 324,
+"failed": 299,
 "immediate": 1,
-"interns": 2239,
-"jobs": 53003,
+"interns": 2393,
+"jobs": 53806,
 "new_alerts": 1,
-"ok": 535,
-"ran_at": "2026-12-14 14:49 ET",
-"throttled": 323,
+"ok": 560,
+"ran_at": "2026-12-14 14:55 ET",
+"throttled": 298,
 "top_boards": 407,
-"top_ok": 388,
-"tracked_intern_postings": 27097
+"top_ok": 395,
+"tracked_intern_postings": 27105
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9797,7 +9796,7 @@
 "royal bank of canada|advisor banking client personal saskatchewan": 1796878232,
 "royal bank of canada|advisor banking client personal student": 1797224679,
 "royal bank of canada|advisor client laval student": 1797275437,
-"royal bank of canada|advisor client student": 1797276629,
+"royal bank of canada|advisor client student": 1797278155,
 "royal bank of canada|banking north ontario personal western": 1796878232,
 "royal bank of canada|banking operations pco personal": 1797224679,
 "royal bank of canada|british columbia indigenous student": 1796060659,
