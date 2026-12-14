@@ -100698,5 +100698,24 @@
 "source": "workday",
 "id": "wd:sanofi:SanofiCareers:R2865357",
 "_ts": 1797257736
+},
+{
+"role_title": "Intern - Market Training",
+"company": "New York ISO",
+"posted_at": "2026-12-14 09:25 ET",
+"link": "https://job-boards.greenhouse.io/nyisointernships/jobs/5325976007",
+"detected_at": "2026-12-14 09:24 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Rensselaer, New York, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "greenhouse",
+"id": "gh:nyisointernships:5325976007",
+"_ts": 1797258261
 }
 ]
