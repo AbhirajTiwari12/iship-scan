@@ -101971,5 +101971,24 @@
 "source": "workday",
 "id": "wd:rbc:rbcglobal1:R-0000194627",
 "_ts": 1797225872
+},
+{
+"role_title": "Driver Apprentice-Road",
+"company": "FedEx Freight",
+"posted_at": "2026-12-14 01:04 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFJOTJoliet/Driver-Apprentice-Road_RC6909",
+"detected_at": "2026-12-14 01:04 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFJOT/Joliet",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC6909",
+"_ts": 1797228258
 }
 ]
