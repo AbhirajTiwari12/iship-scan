@@ -5922,23 +5922,23 @@
 "last_digest": 1797282139,
 "last_run": {
 "boards": 859,
-"duration_s": 203.3,
+"duration_s": 190.9,
 "errors": {
-"0": 40,
-"429": 251
+"0": 52,
+"429": 264
 },
 "excluded_citizen_only": 0,
-"failed": 291,
-"immediate": 1,
-"interns": 2890,
-"jobs": 55426,
+"failed": 316,
+"immediate": 0,
+"interns": 2827,
+"jobs": 54667,
 "new_alerts": 1,
-"ok": 568,
-"ran_at": "2026-12-14 16:15 ET",
-"throttled": 291,
+"ok": 543,
+"ran_at": "2026-12-14 16:22 ET",
+"throttled": 316,
 "top_boards": 407,
-"top_ok": 373,
-"tracked_intern_postings": 27200
+"top_ok": 362,
+"tracked_intern_postings": 27201
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8322,6 +8322,7 @@
 "kentucky farm bureau|analyst application programmer": 1796772828,
 "kentucky farm bureau|assistant business research": 1796772828,
 "keybank|cleveland insights oh research": 1796158872,
+"keyfactor campus recruiting|ai analytics development software": 1797283323,
 "keysight technologies|agents ai applied rag": 1796081814,
 "keysight technologies|ai analytics business": 1796766150,
 "keysight technologies|ai automation process": 1796834651,
