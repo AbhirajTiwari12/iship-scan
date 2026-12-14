@@ -100356,5 +100356,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/sr-llnl-3743990017440616",
 "_ts": 1797289982
+},
+{
+"role_title": "Orange AI Automation Intern CA 92865",
+"company": "AMETEK",
+"posted_at": "2026-12-12",
+"link": "https://zapply.jobs/l/d/successfactors-ametek-1420689600?s=gh-internships-2027",
+"detected_at": "2026-12-14 18:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "Orange, US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1420689600",
+"_ts": 1797290379
+},
+{
+"role_title": "Test Systems Engineer Intern (UW Seattle Summer 2027)",
+"company": "DMC Engineering",
+"posted_at": "2026-12-14 18:03 ET",
+"link": "https://job-boards.greenhouse.io/dmcengineering_campus/jobs/5510719008",
+"detected_at": "2026-12-14 18:19 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Seattle",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "greenhouse",
+"id": "gh:dmcengineering_campus:5510719008",
+"_ts": 1797290379
 }
 ]

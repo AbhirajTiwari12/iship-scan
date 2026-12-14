@@ -5920,24 +5920,24 @@
 "fails_v": 2,
 "last_digest": 1797287524,
 "last_run": {
-"boards": 860,
-"duration_s": 195.1,
+"boards": 5051,
+"duration_s": 357.3,
 "errors": {
-"0": 50,
-"429": 260
+"0": 22,
+"429": 998
 },
 "excluded_citizen_only": 0,
-"failed": 310,
-"immediate": 0,
-"interns": 2834,
-"jobs": 54687,
-"new_alerts": 1,
-"ok": 550,
-"ran_at": "2026-12-14 18:13 ET",
-"throttled": 310,
+"failed": 1020,
+"immediate": 1,
+"interns": 8056,
+"jobs": 181189,
+"new_alerts": 2,
+"ok": 4031,
+"ran_at": "2026-12-14 18:19 ET",
+"throttled": 1020,
 "top_boards": 407,
-"top_ok": 360,
-"tracked_intern_postings": 27315
+"top_ok": 375,
+"tracked_intern_postings": 27321
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6239,6 +6239,7 @@
 "ametek|77064 ai analytics houston tx": 1796210988,
 "ametek|92121 ai automation ca diego engineering san": 1796970824,
 "ametek|92121 ca diego engineering fpga san": 1796971100,
+"ametek|92865 ai automation ca orange": 1797290379,
 "ametek|engineering fpga": 1796898152,
 "amgen|affairs graduate obesity regulatory": 1797079073,
 "amgen|ai allocation cpso enabled staff undergrad": 1796653709,
@@ -7328,6 +7329,7 @@
 "dlh|1552 ai job support technology": 1796408479,
 "dlh|ai support technology": 1796427284,
 "dmc engineering|automation engineer seattle uw": 1797280059,
+"dmc engineering|engineer seattle systems test uw": 1797290379,
 "docusign|abuse manager product protection": 1797115371,
 "docusign|engineer observability platform software": 1796309563,
 "docusign|engineer software": 1797115371,
@@ -11132,5 +11134,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1125
+"sweep_n": 1126
 }
