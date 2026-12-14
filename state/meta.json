@@ -5920,24 +5920,24 @@
 "fails_v": 2,
 "last_digest": 1797282139,
 "last_run": {
-"boards": 860,
-"duration_s": 197.2,
+"boards": 5052,
+"duration_s": 300.0,
 "errors": {
-"0": 65,
-"429": 266
+"0": 61,
+"429": 1013
 },
 "excluded_citizen_only": 0,
-"failed": 331,
+"failed": 1074,
 "immediate": 0,
-"interns": 2780,
-"jobs": 54228,
-"new_alerts": 1,
-"ok": 529,
-"ran_at": "2026-12-14 17:16 ET",
-"throttled": 331,
+"interns": 7938,
+"jobs": 179765,
+"new_alerts": 3,
+"ok": 3978,
+"ran_at": "2026-12-14 17:23 ET",
+"throttled": 1074,
 "top_boards": 407,
-"top_ok": 349,
-"tracked_intern_postings": 27251
+"top_ok": 335,
+"tracked_intern_postings": 27256
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6806,6 +6806,7 @@
 "bp|information oman technology upstream": 1796587711,
 "bp|oman upstream wells": 1796587711,
 "brady|development software": 1796867566,
+"brattle|associate": 1797287004,
 "bread financial|cybersecurity": 1797279652,
 "breeze airways|data science": 1796169894,
 "breeze aviation|data science": 1796305108,
@@ -7460,6 +7461,7 @@
 "eurofins|biosafety": 1797283516,
 "eurofins|chemistry": 1797284106,
 "eurofins|chemistry development method validation": 1797271856,
+"eurofins|laboratory": 1797287004,
 "eurofins|laboratory microbiology": 1797273046,
 "eurofins|sample storage": 1797273621,
 "eurofins|stability": 1797283516,
@@ -10249,6 +10251,7 @@
 "spacex|": 1796932534,
 "sphere entertainment|associate graduate operations student technology": 1796947619,
 "splc|data development integrity systems": 1796083678,
+"splc|diversity equity inclusion jedi justice": 1797287004,
 "spotify|city content new phd platform research scientist york": 1796406309,
 "spotify|city new personalization phd research scientist york": 1796406309,
 "spotify|content platform research scientist": 1796429146,
@@ -11112,5 +11115,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1121
+"sweep_n": 1122
 }
