@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 179,
 "ashby:context": 23,
-"ashby:cursor": 205,
+"ashby:cursor": 208,
 "ashby:lendable": 27,
 "ashby:limble": 44,
 "ashby:parabola-io": 22,
@@ -5858,7 +5858,6 @@
 "workday:fanniemae|wd1|FannieMaeCareers": 6,
 "workday:flir|wd1|flircareers": 6,
 "workday:fmr|wd1|fidelitycareers": 12,
-"workday:foxfactory|wd1|FOX": 6,
 "workday:fox|wd1|Domestic": 6,
 "workday:gapinc|wd1|GAPINC": 6,
 "workday:gdit|wd5|external_career_site": 15,
@@ -5882,7 +5881,7 @@
 "workday:jj|wd5|JJ": 15,
 "workday:kbr|wd5|KBR_Careers": 6,
 "workday:labcorp|wd1|external": 6,
-"workday:lendingclub|wd1|external": 33,
+"workday:lendingclub|wd1|external": 34,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 25,
@@ -5937,24 +5936,24 @@
 "last_digest": 1797208362,
 "last_run": {
 "boards": 852,
-"duration_s": 186.9,
+"duration_s": 188.8,
 "errors": {
-"0": 70,
+"0": 48,
 "404": 1,
-"429": 259
+"429": 237
 },
 "excluded_citizen_only": 0,
-"failed": 330,
+"failed": 286,
 "immediate": 0,
-"interns": 3048,
-"jobs": 54280,
-"new_alerts": 0,
-"ok": 522,
-"ran_at": "2026-12-13 21:15 ET",
-"throttled": 329,
+"interns": 3146,
+"jobs": 55656,
+"new_alerts": 2,
+"ok": 566,
+"ran_at": "2026-12-13 21:27 ET",
+"throttled": 285,
 "top_boards": 408,
-"top_ok": 341,
-"tracked_intern_postings": 26140
+"top_ok": 361,
+"tracked_intern_postings": 26144
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10411,6 +10410,8 @@
 "truveta|ai generative llms ml phd": 1797020433,
 "tsys|3 cyber security": 1796867566,
 "tsys|cyber security": 1796867566,
+"ttm technologies|chemical engineer": 1797215277,
+"ttm technologies|engineering mechanical": 1797215277,
 "turtle and hughes|data services": 1796415094,
 "twin labs|core engineer platform research": 1796256397,
 "twitch interactive|engineering software": 1796370136,
@@ -10810,5 +10811,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1038
+"sweep_n": 1039
 }
