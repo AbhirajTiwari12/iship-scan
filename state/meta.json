@@ -5814,7 +5814,7 @@
 "ashby:limble": 49,
 "ashby:parabola-io": 26,
 "ashby:the-robotics-company": 44,
-"greenhouse:abnormalsecurity": 43,
+"greenhouse:abnormalsecurity": 44,
 "greenhouse:amca": 34,
 "greenhouse:apolloio": 47,
 "greenhouse:auctane": 46,
@@ -5921,24 +5921,25 @@
 "fails_v": 2,
 "last_digest": 1797276629,
 "last_run": {
-"boards": 858,
-"duration_s": 199.7,
+"boards": 5050,
+"duration_s": 352.8,
 "errors": {
-"0": 44,
-"429": 248
+"0": 32,
+"404": 1,
+"429": 992
 },
-"excluded_citizen_only": 0,
-"failed": 292,
+"excluded_citizen_only": 1,
+"failed": 1025,
 "immediate": 1,
-"interns": 2915,
-"jobs": 55386,
-"new_alerts": 1,
-"ok": 566,
-"ran_at": "2026-12-14 15:46 ET",
-"throttled": 292,
+"interns": 8078,
+"jobs": 181199,
+"new_alerts": 2,
+"ok": 4025,
+"ran_at": "2026-12-14 15:56 ET",
+"throttled": 1024,
 "top_boards": 407,
-"top_ok": 368,
-"tracked_intern_postings": 27170
+"top_ok": 371,
+"tracked_intern_postings": 27175
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7449,6 +7450,7 @@
 "eurofins|6 ai engineering month software": 1796733654,
 "eurofins|6 benefits compensation month": 1796633628,
 "eurofins|administration sample": 1797273621,
+"eurofins|biosafety": 1797281781,
 "eurofins|chemistry": 1797280059,
 "eurofins|chemistry development method validation": 1797271856,
 "eurofins|laboratory microbiology": 1797273046,
@@ -9590,6 +9592,7 @@
 "redwood materials|power systems": 1797011686,
 "reframe systems|dream": 1797265535,
 "regions bank|data digital etp operations technology": 1796065046,
+"rehlko|engineering product": 1797281781,
 "rehlko|factory smart": 1796405901,
 "reingold|december design ui ux": 1796867566,
 "relex solutions|analyst technical": 1796386372,
@@ -9915,6 +9918,7 @@
 "saic|technical": 1797036756,
 "saint leo university|accessibility mentor nfws peer student worker": 1796758915,
 "saint leo university|center fws student wellness worker": 1796151086,
+"salesforce|ai builder": 1797281781,
 "salesforce|delivery demand": 1796910359,
 "salesforce|devops engineer government security": 1796921283,
 "salesforce|engineer software": 1797245099,
@@ -11084,5 +11088,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1115
+"sweep_n": 1116
 }
