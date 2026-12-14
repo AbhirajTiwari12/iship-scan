@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Software Engineering Intern",
-"company": "Trimble",
-"posted_at": "2026-11-29 23:00 ET (first seen)",
-"link": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineering-Intern_R58214",
-"detected_at": "2026-11-29 23:00 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "SWE",
-"location": "US - OR, Lake Oswego",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:trimble:TrimbleCareers:R58214",
-"_ts": 1796011246
-},
-{
 "role_title": "Marketing Analytics Undergraduate Summer Intern",
 "company": "Centene",
 "posted_at": "2026-11-29 23:18 ET (first seen)",
@@ -101762,5 +101743,24 @@
 "source": "workday",
 "id": "wd:rbc:RBCEARLYTALENT1:R-0000194738",
 "_ts": 1797220524
+},
+{
+"role_title": "Summer 2027, Personal Banking- Client Advisor Student Intern",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-13 23:01 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/HALIFAX-Nova-Scotia-Canada/Summer-2027--Personal-Banking--Client-Advisor-Student-Intern_R-0000194733",
+"detected_at": "2026-12-13 23:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "9 Locations | 3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:rbc:RBCEARLYTALENT1:R-0000194733",
+"_ts": 1797220905
 }
 ]
