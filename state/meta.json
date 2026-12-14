@@ -5859,7 +5859,7 @@
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 13,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 144,
+"workday:gtsgbu|wd3|Careers": 146,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
@@ -5923,25 +5923,24 @@
 "fails_v": 2,
 "last_digest": 1797265945,
 "last_run": {
-"boards": 5050,
-"duration_s": 272.7,
+"boards": 856,
+"duration_s": 138.8,
 "errors": {
 "403": 1,
-"404": 4,
-"422": 1
+"429": 24
 },
-"excluded_citizen_only": 3,
-"failed": 6,
-"immediate": 2,
-"interns": 9542,
-"jobs": 205298,
-"new_alerts": 53,
-"ok": 5044,
-"ran_at": "2026-12-14 12:04 ET",
-"throttled": 0,
+"excluded_citizen_only": 0,
+"failed": 25,
+"immediate": 0,
+"interns": 3491,
+"jobs": 64865,
+"new_alerts": 0,
+"ok": 831,
+"ran_at": "2026-12-14 12:11 ET",
+"throttled": 24,
 "top_boards": 407,
-"top_ok": 407,
-"tracked_intern_postings": 26926
+"top_ok": 406,
+"tracked_intern_postings": 26930
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
