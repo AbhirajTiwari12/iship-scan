@@ -100375,5 +100375,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:6114948b-3c97-402a-9d39-8acc83d6497f",
 "_ts": 1797291837
+},
+{
+"role_title": "2027 Summer Intern - TGP-Proteomics",
+"company": "Genentech",
+"posted_at": "2026-12-14 18:47 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---TGP-Proteomics_202611-130723",
+"detected_at": "2026-12-14 18:47 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "South San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202611-130723",
+"_ts": 1797292024
 }
 ]

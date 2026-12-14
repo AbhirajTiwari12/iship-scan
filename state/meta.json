@@ -5920,24 +5920,24 @@
 "fails_v": 2,
 "last_digest": 1797287524,
 "last_run": {
-"boards": 860,
-"duration_s": 183.7,
+"boards": 5051,
+"duration_s": 299.9,
 "errors": {
-"0": 68,
-"429": 272
+"0": 41,
+"429": 990
 },
 "excluded_citizen_only": 0,
-"failed": 340,
+"failed": 1031,
 "immediate": 0,
-"interns": 2818,
-"jobs": 53795,
+"interns": 8069,
+"jobs": 181181,
 "new_alerts": 1,
-"ok": 520,
-"ran_at": "2026-12-14 18:43 ET",
-"throttled": 340,
+"ok": 4020,
+"ran_at": "2026-12-14 18:47 ET",
+"throttled": 1031,
 "top_boards": 407,
-"top_ok": 344,
-"tracked_intern_postings": 27378
+"top_ok": 355,
+"tracked_intern_postings": 27379
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7743,6 +7743,7 @@
 "genentech|modeling pharmacodynamics pharmacokinetics qsp tpkpd translational": 1796439466,
 "genentech|multiple teams": 1796859104,
 "genentech|oncology research": 1796934458,
+"genentech|proteomics tgp": 1797292024,
 "generac|ai engineering": 1796755377,
 "generac|consumer coordinator experience program": 1797267850,
 "generac|engineering operations": 1797019120,
@@ -11158,5 +11159,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1127
+"sweep_n": 1128
 }
