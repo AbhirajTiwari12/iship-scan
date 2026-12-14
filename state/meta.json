@@ -5822,11 +5822,11 @@
 "greenhouse:drivewealth": 19,
 "greenhouse:hankooktireamericacorp": 39,
 "greenhouse:lucidbots": 38,
-"greenhouse:qgenda": 22,
+"greenhouse:qgenda": 23,
 "greenhouse:shein": 52,
 "greenhouse:udemy": 183,
 "greenhouse:xai": 208,
-"lever:3pillarglobal": 18,
+"lever:3pillarglobal": 19,
 "lever:gravie": 18,
 "rippling:duku-ai": 18,
 "workable:twgai": 35,
@@ -5857,7 +5857,6 @@
 "workday:elevancehealth|wd1|ELV-ET": 6,
 "workday:fanniemae|wd1|FannieMaeCareers": 6,
 "workday:flir|wd1|flircareers": 6,
-"workday:fmr|wd1|FidelityCareers": 6,
 "workday:fmr|wd1|fidelitycareers": 12,
 "workday:foxfactory|wd1|FOX": 6,
 "workday:fox|wd1|Domestic": 6,
@@ -5938,22 +5937,22 @@
 "last_digest": 1797201021,
 "last_run": {
 "boards": 849,
-"duration_s": 202.5,
+"duration_s": 189.9,
 "errors": {
-"0": 155,
-"429": 124
+"0": 247,
+"429": 91
 },
 "excluded_citizen_only": 0,
-"failed": 279,
+"failed": 338,
 "immediate": 0,
-"interns": 3145,
-"jobs": 55927,
-"new_alerts": 1,
-"ok": 570,
-"ran_at": "2026-12-13 19:04 ET",
-"throttled": 279,
+"interns": 2158,
+"jobs": 52285,
+"new_alerts": 0,
+"ok": 511,
+"ran_at": "2026-12-13 19:18 ET",
+"throttled": 338,
 "top_boards": 407,
-"top_ok": 381,
+"top_ok": 366,
 "tracked_intern_postings": 26126
 },
 "sigs": {
@@ -10807,5 +10806,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1029
+"sweep_n": 1030
 }
