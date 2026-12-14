@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Pharmacy Intern",
-"company": "CVS Health",
-"posted_at": "2026-11-30 08:39 ET (first seen)",
-"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/GA---Baxley/Pharmacy-Intern_R1106030",
-"detected_at": "2026-11-30 08:39 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "GA - Baxley",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:cvshealth:cvs_health_careers:R1106030",
-"_ts": 1796045965
-},
-{
 "role_title": "Student Worker – Systems Engineering – Medical Devices",
 "company": "GE Healthcare",
 "posted_at": "2026-11-30 08:45 ET (first seen)",
@@ -101173,5 +101154,24 @@
 "source": "smartrecruiters",
 "id": "sr:RedBull:744000166938826",
 "_ts": 1797252453
+},
+{
+"role_title": "Returning Aquatic Staff – Summer 2027 (Part Time)",
+"company": "City of Burlington",
+"posted_at": "2026-12-14 08:45 ET (first seen)",
+"link": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Pools/Returning-Aquatic-Staff---Summer-2027--Part-Time-_JR0000001106",
+"detected_at": "2026-12-14 08:45 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "All Pools",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:cityofburlington:cob:JR0000001106",
+"_ts": 1797255900
 }
 ]

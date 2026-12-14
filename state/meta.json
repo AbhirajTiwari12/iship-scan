@@ -5928,24 +5928,24 @@
 "fails_v": 2,
 "last_digest": 1797255117,
 "last_run": {
-"boards": 857,
-"duration_s": 192.4,
+"boards": 5048,
+"duration_s": 284.4,
 "errors": {
 "0": 46,
-"429": 260
+"429": 1012
 },
 "excluded_citizen_only": 0,
-"failed": 306,
+"failed": 1058,
 "immediate": 0,
-"interns": 2976,
-"jobs": 55205,
-"new_alerts": 0,
-"ok": 551,
-"ran_at": "2026-12-14 08:31 ET",
-"throttled": 306,
+"interns": 8151,
+"jobs": 180849,
+"new_alerts": 1,
+"ok": 3990,
+"ran_at": "2026-12-14 08:45 ET",
+"throttled": 1058,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 26394
+"top_ok": 350,
+"tracked_intern_postings": 26398
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7029,6 +7029,7 @@
 "citi|c01 hermosa villa": 1796429548,
 "city and county of san francisco|5380 5381 5382 architecture construction engineering land landscape management program project public student surveying works": 1797036087,
 "city of austin|action air austin climate quality resilience": 1796412796,
+"city of burlington|aquatic part returning staff time": 1797255900,
 "city of burlington|forestry student": 1796582633,
 "city of burlington|rpf student": 1796828074,
 "city of charlotte|4 i undergrad yr": 1796423768,
@@ -10860,5 +10861,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1085
+"sweep_n": 1086
 }
