@@ -5921,23 +5921,23 @@
 "last_digest": 1797287524,
 "last_run": {
 "boards": 860,
-"duration_s": 186.5,
+"duration_s": 185.4,
 "errors": {
 "0": 47,
-"429": 265
+"429": 261
 },
 "excluded_citizen_only": 0,
-"failed": 312,
+"failed": 308,
 "immediate": 0,
-"interns": 2827,
-"jobs": 54863,
-"new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-14 17:41 ET",
-"throttled": 312,
+"interns": 2868,
+"jobs": 54775,
+"new_alerts": 2,
+"ok": 552,
+"ran_at": "2026-12-14 17:44 ET",
+"throttled": 308,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 27275
+"top_ok": 361,
+"tracked_intern_postings": 27282
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10594,6 +10594,8 @@
 "tmobile|engineering software": 1796259186,
 "tmx|index research": 1796271315,
 "tokio marine services|information technology": 1796141278,
+"toll brothers|ai applied engineering": 1797288264,
+"toll brothers|engineering software": 1797288264,
 "tolmar careers|analytics data digital mf onsite transformation": 1796415094,
 "tolmar|analytics data digital mf transformation": 1796421610,
 "tools for humanity|engineering fellow software": 1796815349,
