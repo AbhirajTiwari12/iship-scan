@@ -101363,5 +101363,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/brassring-general-atomics-5238177",
 "_ts": 1797269997
+},
+{
+"role_title": "University, 2027 Summer Games Software Developer Intern - McLean, VA",
+"company": "Booz Allen",
+"posted_at": "2026-12-14 12:43 ET (first seen)",
+"link": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/University--2027-Summer-Games-Software-Developer-Intern_R0248029",
+"detected_at": "2026-12-14 12:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "McLean, VA",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 88,
+"source": "workday",
+"id": "wd:bah:bah_jobs:R0248029",
+"_ts": 1797270204
+},
+{
+"role_title": "Intern, Technical Support (Test Engineering)",
+"company": "General Dynamics",
+"posted_at": "2026-12-14",
+"link": "https://careers-gd-ots.icims.com/jobs/38827/intern%2c-technical-support-%28test-engineering%29/job",
+"detected_at": "2026-12-14 12:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "US, NE-Lincoln",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "icims",
+"id": "ic:careers-gd-ots:38827",
+"_ts": 1797270204
 }
 ]
