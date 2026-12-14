@@ -5922,23 +5922,23 @@
 "last_digest": 1797276629,
 "last_run": {
 "boards": 858,
-"duration_s": 204.3,
+"duration_s": 193.1,
 "errors": {
-"0": 49,
+"0": 56,
 "429": 257
 },
 "excluded_citizen_only": 0,
-"failed": 306,
-"immediate": 2,
-"interns": 2879,
-"jobs": 54828,
-"new_alerts": 4,
-"ok": 552,
-"ran_at": "2026-12-14 15:20 ET",
-"throttled": 306,
+"failed": 313,
+"immediate": 1,
+"interns": 2846,
+"jobs": 54557,
+"new_alerts": 1,
+"ok": 545,
+"ran_at": "2026-12-14 15:24 ET",
+"throttled": 313,
 "top_boards": 407,
-"top_ok": 367,
-"tracked_intern_postings": 27142
+"top_ok": 361,
+"tracked_intern_postings": 27143
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -5993,6 +5993,7 @@
 "abb|engineering manufacturing": 1797271449,
 "abb|engineering mechanical": 1796147418,
 "abb|engineering multiphysics": 1796147418,
+"abb|engineering product": 1797279861,
 "abb|engineering systems": 1796059324,
 "abb|environment health mebane nc safety": 1796146878,
 "abb|environment health safety": 1796058348,

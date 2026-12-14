@@ -100907,5 +100907,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-alliancedata-breadfinancial-us-R1013438",
 "_ts": 1797279652
+},
+{
+"role_title": "Product Engineering Internship",
+"company": "ABB",
+"posted_at": "2026-12-14 15:24 ET (first seen)",
+"link": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Apodaca-Nuevo-Len-Mexico/Product-Engineering-Internship_JR00047853",
+"detected_at": "2026-12-14 15:24 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Apodaca, Nuevo León, Mexico",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "workday",
+"id": "wd:abb:external_career_page:JR00047853",
+"_ts": 1797279861
 }
 ]
