@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Blizzard 2027 Summer Internships - Site Reliability Engineering",
-"company": "Blizzard Entertainment",
-"posted_at": "2026-11-30 13:35 ET (first seen)",
-"link": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Site-Reliability-Engineering_R028427",
-"detected_at": "2026-11-30 13:35 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "SWE",
-"location": "Irvine - Blizzard - Blizzard Way",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 94,
-"source": "workday",
-"id": "wd:xboxgaming:Blizzard_External_Careers:R028427",
-"_ts": 1796063749
-},
-{
 "role_title": "Systems Engineering Intern - Edge AI",
 "company": "Texas Instruments",
 "posted_at": "2026-11-30",
@@ -101097,5 +101078,24 @@
 "source": "smartrecruiters",
 "id": "sr:HarvardUniversity:3743990017432616",
 "_ts": 1797273046
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "NetJets",
+"posted_at": "2026-12-14 13:21 ET",
+"link": "https://netjets.jobs.hr.cloud.sap/us/job/Columbus-Software-Engineering-Intern-(NJUS)-OH-43219/1426878200/?ats=successfactors",
+"detected_at": "2026-12-14 13:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Columbus, OH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:34ff10fd-2e06-4f7c-8ed9-41ee2bc9966b",
+"_ts": 1797273414
 }
 ]
