@@ -5922,23 +5922,23 @@
 "last_digest": 1797276629,
 "last_run": {
 "boards": 858,
-"duration_s": 185.8,
+"duration_s": 199.7,
 "errors": {
-"0": 33,
-"429": 254
+"0": 44,
+"429": 248
 },
 "excluded_citizen_only": 0,
-"failed": 287,
-"immediate": 0,
-"interns": 2909,
-"jobs": 55558,
-"new_alerts": 3,
-"ok": 571,
-"ran_at": "2026-12-14 15:43 ET",
-"throttled": 287,
+"failed": 292,
+"immediate": 1,
+"interns": 2915,
+"jobs": 55386,
+"new_alerts": 1,
+"ok": 566,
+"ran_at": "2026-12-14 15:46 ET",
+"throttled": 292,
 "top_boards": 407,
-"top_ok": 377,
-"tracked_intern_postings": 27165
+"top_ok": 368,
+"tracked_intern_postings": 27170
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9810,6 +9810,7 @@
 "royal bank of canada|advisor banking client ontario personal south student western": 1796874879,
 "royal bank of canada|advisor banking client personal saskatchewan": 1796878232,
 "royal bank of canada|advisor banking client personal student": 1797224679,
+"royal bank of canada|advisor chicoutimi client student": 1797281193,
 "royal bank of canada|advisor client laval student": 1797275437,
 "royal bank of canada|advisor client student": 1797278155,
 "royal bank of canada|banking north ontario personal western": 1796878232,
