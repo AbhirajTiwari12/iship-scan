@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 184,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 185,
 "ashby:context": 25,
 "ashby:cursor": 214,
 "ashby:lendable": 31,
@@ -5924,24 +5924,24 @@
 "last_digest": 1797271226,
 "last_run": {
 "boards": 859,
-"duration_s": 191.3,
+"duration_s": 211.8,
 "errors": {
-"0": 27,
+"0": 232,
 "404": 1,
-"429": 245
+"429": 98
 },
 "excluded_citizen_only": 0,
-"failed": 273,
+"failed": 331,
 "immediate": 1,
-"interns": 2981,
-"jobs": 56171,
+"interns": 2222,
+"jobs": 52583,
 "new_alerts": 1,
-"ok": 586,
-"ran_at": "2026-12-14 14:20 ET",
-"throttled": 272,
+"ok": 528,
+"ran_at": "2026-12-14 14:23 ET",
+"throttled": 330,
 "top_boards": 407,
-"top_ok": 386,
-"tracked_intern_postings": 27069
+"top_ok": 378,
+"tracked_intern_postings": 27071
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8257,6 +8257,7 @@
 "johns hopkins applied physics laboratory|engineering neural": 1796774741,
 "johnson and johnson|j manufacturing": 1796245137,
 "johnson and johnson|jjt": 1796900684,
+"johnson controls|air chiller cooled engineering": 1797276217,
 "johnson controls|apprentice security service": 1796318833,
 "johnson controls|controls hvac systems": 1796923927,
 "johnson controls|controls tech": 1796140184,

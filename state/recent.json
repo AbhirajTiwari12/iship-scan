@@ -101192,5 +101192,24 @@
 "source": "amazon",
 "id": "amzn:10628679",
 "_ts": 1797276022
+},
+{
+"role_title": "Air Cooled Chiller Engineering Intern",
+"company": "Johnson Controls",
+"posted_at": "2026-12-14 14:23 ET (first seen)",
+"link": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Air-Cooled-Chiller-Engineering-Intern_WD30287314",
+"detected_at": "2026-12-14 14:23 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "New Freedom-Pennsylvania-United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:jci:JCI:WD30287314",
+"_ts": 1797276217
 }
 ]
