@@ -5820,7 +5820,7 @@
 "greenhouse:auctane": 46,
 "greenhouse:cribl": 35,
 "greenhouse:drivewealth": 19,
-"greenhouse:hankooktireamericacorp": 39,
+"greenhouse:hankooktireamericacorp": 40,
 "greenhouse:lucidbots": 38,
 "greenhouse:qgenda": 26,
 "greenhouse:shein": 52,
@@ -5929,24 +5929,25 @@
 "fails_v": 2,
 "last_digest": 1797217201,
 "last_run": {
-"boards": 856,
-"duration_s": 212.5,
+"boards": 4857,
+"duration_s": 357.6,
 "errors": {
-"0": 45,
-"429": 264
+"0": 27,
+"404": 1,
+"429": 817
 },
 "excluded_citizen_only": 0,
-"failed": 309,
+"failed": 845,
 "immediate": 0,
-"interns": 2948,
-"jobs": 54924,
-"new_alerts": 0,
-"ok": 547,
-"ran_at": "2026-12-14 06:00 ET",
-"throttled": 309,
+"interns": 8259,
+"jobs": 182439,
+"new_alerts": 1,
+"ok": 4012,
+"ran_at": "2026-12-14 06:03 ET",
+"throttled": 844,
 "top_boards": 407,
-"top_ok": 364,
-"tracked_intern_postings": 26354
+"top_ok": 371,
+"tracked_intern_postings": 26355
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10758,6 +10759,7 @@
 "woven|engineer fusion learning machine pose sensor vehicle": 1796693761,
 "wpp media|associate client facing functions media program": 1796061722,
 "wpp media|associate corporate functions program": 1796061722,
+"wpp media|graduate media performance programmatic wpp": 1797246229,
 "wray ward|design digital": 1796202102,
 "wsp|civil engineering": 1797004886,
 "wsp|construction engineering": 1796424894,
@@ -10855,5 +10857,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1074
+"sweep_n": 1075
 }
