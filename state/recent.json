@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Marketing Analytics Undergraduate Summer Intern",
-"company": "Centene",
-"posted_at": "2026-11-29 23:18 ET (first seen)",
-"link": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808",
-"detected_at": "2026-11-29 23:18 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "SWE",
-"location": "Remote-IL",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 48,
-"source": "workday",
-"id": "wd:centene:Centene_External:1667808",
-"_ts": 1796012290
-},
-{
 "role_title": "Intern, Mechanical Design Engineer",
 "company": "Rockwell Automation",
 "posted_at": "2026-11-29 23:59 ET (first seen)",
@@ -101762,5 +101743,24 @@
 "source": "workday",
 "id": "wd:rbc:RBCEARLYTALENT1:R-0000194733",
 "_ts": 1797220905
+},
+{
+"role_title": "Internship- CS DUV Field Service Engineer",
+"company": "ASML",
+"posted_at": "2026-12-13 23:31 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship--CS-DUV-Field-Service-Engineer_J-00359936",
+"detected_at": "2026-12-13 23:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Austin, TX, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00359936",
+"_ts": 1797222686
 }
 ]
