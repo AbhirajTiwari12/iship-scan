@@ -5923,24 +5923,24 @@
 "fails_v": 2,
 "last_digest": 1797271226,
 "last_run": {
-"boards": 5048,
-"duration_s": 390.6,
+"boards": 4856,
+"duration_s": 372.0,
 "errors": {
-"0": 39,
-"429": 934
+"0": 35,
+"429": 849
 },
 "excluded_citizen_only": 0,
-"failed": 973,
-"immediate": 2,
-"interns": 8207,
-"jobs": 182500,
-"new_alerts": 9,
-"ok": 4075,
-"ran_at": "2026-12-14 13:04 ET",
-"throttled": 973,
+"failed": 884,
+"immediate": 0,
+"interns": 8028,
+"jobs": 180395,
+"new_alerts": 2,
+"ok": 3972,
+"ran_at": "2026-12-14 13:10 ET",
+"throttled": 884,
 "top_boards": 407,
-"top_ok": 359,
-"tracked_intern_postings": 26972
+"top_ok": 361,
+"tracked_intern_postings": 26976
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7426,6 +7426,7 @@
 "eurofins|3 6 it month opportunity or": 1796137326,
 "eurofins|6 ai engineering month software": 1796733654,
 "eurofins|6 benefits compensation month": 1796633628,
+"eurofins|chemistry development method validation": 1797271856,
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "eversource energy|artificial intelligence it security": 1796137326,
 "eversource energy|ct distribution engineering hybrid schedule": 1796166108,
@@ -7842,6 +7843,7 @@
 "heartflow|system test": 1796427284,
 "heidelberg materials|electrical engineer": 1796733654,
 "henkel|application product": 1796202102,
+"here technologies|ai physical research": 1797271856,
 "hermeus|avionics engineering manufacturing": 1796926177,
 "hewlett packard enterprise|admin ai engineer hpc hw service sw system": 1796064326,
 "hewlett packard enterprise|ai efficiency": 1796929284,
@@ -11019,5 +11021,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1104
+"sweep_n": 1105
 }
