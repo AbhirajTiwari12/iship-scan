@@ -5920,24 +5920,24 @@
 "fails_v": 2,
 "last_digest": 1797287524,
 "last_run": {
-"boards": 5052,
-"duration_s": 366.9,
+"boards": 860,
+"duration_s": 194.8,
 "errors": {
-"0": 45,
-"429": 1030
+"0": 279,
+"429": 72
 },
 "excluded_citizen_only": 0,
-"failed": 1075,
-"immediate": 1,
-"interns": 7957,
-"jobs": 179886,
-"new_alerts": 4,
-"ok": 3977,
-"ran_at": "2026-12-14 17:50 ET",
-"throttled": 1075,
+"failed": 351,
+"immediate": 0,
+"interns": 2107,
+"jobs": 48561,
+"new_alerts": 0,
+"ok": 509,
+"ran_at": "2026-12-14 17:56 ET",
+"throttled": 351,
 "top_boards": 407,
-"top_ok": 353,
-"tracked_intern_postings": 27290
+"top_ok": 368,
+"tracked_intern_postings": 27291
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
