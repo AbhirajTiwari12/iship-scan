@@ -5921,23 +5921,23 @@
 "last_digest": 1797287524,
 "last_run": {
 "boards": 860,
-"duration_s": 203.6,
+"duration_s": 194.1,
 "errors": {
-"0": 54,
-"429": 261
+"0": 39,
+"429": 243
 },
 "excluded_citizen_only": 0,
-"failed": 315,
+"failed": 282,
 "immediate": 1,
-"interns": 2910,
-"jobs": 54627,
+"interns": 3004,
+"jobs": 55933,
 "new_alerts": 1,
-"ok": 545,
-"ran_at": "2026-12-14 18:52 ET",
-"throttled": 315,
+"ok": 578,
+"ran_at": "2026-12-14 18:55 ET",
+"throttled": 282,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 27381
+"top_ok": 376,
+"tracked_intern_postings": 27384
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9167,6 +9167,7 @@
 "nokia|information quantum research": 1796897956,
 "nokia|mobile network system": 1797006133,
 "nokia|network optical passive": 1796651143,
+"nokia|photonic test": 1797292535,
 "nordson|engineer manufacturing": 1796075807,
 "nordson|engineering tooling": 1796659408,
 "north carolina s electric cooperatives|analyst data": 1796427284,
