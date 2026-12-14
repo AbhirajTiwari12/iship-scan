@@ -5920,24 +5920,24 @@
 "fails_v": 2,
 "last_digest": 1797287524,
 "last_run": {
-"boards": 860,
-"duration_s": 185.4,
+"boards": 5052,
+"duration_s": 366.9,
 "errors": {
-"0": 47,
-"429": 261
+"0": 45,
+"429": 1030
 },
 "excluded_citizen_only": 0,
-"failed": 308,
-"immediate": 0,
-"interns": 2868,
-"jobs": 54775,
-"new_alerts": 2,
-"ok": 552,
-"ran_at": "2026-12-14 17:44 ET",
-"throttled": 308,
+"failed": 1075,
+"immediate": 1,
+"interns": 7957,
+"jobs": 179886,
+"new_alerts": 4,
+"ok": 3977,
+"ran_at": "2026-12-14 17:50 ET",
+"throttled": 1075,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 27282
+"top_ok": 353,
+"tracked_intern_postings": 27290
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6248,8 +6248,11 @@
 "amgen|business d insights performance r": 1796774741,
 "amgen|business d insights performance r undergrad": 1796780065,
 "amgen|cambridge ma operations undergrad": 1796947619,
+"amgen|chemistry grad protein": 1797288643,
+"amgen|cmc graduate": 1797288643,
 "amgen|eh grad s": 1796931421,
 "amgen|global health impact inclusive undergrad": 1796844149,
+"amgen|grad regulatory writing": 1797288643,
 "amh|field services": 1796749232,
 "amneal new jersey|49 control design engineering equipment pw troubleshooting": 1796963518,
 "amperesand|engineering quality": 1797283516,
@@ -6713,6 +6716,7 @@
 "booz allen hamilton|ai corporate data growth intelligence": 1796762669,
 "booz allen hamilton|albuquerque developer games nm software university": 1796693761,
 "booz allen hamilton|annapolis engineer games junction md systems university": 1796936077,
+"booz allen hamilton|atlanta data ga games scientist university": 1797288643,
 "booz allen hamilton|atlanta developer ga games software university": 1796927601,
 "booz allen hamilton|beach engineer fl ft games systems university walton": 1796956236,
 "booz allen hamilton|co colorado engineer games springs systems university": 1796693761,
@@ -11119,5 +11123,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1123
+"sweep_n": 1124
 }
