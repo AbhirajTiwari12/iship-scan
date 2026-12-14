@@ -5924,23 +5924,23 @@
 "last_digest": 1797271226,
 "last_run": {
 "boards": 857,
-"duration_s": 197.9,
+"duration_s": 185.1,
 "errors": {
-"0": 52,
-"429": 262
+"0": 45,
+"429": 260
 },
-"excluded_citizen_only": 1,
-"failed": 314,
-"immediate": 2,
-"interns": 2841,
-"jobs": 54639,
-"new_alerts": 2,
-"ok": 543,
-"ran_at": "2026-12-14 13:17 ET",
-"throttled": 314,
+"excluded_citizen_only": 0,
+"failed": 305,
+"immediate": 0,
+"interns": 2886,
+"jobs": 54962,
+"new_alerts": 1,
+"ok": 552,
+"ran_at": "2026-12-14 13:20 ET",
+"throttled": 305,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 26981
+"top_ok": 370,
+"tracked_intern_postings": 26990
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7395,6 +7395,7 @@
 "ensign bickford industries|rewards total": 1797266831,
 "entegris|associate icps research": 1796747585,
 "entegris|chain data digital it ops supply": 1796937369,
+"entegris|d r": 1797272434,
 "entegris|engineering manufacturing": 1796740571,
 "entegris|engineering npi": 1796738812,
 "entegris|excellence operational": 1796740571,
