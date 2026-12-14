@@ -5928,24 +5928,24 @@
 "fails_v": 2,
 "last_digest": 1797260475,
 "last_run": {
-"boards": 4854,
-"duration_s": 436.7,
+"boards": 855,
+"duration_s": 206.2,
 "errors": {
-"0": 31,
-"429": 802
+"0": 71,
+"429": 260
 },
-"excluded_citizen_only": 1,
-"failed": 833,
-"immediate": 2,
-"interns": 8202,
-"jobs": 181861,
-"new_alerts": 4,
-"ok": 4021,
-"ran_at": "2026-12-14 11:18 ET",
-"throttled": 833,
+"excluded_citizen_only": 0,
+"failed": 331,
+"immediate": 0,
+"interns": 2863,
+"jobs": 54037,
+"new_alerts": 1,
+"ok": 524,
+"ran_at": "2026-12-14 11:25 ET",
+"throttled": 331,
 "top_boards": 407,
-"top_ok": 366,
-"tracked_intern_postings": 26583
+"top_ok": 349,
+"tracked_intern_postings": 26590
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9458,6 +9458,7 @@
 "redapt|ai artificial intelligence": 1796859814,
 "redbull|analytics crm data": 1796305108,
 "redwood materials|power systems": 1797011686,
+"reframe systems|dream": 1797265535,
 "regions bank|data digital etp operations technology": 1796065046,
 "rehlko|factory smart": 1796405901,
 "reingold|december design ui ux": 1796867566,
