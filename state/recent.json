@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks",
-"company": "Bank of Montreal",
-"posted_at": "2026-11-30 06:32 ET (first seen)",
-"link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860",
-"detected_at": "2026-11-30 06:32 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Chicago, IL, USA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "workday",
-"id": "wd:bmo:Privileged:R260032860",
-"_ts": 1796038342
-},
-{
-"role_title": "F&B Intern | The Ritz-Carlton, Aruba",
-"company": "Marriott International",
-"posted_at": "2026-11-30",
-"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26155707",
-"detected_at": "2026-11-30 06:47 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Palm Beach, Aruba, Aruba",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "oracle",
-"id": "or:ejwl:CX:26155707",
-"_ts": 1796039241
-},
-{
 "role_title": "Students & Graduates Intern",
 "company": "Caterpillar Inc.",
 "posted_at": "2026-11-30 07:27 ET (first seen)",
@@ -101306,5 +101268,24 @@
 "source": "smartrecruiters",
 "id": "sr:Sia:744000166923639",
 "_ts": 1797247380
+},
+{
+"role_title": "Internship Product Management Chassis",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-14 06:55 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000166930595",
+"detected_at": "2026-12-14 06:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Karlsruhe, BW, DE",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000166930595",
+"_ts": 1797249134
 }
 ]
