@@ -5814,7 +5814,7 @@
 "ashby:limble": 49,
 "ashby:parabola-io": 26,
 "ashby:the-robotics-company": 44,
-"greenhouse:abnormalsecurity": 41,
+"greenhouse:abnormalsecurity": 42,
 "greenhouse:amca": 34,
 "greenhouse:apolloio": 47,
 "greenhouse:auctane": 46,
@@ -5921,24 +5921,25 @@
 "fails_v": 2,
 "last_digest": 1797276629,
 "last_run": {
-"boards": 858,
-"duration_s": 193.1,
+"boards": 5050,
+"duration_s": 378.0,
 "errors": {
-"0": 56,
-"429": 257
+"0": 16,
+"404": 1,
+"429": 980
 },
 "excluded_citizen_only": 0,
-"failed": 313,
-"immediate": 1,
-"interns": 2846,
-"jobs": 54557,
-"new_alerts": 1,
-"ok": 545,
-"ran_at": "2026-12-14 15:24 ET",
-"throttled": 313,
+"failed": 997,
+"immediate": 0,
+"interns": 8107,
+"jobs": 181800,
+"new_alerts": 6,
+"ok": 4053,
+"ran_at": "2026-12-14 15:27 ET",
+"throttled": 996,
 "top_boards": 407,
-"top_ok": 361,
-"tracked_intern_postings": 27143
+"top_ok": 384,
+"tracked_intern_postings": 27153
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7311,6 +7312,7 @@
 "dlhcorporation|1552 ai job support technology": 1796415094,
 "dlh|1552 ai job support technology": 1796408479,
 "dlh|ai support technology": 1796427284,
+"dmc engineering|automation engineer seattle uw": 1797280059,
 "docusign|abuse manager product protection": 1797115371,
 "docusign|engineer observability platform software": 1796309563,
 "docusign|engineer software": 1797115371,
@@ -7447,6 +7449,7 @@
 "eurofins|6 ai engineering month software": 1796733654,
 "eurofins|6 benefits compensation month": 1796633628,
 "eurofins|administration sample": 1797273621,
+"eurofins|chemistry": 1797280059,
 "eurofins|chemistry development method validation": 1797271856,
 "eurofins|laboratory microbiology": 1797273046,
 "eurofins|sample storage": 1797273621,
@@ -10376,6 +10379,7 @@
 "sygaldry technologies|hardware quantum": 1796254462,
 "symbotic|ai engineering physical": 1796752170,
 "symbotic|bot controls": 1796753994,
+"symbotic|buyer": 1797280059,
 "symbotic|end engineer front software": 1796757593,
 "symbotic|perception robot": 1796222090,
 "syngenta|breeding early stage wheat": 1796318496,
@@ -10952,9 +10956,12 @@
 "wolf trap foundation for the performing arts|33108 information technology": 1796507293,
 "wolverine world wide|ceo championed digital marketing": 1796654248,
 "wonderful|administration csr healthcare": 1796661254,
+"wonderful|education high school success wonderful": 1797280059,
 "wonderful|family scholar wellness wonderful": 1796845493,
+"wonderful|family wchi wellness wonderful": 1797280059,
 "wonderful|high scholar school success wonderful": 1797018774,
 "wonderful|physical scholar wellness wonderful": 1797031911,
+"wonderful|physical wchi wellness wonderful": 1797280059,
 "wonder|analysis data engineer process": 1796738812,
 "woocheen|cyber sealaska security": 1796867566,
 "woodmenlife|engineer software": 1796415094,
@@ -11074,5 +11081,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1113
+"sweep_n": 1114
 }
