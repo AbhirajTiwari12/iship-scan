@@ -5807,7 +5807,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 183,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 184,
 "ashby:context": 25,
 "ashby:cursor": 214,
 "ashby:lendable": 31,
@@ -5924,24 +5924,24 @@
 "last_digest": 1797271226,
 "last_run": {
 "boards": 859,
-"duration_s": 204.0,
+"duration_s": 191.3,
 "errors": {
-"0": 48,
+"0": 27,
 "404": 1,
-"429": 233
+"429": 245
 },
 "excluded_citizen_only": 0,
-"failed": 282,
+"failed": 273,
 "immediate": 1,
-"interns": 2927,
-"jobs": 55736,
-"new_alerts": 3,
-"ok": 577,
-"ran_at": "2026-12-14 14:16 ET",
-"throttled": 281,
+"interns": 2981,
+"jobs": 56171,
+"new_alerts": 1,
+"ok": 586,
+"ran_at": "2026-12-14 14:20 ET",
+"throttled": 272,
 "top_boards": 407,
-"top_ok": 368,
-"tracked_intern_postings": 27066
+"top_ok": 386,
+"tracked_intern_postings": 27069
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6165,6 +6165,7 @@
 "amazon|admin engineer robotics system": 1796337675,
 "amazon|aerospace engineer manufacturing": 1797269031,
 "amazon|air applied design dev flight modeling prime sciences scientist test vehicle": 1796774075,
+"amazon|annapurna cloud development engineer hardware labs mechanical thermal": 1797276022,
 "amazon|application asic circuit engineer integrated leo project specific": 1796980436,
 "amazon|application asic circut engineer integrated leo project specific": 1796956236,
 "amazon|applied scientist": 1796947619,

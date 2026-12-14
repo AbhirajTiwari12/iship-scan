@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Site Reliability Engineering Intern",
-"company": "Activision Blizzard",
-"posted_at": "2026-11-30 14:09 ET",
-"link": "https://go.vansh.nyc/1My",
-"detected_at": "2026-11-30 14:18 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "SWE",
-"location": "Irvine, CA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 92,
-"source": "feed:vansh",
-"id": "fd:vansh:150dabba-f64b-4a2b-b2db-847b7df339a0",
-"_ts": 1796066328
-},
-{
 "role_title": "EHS Intern",
 "company": "Jabil",
 "posted_at": "2026-11-30 14:24 ET (first seen)",
@@ -101192,5 +101173,24 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2738867",
 "_ts": 1797275814
+},
+{
+"role_title": "Cloud Hardware Development Engineer Intern (Mechanical/Thermal), Annapurna Labs - 2027",
+"company": "Amazon",
+"posted_at": "2026-12-14",
+"link": "https://www.amazon.jobs/en/jobs/10628679/cloud-hardware-development-engineer-intern-mechanical-thermal-annapurna-labs-2027",
+"detected_at": "2026-12-14 14:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Hardware/Chips",
+"location": "Austin, Texas, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "amazon",
+"id": "amzn:10628679",
+"_ts": 1797276022
 }
 ]
