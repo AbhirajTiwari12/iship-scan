@@ -5921,24 +5921,24 @@
 "fails_v": 2,
 "last_digest": 1797282139,
 "last_run": {
-"boards": 5050,
-"duration_s": 377.1,
+"boards": 859,
+"duration_s": 195.4,
 "errors": {
-"0": 40,
-"429": 991
+"0": 256,
+"429": 89
 },
-"excluded_citizen_only": 1,
-"failed": 1031,
-"immediate": 0,
-"interns": 8068,
-"jobs": 181120,
-"new_alerts": 4,
-"ok": 4019,
-"ran_at": "2026-12-14 16:25 ET",
-"throttled": 1031,
+"excluded_citizen_only": 0,
+"failed": 345,
+"immediate": 1,
+"interns": 2160,
+"jobs": 52142,
+"new_alerts": 1,
+"ok": 514,
+"ran_at": "2026-12-14 16:31 ET",
+"throttled": 345,
 "top_boards": 407,
-"top_ok": 357,
-"tracked_intern_postings": 27208
+"top_ok": 372,
+"tracked_intern_postings": 27213
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9927,7 +9927,7 @@
 "saic|technical": 1797036756,
 "saint leo university|accessibility mentor nfws peer student worker": 1796758915,
 "saint leo university|center fws student wellness worker": 1796151086,
-"salesforce|ai builder": 1797281781,
+"salesforce|ai builder": 1797283896,
 "salesforce|delivery demand": 1796910359,
 "salesforce|devops engineer government security": 1796921283,
 "salesforce|engineer software": 1797245099,
