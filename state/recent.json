@@ -101876,5 +101876,43 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC6833",
 "_ts": 1797224679
+},
+{
+"role_title": "Embedded System Engineer Intern, Wireless Product",
+"company": "Passive Logic",
+"posted_at": "2026-12-12 12:12 ET",
+"link": "https://go.vansh.nyc/1Zs",
+"detected_at": "2026-12-14 00:16 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Holladay, UT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:d02aca13-c3f7-4714-884d-088f177e16c2",
+"_ts": 1797225378
+},
+{
+"role_title": "Software Development Intern",
+"company": "Vizo Financial Corporate Credit Union",
+"posted_at": "2026-12-12 13:51 ET",
+"link": "https://go.vansh.nyc/1Zt",
+"detected_at": "2026-12-14 00:16 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Middletown, PA | Remote | United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:b6fdaadf-c80a-40aa-87f8-d0125873b192",
+"_ts": 1797225378
 }
 ]

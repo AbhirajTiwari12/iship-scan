@@ -5935,24 +5935,24 @@
 "fails_v": 2,
 "last_digest": 1797217201,
 "last_run": {
-"boards": 854,
-"duration_s": 177.4,
+"boards": 4854,
+"duration_s": 294.4,
 "errors": {
-"0": 49,
-"429": 234
+"0": 24,
+"429": 829
 },
 "excluded_citizen_only": 0,
-"failed": 283,
+"failed": 853,
 "immediate": 0,
-"interns": 3095,
-"jobs": 55801,
-"new_alerts": 0,
-"ok": 571,
-"ran_at": "2026-12-14 00:13 ET",
-"throttled": 283,
+"interns": 8340,
+"jobs": 182167,
+"new_alerts": 2,
+"ok": 4001,
+"ran_at": "2026-12-14 00:16 ET",
+"throttled": 853,
 "top_boards": 407,
-"top_ok": 373,
-"tracked_intern_postings": 26247
+"top_ok": 371,
+"tracked_intern_postings": 26251
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9158,6 +9158,7 @@
 "parsons|engineering roadway": 1796075264,
 "parsons|engineering structural": 1796170330,
 "parspec|application engineer": 1796693761,
+"passive logic|embedded engineer product system wireless": 1797225378,
 "passive logic|embedded engineer product systems wireless": 1797004886,
 "passivelogic|embedded engineer product system wireless": 1797217009,
 "patientpoint|data engineer governance": 1796073584,
@@ -10639,6 +10640,7 @@
 "vitall|qa software": 1796987651,
 "vizient|commit program purchased services": 1796058959,
 "vizo financial corporate credit union|development must pa paid reside software": 1797217009,
+"vizo financial corporate credit union|development software": 1797225378,
 "voya financial|business process technology": 1797068445,
 "voya financial|finance strategy technology": 1796319013,
 "vt industries|qa software": 1797019907,
@@ -10843,5 +10845,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1050
+"sweep_n": 1051
 }
