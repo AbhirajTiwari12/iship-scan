@@ -5821,7 +5821,7 @@
 "greenhouse:cribl": 35,
 "greenhouse:drivewealth": 19,
 "greenhouse:hankooktireamericacorp": 43,
-"greenhouse:lucidbots": 39,
+"greenhouse:lucidbots": 40,
 "greenhouse:qgenda": 26,
 "greenhouse:shein": 52,
 "greenhouse:udemy": 199,
@@ -5928,24 +5928,25 @@
 "fails_v": 2,
 "last_digest": 1797260475,
 "last_run": {
-"boards": 857,
-"duration_s": 198.4,
+"boards": 4857,
+"duration_s": 413.0,
 "errors": {
-"0": 270,
-"429": 84
+"0": 35,
+"404": 1,
+"429": 803
 },
 "excluded_citizen_only": 0,
-"failed": 354,
+"failed": 839,
 "immediate": 0,
-"interns": 2084,
-"jobs": 51871,
-"new_alerts": 0,
-"ok": 503,
-"ran_at": "2026-12-14 10:17 ET",
-"throttled": 354,
+"interns": 8168,
+"jobs": 180526,
+"new_alerts": 2,
+"ok": 4018,
+"ran_at": "2026-12-14 10:20 ET",
+"throttled": 838,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 26462
+"top_ok": 364,
+"tracked_intern_postings": 26469
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7038,6 +7039,7 @@
 "city of charlotte|4 i undergrad yr": 1796423768,
 "city of charlotte|construction inspection": 1796075264,
 "city of charlotte|design house": 1796156563,
+"city of greeley|ai development ii iii testing": 1797261654,
 "city of new york|aide analyst business college qa": 1797063803,
 "city of new york|design engineer": 1796305108,
 "city of oklahoma city|city part round time year": 1796106182,
@@ -7220,6 +7222,7 @@
 "datadog|phd research science": 1796052261,
 "datadog|research science": 1796056506,
 "daycos|engineer software": 1796126893,
+"dayton freight lines|management": 1797261654,
 "deckers brands|ecommerce hoka na": 1796175612,
 "dell technologies|engineering oem sales solutions undergraduate": 1796665147,
 "dell technologies|graduate isg management product": 1797031296,
@@ -10875,5 +10878,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1092
+"sweep_n": 1093
 }

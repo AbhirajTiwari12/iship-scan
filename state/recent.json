@@ -100280,5 +100280,43 @@
 "source": "workday",
 "id": "wd:cmu:cmu:2025449",
 "_ts": 1797261053
+},
+{
+"role_title": "Intern (II-III) - AI Development and Testing",
+"company": "City of Greeley",
+"posted_at": "2026-12-14",
+"link": "https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857",
+"detected_at": "2026-12-14 10:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Greeley, CO, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "oracle",
+"id": "or:elvp:CX_1001:2857",
+"_ts": 1797261654
+},
+{
+"role_title": "Management Internship",
+"company": "Dayton Freight Lines",
+"posted_at": "2026-12-14 10:20 ET (first seen)",
+"link": "https://careers-daytonfreight.icims.com/jobs/19258/management-internship/job",
+"detected_at": "2026-12-14 10:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "US, IN-Greenwood",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "icims",
+"id": "ic:careers-daytonfreight:19258",
+"_ts": 1797261654
 }
 ]
