@@ -5807,11 +5807,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 179,
-"ashby:context": 23,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 180,
+"ashby:context": 24,
 "ashby:cursor": 214,
 "ashby:lendable": 31,
-"ashby:limble": 44,
+"ashby:limble": 45,
 "ashby:parabola-io": 26,
 "ashby:the-robotics-company": 44,
 "greenhouse:abnormalsecurity": 40,
@@ -5923,24 +5923,25 @@
 "fails_v": 2,
 "last_digest": 1797271226,
 "last_run": {
-"boards": 857,
-"duration_s": 176.9,
+"boards": 5052,
+"duration_s": 371.7,
 "errors": {
-"0": 38,
-"429": 244
+"0": 20,
+"404": 3,
+"429": 977
 },
-"excluded_citizen_only": 1,
-"failed": 282,
-"immediate": 0,
-"interns": 2933,
-"jobs": 55758,
-"new_alerts": 0,
-"ok": 575,
-"ran_at": "2026-12-14 13:54 ET",
-"throttled": 282,
+"excluded_citizen_only": 0,
+"failed": 1000,
+"immediate": 3,
+"interns": 8225,
+"jobs": 182320,
+"new_alerts": 4,
+"ok": 4052,
+"ran_at": "2026-12-14 14:00 ET",
+"throttled": 997,
 "top_boards": 407,
-"top_ok": 379,
-"tracked_intern_postings": 27024
+"top_ok": 380,
+"tracked_intern_postings": 27028
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6668,6 +6669,7 @@
 "blue cross and blue shield of kansas|cyber security": 1796053909,
 "blue cross blue shield of massachusetts|analytics cost data healthcare reporting": 1796342597,
 "blue cross blue shield of massachusetts|analytics cost data healthcare reporting student": 1796319553,
+"blue cross blue shield of michigan|advantage medicare round servicing year": 1797274833,
 "blue cross blue shield of michigan|application full it management year": 1796936077,
 "blue cross blue shield of michigan|operational performance projects": 1796162785,
 "blue cross of idaho|legislative": 1796402224,
@@ -6726,6 +6728,7 @@
 "booz allen|engineer systems": 1796832070,
 "booz allen|quantum research university": 1796837756,
 "borgwarner|business development round technical year": 1797265093,
+"borgwarner|engineering manufacturing": 1797274833,
 "borgwarner|quality": 1796918817,
 "bosch home comfort|ai integration": 1796947619,
 "bosch home comfort|ai research": 1796254462,
@@ -10593,10 +10596,11 @@
 "trimble|electrical engineer": 1796083678,
 "trimble|electrical engineering": 1796059684,
 "trimble|engineer firmware": 1796083678,
+"trimble|engineer hardware software test": 1797274833,
 "trimble|engineer software": 1796023757,
 "trimble|engineer software testing": 1796943882,
 "trimble|engineering firmware": 1796059684,
-"trimble|engineering mechanical": 1796059684,
+"trimble|engineering mechanical": 1797274833,
 "trimble|engineering software": 1796749038,
 "trimble|management operations": 1796859814,
 "trimble|management product": 1796142977,
@@ -11037,5 +11041,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1107
+"sweep_n": 1108
 }
