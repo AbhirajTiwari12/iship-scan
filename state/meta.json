@@ -5871,11 +5871,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 199,
-"ashby:context": 29,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 200,
+"ashby:context": 30,
 "ashby:cursor": 229,
 "ashby:lendable": 35,
-"ashby:limble": 50,
+"ashby:limble": 51,
 "ashby:parabola-io": 30,
 "ashby:the-robotics-company": 48,
 "greenhouse:60decibelsinc": 6,
@@ -5980,25 +5980,25 @@
 "fails_v": 2,
 "last_digest": 1797357647,
 "last_run": {
-"boards": 873,
-"duration_s": 195.8,
+"boards": 5115,
+"duration_s": 424.5,
 "errors": {
-"0": 53,
-"404": 1,
-"429": 269
+"0": 26,
+"404": 3,
+"429": 998
 },
-"excluded_citizen_only": 0,
-"failed": 323,
+"excluded_citizen_only": 1,
+"failed": 1027,
 "immediate": 0,
-"interns": 3097,
-"jobs": 55071,
-"new_alerts": 1,
-"ok": 550,
-"ran_at": "2026-12-15 14:24 ET",
-"throttled": 322,
+"interns": 8426,
+"jobs": 182766,
+"new_alerts": 0,
+"ok": 4088,
+"ran_at": "2026-12-15 14:27 ET",
+"throttled": 1024,
 "top_boards": 408,
-"top_ok": 360,
-"tracked_intern_postings": 28564
+"top_ok": 370,
+"tracked_intern_postings": 28566
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7972,6 +7972,7 @@
 "general dynamics mission systems|engineering": 1796759232,
 "general dynamics mission systems|engineering full software stack": 1796967558,
 "general dynamics mission systems|engineering manufacturing": 1796224178,
+"general dynamics mission systems|engineering mechanical": 1797362851,
 "general dynamics mission systems|engineering software": 1796851776,
 "general dynamics mission systems|engineering software test": 1796937369,
 "general dynamics mission systems|engineering systems": 1796937369,
@@ -11568,5 +11569,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1209
+"sweep_n": 1210
 }
