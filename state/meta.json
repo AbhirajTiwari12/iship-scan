@@ -5918,7 +5918,7 @@
 "workday:gdit|wd5|external_career_site": 15,
 "workday:geico|wd1|External": 6,
 "workday:gensler|wd1|genslercareers": 6,
-"workday:gen|wd1|careers": 23,
+"workday:gen|wd1|careers": 24,
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 13,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
@@ -5983,23 +5983,23 @@
 "last_digest": 1797341422,
 "last_run": {
 "boards": 869,
-"duration_s": 190.6,
+"duration_s": 193.5,
 "errors": {
-"0": 35,
-"429": 251
+"0": 48,
+"429": 246
 },
 "excluded_citizen_only": 0,
-"failed": 286,
+"failed": 294,
 "immediate": 0,
-"interns": 3124,
-"jobs": 56331,
-"new_alerts": 0,
-"ok": 583,
-"ran_at": "2026-12-15 08:30 ET",
-"throttled": 286,
+"interns": 3162,
+"jobs": 55885,
+"new_alerts": 1,
+"ok": 575,
+"ran_at": "2026-12-15 08:40 ET",
+"throttled": 294,
 "top_boards": 408,
-"top_ok": 377,
-"tracked_intern_postings": 28016
+"top_ok": 376,
+"tracked_intern_postings": 28017
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8866,7 +8866,7 @@
 "marriott|housekeeping": 1797312228,
 "marriott|kitchen": 1796643876,
 "marriott|progressive university": 1796153599,
-"marriott|university": 1796697985,
+"marriott|university": 1797342037,
 "marshberry|analyst data": 1796085251,
 "mars|category development strategic": 1796407709,
 "mars|development mars research snacking": 1796761192,
