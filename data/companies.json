@@ -55,6 +55,11 @@
 "token": "abridge"
 },
 {
+"name": "Absci",
+"ats": "ashby",
+"token": "absci"
+},
+{
 "name": "Abundant",
 "ats": "ashby",
 "token": "abundant"
@@ -85,6 +90,11 @@
 "token": "aescape"
 },
 {
+"name": "Aevius Labs",
+"ats": "ashby",
+"token": "aevius"
+},
+{
 "name": "AfterQuery",
 "ats": "ashby",
 "token": "AfterQuery"
@@ -93,6 +103,11 @@
 "name": "Agave",
 "ats": "ashby",
 "token": "agave"
+},
+{
+"name": "AgentDynamics",
+"ats": "ashby",
+"token": "agentdynamics"
 },
 {
 "name": "Agentis Capital",
@@ -375,6 +390,11 @@
 "token": "aurora-operations-inc"
 },
 {
+"name": "Austin Sensing Company",
+"ats": "ashby",
+"token": "austinsensing"
+},
+{
 "name": "Authorium",
 "ats": "ashby",
 "token": "Authorium"
@@ -400,6 +420,11 @@
 "token": "ayosemi"
 },
 {
+"name": "Baba",
+"ats": "ashby",
+"token": "baba"
+},
+{
 "name": "Backbone Systems",
 "ats": "ashby",
 "token": "backbone"
@@ -420,6 +445,11 @@
 "token": "base-power"
 },
 {
+"name": "Basecamp Research",
+"ats": "ashby",
+"token": "basecamp-research"
+},
+{
 "name": "Baseten",
 "ats": "ashby",
 "token": "baseten"
@@ -433,6 +463,11 @@
 "name": "Baton Corporation",
 "ats": "ashby",
 "token": "batoncorporation"
+},
+{
+"name": "Bayesian Health",
+"ats": "ashby",
+"token": "bayesianhealth"
 },
 {
 "name": "Beacon AI",
@@ -1970,6 +2005,11 @@
 "token": "jampack-ai"
 },
 {
+"name": "January",
+"ats": "ashby",
+"token": "january"
+},
+{
 "name": "Jerry",
 "ats": "ashby",
 "token": "jerry.ai"
@@ -2013,6 +2053,11 @@
 "name": "k-ID",
 "ats": "ashby",
 "token": "k-id"
+},
+{
+"name": "Kafene",
+"ats": "ashby",
+"token": "kafene"
 },
 {
 "name": "Kalshi",
@@ -3000,6 +3045,11 @@
 "token": "patch.io"
 },
 {
+"name": "Patch",
+"ats": "ashby",
+"token": "patch"
+},
+{
 "name": "Patreon",
 "ats": "ashby",
 "token": "patreon"
@@ -3368,6 +3418,11 @@
 "name": "Redis",
 "ats": "ashby",
 "token": "redis"
+},
+{
+"name": "Redly Games",
+"ats": "ashby",
+"token": "redlygames"
 },
 {
 "name": "Reevo",
@@ -3810,6 +3865,11 @@
 "token": "span"
 },
 {
+"name": "Spear AI",
+"ats": "ashby",
+"token": "spear-ai"
+},
+{
 "name": "Specter",
 "ats": "ashby",
 "token": "specter"
@@ -3918,6 +3978,11 @@
 "name": "Super",
 "ats": "ashby",
 "token": "super.com"
+},
+{
+"name": "Superlinear",
+"ats": "ashby",
+"token": "superlinear"
 },
 {
 "name": "Surge AI",
@@ -4050,6 +4115,11 @@
 "token": "teza-technologies"
 },
 {
+"name": "The American Housing Corporation",
+"ats": "ashby",
+"token": "american-housing"
+},
+{
 "name": "The Design Rules Company",
 "ats": "ashby",
 "token": "designrulesco"
@@ -4103,6 +4173,11 @@
 "name": "Tonic",
 "ats": "ashby",
 "token": "tonicai"
+},
+{
+"name": "Topline Pro",
+"ats": "ashby",
+"token": "topline-pro"
 },
 {
 "name": "Traba",
@@ -4435,6 +4510,11 @@
 "token": "windborne-systems"
 },
 {
+"name": "Winklevoss Capital",
+"ats": "ashby",
+"token": "winklevosscapital"
+},
+{
 "name": "Within",
 "ats": "ashby",
 "token": "within.ai"
@@ -4448,6 +4528,11 @@
 "name": "World Labs",
 "ats": "ashby",
 "token": "worldlabs"
+},
+{
+"name": "World Mechanics",
+"ats": "ashby",
+"token": "worldmechanics"
 },
 {
 "name": "WorldEngine AI",
@@ -4548,6 +4633,11 @@
 "name": "Zus Health",
 "ats": "ashby",
 "token": "zus-health"
+},
+{
+"name": "Beli",
+"ats": "breezy",
+"token": "beli"
 },
 {
 "name": "Benchmark Space Systems Inc",
@@ -6160,6 +6250,11 @@
 "token": "crunchyroll"
 },
 {
+"name": "Cryptic Vector",
+"ats": "greenhouse",
+"token": "crypticvector"
+},
+{
 "name": "Crystal Dynamics",
 "ats": "greenhouse",
 "token": "crystaldynamics"
@@ -6293,6 +6388,11 @@
 "name": "DH Pace",
 "ats": "greenhouse",
 "token": "dhpace"
+},
+{
+"name": "DHI Group",
+"ats": "greenhouse",
+"token": "dhigroupinc"
 },
 {
 "name": "Dialpad",
@@ -6473,6 +6573,11 @@
 "name": "Echodyne",
 "ats": "greenhouse",
 "token": "echodynecorp"
+},
+{
+"name": "Echodyne",
+"ats": "greenhouse",
+"token": "echodyneinternships"
 },
 {
 "name": "Eclipse Trading",
@@ -6733,6 +6838,11 @@
 "name": "Farallon Capital Management",
 "ats": "greenhouse",
 "token": "faralloncapitalmanagementllc"
+},
+{
+"name": "Farm Credit Bank of Texas",
+"ats": "greenhouse",
+"token": "farmcreditbankoftexas"
 },
 {
 "name": "Farmers Mutual Hail",
@@ -7053,6 +7163,11 @@
 "name": "Geneva Trading",
 "ats": "greenhouse",
 "token": "genevatrading"
+},
+{
+"name": "Genius Sports",
+"ats": "greenhouse",
+"token": "geniussports"
 },
 {
 "name": "GenScript",
@@ -8445,6 +8560,11 @@
 "token": "ncinoearlytalent"
 },
 {
+"name": "Ncino",
+"ats": "greenhouse",
+"token": "ncinoinc"
+},
+{
 "name": "Neo4j",
 "ats": "greenhouse",
 "token": "neo4j"
@@ -8580,6 +8700,11 @@
 "token": "nooks"
 },
 {
+"name": "Northmarq",
+"ats": "greenhouse",
+"token": "northmarq"
+},
+{
 "name": "Northspyre",
 "ats": "greenhouse",
 "token": "northspyre"
@@ -8633,6 +8758,11 @@
 "name": "Obsidian Security",
 "ats": "greenhouse",
 "token": "obsidiansecurity"
+},
+{
+"name": "Ocado Group",
+"ats": "greenhouse",
+"token": "ocadograduate"
 },
 {
 "name": "OceanX",
@@ -9160,6 +9290,11 @@
 "token": "quantiq"
 },
 {
+"name": "Quantum Space",
+"ats": "greenhouse",
+"token": "quantumspacellc"
+},
+{
 "name": "Qube Research & Technologies",
 "ats": "greenhouse",
 "token": "quberesearchandtechnologies"
@@ -9248,6 +9383,11 @@
 "name": "Recursion Pharmaceuticals",
 "ats": "greenhouse",
 "token": "recursionpharmaceuticals"
+},
+{
+"name": "Redapt",
+"ats": "greenhouse",
+"token": "redapt"
 },
 {
 "name": "Reddit",
@@ -9688,6 +9828,16 @@
 "name": "Smartsheet",
 "ats": "greenhouse",
 "token": "smartsheet"
+},
+{
+"name": "Smartsheet",
+"ats": "greenhouse",
+"token": "smartsheetur"
+},
+{
+"name": "Smartsheet",
+"ats": "greenhouse",
+"token": "smartsheetjobads"
 },
 {
 "name": "Snorkel AI",
@@ -11510,6 +11660,11 @@
 "token": "careers-kemin.icims.com"
 },
 {
+"name": "Kentucky Farm Bureau",
+"ats": "icims",
+"token": "careers-kyfb.icims.com"
+},
+{
 "name": "Kimley-Horn",
 "ats": "icims",
 "token": "careers-kimley-horn.icims.com"
@@ -11538,6 +11693,11 @@
 "name": "Kyocera Document Solutions America",
 "ats": "icims",
 "token": "careers-kyocera.icims.com"
+},
+{
+"name": "Kyowa Kirin",
+"ats": "icims",
+"token": "careers-kyowa-kirin.icims.com"
 },
 {
 "name": "Lettuce Entertain You",
@@ -12520,6 +12680,11 @@
 "token": "cleanspark"
 },
 {
+"name": "ClearEdge",
+"ats": "lever",
+"token": "clearedge"
+},
+{
 "name": "CLO Virtual Fashion",
 "ats": "lever",
 "token": "clovirtualfashion"
@@ -12720,6 +12885,11 @@
 "token": "evr"
 },
 {
+"name": "Emerson Collective",
+"ats": "lever",
+"token": "emersoncollective"
+},
+{
 "name": "Empire State Realty Trust",
 "ats": "lever",
 "token": "esrtreit"
@@ -12858,6 +13028,11 @@
 "name": "Galatea Associates",
 "ats": "lever",
 "token": "galatea-associates"
+},
+{
+"name": "Gauntlet Networks",
+"ats": "lever",
+"token": "gauntlet"
 },
 {
 "name": "GenBio AI",
@@ -14055,6 +14230,11 @@
 "token": "tutorintelligence"
 },
 {
+"name": "TXSE",
+"ats": "lever",
+"token": "txse"
+},
+{
 "name": "Unison Infrastructure",
 "ats": "lever",
 "token": "unisoninfra"
@@ -14103,6 +14283,11 @@
 "name": "Viget",
 "ats": "lever",
 "token": "viget"
+},
+{
+"name": "Virginia Green",
+"ats": "lever",
+"token": "virginiagreen"
 },
 {
 "name": "Vitana Pediatric & Orthodontic Partners",
@@ -14443,6 +14628,11 @@
 "name": "Carmeuse",
 "ats": "oracle",
 "token": "ekiz.fa.em2.oraclecloud.com|CX"
+},
+{
+"name": "Carnival Corporation",
+"ats": "oracle",
+"token": "eicl.fa.em5.oraclecloud.com|CORP"
 },
 {
 "name": "Cetera Financial Group",
@@ -15085,9 +15275,19 @@
 "token": "edbz.fa.us2.oraclecloud.com|CX"
 },
 {
+"name": "The State Bar of California",
+"ats": "oracle",
+"token": "egsd.fa.us2.oraclecloud.com|CX"
+},
+{
 "name": "The University of Edinburgh",
 "ats": "oracle",
 "token": "elxw.fa.em3.oraclecloud.com|CX_1001"
+},
+{
+"name": "Tiffany & Co.",
+"ats": "oracle",
+"token": "eljs.fa.us2.oraclecloud.com|CX"
 },
 {
 "name": "Tradeweb",
@@ -16125,6 +16325,11 @@
 "token": "unily"
 },
 {
+"name": "Unit21",
+"ats": "rippling",
+"token": "unit21"
+},
+{
 "name": "Uplinq",
 "ats": "rippling",
 "token": "uplinq"
@@ -16423,6 +16628,11 @@
 "name": "BlinqLABS",
 "ats": "smartrecruiters",
 "token": "Blinqlabs"
+},
+{
+"name": "Boskalis",
+"ats": "smartrecruiters",
+"token": "Boskalis"
 },
 {
 "name": "Boston Engineering",
@@ -17775,6 +17985,11 @@
 "token": "Zoro"
 },
 {
+"name": "_nology",
+"ats": "workable",
+"token": "nology"
+},
+{
 "name": "Accellor",
 "ats": "workable",
 "token": "accellor"
@@ -17980,6 +18195,11 @@
 "token": "christie-lites-3"
 },
 {
+"name": "CIeNET International",
+"ats": "workable",
+"token": "cienet"
+},
+{
 "name": "Citylitics",
 "ats": "workable",
 "token": "citylitics"
@@ -18160,6 +18380,11 @@
 "token": "euromonitor"
 },
 {
+"name": "EUROPEAN DYNAMICS",
+"ats": "workable",
+"token": "european-dynamics"
+},
+{
 "name": "Eurostar International",
 "ats": "workable",
 "token": "eurostar"
@@ -18268,6 +18493,11 @@
 "name": "Genetec",
 "ats": "workable",
 "token": "genetec-inc"
+},
+{
+"name": "Geoprobe Systems",
+"ats": "workable",
+"token": "geoprobe"
 },
 {
 "name": "Global Engineering & Technology, Inc. (GET)",
@@ -19465,6 +19695,11 @@
 "token": "allstate|wd5|allstate_careers"
 },
 {
+"name": "Ally Financial",
+"ats": "workday",
+"token": "ally|wd1|Ally"
+},
+{
 "name": "ALS Global",
 "ats": "workday",
 "token": "alsglobal|wd103|External"
@@ -19603,6 +19838,11 @@
 "name": "Ames Construction",
 "ats": "workday",
 "token": "amesconstruction|wd12|ames"
+},
+{
+"name": "Amfam",
+"ats": "workday",
+"token": "amfam|wd1|amfam-private"
 },
 {
 "name": "Amgen",
@@ -21335,6 +21575,11 @@
 "token": "clarivate|wd3|Clarivate_Careers"
 },
 {
+"name": "Clark Construction",
+"ats": "workday",
+"token": "clark|wd503|clarkexternal"
+},
+{
 "name": "Clayton",
 "ats": "workday",
 "token": "claytonhomes|wd1|ClaytonCareers"
@@ -21433,6 +21678,11 @@
 "name": "College Board",
 "ats": "workday",
 "token": "collegeboard|wd1|Careers"
+},
+{
+"name": "College of the Holy Cross",
+"ats": "workday",
+"token": "holycross|wd12|careers"
 },
 {
 "name": "Colliers",
@@ -22390,6 +22640,11 @@
 "token": "evonik|wd3|External_Careers"
 },
 {
+"name": "Ewing Marion Kauffman Foundation",
+"ats": "workday",
+"token": "kauffman|wd1|External"
+},
+{
 "name": "Exact Sciences",
 "ats": "workday",
 "token": "exactsciences|wd1|Exact_Sciences"
@@ -22863,6 +23118,11 @@
 "name": "Gartner",
 "ats": "workday",
 "token": "gartner|wd5|EXT"
+},
+{
+"name": "Gdit",
+"ats": "workday",
+"token": "gdit|wd5|gdit_empl_ref"
 },
 {
 "name": "GE Aerospace",
@@ -23825,6 +24085,11 @@
 "token": "intuitive|wd1|irtc_careers"
 },
 {
+"name": "Intuitivemachines",
+"ats": "workday",
+"token": "intuitivemachines|wd115|lanterisspace"
+},
+{
 "name": "Invenergy",
 "ats": "workday",
 "token": "invenergyllc|wd1|invenergycareers"
@@ -24440,6 +24705,11 @@
 "token": "likewize|wd1|External"
 },
 {
+"name": "Lilly USA",
+"ats": "workday",
+"token": "lilly|wd115|cmp"
+},
+{
 "name": "Lineage Logistics",
 "ats": "workday",
 "token": "onelineage|wd1|external"
@@ -24620,6 +24890,11 @@
 "token": "maersk|wd3|maersk_careers"
 },
 {
+"name": "Maersk",
+"ats": "workday",
+"token": "maersk|wd3|Maersk_Manual"
+},
+{
 "name": "Magellan Health",
 "ats": "workday",
 "token": "magellanhealth|wd5|magellan_health_careers"
@@ -24708,6 +24983,11 @@
 "name": "Marmon Holdings",
 "ats": "workday",
 "token": "marmon|wd501|Marmon_MSIP_Internships"
+},
+{
+"name": "Marmon Holdings",
+"ats": "workday",
+"token": "marmon|wd501|Marmon_Internships"
 },
 {
 "name": "Marriott Vacations Worldwide",
@@ -25305,6 +25585,11 @@
 "token": "ncino|wd5|nCinoCareers"
 },
 {
+"name": "Ncr",
+"ats": "workday",
+"token": "ncr|wd1|ext_intern"
+},
+{
 "name": "NCR Atleos",
 "ats": "workday",
 "token": "ncratleos|wd1|ext_non_usalteos"
@@ -25635,6 +25920,11 @@
 "token": "omya|wd3|Omya"
 },
 {
+"name": "OneDigital",
+"ats": "workday",
+"token": "onedigital|wd504|OneDigital"
+},
+{
 "name": "OneMain Financial",
 "ats": "workday",
 "token": "myhrhome|wd1|OneMainCareers"
@@ -25698,6 +25988,11 @@
 "name": "Orchid Orthopedic Solutions",
 "ats": "workday",
 "token": "orchidortho|wd5|careers"
+},
+{
+"name": "Ordnance Survey",
+"ats": "workday",
+"token": "ordnancesurvey|wd3|OS_Careers"
 },
 {
 "name": "Oregon State Government",
@@ -26115,6 +26410,11 @@
 "token": "pwc|wd3|US_Experienced_Careers"
 },
 {
+"name": "PricewaterhouseCoopers (PwC)",
+"ats": "workday",
+"token": "pwc|wd3|crm_experienced_careers_site"
+},
+{
 "name": "Prime Therapeutics",
 "ats": "workday",
 "token": "primetherapeutics|wd1|PrimeTherapeuticsCareers"
@@ -26243,6 +26543,11 @@
 "name": "QBE Insurance",
 "ats": "workday",
 "token": "qbe|wd3|qbe-careers"
+},
+{
+"name": "Qnity",
+"ats": "workday",
+"token": "qnity|wd503|Jobs"
 },
 {
 "name": "QTS",
@@ -27050,6 +27355,11 @@
 "token": "snapchat|wd1|snap"
 },
 {
+"name": "Snap",
+"ats": "workday",
+"token": "snapchat|wd1|sourced"
+},
+{
 "name": "Snap Finance",
 "ats": "workday",
 "token": "snapfinance|wd1|snap_external_careers"
@@ -27625,6 +27935,11 @@
 "token": "dallascityhall|wd5|CODCareers"
 },
 {
+"name": "The Clearing House",
+"ats": "workday",
+"token": "theclearinghouse|wd108|TheClearingHouse"
+},
+{
 "name": "The Coca-Cola Company",
 "ats": "workday",
 "token": "coke|wd1|coca-cola-careers"
@@ -27828,6 +28143,11 @@
 "name": "Toyota",
 "ats": "workday",
 "token": "toyota|wd503|tmna"
+},
+{
+"name": "TP-ICAP",
+"ats": "workday",
+"token": "tp|wd107|TP-ICAP"
 },
 {
 "name": "TP-Link Systems",
