@@ -5870,7 +5870,7 @@
 "ashby:cursor": 229,
 "ashby:lendable": 31,
 "ashby:limble": 49,
-"ashby:parabola-io": 26,
+"ashby:parabola-io": 27,
 "ashby:the-robotics-company": 48,
 "greenhouse:60decibelsinc": 6,
 "greenhouse:abnormalsecurity": 44,
@@ -5880,7 +5880,7 @@
 "greenhouse:cribl": 39,
 "greenhouse:drivewealth": 23,
 "greenhouse:hankooktireamericacorp": 43,
-"greenhouse:layerzerolabs": 6,
+"greenhouse:layerzerolabs": 7,
 "greenhouse:lucidbots": 42,
 "greenhouse:qgenda": 30,
 "greenhouse:shein": 56,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797303690,
 "last_run": {
-"boards": 875,
-"duration_s": 208.5,
+"boards": 4917,
+"duration_s": 381.0,
 "errors": {
-"0": 55,
-"429": 266
+"0": 39,
+"404": 2,
+"429": 814
 },
-"excluded_citizen_only": 2,
-"failed": 321,
-"immediate": 3,
-"interns": 3123,
-"jobs": 55315,
-"new_alerts": 3,
-"ok": 554,
-"ran_at": "2026-12-15 03:59 ET",
-"throttled": 321,
+"excluded_citizen_only": 0,
+"failed": 855,
+"immediate": 0,
+"interns": 8469,
+"jobs": 182536,
+"new_alerts": 1,
+"ok": 4062,
+"ran_at": "2026-12-15 04:03 ET",
+"throttled": 853,
 "top_boards": 408,
-"top_ok": 364,
-"tracked_intern_postings": 27916
+"top_ok": 359,
+"tracked_intern_postings": 27917
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9740,6 +9741,7 @@
 "ralliant|engineering quantum sensing": 1796925783,
 "ralliant|engineering software": 1796397793,
 "ramboll|air quality": 1796734782,
+"ramboll|analyst aug feb placement wind": 1797325384,
 "ramboll|engineering environmental science": 1796228343,
 "ramboll|site solutions": 1797010042,
 "rambus|engineering system validation": 1796064866,
@@ -11335,5 +11337,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1166
+"sweep_n": 1167
 }
