@@ -5879,7 +5879,7 @@
 "ashby:parabola-io": 30,
 "ashby:the-robotics-company": 48,
 "greenhouse:60decibelsinc": 6,
-"greenhouse:abnormalsecurity": 44,
+"greenhouse:abnormalsecurity": 45,
 "greenhouse:amca": 38,
 "greenhouse:apolloio": 51,
 "greenhouse:auctane": 51,
@@ -5980,24 +5980,25 @@
 "fails_v": 2,
 "last_digest": 1797363279,
 "last_run": {
-"boards": 872,
-"duration_s": 192.3,
+"boards": 4920,
+"duration_s": 444.6,
 "errors": {
-"0": 42,
-"429": 272
+"0": 26,
+"404": 1,
+"429": 845
 },
 "excluded_citizen_only": 0,
-"failed": 314,
-"immediate": 2,
-"interns": 3032,
-"jobs": 55524,
-"new_alerts": 5,
-"ok": 558,
-"ran_at": "2026-12-15 15:04 ET",
-"throttled": 314,
+"failed": 872,
+"immediate": 0,
+"interns": 8309,
+"jobs": 181649,
+"new_alerts": 2,
+"ok": 4048,
+"ran_at": "2026-12-15 15:08 ET",
+"throttled": 871,
 "top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 28610
+"top_ok": 372,
+"tracked_intern_postings": 28620
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7565,6 +7566,7 @@
 "eli lilly and|ai data discovery phd science": 1796202102,
 "eli lilly and|analytics customer data engineering insights": 1796216814,
 "eli lilly and|technology": 1796216814,
+"elk valley resources|health hygiene may occupational": 1797365299,
 "elk valley resources|may responsibility social": 1796936602,
 "emcor|co electric gibson inc": 1796853128,
 "emcor|it": 1796226631,
@@ -7916,6 +7918,7 @@
 "genentech|center computational excellence genentech gred sciences": 1797262871,
 "genentech|center computational excellence sciences": 1797264414,
 "genentech|chemistry computational": 1797361687,
+"genentech|chemistry molecule process synthetic": 1797365299,
 "genentech|computer development engineering focus pharma science technical": 1797010042,
 "genentech|development microbiology pharma pmv purification technical virology": 1796846200,
 "genentech|development pharmacodynamics pharmacokinetics sciences tpkpd translational": 1797289223,
@@ -11585,5 +11588,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1212
+"sweep_n": 1213
 }
