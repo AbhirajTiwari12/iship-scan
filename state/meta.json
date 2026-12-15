@@ -5982,23 +5982,23 @@
 "last_digest": 1797336299,
 "last_run": {
 "boards": 869,
-"duration_s": 192.1,
+"duration_s": 195.4,
 "errors": {
-"0": 55,
-"429": 271
+"0": 54,
+"429": 265
 },
 "excluded_citizen_only": 0,
-"failed": 326,
-"immediate": 0,
-"interns": 3025,
-"jobs": 54936,
-"new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-15 07:04 ET",
-"throttled": 326,
+"failed": 319,
+"immediate": 2,
+"interns": 3052,
+"jobs": 55058,
+"new_alerts": 2,
+"ok": 550,
+"ran_at": "2026-12-15 07:08 ET",
+"throttled": 319,
 "top_boards": 408,
-"top_ok": 356,
-"tracked_intern_postings": 27990
+"top_ok": 359,
+"tracked_intern_postings": 27992
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6008,6 +6008,7 @@
 "7 eleven|merchandising": 1796162785,
 "a new leaf|analytics impact": 1796693761,
 "abbott|abbott operations program": 1796409090,
+"abbott|apprentice engineer ep field technical verona": 1797336494,
 "abbott|business cancer diagnostics general": 1796829226,
 "abbott|engineering": 1796725538,
 "abbott|science": 1796727030,
@@ -8029,6 +8030,7 @@
 "hewlett packard enterprise|automation engineering": 1796952873,
 "hewlett packard enterprise|cloud developer": 1796952873,
 "hewlett packard enterprise|cloud engagement security": 1796348472,
+"hewlett packard enterprise|college english speaker support technical": 1797336494,
 "hewlett packard enterprise|engineering systems": 1796693761,
 "hewlett packard hp|agentic ai focus insight marketing portfolio product strategy": 1796331585,
 "hewlett packard hp|analysis engineering fluidics group modeling thermal": 1796437271,
