@@ -100299,5 +100299,24 @@
 "source": "workday",
 "id": "wd:littelfuse:Littelfuse-Careers:JR-113192",
 "_ts": 1797326357
+},
+{
+"role_title": "Technical Intern",
+"company": "DXC Technology",
+"posted_at": "2026-12-15 04:31 ET (first seen)",
+"link": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/CHN---WUHAN/Technical-Intern_51596199",
+"detected_at": "2026-12-15 04:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "CHN - WUHAN",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:dxctechnology:dxcjobs:51596199",
+"_ts": 1797327107
 }
 ]

@@ -5870,7 +5870,7 @@
 "ashby:cursor": 229,
 "ashby:lendable": 31,
 "ashby:limble": 49,
-"ashby:parabola-io": 28,
+"ashby:parabola-io": 29,
 "ashby:the-robotics-company": 48,
 "greenhouse:60decibelsinc": 6,
 "greenhouse:abnormalsecurity": 44,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797303690,
 "last_run": {
-"boards": 867,
-"duration_s": 189.4,
+"boards": 4917,
+"duration_s": 341.0,
 "errors": {
-"0": 66,
-"429": 257
+"0": 26,
+"404": 1,
+"429": 863
 },
 "excluded_citizen_only": 0,
-"failed": 323,
-"immediate": 0,
-"interns": 3064,
-"jobs": 54950,
-"new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-15 04:28 ET",
-"throttled": 323,
+"failed": 890,
+"immediate": 1,
+"interns": 8456,
+"jobs": 181929,
+"new_alerts": 1,
+"ok": 4027,
+"ran_at": "2026-12-15 04:31 ET",
+"throttled": 889,
 "top_boards": 408,
-"top_ok": 352,
-"tracked_intern_postings": 27928
+"top_ok": 374,
+"tracked_intern_postings": 27932
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7476,6 +7477,7 @@
 "dxc technology|bi business intelligence": 1796363994,
 "dxc technology|cybersecurity intake": 1796361924,
 "dxc technology|intake ito": 1796361924,
+"dxc technology|technical": 1797327107,
 "dyson|intake": 1796642123,
 "eaton|air design engineer product refueling to": 1796121462,
 "eaton|chain quality": 1796053358,
@@ -11337,5 +11339,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1168
+"sweep_n": 1169
 }
