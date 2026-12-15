@@ -1,98 +1,123 @@
-# Internship digest — Tue Dec 15, 02:34 PM ET
+# Internship digest — Tue Dec 15, 04:05 PM ET
 
-**35 new** since the last digest · 234 more from the past 12h still worth applying to.
+**45 new** since the last digest · 252 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 17 new
+## Group 1 · Prestigious / high-signal (B to C) — 14 new
 
-- **Microsoft** — [Research Intern - AI GPU Optimization for Inference](https://apply.careers.microsoft.com/careers/job/1970393557138831)  
-  United States, Washington, Redmond · posted 2026-12-15 12:55 ET · B · AI/ML
-- **onsemi** — [Summer 2027 Mask Design Automation Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474)  
-  Allen, TX, United States · posted 2026-12-15 · B- · SWE
-- **Morgan Stanley** — [Intern](https://ms.wd5.myworkdayjobs.com/External/job/Chicago-Illinois-United-States-of-America/Intern_JR047510)  
-  Chicago, Illinois, United States of America · posted 2026-12-15 13:39 ET (first seen) · B · General
-- **Akamai Technologies** — [Intern - Product Management](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888)  
-  United States · posted 2026-12-15 · B- · General
-- **ASML** — [Internship - Industrial Engineer / Supply Chain](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Industrial-Engineer---Supply-Chain_J-00359463)  
-  San Diego, CA, USA · posted 2026-12-15 13:11 ET (first seen) · B · Other Eng · ❔ eligibility unverified
-- **Caterpillar Inc.** — [IT Generalist Apprentice](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729)  
-  Nashville, Tennessee · posted 2026-12-15 13:04 ET (first seen) · C+ · SWE · ❔ eligibility unverified
-- **Lockheed Martin** — [Electrical Engineering Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478042280?s=gh-internships-2027)  
-  Littleton, CO · posted 2026-12-15 14:21 ET (first seen) · C+ · EE/ECE · ❔ eligibility unverified
-- **Lockheed Martin** — [Flight Test Engineering Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477358272?s=gh-internships-2027)  
-  Patuxent River, MD · posted 2026-12-15 14:08 ET (first seen) · C+ · Other Eng · 📍VA/MD · ❔ eligibility unverified
-- **BorgWarner** — [Engineering Intern - Powdered Metal Manfacturing](https://borgwarner.wd5.myworkdayjobs.com/BorgWarner_Careers/job/Livonia---Michigan---USA/Engineering-Intern---Powdered-Metal-Manfacturing_R2026-4874)  
-  Livonia - Michigan - USA · posted 2026-12-15 13:39 ET (first seen) · B- · Other Eng · ❔ eligibility unverified
-- **GE Aerospace** — [R5041604 Data Science and AI Digital Technology Intern](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Queretaro/R5041604-Data-Science-and-AI-Digital-Technology-Intern_R5044686-2)  
-  Queretaro · posted 2026-12-15 13:52 ET (first seen) · C · AI/ML · ❔ eligibility unverified
-- **Royal Bank of Canada** — [2027 Summer - Client Advisor Student Intern](https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/OTTAWA-Ontario-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000195036-1)  
-  12 Locations · posted 2026-12-15 13:22 ET (first seen) · C+ · General · ❔ eligibility unverified
-- **Philips** — [Intern - R&D NPI Intern, Disposables – San Diego, CA – 2027](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/San-Diego-California-United-States/Intern---R-D-NPI-Intern--Disposables---San-Diego--CA---2027_590830)  
-  San Diego, California, United States · posted 2026-12-15 13:25 ET (first seen) · C+ · Other Eng
-- **Northrop Grumman** — [2027 Mechanical or Facilities Engineering Intern- Commerce CA](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10264189?s=gh-internships-2027)  
-  United States-California-Commerce · posted 2026-12-15 13:18 ET (first seen) · C+ · Other Eng · ❔ eligibility unverified
-- **AECOM** — [Construction Intern - AECOM Tishman](https://jobs.smartrecruiters.com/AECOM2/744000167289265)  
-  New York, NY, US · posted 2026-12-15 14:12 ET · C · General
-- **Draper** — [Contracts Closeout Intern (Summer 2027)](https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contracts-Closeout-Intern--Summer-2027-_JR003269)  
-  Cambridge, MA · posted 2026-12-15 13:59 ET (first seen) · C · General · ❔ eligibility unverified
-- **NREL** — [Graduate Intern (One Year) Grid Planning Modeling](https://zapply.jobs/l/d/workday-nrel-nlr-R14706?s=gh-internships-2027)  
-  Golden, CO · posted 2026-12-15 13:29 ET (first seen) · C · General · MS · ❔ eligibility unverified
-- **AECOM** — [Water Resources Engineering Intern](https://jobs.smartrecruiters.com/AECOM2/744000167282849)  
-  Mississauga, ON, CA · posted 2026-12-15 13:19 ET · C · Other Eng
+- **Morgan Stanley** — [Intern](https://ms.wd5.myworkdayjobs.com/private/job/Bethesda-Maryland-United-States-of-America/Intern_JR047809)  
+  Bethesda, Maryland, United States of America · posted 2026-12-15 15:34 ET (first seen) · B · General · 📍DC
+- **Oscar Health** — [Technical Product Manager Intern](https://oscarhealth.com/careers/jobs?gh_jid=8484122)  
+  New York, New York, United States · posted 2026-12-15 15:47 ET · B · SWE
+- **Shield AI** — [Software Engineer Co-op - Hardware Test](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true)  
+  Seattle, WA · posted 2026-12-14 19:00 ET · B · Hardware/Chips · ❔ eligibility unverified
+- **onsemi** — [Summer 2027 - Device and Layout Engineering Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2506291)  
+  Scottsdale, AZ, United States · posted 2026-12-15 · B- · Hardware/Chips
+- **General Dynamics Information Technology** — [Technical Intern](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3)  
+  Falls Church, VA · posted 2026-12-14 19:00 ET · C · SWE · 📍DC · ❔ eligibility unverified
+- **Marvell** — [Switch Architecture Intern, MS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422)  
+  Santa Clara, CA · posted 2026-12-15 15:47 ET (first seen) · B- · Hardware/Chips · MS · ❔ eligibility unverified
+- **Marvell** — [Switch Architecture Intern, MS - Summer 2027](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422-1)  
+  Santa Clara, CA · posted 2026-12-15 15:38 ET (first seen) · B- · Hardware/Chips · MS · ❔ eligibility unverified
+- **The Aerospace Corporation** — [Sensor Modeling and Simulation Engineer Intern](https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Sensor-Modeling-and-Simulation-Engineer-Grad-Intern_R017482)  
+  Chantilly, VA · posted 2026-12-14 19:00 ET · C · EE/ECE · 📍DC · ❔ eligibility unverified
+- **Micron Technology** — [Intern - HIG PSE Component Validation](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---HIG-PSE-Component-Validation_JR119814)  
+  Boise, ID - Main Site · posted 2026-12-15 15:57 ET (first seen) · C+ · Hardware/Chips
+- **Lockheed Martin** — [Technical Engineering - Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477103414?s=gh-internships-2027)  
+  Beaufort, SC · posted 2026-12-15 15:43 ET (first seen) · C+ · SWE · ❔ eligibility unverified
+- **Micron Technology** — [Intern - TSE, DRAM](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137)  
+  Boise, ID - Main Site · posted 2026-12-15 15:57 ET (first seen) · C+ · General
+- **Oshkosh Corporation** — [Mechanical Engineer Intern](https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R52016?s=gh-internships-2027)  
+  Oshkosh, Wisconsin, United States · posted 2026-12-15 15:43 ET (first seen) · C+ · Other Eng · ❔ eligibility unverified
+- **Eaton** — [Co-op: Design Engineer Fall 2027](https://zapply.jobs/l/d/eightfold-eaton-687240740625?s=gh-internships-2027)  
+  Jackson, Mississippi, USA, 39206 · posted 2026-12-15 15:04 ET (first seen) · C+ · Other Eng · ❔ eligibility unverified
+- **NREL** — [Post-Undergraduate Intern (Year-Round) Chemist](https://zapply.jobs/l/d/workday-nrel-nlr-R14699?s=gh-internships-2027)  
+  Golden, CO · posted 2026-12-15 15:43 ET (first seen) · C · General · ❔ eligibility unverified
 
-## Group 0 · Reach (A+ to B+) — 1 new
+## Group 0 · Reach (A+ to B+) — 4 new
 
-- **Castelion** — [Intern, Flight Operations](https://job-boards.greenhouse.io/castelioncorporation/jobs/4554739009)  
-  Torrance, CA · posted 2026-12-15 13:39 ET · B+ · General
+- **Tesla** — [Software Engineer Intern - SI Infrastructure](https://www.tesla.com/careers/search/job/293013)  
+  Palo Alto, CA · posted 2026-12-15 14:57 ET · A- · SWE · ❔ eligibility unverified
+- **Meta** — [Research Science Intern - Optimization and ML](https://www.metacareers.com/jobs/1209043004893414)  
+  Redmond, WA · posted 2026-12-15 14:07 ET · A- · AI/ML · ❔ eligibility unverified
+- **Meta** — [Research Scientist Intern - Physical Foundational Model](https://www.metacareers.com/jobs/2220426085498247)  
+  Redmond, WA · posted 2026-12-15 14:07 ET · A- · AI/ML · ❔ eligibility unverified
+- **Meta** — [Optical Engineer Intern - AR Display Engines](https://www.metacareers.com/jobs/3579602805553049)  
+  Redmond, WA · posted 2026-12-15 14:07 ET · A- · Other Eng · ❔ eligibility unverified
 
-## Group 3 · Smaller / lesser-known companies — 12 new
+## Group 2 · C- tier (consulting, defense subs, IT services) — 1 new
 
-- **Clarity Innovations** — [VR/RE Engineer Intern](https://job-boards.greenhouse.io/clarityinnovates/jobs/5327575007)  
-  Herndon, VA · posted 2026-12-15 13:15 ET · Other Eng · 📍DC
-- **RAVE Aerospace** — [Intern - Manufacturing Software Engineering](https://apply.workable.com/j/D583C1C288)  
-  Brea, California, United States · posted 2026-12-15 · SWE
-- **Shield** — [June 2027 Co-Op Software Engineer - Hardware Test - 6381](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333)  
-  Seattle, WA · posted 2026-12-15 · Hardware/Chips · ❔ eligibility unverified
-- **SWBC** — [IT Intern - Business Continuity & Disaster Recovery (Spring 2027)](https://zapply.jobs/l/d/workday-swbc-swbccareers-R0015917?s=gh-internships-2027)  
-  San Antonio, TX · posted 2026-12-15 13:18 ET (first seen) · SWE · ❔ eligibility unverified
-- **Olsson** — [Student Internship - Geotechnical](https://job-boards.greenhouse.io/olsson/jobs/5504228008)  
-  Fayetteville, AR · posted 2026-12-15 13:54 ET · General
-- **Helen of Troy** — [Product Development Intern - OXO](https://helenoftroy.wd503.myworkdayjobs.com/Main_HoT/job/USA---New-York-New-York/Product-Development-Intern---OXO_R0006320-1)  
-  USA - New York, New York · posted 2026-12-15 13:39 ET (first seen) · General
-- **Olsson** — [Student Internship - Telecommunications AutoCAD Drafting](https://job-boards.greenhouse.io/olsson/jobs/5511612008)  
-  Lincoln, NE; North Kansas City, MO; Overland Park, KS · posted 2026-12-15 12:51 ET · General
-- **Stantec** — [Structural Engineering Intern - Mining (Summer 2027)](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009205)  
-  Bakersfield, CA, United States · posted 2026-12-15 · Other Eng
-- **Helen of Troy** — [Engineering Intern - OXO](https://helenoftroy.wd503.myworkdayjobs.com/Main_HoT/job/USA---New-York-New-York/Engineering-Intern---OXO_R0006317)  
-  USA - New York, New York · posted 2026-12-15 13:39 ET (first seen) · Other Eng
-- **The Toro Company** — [Test Engineering Intern - Ditch Witch](https://zapply.jobs/l/d/workday-ttc-toro-external-careers-JR17320?s=gh-internships-2027)  
-  Perry, OK · posted 2026-12-15 14:21 ET (first seen) · Other Eng · ❔ eligibility unverified
-- **Clarios** — [Product Engineering: Modeling Intern (Summer 2027)](https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD49904?s=gh-internships-2027)  
-  WI · posted 2026-12-15 14:21 ET (first seen) · Other Eng · ❔ eligibility unverified
-- **Berkshire Hathaway Energy** — [Intern - Manufacturing Technician (Clifton, KS)](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006217)  
-  Clifton, KS, United States · posted 2026-12-15 · Other Eng · ❔ eligibility unverified
+- **CACI** — [Application Developer Intern - Summer 2027](https://caci.wd1.myworkdayjobs.com/external/job/King-George-VA-US/Application-Developer-Intern---Summer-2027_336149)  
+  King George, VA · posted 2026-12-15 · C- · SWE · 📍VA/MD · ❔ eligibility unverified
 
-## Group 4 · Big-name non-tech companies with software teams — 5 new
+## Group 3 · Smaller / lesser-known companies — 25 new
 
-- **AbbVie** — [2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017463056)  
-  North Chicago, IL, US · posted 2026-12-15 14:30 ET · G4 · AI/ML
-- **AbbVie** — [2027 Combination Product Development Lab and Verification Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017461776)  
-  North Chicago, IL, US · posted 2026-12-15 14:05 ET · G4 · Hardware/Chips
-- **Genentech** — [2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847)  
-  South San Francisco · posted 2026-12-15 13:32 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
-- **Genentech** — [Summer Intern -- Computational Chemistry](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Summer-Intern----Computational-Chemistry_202612-131520)  
-  South San Francisco · posted 2026-12-15 14:08 ET (first seen) · G4 · General · ❔ eligibility unverified
-- **AbbVie** — [2027 Peptide Process Chemistry Intern (PhD)](https://jobs.smartrecruiters.com/AbbVie/3743990017462826)  
-  North Chicago, IL, US · posted 2026-12-15 14:25 ET · G4 · General · PhD
+- **Carnegie Mellon University** — [Undergraduate Research Intern - College of Engineering - Department of Biomedical Engineering](https://cmu.wd115.myworkdayjobs.com/cmu/job/Pittsburgh-PA/Undergraduate-Research-Intern---College-of-Engineering---Department-of-Biomedical-Engineering_2025457)  
+  Pittsburgh, PA · posted 2026-12-15 15:57 ET (first seen) · AI/ML
+- **Metropolitan Transportation Authority** — [Open Data Engineer Intern](https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE?nl=1&nl=1&fr=false)  
+  NYC · posted 2026-12-15 14:47 ET · SWE
+- **Businessolver** — [Software Engineer Intern](https://www.businessolver.com/careers/openings/?gh_jid=8487756)  
+  Remote in USA · posted 2026-12-15 11:36 ET · SWE
+- **Trinzic** — [Planetary Sampling Automation Development Internship](https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Planetary-Sampling-Automation-Development-Internship_R3002285-1)  
+  Moffett Field, California · posted 2026-12-15 14:57 ET (first seen) · SWE
+- **Ralliant** — [AI Product Quality & Innovation Intern (Summer 2027)](https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333)  
+  Beaverton, OR, United States · posted 2026-12-15 · AI/ML
+- **Lactalis** — [Digital Assets Intern](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735679)  
+  Buffalo, NY · posted 2026-12-15 14:11 ET · SWE
+- **Shield** — [Software Engineer Co-op, Hardware Test](https://go.vansh.nyc/21D)  
+  Seattle, WA · posted 2026-12-15 12:13 ET · Hardware/Chips · ❔ eligibility unverified
+- **Raveaerospace** — [Intern - Manufacturing Software Engineering](https://apply.workable.com/raveaerospace/j/D583C1C288/)  
+  Brea, CA · posted 2026-12-15 · SWE · ❔ eligibility unverified
+- **Oregon State University** — [EECS Graduate Student Web Developer Intern](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Corvallis-Main-Campus/EECS-Graduate-Student-Web-Developer_JR0002215)  
+  Corvallis, OR · posted 2026-12-14 19:00 ET · SWE · MS · ❔ eligibility unverified
+- **Air Space Intelligence** — [Software Engineer Intern](https://jobs.ashbyhq.com/airspace-intelligence.com/210a7893-d9e1-4f75-9efb-cbe7879ed018/application?embed=true)  
+  Boston, MA · posted 2026-12-14 19:00 ET · SWE · ❔ eligibility unverified
+- **APEX Analytix** — [AI Engineer Intern](https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7)  
+  Greensboro, NC · posted 2026-12-15 14:38 ET (first seen) · AI/ML · ❔ eligibility unverified
+- **Vantage MedTech** — [Medical Device Electrical Engineer Intern](https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS)  
+  Olathe, KS · posted 2026-12-15 14:12 ET · EE/ECE
+- **WSP** — [Environmental Intern](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-25133)  
+  Windsor, CT, United States | Cary, NC, United States · posted 2026-12-15 · General
+- **Elk Valley Resources** — [May 2027 Occupational Health & Hygiene Co-op](https://jobs.lever.co/evr/3408b26f-54d7-41d6-bc52-bf5d60d84390)  
+  Elkford, BC · posted 2026-12-15 15:03 ET · General
+- **Re:Build Manufacturing** — [High School Intern – Welding & Fabrication](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4764449005)  
+  Rochester, NY · posted 2026-12-15 14:51 ET · General
+- **Imerys** — [Environmental Intern](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/Sylacauga-Alabama-USA/Environmental-Intern_REQ-12367)  
+  Sylacauga, Alabama, USA · posted 2026-12-15 14:57 ET (first seen) · General
+- **Imerys** — [Geology Intern](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/Sylacauga-Alabama-USA/Geology-Intern_REQ-12377)  
+  Sylacauga, Alabama, USA | Marble Hill, Georgia, USA · posted 2026-12-15 14:57 ET (first seen) · General
+- **Alexion** — [Summer 2027 Intern, Injectable Drug Product Development](https://astrazeneca.wd3.myworkdayjobs.com/alexion/job/US---New-Haven---CT/Summer-2027-Intern--Injectable-Drug-Product-Development_R-266636)  
+  US - New Haven - CT · posted 2026-12-15 14:38 ET (first seen) · General
+- **APM Terminals** — [Planning Summer Intern](https://maersk.wd3.myworkdayjobs.com/APMT_Careers/job/USA-New-Jersey-Elizabeth-07207/Planning-Summer-Intern_R207367)  
+  USA, New Jersey, Elizabeth, 07207 · posted 2026-12-15 14:38 ET (first seen) · General
+- **Manulife** — [Summer Intern 2027 - Fixed Income Intern](https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26120326?s=gh-internships-2027)  
+  Boston, Massachusetts · posted 2026-12-15 16:05 ET (first seen) · General · ❔ eligibility unverified
+- **RaceTrac** — [Strategic Sourcing Intern](https://zapply.jobs/l/d/workday-racetrac-ssc-R10021024?s=gh-internships-2027)  
+  200 Galleria Parkway SE Suite... · posted 2026-12-15 15:43 ET (first seen) · General · ❔ eligibility unverified
+- **The Travelers Companies** — [Claim Professional Development Program Internship (CPDP Intern)](https://zapply.jobs/l/d/workday-travelers-external-R-52831?s=gh-internships-2027)  
+  NV - Las Vegas · posted 2026-12-15 15:43 ET (first seen) · General · ❔ eligibility unverified
+- **Western Magnetics** — [Engineering Intern - Summer 2027](https://jobs.ashbyhq.com/westmag/1c62e2e5-5943-49c2-8bf1-031c71d73a54)  
+  South San Francisco · posted 2026-12-15 15:39 ET · Other Eng
+- **Imerys** — [Chemical/Industrial Intern](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/Sylacauga-Alabama-USA/Chemical-Industrial-Intern_REQ-12376)  
+  Sylacauga, Alabama, USA · posted 2026-12-15 14:57 ET (first seen) · Other Eng
+- **Imerys** — [Engineering Intern](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/Sylacauga-Alabama-USA/Engineering-Intern_REQ-12380)  
+  Sylacauga, Alabama, USA · posted 2026-12-15 14:57 ET (first seen) · Other Eng · ❔ eligibility unverified
+
+## Group 4 · Big-name non-tech companies with software teams — 1 new
+
+- **Genentech** — [2027 Summer Intern (Synthetic Molecule Process Chemistry)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern--Synthetic-Molecule-Process-Chemistry-_202612-130991)  
+  South San Francisco · posted 2026-12-15 15:08 ET (first seen) · G4 · General · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
+- **Microsoft** — [Research Intern - AI GPU Optimization for Inference](https://apply.careers.microsoft.com/careers/job/1970393557138831)  
+  United States, Washington, Redmond · posted 2026-12-15 12:55 ET · B · AI/ML
 - **Shield AI** — [June 2027 Co-Op Software Engineer - Hardware Test - 6381](https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333)  
   Seattle, WA, US · posted 2026-12-15 12:07 ET · B · Hardware/Chips
-- **Coinbase** — [Software Engineer Intern](https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315)  
-  San Francisco · posted 2026-12-14 · B · SWE
+- **onsemi** — [Summer 2027 Mask Design Automation Intern](https://hctz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2507474)  
+  Allen, TX, United States · posted 2026-12-15 · B- · SWE
 - **Marvell** — [Silicon Photonic Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/CH---Adliswil/Silicon-Photonic-Design-Intern_2605241)  
   CH - Adliswil · posted 2026-12-15 11:54 ET (first seen) · B- · Hardware/Chips · ✅ US Person (PR ok)
 - **Teradyne** — [Hardware Engineering Intern, (Teradyne, North Reading, MA))](https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Engineering-Intern%2C-%28Teradyne%2C-North-Reading%2C-MA%29%29-MA/1458418300/)  
@@ -107,8 +132,8 @@
   Ann Arbor, MI · posted 2026-12-15 09:50 ET (first seen) · B- · AI/ML
 - **Marvell** — [Technical Sales Intern - Account Management](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Shenzhen/Technical-Sales-Intern---Account-Management_2604615)  
   2 Locations · posted 2026-12-15 07:38 ET (first seen) · B- · SWE · ✅ US Person (PR ok)
-- **Robinhood** — [Software Engineering Intern, Android (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src=&gh_jid=8142961)  
-  Menlo Park, New York · posted 2026-12-14 · B- · SWE
+- **Morgan Stanley** — [Intern](https://ms.wd5.myworkdayjobs.com/External/job/Chicago-Illinois-United-States-of-America/Intern_JR047510)  
+  Chicago, Illinois, United States of America · posted 2026-12-15 13:39 ET (first seen) · B · General
 - **Motorola Solutions** — [Software Developer Intern](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446)  
   Utah · posted 2026-12-14 19:00 ET · B- · SWE · ❔ eligibility unverified
 - **KLA** — [AI/ML Software Engineer - Intern](https://kla.wd1.myworkdayjobs.com/UR/job/Ann-Arbor-MI/AI-ML-Software-Engineer---Intern_2641701)  
@@ -135,6 +160,12 @@
   Canary Wharf, 1 Churchill Place · posted 2026-12-15 07:27 ET (first seen) · C+ · AI/ML
 - **Ericsson** — [Verification Intern](https://go.vansh.nyc/21e)  
   Austin, TX · posted 2026-12-14 16:52 ET · C+ · Hardware/Chips
+- **Akamai Technologies** — [Intern - Product Management](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888)  
+  United States · posted 2026-12-15 · B- · General
+- **ASML** — [Internship - Industrial Engineer / Supply Chain](https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Industrial-Engineer---Supply-Chain_J-00359463)  
+  San Diego, CA, USA · posted 2026-12-15 13:11 ET (first seen) · B · Other Eng · ❔ eligibility unverified
+- **Caterpillar Inc.** — [IT Generalist Apprentice](https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Nashville-Tennessee/IT-Generalist-Apprentice_R0000409729)  
+  Nashville, Tennessee · posted 2026-12-15 13:04 ET (first seen) · C+ · SWE · ❔ eligibility unverified
 - **Northrop Grumman** — [2027 Cyber Systems Engineer Intern - Roy UT](https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249471?s=gh-internships-2027)  
   United States-Utah-Roy · posted 2026-12-15 12:36 ET (first seen) · C+ · SWE · ❔ eligibility unverified
 - **Trane Technologies** — [Controls Engineer Co-op](https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-21542?s=gh-internships-2027)  
@@ -155,25 +186,19 @@
   Hannover, NDS, DE · posted 2026-12-15 07:14 ET · B- · General
 - **Abbott** — [Apprentice Field Technical Engineer EP - Verona](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Italy--Milan--Viale-Edison-110-Edison-Park-Centre/Apprentice-Field-Technical-Engineer-EP---Verona_31169721)  
   2 Locations · posted 2026-12-15 07:08 ET (first seen) · C+ · SWE · ❔ eligibility unverified
+- **Lockheed Martin** — [Electrical Engineering Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996478042280?s=gh-internships-2027)  
+  Littleton, CO · posted 2026-12-15 14:21 ET (first seen) · C+ · EE/ECE · ❔ eligibility unverified
 - **Texas Instruments** — [Applications Engineering Intern](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017537)  
   Dallas, TX, United States | Sugar Land, TX, United States | Knoxville, · posted 2026-12-15 · B- · Other Eng
-- **General Dynamics** — [Intern, Technical Support (QA Engineer)](https://careers-gd-ots.icims.com/jobs/38829/intern%2c-technical-support-%28qa-engineer%29/job)  
-  US, NE-Lincoln · posted 2026-12-15 · C · SWE
-- **Schweitzer Engineering Laboratories** — [IT Technician Intern](https://selinc.wd1.myworkdayjobs.com/SEL/job/Indiana---West-Lafayette/IT-Technician-Intern_2026-25247)  
-  Indiana - West Lafayette · posted 2026-12-15 09:19 ET (first seen) · C · SWE
-- **Royal Bank of Canada** — [2027 PCG Winter Internship](https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/Seattle-Washington-United-States-of-America/XMLNAME-2027-PCG-Winter-Internship_R-0000195196)  
-  Seattle, Washington, United States of America · posted 2026-12-15 12:32 ET (first seen) · C+ · General
-- **Equifax** — [Intern](https://equifax.wd5.myworkdayjobs.com/external/job/CRI---Heredia/Intern_J00180727)  
-  CRI - Heredia · posted 2026-12-15 12:22 ET (first seen) · C+ · General
-- **Barclays** — [Banking Analyst Summer Internship Program 2028 Houston](https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Houston-609-Main-Street/Banking-Analyst-Summer-Internship-Program-2028-Houston_JR-0000137789)  
-  Houston, 609 Main Street · posted 2026-12-15 12:16 ET (first seen) · C+ · General
-- **Samsung** — [Product Management Intern](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859)  
-  6625 Excellence Way, Plano, TX, USA · posted 2026-12-15 11:13 ET (first seen) · C+ · General
+- **Lockheed Martin** — [Flight Test Engineering Intern](https://zapply.jobs/l/d/eightfold-lockheedmartin-996477358272?s=gh-internships-2027)  
+  Patuxent River, MD · posted 2026-12-15 14:08 ET (first seen) · C+ · Other Eng · 📍VA/MD · ❔ eligibility unverified
 
 ### Group 0 · Reach (A+ to B+)
 
 - **Anduril** — [2027 Program Manager Intern](https://boards.greenhouse.io/andurilindustries/jobs/5286702007?gh_jid=5286702007)  
   Honolulu, Hawaii, United States · posted 2026-12-15 11:10 ET · A- · General · ✅ US Person (PR ok)
+- **Castelion** — [Intern, Flight Operations](https://job-boards.greenhouse.io/castelioncorporation/jobs/4554739009)  
+  Torrance, CA · posted 2026-12-15 13:39 ET · B+ · General
 
 ### Group 2 · C- tier (consulting, defense subs, IT services)
 
@@ -182,12 +207,16 @@
 
 ### Group 3 · Smaller / lesser-known companies
 
+- **Clarity Innovations** — [VR/RE Engineer Intern](https://job-boards.greenhouse.io/clarityinnovates/jobs/5327575007)  
+  Herndon, VA · posted 2026-12-15 13:15 ET · Other Eng · 📍DC
 - **Gannett Fleming** — [Intern - Roadway Engineering](https://careers-gannettfleming.icims.com/jobs/16080/intern---roadway-engineering/job)  
   US, MD-Baltimore · posted 2026-12-15 11:47 ET (first seen) · Other Eng · 📍DC
 - **X-energy** — [Civil Engineering Internship - Summer 2027](https://xenergy.wd5.myworkdayjobs.com/X-energyUS/job/Gaithersburg-MD/Civil-Engineering-Internship---Summer-2027_R101321)  
   Gaithersburg, MD · posted 2026-12-15 09:22 ET (first seen) · Other Eng · 📍DC · ❔ eligibility unverified
 - **University of Virginia** — [Wireless Systems Deployment Technician Internship (Student Wage)](https://uva.wd1.myworkdayjobs.com/uvastudentjobs/job/Charlottesville-VA/Wireless-Systems-Deployment-Technician-Internship--Student-Wage-_R0089761)  
   Charlottesville, VA · posted 2026-12-15 09:22 ET (first seen) · Embedded/Firmware · 📍VA/MD · ❔ eligibility unverified
+- **RAVE Aerospace** — [Intern - Manufacturing Software Engineering](https://apply.workable.com/j/D583C1C288)  
+  Brea, California, United States · posted 2026-12-15 · SWE
 - **Woven by Toyota** — [Machine Learning Platform Engineer Intern](https://go.vansh.nyc/21t)  
   Palo Alto, CA · posted 2026-12-15 12:09 ET · AI/ML
 - **Lands' End** — [IT Security and AI Intern](https://go.vansh.nyc/21u)  
@@ -258,13 +287,13 @@
   2 Locations · posted 2026-12-15 08:14 ET (first seen) · SWE
 - **Robert Bosch Venture Capital** — [Internship IoT, Software & GenAI](https://jobs.smartrecruiters.com/BoschGroup/744000167179938)  
   München, BY, DE · posted 2026-12-15 06:29 ET · Embedded/Firmware · ✅ US Person (PR ok)
-- **Rodriguez Services** — [R- 2026111440 2027 Full-Stack Software Engineer Internship](https://www.dreamworkhq.com/job/6c58836d-fbc8-4268-bdaf-d684fbc31882?utm_source=github&utm_campaign=gh-tech-internships)  
-  Remote · posted 2026-12-14 21:32 ET · SWE
-- **Sixflags** — [Security Internships](https://www.dreamworkhq.com/job/44e73c94-d7b9-482c-9fc0-16e783d079f3?utm_source=github&utm_campaign=gh-tech-internships)  
-  Sandusky, OH, US · posted 2026-12-14 17:30 ET · SWE
 
 ### Group 4 · Big-name non-tech companies with software teams
 
+- **AbbVie** — [2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017463056)  
+  North Chicago, IL, US · posted 2026-12-15 14:30 ET · G4 · AI/ML
+- **AbbVie** — [2027 Combination Product Development Lab and Verification Intern](https://jobs.smartrecruiters.com/AbbVie/3743990017461776)  
+  North Chicago, IL, US · posted 2026-12-15 14:05 ET · G4 · Hardware/Chips
 - **Roche** — [2027 Summer Intern - Systems Development / Systems Engineer](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Pleasanton/XMLNAME-2027-Summer-Intern---Systems-Development---Systems-Engineer_202611-130726-1)  
   Pleasanton · posted 2026-12-15 11:07 ET (first seen) · G4 · SWE
 - **Genentech** — [2027 Summer Intern - AI Biology & Translation, Data Science & Statistics](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME--2027-Summer-Intern---AI-Biology---Translation--Data-Science---Statistics_202612-131986)  
@@ -273,6 +302,8 @@
   location n/a · posted 2026-12-15 09:50 ET (first seen) · G4 · AI/ML
 - **Roche** — [Software Engineering Intern | 12 Months](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Software-Engineering-Intern---12-Months_202612-131429)  
   Basel · posted 2026-12-15 05:59 ET (first seen) · G4 · SWE
+- **Genentech** — [2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---CSCoE---AI-for-Drug-Discovery---Machine-Learning-Infrastructure_202612-130847)  
+  South San Francisco · posted 2026-12-15 13:32 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
 - **M&T Bank** — [Corporate Summer Internship Program - Mortgage Servicing Analytics Intern](https://mtb.wd5.myworkdayjobs.com/Campus/job/Amherst-NY/XMLNAME-2027-Corporate-Summer-Internship-Program--Mortgage-Servicing-Analytics_R92326)  
   Amherst, NY · posted 2026-12-14 19:00 ET · G4 · SWE · ❔ eligibility unverified
 - **CVS Health** — [Innovation & Technology Internship – Data Engineering – Summer 2027 (Undergraduate)](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/NY---New-York/Innovation---Technology-Internship---Data-Engineering---Summer-2027--Undergraduate-_R1081090-2)  
@@ -333,16 +364,10 @@
   US - California - Thousand Oaks · posted 2026-12-15 09:19 ET (first seen) · G4 · General
 - **Marriott International** — [University Intern-US](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26121045)  
   New York, NY, United States · posted 2026-12-15 · G4 · General
+- **Genentech** — [Summer Intern -- Computational Chemistry](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Summer-Intern----Computational-Chemistry_202612-131520)  
+  South San Francisco · posted 2026-12-15 14:08 ET (first seen) · G4 · General · ❔ eligibility unverified
 - **Avis Budget Group** — [Ecommerce Intern](https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---eCommerce-Intern---Summer-2027_R0191820-1)  
   Parsippany-Troy Hills, NJ · posted 2026-12-14 19:00 ET · G4 · General · ❔ eligibility unverified
 - **M&T Bank** — [2027 Corporate Summer Internship Program- Banking Services: Insurance Services](https://zapply.jobs/l/d/workday-mtb-campus-R92510?s=gh-internships-2027)  
   Buffalo, NY · posted 2026-12-15 10:53 ET (first seen) · G4 · General · ❔ eligibility unverified
-- **M&T Bank** — [2027 Corporate Summer Internship Program- Banking Services: Print  Services](https://zapply.jobs/l/d/workday-mtb-campus-R92509?s=gh-internships-2027)  
-  Buffalo, NY · posted 2026-12-15 10:53 ET (first seen) · G4 · General · ❔ eligibility unverified
-- **M&T Bank** — [2026 Winter Internship - Medford](https://mtb.wd5.myworkdayjobs.com/MTB/job/Medford-NY/XMLNAME-2026-Winter-Internship---Medford_R92957)  
-  Medford, NY · posted 2026-12-15 09:33 ET (first seen) · G4 · General · ❔ eligibility unverified
-- **C.H. Robinson** — [Intern - Capacity Portfolio Representative Starting Summer 2027](https://chrobinson.wd5.myworkdayjobs.com/CHRobinson/job/Charlotte-NC-United-States-of-America/Intern---Capacity-Portfolio-Representative-Starting-Summer-2027_R49434-1)  
-  Charlotte, NC United States of America · posted 2026-12-15 09:27 ET (first seen) · G4 · General · ❔ eligibility unverified
-- **PulteGroup** — [Construction Intern Summer 2027 - Pacific Northwest](https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Bellevue-WA/Construction-Intern-Summer-2027---Pacific-Northwest_JR9876)  
-  Bellevue, WA · posted 2026-12-15 09:19 ET (first seen) · G4 · General · ❔ eligibility unverified
 
