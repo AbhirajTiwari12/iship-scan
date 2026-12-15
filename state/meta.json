@@ -5919,24 +5919,24 @@
 "fails_v": 2,
 "last_digest": 1797303690,
 "last_run": {
-"boards": 862,
-"duration_s": 253.1,
+"boards": 5053,
+"duration_s": 272.1,
 "errors": {
-"0": 55,
-"429": 257
+"0": 60,
+"429": 1016
 },
 "excluded_citizen_only": 0,
-"failed": 312,
-"immediate": 5,
-"interns": 2916,
-"jobs": 54944,
-"new_alerts": 9,
-"ok": 550,
-"ran_at": "2026-12-14 22:04 ET",
-"throttled": 312,
+"failed": 1076,
+"immediate": 0,
+"interns": 8068,
+"jobs": 179845,
+"new_alerts": 3,
+"ok": 3977,
+"ran_at": "2026-12-14 22:12 ET",
+"throttled": 1076,
 "top_boards": 407,
-"top_ok": 356,
-"tracked_intern_postings": 27515
+"top_ok": 337,
+"tracked_intern_postings": 27520
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6623,6 +6623,8 @@
 "baxter|d r": 1796776423,
 "baxter|d r software": 1797267850,
 "baxter|data science": 1796774741,
+"baxter|design industrial ui ux": 1797304331,
+"baxter|development engineering process": 1797304331,
 "baxter|development engineering product": 1796856583,
 "baxter|development research": 1797015658,
 "baxter|engineer software systems": 1797267850,
@@ -7759,6 +7761,7 @@
 "genentech|development microbiology pharma pmv purification technical virology": 1796846200,
 "genentech|development pharmacodynamics pharmacokinetics sciences tpkpd translational": 1797289223,
 "genentech|development pharmacodynamics pharmacokinetics sciences translational": 1797291452,
+"genentech|development pharmacodynamics pharmacokinetics tpkpd translational": 1797304331,
 "genentech|discovery molecule pharmaceutics synthetic": 1796285946,
 "genentech|medicine translational": 1796084464,
 "genentech|modeling pharmacodynamics pharmacokinetics qsp tpkpd translational": 1796439466,
@@ -11207,5 +11210,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1141
+"sweep_n": 1142
 }
