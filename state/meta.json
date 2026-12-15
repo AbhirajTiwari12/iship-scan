@@ -5981,23 +5981,23 @@
 "last_digest": 1797373923,
 "last_run": {
 "boards": 873,
-"duration_s": 209.3,
+"duration_s": 204.5,
 "errors": {
-"0": 33,
-"429": 264
+"0": 43,
+"429": 253
 },
 "excluded_citizen_only": 0,
-"failed": 297,
-"immediate": 3,
-"interns": 3153,
-"jobs": 56132,
-"new_alerts": 3,
-"ok": 576,
-"ran_at": "2026-12-15 18:07 ET",
-"throttled": 297,
+"failed": 296,
+"immediate": 1,
+"interns": 3079,
+"jobs": 56105,
+"new_alerts": 1,
+"ok": 577,
+"ran_at": "2026-12-15 18:14 ET",
+"throttled": 296,
 "top_boards": 408,
-"top_ok": 379,
-"tracked_intern_postings": 28815
+"top_ok": 374,
+"tracked_intern_postings": 28817
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9617,6 +9617,7 @@
 "nvidia|ai applications engineering hardware physical": 1796077467,
 "nvidia|ai content creation gaming management mba pc product": 1796747394,
 "nvidia|ai developer performance soc technology": 1796305887,
+"nvidia|ai developer physical relations": 1797376479,
 "nvidia|ai engineer inference software systems": 1796254462,
 "nvidia|ai engineering inference software systems": 1796281910,
 "nvidia|ai local manager marketing mba product": 1796730681,
