@@ -5981,23 +5981,23 @@
 "last_digest": 1797357647,
 "last_run": {
 "boards": 873,
-"duration_s": 211.4,
+"duration_s": 191.4,
 "errors": {
-"0": 54,
-"429": 273
+"0": 67,
+"429": 282
 },
-"excluded_citizen_only": 1,
-"failed": 327,
+"excluded_citizen_only": 0,
+"failed": 349,
 "immediate": 1,
-"interns": 3064,
-"jobs": 55006,
-"new_alerts": 2,
-"ok": 546,
-"ran_at": "2026-12-15 13:25 ET",
-"throttled": 327,
+"interns": 2925,
+"jobs": 54373,
+"new_alerts": 1,
+"ok": 524,
+"ran_at": "2026-12-15 13:29 ET",
+"throttled": 349,
 "top_boards": 408,
-"top_ok": 359,
-"tracked_intern_postings": 28518
+"top_ok": 345,
+"tracked_intern_postings": 28520
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9514,6 +9514,7 @@
 "nrel|cybersecurity graduate ml si student": 1796095288,
 "nrel|engineered graduate latex processing report roll round to wood year": 1796694511,
 "nrel|engineering mechanical undergraduate": 1796162785,
+"nrel|graduate grid modeling one planning year": 1797359355,
 "nrel|graduate grid modeling planning round year": 1797032975,
 "nrel|graduate hardware hil loop modeling real round simulation time year": 1796342045,
 "nucor|1 automation controls engineering level nsmem": 1796122194,
