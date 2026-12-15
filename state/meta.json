@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797346803,
 "last_run": {
-"boards": 5112,
-"duration_s": 403.0,
+"boards": 871,
+"duration_s": 192.1,
 "errors": {
-"0": 41,
-"429": 1042
+"0": 66,
+"429": 265
 },
 "excluded_citizen_only": 0,
-"failed": 1083,
-"immediate": 2,
-"interns": 8276,
-"jobs": 181471,
-"new_alerts": 6,
-"ok": 4029,
-"ran_at": "2026-12-15 10:37 ET",
-"throttled": 1083,
+"failed": 331,
+"immediate": 0,
+"interns": 3042,
+"jobs": 54705,
+"new_alerts": 1,
+"ok": 540,
+"ran_at": "2026-12-15 10:44 ET",
+"throttled": 331,
 "top_boards": 408,
-"top_ok": 355,
-"tracked_intern_postings": 28291
+"top_ok": 351,
+"tracked_intern_postings": 28294
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10342,6 +10342,7 @@
 "semtech|integrity placement signal university validation year": 1796960529,
 "semtech|planning": 1796960529,
 "sentinel technologies|network operations": 1796932740,
+"sephora com|ecommerce engineering": 1797349446,
 "seven research|engineer learning machine": 1796468245,
 "sevenresearch|engineer learning machine": 1796507293,
 "shamrock foods|analytics business commercial sales": 1796772828,
