@@ -5978,27 +5978,26 @@
 "workday:visa|wd5|visa_talent_portal": 6
 },
 "fails_v": 2,
-"last_digest": 1797352334,
+"last_digest": 1797357647,
 "last_run": {
-"boards": 872,
-"duration_s": 206.9,
+"boards": 873,
+"duration_s": 198.5,
 "errors": {
-"0": 61,
-"403": 1,
-"429": 259
+"0": 53,
+"429": 250
 },
 "excluded_citizen_only": 0,
-"failed": 321,
+"failed": 303,
 "immediate": 1,
-"interns": 3021,
-"jobs": 54425,
+"interns": 3087,
+"jobs": 55737,
 "new_alerts": 1,
-"ok": 551,
-"ran_at": "2026-12-15 12:57 ET",
-"throttled": 320,
+"ok": 570,
+"ran_at": "2026-12-15 13:00 ET",
+"throttled": 303,
 "top_boards": 408,
-"top_ok": 364,
-"tracked_intern_postings": 28491
+"top_ok": 365,
+"tracked_intern_postings": 28493
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7764,6 +7763,7 @@
 "four seasons|it": 1796034231,
 "fox|angeles ca corporation fox los program": 1796662801,
 "fox|angeles ca fox los program technology": 1796668891,
+"fox|development engineer product": 1797357647,
 "framatome|electrical engineering richland technical univ wa": 1796401151,
 "franklin dental care and dentures|automation it": 1797217009,
 "fred hutchinson cancer center|research": 1796321924,
