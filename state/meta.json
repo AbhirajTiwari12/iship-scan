@@ -5813,10 +5813,10 @@
 "ashby:lendable": 31,
 "ashby:limble": 49,
 "ashby:parabola-io": 26,
-"ashby:the-robotics-company": 45,
+"ashby:the-robotics-company": 46,
 "greenhouse:abnormalsecurity": 44,
 "greenhouse:amca": 34,
-"greenhouse:apolloio": 48,
+"greenhouse:apolloio": 49,
 "greenhouse:auctane": 46,
 "greenhouse:cribl": 35,
 "greenhouse:drivewealth": 23,
@@ -5825,7 +5825,7 @@
 "greenhouse:qgenda": 30,
 "greenhouse:shein": 56,
 "greenhouse:udemy": 199,
-"greenhouse:workstream": 7,
+"greenhouse:workstream": 8,
 "greenhouse:xai": 223,
 "lever:3pillarglobal": 26,
 "lever:gravie": 22,
@@ -5920,23 +5920,23 @@
 "last_digest": 1797294833,
 "last_run": {
 "boards": 861,
-"duration_s": 191.1,
+"duration_s": 196.7,
 "errors": {
-"0": 64,
-"429": 262
+"0": 45,
+"429": 261
 },
 "excluded_citizen_only": 0,
-"failed": 326,
-"immediate": 0,
-"interns": 2865,
-"jobs": 54617,
-"new_alerts": 0,
-"ok": 535,
-"ran_at": "2026-12-14 20:21 ET",
-"throttled": 326,
+"failed": 306,
+"immediate": 1,
+"interns": 2994,
+"jobs": 55147,
+"new_alerts": 1,
+"ok": 555,
+"ran_at": "2026-12-14 20:35 ET",
+"throttled": 306,
 "top_boards": 407,
-"top_ok": 348,
-"tracked_intern_postings": 27469
+"top_ok": 362,
+"tracked_intern_postings": 27472
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8694,6 +8694,7 @@
 "magna|ai business improvement process": 1796853458,
 "magna|ai learning machine student vision": 1796159980,
 "magna|engineer quality": 1796853876,
+"magna|engineering infrastructure it": 1797298508,
 "magna|engineering software": 1796653516,
 "magna|hse student term": 1796310881,
 "magna|it": 1796853876,
@@ -11192,5 +11193,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1134
+"sweep_n": 1135
 }
