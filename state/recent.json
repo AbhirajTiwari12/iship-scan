@@ -99653,5 +99653,24 @@
 "source": "smartrecruiters",
 "id": "sr:Continental:744000167202870",
 "_ts": 1797336888
+},
+{
+"role_title": "2027 Customer and Digital - Data Science Summer Internship Programme London",
+"company": "Barclays",
+"posted_at": "2026-12-15 07:27 ET (first seen)",
+"link": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Canary-Wharf-1-Churchill-Place/XMLNAME-2027-Customer-and-Digital---Data-Science-Summer-Internship-Programme-London_JR-0000129301",
+"detected_at": "2026-12-15 07:27 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Canary Wharf, 1 Churchill Place",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:barclays:External_Career_Site_Barclays:JR-0000129301",
+"_ts": 1797337632
 }
 ]

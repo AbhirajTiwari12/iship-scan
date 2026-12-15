@@ -5893,7 +5893,7 @@
 "lever:gravie": 27,
 "lever:zushealth": 10,
 "rippling:duku-ai": 27,
-"workable:twgai": 41,
+"workable:twgai": 42,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
 "workday:allstate|wd5|sourcing_event": 6,
@@ -5981,24 +5981,25 @@
 "fails_v": 2,
 "last_digest": 1797336299,
 "last_run": {
-"boards": 869,
-"duration_s": 184.6,
+"boards": 4917,
+"duration_s": 458.5,
 "errors": {
-"0": 53,
-"429": 255
+"0": 16,
+"404": 1,
+"429": 821
 },
 "excluded_citizen_only": 0,
-"failed": 308,
-"immediate": 0,
-"interns": 3102,
-"jobs": 55524,
-"new_alerts": 0,
-"ok": 561,
-"ran_at": "2026-12-15 07:23 ET",
-"throttled": 308,
+"failed": 838,
+"immediate": 1,
+"interns": 8489,
+"jobs": 182898,
+"new_alerts": 1,
+"ok": 4079,
+"ran_at": "2026-12-15 07:27 ET",
+"throttled": 837,
 "top_boards": 408,
-"top_ok": 362,
-"tracked_intern_postings": 27995
+"top_ok": 385,
+"tracked_intern_postings": 27997
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6648,6 +6649,7 @@
 "barclays|apprenticeship degree developer knutsford programme technology": 1796132203,
 "barclays|apprenticeship developer glasgow graduate programme technology": 1796053909,
 "barclays|customer data digital glasgow programme science": 1796762877,
+"barclays|customer data digital london programme science": 1797337632,
 "barclays|developer knutsford programme technology": 1796054974,
 "barclays|developer northampton programme technology": 1796054254,
 "barnes and thornburg|1l associate": 1796135632,
@@ -11348,5 +11350,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1180
+"sweep_n": 1181
 }
