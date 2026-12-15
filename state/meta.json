@@ -5813,10 +5813,10 @@
 "ashby:lendable": 31,
 "ashby:limble": 49,
 "ashby:parabola-io": 26,
-"ashby:the-robotics-company": 46,
+"ashby:the-robotics-company": 47,
 "greenhouse:abnormalsecurity": 44,
 "greenhouse:amca": 34,
-"greenhouse:apolloio": 49,
+"greenhouse:apolloio": 50,
 "greenhouse:auctane": 46,
 "greenhouse:cribl": 35,
 "greenhouse:drivewealth": 23,
@@ -5825,7 +5825,7 @@
 "greenhouse:qgenda": 30,
 "greenhouse:shein": 56,
 "greenhouse:udemy": 199,
-"greenhouse:workstream": 8,
+"greenhouse:workstream": 9,
 "greenhouse:xai": 223,
 "lever:3pillarglobal": 26,
 "lever:gravie": 22,
@@ -5919,24 +5919,25 @@
 "fails_v": 2,
 "last_digest": 1797294833,
 "last_run": {
-"boards": 861,
-"duration_s": 196.7,
+"boards": 5055,
+"duration_s": 338.1,
 "errors": {
-"0": 45,
-"429": 261
+"0": 24,
+"404": 3,
+"429": 984
 },
 "excluded_citizen_only": 0,
-"failed": 306,
-"immediate": 1,
-"interns": 2994,
-"jobs": 55147,
+"failed": 1011,
+"immediate": 0,
+"interns": 8218,
+"jobs": 181890,
 "new_alerts": 1,
-"ok": 555,
-"ran_at": "2026-12-14 20:35 ET",
-"throttled": 306,
+"ok": 4044,
+"ran_at": "2026-12-14 20:45 ET",
+"throttled": 1008,
 "top_boards": 407,
-"top_ok": 362,
-"tracked_intern_postings": 27472
+"top_ok": 374,
+"tracked_intern_postings": 27475
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9754,7 +9755,7 @@
 "rivian|design engineering reliability": 1796202102,
 "rivian|design fpga": 1796173909,
 "rivian|design fpga park research uiuc": 1796232149,
-"robert bosch venture capital|1 engineering hmjp injection manufacturing moe1 molding power solution": 1796884884,
+"robert bosch venture capital|1 engineering hmjp injection manufacturing moe1 molding power solution": 1797299106,
 "robert bosch venture capital|a i integration": 1796936602,
 "robert bosch venture capital|ai automation": 1796699998,
 "robert bosch venture capital|ai automation creative diablo tools": 1796054974,
@@ -11193,5 +11194,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1135
+"sweep_n": 1136
 }
