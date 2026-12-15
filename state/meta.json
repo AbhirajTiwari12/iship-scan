@@ -5822,14 +5822,14 @@
 "greenhouse:drivewealth": 23,
 "greenhouse:hankooktireamericacorp": 43,
 "greenhouse:lucidbots": 42,
-"greenhouse:qgenda": 28,
+"greenhouse:qgenda": 29,
 "greenhouse:shein": 56,
 "greenhouse:udemy": 199,
 "greenhouse:workstream": 6,
 "greenhouse:xai": 223,
-"lever:3pillarglobal": 24,
+"lever:3pillarglobal": 25,
 "lever:gravie": 22,
-"lever:zushealth": 8,
+"lever:zushealth": 9,
 "rippling:duku-ai": 23,
 "workable:twgai": 40,
 "workday:23andme|wd5|23": 8,
@@ -5895,7 +5895,6 @@
 "workday:priceline|wd1|Priceline": 6,
 "workday:redfin|wd1|redfin_careers": 13,
 "workday:regions|wd5|regions_careers": 6,
-"workday:roberthalf|wd1|protivitiexperiencedcareers": 6,
 "workday:sabre|wd1|SabreJobs": 6,
 "workday:semtech|wd1|SemtechCareers": 6,
 "workday:smucker|wd5|US_External_Careers": 6,
@@ -5920,24 +5919,25 @@
 "fails_v": 2,
 "last_digest": 1797294833,
 "last_run": {
-"boards": 861,
-"duration_s": 205.4,
+"boards": 5055,
+"duration_s": 427.5,
 "errors": {
-"0": 78,
-"429": 236
+"0": 23,
+"404": 3,
+"429": 959
 },
 "excluded_citizen_only": 0,
-"failed": 314,
-"immediate": 1,
-"interns": 2877,
-"jobs": 54118,
+"failed": 985,
+"immediate": 0,
+"interns": 8333,
+"jobs": 182626,
 "new_alerts": 1,
-"ok": 547,
-"ran_at": "2026-12-14 19:43 ET",
-"throttled": 314,
+"ok": 4070,
+"ran_at": "2026-12-14 19:47 ET",
+"throttled": 982,
 "top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 27444
+"top_ok": 375,
+"tracked_intern_postings": 27449
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7866,6 +7866,7 @@
 "gofundme|affairs corporate": 1796093071,
 "gofundme|data science": 1796207605,
 "gofundme|decision science": 1796095828,
+"gofundme|design product": 1797295636,
 "gofundme|engineer learning machine": 1796253918,
 "gofundme|engineer software": 1796261633,
 "goldman sachs|analyst multiple teams": 1797204712,
@@ -11190,5 +11191,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1131
+"sweep_n": 1132
 }

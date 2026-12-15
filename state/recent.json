@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Service Engineer Intern",
-"company": "Fortive",
-"posted_at": "2026-12-01",
-"link": "https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11064",
-"detected_at": "2026-11-30 19:46 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "Other Eng",
-"location": "Everett, WA, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 68,
-"source": "oracle",
-"id": "or:ejta:CX_2001:11064",
-"_ts": 1796086006
-},
-{
 "role_title": "Software Engineering Intern",
 "company": "Trimble",
 "posted_at": "2026-11-30 19:49 ET (first seen)",
@@ -100394,5 +100375,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:9fb26334-26ed-41a7-8709-1b2213551490",
 "_ts": 1797295427
+},
+{
+"role_title": "Product Design Intern (2027)",
+"company": "GoFundMe",
+"posted_at": "2026-12-14 19:32 ET",
+"link": "https://job-boards.greenhouse.io/gofundme/jobs/8380503",
+"detected_at": "2026-12-14 19:47 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "San Francisco, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "greenhouse",
+"id": "gh:gofundme:8380503",
+"_ts": 1797295636
 }
 ]
