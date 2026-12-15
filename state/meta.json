@@ -5981,23 +5981,23 @@
 "last_digest": 1797368732,
 "last_run": {
 "boards": 873,
-"duration_s": 190.9,
+"duration_s": 213.0,
 "errors": {
-"0": 46,
-"429": 275
+"0": 37,
+"429": 273
 },
 "excluded_citizen_only": 0,
-"failed": 321,
-"immediate": 0,
-"interns": 3140,
-"jobs": 55178,
+"failed": 310,
+"immediate": 1,
+"interns": 3124,
+"jobs": 55570,
 "new_alerts": 1,
-"ok": 552,
-"ran_at": "2026-12-15 17:13 ET",
-"throttled": 321,
+"ok": 563,
+"ran_at": "2026-12-15 17:16 ET",
+"throttled": 310,
 "top_boards": 408,
-"top_ok": 360,
-"tracked_intern_postings": 28744
+"top_ok": 372,
+"tracked_intern_postings": 28745
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9306,6 +9306,7 @@
 "motorola solutions|analyst program soc": 1796161077,
 "motorola solutions|audio engineering software": 1796934045,
 "motorola solutions|chicago cyber hybrid security": 1796258097,
+"motorola solutions|communications engineering office systems": 1797372996,
 "motorola solutions|cyber security": 1797243100,
 "motorola solutions|cybersecurity engineer services software": 1797013717,
 "motorola solutions|data program scientist": 1796336195,
