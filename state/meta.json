@@ -5871,11 +5871,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 194,
-"ashby:context": 28,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 195,
+"ashby:context": 29,
 "ashby:cursor": 229,
 "ashby:lendable": 35,
-"ashby:limble": 49,
+"ashby:limble": 50,
 "ashby:parabola-io": 30,
 "ashby:the-robotics-company": 48,
 "greenhouse:60decibelsinc": 6,
@@ -5980,24 +5980,25 @@
 "fails_v": 2,
 "last_digest": 1797357647,
 "last_run": {
-"boards": 5113,
-"duration_s": 485.7,
+"boards": 4922,
+"duration_s": 394.9,
 "errors": {
-"0": 26,
-"429": 985
+"0": 30,
+"404": 3,
+"429": 876
 },
-"excluded_citizen_only": 1,
-"failed": 1011,
-"immediate": 1,
-"interns": 8532,
-"jobs": 182674,
-"new_alerts": 3,
-"ok": 4102,
-"ran_at": "2026-12-15 13:59 ET",
-"throttled": 1011,
+"excluded_citizen_only": 0,
+"failed": 909,
+"immediate": 2,
+"interns": 8290,
+"jobs": 180595,
+"new_alerts": 4,
+"ok": 4013,
+"ran_at": "2026-12-15 14:08 ET",
+"throttled": 906,
 "top_boards": 408,
-"top_ok": 377,
-"tracked_intern_postings": 28544
+"top_ok": 366,
+"tracked_intern_postings": 28551
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6030,6 +6031,7 @@
 "abbvie|center excellence factors human": 1796665373,
 "abbvie|chemistry computational phd": 1796844372,
 "abbvie|collaboration digital global knowledge management": 1796755571,
+"abbvie|combination development lab product verification": 1797361687,
 "abbvie|combination device medical product quality": 1796751973,
 "abbvie|complex investigative models phd toxicology vitro": 1796667672,
 "abbvie|css customer solutions specialist": 1796693761,
@@ -6191,6 +6193,7 @@
 "aires|application it support": 1796202102,
 "airgas|process weld": 1796058959,
 "aj bell|apprenticeship degree development software": 1796312640,
+"akamai technologies|management product": 1797361687,
 "akuna capital|quantitative research": 1797066568,
 "albertsons|graduate pharmacy": 1796770717,
 "albertsons|pharmacy student": 1796330466,
@@ -7905,6 +7908,7 @@
 "genentech|cell immunity synthetic therapy": 1797266637,
 "genentech|center computational excellence genentech gred sciences": 1797262871,
 "genentech|center computational excellence sciences": 1797264414,
+"genentech|chemistry computational": 1797361687,
 "genentech|computer development engineering focus pharma science technical": 1797010042,
 "genentech|development microbiology pharma pmv purification technical virology": 1796846200,
 "genentech|development pharmacodynamics pharmacokinetics sciences tpkpd translational": 1797289223,
@@ -8861,6 +8865,7 @@
 "lockheed martin|engineer software": 1796784083,
 "lockheed martin|engineer systems": 1796122194,
 "lockheed martin|engineering": 1796168322,
+"lockheed martin|engineering flight test": 1797361687,
 "lockheed martin|engineering hardware": 1796715815,
 "lockheed martin|engineering manufacturing": 1796784083,
 "lockheed martin|engineering mechanical": 1796168322,
@@ -11558,5 +11563,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1208
+"sweep_n": 1209
 }
