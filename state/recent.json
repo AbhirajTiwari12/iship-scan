@@ -99653,5 +99653,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/oracle-berkshire-hathaway-energy-10005924",
 "_ts": 1797355554
+},
+{
+"role_title": "2027 PCG Winter Internship",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-15 12:32 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/Seattle-Washington-United-States-of-America/XMLNAME-2027-PCG-Winter-Internship_R-0000195196",
+"detected_at": "2026-12-15 12:32 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Seattle, Washington, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:rbc:ExternalPrivatePostingStudents:R-0000195196",
+"_ts": 1797355958
 }
 ]

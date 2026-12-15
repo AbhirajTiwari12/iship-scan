@@ -5981,24 +5981,23 @@
 "last_digest": 1797352334,
 "last_run": {
 "boards": 872,
-"duration_s": 189.0,
+"duration_s": 208.0,
 "errors": {
-"0": 48,
-"403": 1,
-"429": 258
+"0": 59,
+"429": 259
 },
-"excluded_citizen_only": 1,
-"failed": 307,
-"immediate": 0,
-"interns": 3125,
-"jobs": 55576,
-"new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-15 12:29 ET",
-"throttled": 306,
+"excluded_citizen_only": 0,
+"failed": 318,
+"immediate": 1,
+"interns": 3076,
+"jobs": 55297,
+"new_alerts": 1,
+"ok": 554,
+"ran_at": "2026-12-15 12:32 ET",
+"throttled": 318,
 "top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 28459
+"top_ok": 357,
+"tracked_intern_postings": 28460
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10163,6 +10162,7 @@
 "royal bank of canada|indigenous quebec student": 1796838576,
 "royal bank of canada|national office operations pco technical": 1797224679,
 "royal bank of canada|o quest rbc student t": 1796882882,
+"royal bank of canada|pcg": 1797355958,
 "royal electric|cybersecurity": 1796180967,
 "rr donnelley|it production specialist support": 1796925783,
 "rs and h|27 civil engineering field inspection": 1796048823,
