@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Pharmacy Intern",
-"company": "CVS Health",
-"posted_at": "2026-12-01 15:46 ET (first seen)",
-"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/MD---Aberdeen/Pharmacy-Intern_R1119171",
-"detected_at": "2026-12-01 15:46 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "MD - Aberdeen",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:cvshealth:CVS_Health_Careers:R1119171",
-"_ts": 1796157961
-},
-{
 "role_title": "Welding Co-op – Earn While You Learn!",
 "company": "Oshkosh",
 "posted_at": "2026-12-01 15:49 ET (first seen)",
@@ -97829,5 +97810,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-travelers-external-R-52831",
 "_ts": 1797367427
+},
+{
+"role_title": "Switch Architecture Intern, MS - Summer 2027",
+"company": "Marvell",
+"posted_at": "2026-12-15 15:47 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Switch-Architecture-Intern--MS---Summer-2027_2604422",
+"detected_at": "2026-12-15 15:47 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "Santa Clara, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "MS",
+"score": 87,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers2:2604422",
+"_ts": 1797367622
 }
 ]

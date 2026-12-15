@@ -5981,23 +5981,23 @@
 "last_digest": 1797363279,
 "last_run": {
 "boards": 872,
-"duration_s": 190.9,
+"duration_s": 203.1,
 "errors": {
-"0": 47,
-"429": 260
+"0": 49,
+"429": 265
 },
 "excluded_citizen_only": 0,
-"failed": 307,
-"immediate": 3,
-"interns": 3148,
-"jobs": 55556,
-"new_alerts": 6,
-"ok": 565,
-"ran_at": "2026-12-15 15:43 ET",
-"throttled": 307,
+"failed": 314,
+"immediate": 1,
+"interns": 3170,
+"jobs": 55353,
+"new_alerts": 1,
+"ok": 558,
+"ran_at": "2026-12-15 15:47 ET",
+"throttled": 314,
 "top_boards": 408,
-"top_ok": 368,
-"tracked_intern_postings": 28666
+"top_ok": 371,
+"tracked_intern_postings": 28667
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9006,7 +9006,7 @@
 "marvell|ai ba bs enablement legal": 1796856583,
 "marvell|ai enablement legal": 1796859104,
 "marvell|application engineer": 1797113202,
-"marvell|architecture ms switch": 1797367085,
+"marvell|architecture ms switch": 1797367622,
 "marvell|bachelor corporate philanthropy s": 1796330793,
 "marvell|bs design digital ic": 1796283542,
 "marvell|bs design hardware verification": 1796317106,
