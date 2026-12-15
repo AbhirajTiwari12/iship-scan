@@ -100774,5 +100774,43 @@
 "source": "workday",
 "id": "wd:tysonfoods:TSN:R0486869",
 "_ts": 1797347163
+},
+{
+"role_title": "Intern Developer/ Stagiaire développeur",
+"company": "Acumatica",
+"posted_at": "2026-12-15 10:12 ET",
+"link": "https://jobs.smartrecruiters.com/Acumatica/744000167242234",
+"detected_at": "2026-12-15 10:09 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Montreal, QC, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:Acumatica:744000167242234",
+"_ts": 1797347343
+},
+{
+"role_title": "Intern - Electrical Engineering",
+"company": "Gannett Fleming",
+"posted_at": "2026-12-15 10:09 ET (first seen)",
+"link": "https://careers-gannettfleming.icims.com/jobs/16079/intern---electrical-engineering/job",
+"detected_at": "2026-12-15 10:09 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "EE/ECE",
+"location": "US, PA-Mechanicsburg",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "icims",
+"id": "ic:careers-gannettfleming:16079",
+"_ts": 1797347343
 }
 ]
