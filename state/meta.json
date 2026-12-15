@@ -5981,23 +5981,23 @@
 "last_digest": 1797368732,
 "last_run": {
 "boards": 872,
-"duration_s": 187.6,
+"duration_s": 190.8,
 "errors": {
-"0": 53,
-"429": 269
+"0": 37,
+"429": 268
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 1,
-"interns": 3117,
-"jobs": 55262,
+"failed": 305,
+"immediate": 0,
+"interns": 3162,
+"jobs": 55647,
 "new_alerts": 1,
-"ok": 550,
-"ran_at": "2026-12-15 16:44 ET",
-"throttled": 322,
+"ok": 567,
+"ran_at": "2026-12-15 16:47 ET",
+"throttled": 305,
 "top_boards": 408,
-"top_ok": 354,
-"tracked_intern_postings": 28725
+"top_ok": 367,
+"tracked_intern_postings": 28726
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8994,6 +8994,7 @@
 "marriott|beverage food": 1796140184,
 "marriott|bvlgari communications digital hotel milano pr": 1796300131,
 "marriott|bvlgari hotel kitchen milano": 1796414405,
+"marriott|bvlgari hotel milano revenue": 1797371257,
 "marriott|cala finanzas n recepci university y": 1796911847,
 "marriott|cala university": 1796924123,
 "marriott|concierge excelsior gallia hotel": 1797263227,
