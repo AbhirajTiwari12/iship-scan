@@ -96670,5 +96670,43 @@
 "source": "amazon",
 "id": "amzn:10622146",
 "_ts": 1797378316
+},
+{
+"role_title": "Software Developer Intern, Java",
+"company": "W.R. Berkley",
+"posted_at": "2026-12-15 18:37 ET",
+"link": "https://go.vansh.nyc/21I",
+"detected_at": "2026-12-15 18:48 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Urbandale, IA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:508a8671-7832-430e-9554-0c1127edd7a0",
+"_ts": 1797378502
+},
+{
+"role_title": "Data Engineering Intern",
+"company": "Angi",
+"posted_at": "2026-12-15 14:46 ET",
+"link": "https://go.vansh.nyc/21J",
+"detected_at": "2026-12-15 18:48 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Remote | United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:vansh",
+"id": "fd:vansh:e17173f3-5761-490b-90b9-90601724c481",
+"_ts": 1797378502
 }
 ]
