@@ -5809,14 +5809,14 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 194,
 "ashby:context": 28,
-"ashby:cursor": 214,
+"ashby:cursor": 218,
 "ashby:lendable": 31,
 "ashby:limble": 49,
 "ashby:parabola-io": 26,
-"ashby:the-robotics-company": 47,
+"ashby:the-robotics-company": 48,
 "greenhouse:abnormalsecurity": 44,
 "greenhouse:amca": 34,
-"greenhouse:apolloio": 50,
+"greenhouse:apolloio": 51,
 "greenhouse:auctane": 46,
 "greenhouse:cribl": 35,
 "greenhouse:drivewealth": 23,
@@ -5825,7 +5825,7 @@
 "greenhouse:qgenda": 30,
 "greenhouse:shein": 56,
 "greenhouse:udemy": 199,
-"greenhouse:workstream": 9,
+"greenhouse:workstream": 10,
 "greenhouse:xai": 223,
 "lever:3pillarglobal": 26,
 "lever:gravie": 22,
@@ -5919,24 +5919,25 @@
 "fails_v": 2,
 "last_digest": 1797294833,
 "last_run": {
-"boards": 861,
-"duration_s": 208.8,
+"boards": 5056,
+"duration_s": 367.4,
 "errors": {
-"0": 47,
-"429": 246
+"0": 26,
+"404": 1,
+"429": 1024
 },
 "excluded_citizen_only": 0,
-"failed": 293,
+"failed": 1051,
 "immediate": 0,
-"interns": 3031,
-"jobs": 55614,
-"new_alerts": 0,
-"ok": 568,
-"ran_at": "2026-12-14 20:50 ET",
-"throttled": 293,
-"top_boards": 407,
-"top_ok": 369,
-"tracked_intern_postings": 27476
+"interns": 8244,
+"jobs": 180503,
+"new_alerts": 1,
+"ok": 4005,
+"ran_at": "2026-12-14 21:12 ET",
+"throttled": 1050,
+"top_boards": 408,
+"top_ok": 375,
+"tracked_intern_postings": 27481
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11053,6 +11054,7 @@
 "william morris endeavor entertainment wme|comedy": 1797266831,
 "william morris endeavor entertainment wme|theater": 1797266831,
 "williams|developer full stack": 1796772828,
+"windborne systems|electrical engineering manufacturing sourcing": 1797300779,
 "winklevoss capital management|engineering software": 1797045997,
 "winklevoss capital|engineer software": 1796947619,
 "winklevoss capital|engineering software": 1796930261,
@@ -11193,5 +11195,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1136
+"sweep_n": 1138
 }
