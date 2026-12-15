@@ -5894,7 +5894,7 @@
 "lever:gravie": 27,
 "lever:zushealth": 10,
 "rippling:duku-ai": 27,
-"workable:twgai": 43,
+"workable:twgai": 44,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
 "workday:allstate|wd5|sourcing_event": 6,
@@ -5982,25 +5982,25 @@
 "fails_v": 2,
 "last_digest": 1797336299,
 "last_run": {
-"boards": 5112,
-"duration_s": 365.4,
+"boards": 4917,
+"duration_s": 351.6,
 "errors": {
-"0": 12,
+"0": 28,
 "404": 1,
-"429": 974
+"429": 834
 },
 "excluded_citizen_only": 0,
-"failed": 987,
+"failed": 863,
 "immediate": 0,
-"interns": 8494,
-"jobs": 183247,
-"new_alerts": 0,
-"ok": 4125,
-"ran_at": "2026-12-15 07:48 ET",
-"throttled": 986,
+"interns": 8417,
+"jobs": 182063,
+"new_alerts": 2,
+"ok": 4054,
+"ran_at": "2026-12-15 07:55 ET",
+"throttled": 862,
 "top_boards": 408,
-"top_ok": 387,
-"tracked_intern_postings": 28005
+"top_ok": 368,
+"tracked_intern_postings": 28008
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8143,6 +8143,7 @@
 "humanscale|design electrical engineering": 1796662982,
 "humble robotics|autonomy data engineer": 1796936602,
 "hunt oil|operator real time": 1796833324,
+"huntington bancshares|capital community impact": 1797339318,
 "huntington bancshares|capstone partners": 1796101462,
 "hunton|automation building engineer graphics system": 1796202102,
 "huron|contact florida it onsite opportunity pensacola support": 1796712206,
@@ -10185,6 +10186,7 @@
 "sanofi|analytical pa sciences swiftwater": 1796324767,
 "sanofi|analytics digital excellence framingham ma operational": 1796828074,
 "sanofi|analytics digital excellence operational": 1796834252,
+"sanofi|associate lab sciences scientist": 1797339318,
 "sanofi|calibration metrology": 1796297305,
 "sanofi|cambridge consumer design experience ma product": 1797008355,
 "sanofi|cambridge large ma molecule research": 1797257736,
@@ -11354,5 +11356,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1182
+"sweep_n": 1183
 }

@@ -99710,5 +99710,43 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers:2604615",
 "_ts": 1797338307
+},
+{
+"role_title": "Associate Scientist Lab Sciences Intern",
+"company": "Sanofi",
+"posted_at": "2026-12-15 07:55 ET (first seen)",
+"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Associate-Scientist-Lab-Sciences-Intern_R2882944",
+"detected_at": "2026-12-15 07:55 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Gent",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "workday",
+"id": "wd:sanofi:SanofiCareers:R2882944",
+"_ts": 1797339318
+},
+{
+"role_title": "Community Impact Capital Intern",
+"company": "Huntington Bancshares",
+"posted_at": "2026-12-15 07:55 ET (first seen)",
+"link": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Clayton-MO/Community-Impact-Capital-Intern_R0078628",
+"detected_at": "2026-12-15 07:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Clayton, MO",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:huntington:HNBcareers:R0078628",
+"_ts": 1797339318
 }
 ]
