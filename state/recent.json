@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Scientific Research Intern",
-"company": "BioAgilytix",
-"posted_at": "2026-12-01 08:13 ET",
-"link": "https://jobs.lever.co/bioagilytix/15cf94be-093e-49a6-ad47-e5aea261829e",
-"detected_at": "2026-12-01 08:18 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "AI/ML",
-"location": "San Diego, CA | Boston, MA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "lever",
-"id": "lv:bioagilytix:15cf94be-093e-49a6-ad47-e5aea261829e",
-"_ts": 1796131086
-},
-{
 "role_title": "Spring 2027 Intern - Thermal Protection Systems (TPS)",
 "company": "Amentum",
 "posted_at": "2026-12-01 08:27 ET (first seen)",
@@ -99672,5 +99653,24 @@
 "source": "workday",
 "id": "wd:jbtm:jbt_marel_career_site:25489",
 "_ts": 1797340444
+},
+{
+"role_title": "Intern (f/m/d)",
+"company": "Renesas Electronics",
+"posted_at": "2026-12-15 08:18 ET",
+"link": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530",
+"detected_at": "2026-12-15 08:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Bourne End, GB",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "smartrecruiters",
+"id": "sr:RenesasElectronics:744000167214530",
+"_ts": 1797340779
 }
 ]
