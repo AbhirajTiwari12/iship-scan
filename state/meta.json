@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797373923,
 "last_run": {
-"boards": 5113,
-"duration_s": 405.8,
+"boards": 4921,
+"duration_s": 421.9,
 "errors": {
-"0": 16,
-"429": 976
+"0": 15,
+"429": 830
 },
 "excluded_citizen_only": 0,
-"failed": 992,
-"immediate": 1,
-"interns": 8452,
-"jobs": 183836,
-"new_alerts": 3,
-"ok": 4121,
-"ran_at": "2026-12-15 18:21 ET",
-"throttled": 992,
+"failed": 845,
+"immediate": 0,
+"interns": 8487,
+"jobs": 183361,
+"new_alerts": 2,
+"ok": 4076,
+"ran_at": "2026-12-15 18:28 ET",
+"throttled": 845,
 "top_boards": 408,
-"top_ok": 386,
-"tracked_intern_postings": 28822
+"top_ok": 385,
+"tracked_intern_postings": 28827
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9004,7 +9004,7 @@
 "marmon|engineer m365 sharepoint": 1796693761,
 "marmon|engineering maintenance": 1796401151,
 "marmon|engineering mechanical": 1796406530,
-"marmon|engineering process": 1796420476,
+"marmon|engineering process": 1797377317,
 "marmon|planning production": 1796406530,
 "marmon|welder": 1797011686,
 "marriott|104 b club f residences russian speaker w": 1796819699,
@@ -10884,6 +10884,7 @@
 "sunday robotics|engineer robotics systems": 1796351771,
 "sunday robotics|engineering robotics systems": 1796346105,
 "sunday|engineering robotics systems": 1796507293,
+"sundt|building central district engineer group": 1797377317,
 "sundt|data engineering": 1796169894,
 "sundt|data engineering group support": 1796161684,
 "sundt|engineer group wastewater water": 1796256397,
@@ -11664,5 +11665,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1226
+"sweep_n": 1227
 }

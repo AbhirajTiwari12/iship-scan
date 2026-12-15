@@ -96708,5 +96708,43 @@
 "source": "workday",
 "id": "wd:directsupply:direct-supply-careers:REQ-2026-2618",
 "_ts": 1797376897
+},
+{
+"role_title": "Process Engineering Intern",
+"company": "Marmon Holdings",
+"posted_at": "2026-12-15 18:28 ET (first seen)",
+"link": "https://marmon.wd501.myworkdayjobs.com/Marmon_Internships/job/Mt-Pleasant-TX/Process-Engineering-Intern_JR0000047380",
+"detected_at": "2026-12-15 18:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Mt. Pleasant, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:marmon:Marmon_Internships:JR0000047380",
+"_ts": 1797377317
+},
+{
+"role_title": "Central District Building Group Intern - Engineer",
+"company": "Sundt",
+"posted_at": "2026-12-15",
+"link": "https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12119",
+"detected_at": "2026-12-15 18:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "TX, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "oracle",
+"id": "or:eewl:CX:12119",
+"_ts": 1797377317
 }
 ]
