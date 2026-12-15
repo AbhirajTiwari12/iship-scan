@@ -5981,23 +5981,23 @@
 "last_digest": 1797368732,
 "last_run": {
 "boards": 873,
-"duration_s": 199.2,
+"duration_s": 190.9,
 "errors": {
-"0": 42,
-"429": 277
+"0": 46,
+"429": 275
 },
 "excluded_citizen_only": 0,
-"failed": 319,
-"immediate": 1,
-"interns": 3089,
-"jobs": 55291,
-"new_alerts": 2,
-"ok": 554,
-"ran_at": "2026-12-15 17:09 ET",
-"throttled": 319,
+"failed": 321,
+"immediate": 0,
+"interns": 3140,
+"jobs": 55178,
+"new_alerts": 1,
+"ok": 552,
+"ran_at": "2026-12-15 17:13 ET",
+"throttled": 321,
 "top_boards": 408,
-"top_ok": 368,
-"tracked_intern_postings": 28743
+"top_ok": 360,
+"tracked_intern_postings": 28744
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7290,6 +7290,7 @@
 "cme|analytics data": 1796332442,
 "cme|cyber defense monitoring": 1796144102,
 "cme|otc products rates": 1796933837,
+"cobot|platform swe": 1797372802,
 "coco robotics|engineer ml": 1796083678,
 "coco|engineer ml": 1796074175,
 "code metal|formal methods research": 1796429146,
