@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797368732,
 "last_run": {
-"boards": 872,
-"duration_s": 205.8,
+"boards": 5112,
+"duration_s": 416.5,
 "errors": {
-"0": 238,
-"429": 107
+"0": 20,
+"429": 980
 },
 "excluded_citizen_only": 0,
-"failed": 345,
+"failed": 1000,
 "immediate": 1,
-"interns": 2249,
-"jobs": 52615,
-"new_alerts": 1,
-"ok": 527,
-"ran_at": "2026-12-15 16:21 ET",
-"throttled": 345,
+"interns": 8492,
+"jobs": 182636,
+"new_alerts": 5,
+"ok": 4112,
+"ran_at": "2026-12-15 16:24 ET",
+"throttled": 1000,
 "top_boards": 408,
-"top_ok": 379,
-"tracked_intern_postings": 28700
+"top_ok": 382,
+"tracked_intern_postings": 28709
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6089,6 +6089,7 @@
 "adobe|design experience": 1796090737,
 "adobe|design manager program": 1796954887,
 "adobe|design product": 1796190731,
+"adobe|engineer research scientist": 1797369892,
 "advanced energy|engineer firmware": 1796258097,
 "aecom|aecom construction hunt": 1796919368,
 "aecom|aecom construction tishman": 1797362086,
@@ -6414,6 +6415,7 @@
 "arch capital|digital management product": 1796319553,
 "arch capital|digital management product ui ux": 1797345546,
 "arch capital|it originations portal": 1796319553,
+"arch capital|liability professional underwriting": 1797369892,
 "arch capital|operations security": 1796051673,
 "archgroup|digital management product": 1796260971,
 "arconic|analyst business systems": 1796914470,
@@ -9465,7 +9467,8 @@
 "nokia|mobile network system": 1797006133,
 "nokia|network optical passive": 1796651143,
 "nokia|photonic test": 1797292535,
-"nordson|engineer manufacturing": 1796075807,
+"nordson|engineer manufacturing": 1797369892,
+"nordson|engineering ets platform": 1797369892,
 "nordson|engineering tooling": 1796659408,
 "north carolina s electric cooperatives|analyst data": 1796427284,
 "north carolina s electric cooperatives|brunswick cybersecurity emc": 1796586270,
@@ -10565,7 +10568,7 @@
 "sk hynix memory solutions|design ecc engineering": 1796264010,
 "sk hynix memory solution|design ecc engineering": 1796309775,
 "sk hynix|design ecc engineering": 1796259186,
-"skanska|": 1796938278,
+"skanska|": 1797369892,
 "skanska|26 27 civil heavy infrastructure": 1797257736,
 "skanska|data": 1796430963,
 "skf|engineering product": 1796867566,
@@ -11612,5 +11615,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1217
+"sweep_n": 1218
 }
