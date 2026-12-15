@@ -5981,25 +5981,24 @@
 "fails_v": 2,
 "last_digest": 1797303690,
 "last_run": {
-"boards": 4915,
-"duration_s": 434.3,
+"boards": 868,
+"duration_s": 195.3,
 "errors": {
-"0": 41,
-"404": 1,
-"429": 816
+"0": 54,
+"429": 263
 },
 "excluded_citizen_only": 0,
-"failed": 858,
-"immediate": 0,
-"interns": 8400,
-"jobs": 182165,
-"new_alerts": 2,
-"ok": 4057,
-"ran_at": "2026-12-15 05:59 ET",
-"throttled": 857,
+"failed": 317,
+"immediate": 1,
+"interns": 3081,
+"jobs": 55210,
+"new_alerts": 1,
+"ok": 551,
+"ran_at": "2026-12-15 06:06 ET",
+"throttled": 317,
 "top_boards": 408,
-"top_ok": 355,
-"tracked_intern_postings": 27974
+"top_ok": 352,
+"tracked_intern_postings": 27976
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10936,6 +10935,7 @@
 "underwriters laboratories|fire institute research safety science wui": 1796319553,
 "unilever|27 account category customer development management": 1796273662,
 "unilever|27 customer development": 1796273662,
+"unisys|engineer software": 1797332777,
 "united educators|data scientist": 1796917916,
 "united educators|management product": 1796166684,
 "united imaging|ai engineer": 1797182288,
