@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 195,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 196,
 "ashby:context": 29,
 "ashby:cursor": 229,
 "ashby:lendable": 35,
@@ -5980,25 +5980,25 @@
 "fails_v": 2,
 "last_digest": 1797357647,
 "last_run": {
-"boards": 4922,
-"duration_s": 394.9,
+"boards": 873,
+"duration_s": 192.4,
 "errors": {
-"0": 30,
-"404": 3,
-"429": 876
+"0": 44,
+"404": 1,
+"429": 267
 },
 "excluded_citizen_only": 0,
-"failed": 909,
-"immediate": 2,
-"interns": 8290,
-"jobs": 180595,
-"new_alerts": 4,
-"ok": 4013,
-"ran_at": "2026-12-15 14:08 ET",
-"throttled": 906,
+"failed": 312,
+"immediate": 1,
+"interns": 3065,
+"jobs": 55447,
+"new_alerts": 1,
+"ok": 561,
+"ran_at": "2026-12-15 14:14 ET",
+"throttled": 311,
 "top_boards": 408,
-"top_ok": 366,
-"tracked_intern_postings": 28551
+"top_ok": 371,
+"tracked_intern_postings": 28553
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6091,7 +6091,7 @@
 "adobe|design product": 1796190731,
 "advanced energy|engineer firmware": 1796258097,
 "aecom|aecom construction hunt": 1796919368,
-"aecom|aecom construction tishman": 1796079625,
+"aecom|aecom construction tishman": 1797362086,
 "aecom|aecom coral engineering event fl gables hiring with": 1796767295,
 "aecom|calpoly design la metro": 1797262268,
 "aecom|civil engineering": 1797020741,
