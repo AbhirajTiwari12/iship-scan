@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 194,
 "ashby:context": 28,
-"ashby:cursor": 218,
+"ashby:cursor": 219,
 "ashby:lendable": 31,
 "ashby:limble": 49,
 "ashby:parabola-io": 26,
@@ -5919,25 +5919,25 @@
 "fails_v": 2,
 "last_digest": 1797294833,
 "last_run": {
-"boards": 5056,
-"duration_s": 367.4,
+"boards": 864,
+"duration_s": 187.2,
 "errors": {
-"0": 26,
+"0": 52,
 "404": 1,
-"429": 1024
+"429": 262
 },
 "excluded_citizen_only": 0,
-"failed": 1051,
+"failed": 315,
 "immediate": 0,
-"interns": 8244,
-"jobs": 180503,
+"interns": 2970,
+"jobs": 54970,
 "new_alerts": 1,
-"ok": 4005,
-"ran_at": "2026-12-14 21:12 ET",
-"throttled": 1050,
+"ok": 549,
+"ran_at": "2026-12-14 21:19 ET",
+"throttled": 314,
 "top_boards": 408,
-"top_ok": 375,
-"tracked_intern_postings": 27481
+"top_ok": 363,
+"tracked_intern_postings": 27482
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8480,6 +8480,7 @@
 "labcorp|bioinformatics scientist": 1796319013,
 "labcorp|lab": 1796437931,
 "labcorp|microbiology": 1796064866,
+"labcorp|toxicology": 1797301149,
 "labella associates|architecture": 1796202102,
 "lamb weston|engineering global": 1796439111,
 "lamb weston|engineering global sustainability": 1796175612,

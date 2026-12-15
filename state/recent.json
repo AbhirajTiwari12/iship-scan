@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Digital Twin Development Intern",
-"company": "Idaho National Laboratory",
-"posted_at": "2026-11-29 19:00 ET",
-"link": "https://go.vansh.nyc/1Nf",
-"detected_at": "2026-11-30 21:14 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "SWE",
-"location": "Idaho Falls, ID",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 76,
-"source": "feed:vansh",
-"id": "fd:vansh:bc9aa39d-365e-498d-89a7-ed2cc205b774",
-"_ts": 1796091281
-},
-{
 "role_title": "R&D Intern/Apprentice",
 "company": "Philips",
 "posted_at": "2026-11-30 21:20 ET (first seen)",
@@ -100128,5 +100109,24 @@
 "source": "ashby",
 "id": "ab:windborne-systems:c75120d7-ff69-4492-9666-58365d6d083a",
 "_ts": 1797300779
+},
+{
+"role_title": "Intern - Toxicology",
+"company": "LabCorp",
+"posted_at": "2026-12-14 21:19 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-labcorp-external-2630326?s=gh-internships-2027",
+"detected_at": "2026-12-14 21:19 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Saint Paul MN",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-labcorp-external-2630326",
+"_ts": 1797301149
 }
 ]
