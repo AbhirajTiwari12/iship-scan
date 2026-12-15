@@ -5981,23 +5981,23 @@
 "last_digest": 1797352334,
 "last_run": {
 "boards": 871,
-"duration_s": 220.8,
+"duration_s": 192.8,
 "errors": {
-"0": 30,
-"429": 227
+"0": 37,
+"429": 251
 },
 "excluded_citizen_only": 0,
-"failed": 257,
-"immediate": 2,
-"interns": 3337,
-"jobs": 57399,
-"new_alerts": 3,
-"ok": 614,
-"ran_at": "2026-12-15 11:54 ET",
-"throttled": 257,
+"failed": 288,
+"immediate": 1,
+"interns": 3199,
+"jobs": 56212,
+"new_alerts": 1,
+"ok": 583,
+"ran_at": "2026-12-15 11:58 ET",
+"throttled": 288,
 "top_boards": 408,
-"top_ok": 390,
-"tracked_intern_postings": 28427
+"top_ok": 377,
+"tracked_intern_postings": 28429
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7725,6 +7725,7 @@
 "formlabs|print production": 1796233808,
 "fortive|assessment facility": 1796140364,
 "fortive|contracts management": 1796090737,
+"fortive|design industrial": 1797353909,
 "fortive|ehs specialist": 1796088195,
 "fortive|engineer service": 1796086006,
 "fortive|materials planning": 1796082606,
