@@ -5982,23 +5982,23 @@
 "last_digest": 1797336299,
 "last_run": {
 "boards": 869,
-"duration_s": 195.4,
+"duration_s": 186.7,
 "errors": {
-"0": 54,
-"429": 265
+"0": 63,
+"429": 252
 },
 "excluded_citizen_only": 0,
-"failed": 319,
-"immediate": 2,
-"interns": 3052,
-"jobs": 55058,
-"new_alerts": 2,
-"ok": 550,
-"ran_at": "2026-12-15 07:08 ET",
-"throttled": 319,
+"failed": 315,
+"immediate": 1,
+"interns": 3091,
+"jobs": 55241,
+"new_alerts": 1,
+"ok": 554,
+"ran_at": "2026-12-15 07:14 ET",
+"throttled": 315,
 "top_boards": 408,
-"top_ok": 359,
-"tracked_intern_postings": 27992
+"top_ok": 361,
+"tracked_intern_postings": 27994
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7287,6 +7287,7 @@
 "constellation brands|engineering": 1797267850,
 "constellation energy|ai analyst": 1796631310,
 "continental|automatization engineering industrial": 1796740993,
+"continental|culture development learning mandatory people ref101402t team": 1797336888,
 "contoro robotics|engineer mechanical robotics": 1796928154,
 "contoro|engineer mechanical robotics": 1796924689,
 "cooper standard|advanced development product": 1796748629,
