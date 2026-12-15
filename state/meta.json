@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797373923,
 "last_run": {
-"boards": 873,
-"duration_s": 209.1,
+"boards": 5114,
+"duration_s": 346.1,
 "errors": {
-"0": 40,
-"429": 271
+"0": 41,
+"429": 993
 },
 "excluded_citizen_only": 0,
-"failed": 311,
-"immediate": 1,
-"interns": 3181,
-"jobs": 55664,
-"new_alerts": 1,
-"ok": 562,
-"ran_at": "2026-12-15 17:41 ET",
-"throttled": 311,
+"failed": 1034,
+"immediate": 0,
+"interns": 8404,
+"jobs": 182312,
+"new_alerts": 9,
+"ok": 4080,
+"ran_at": "2026-12-15 17:51 ET",
+"throttled": 1034,
 "top_boards": 408,
-"top_ok": 372,
-"tracked_intern_postings": 28783
+"top_ok": 360,
+"tracked_intern_postings": 28798
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7152,6 +7152,11 @@
 "centerstone|bachelor level": 1796162785,
 "centerstone|level master": 1796747585,
 "centric brands|6 merchandising months": 1796797344,
+"centric brands|accessories cold design program weather": 1797375109,
+"centric brands|apparel design kids program": 1797375109,
+"centric brands|design handbags program": 1797375109,
+"centric brands|design packaging program": 1797375109,
+"centric brands|development product production program": 1797375109,
 "cerebras systems|engineer system": 1796840089,
 "cerebras systems|pi si": 1796840089,
 "cerebras|electrical engineer grad new": 1796835450,
@@ -7904,6 +7909,7 @@
 "geico|ai software tdp": 1796747394,
 "gelbergroup|graduation infrastructure part school time year": 1796507293,
 "gelber|graduation infrastructure part school time year": 1796414405,
+"genentech|": 1797375109,
 "genentech|agentic ai aibt cscoe discovery drug": 1797271449,
 "genentech|agentic ai discovery drug": 1796946239,
 "genentech|agents design prescient reasoning scientific": 1797001391,
@@ -9147,7 +9153,9 @@
 "metropolitan transportation authority|data engineer open": 1797365090,
 "michael baker|a fp": 1796157647,
 "michael baker|aviation": 1796456186,
+"michael baker|baker michael part program support time way": 1797375109,
 "michael baker|bridge engineering": 1796405901,
+"michael baker|civil engineering wastewater water": 1797375109,
 "michael kors|capri corporate holdings information program technology": 1796137861,
 "michaels stores|development merchandising product": 1796747585,
 "michelin|michelin student waterville": 1796151086,
@@ -10876,6 +10884,7 @@
 "swbc|business continuity disaster it recovery": 1797358726,
 "sygaldry technologies|hardware quantum": 1796254462,
 "symbotic|ai engineering physical": 1796752170,
+"symbotic|automation maintenance technician": 1797375109,
 "symbotic|bot controls": 1796753994,
 "symbotic|buyer": 1797280059,
 "symbotic|end engineer front software": 1796757593,
@@ -11645,5 +11654,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1223
+"sweep_n": 1224
 }
