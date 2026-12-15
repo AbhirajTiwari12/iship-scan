@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Pharmacy Intern",
-"company": "CVS Health",
-"posted_at": "2026-12-01 09:56 ET (first seen)",
-"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Chicago/Pharmacy-Intern_R1059388",
-"detected_at": "2026-12-01 09:56 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "IL - Chicago",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:cvshealth:CVS_Health_Careers:R1059388",
-"_ts": 1796136965
-},
-{
-"role_title": "Pharmacy/Pharmacist Student/Intern",
-"company": "Kroger",
-"posted_at": "2026-12-01 09:56 ET (first seen)",
-"link": "https://zapply.jobs/l/d/oracle-kroger-240523?s=gh-internships-2027",
-"detected_at": "2026-12-01 09:56 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Noblesville, IN, United States",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 39,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-240523",
-"_ts": 1796136965
-},
-{
 "role_title": "Product Safety Training Intern",
 "company": "Oshkosh",
 "posted_at": "2026-12-01 09:59 ET (first seen)",
@@ -100888,5 +100850,24 @@
 "source": "workday",
 "id": "wd:cvshealth:Private_Postings_Intern_Conversion_ONLY:R1081090",
 "_ts": 1797346235
+},
+{
+"role_title": "Applications Engineering Intern",
+"company": "Texas Instruments",
+"posted_at": "2026-12-15",
+"link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017537",
+"detected_at": "2026-12-15 09:57 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Dallas, TX, United States | Sugar Land, TX, United States | Knoxville, TN, United States | Tucson, AZ, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "oracle",
+"id": "or:edbz:CX:25017537",
+"_ts": 1797346623
 }
 ]
