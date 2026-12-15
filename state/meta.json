@@ -5982,23 +5982,23 @@
 "last_digest": 1797303690,
 "last_run": {
 "boards": 868,
-"duration_s": 195.3,
+"duration_s": 189.2,
 "errors": {
-"0": 54,
-"429": 263
+"0": 63,
+"429": 257
 },
 "excluded_citizen_only": 0,
-"failed": 317,
+"failed": 320,
 "immediate": 1,
-"interns": 3081,
-"jobs": 55210,
+"interns": 3047,
+"jobs": 55116,
 "new_alerts": 1,
-"ok": 551,
-"ran_at": "2026-12-15 06:06 ET",
-"throttled": 317,
+"ok": 548,
+"ran_at": "2026-12-15 06:09 ET",
+"throttled": 320,
 "top_boards": 408,
-"top_ok": 352,
-"tracked_intern_postings": 27976
+"top_ok": 353,
+"tracked_intern_postings": 27977
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7560,6 +7560,7 @@
 "erac|management product": 1796084464,
 "ericsson|cybersecurity": 1796247509,
 "ericsson|engineer integration": 1796818312,
+"ericsson|verification": 1797332977,
 "erm|environmental health safety": 1796388455,
 "esri|arcgis engineering product": 1796195790,
 "esri|design product": 1796244098,
