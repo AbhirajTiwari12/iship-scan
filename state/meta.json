@@ -5978,26 +5978,26 @@
 "workday:visa|wd5|visa_talent_portal": 6
 },
 "fails_v": 2,
-"last_digest": 1797368732,
+"last_digest": 1797373923,
 "last_run": {
-"boards": 873,
-"duration_s": 194.8,
+"boards": 4920,
+"duration_s": 366.2,
 "errors": {
-"0": 51,
-"429": 277
+"0": 34,
+"429": 853
 },
 "excluded_citizen_only": 0,
-"failed": 328,
-"immediate": 0,
-"interns": 3054,
-"jobs": 55102,
-"new_alerts": 0,
-"ok": 545,
-"ran_at": "2026-12-15 17:28 ET",
-"throttled": 328,
+"failed": 887,
+"immediate": 2,
+"interns": 8336,
+"jobs": 181302,
+"new_alerts": 7,
+"ok": 4033,
+"ran_at": "2026-12-15 17:32 ET",
+"throttled": 887,
 "top_boards": 408,
 "top_ok": 363,
-"tracked_intern_postings": 28754
+"tracked_intern_postings": 28763
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6544,6 +6544,7 @@
 "astrazeneca|discovery doctoral level oncology targeted": 1796831328,
 "astrazeneca|discovery oncology targeted undergraduate": 1796759442,
 "astrazeneca|engineering facilities operations project support": 1796891901,
+"astrazeneca|insights lab operations": 1797373923,
 "astrazeneca|she": 1796248580,
 "at and t|cybersecurity": 1796065968,
 "atalanta|design": 1796051673,
@@ -6929,6 +6930,7 @@
 "breeze aviation|data science": 1796305108,
 "bridgewater associates|associate investment": 1796111941,
 "bright horizons children s centers|design": 1796867566,
+"bright machines|engineering robotics": 1797373923,
 "brightspring health services|pharmacy": 1796737092,
 "bristol myers squibb|3d culture discovery immunology target validation": 1796845986,
 "bristol myers squibb|agentic ai automation enterprise workflow": 1796738622,
@@ -7921,6 +7923,7 @@
 "genentech|banking bioprocess cell culture development operations pharma technical": 1796841930,
 "genentech|bioanalytical sciences": 1796285946,
 "genentech|biochemical cellular pharmacology": 1797018047,
+"genentech|biological chemistry": 1797373923,
 "genentech|biology cbm computational immunology medicine": 1797289223,
 "genentech|biology computational medicine": 1797266637,
 "genentech|cardiovascular diseases metabolic modeling pharmacodynamics pharmacokinetics qsp renal tpkpd translational": 1796437091,
@@ -7931,6 +7934,7 @@
 "genentech|center computational excellence genentech gred sciences": 1797262871,
 "genentech|center computational excellence sciences": 1797264414,
 "genentech|chemistry computational": 1797361687,
+"genentech|chemistry discovery intern2025": 1797373923,
 "genentech|chemistry molecule process synthetic": 1797365299,
 "genentech|computer development engineering focus pharma science technical": 1797010042,
 "genentech|development microbiology pharma pmv purification technical virology": 1796846200,
@@ -8400,6 +8404,7 @@
 "integration innovation i3|cybersecurity": 1796195790,
 "integration innovation i3|engineering software": 1796398971,
 "integration innovation i3|linux": 1797018774,
+"intel|agentic ai analytics data graduate science": 1797373923,
 "intel|ai chain planning scpo supply": 1796762669,
 "intel|ai gpu graduate research": 1796657833,
 "intel|ai gpu research undergraduate": 1796657007,
@@ -8411,6 +8416,7 @@
 "intel|compiler engineer gpu": 1796554997,
 "intel|compiler engineer graduate": 1796115399,
 "intel|compiler engineering gpu": 1796619627,
+"intel|construction engineering foundry graduate technical": 1797373923,
 "intel|design engineer rtl": 1797013347,
 "intel|design engineer verification": 1796342597,
 "intel|design engineering ip student worker": 1796655919,
@@ -11494,7 +11500,7 @@
 "wolf trap foundation for the performing arts|33108 information technology": 1796507293,
 "wolverine world wide|ceo championed digital marketing": 1796654248,
 "wonderful|administration csr healthcare": 1796661254,
-"wonderful|education high school success wonderful": 1797285886,
+"wonderful|education high school success wonderful": 1797373923,
 "wonderful|family scholar wellness wonderful": 1796845493,
 "wonderful|family wchi wellness wonderful": 1797280059,
 "wonderful|high scholar school success wonderful": 1797018774,
@@ -11635,5 +11641,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1222
+"sweep_n": 1223
 }
