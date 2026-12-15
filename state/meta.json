@@ -5887,7 +5887,7 @@
 "greenhouse:drivewealth": 23,
 "greenhouse:hankooktireamericacorp": 47,
 "greenhouse:layerzerolabs": 8,
-"greenhouse:lucidbots": 43,
+"greenhouse:lucidbots": 44,
 "greenhouse:qgenda": 30,
 "greenhouse:shein": 56,
 "greenhouse:udemy": 214,
@@ -5980,25 +5980,25 @@
 "fails_v": 2,
 "last_digest": 1797346803,
 "last_run": {
-"boards": 5112,
-"duration_s": 504.5,
+"boards": 4919,
+"duration_s": 382.3,
 "errors": {
-"404": 2,
-"422": 1,
-"429": 130
+"0": 40,
+"404": 1,
+"429": 850
 },
-"excluded_citizen_only": 3,
-"failed": 133,
+"excluded_citizen_only": 1,
+"failed": 891,
 "immediate": 0,
-"interns": 9681,
-"jobs": 203846,
+"interns": 8255,
+"jobs": 181244,
 "new_alerts": 2,
-"ok": 4979,
-"ran_at": "2026-12-15 10:09 ET",
-"throttled": 130,
+"ok": 4028,
+"ran_at": "2026-12-15 10:17 ET",
+"throttled": 890,
 "top_boards": 408,
-"top_ok": 408,
-"tracked_intern_postings": 28273
+"top_ok": 356,
+"tracked_intern_postings": 28277
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7919,7 +7919,7 @@
 "general dynamics mission systems|engineer guidance": 1797012008,
 "general dynamics mission systems|engineer mechanical": 1796224178,
 "general dynamics mission systems|engineer servicenow sre": 1796754765,
-"general dynamics mission systems|engineer software": 1796861099,
+"general dynamics mission systems|engineer software": 1797347869,
 "general dynamics mission systems|engineer systems": 1797274458,
 "general dynamics mission systems|engineering": 1796759232,
 "general dynamics mission systems|engineering full software stack": 1796967558,
@@ -8427,6 +8427,7 @@
 "jabil|engineering product test verification": 1796073044,
 "jabil|engineering systems": 1796165928,
 "jabil|hris": 1796400105,
+"jackson laboratory|neu platforms software student": 1797347869,
 "jbt marel|": 1796610856,
 "jbt marel|applications engineering": 1796764073,
 "jbt marel|continuous engineering improvement": 1796764073,
@@ -10271,6 +10272,7 @@
 "sanofi|associate lab sciences scientist": 1797339318,
 "sanofi|calibration metrology": 1796297305,
 "sanofi|cambridge consumer design experience ma product": 1797008355,
+"sanofi|cambridge evidence generation ma medical": 1797347869,
 "sanofi|cambridge large ma molecule research": 1797257736,
 "sanofi|cambridge ma opportunities": 1797263446,
 "sanofi|ds manufacturing pa swiftwater": 1796135632,
@@ -11454,5 +11456,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1192
+"sweep_n": 1193
 }
