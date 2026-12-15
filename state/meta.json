@@ -4623,6 +4623,7 @@
 "workday:gdit|wd5|External_Career_Site": 1795996027,
 "workday:gdit|wd5|external_career_site": 1795995225,
 "workday:gdit|wd5|gdit_earlytalent": 1795995225,
+"workday:gdit|wd5|gdit_empl_ref": 1797338723,
 "workday:geaerospace|wd5|ge_externalsite": 1795995225,
 "workday:geha|wd5|GEHACareers": 1795995225,
 "workday:gehc|wd5|GEHC_ExternalSite": 1795995225,
@@ -5893,7 +5894,7 @@
 "lever:gravie": 27,
 "lever:zushealth": 10,
 "rippling:duku-ai": 27,
-"workable:twgai": 42,
+"workable:twgai": 43,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
 "workday:allstate|wd5|sourcing_event": 6,
@@ -5981,24 +5982,25 @@
 "fails_v": 2,
 "last_digest": 1797336299,
 "last_run": {
-"boards": 869,
-"duration_s": 211.9,
+"boards": 5112,
+"duration_s": 365.4,
 "errors": {
-"0": 31,
-"429": 241
+"0": 12,
+"404": 1,
+"429": 974
 },
 "excluded_citizen_only": 0,
-"failed": 272,
-"immediate": 1,
-"interns": 3247,
-"jobs": 56723,
-"new_alerts": 1,
-"ok": 597,
-"ran_at": "2026-12-15 07:38 ET",
-"throttled": 272,
+"failed": 987,
+"immediate": 0,
+"interns": 8494,
+"jobs": 183247,
+"new_alerts": 0,
+"ok": 4125,
+"ran_at": "2026-12-15 07:48 ET",
+"throttled": 986,
 "top_boards": 408,
-"top_ok": 384,
-"tracked_intern_postings": 28003
+"top_ok": 387,
+"tracked_intern_postings": 28005
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11352,5 +11354,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1181
+"sweep_n": 1182
 }
