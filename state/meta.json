@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797357647,
 "last_run": {
-"boards": 4920,
-"duration_s": 416.4,
+"boards": 873,
+"duration_s": 191.6,
 "errors": {
-"0": 34,
-"429": 862
+"0": 58,
+"429": 270
 },
 "excluded_citizen_only": 0,
-"failed": 896,
+"failed": 328,
 "immediate": 1,
-"interns": 8266,
-"jobs": 181393,
+"interns": 3028,
+"jobs": 55078,
 "new_alerts": 2,
-"ok": 4024,
-"ran_at": "2026-12-15 13:11 ET",
-"throttled": 896,
+"ok": 545,
+"ran_at": "2026-12-15 13:18 ET",
+"throttled": 328,
 "top_boards": 408,
-"top_ok": 364,
-"tracked_intern_postings": 28506
+"top_ok": 361,
+"tracked_intern_postings": 28510
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9450,6 +9450,7 @@
 "northrop grumman|baltimore engineer md software": 1797266637,
 "northrop grumman|beach ca engineer material process redondo": 1796780065,
 "northrop grumman|business management": 1796756866,
+"northrop grumman|ca commerce engineering facilities mechanical or": 1797358726,
 "northrop grumman|ca design engineer mechanical sunnyvale": 1796331405,
 "northrop grumman|ca diego engineering industrial san": 1796694511,
 "northrop grumman|ca diego engineering manufacturing san": 1796694511,
@@ -10776,6 +10777,7 @@
 "sundt|engineer group wastewater water": 1796256397,
 "sundt|engineer heavy industrial mining": 1796693761,
 "sundt|general group wastewater water": 1796323072,
+"swbc|business continuity disaster it recovery": 1797358726,
 "sygaldry technologies|hardware quantum": 1796254462,
 "symbotic|ai engineering physical": 1796752170,
 "symbotic|bot controls": 1796753994,
