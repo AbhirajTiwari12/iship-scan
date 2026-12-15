@@ -5939,7 +5939,7 @@
 "workday:lendingclub|wd1|external": 34,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 27,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 28,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:morningstar|wd5|Morningstar": 12,
@@ -5982,24 +5982,25 @@
 "fails_v": 2,
 "last_digest": 1797341422,
 "last_run": {
-"boards": 869,
-"duration_s": 194.2,
+"boards": 4918,
+"duration_s": 365.8,
 "errors": {
-"0": 58,
-"429": 253
+"0": 53,
+"403": 1,
+"429": 881
 },
 "excluded_citizen_only": 0,
-"failed": 311,
+"failed": 935,
 "immediate": 0,
-"interns": 3059,
-"jobs": 55443,
-"new_alerts": 0,
-"ok": 558,
-"ran_at": "2026-12-15 08:50 ET",
-"throttled": 311,
+"interns": 8254,
+"jobs": 180351,
+"new_alerts": 1,
+"ok": 3983,
+"ran_at": "2026-12-15 08:53 ET",
+"throttled": 934,
 "top_boards": 408,
-"top_ok": 363,
-"tracked_intern_postings": 28020
+"top_ok": 347,
+"tracked_intern_postings": 28022
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7400,6 +7401,7 @@
 "danaher|d process r research": 1796693761,
 "danaher|engineer hardware": 1796888256,
 "danaher|management product": 1796933095,
+"dartmouth health|dartmouth hitchcock programs undergraduate": 1797342819,
 "datadog|phd research science": 1796052261,
 "datadog|research science": 1796056506,
 "daycos|engineer software": 1796126893,
@@ -11357,5 +11359,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1186
+"sweep_n": 1187
 }

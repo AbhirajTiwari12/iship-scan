@@ -99520,5 +99520,24 @@
 "source": "oracle",
 "id": "or:ejwl:CX:26121045",
 "_ts": 1797342037
+},
+{
+"role_title": "Dartmouth Hitchcock Undergraduate Summer Internship Programs",
+"company": "Dartmouth Health",
+"posted_at": "2026-12-15 08:53 ET (first seen)",
+"link": "https://careers-dartmouth-hitchcock.icims.com/jobs/49237/dartmouth-hitchcock-undergraduate-summer-internship-programs/job",
+"detected_at": "2026-12-15 08:53 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "US, NH-Lebanon",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "icims",
+"id": "ic:careers-dartmouth-hitchcock:49237",
+"_ts": 1797342819
 }
 ]
