@@ -99748,5 +99748,24 @@
 "source": "workday",
 "id": "wd:gevernova:only_confidential_executive_recruiting:26-2860",
 "_ts": 1797338095
+},
+{
+"role_title": "Technical Sales Intern - Account Management",
+"company": "Marvell",
+"posted_at": "2026-12-15 07:38 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Shenzhen/Technical-Sales-Intern---Account-Management_2604615",
+"detected_at": "2026-12-15 07:38 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers:2604615",
+"_ts": 1797338307
 }
 ]

@@ -5982,23 +5982,23 @@
 "last_digest": 1797336299,
 "last_run": {
 "boards": 869,
-"duration_s": 207.1,
+"duration_s": 211.9,
 "errors": {
-"0": 311,
-"429": 37
+"0": 31,
+"429": 241
 },
 "excluded_citizen_only": 0,
-"failed": 348,
-"immediate": 4,
-"interns": 2147,
-"jobs": 52412,
-"new_alerts": 4,
-"ok": 521,
-"ran_at": "2026-12-15 07:34 ET",
-"throttled": 348,
+"failed": 272,
+"immediate": 1,
+"interns": 3247,
+"jobs": 56723,
+"new_alerts": 1,
+"ok": 597,
+"ran_at": "2026-12-15 07:38 ET",
+"throttled": 272,
 "top_boards": 408,
-"top_ok": 380,
-"tracked_intern_postings": 28002
+"top_ok": 384,
+"tracked_intern_postings": 28003
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8875,6 +8875,7 @@
 "martin brower|digital it": 1797130887,
 "martin marietta|production": 1797266831,
 "marvell technology|bs design rtl": 1796867566,
+"marvell|account management sales technical": 1797338307,
 "marvell|advanced ms packaging": 1797026099,
 "marvell|ai applied ml ms research scientist": 1796080345,
 "marvell|ai ba bs enablement legal": 1796856583,
