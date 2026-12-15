@@ -5981,23 +5981,23 @@
 "last_digest": 1797368732,
 "last_run": {
 "boards": 872,
-"duration_s": 191.0,
+"duration_s": 205.8,
 "errors": {
-"0": 43,
-"429": 259
+"0": 238,
+"429": 107
 },
 "excluded_citizen_only": 0,
-"failed": 302,
+"failed": 345,
 "immediate": 1,
-"interns": 3115,
-"jobs": 55961,
+"interns": 2249,
+"jobs": 52615,
 "new_alerts": 1,
-"ok": 570,
-"ran_at": "2026-12-15 16:18 ET",
-"throttled": 302,
+"ok": 527,
+"ran_at": "2026-12-15 16:21 ET",
+"throttled": 345,
 "top_boards": 408,
-"top_ok": 371,
-"tracked_intern_postings": 28698
+"top_ok": 379,
+"tracked_intern_postings": 28700
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7955,6 +7955,7 @@
 "general dynamics information technology|artificial associate intelligence learning machine": 1797077221,
 "general dynamics information technology|artificial developer intelligence software": 1797010781,
 "general dynamics information technology|associate assurance quality": 1796318833,
+"general dynamics information technology|associate executive recruiting": 1797369682,
 "general dynamics information technology|cloud developer": 1796928154,
 "general dynamics information technology|cloud services": 1796937168,
 "general dynamics information technology|development gdit program software": 1796937168,
