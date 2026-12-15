@@ -5822,14 +5822,14 @@
 "greenhouse:drivewealth": 23,
 "greenhouse:hankooktireamericacorp": 43,
 "greenhouse:lucidbots": 42,
-"greenhouse:qgenda": 27,
+"greenhouse:qgenda": 28,
 "greenhouse:shein": 56,
 "greenhouse:udemy": 199,
 "greenhouse:workstream": 6,
 "greenhouse:xai": 223,
-"lever:3pillarglobal": 23,
+"lever:3pillarglobal": 24,
 "lever:gravie": 22,
-"lever:zushealth": 7,
+"lever:zushealth": 8,
 "rippling:duku-ai": 23,
 "workable:twgai": 40,
 "workday:23andme|wd5|23": 8,
@@ -5920,24 +5920,25 @@
 "fails_v": 2,
 "last_digest": 1797287524,
 "last_run": {
-"boards": 861,
-"duration_s": 193.9,
+"boards": 4863,
+"duration_s": 374.3,
 "errors": {
-"0": 69,
-"429": 277
+"0": 24,
+"404": 3,
+"429": 854
 },
 "excluded_citizen_only": 0,
-"failed": 346,
+"failed": 881,
 "immediate": 0,
-"interns": 2781,
-"jobs": 53615,
-"new_alerts": 0,
-"ok": 515,
-"ran_at": "2026-12-14 19:23 ET",
-"throttled": 346,
+"interns": 7988,
+"jobs": 180105,
+"new_alerts": 1,
+"ok": 3982,
+"ran_at": "2026-12-14 19:27 ET",
+"throttled": 878,
 "top_boards": 407,
-"top_ok": 343,
-"tracked_intern_postings": 27425
+"top_ok": 373,
+"tracked_intern_postings": 27426
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9252,6 +9253,7 @@
 "northwestern medicine|information services": 1796248580,
 "northwestern medicine|med pre program undergraduate": 1797023330,
 "northwestern medicine|pre program psychology undergraduate": 1797001391,
+"nory|customer happiness representative": 1797294456,
 "nosearch|analyst associate conversion hester product": 1796938595,
 "nov|engineering gas industry oil": 1796144102,
 "nrel|5g cyber graduate research security undergraduate": 1796100942,
@@ -11176,5 +11178,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1130
+"sweep_n": 1131
 }
