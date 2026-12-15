@@ -5879,7 +5879,7 @@
 "ashby:parabola-io": 30,
 "ashby:the-robotics-company": 48,
 "greenhouse:60decibelsinc": 6,
-"greenhouse:abnormalsecurity": 46,
+"greenhouse:abnormalsecurity": 47,
 "greenhouse:amca": 38,
 "greenhouse:apolloio": 51,
 "greenhouse:auctane": 51,
@@ -5980,24 +5980,25 @@
 "fails_v": 2,
 "last_digest": 1797363279,
 "last_run": {
-"boards": 872,
-"duration_s": 199.1,
+"boards": 4920,
+"duration_s": 337.4,
 "errors": {
-"0": 60,
-"429": 275
+"0": 36,
+"404": 1,
+"429": 826
 },
 "excluded_citizen_only": 0,
-"failed": 335,
-"immediate": 4,
-"interns": 3024,
-"jobs": 54679,
-"new_alerts": 7,
-"ok": 537,
-"ran_at": "2026-12-15 15:34 ET",
-"throttled": 335,
+"failed": 863,
+"immediate": 2,
+"interns": 8279,
+"jobs": 181527,
+"new_alerts": 2,
+"ok": 4057,
+"ran_at": "2026-12-15 15:38 ET",
+"throttled": 862,
 "top_boards": 408,
-"top_ok": 356,
-"tracked_intern_postings": 28645
+"top_ok": 365,
+"tracked_intern_postings": 28651
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9005,6 +9006,7 @@
 "marvell|ai ba bs enablement legal": 1796856583,
 "marvell|ai enablement legal": 1796859104,
 "marvell|application engineer": 1797113202,
+"marvell|architecture ms switch": 1797367085,
 "marvell|bachelor corporate philanthropy s": 1796330793,
 "marvell|bs design digital ic": 1796283542,
 "marvell|bs design hardware verification": 1796317106,
@@ -9612,6 +9614,7 @@
 "onemain financial|technology": 1796437931,
 "onsemi|automation design mask": 1797362463,
 "onsemi|campaigns support": 1797279652,
+"onsemi|device engineering layout": 1797367085,
 "opensesame|ai": 1796166108,
 "opensesame|curation": 1796345449,
 "opusclip|chief staff": 1796859488,
@@ -11593,5 +11596,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1214
+"sweep_n": 1215
 }
