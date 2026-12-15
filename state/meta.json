@@ -5981,23 +5981,23 @@
 "last_digest": 1797357647,
 "last_run": {
 "boards": 873,
-"duration_s": 191.6,
+"duration_s": 213.3,
 "errors": {
-"0": 58,
-"429": 270
+"0": 185,
+"429": 124
 },
 "excluded_citizen_only": 0,
-"failed": 328,
-"immediate": 1,
-"interns": 3028,
-"jobs": 55078,
+"failed": 309,
+"immediate": 2,
+"interns": 3120,
+"jobs": 55439,
 "new_alerts": 2,
-"ok": 545,
-"ran_at": "2026-12-15 13:18 ET",
-"throttled": 328,
+"ok": 564,
+"ran_at": "2026-12-15 13:22 ET",
+"throttled": 309,
 "top_boards": 408,
-"top_ok": 361,
-"tracked_intern_postings": 28510
+"top_ok": 369,
+"tracked_intern_postings": 28514
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6106,7 +6106,7 @@
 "aecom|engineering ii": 1797009331,
 "aecom|engineering mechanical": 1796241567,
 "aecom|engineering rail": 1797020741,
-"aecom|engineering resources water": 1796996625,
+"aecom|engineering resources water": 1797358922,
 "aecom|engineering structural": 1797284106,
 "aecom|engineering transportation": 1796406309,
 "aecom|environmental science": 1796936967,
@@ -10176,7 +10176,7 @@
 "royal bank of canada|advisor banking client personal student": 1797224679,
 "royal bank of canada|advisor chicoutimi client student": 1797281193,
 "royal bank of canada|advisor client laval student": 1797275437,
-"royal bank of canada|advisor client student": 1797278155,
+"royal bank of canada|advisor client student": 1797358922,
 "royal bank of canada|banking north ontario personal western": 1797284106,
 "royal bank of canada|banking operations pco personal": 1797224679,
 "royal bank of canada|british columbia indigenous student": 1796060659,
