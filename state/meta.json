@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797368732,
 "last_run": {
-"boards": 872,
-"duration_s": 190.8,
+"boards": 5112,
+"duration_s": 356.7,
 "errors": {
-"0": 37,
-"429": 268
+"0": 32,
+"429": 979
 },
 "excluded_citizen_only": 0,
-"failed": 305,
+"failed": 1011,
 "immediate": 0,
-"interns": 3162,
-"jobs": 55647,
-"new_alerts": 1,
-"ok": 567,
-"ran_at": "2026-12-15 16:47 ET",
-"throttled": 305,
+"interns": 8374,
+"jobs": 182804,
+"new_alerts": 3,
+"ok": 4101,
+"ran_at": "2026-12-15 16:54 ET",
+"throttled": 1011,
 "top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 28726
+"top_ok": 364,
+"tracked_intern_postings": 28731
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7192,7 +7192,7 @@
 "cigna|analytics business": 1796823540,
 "cintas|compliance governance it risk security": 1796591814,
 "circle k|management vendor": 1796122863,
-"circle logistics|": 1796412796,
+"circle logistics|": 1797371650,
 "cisco|ai data engineer i software": 1796867566,
 "cisco|ai data engineer phd software": 1796185884,
 "cisco|ai ii researcher": 1796073584,
@@ -7303,6 +7303,7 @@
 "coldquanta|engineer mechanical opto": 1797309801,
 "coldquanta|engineering mechanical": 1797309801,
 "coldquanta|engineering software": 1797309801,
+"collaborative robotics|platform swe": 1797371650,
 "colliers|rotterdam valuations": 1797235841,
 "colonial pipeline|cyber": 1797267850,
 "coloplast|design instructional": 1796202102,
@@ -7656,6 +7657,7 @@
 "eversource energy|gis ma western": 1796764459,
 "eversource energy|interns planning system transmission": 1796830711,
 "eversource|artificial intelligence it security": 1796305108,
+"evolve technology|27 demand generation": 1797371650,
 "ewing marion kauffman foundation|1million cups fasttrac": 1797345546,
 "ewing marion kauffman foundation|ai analyst data": 1797345546,
 "ewing marion kauffman foundation|career development workforce": 1797345546,
@@ -11624,5 +11626,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1219
+"sweep_n": 1220
 }
