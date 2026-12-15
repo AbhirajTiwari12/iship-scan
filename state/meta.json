@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 198,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 199,
 "ashby:context": 29,
 "ashby:cursor": 229,
 "ashby:lendable": 35,
@@ -5981,24 +5981,24 @@
 "last_digest": 1797357647,
 "last_run": {
 "boards": 873,
-"duration_s": 184.5,
+"duration_s": 195.8,
 "errors": {
-"0": 56,
+"0": 53,
 "404": 1,
-"429": 263
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 320,
-"immediate": 2,
-"interns": 3083,
-"jobs": 55200,
-"new_alerts": 4,
-"ok": 553,
-"ran_at": "2026-12-15 14:21 ET",
-"throttled": 319,
+"failed": 323,
+"immediate": 0,
+"interns": 3097,
+"jobs": 55071,
+"new_alerts": 1,
+"ok": 550,
+"ran_at": "2026-12-15 14:24 ET",
+"throttled": 322,
 "top_boards": 408,
-"top_ok": 365,
-"tracked_intern_postings": 28563
+"top_ok": 360,
+"tracked_intern_postings": 28564
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6030,6 +6030,7 @@
 "abbvie|biocmc chemistry control developability manufacturing": 1796407709,
 "abbvie|center excellence factors human": 1796665373,
 "abbvie|chemistry computational phd": 1796844372,
+"abbvie|chemistry peptide phd process": 1797362652,
 "abbvie|collaboration digital global knowledge management": 1796755571,
 "abbvie|combination development lab product verification": 1797361687,
 "abbvie|combination device medical product quality": 1796751973,

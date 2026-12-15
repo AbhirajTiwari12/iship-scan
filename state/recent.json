@@ -98418,5 +98418,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD49904",
 "_ts": 1797362463
+},
+{
+"role_title": "2027 Peptide Process Chemistry Intern (PhD)",
+"company": "AbbVie",
+"posted_at": "2026-12-15 14:25 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017462826",
+"detected_at": "2026-12-15 14:24 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "North Chicago, IL, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 26,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017462826",
+"_ts": 1797362652
 }
 ]
