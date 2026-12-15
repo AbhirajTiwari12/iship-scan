@@ -5980,26 +5980,26 @@
 "workday:visa|wd5|visa_talent_portal": 6
 },
 "fails_v": 2,
-"last_digest": 1797336299,
+"last_digest": 1797341422,
 "last_run": {
 "boards": 869,
-"duration_s": 205.0,
+"duration_s": 190.6,
 "errors": {
-"0": 43,
-"429": 269
+"0": 35,
+"429": 251
 },
 "excluded_citizen_only": 0,
-"failed": 312,
-"immediate": 1,
-"interns": 3089,
-"jobs": 55311,
-"new_alerts": 1,
-"ok": 557,
-"ran_at": "2026-12-15 08:19 ET",
-"throttled": 312,
+"failed": 286,
+"immediate": 0,
+"interns": 3124,
+"jobs": 56331,
+"new_alerts": 0,
+"ok": 583,
+"ran_at": "2026-12-15 08:30 ET",
+"throttled": 286,
 "top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 28012
+"top_ok": 377,
+"tracked_intern_postings": 28016
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11357,5 +11357,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1184
+"sweep_n": 1185
 }
