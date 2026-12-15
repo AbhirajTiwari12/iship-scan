@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797368732,
 "last_run": {
-"boards": 4919,
-"duration_s": 353.3,
+"boards": 872,
+"duration_s": 194.1,
 "errors": {
-"0": 25,
-"429": 841
+"0": 55,
+"429": 251
 },
 "excluded_citizen_only": 0,
-"failed": 866,
+"failed": 306,
 "immediate": 0,
-"interns": 8203,
-"jobs": 181930,
+"interns": 3057,
+"jobs": 55480,
 "new_alerts": 1,
-"ok": 4053,
-"ran_at": "2026-12-15 16:05 ET",
-"throttled": 866,
+"ok": 566,
+"ran_at": "2026-12-15 16:11 ET",
+"throttled": 306,
 "top_boards": 408,
-"top_ok": 372,
-"tracked_intern_postings": 28693
+"top_ok": 367,
+"tracked_intern_postings": 28695
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6164,6 +6164,7 @@
 "agilent technologies|automation engineering full global manufacturing time": 1796987248,
 "air combat effectiveness consulting|ai application developer": 1796440397,
 "air combat effectiveness consulting|ai application developer part time": 1796437931,
+"air space intelligence|27 engineer software": 1797369090,
 "air space intelligence|engineer software": 1797365090,
 "airbus|": 1797319332,
 "airbus|1 a350 discover i line production s19 support": 1796042179,
