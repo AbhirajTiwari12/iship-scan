@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 200,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 201,
 "ashby:context": 30,
 "ashby:cursor": 229,
 "ashby:lendable": 35,
@@ -5978,27 +5978,27 @@
 "workday:visa|wd5|visa_talent_portal": 6
 },
 "fails_v": 2,
-"last_digest": 1797357647,
+"last_digest": 1797363279,
 "last_run": {
-"boards": 5115,
-"duration_s": 424.5,
+"boards": 873,
+"duration_s": 205.9,
 "errors": {
-"0": 26,
-"404": 3,
-"429": 998
+"0": 46,
+"404": 1,
+"429": 268
 },
-"excluded_citizen_only": 1,
-"failed": 1027,
+"excluded_citizen_only": 0,
+"failed": 315,
 "immediate": 0,
-"interns": 8426,
-"jobs": 182766,
-"new_alerts": 0,
-"ok": 4088,
-"ran_at": "2026-12-15 14:27 ET",
-"throttled": 1024,
+"interns": 3119,
+"jobs": 55447,
+"new_alerts": 1,
+"ok": 558,
+"ran_at": "2026-12-15 14:34 ET",
+"throttled": 314,
 "top_boards": 408,
-"top_ok": 370,
-"tracked_intern_postings": 28566
+"top_ok": 367,
+"tracked_intern_postings": 28570
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6014,7 +6014,7 @@
 "abbott|business cancer diagnostics general": 1796829226,
 "abbott|engineering": 1796725538,
 "abbott|science": 1796727030,
-"abbvie|acceleration advanced ai capabilities global patient safety": 1796759442,
+"abbvie|acceleration advanced ai capabilities global patient safety": 1797363279,
 "abbvie|adme phd qtas quantitative sciences translational": 1796842869,
 "abbvie|agentic ai phd": 1796325346,
 "abbvie|ai analytical applications biologics d data ml r science": 1796229164,
