@@ -5809,7 +5809,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 194,
 "ashby:context": 28,
-"ashby:cursor": 227,
+"ashby:cursor": 229,
 "ashby:lendable": 31,
 "ashby:limble": 49,
 "ashby:parabola-io": 26,
@@ -5917,26 +5917,25 @@
 "workday:visa|wd5|visa_talent_portal": 6
 },
 "fails_v": 2,
-"last_digest": 1797294833,
+"last_digest": 1797303690,
 "last_run": {
-"boards": 864,
-"duration_s": 198.1,
+"boards": 862,
+"duration_s": 198.2,
 "errors": {
-"0": 46,
-"404": 1,
-"429": 280
+"0": 37,
+"429": 261
 },
 "excluded_citizen_only": 0,
-"failed": 327,
+"failed": 298,
 "immediate": 0,
-"interns": 2892,
-"jobs": 54494,
+"interns": 2952,
+"jobs": 55367,
 "new_alerts": 0,
-"ok": 537,
-"ran_at": "2026-12-14 21:49 ET",
-"throttled": 326,
-"top_boards": 408,
-"top_ok": 369,
+"ok": 564,
+"ran_at": "2026-12-14 22:01 ET",
+"throttled": 298,
+"top_boards": 407,
+"top_ok": 373,
 "tracked_intern_postings": 27497
 },
 "sigs": {
@@ -11199,5 +11198,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1140
+"sweep_n": 1141
 }
