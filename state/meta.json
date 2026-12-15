@@ -5981,23 +5981,23 @@
 "last_digest": 1797373923,
 "last_run": {
 "boards": 873,
-"duration_s": 192.6,
+"duration_s": 181.7,
 "errors": {
-"0": 47,
-"429": 252
+"0": 283,
+"429": 81
 },
 "excluded_citizen_only": 0,
-"failed": 299,
-"immediate": 6,
-"interns": 3110,
-"jobs": 55879,
-"new_alerts": 8,
-"ok": 574,
-"ran_at": "2026-12-15 18:35 ET",
-"throttled": 299,
+"failed": 364,
+"immediate": 1,
+"interns": 2080,
+"jobs": 51876,
+"new_alerts": 1,
+"ok": 509,
+"ran_at": "2026-12-15 18:45 ET",
+"throttled": 364,
 "top_boards": 408,
-"top_ok": 377,
-"tracked_intern_postings": 28841
+"top_ok": 365,
+"tracked_intern_postings": 28842
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6251,7 +6251,7 @@
 "amazon|associate aws engagement manager professional services": 1797024483,
 "amazon|developer engineer software": 1796081814,
 "amazon|engineer software": 1796373442,
-"amazon|engineering software": 1796759827,
+"amazon|engineering software": 1797378316,
 "ambiqmicroinc|design physical": 1796963518,
 "ambiq|analog": 1796753994,
 "ambiq|analog engineer": 1796774741,
