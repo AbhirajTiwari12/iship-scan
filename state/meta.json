@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797368732,
 "last_run": {
-"boards": 872,
-"duration_s": 201.3,
+"boards": 4919,
+"duration_s": 320.0,
 "errors": {
-"0": 195,
-"429": 106
+"0": 29,
+"429": 848
 },
-"excluded_citizen_only": 1,
-"failed": 301,
-"immediate": 0,
-"interns": 3102,
-"jobs": 55106,
+"excluded_citizen_only": 0,
+"failed": 877,
+"immediate": 1,
+"interns": 8384,
+"jobs": 181899,
 "new_alerts": 2,
-"ok": 571,
-"ran_at": "2026-12-15 16:31 ET",
-"throttled": 301,
+"ok": 4042,
+"ran_at": "2026-12-15 16:35 ET",
+"throttled": 877,
 "top_boards": 408,
-"top_ok": 378,
-"tracked_intern_postings": 28714
+"top_ok": 367,
+"tracked_intern_postings": 28717
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7679,6 +7679,7 @@
 "exp|structural": 1797344003,
 "external dennis jobs|designer production systems": 1796867566,
 "f schumacher and|design": 1797267850,
+"factset|client new solutions york": 1797370529,
 "faith technologies|apprenticeship bicsi electrical instructor low voltage": 1796738812,
 "faith technologies|apprenticeship electrical instructor olathe": 1796738812,
 "faith technologies|apprenticeship electrical instructor pittsboro": 1796738812,
@@ -10250,6 +10251,7 @@
 "royal bank of canada|o quest rbc student t": 1796882882,
 "royal bank of canada|pcg": 1797355958,
 "royal electric|cybersecurity": 1796180967,
+"rr donnelley|engineer it support": 1797370529,
 "rr donnelley|it production specialist support": 1796925783,
 "rs and h|27 civil engineering field inspection": 1796048823,
 "rs and h|aviation electrical engineering": 1796051673,
@@ -11617,5 +11619,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1218
+"sweep_n": 1219
 }
