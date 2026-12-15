@@ -99083,5 +99083,43 @@
 "source": "greenhouse",
 "id": "gh:olsson:5511612008",
 "_ts": 1797357852
+},
+{
+"role_title": "Internship - Industrial Engineer / Supply Chain",
+"company": "ASML",
+"posted_at": "2026-12-15 13:11 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship---Industrial-Engineer---Supply-Chain_J-00359463",
+"detected_at": "2026-12-15 13:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "San Diego, CA, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00359463",
+"_ts": 1797358305
+},
+{
+"role_title": "Intern - Manufacturing Technician (Clifton, KS)",
+"company": "Berkshire Hathaway Energy",
+"posted_at": "2026-12-15",
+"link": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006217",
+"detected_at": "2026-12-15 13:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Clifton, KS, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "oracle",
+"id": "or:fa-essf-saasfaprod1:CX_1:10006217",
+"_ts": 1797358305
 }
 ]

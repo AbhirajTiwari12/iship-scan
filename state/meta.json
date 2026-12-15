@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797357647,
 "last_run": {
-"boards": 5113,
-"duration_s": 438.9,
+"boards": 4920,
+"duration_s": 416.4,
 "errors": {
-"0": 35,
-"429": 1008
+"0": 34,
+"429": 862
 },
 "excluded_citizen_only": 0,
-"failed": 1043,
+"failed": 896,
 "immediate": 1,
-"interns": 8392,
-"jobs": 182176,
-"new_alerts": 3,
-"ok": 4070,
-"ran_at": "2026-12-15 13:04 ET",
-"throttled": 1043,
+"interns": 8266,
+"jobs": 181393,
+"new_alerts": 2,
+"ok": 4024,
+"ran_at": "2026-12-15 13:11 ET",
+"throttled": 896,
 "top_boards": 408,
-"top_ok": 363,
-"tracked_intern_postings": 28504
+"top_ok": 364,
+"tracked_intern_postings": 28506
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6467,6 +6467,7 @@
 "asml|author knowledge management technical": 1796758502,
 "asml|automation bench test": 1796140184,
 "asml|business process": 1796747910,
+"asml|chain engineer industrial supply": 1797358305,
 "asml|competency engineer g2m mechanical": 1796701459,
 "asml|competency engineer mechatronics test": 1796694924,
 "asml|computing engineer high performance": 1796926177,
@@ -6723,6 +6724,7 @@
 "berkshire grey|software": 1796071732,
 "berkshire hathaway energy|agile delivery": 1797355554,
 "berkshire hathaway energy|clifton engineering ks": 1796326490,
+"berkshire hathaway energy|clifton ks manufacturing technician": 1797358305,
 "berkshire hathaway energy|ks pipeline sublette technician": 1796056686,
 "berkshire hathaway energy|midlands pipeline technician tx": 1796058348,
 "berkshire hathaway energy|ne palmyra pipeline technician": 1797278357,
@@ -11538,5 +11540,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1204
+"sweep_n": 1205
 }
