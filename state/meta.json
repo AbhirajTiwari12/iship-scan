@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797357647,
 "last_run": {
-"boards": 873,
-"duration_s": 198.5,
+"boards": 5113,
+"duration_s": 438.9,
 "errors": {
-"0": 53,
-"429": 250
+"0": 35,
+"429": 1008
 },
 "excluded_citizen_only": 0,
-"failed": 303,
+"failed": 1043,
 "immediate": 1,
-"interns": 3087,
-"jobs": 55737,
-"new_alerts": 1,
-"ok": 570,
-"ran_at": "2026-12-15 13:00 ET",
-"throttled": 303,
+"interns": 8392,
+"jobs": 182176,
+"new_alerts": 3,
+"ok": 4070,
+"ran_at": "2026-12-15 13:04 ET",
+"throttled": 1043,
 "top_boards": 408,
-"top_ok": 365,
-"tracked_intern_postings": 28493
+"top_ok": 363,
+"tracked_intern_postings": 28504
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7066,6 +7066,7 @@
 "castelion|development engineer test": 1796847401,
 "castelion|development engineering test": 1797123627,
 "caterpillar|aise autonomy corporate engineering intelligent systems": 1796832886,
+"caterpillar|apprentice generalist it": 1797357852,
 "caterpillar|autonomy corporate engineering intelligent systems": 1796861099,
 "caterpillar|engineering": 1796398350,
 "caterpillar|graduates students": 1796041635,
@@ -9561,6 +9562,7 @@
 "octaura|engineering security": 1796836456,
 "ohio state university|assistant branding environmental signage sp student wayfinding": 1796136203,
 "ohio state university|assistant radiology student": 1796145976,
+"olsson|autocad drafting student telecommunications": 1797357852,
 "olsson|civil design engineering site": 1796917355,
 "olsson|civil engineering rail traffic": 1797352762,
 "olsson|environmental sciences student": 1796234959,
@@ -9895,6 +9897,7 @@
 "rave aerospace|automation engineering software test": 1796693761,
 "rave aerospace|certification engineering": 1796693761,
 "rave aerospace|desktop support": 1796693761,
+"rave aerospace|engineering manufacturing software": 1797357852,
 "rave aerospace|engineering mechanical": 1796764073,
 "rave aerospace|engineering product support": 1796762877,
 "rave aerospace|engineering qualification": 1796664709,
@@ -11535,5 +11538,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1203
+"sweep_n": 1204
 }
