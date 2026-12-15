@@ -5981,23 +5981,23 @@
 "last_digest": 1797368732,
 "last_run": {
 "boards": 872,
-"duration_s": 194.1,
+"duration_s": 191.0,
 "errors": {
-"0": 55,
-"429": 251
+"0": 43,
+"429": 259
 },
 "excluded_citizen_only": 0,
-"failed": 306,
-"immediate": 0,
-"interns": 3057,
-"jobs": 55480,
+"failed": 302,
+"immediate": 1,
+"interns": 3115,
+"jobs": 55961,
 "new_alerts": 1,
-"ok": 566,
-"ran_at": "2026-12-15 16:11 ET",
-"throttled": 306,
+"ok": 570,
+"ran_at": "2026-12-15 16:18 ET",
+"throttled": 302,
 "top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 28695
+"top_ok": 371,
+"tracked_intern_postings": 28698
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9456,6 +9456,7 @@
 "nokia|documentation technical writer": 1796764996,
 "nokia|electronic intl opto subsystems": 1796244098,
 "nokia|electronic opto subsystems": 1796244417,
+"nokia|engineer trx": 1797369487,
 "nokia|engineering industrial mfg optics": 1796693761,
 "nokia|engineering support": 1796220981,
 "nokia|fi research wi": 1796263830,

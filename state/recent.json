@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Machine Learning/AI Engineer Intern (Master's or PhD), Summer 2027",
-"company": "Netflix",
-"posted_at": "2026-11-29",
-"link": "https://explore.jobs.netflix.net/careers/job/790319819644",
-"detected_at": "2026-12-01 16:16 ET",
-"priority": "DIGEST",
-"group": 0,
-"tier": "B+",
-"category": "AI/ML",
-"location": "Los Gatos, California, United States of America | Los Angeles, California, United States of America | New York, New York, United States of America",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "PhD",
-"score": 81,
-"source": "eightfold",
-"id": "ef:netflix.com:790319819644",
-"_ts": 1796159789
-},
-{
-"role_title": "Machine Learning/AI Scientist Intern (PhD), Summer 2027",
-"company": "Netflix",
-"posted_at": "2026-11-29",
-"link": "https://explore.jobs.netflix.net/careers/job/790319819645",
-"detected_at": "2026-12-01 16:16 ET",
-"priority": "DIGEST",
-"group": 0,
-"tier": "B+",
-"category": "AI/ML",
-"location": "Los Gatos, California, United States of America | Los Angeles, California, United States of America | New York, New York, United States of America",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "PhD",
-"score": 81,
-"source": "eightfold",
-"id": "ef:netflix.com:790319819645",
-"_ts": 1796159789
-},
-{
 "role_title": "AI Vision & Machine Learning Co-op Student",
 "company": "Magna International",
 "posted_at": "2026-12-01 16:19 ET (first seen)",
@@ -97449,5 +97411,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:63bf6330-60bb-42e6-baac-f5ba70d62f7d",
 "_ts": 1797369090
+},
+{
+"role_title": "TRX Engineer Co-op",
+"company": "Nokia",
+"posted_at": "2026-12-15",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42616",
+"detected_at": "2026-12-15 16:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:42616",
+"_ts": 1797369487
 }
 ]
