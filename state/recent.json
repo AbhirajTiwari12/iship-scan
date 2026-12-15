@@ -100128,5 +100128,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:db5993e3-db90-4772-a60b-484a327a7631",
 "_ts": 1797314838
+},
+{
+"role_title": "University - 2027 Summer Games Systems Engineer Intern - El Segundo, CA",
+"company": "Booz Allen Hamilton",
+"posted_at": "2026-12-15 01:11 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248366?s=gh-internships-2027",
+"detected_at": "2026-12-15 01:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "El Segundo, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248366",
+"_ts": 1797315066
 }
 ]

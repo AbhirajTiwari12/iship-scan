@@ -5814,14 +5814,15 @@
 "ashby:limble": 49,
 "ashby:parabola-io": 26,
 "ashby:the-robotics-company": 48,
-"greenhouse:60decibelsinc": 1,
+"greenhouse:60decibelsinc": 2,
 "greenhouse:abnormalsecurity": 44,
-"greenhouse:amca": 35,
+"greenhouse:amca": 36,
 "greenhouse:apolloio": 51,
 "greenhouse:auctane": 46,
 "greenhouse:cribl": 39,
 "greenhouse:drivewealth": 23,
 "greenhouse:hankooktireamericacorp": 43,
+"greenhouse:layerzerolabs": 1,
 "greenhouse:lucidbots": 42,
 "greenhouse:qgenda": 30,
 "greenhouse:shein": 56,
@@ -5920,24 +5921,25 @@
 "fails_v": 2,
 "last_digest": 1797303690,
 "last_run": {
-"boards": 869,
-"duration_s": 211.3,
+"boards": 4869,
+"duration_s": 327.6,
 "errors": {
-"0": 48,
-"429": 258
+"0": 42,
+"404": 3,
+"429": 881
 },
 "excluded_citizen_only": 0,
-"failed": 306,
-"immediate": 2,
-"interns": 2963,
-"jobs": 55303,
-"new_alerts": 4,
-"ok": 563,
-"ran_at": "2026-12-15 01:07 ET",
-"throttled": 306,
+"failed": 926,
+"immediate": 1,
+"interns": 8063,
+"jobs": 179544,
+"new_alerts": 1,
+"ok": 3943,
+"ran_at": "2026-12-15 01:11 ET",
+"throttled": 923,
 "top_boards": 407,
-"top_ok": 370,
-"tracked_intern_postings": 27597
+"top_ok": 357,
+"tracked_intern_postings": 27598
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6735,6 +6737,7 @@
 "booz allen hamilton|atlanta data ga games scientist university": 1797288643,
 "booz allen hamilton|atlanta developer ga games software university": 1796927601,
 "booz allen hamilton|beach engineer fl ft games systems university walton": 1796956236,
+"booz allen hamilton|ca el engineer games segundo systems university": 1797315066,
 "booz allen hamilton|co colorado engineer games springs systems university": 1796693761,
 "booz allen hamilton|computing quantum research university": 1796666470,
 "booz allen hamilton|cybersecurity enterprise execution": 1796238325,
@@ -11237,5 +11240,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1154
+"sweep_n": 1155
 }
