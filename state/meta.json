@@ -5982,25 +5982,24 @@
 "fails_v": 2,
 "last_digest": 1797336299,
 "last_run": {
-"boards": 4917,
-"duration_s": 351.6,
+"boards": 5109,
+"duration_s": 331.8,
 "errors": {
-"0": 28,
-"404": 1,
-"429": 834
+"0": 35,
+"429": 1029
 },
 "excluded_citizen_only": 0,
-"failed": 863,
+"failed": 1064,
 "immediate": 0,
-"interns": 8417,
-"jobs": 182063,
-"new_alerts": 2,
-"ok": 4054,
-"ran_at": "2026-12-15 07:55 ET",
-"throttled": 862,
+"interns": 8369,
+"jobs": 181731,
+"new_alerts": 1,
+"ok": 4045,
+"ran_at": "2026-12-15 08:14 ET",
+"throttled": 1064,
 "top_boards": 408,
-"top_ok": 368,
-"tracked_intern_postings": 28008
+"top_ok": 362,
+"tracked_intern_postings": 28011
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8401,6 +8400,7 @@
 "jbt marel|controls engineering software": 1796764073,
 "jbt marel|engineering manufacturing": 1796764073,
 "jbt marel|engineering mechanical": 1796764073,
+"jbt marel|hbo it project support": 1797340444,
 "jbt marel|hourly i": 1796694924,
 "jbt marel|samen sterk": 1797238676,
 "jbtm|controls engineering software": 1796767804,
@@ -11356,5 +11356,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1183
+"sweep_n": 1184
 }
