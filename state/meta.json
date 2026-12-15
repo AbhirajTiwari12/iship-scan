@@ -5814,8 +5814,9 @@
 "ashby:limble": 49,
 "ashby:parabola-io": 26,
 "ashby:the-robotics-company": 48,
+"greenhouse:60decibelsinc": 1,
 "greenhouse:abnormalsecurity": 44,
-"greenhouse:amca": 34,
+"greenhouse:amca": 35,
 "greenhouse:apolloio": 51,
 "greenhouse:auctane": 46,
 "greenhouse:cribl": 39,
@@ -5827,7 +5828,6 @@
 "greenhouse:udemy": 214,
 "greenhouse:workstream": 10,
 "greenhouse:xai": 223,
-"icims:careers-usa-titanmaterials.icims.com": 1,
 "lever:3pillarglobal": 26,
 "lever:gravie": 22,
 "lever:zushealth": 10,
@@ -5920,24 +5920,24 @@
 "fails_v": 2,
 "last_digest": 1797303690,
 "last_run": {
-"boards": 866,
-"duration_s": 204.2,
+"boards": 869,
+"duration_s": 211.3,
 "errors": {
-"0": 255,
-"429": 88
+"0": 48,
+"429": 258
 },
 "excluded_citizen_only": 0,
-"failed": 343,
-"immediate": 0,
-"interns": 2172,
-"jobs": 52549,
-"new_alerts": 0,
-"ok": 523,
-"ran_at": "2026-12-15 00:39 ET",
-"throttled": 343,
+"failed": 306,
+"immediate": 2,
+"interns": 2963,
+"jobs": 55303,
+"new_alerts": 4,
+"ok": 563,
+"ran_at": "2026-12-15 01:07 ET",
+"throttled": 306,
 "top_boards": 407,
-"top_ok": 389,
-"tracked_intern_postings": 27589
+"top_ok": 370,
+"tracked_intern_postings": 27597
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8164,10 +8164,12 @@
 "infineon|engineer test": 1796122194,
 "infineon|hardware system verification": 1796122194,
 "infleqtion|acceleration embedded hardware qec systems": 1797307699,
+"infleqtion|automation engineer test": 1797314838,
 "infleqtion|automation engineering test": 1797308321,
 "infleqtion|decoders distributed embedded online systems": 1797307699,
 "infleqtion|embedded networks sensitive systems time": 1797307699,
 "infleqtion|engineer mechanical opto": 1797307699,
+"infleqtion|engineer software": 1797314838,
 "infleqtion|engineering mechanical": 1797307699,
 "infleqtion|engineering software": 1797308321,
 "infleqtion|physicist quantum": 1797307699,
@@ -10299,6 +10301,8 @@
 "smiths detection|programming": 1796659408,
 "smiths|customer engineer pt reliability": 1796271315,
 "smrt|architectural paid student": 1796305108,
+"snap|engineer learning machine": 1797314838,
+"snap|engineer software": 1797314838,
 "snap|research": 1796437931,
 "snap|research umap": 1796435208,
 "snorkel ai|ai human research systems": 1796090197,
@@ -11233,5 +11237,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1152
+"sweep_n": 1154
 }
