@@ -1,24 +1,5 @@
 [
 {
-"role_title": "2027 Summer Intern DS Manufacturing Swiftwater PA",
-"company": "Sanofi",
-"posted_at": "2026-12-01 08:57 ET (first seen)",
-"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-DS-Manufacturing-Swiftwater-PA_R2865200",
-"detected_at": "2026-12-01 08:57 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "Other Eng",
-"location": "Swiftwater, PA",
-"dc_area": "",
-"eligibility": "US_PERSON_OK (green card)",
-"level": "",
-"score": 38,
-"source": "workday",
-"id": "wd:sanofi:SanofiCareers:R2865200",
-"_ts": 1796133464
-},
-{
 "role_title": "Banking - Investment Banking, Summer Analyst, Boston Technology Software - US, 2028",
 "company": "Citi",
 "posted_at": "2026-12-01 09:03 ET (first seen)",
@@ -99539,5 +99520,43 @@
 "source": "icims",
 "id": "ic:careers-dartmouth-hitchcock:49237",
 "_ts": 1797342819
+},
+{
+"role_title": "Internship - Sequence Engineer",
+"company": "ASML",
+"posted_at": "2026-12-15 08:59 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Sequence-Engineer_J-00360399",
+"detected_at": "2026-12-15 08:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00360399",
+"_ts": 1797343188
+},
+{
+"role_title": "Intern Imaging",
+"company": "Ascension",
+"posted_at": "2026-12-15 08:59 ET (first seen)",
+"link": "https://zapply.jobs/l/d/phenom-ascension-33155?s=gh-internships-2027",
+"detected_at": "2026-12-15 08:59 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Indianapolis, IN",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/phenom-ascension-33155",
+"_ts": 1797343188
 }
 ]
