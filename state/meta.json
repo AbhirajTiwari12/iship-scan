@@ -5889,7 +5889,7 @@
 "lever:3pillarglobal": 26,
 "lever:gravie": 22,
 "lever:zushealth": 10,
-"rippling:duku-ai": 23,
+"rippling:duku-ai": 24,
 "workable:twgai": 40,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
@@ -5979,23 +5979,23 @@
 "last_digest": 1797303690,
 "last_run": {
 "boards": 875,
-"duration_s": 189.7,
+"duration_s": 211.5,
 "errors": {
-"0": 262,
-"429": 113
+"0": 50,
+"429": 268
 },
 "excluded_citizen_only": 0,
-"failed": 375,
-"immediate": 0,
-"interns": 2091,
-"jobs": 51699,
-"new_alerts": 0,
-"ok": 500,
-"ran_at": "2026-12-15 03:02 ET",
-"throttled": 375,
+"failed": 318,
+"immediate": 1,
+"interns": 2995,
+"jobs": 55100,
+"new_alerts": 1,
+"ok": 557,
+"ran_at": "2026-12-15 03:12 ET",
+"throttled": 318,
 "top_boards": 408,
-"top_ok": 362,
-"tracked_intern_postings": 27878
+"top_ok": 367,
+"tracked_intern_postings": 27879
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8537,7 +8537,7 @@
 "komatsu|hardware": 1796987248,
 "komatsu|robotics": 1796987248,
 "kone|agreement ai automation business f kone m services solutions student": 1796029456,
-"kone|executive processing": 1796351771,
+"kone|executive processing": 1797322344,
 "kone|operations service": 1796795147,
 "kqed|journalism visual": 1796305108,
 "kraft heinz|analytical labs": 1796053358,
@@ -11321,5 +11321,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1162
+"sweep_n": 1163
 }
