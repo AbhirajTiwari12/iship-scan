@@ -5981,23 +5981,23 @@
 "last_digest": 1797368732,
 "last_run": {
 "boards": 872,
-"duration_s": 207.2,
+"duration_s": 187.6,
 "errors": {
-"0": 36,
-"429": 270
+"0": 53,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 306,
-"immediate": 2,
-"interns": 3113,
-"jobs": 55800,
-"new_alerts": 3,
-"ok": 566,
-"ran_at": "2026-12-15 16:40 ET",
-"throttled": 306,
+"failed": 322,
+"immediate": 1,
+"interns": 3117,
+"jobs": 55262,
+"new_alerts": 1,
+"ok": 550,
+"ran_at": "2026-12-15 16:44 ET",
+"throttled": 322,
 "top_boards": 408,
-"top_ok": 369,
-"tracked_intern_postings": 28723
+"top_ok": 354,
+"tracked_intern_postings": 28725
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8613,6 +8613,7 @@
 "keysight technologies|d engineering hardware r": 1797291452,
 "keysight technologies|engineer learning machine": 1796351771,
 "keysight technologies|engineer software": 1796166684,
+"keysight technologies|engineering software verification": 1797371065,
 "keysight technologies|intelligence monitoring signal": 1796081814,
 "keysight|ai analytics business": 1796867566,
 "keysight|d engineering hardware r": 1797350420,
