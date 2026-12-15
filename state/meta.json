@@ -5890,7 +5890,7 @@
 "lever:3pillarglobal": 26,
 "lever:gravie": 22,
 "lever:zushealth": 10,
-"rippling:duku-ai": 26,
+"rippling:duku-ai": 27,
 "workable:twgai": 40,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
@@ -5980,23 +5980,23 @@
 "last_digest": 1797303690,
 "last_run": {
 "boards": 875,
-"duration_s": 182.8,
+"duration_s": 208.5,
 "errors": {
-"0": 61,
-"429": 273
+"0": 55,
+"429": 266
 },
-"excluded_citizen_only": 0,
-"failed": 334,
-"immediate": 0,
-"interns": 3026,
-"jobs": 54769,
-"new_alerts": 8,
-"ok": 541,
-"ran_at": "2026-12-15 03:40 ET",
-"throttled": 334,
+"excluded_citizen_only": 2,
+"failed": 321,
+"immediate": 3,
+"interns": 3123,
+"jobs": 55315,
+"new_alerts": 3,
+"ok": 554,
+"ran_at": "2026-12-15 03:59 ET",
+"throttled": 321,
 "top_boards": 408,
-"top_ok": 348,
-"tracked_intern_postings": 27897
+"top_ok": 364,
+"tracked_intern_postings": 27916
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7248,6 +7248,7 @@
 "coherent|electrical engineer": 1796407518,
 "coherent|employee experience": 1796339469,
 "coinbase|engineer security": 1797132076,
+"coinbase|engineer software": 1797325160,
 "coldquanta|acceleration embedded hardware qec systems": 1797308674,
 "coldquanta|automation engineering test": 1797309801,
 "coldquanta|decoders distributed embedded online systems": 1797308674,
@@ -8301,6 +8302,7 @@
 "intel|gpu performance pre silicon student validation worker": 1796771219,
 "intel|gpu pre silicon validation": 1796232149,
 "intel|graphics ml phd research scientist": 1796376761,
+"intel|manufacturing technician": 1797325160,
 "intercontinental exchange|agentic ai data program science": 1796657007,
 "intercontinental exchange|engineering program software": 1796050363,
 "intercontinental exchange|management product program": 1796246746,
@@ -9695,6 +9697,8 @@
 "qualcomm|6 cambridge engineer formal fy27 gpu months": 1796867566,
 "qualcomm|embedded engineer hardware python systems": 1796709615,
 "qualcomm|engineering fy27 gan ramat software": 1796937369,
+"qualcomm|engineering fy27 qualcomm soc": 1797325160,
+"qualcomm|engineering layout mask mixed signal": 1797325160,
 "qualcomm|fy27 hasharon hod integration system": 1796937369,
 "qualitest|ai center data excellence": 1796256397,
 "quality technology services|devops engineering software": 1796305108,
@@ -9910,6 +9914,7 @@
 "robert bosch venture capital|sales technical": 1796121641,
 "robinhood|affairs external": 1796112416,
 "robinhood|affairs government": 1796112416,
+"robinhood|android engineering software": 1797325160,
 "robinhood|capital markets": 1796112416,
 "robinhood|compliance crypto": 1796112416,
 "robinhood|corporate systems": 1796112416,
@@ -11330,5 +11335,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1165
+"sweep_n": 1166
 }
