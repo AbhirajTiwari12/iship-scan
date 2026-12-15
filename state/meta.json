@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797368732,
 "last_run": {
-"boards": 873,
-"duration_s": 194.8,
+"boards": 4920,
+"duration_s": 373.9,
 "errors": {
-"0": 55,
-"429": 261
+"0": 25,
+"429": 865
 },
-"excluded_citizen_only": 0,
-"failed": 316,
-"immediate": 1,
-"interns": 3138,
-"jobs": 55246,
-"new_alerts": 1,
-"ok": 557,
-"ran_at": "2026-12-15 17:00 ET",
-"throttled": 316,
+"excluded_citizen_only": 1,
+"failed": 890,
+"immediate": 0,
+"interns": 8312,
+"jobs": 181783,
+"new_alerts": 3,
+"ok": 4030,
+"ran_at": "2026-12-15 17:03 ET",
+"throttled": 890,
 "top_boards": 408,
-"top_ok": 357,
-"tracked_intern_postings": 28736
+"top_ok": 372,
+"tracked_intern_postings": 28740
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7068,6 +7068,7 @@
 "carnegie mellon university|affairs assembly assistant coordinator division graduate program student": 1797261053,
 "carnegie mellon university|biomedical college department engineering research undergraduate": 1797368227,
 "carnival|ai analytics automation casino marketing": 1797302231,
+"carnival|beverage development food product": 1797372221,
 "carnival|ecommerce product": 1797302231,
 "carollo engineers|engineering epic": 1796659408,
 "carpenter technology|design engineer": 1796963518,
@@ -7595,6 +7596,7 @@
 "emerson electric|environmental health safety": 1796135632,
 "emerson|cloud engineering software": 1796867566,
 "emerson|digital engineering hardware": 1796232149,
+"empire state realty trust|ai": 1797372221,
 "empire state realty trust|infrastructure network": 1796249301,
 "enact mortgage insurance|engineering software": 1796141278,
 "enact|engineering software": 1796207605,
@@ -10352,6 +10354,7 @@
 "sagesure|design": 1796415094,
 "saic|aerospace engineering": 1796996810,
 "saic|ai cybersecurity soc": 1797014133,
+"saic|business management": 1797372221,
 "saic|engineer mechanical": 1796913141,
 "saic|ii technical": 1797001193,
 "saic|technical": 1797036756,
@@ -10723,6 +10726,7 @@
 "staples|engineer marketing software technology": 1797293276,
 "staples|engineer martech software": 1797281004,
 "star dental partners|1st float ft line med msl pool rn service shift": 1796149432,
+"star mountain capital|portfolio reporting": 1797372221,
 "starfish space|electrical engineering": 1796340908,
 "starfish space|engineer software": 1796437931,
 "starfish space|engineering software": 1796444282,
@@ -11626,5 +11630,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1220
+"sweep_n": 1221
 }
