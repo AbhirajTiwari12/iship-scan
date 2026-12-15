@@ -100413,5 +100413,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workable-coldquanta-175ACD2F04",
 "_ts": 1797309801
+},
+{
+"role_title": "Systems Integration Engineer Intern",
+"company": "FightCamp",
+"posted_at": "2026-12-13",
+"link": "https://swejoblists.com/jobs/systems-integration-engineer-intern-fightcamp-53244?utm_source=github&utm_medium=readme&utm_campaign=internships",
+"detected_at": "2026-12-14 23:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "feed:theoxiong",
+"id": "fd:theoxiong:https://swejoblists.com/jobs/systems-integration-engineer-intern-fightcamp-53244",
+"_ts": 1797310507
 }
 ]

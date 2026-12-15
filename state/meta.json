@@ -5818,13 +5818,13 @@
 "greenhouse:amca": 34,
 "greenhouse:apolloio": 51,
 "greenhouse:auctane": 46,
-"greenhouse:cribl": 38,
+"greenhouse:cribl": 39,
 "greenhouse:drivewealth": 23,
 "greenhouse:hankooktireamericacorp": 43,
 "greenhouse:lucidbots": 42,
 "greenhouse:qgenda": 30,
 "greenhouse:shein": 56,
-"greenhouse:udemy": 210,
+"greenhouse:udemy": 213,
 "greenhouse:workstream": 10,
 "greenhouse:xai": 223,
 "lever:3pillarglobal": 26,
@@ -5920,24 +5920,24 @@
 "last_digest": 1797303690,
 "last_run": {
 "boards": 863,
-"duration_s": 197.4,
+"duration_s": 194.1,
 "errors": {
-"0": 43,
+"0": 48,
 "404": 1,
-"429": 272
+"429": 262
 },
 "excluded_citizen_only": 0,
-"failed": 316,
+"failed": 311,
 "immediate": 0,
-"interns": 2980,
-"jobs": 54888,
-"new_alerts": 4,
-"ok": 547,
-"ran_at": "2026-12-14 23:43 ET",
-"throttled": 315,
+"interns": 2983,
+"jobs": 54948,
+"new_alerts": 1,
+"ok": 552,
+"ran_at": "2026-12-14 23:55 ET",
+"throttled": 310,
 "top_boards": 408,
-"top_ok": 359,
-"tracked_intern_postings": 27555
+"top_ok": 375,
+"tracked_intern_postings": 27574
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7552,6 +7552,7 @@
 "fidelity investments|data development quantitative science": 1796318833,
 "fieldpulse|ai manager product": 1796667083,
 "fieldpulse|it procurement": 1796745916,
+"fightcamp|engineer integration systems": 1797310507,
 "figure ai|engineer integration systems": 1797279652,
 "figure|engineer integration systems": 1797275209,
 "financial technology partners|analyst executions group special": 1796703531,
@@ -11231,5 +11232,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1148
+"sweep_n": 1149
 }
