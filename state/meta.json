@@ -5889,7 +5889,7 @@
 "greenhouse:shein": 56,
 "greenhouse:udemy": 214,
 "greenhouse:workstream": 10,
-"greenhouse:xai": 225,
+"greenhouse:xai": 227,
 "lever:3pillarglobal": 26,
 "lever:gravie": 27,
 "lever:zushealth": 10,
@@ -5982,25 +5982,24 @@
 "fails_v": 2,
 "last_digest": 1797341422,
 "last_run": {
-"boards": 870,
-"duration_s": 204.8,
+"boards": 5110,
+"duration_s": 359.1,
 "errors": {
-"0": 67,
 "404": 1,
-"429": 277
+"429": 827
 },
-"excluded_citizen_only": 0,
-"failed": 345,
+"excluded_citizen_only": 1,
+"failed": 828,
 "immediate": 0,
-"interns": 3011,
-"jobs": 54357,
-"new_alerts": 1,
-"ok": 525,
-"ran_at": "2026-12-15 09:06 ET",
-"throttled": 344,
+"interns": 8794,
+"jobs": 187471,
+"new_alerts": 3,
+"ok": 4282,
+"ran_at": "2026-12-15 09:13 ET",
+"throttled": 827,
 "top_boards": 409,
-"top_ok": 348,
-"tracked_intern_postings": 28025
+"top_ok": 408,
+"tracked_intern_postings": 28042
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7613,6 +7612,7 @@
 "expeditors|brokerage customs full time": 1797025610,
 "expeditors|senior": 1796596857,
 "exp|mechanical": 1796420032,
+"exp|structural": 1797344003,
 "external dennis jobs|designer production systems": 1796867566,
 "f schumacher and|design": 1797267850,
 "faith technologies|apprenticeship bicsi electrical instructor low voltage": 1796738812,
@@ -8224,6 +8224,7 @@
 "imeg|engineering il island rock structural": 1797267850,
 "imeg|engineering mechanical minneapolis mn": 1796134482,
 "imerys|chemical engineering": 1796898366,
+"imerys|chemical industrial": 1797344003,
 "imerys|electrical engineering": 1796898366,
 "imerys|engineer process": 1796898366,
 "imerys|engineering": 1796898366,
@@ -9739,6 +9740,7 @@
 "racetrac|development software": 1796094132,
 "racetrac|gulf trading": 1796319553,
 "racetrac|it operations": 1796156563,
+"radiance technologies|analytics engineer mass modeling sciences simulation": 1797344003,
 "radiance technologies|engineering technician": 1796908882,
 "radiancetech|engineering technician": 1796989176,
 "rakuten|ai engineer experience software user": 1796835450,
@@ -9980,6 +9982,7 @@
 "roche|development engineer instrument systems": 1796320476,
 "roche|development hardware systems": 1796319013,
 "roche|digital excellence oe s": 1796292100,
+"roche|en field installation on programa roche specialist technician": 1797344003,
 "roche|engineering process": 1796860212,
 "roche|engineering site support technical": 1796922407,
 "roche|optimization workforce": 1796205715,
@@ -11362,5 +11365,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1187
+"sweep_n": 1188
 }
