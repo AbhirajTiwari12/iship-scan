@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797346803,
 "last_run": {
-"boards": 871,
-"duration_s": 205.9,
+"boards": 4918,
+"duration_s": 474.8,
 "errors": {
-"0": 54,
-"429": 266
+"0": 18,
+"429": 846
 },
 "excluded_citizen_only": 0,
-"failed": 320,
-"immediate": 3,
-"interns": 3095,
-"jobs": 55254,
+"failed": 864,
+"immediate": 1,
+"interns": 8389,
+"jobs": 182187,
 "new_alerts": 3,
-"ok": 551,
-"ran_at": "2026-12-15 11:13 ET",
-"throttled": 320,
+"ok": 4054,
+"ran_at": "2026-12-15 11:17 ET",
+"throttled": 864,
 "top_boards": 408,
-"top_ok": 362,
-"tracked_intern_postings": 28368
+"top_ok": 387,
+"tracked_intern_postings": 28384
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7357,6 +7357,7 @@
 "crowdstrike|intelligence launch": 1796355372,
 "crowdstrike|it launch": 1796944473,
 "crowdstrike|launch ops": 1796693761,
+"crowdstrike|launch ops rev": 1797351431,
 "crowdstrike|sales tech": 1796412076,
 "crowe|ai business implementation msft solutions": 1797258626,
 "crowe|ai engineering": 1796744718,
@@ -8184,6 +8185,7 @@
 "hypercubic|backend engineer founding software": 1796845493,
 "hypercubic|backend engineer software": 1796859104,
 "hyperquake|design experiences": 1796507293,
+"hypertherm|graduate security software": 1797351431,
 "hyundai motor|adas engineer software": 1796340908,
 "hyundai motor|adas engineering learning machine perception": 1796947619,
 "hyundai motor|adas engineering ml perception": 1797163981,
@@ -11046,6 +11048,7 @@
 "uber freight|engineer software": 1796087326,
 "ucar the university for atmospheric research|engineering eol program research super undergraduate": 1796341487,
 "ufp industries|ap": 1796402919,
+"ufp industries|transportation": 1797351431,
 "uhaul|development software": 1796748629,
 "ul research institutes|data fire institute research safety science": 1796867566,
 "ul solutions|apprentice automation laboratory process technician": 1797018774,
@@ -11483,5 +11486,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1196
+"sweep_n": 1197
 }
