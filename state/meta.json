@@ -5920,23 +5920,23 @@
 "last_digest": 1797294833,
 "last_run": {
 "boards": 861,
-"duration_s": 206.6,
+"duration_s": 186.8,
 "errors": {
-"0": 64,
-"429": 267
+"0": 61,
+"429": 262
 },
 "excluded_citizen_only": 0,
-"failed": 331,
-"immediate": 1,
-"interns": 2859,
-"jobs": 54299,
+"failed": 323,
+"immediate": 0,
+"interns": 2888,
+"jobs": 54502,
 "new_alerts": 1,
-"ok": 530,
-"ran_at": "2026-12-14 20:03 ET",
-"throttled": 331,
+"ok": 538,
+"ran_at": "2026-12-14 20:10 ET",
+"throttled": 323,
 "top_boards": 407,
-"top_ok": 349,
-"tracked_intern_postings": 27458
+"top_ok": 350,
+"tracked_intern_postings": 27460
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8607,6 +8607,7 @@
 "llnl|atmospheric earth energy undergraduate": 1796153155,
 "llnl|biosciences biotechnology division graduate": 1797289597,
 "llnl|biosciences biotechnology division undergraduate": 1797289982,
+"llnl|faculty mini program sabbatical": 1797297020,
 "llnl|institute nuclear science seaborg security undergraduate": 1796753994,
 "lnw|engineering software": 1796166108,
 "loblaw companies|analyst engineering pey student": 1796745329,
