@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797346803,
 "last_run": {
-"boards": 871,
-"duration_s": 207.4,
+"boards": 5111,
+"duration_s": 353.7,
 "errors": {
-"0": 48,
-"429": 276
+"0": 35,
+"429": 1010
 },
-"excluded_citizen_only": 0,
-"failed": 324,
-"immediate": 1,
-"interns": 3094,
-"jobs": 55005,
-"new_alerts": 4,
-"ok": 547,
-"ran_at": "2026-12-15 11:03 ET",
-"throttled": 324,
+"excluded_citizen_only": 2,
+"failed": 1045,
+"immediate": 0,
+"interns": 8369,
+"jobs": 182211,
+"new_alerts": 2,
+"ok": 4066,
+"ran_at": "2026-12-15 11:07 ET",
+"throttled": 1045,
 "top_boards": 408,
-"top_ok": 365,
-"tracked_intern_postings": 28352
+"top_ok": 361,
+"tracked_intern_postings": 28360
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8024,6 +8024,7 @@
 "gusto|engineer software": 1796062643,
 "haier|ai crowds insights lab synthetic": 1796415094,
 "haleon|6 chemistry jan modeling months preformulation product start": 1797040666,
+"handshake|engineer experience fellow senior software staff": 1797350851,
 "harbinger motors|control modules zonal": 1797038127,
 "harbinger motors|electronics engineering power": 1797034328,
 "harbourvest|cyber defense": 1797069079,
@@ -10064,6 +10065,7 @@
 "roche|definition multiple product teams": 1796266751,
 "roche|development engineer hardware mechanical systems": 1796292100,
 "roche|development engineer instrument systems": 1796320476,
+"roche|development engineer systems": 1797350851,
 "roche|development hardware systems": 1796319013,
 "roche|digital excellence oe s": 1796292100,
 "roche|en field installation on programa roche specialist technician": 1797344003,
@@ -10335,6 +10337,7 @@
 "schweitzer engineering laboratories|electrical engineering": 1797070541,
 "schweitzer engineering laboratories|engineering process": 1797344365,
 "schweitzer engineering laboratories|it technician": 1797344365,
+"scientific research|active analyst dod duty members service skillbridge sr": 1797350851,
 "scor|data science": 1796053358,
 "scout ai|embedded engineer software": 1796770717,
 "sea alaska|cyber sealaska security": 1796867566,
@@ -11013,6 +11016,7 @@
 "trimedx|active biomedical current duty military only skillbridge": 1797267850,
 "trimedx|biomedical engineering": 1796739936,
 "trimedx|biomedical engineering skillbridge": 1797345546,
+"trinzic|engineer mechanical": 1797350851,
 "triumph|desk engineer service": 1796319553,
 "triumph|engineer sales": 1796739936,
 "tri|manipulation mobile robotics": 1796305108,
@@ -11476,5 +11480,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1195
+"sweep_n": 1196
 }
