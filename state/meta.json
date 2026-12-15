@@ -5920,23 +5920,23 @@
 "last_digest": 1797303690,
 "last_run": {
 "boards": 862,
-"duration_s": 184.4,
+"duration_s": 203.2,
 "errors": {
-"0": 67,
-"429": 262
+"0": 38,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 329,
-"immediate": 0,
-"interns": 2897,
-"jobs": 54361,
-"new_alerts": 0,
-"ok": 533,
-"ran_at": "2026-12-14 22:16 ET",
-"throttled": 329,
+"failed": 307,
+"immediate": 1,
+"interns": 2985,
+"jobs": 55139,
+"new_alerts": 1,
+"ok": 555,
+"ran_at": "2026-12-14 22:36 ET",
+"throttled": 307,
 "top_boards": 407,
-"top_ok": 344,
-"tracked_intern_postings": 27526
+"top_ok": 372,
+"tracked_intern_postings": 27527
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8338,6 +8338,7 @@
 "johnson and johnson|jjt": 1796900684,
 "johnson controls|air chiller cooled engineering": 1797276217,
 "johnson controls|apprentice security service": 1796318833,
+"johnson controls|compressor design engineer": 1797305771,
 "johnson controls|controls hvac systems": 1796923927,
 "johnson controls|controls tech": 1796140184,
 "johnson controls|digital engineering": 1796318833,
@@ -11210,5 +11211,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1142
+"sweep_n": 1143
 }
