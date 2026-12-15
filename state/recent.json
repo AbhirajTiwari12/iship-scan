@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Welding Co-op – Earn While You Learn!",
-"company": "Oshkosh",
-"posted_at": "2026-12-01 15:49 ET (first seen)",
-"link": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Murfreesboro-Tennessee-United-States/Welding-Co-op---Earn-While-You-Learn-_R52395",
-"detected_at": "2026-12-01 15:49 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "General",
-"location": "Murfreesboro, Tennessee, United States",
-"dc_area": "",
-"eligibility": "US_PERSON_OK (U.S. Person)",
-"level": "",
-"score": 77,
-"source": "workday",
-"id": "wd:oshkoshcorporation:Oshkosh:R52395",
-"_ts": 1796158141
-},
-{
-"role_title": "Pharmacy Intern",
-"company": "CVS Health",
-"posted_at": "2026-12-01 15:49 ET (first seen)",
-"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/MD---Bel-Air/Pharmacy-Intern_R1119177",
-"detected_at": "2026-12-01 15:49 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "MD - Bel Air",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:cvshealth:cvs_health_careers:R1119177",
-"_ts": 1796158141
-},
-{
 "role_title": "Product Analytics & Data Science Intern",
 "company": "Intuitive Surgical",
 "posted_at": "2026-12-01 15:51 ET",
@@ -97829,5 +97791,24 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers2:2604422",
 "_ts": 1797367622
+},
+{
+"role_title": "Technical Product Manager Intern",
+"company": "Oscar Health",
+"posted_at": "2026-12-15 15:47 ET",
+"link": "https://oscarhealth.com/careers/jobs?gh_jid=8484122",
+"detected_at": "2026-12-15 15:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "New York, New York, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "greenhouse",
+"id": "gh:oscar:8484122",
+"_ts": 1797367830
 }
 ]

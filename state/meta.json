@@ -5981,23 +5981,23 @@
 "last_digest": 1797363279,
 "last_run": {
 "boards": 872,
-"duration_s": 203.1,
+"duration_s": 189.7,
 "errors": {
-"0": 49,
-"429": 265
+"0": 48,
+"429": 248
 },
 "excluded_citizen_only": 0,
-"failed": 314,
+"failed": 296,
 "immediate": 1,
-"interns": 3170,
-"jobs": 55353,
+"interns": 3191,
+"jobs": 56020,
 "new_alerts": 1,
-"ok": 558,
-"ran_at": "2026-12-15 15:47 ET",
-"throttled": 314,
+"ok": 576,
+"ran_at": "2026-12-15 15:50 ET",
+"throttled": 296,
 "top_boards": 408,
-"top_ok": 371,
-"tracked_intern_postings": 28667
+"top_ok": 368,
+"tracked_intern_postings": 28669
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9632,6 +9632,7 @@
 "oregon state university|developer eecs graduate student web": 1797366871,
 "oregon state university|extension osu": 1796693761,
 "orion|": 1796662982,
+"oscar health|manager product technical": 1797367830,
 "oshkosh|advanced manufacturing": 1796424156,
 "oshkosh|analytics chain data round supply year": 1796318833,
 "oshkosh|autonomy": 1796331405,
