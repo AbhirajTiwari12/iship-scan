@@ -100641,5 +100641,24 @@
 "source": "workday",
 "id": "wd:kiongroup:KION_SCS:JR-0099334",
 "_ts": 1797320257
+},
+{
+"role_title": "ACOLS11-INTERN",
+"company": "Airbus",
+"posted_at": "2026-12-15 02:53 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin---FAL-TJ-BC/ACOLS11-INTERN_JR10466155",
+"detected_at": "2026-12-15 02:53 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tianjin - FAL TJ BC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10466155",
+"_ts": 1797321218
 }
 ]

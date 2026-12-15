@@ -5978,25 +5978,24 @@
 "fails_v": 2,
 "last_digest": 1797303690,
 "last_run": {
-"boards": 4917,
-"duration_s": 373.2,
+"boards": 869,
+"duration_s": 188.7,
 "errors": {
-"0": 31,
-"404": 1,
-"429": 844
+"0": 44,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 876,
-"immediate": 0,
-"interns": 8410,
-"jobs": 182059,
-"new_alerts": 3,
-"ok": 4041,
-"ran_at": "2026-12-15 02:37 ET",
-"throttled": 875,
+"failed": 316,
+"immediate": 1,
+"interns": 3048,
+"jobs": 55146,
+"new_alerts": 1,
+"ok": 553,
+"ran_at": "2026-12-15 02:53 ET",
+"throttled": 316,
 "top_boards": 408,
 "top_ok": 365,
-"tracked_intern_postings": 27875
+"tracked_intern_postings": 27878
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6163,6 +6162,7 @@
 "airbus|academy ctc d development f m": 1796639904,
 "airbus|acolfe": 1796706789,
 "airbus|acolp1": 1796361622,
+"airbus|acols11": 1797321218,
 "airbus|acols12": 1796695995,
 "airbus|acolsl": 1796110275,
 "airbus|acoq6": 1796346598,
