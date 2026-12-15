@@ -5919,24 +5919,24 @@
 "fails_v": 2,
 "last_digest": 1797303690,
 "last_run": {
-"boards": 862,
-"duration_s": 203.2,
+"boards": 5053,
+"duration_s": 393.1,
 "errors": {
-"0": 38,
-"429": 269
+"0": 24,
+"429": 962
 },
 "excluded_citizen_only": 0,
-"failed": 307,
-"immediate": 1,
-"interns": 2985,
-"jobs": 55139,
+"failed": 986,
+"immediate": 0,
+"interns": 8297,
+"jobs": 182675,
 "new_alerts": 1,
-"ok": 555,
-"ran_at": "2026-12-14 22:36 ET",
-"throttled": 307,
+"ok": 4067,
+"ran_at": "2026-12-14 22:39 ET",
+"throttled": 986,
 "top_boards": 407,
 "top_ok": 372,
-"tracked_intern_postings": 27527
+"tracked_intern_postings": 27531
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9854,6 +9854,7 @@
 "roche|engineering process": 1796860212,
 "roche|engineering site support technical": 1796922407,
 "roche|optimization workforce": 1796205715,
+"roche|ptr": 1797305979,
 "rocket companies|assistant executive": 1797025379,
 "rocket companies|automation marketing specialist": 1796758708,
 "rocket companies|desk pricing": 1796409284,
@@ -11211,5 +11212,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1143
+"sweep_n": 1144
 }
