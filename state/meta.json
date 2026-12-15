@@ -5881,7 +5881,7 @@
 "greenhouse:auctane": 51,
 "greenhouse:cribl": 39,
 "greenhouse:drivewealth": 23,
-"greenhouse:hankooktireamericacorp": 44,
+"greenhouse:hankooktireamericacorp": 45,
 "greenhouse:layerzerolabs": 8,
 "greenhouse:lucidbots": 42,
 "greenhouse:qgenda": 30,
@@ -5981,24 +5981,25 @@
 "fails_v": 2,
 "last_digest": 1797303690,
 "last_run": {
-"boards": 868,
-"duration_s": 189.7,
+"boards": 4917,
+"duration_s": 337.8,
 "errors": {
-"0": 41,
-"429": 255
+"0": 28,
+"404": 1,
+"429": 831
 },
 "excluded_citizen_only": 0,
-"failed": 296,
+"failed": 860,
 "immediate": 0,
-"interns": 3126,
-"jobs": 55897,
-"new_alerts": 0,
-"ok": 572,
-"ran_at": "2026-12-15 06:25 ET",
-"throttled": 296,
+"interns": 8292,
+"jobs": 181602,
+"new_alerts": 1,
+"ok": 4057,
+"ran_at": "2026-12-15 06:29 ET",
+"throttled": 859,
 "top_boards": 408,
-"top_ok": 371,
-"tracked_intern_postings": 27980
+"top_ok": 369,
+"tracked_intern_postings": 27984
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9913,6 +9914,7 @@
 "robert bosch venture capital|engineering motorsport": 1796937760,
 "robert bosch venture capital|engineering quality": 1796736516,
 "robert bosch venture capital|firmware scalable systems update": 1796833324,
+"robert bosch venture capital|genai iot software": 1797334142,
 "robert bosch venture capital|governance it security so": 1796283754,
 "robert bosch venture capital|logistics technical writing": 1796647369,
 "robert bosch venture capital|marketing training": 1796380570,
@@ -11344,5 +11346,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1176
+"sweep_n": 1177
 }
