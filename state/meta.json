@@ -5921,23 +5921,23 @@
 "last_digest": 1797294833,
 "last_run": {
 "boards": 861,
-"duration_s": 197.9,
+"duration_s": 205.4,
 "errors": {
-"0": 47,
-"429": 259
+"0": 78,
+"429": 236
 },
 "excluded_citizen_only": 0,
-"failed": 306,
-"immediate": 3,
-"interns": 2925,
-"jobs": 55109,
-"new_alerts": 8,
-"ok": 555,
-"ran_at": "2026-12-14 19:37 ET",
-"throttled": 306,
+"failed": 314,
+"immediate": 1,
+"interns": 2877,
+"jobs": 54118,
+"new_alerts": 1,
+"ok": 547,
+"ran_at": "2026-12-14 19:43 ET",
+"throttled": 314,
 "top_boards": 407,
-"top_ok": 363,
-"tracked_intern_postings": 27442
+"top_ok": 369,
+"tracked_intern_postings": 27444
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9381,6 +9381,7 @@
 "paloaltonetworks|engineer grc": 1796739936,
 "panagora|investments": 1796402224,
 "panasonic|ai legal technology": 1797295031,
+"panasonic|analytics audit data internal": 1797295427,
 "panasonic|analytics data": 1797295031,
 "panduit|management product": 1796330995,
 "panera bread|it program support": 1796437271,
