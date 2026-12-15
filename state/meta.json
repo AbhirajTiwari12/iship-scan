@@ -5827,6 +5827,7 @@
 "greenhouse:udemy": 214,
 "greenhouse:workstream": 10,
 "greenhouse:xai": 223,
+"icims:careers-usa-titanmaterials.icims.com": 1,
 "lever:3pillarglobal": 26,
 "lever:gravie": 22,
 "lever:zushealth": 10,
@@ -5920,23 +5921,23 @@
 "last_digest": 1797303690,
 "last_run": {
 "boards": 866,
-"duration_s": 186.6,
+"duration_s": 204.2,
 "errors": {
-"0": 48,
-"429": 249
+"0": 255,
+"429": 88
 },
 "excluded_citizen_only": 0,
-"failed": 297,
+"failed": 343,
 "immediate": 0,
-"interns": 2966,
-"jobs": 55613,
-"new_alerts": 2,
-"ok": 569,
-"ran_at": "2026-12-15 00:23 ET",
-"throttled": 297,
+"interns": 2172,
+"jobs": 52549,
+"new_alerts": 0,
+"ok": 523,
+"ran_at": "2026-12-15 00:39 ET",
+"throttled": 343,
 "top_boards": 407,
-"top_ok": 373,
-"tracked_intern_postings": 27587
+"top_ok": 389,
+"tracked_intern_postings": 27589
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11232,5 +11233,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1151
+"sweep_n": 1152
 }
