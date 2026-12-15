@@ -5921,23 +5921,23 @@
 "last_digest": 1797287524,
 "last_run": {
 "boards": 861,
-"duration_s": 200.2,
+"duration_s": 189.1,
 "errors": {
-"0": 74,
-"429": 274
+"0": 69,
+"429": 263
 },
 "excluded_citizen_only": 0,
-"failed": 348,
-"immediate": 3,
-"interns": 2861,
-"jobs": 53783,
-"new_alerts": 15,
-"ok": 513,
-"ran_at": "2026-12-14 19:07 ET",
-"throttled": 348,
+"failed": 332,
+"immediate": 0,
+"interns": 2891,
+"jobs": 54332,
+"new_alerts": 1,
+"ok": 529,
+"ran_at": "2026-12-14 19:14 ET",
+"throttled": 332,
 "top_boards": 407,
-"top_ok": 342,
-"tracked_intern_postings": 27416
+"top_ok": 347,
+"tracked_intern_postings": 27423
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10330,6 +10330,7 @@
 "starfish space|electrical engineering": 1796340908,
 "starfish space|engineer software": 1796437931,
 "starfish space|engineering software": 1796444282,
+"starkey de mexico s a de c v|engineer software": 1797293672,
 "starkey de mexico s a de c v|engineering systems": 1796332622,
 "starkey|analytics data engineering systems": 1796342597,
 "starkey|engineer software": 1797293276,
