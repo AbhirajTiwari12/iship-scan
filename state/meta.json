@@ -5920,23 +5920,23 @@
 "last_digest": 1797303690,
 "last_run": {
 "boards": 866,
-"duration_s": 205.8,
+"duration_s": 186.6,
 "errors": {
-"0": 198,
-"429": 130
+"0": 48,
+"429": 249
 },
 "excluded_citizen_only": 0,
-"failed": 328,
+"failed": 297,
 "immediate": 0,
-"interns": 2934,
-"jobs": 53978,
-"new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-15 00:11 ET",
-"throttled": 328,
+"interns": 2966,
+"jobs": 55613,
+"new_alerts": 2,
+"ok": 569,
+"ran_at": "2026-12-15 00:23 ET",
+"throttled": 297,
 "top_boards": 407,
 "top_ok": 373,
-"tracked_intern_postings": 27579
+"tracked_intern_postings": 27587
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8772,7 +8772,7 @@
 "marriott|cala university": 1796924123,
 "marriott|concierge excelsior gallia hotel": 1797263227,
 "marriott|guest management services": 1796699998,
-"marriott|housekeeping": 1796624313,
+"marriott|housekeeping": 1797312228,
 "marriott|kitchen": 1796643876,
 "marriott|progressive university": 1796153599,
 "marriott|university": 1796697985,
@@ -10862,6 +10862,7 @@
 "university of nevada reno|emergency med medicine program scribe student unr worker": 1797266831,
 "university of nevada reno|initiative leader new orientation student team worker": 1797266831,
 "university of phoenix|application engineer": 1796693761,
+"university of south florida|analyst assistant cybersecurity student": 1797312228,
 "university of texas at austin|a assistant student unb v": 1796437931,
 "university of texas at austin|advising canfield coordinator program student success": 1796319553,
 "university of texas at austin|assistant collections research student": 1796437931,
@@ -11231,5 +11232,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1150
+"sweep_n": 1151
 }
