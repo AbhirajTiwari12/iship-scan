@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797357647,
 "last_run": {
-"boards": 4920,
-"duration_s": 380.0,
+"boards": 873,
+"duration_s": 205.2,
 "errors": {
-"0": 21,
-"429": 854
+"0": 34,
+"429": 256
 },
 "excluded_citizen_only": 0,
-"failed": 875,
-"immediate": 2,
-"interns": 8396,
-"jobs": 182132,
-"new_alerts": 4,
-"ok": 4045,
-"ran_at": "2026-12-15 13:39 ET",
-"throttled": 875,
+"failed": 290,
+"immediate": 1,
+"interns": 3131,
+"jobs": 56346,
+"new_alerts": 1,
+"ok": 583,
+"ran_at": "2026-12-15 13:46 ET",
+"throttled": 290,
 "top_boards": 408,
-"top_ok": 380,
-"tracked_intern_postings": 28532
+"top_ok": 378,
+"tracked_intern_postings": 28536
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7068,6 +7068,7 @@
 "casey s|analyst grc it": 1796305108,
 "castelion|development engineer test": 1796847401,
 "castelion|development engineering test": 1797123627,
+"castelion|flight operations": 1797360364,
 "caterpillar|aise autonomy corporate engineering intelligent systems": 1796832886,
 "caterpillar|apprentice generalist it": 1797357852,
 "caterpillar|autonomy corporate engineering intelligent systems": 1796861099,
