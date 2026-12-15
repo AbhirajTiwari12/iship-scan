@@ -100603,5 +100603,24 @@
 "source": "workday",
 "id": "wd:snapchat:sourced:H127SWEI",
 "_ts": 1797319121
+},
+{
+"role_title": "Internship",
+"company": "Airbus",
+"posted_at": "2026-12-15 02:22 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin-Area/Internship_JR10458037",
+"detected_at": "2026-12-15 02:22 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tianjin Area",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10458037",
+"_ts": 1797319332
 }
 ]
