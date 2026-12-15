@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 196,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 198,
 "ashby:context": 29,
 "ashby:cursor": 229,
 "ashby:lendable": 35,
@@ -5981,24 +5981,24 @@
 "last_digest": 1797357647,
 "last_run": {
 "boards": 873,
-"duration_s": 192.4,
+"duration_s": 184.5,
 "errors": {
-"0": 44,
+"0": 56,
 "404": 1,
-"429": 267
+"429": 263
 },
 "excluded_citizen_only": 0,
-"failed": 312,
-"immediate": 1,
-"interns": 3065,
-"jobs": 55447,
-"new_alerts": 1,
-"ok": 561,
-"ran_at": "2026-12-15 14:14 ET",
-"throttled": 311,
+"failed": 320,
+"immediate": 2,
+"interns": 3083,
+"jobs": 55200,
+"new_alerts": 4,
+"ok": 553,
+"ran_at": "2026-12-15 14:21 ET",
+"throttled": 319,
 "top_boards": 408,
-"top_ok": 371,
-"tracked_intern_postings": 28553
+"top_ok": 365,
+"tracked_intern_postings": 28563
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7247,6 +7247,7 @@
 "clarios|engineering fl manufacturing tampa": 1797070739,
 "clarios|engineering geneva il": 1796764459,
 "clarios|engineering ia oak red": 1796163367,
+"clarios|engineering modeling product": 1797362463,
 "clarios|florence oe quality sc": 1797344556,
 "clarios|metalurgia": 1796260971,
 "clarios|services tech": 1796050557,
@@ -8851,6 +8852,7 @@
 "lockheed martin|devsecops engineering": 1796784083,
 "lockheed martin|drone engineer software suas": 1796122194,
 "lockheed martin|electrical engineer": 1796168322,
+"lockheed martin|electrical engineering": 1797362463,
 "lockheed martin|embedded engineering software": 1796122194,
 "lockheed martin|engineer focus fpga security": 1796122194,
 "lockheed martin|engineer integration systems test": 1796168322,
@@ -9590,6 +9592,7 @@
 "olsson|geotechnical student": 1797361185,
 "omnicom|": 1796331585,
 "onemain financial|technology": 1796437931,
+"onsemi|automation design mask": 1797362463,
 "onsemi|campaigns support": 1797279652,
 "opensesame|ai": 1796166108,
 "opensesame|curation": 1796345449,
@@ -11014,6 +11017,7 @@
 "toro|company engineering manufacturing toro": 1796320191,
 "toro|digital hammerhead marketing": 1797266831,
 "toro|ditch ehs environment health safety witch": 1796147598,
+"toro|ditch engineering test witch": 1797362463,
 "touro university|assistant graduate gst media": 1797264414,
 "towne family of companies|information security": 1796305108,
 "toyota industries|design experience product": 1796586270,
