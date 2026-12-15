@@ -100299,5 +100299,24 @@
 "source": "greenhouse",
 "id": "gh:gofundme:8380503",
 "_ts": 1797295636
+},
+{
+"role_title": "University - 2027 Summer Games Systems Engineer Intern - El Segundo, CA",
+"company": "Booz Allen",
+"posted_at": "2026-12-14 20:03 ET (first seen)",
+"link": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/El-Segundo-CA/University---2027-Summer-Games-Systems-Engineer-Intern---El-Segundo--CA_R0248366",
+"detected_at": "2026-12-14 20:03 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "El Segundo, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:bah:bah_jobs:R0248366",
+"_ts": 1797296617
 }
 ]
