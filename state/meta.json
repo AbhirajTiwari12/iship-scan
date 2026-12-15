@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797357647,
 "last_run": {
-"boards": 5113,
-"duration_s": 412.6,
+"boards": 4920,
+"duration_s": 380.0,
 "errors": {
-"0": 46,
-"429": 1035
+"0": 21,
+"429": 854
 },
-"excluded_citizen_only": 1,
-"failed": 1081,
-"immediate": 1,
-"interns": 8257,
-"jobs": 181279,
-"new_alerts": 3,
-"ok": 4032,
-"ran_at": "2026-12-15 13:32 ET",
-"throttled": 1081,
+"excluded_citizen_only": 0,
+"failed": 875,
+"immediate": 2,
+"interns": 8396,
+"jobs": 182132,
+"new_alerts": 4,
+"ok": 4045,
+"ran_at": "2026-12-15 13:39 ET",
+"throttled": 875,
 "top_boards": 408,
-"top_ok": 353,
-"tracked_intern_postings": 28526
+"top_ok": 380,
+"tracked_intern_postings": 28532
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6844,6 +6844,7 @@
 "booz allen|engineer systems": 1796832070,
 "booz allen|quantum research university": 1796837756,
 "borgwarner|business development round technical year": 1797265093,
+"borgwarner|engineering manfacturing metal powdered": 1797359979,
 "borgwarner|engineering manufacturing": 1797274833,
 "borgwarner|engineering manufacturing process round year": 1797282929,
 "borgwarner|quality": 1796918817,
@@ -8088,6 +8089,8 @@
 "heartflow|development reporting software visualization": 1796693761,
 "heartflow|system test": 1796427284,
 "heidelberg materials|electrical engineer": 1796733654,
+"helen of troy|development oxo product": 1797359979,
+"helen of troy|engineering oxo": 1797359979,
 "henkel|application product": 1796202102,
 "here technologies|ai physical research": 1797271856,
 "hermeus|avionics engineering manufacturing": 1796926177,
@@ -9238,7 +9241,7 @@
 "moog|excellence operational": 1797266637,
 "moog|manufacturing": 1796154318,
 "moog|systems test": 1796951604,
-"morgan stanley|": 1797273621,
+"morgan stanley|": 1797359979,
 "morgan stanley|pwm": 1797345365,
 "morgan street|security": 1796867566,
 "morningstar|": 1796156081,
@@ -11550,5 +11553,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1206
+"sweep_n": 1207
 }
