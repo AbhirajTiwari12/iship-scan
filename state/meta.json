@@ -5874,7 +5874,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 194,
 "ashby:context": 28,
 "ashby:cursor": 229,
-"ashby:lendable": 34,
+"ashby:lendable": 35,
 "ashby:limble": 49,
 "ashby:parabola-io": 30,
 "ashby:the-robotics-company": 48,
@@ -5884,12 +5884,12 @@
 "greenhouse:apolloio": 51,
 "greenhouse:auctane": 51,
 "greenhouse:cribl": 39,
-"greenhouse:drivewealth": 26,
+"greenhouse:drivewealth": 27,
 "greenhouse:hankooktireamericacorp": 47,
 "greenhouse:layerzerolabs": 8,
 "greenhouse:lucidbots": 44,
 "greenhouse:qgenda": 30,
-"greenhouse:shein": 59,
+"greenhouse:shein": 60,
 "greenhouse:udemy": 214,
 "greenhouse:workstream": 10,
 "greenhouse:xai": 238,
@@ -5924,7 +5924,7 @@
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 13,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 157,
+"workday:gtsgbu|wd3|Careers": 158,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
@@ -5980,26 +5980,26 @@
 "fails_v": 2,
 "last_digest": 1797352334,
 "last_run": {
-"boards": 5115,
-"duration_s": 453.8,
+"boards": 4922,
+"duration_s": 410.7,
 "errors": {
-"0": 29,
+"0": 21,
 "403": 1,
 "404": 3,
-"429": 991
+"429": 821
 },
 "excluded_citizen_only": 0,
-"failed": 1024,
-"immediate": 1,
-"interns": 8346,
-"jobs": 182760,
-"new_alerts": 11,
-"ok": 4091,
-"ran_at": "2026-12-15 12:36 ET",
-"throttled": 1020,
+"failed": 846,
+"immediate": 0,
+"interns": 8353,
+"jobs": 182153,
+"new_alerts": 1,
+"ok": 4076,
+"ran_at": "2026-12-15 12:44 ET",
+"throttled": 842,
 "top_boards": 408,
-"top_ok": 369,
-"tracked_intern_postings": 28480
+"top_ok": 376,
+"tracked_intern_postings": 28481
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8295,6 +8295,7 @@
 "imerys|minerals natural": 1796423303,
 "imh|analyst data": 1796202102,
 "impact com|fraud prevention": 1797261053,
+"impactadvisors|cycle managed revenue services": 1797356640,
 "indiana university foundation|c daniel fundraising philanthropy program smith": 1797266347,
 "indianapolis colts|analytics business season": 1797049694,
 "indianapolis colts|photographic season services": 1797217009,
@@ -11532,5 +11533,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1202
+"sweep_n": 1203
 }
