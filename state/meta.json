@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797373923,
 "last_run": {
-"boards": 873,
-"duration_s": 184.6,
+"boards": 4921,
+"duration_s": 401.7,
 "errors": {
-"0": 48,
-"429": 268
+"0": 24,
+"429": 828
 },
 "excluded_citizen_only": 0,
-"failed": 316,
-"immediate": 3,
-"interns": 3104,
-"jobs": 55433,
-"new_alerts": 3,
-"ok": 557,
-"ran_at": "2026-12-15 17:57 ET",
-"throttled": 316,
+"failed": 852,
+"immediate": 0,
+"interns": 8445,
+"jobs": 182473,
+"new_alerts": 2,
+"ok": 4069,
+"ran_at": "2026-12-15 18:01 ET",
+"throttled": 852,
 "top_boards": 408,
-"top_ok": 356,
-"tracked_intern_postings": 28807
+"top_ok": 373,
+"tracked_intern_postings": 28809
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9155,7 +9155,7 @@
 "michael baker|aviation": 1796456186,
 "michael baker|baker michael part program support time way": 1797375109,
 "michael baker|bridge engineering": 1796405901,
-"michael baker|civil engineering wastewater water": 1797375109,
+"michael baker|civil engineering wastewater water": 1797375660,
 "michael kors|capri corporate holdings information program technology": 1796137861,
 "michaels stores|development merchandising product": 1796747585,
 "michelin|michelin student waterville": 1796151086,
@@ -11212,6 +11212,7 @@
 "uber freight|engineer software": 1796087326,
 "ucar the university for atmospheric research|engineering eol program research super undergraduate": 1796341487,
 "ufp industries|ap": 1796402919,
+"ufp industries|production": 1797375660,
 "ufp industries|transportation": 1797351431,
 "uhaul|development software": 1796748629,
 "ul research institutes|data fire institute research safety science": 1796867566,
@@ -11657,5 +11658,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1224
+"sweep_n": 1225
 }
