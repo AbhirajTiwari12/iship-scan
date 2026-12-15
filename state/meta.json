@@ -5889,7 +5889,7 @@
 "lever:3pillarglobal": 26,
 "lever:gravie": 22,
 "lever:zushealth": 10,
-"rippling:duku-ai": 24,
+"rippling:duku-ai": 25,
 "workable:twgai": 40,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
@@ -5979,23 +5979,23 @@
 "last_digest": 1797303690,
 "last_run": {
 "boards": 875,
-"duration_s": 211.5,
+"duration_s": 191.0,
 "errors": {
-"0": 50,
-"429": 268
+"0": 39,
+"429": 252
 },
 "excluded_citizen_only": 0,
-"failed": 318,
-"immediate": 1,
-"interns": 2995,
-"jobs": 55100,
-"new_alerts": 1,
-"ok": 557,
-"ran_at": "2026-12-15 03:12 ET",
-"throttled": 318,
+"failed": 291,
+"immediate": 0,
+"interns": 3116,
+"jobs": 56273,
+"new_alerts": 0,
+"ok": 584,
+"ran_at": "2026-12-15 03:31 ET",
+"throttled": 291,
 "top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 27879
+"top_ok": 380,
+"tracked_intern_postings": 27882
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11321,5 +11321,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1163
+"sweep_n": 1164
 }
