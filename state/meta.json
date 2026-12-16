@@ -5906,7 +5906,6 @@
 "workday:bakerhughes|wd5|BakerHughes": 6,
 "workday:boarshead|wd1|BHC": 7,
 "workday:boeing|wd1|EXTERNAL_CAREERS": 7,
-"workday:cbrands|wd5|CBI_External_Careers": 6,
 "workday:conocophillips|wd1|External": 6,
 "workday:cvshealth|wd1|CVS_Health_Careers": 6,
 "workday:cw|wd1|external": 6,
@@ -5979,24 +5978,24 @@
 "fails_v": 2,
 "last_digest": 1797460530,
 "last_run": {
-"boards": 873,
-"duration_s": 178.7,
+"boards": 4922,
+"duration_s": 381.2,
 "errors": {
-"0": 45,
-"429": 270
+"0": 16,
+"429": 840
 },
 "excluded_citizen_only": 0,
-"failed": 315,
+"failed": 856,
 "immediate": 1,
-"interns": 3478,
-"jobs": 55790,
-"new_alerts": 3,
-"ok": 558,
-"ran_at": "2026-12-16 18:03 ET",
-"throttled": 315,
+"interns": 8799,
+"jobs": 183166,
+"new_alerts": 2,
+"ok": 4066,
+"ran_at": "2026-12-16 18:07 ET",
+"throttled": 856,
 "top_boards": 408,
-"top_ok": 369,
-"tracked_intern_postings": 29940
+"top_ok": 387,
+"tracked_intern_postings": 29944
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7429,7 +7428,7 @@
 "consor|transportation": 1796405901,
 "constellation brands|acceleration change": 1796738622,
 "constellation brands|data governance": 1796252460,
-"constellation brands|engineering": 1797267850,
+"constellation brands|engineering": 1797462424,
 "constellation energy|ai analyst": 1796631310,
 "continental|automatization engineering industrial": 1796740993,
 "continental|culture development learning mandatory people ref101402t team": 1797416350,
@@ -8009,6 +8008,7 @@
 "ge vernova|development digital program technology": 1796992963,
 "ge vernova|engineer field": 1797338095,
 "ge vernova|engineer ge gridos software test vernova": 1796952677,
+"ge vernova|engineer ge manufacturing vernova": 1797462424,
 "ge vernova|engineering ge grid vernova": 1796911640,
 "ge vernova|engineering ge service steam vernova": 1797456933,
 "ge vernova|engineering manufacturing": 1796847757,
@@ -12041,5 +12041,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1324
+"sweep_n": 1325
 }

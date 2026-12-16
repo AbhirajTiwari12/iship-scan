@@ -97126,5 +97126,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-ptc-ptc-JR113303",
 "_ts": 1797462227
+},
+{
+"role_title": "GE Vernova Manufacturing Engineer Intern - Summer 2027",
+"company": "GE Vernova",
+"posted_at": "2026-12-16 18:07 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Clearwater/GE-Vernova-Manufacturing-Engineer-Intern---Summer-2027_R5059246-2",
+"detected_at": "2026-12-16 18:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Clearwater",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:R5059246",
+"_ts": 1797462424
+},
+{
+"role_title": "Intern, Engineering",
+"company": "Constellation Brands",
+"posted_at": "2026-12-16 18:07 ET (first seen)",
+"link": "https://cbrands.wd5.myworkdayjobs.com/CBI_External_Careers/job/San-Antonio-Texas/Intern--Engineering_R-41686",
+"detected_at": "2026-12-16 18:07 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "San Antonio, Texas",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:cbrands:CBI_External_Careers:R-41686",
+"_ts": 1797462424
 }
 ]
