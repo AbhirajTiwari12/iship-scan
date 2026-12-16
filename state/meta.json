@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 211,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 214,
 "ashby:context": 34,
 "ashby:cursor": 244,
 "ashby:lendable": 39,
@@ -5976,27 +5976,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1797444124,
+"last_digest": 1797449430,
 "last_run": {
 "boards": 874,
-"duration_s": 201.4,
+"duration_s": 209.2,
 "errors": {
-"0": 41,
+"0": 42,
 "404": 1,
-"429": 269
+"429": 265
 },
 "excluded_citizen_only": 0,
-"failed": 311,
+"failed": 308,
 "immediate": 1,
-"interns": 3420,
-"jobs": 55810,
+"interns": 3374,
+"jobs": 55896,
 "new_alerts": 2,
-"ok": 563,
-"ran_at": "2026-12-16 14:20 ET",
-"throttled": 310,
+"ok": 566,
+"ran_at": "2026-12-16 14:30 ET",
+"throttled": 307,
 "top_boards": 408,
-"top_ok": 366,
-"tracked_intern_postings": 29595
+"top_ok": 369,
+"tracked_intern_postings": 29598
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9159,6 +9159,7 @@
 "marriott|cala finanzas n recepci university y": 1796911847,
 "marriott|cala university": 1796924123,
 "marriott|concierge excelsior gallia hotel": 1797263227,
+"marriott|desk front university": 1797449430,
 "marriott|guest management services": 1796699998,
 "marriott|housekeeping": 1797312228,
 "marriott|kitchen": 1796643876,
@@ -11420,6 +11421,7 @@
 "trimble|engineering software": 1796749038,
 "trimble|management operations": 1796859814,
 "trimble|management product": 1796142977,
+"trimble|manager product software": 1797449430,
 "trimble|production": 1796321924,
 "trimble|telecom": 1796236243,
 "trimedx|active biomedical current duty military only skillbridge": 1797267850,
