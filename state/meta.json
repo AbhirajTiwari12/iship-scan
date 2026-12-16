@@ -5891,7 +5891,7 @@
 "greenhouse:qgenda": 34,
 "greenhouse:shein": 60,
 "greenhouse:udemy": 229,
-"greenhouse:xai": 243,
+"greenhouse:xai": 245,
 "lever:3pillarglobal": 30,
 "lever:gravie": 31,
 "lever:zushealth": 14,
@@ -5979,25 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797427927,
 "last_run": {
-"boards": 5114,
-"duration_s": 387.4,
+"boards": 873,
+"duration_s": 201.9,
 "errors": {
-"0": 16,
+"0": 236,
 "404": 1,
-"429": 994
+"429": 101
 },
 "excluded_citizen_only": 0,
-"failed": 1011,
-"immediate": 0,
-"interns": 8606,
-"jobs": 182741,
-"new_alerts": 0,
-"ok": 4103,
-"ran_at": "2026-12-16 09:15 ET",
-"throttled": 1010,
+"failed": 338,
+"immediate": 1,
+"interns": 2180,
+"jobs": 52795,
+"new_alerts": 1,
+"ok": 535,
+"ran_at": "2026-12-16 09:29 ET",
+"throttled": 337,
 "top_boards": 409,
 "top_ok": 382,
-"tracked_intern_postings": 29355
+"tracked_intern_postings": 29356
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10851,6 +10851,7 @@
 "sony music|angeles design los onsite production": 1796305108,
 "sony music|design new onsite production york": 1796305108,
 "sony|ai content creation generative on protective research": 1796281725,
+"sony|ai creative engineer ethical lab protective research": 1797431381,
 "sourcebooks|adult editorial il naperville pen poisoned press": 1796867566,
 "sourcebooks|alexander editorial kwame stonefruit": 1796867566,
 "sourcebooks|art children editorial il illustration naperville s services": 1796867566,
@@ -11828,5 +11829,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1288
+"sweep_n": 1289
 }

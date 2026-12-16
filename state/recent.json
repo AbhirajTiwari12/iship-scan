@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Engineering Support Co-op",
-"company": "Nokia",
-"posted_at": "2026-12-02",
-"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42004",
-"detected_at": "2026-12-02 09:16 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "Other Eng",
-"location": "United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 74,
-"source": "oracle",
-"id": "or:fa-evmr-saasfaprod1:CX_1:42004",
-"_ts": 1796220981
-},
-{
-"role_title": "Foreign Pharmacy Grad - International Pharmacy Intern",
-"company": "CVS Health",
-"posted_at": "2026-12-02 09:25 ET (first seen)",
-"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/SC---Manning/Foreign-Pharmacy-Grad---International-Pharmacy-Intern_R1119671",
-"detected_at": "2026-12-02 09:25 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "SC - Manning",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 39,
-"source": "workday",
-"id": "wd:cvshealth:cvs_health_careers:R1119671",
-"_ts": 1796221521
-},
-{
 "role_title": "Intern- Robot Perception",
 "company": "Symbotic",
 "posted_at": "2026-12-02 09:34 ET (first seen)",
@@ -96442,5 +96404,24 @@
 "source": "workday",
 "id": "wd:globalfoundries:External:JR-2604031",
 "_ts": 1797429296
+},
+{
+"role_title": "Research Engineer Intern (Ethical Creative and Protective AI Lab)",
+"company": "Sony",
+"posted_at": "2026-12-16 09:29 ET (first seen)",
+"link": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Remote---New-York/Engineering-Intern--AI-Ethics-_JR-119784",
+"detected_at": "2026-12-16 09:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "7 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:sonyglobal:SonyGlobalCareers:JR-119784",
+"_ts": 1797431381
 }
 ]
