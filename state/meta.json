@@ -5896,7 +5896,7 @@
 "lever:gravie": 31,
 "lever:zushealth": 14,
 "rippling:duku-ai": 31,
-"workable:twgai": 45,
+"workable:twgai": 47,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
 "workday:allstate|wd5|sourcing_event": 6,
@@ -5980,24 +5980,24 @@
 "last_digest": 1797422748,
 "last_run": {
 "boards": 5118,
-"duration_s": 424.1,
+"duration_s": 283.2,
 "errors": {
-"0": 21,
+"0": 26,
 "404": 1,
-"429": 1007
+"429": 1032
 },
 "excluded_citizen_only": 0,
-"failed": 1029,
+"failed": 1059,
 "immediate": 0,
-"interns": 8686,
-"jobs": 182864,
-"new_alerts": 0,
-"ok": 4089,
-"ran_at": "2026-12-16 07:18 ET",
-"throttled": 1028,
+"interns": 8660,
+"jobs": 181947,
+"new_alerts": 1,
+"ok": 4059,
+"ran_at": "2026-12-16 07:44 ET",
+"throttled": 1058,
 "top_boards": 408,
-"top_ok": 380,
-"tracked_intern_postings": 29330
+"top_ok": 370,
+"tracked_intern_postings": 29332
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7283,6 +7283,7 @@
 "civil and environmental consultants|engineering geotechnical": 1796149863,
 "civil and environmental consultants|engineering transportation": 1796693761,
 "civil and environmental consultants|environmental": 1796230471,
+"civil and environmental consultants|land survey": 1797425065,
 "civil and environmental consultants|resources water": 1796147598,
 "civil and environmental consultants|survey technician": 1796048823,
 "clarios|ai engineering": 1796411618,
@@ -11820,5 +11821,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1280
+"sweep_n": 1282
 }
