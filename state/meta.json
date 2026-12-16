@@ -5977,28 +5977,26 @@
 "workday:visa|wd5|visa_talent_portal": 6
 },
 "fails_v": 2,
-"last_digest": 1797427927,
+"last_digest": 1797433379,
 "last_run": {
-"boards": 873,
-"duration_s": 208.6,
+"boards": 871,
+"duration_s": 207.3,
 "errors": {
-"0": 273,
-"403": 1,
-"404": 1,
-"429": 88
+"0": 51,
+"429": 267
 },
 "excluded_citizen_only": 0,
-"failed": 363,
-"immediate": 1,
-"interns": 2114,
-"jobs": 51804,
+"failed": 318,
+"immediate": 0,
+"interns": 3340,
+"jobs": 55556,
 "new_alerts": 1,
-"ok": 510,
-"ran_at": "2026-12-16 09:59 ET",
-"throttled": 361,
-"top_boards": 409,
-"top_ok": 366,
-"tracked_intern_postings": 29375
+"ok": 553,
+"ran_at": "2026-12-16 10:02 ET",
+"throttled": 318,
+"top_boards": 408,
+"top_ok": 368,
+"tracked_intern_postings": 29376
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7689,6 +7687,7 @@
 "enterprise|data efm engineer it": 1797099998,
 "enterprise|engineer software": 1797099998,
 "enterprise|management product": 1796085251,
+"entrust|engineering mechanical": 1797433379,
 "environmental defense fund|flood resilience": 1796313864,
 "epe consulting|cybersecurity": 1796507293,
 "epic games|ai programmer": 1796058959,
