@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797444124,
 "last_run": {
-"boards": 873,
-"duration_s": 182.0,
+"boards": 5114,
+"duration_s": 426.4,
 "errors": {
-"0": 178,
-"429": 133
+"0": 31,
+"429": 992
 },
 "excluded_citizen_only": 0,
-"failed": 311,
+"failed": 1023,
 "immediate": 0,
-"interns": 3338,
-"jobs": 55756,
-"new_alerts": 0,
-"ok": 562,
-"ran_at": "2026-12-16 13:02 ET",
-"throttled": 311,
+"interns": 8642,
+"jobs": 182725,
+"new_alerts": 1,
+"ok": 4091,
+"ran_at": "2026-12-16 13:05 ET",
+"throttled": 1023,
 "top_boards": 408,
-"top_ok": 371,
-"tracked_intern_postings": 29534
+"top_ok": 372,
+"tracked_intern_postings": 29537
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8028,6 +8028,7 @@
 "genentech|development pharmacodynamics pharmacokinetics sciences tpkpd translational": 1797289223,
 "genentech|development pharmacodynamics pharmacokinetics sciences translational": 1797291452,
 "genentech|development pharmacodynamics pharmacokinetics tpkpd translational": 1797304331,
+"genentech|discovery immunology": 1797444310,
 "genentech|discovery molecule pharmaceutics synthetic": 1796285946,
 "genentech|imaging translational": 1797441465,
 "genentech|medicine translational": 1796084464,
@@ -11898,5 +11899,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1303
+"sweep_n": 1304
 }

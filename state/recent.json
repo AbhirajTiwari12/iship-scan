@@ -1,24 +1,5 @@
 [
 {
-"role_title": "AI Research Intern",
-"company": "Bosch Group",
-"posted_at": "2026-12-02 13:03 ET (first seen)",
-"link": "https://zapply.jobs/l/d/sr-BoschGroup-744000164843655?s=gh-internships-2027",
-"detected_at": "2026-12-02 13:03 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "AI/ML",
-"location": "Pittsburgh, PA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 87,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/sr-BoschGroup-744000164843655",
-"_ts": 1796234599
-},
-{
 "role_title": "University Intern-CALA",
 "company": "Marriott International",
 "posted_at": "2026-12-02",
@@ -96556,5 +96537,24 @@
 "source": "workday",
 "id": "wd:vrtx:vertex_intern:REQ-32002",
 "_ts": 1797443935
+},
+{
+"role_title": "2027 Summer Intern - Immunology Discovery",
+"company": "Genentech",
+"posted_at": "2026-12-16 13:05 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Immunology-Discovery_202612-131183",
+"detected_at": "2026-12-16 13:05 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "South San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202612-131183",
+"_ts": 1797444310
 }
 ]
