@@ -5980,23 +5980,23 @@
 "last_digest": 1797422748,
 "last_run": {
 "boards": 874,
-"duration_s": 200.7,
+"duration_s": 196.8,
 "errors": {
-"0": 63,
-"429": 278
+"0": 61,
+"429": 268
 },
-"excluded_citizen_only": 0,
-"failed": 341,
+"excluded_citizen_only": 1,
+"failed": 329,
 "immediate": 0,
-"interns": 3263,
-"jobs": 54965,
+"interns": 3390,
+"jobs": 55144,
 "new_alerts": 2,
-"ok": 533,
-"ran_at": "2026-12-16 08:02 ET",
-"throttled": 341,
+"ok": 545,
+"ran_at": "2026-12-16 08:22 ET",
+"throttled": 329,
 "top_boards": 408,
-"top_ok": 347,
-"tracked_intern_postings": 29334
+"top_ok": 352,
+"tracked_intern_postings": 29339
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9163,6 +9163,7 @@
 "mayo clinic|htm mankato": 1796243170,
 "mayo clinic|htm rochester": 1796243350,
 "mayo clinic|lab lutgens undergraduate": 1797343589,
+"mayo clinic|undergraduate": 1797427341,
 "mayo|ai computational pathology": 1796305108,
 "maysteel|cad design": 1796202102,
 "mbda|6 apprenticeship degree engineering level software": 1796737092,
@@ -9377,6 +9378,7 @@
 "modernizing medicine|engineering software": 1796067225,
 "modmed|1 operations security": 1796693761,
 "modmed|engineering software": 1796207605,
+"molina healthcare|analytics data undergraduate": 1797427341,
 "molina healthcare|analytics freshman health healthcare or plan sophomore wisconsin": 1796693761,
 "molina healthcare|analytics healthcare massachusetts quality undergraduate": 1796396368,
 "molina healthcare|data electronic interchange undergraduate": 1796395128,
@@ -11178,6 +11180,7 @@
 "textron|1 engineer software": 1796661254,
 "teza technologies|quantitative research": 1796427284,
 "teza technologies|quantitative research teza": 1796399428,
+"thales|6 ai apprentice engineer learning level machine": 1797427341,
 "thehartford|ai management model risk": 1796305108,
 "thehartford|charlotte data engineer program tech": 1796331585,
 "thehartford|chicago data engineer program tech": 1796437271,
@@ -11821,5 +11824,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1283
+"sweep_n": 1284
 }
