@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern, Operational Excellence",
-"company": "Moderna",
-"posted_at": "2026-12-02 13:24 ET (first seen)",
-"link": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Operational-Excellence_R20124",
-"detected_at": "2026-12-02 13:24 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 39,
-"source": "workday",
-"id": "wd:modernatx:M_tx:Toronto - Canada",
-"_ts": 1796235883
-},
-{
 "role_title": "Telecom Intern",
 "company": "Trimble",
 "posted_at": "2026-12-02 13:30 ET (first seen)",
@@ -96537,5 +96518,24 @@
 "source": "workday",
 "id": "wd:vrtx:vertex_careers:REQ-32001",
 "_ts": 1797445347
+},
+{
+"role_title": "Summer Intern 2027, Chemistry/Chemical Biology",
+"company": "Vertex Pharmaceuticals",
+"posted_at": "2026-12-16 13:25 ET (first seen)",
+"link": "https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/San-Diego-CA/Summer-Intern-2027--Chemistry-Chemical-Biology_REQ-32001",
+"detected_at": "2026-12-16 13:25 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "San Diego, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:vrtx:vertex_intern:REQ-32001",
+"_ts": 1797445550
 }
 ]

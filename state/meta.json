@@ -5980,23 +5980,23 @@
 "last_digest": 1797444124,
 "last_run": {
 "boards": 873,
-"duration_s": 199.7,
+"duration_s": 185.6,
 "errors": {
-"0": 44,
-"429": 268
+"0": 61,
+"429": 258
 },
 "excluded_citizen_only": 0,
-"failed": 312,
+"failed": 319,
 "immediate": 0,
-"interns": 3436,
-"jobs": 55565,
+"interns": 3391,
+"jobs": 55471,
 "new_alerts": 1,
-"ok": 561,
-"ran_at": "2026-12-16 13:22 ET",
-"throttled": 312,
+"ok": 554,
+"ran_at": "2026-12-16 13:25 ET",
+"throttled": 319,
 "top_boards": 408,
-"top_ok": 357,
-"tracked_intern_postings": 29549
+"top_ok": 355,
+"tracked_intern_postings": 29553
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11612,7 +11612,7 @@
 "verizon|consumer experience gen group next rep verizon": 1796144753,
 "vertex pharmaceuticals|analytics human people research resources": 1796155721,
 "vertex pharmaceuticals|assessment pathobiology preclinical safety": 1796051493,
-"vertex pharmaceuticals|biology chemical chemistry": 1797445347,
+"vertex pharmaceuticals|biology chemical chemistry": 1797445550,
 "vertex pharmaceuticals|biometrics evidence real world": 1796669241,
 "vertex pharmaceuticals|characterization physical structural": 1797443935,
 "vertex pharmaceuticals|chemistry medicinal": 1797444977,
