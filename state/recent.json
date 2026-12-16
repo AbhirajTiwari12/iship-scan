@@ -96461,5 +96461,24 @@
 "source": "oracle",
 "id": "or:fa-euwp-saasfaprod1:CX_1:397066",
 "_ts": 1797432168
+},
+{
+"role_title": "Nokia Bell Labs RFIC Research Co-op",
+"company": "Nokia",
+"posted_at": "2026-12-16",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42879",
+"detected_at": "2026-12-16 09:49 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:42879",
+"_ts": 1797432564
 }
 ]
