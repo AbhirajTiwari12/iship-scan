@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797454815,
 "last_run": {
-"boards": 872,
-"duration_s": 200.2,
+"boards": 5113,
+"duration_s": 343.4,
 "errors": {
-"0": 279,
-"429": 76
+"0": 21,
+"429": 1004
 },
 "excluded_citizen_only": 0,
-"failed": 355,
-"immediate": 1,
-"interns": 2121,
-"jobs": 52123,
-"new_alerts": 1,
-"ok": 517,
-"ran_at": "2026-12-16 16:23 ET",
-"throttled": 355,
+"failed": 1025,
+"immediate": 0,
+"interns": 8712,
+"jobs": 182233,
+"new_alerts": 3,
+"ok": 4088,
+"ran_at": "2026-12-16 16:29 ET",
+"throttled": 1025,
 "top_boards": 408,
-"top_ok": 374,
-"tracked_intern_postings": 29821
+"top_ok": 381,
+"tracked_intern_postings": 29829
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10291,10 +10291,11 @@
 "re build manufacturing|fabrication high school welding": 1797364676,
 "re spec|engineering geology student": 1797016941,
 "rebuildmanufacturing|design engineer harness wire": 1797130887,
-"red bull|analytics crm data": 1796226631,
+"red bull|analytics crm data": 1797456587,
 "red bull|category international": 1796407709,
 "red bull|commerce international q": 1796046505,
 "red bull|community manager": 1797252453,
+"red bull|control operations room": 1797456587,
 "red bull|data development process transactional": 1796203197,
 "red bull|data science": 1797317654,
 "red bull|manufacturing": 1796647928,
@@ -10754,7 +10755,7 @@
 "sargent and lundy|cad drafter nuclear": 1796075264,
 "sargent and lundy|controls engineering instrumentation nuclear": 1796048238,
 "sargent and lundy|design energy group industrial mechanical": 1796739936,
-"sargent and lundy|distribution engineer grid transmission": 1797283516,
+"sargent and lundy|distribution engineer grid transmission": 1797456587,
 "sargent and lundy|electrical engineering nuclear": 1796048238,
 "sargent and lundy|energy engineer group industrial structural": 1796856583,
 "sargent and lundy|engineer grid line transmission": 1796048238,
@@ -12006,5 +12007,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1317
+"sweep_n": 1318
 }
