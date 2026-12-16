@@ -5885,7 +5885,7 @@
 "greenhouse:auctane": 55,
 "greenhouse:cribl": 43,
 "greenhouse:drivewealth": 27,
-"greenhouse:hankooktireamericacorp": 49,
+"greenhouse:hankooktireamericacorp": 50,
 "greenhouse:layerzerolabs": 12,
 "greenhouse:lucidbots": 44,
 "greenhouse:qgenda": 34,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 873,
-"duration_s": 195.9,
+"boards": 4923,
+"duration_s": 471.0,
 "errors": {
-"0": 276,
-"429": 68
+"0": 41,
+"404": 1,
+"429": 778
 },
-"excluded_citizen_only": 0,
-"failed": 344,
+"excluded_citizen_only": 1,
+"failed": 820,
 "immediate": 0,
-"interns": 2195,
-"jobs": 52681,
-"new_alerts": 0,
-"ok": 529,
-"ran_at": "2026-12-16 06:26 ET",
-"throttled": 344,
+"interns": 8733,
+"jobs": 182928,
+"new_alerts": 2,
+"ok": 4103,
+"ran_at": "2026-12-16 06:30 ET",
+"throttled": 819,
 "top_boards": 408,
-"top_ok": 391,
-"tracked_intern_postings": 29309
+"top_ok": 358,
+"tracked_intern_postings": 29321
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7826,7 +7827,9 @@
 "fluor|engineering part structural time": 1796947619,
 "fmc|agriculture field precision specialist": 1796142476,
 "fnbo|": 1796393550,
+"focused|affairs d events f m public student working": 1797420615,
 "focused|ai d enablement f m student working": 1797420039,
+"focused|d f government m relations student working": 1797420615,
 "foods|application developer": 1796427284,
 "foods|application developer hybrid onsite": 1796437931,
 "foot locker|automation genai": 1797291452,
@@ -9993,6 +9996,7 @@
 "pricewaterhousecoopers pwc|01 02 ct fy27 ge gen start tlw trainee ve west": 1796320191,
 "pricewaterhousecoopers pwc|27 clients cycle dec design jul markets multimedia off": 1796118768,
 "pricewaterhousecoopers pwc|4 auditor junior months": 1796654878,
+"pricewaterhousecoopers pwc|4 bec cpa de fiscaux mai mois non qu services ville": 1797420615,
 "pricewaterhousecoopers pwc|assurance": 1796807042,
 "pricewaterhousecoopers pwc|assurance belfast": 1796320191,
 "pricewaterhousecoopers pwc|assurance east south": 1796146428,
@@ -11814,5 +11818,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1276
+"sweep_n": 1277
 }
