@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Telecom Intern",
-"company": "Trimble",
-"posted_at": "2026-12-02 13:30 ET (first seen)",
-"link": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Telecom-Intern_R58202-1",
-"detected_at": "2026-12-02 13:30 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "EE/ECE",
-"location": "US - CO, Westminster",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 87,
-"source": "workday",
-"id": "wd:trimble:TrimbleCareers:R58202",
-"_ts": 1796236243
-},
-{
 "role_title": "Senior Intern",
 "company": "Expeditors",
 "posted_at": "2026-12-02 13:32 ET",
@@ -96537,5 +96518,43 @@
 "source": "workday",
 "id": "wd:vrtx:vertex_intern:REQ-32001",
 "_ts": 1797445550
+},
+{
+"role_title": "Intern, Safety and Security - Summer 2027",
+"company": "Allegiant Air",
+"posted_at": "2026-12-16 13:23 ET",
+"link": "https://jobs.lever.co/allegiantair/e3de3667-7288-46b2-b004-f4777f75f6de",
+"detected_at": "2026-12-16 13:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Las Vegas, NV",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "lever",
+"id": "lv:allegiantair:e3de3667-7288-46b2-b004-f4777f75f6de",
+"_ts": 1797446112
+},
+{
+"role_title": "Wonderful Education Internship, High School Success",
+"company": "The Wonderful Company",
+"posted_at": "2026-12-16 13:35 ET",
+"link": "https://jobs.smartrecruiters.com/TheWonderfulCompany/744000167503624",
+"detected_at": "2026-12-16 13:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Shafter, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:TheWonderfulCompany:744000167503624",
+"_ts": 1797446112
 }
 ]

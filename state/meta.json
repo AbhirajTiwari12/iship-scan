@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797444124,
 "last_run": {
-"boards": 873,
-"duration_s": 185.6,
+"boards": 5114,
+"duration_s": 356.3,
 "errors": {
-"0": 61,
-"429": 258
+"0": 24,
+"429": 1042
 },
 "excluded_citizen_only": 0,
-"failed": 319,
+"failed": 1066,
 "immediate": 0,
-"interns": 3391,
-"jobs": 55471,
-"new_alerts": 1,
-"ok": 554,
-"ran_at": "2026-12-16 13:25 ET",
-"throttled": 319,
+"interns": 8584,
+"jobs": 181319,
+"new_alerts": 2,
+"ok": 4048,
+"ran_at": "2026-12-16 13:35 ET",
+"throttled": 1066,
 "top_boards": 408,
-"top_ok": 355,
-"tracked_intern_postings": 29553
+"top_ok": 372,
+"tracked_intern_postings": 29560
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6220,6 +6220,7 @@
 "alfa laval|ai digital engineering market support transformation": 1796324767,
 "alfa laval|automation engineer hss": 1796137326,
 "alice + olivia|d fabric r": 1796415094,
+"allegiant air|safety security": 1797446112,
 "allegion|distribution engineering opex": 1796770717,
 "allen lund|data integrity": 1797379563,
 "alliance laundry systems|embedded firmware": 1797099998,
@@ -11760,7 +11761,7 @@
 "wolf trap foundation for the performing arts|33108 information technology": 1796507293,
 "wolverine world wide|ceo championed digital marketing": 1796654248,
 "wonderful|administration csr healthcare": 1796661254,
-"wonderful|education high school success wonderful": 1797373923,
+"wonderful|education high school success wonderful": 1797446112,
 "wonderful|family scholar wellness wonderful": 1796845493,
 "wonderful|family wchi wellness wonderful": 1797280059,
 "wonderful|high scholar school success wonderful": 1797018774,
@@ -11905,5 +11906,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1305
+"sweep_n": 1306
 }
