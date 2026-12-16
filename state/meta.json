@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797460530,
 "last_run": {
-"boards": 873,
-"duration_s": 178.0,
+"boards": 5115,
+"duration_s": 372.3,
 "errors": {
-"0": 60,
-"429": 280
+"0": 24,
+"429": 1032
 },
 "excluded_citizen_only": 0,
-"failed": 340,
+"failed": 1056,
 "immediate": 0,
-"interns": 3402,
-"jobs": 54898,
-"new_alerts": 2,
-"ok": 533,
-"ran_at": "2026-12-16 17:51 ET",
-"throttled": 340,
+"interns": 8683,
+"jobs": 182346,
+"new_alerts": 3,
+"ok": 4059,
+"ran_at": "2026-12-16 17:57 ET",
+"throttled": 1056,
 "top_boards": 408,
-"top_ok": 349,
-"tracked_intern_postings": 29920
+"top_ok": 373,
+"tracked_intern_postings": 29935
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8406,6 +8406,7 @@
 "hubinternational|security vulnerability": 1796305108,
 "hub|hub international program": 1796331585,
 "hucks|b it m office student": 1796586270,
+"hud|engineer gtm": 1797461852,
 "hud|engineer research": 1797423342,
 "humanscale|design electrical engineer": 1796693761,
 "humanscale|design electrical engineering": 1796662982,
@@ -10081,6 +10082,7 @@
 "pinterest|ai enablement engineer software": 1796663483,
 "pinterest|engineer software": 1796693761,
 "pinterest|manager product": 1797034631,
+"piper sandler|biotechnology equity healthcare research": 1797461852,
 "pivotal aero|quality": 1797271449,
 "pivotal software|quality": 1797275209,
 "planate management|fl it operations orlando": 1796661254,
@@ -11217,7 +11219,7 @@
 "sundt|building central district engineer group": 1797377317,
 "sundt|data engineering": 1796169894,
 "sundt|data engineering group support": 1796161684,
-"sundt|engineer group wastewater water": 1796256397,
+"sundt|engineer group wastewater water": 1797461852,
 "sundt|engineer heavy industrial mining": 1796693761,
 "sundt|general group wastewater water": 1796323072,
 "superhuman|learning machine research": 1797449647,
@@ -12036,5 +12038,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1323
+"sweep_n": 1324
 }
