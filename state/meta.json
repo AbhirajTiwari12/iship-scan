@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797454815,
 "last_run": {
-"boards": 873,
-"duration_s": 197.0,
+"boards": 5115,
+"duration_s": 339.6,
 "errors": {
-"0": 43,
-"429": 246
+"0": 28,
+"429": 1001
 },
-"excluded_citizen_only": 0,
-"failed": 289,
+"excluded_citizen_only": 1,
+"failed": 1029,
 "immediate": 1,
-"interns": 3517,
-"jobs": 56570,
-"new_alerts": 1,
-"ok": 584,
-"ran_at": "2026-12-16 17:23 ET",
-"throttled": 289,
+"interns": 8729,
+"jobs": 182747,
+"new_alerts": 2,
+"ok": 4086,
+"ran_at": "2026-12-16 17:29 ET",
+"throttled": 1029,
 "top_boards": 408,
-"top_ok": 382,
-"tracked_intern_postings": 29891
+"top_ok": 375,
+"tracked_intern_postings": 29901
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6548,6 +6548,7 @@
 "asml|engineer mechanical": 1797372010,
 "asml|engineer mechatronics": 1796851776,
 "asml|engineer operations proto": 1796748089,
+"asml|engineer optical": 1797460185,
 "asml|engineer process": 1796694511,
 "asml|engineer sequence": 1797343188,
 "asml|engineer software": 1796139070,
@@ -7439,6 +7440,7 @@
 "cooper standard|engineering program": 1796741533,
 "cooper university health care|": 1796750424,
 "copart|accounts receivable": 1797266347,
+"copart|ai engineer": 1797460185,
 "copart|analyst product technology": 1797373398,
 "copeland|support technical": 1796437271,
 "corcept therapeutics|access heor market rwe": 1797356169,
@@ -10804,6 +10806,7 @@
 "schweitzer engineering laboratories|engineering process": 1797344365,
 "schweitzer engineering laboratories|it technician": 1797344365,
 "scientific research|active analyst dod duty members service skillbridge sr": 1797350851,
+"scientific research|skillbridge": 1797460185,
 "scor|data science": 1796053358,
 "scout ai|embedded engineer software": 1796770717,
 "sea alaska|cyber sealaska security": 1796867566,
@@ -12030,5 +12033,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1321
+"sweep_n": 1322
 }
