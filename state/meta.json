@@ -5979,26 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797438780,
 "last_run": {
-"boards": 4923,
-"duration_s": 345.2,
+"boards": 872,
+"duration_s": 187.7,
 "errors": {
-"0": 42,
-"403": 1,
-"404": 3,
-"429": 853
+"0": 53,
+"429": 276
 },
 "excluded_citizen_only": 0,
-"failed": 899,
+"failed": 329,
 "immediate": 0,
-"interns": 8470,
-"jobs": 181507,
-"new_alerts": 3,
-"ok": 4024,
-"ran_at": "2026-12-16 12:46 ET",
-"throttled": 895,
+"interns": 3330,
+"jobs": 55274,
+"new_alerts": 1,
+"ok": 543,
+"ran_at": "2026-12-16 12:52 ET",
+"throttled": 329,
 "top_boards": 408,
-"top_ok": 357,
-"tracked_intern_postings": 29518
+"top_ok": 364,
+"tracked_intern_postings": 29519
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9812,6 +9810,7 @@
 "nvidia|engineer integrity power rdss signal": 1796341487,
 "nvidia|management program technical": 1796331585,
 "nvidia|monai physio research": 1796752170,
+"nwis|developer software": 1797443540,
 "oaktree capital management|enterprise internships solutions": 1796654248,
 "oaktree capital management|internships investment": 1796654248,
 "oatey|automation engineering manufacturing": 1796320191,
