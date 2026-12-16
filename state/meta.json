@@ -5880,7 +5880,7 @@
 "ashby:the-robotics-company": 52,
 "greenhouse:60decibelsinc": 10,
 "greenhouse:abnormalsecurity": 48,
-"greenhouse:amca": 39,
+"greenhouse:amca": 40,
 "greenhouse:apolloio": 55,
 "greenhouse:auctane": 51,
 "greenhouse:cribl": 43,
@@ -5980,23 +5980,23 @@
 "last_digest": 1797390112,
 "last_run": {
 "boards": 881,
-"duration_s": 194.4,
+"duration_s": 200.0,
 "errors": {
 "0": 42,
-"429": 276
+"429": 280
 },
 "excluded_citizen_only": 0,
-"failed": 318,
+"failed": 322,
 "immediate": 0,
-"interns": 3236,
-"jobs": 55735,
-"new_alerts": 0,
-"ok": 563,
-"ran_at": "2026-12-16 01:08 ET",
-"throttled": 318,
+"interns": 3249,
+"jobs": 55660,
+"new_alerts": 4,
+"ok": 559,
+"ran_at": "2026-12-16 01:17 ET",
+"throttled": 322,
 "top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 29203
+"top_ok": 366,
+"tracked_intern_postings": 29210
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7332,6 +7332,8 @@
 "coherent|employee experience": 1796339469,
 "cohnreznick|austin dallas developer end front or tx": 1797400163,
 "cohnreznick|back boca developer end fl jupiter miami or raton sunrise": 1797400163,
+"cohnreznick|back developer end": 1797401861,
+"cohnreznick|developer end front": 1797401861,
 "coinbase|engineer security": 1797132076,
 "coinbase|engineer software": 1797325160,
 "coldquanta|acceleration embedded hardware qec systems": 1797308674,
@@ -9671,6 +9673,7 @@
 "northwestern medicine|pre program psychology undergraduate": 1797001391,
 "nory|customer happiness representative": 1797294456,
 "nosearch|analyst associate conversion hester product": 1796938595,
+"novelis|analytics consumption data": 1797401861,
 "nov|engineering gas industry oil": 1796144102,
 "nrel|5g cyber graduate research security undergraduate": 1796100942,
 "nrel|agentic emt graduate modeling power round si simulations system year": 1797375458,
@@ -11201,6 +11204,7 @@
 "tjx|business development product": 1796411618,
 "tjx|design development product": 1796411618,
 "tkfc lc|10 bi month term": 1797400163,
+"tkfc lc|bi": 1797401861,
 "tkfc lc|design ux": 1797400163,
 "tkfc lc|management product": 1797400163,
 "tmeic|ai applications et26075 learning machine": 1796223159,
@@ -11792,5 +11796,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1254
+"sweep_n": 1255
 }
