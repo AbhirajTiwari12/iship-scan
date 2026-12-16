@@ -5980,23 +5980,23 @@
 "last_digest": 1797454815,
 "last_run": {
 "boards": 872,
-"duration_s": 198.4,
+"duration_s": 202.6,
 "errors": {
-"0": 33,
-"429": 244
+"0": 63,
+"429": 246
 },
 "excluded_citizen_only": 0,
-"failed": 277,
-"immediate": 1,
-"interns": 3589,
-"jobs": 56922,
-"new_alerts": 2,
-"ok": 595,
-"ran_at": "2026-12-16 16:44 ET",
-"throttled": 277,
+"failed": 309,
+"immediate": 0,
+"interns": 3387,
+"jobs": 55196,
+"new_alerts": 3,
+"ok": 563,
+"ran_at": "2026-12-16 16:51 ET",
+"throttled": 309,
 "top_boards": 408,
-"top_ok": 385,
-"tracked_intern_postings": 29858
+"top_ok": 376,
+"tracked_intern_postings": 29864
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10694,6 +10694,7 @@
 "samsung research internship|asr interpretability research speech": 1797453227,
 "samsung research internship|computational designer": 1796760619,
 "samsung research internship|engineer knox security software": 1796944086,
+"samsung research internship|isolation research speech voice": 1797457879,
 "samsung research internship|memory personalization": 1796693761,
 "samsung research|3d computational designer specialist": 1796757593,
 "samsung research|6g ai algorithm communication design wireless": 1796161493,
@@ -10836,6 +10837,8 @@
 "shell|meteorology": 1796811255,
 "sherwin williams|architectural brecksville d gsc lab oh paint r": 1796154718,
 "sherwin williams|engineering garland tx": 1797355554,
+"sherwin williams|engineering ky richmond": 1797457879,
+"sherwin williams|engineering or portland": 1797457879,
 "shield ai|5815 engineering software": 1796152489,
 "shield ai|6342 engineering hardware software test": 1796232149,
 "shield ai|6381 engineer hardware june software test": 1797354960,
