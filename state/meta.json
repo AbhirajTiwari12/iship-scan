@@ -5871,11 +5871,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 209,
-"ashby:context": 33,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 211,
+"ashby:context": 34,
 "ashby:cursor": 244,
 "ashby:lendable": 39,
-"ashby:limble": 54,
+"ashby:limble": 55,
 "ashby:parabola-io": 34,
 "ashby:the-robotics-company": 52,
 "greenhouse:60decibelsinc": 10,
@@ -5978,24 +5978,25 @@
 "fails_v": 2,
 "last_digest": 1797444124,
 "last_run": {
-"boards": 5117,
-"duration_s": 478.5,
+"boards": 874,
+"duration_s": 201.4,
 "errors": {
-"404": 3,
-"429": 957
+"0": 41,
+"404": 1,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 960,
-"immediate": 2,
-"interns": 8862,
-"jobs": 185303,
-"new_alerts": 4,
-"ok": 4157,
-"ran_at": "2026-12-16 14:05 ET",
-"throttled": 957,
+"failed": 311,
+"immediate": 1,
+"interns": 3420,
+"jobs": 55810,
+"new_alerts": 2,
+"ok": 563,
+"ran_at": "2026-12-16 14:20 ET",
+"throttled": 310,
 "top_boards": 408,
-"top_ok": 404,
-"tracked_intern_postings": 29591
+"top_ok": 366,
+"tracked_intern_postings": 29595
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6436,6 +6437,7 @@
 "arch capital|analytics data": 1796319553,
 "arch capital|digital management product": 1796319553,
 "arch capital|digital management product ui ux": 1797345546,
+"arch capital|it loss management": 1797448832,
 "arch capital|it originations portal": 1796319553,
 "arch capital|liability professional underwriting": 1797369892,
 "arch capital|operations security": 1796051673,
@@ -10630,6 +10632,7 @@
 "samsung research|agent ai engineer ml research security": 1796776423,
 "samsung research|ai connectivity incubation research wireless": 1796844913,
 "samsung research|ai research wireless": 1796254462,
+"samsung research|asr interpretability research speech": 1797448832,
 "samsung research|computational designer": 1796757593,
 "samsung research|engineer knox security software": 1796940258,
 "samsung research|memory personalization": 1796666885,
@@ -11912,5 +11915,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1308
+"sweep_n": 1309
 }

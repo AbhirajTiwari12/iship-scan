@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Substation Engineer Intern - Grid (Summer 2027)",
-"company": "Sargent & Lundy",
-"posted_at": "2026-12-02 14:14 ET (first seen)",
-"link": "https://careers-sargentlundy.icims.com/jobs/27582/substation-engineer-intern---grid-%28summer-2027%29/job",
-"detected_at": "2026-12-02 14:14 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "icims",
-"id": "ic:careers-sargentlundy:27582",
-"_ts": 1796238853
-},
-{
 "role_title": "Technical Program Manager Intern",
 "company": "Boston Dynamics",
 "posted_at": "2026-12-02 14:21 ET (first seen)",
@@ -96480,5 +96461,43 @@
 "source": "smartrecruiters",
 "id": "sr:TheWonderfulCompany:744000167505483",
 "_ts": 1797447946
+},
+{
+"role_title": "2027 Summer Intern, Speech Research (ASR Interpretability)",
+"company": "Samsung Research America",
+"posted_at": "2026-12-16 14:16 ET",
+"link": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002",
+"detected_at": "2026-12-16 14:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "665 Clyde Avenue, Mountain View,  CA, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "greenhouse",
+"id": "gh:samsungresearchamericainternship:8983802002",
+"_ts": 1797448832
+},
+{
+"role_title": "Loss Management IT Intern",
+"company": "Arch Capital Group",
+"posted_at": "2026-12-16 14:20 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-archgroup-careers-R26_1138?s=gh-internships-2027",
+"detected_at": "2026-12-16 14:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Greensboro, NC United States of...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-archgroup-careers-R26_1138",
+"_ts": 1797448832
 }
 ]
