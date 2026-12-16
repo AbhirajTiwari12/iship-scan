@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797454815,
 "last_run": {
-"boards": 5113,
-"duration_s": 343.4,
+"boards": 872,
+"duration_s": 204.0,
 "errors": {
-"0": 21,
-"429": 1004
+"0": 303,
+"429": 43
 },
 "excluded_citizen_only": 0,
-"failed": 1025,
-"immediate": 0,
-"interns": 8712,
-"jobs": 182233,
-"new_alerts": 3,
-"ok": 4088,
-"ran_at": "2026-12-16 16:29 ET",
-"throttled": 1025,
+"failed": 346,
+"immediate": 1,
+"interns": 2141,
+"jobs": 52419,
+"new_alerts": 1,
+"ok": 526,
+"ran_at": "2026-12-16 16:35 ET",
+"throttled": 346,
 "top_boards": 408,
-"top_ok": 381,
-"tracked_intern_postings": 29829
+"top_ok": 385,
+"tracked_intern_postings": 29832
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8003,7 +8003,7 @@
 "ge vernova|engineer field": 1797338095,
 "ge vernova|engineer ge gridos software test vernova": 1796952677,
 "ge vernova|engineering ge grid vernova": 1796911640,
-"ge vernova|engineering ge service steam vernova": 1797456181,
+"ge vernova|engineering ge service steam vernova": 1797456933,
 "ge vernova|engineering manufacturing": 1796847757,
 "ge vernova|gas ge greenville manufacturing power vernova": 1796859814,
 "ge vernova|ge hitachi licensing nuclear vernova": 1797006862,
