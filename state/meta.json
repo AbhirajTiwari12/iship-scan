@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 219,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 221,
 "ashby:context": 36,
 "ashby:cursor": 244,
 "ashby:lendable": 39,
@@ -5879,7 +5879,7 @@
 "ashby:parabola-io": 34,
 "ashby:the-robotics-company": 52,
 "greenhouse:60decibelsinc": 10,
-"greenhouse:abnormalsecurity": 48,
+"greenhouse:abnormalsecurity": 49,
 "greenhouse:amca": 43,
 "greenhouse:apolloio": 55,
 "greenhouse:auctane": 55,
@@ -5895,7 +5895,7 @@
 "lever:3pillarglobal": 30,
 "lever:gravie": 31,
 "lever:zushealth": 14,
-"oracle:jpmc.fa.oraclecloud.com|CX_1001": 2,
+"oracle:jpmc.fa.oraclecloud.com|CX_1001": 5,
 "rippling:duku-ai": 31,
 "workable:twgai": 48,
 "workday:23andme|wd5|23": 8,
@@ -5979,26 +5979,26 @@
 "fails_v": 2,
 "last_digest": 1797449430,
 "last_run": {
-"boards": 874,
-"duration_s": 180.3,
+"boards": 5115,
+"duration_s": 382.4,
 "errors": {
-"0": 45,
+"0": 33,
 "302": 1,
 "404": 1,
-"429": 254
+"429": 981
 },
 "excluded_citizen_only": 0,
-"failed": 301,
+"failed": 1016,
 "immediate": 1,
-"interns": 3449,
-"jobs": 56258,
-"new_alerts": 2,
-"ok": 573,
-"ran_at": "2026-12-16 14:53 ET",
-"throttled": 299,
+"interns": 8764,
+"jobs": 182894,
+"new_alerts": 6,
+"ok": 4099,
+"ran_at": "2026-12-16 15:03 ET",
+"throttled": 1014,
 "top_boards": 408,
-"top_ok": 375,
-"tracked_intern_postings": 29630
+"top_ok": 367,
+"tracked_intern_postings": 29660
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6500,6 +6500,7 @@
 "asml|ai planning supply": 1797018774,
 "asml|algorithm deep learning": 1796832886,
 "asml|alignment competency engineer metrology optical": 1796698850,
+"asml|analysis engineer mechanical": 1797451399,
 "asml|analyst data production": 1796699998,
 "asml|application engineer qa software": 1797450621,
 "asml|applications engineer": 1796398971,
@@ -10065,6 +10066,7 @@
 "populous|architecture event": 1796586270,
 "populous|architecture landscape offices ojb studios various": 1796586270,
 "port authority ny nj|analysis data performance reporting": 1797033945,
+"port authority ny nj|analytics data digital products": 1797451399,
 "port authority ny nj|engineering solutions technology": 1797138926,
 "port authority ny nj|planning regional": 1796920516,
 "port authority of ny and nj|analysis data performance reporting": 1797217009,
@@ -10616,6 +10618,7 @@
 "s and t bank|management product systems": 1796048238,
 "s and t bank|pmo": 1796048238,
 "saab|engineering systems": 1796437931,
+"saaz micro|engineer": 1797451399,
 "sagesure|design": 1796415094,
 "saic|aerospace engineering": 1796996810,
 "saic|ai cybersecurity soc": 1797014133,
@@ -11565,6 +11568,7 @@
 "uscareers lennox|analyst ehs security technology": 1796867566,
 "usfoods|application developer hybrid onsite": 1796429548,
 "utah retirement systems|actuarial": 1796586270,
+"uta|analytics data reporting": 1797451399,
 "valeo|chemistry round year": 1796147598,
 "valeo|engineering production systems trainee valeo": 1796416736,
 "valmont|engineering structural": 1796738812,
@@ -11694,6 +11698,7 @@
 "voya financial|emerging markets student": 1797344365,
 "voya financial|finance strategy technology": 1796319013,
 "vt industries|qa software": 1797019907,
+"vulcan elements|graduate metallization": 1797451399,
 "w j deutsch and sons|cybersecurity": 1796415094,
 "w r berkley|actuarial": 1796241747,
 "w r berkley|architecture enterprise": 1797376897,
@@ -11791,6 +11796,7 @@
 "wolf trap foundation for the performing arts|33108 information technology": 1796507293,
 "wolverine world wide|ceo championed digital marketing": 1796654248,
 "wonderful|administration csr healthcare": 1796661254,
+"wonderful|analytics corporate data health responsibility social wellness": 1797451399,
 "wonderful|analytics csr data health wellness": 1797450621,
 "wonderful|center community csr fitness programs sports wonderful": 1797447946,
 "wonderful|education high school success wonderful": 1797446112,
@@ -11938,5 +11944,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1311
+"sweep_n": 1312
 }
