@@ -5980,23 +5980,23 @@
 "last_digest": 1797454815,
 "last_run": {
 "boards": 872,
-"duration_s": 193.8,
+"duration_s": 182.8,
 "errors": {
-"0": 243,
-"429": 107
+"0": 53,
+"429": 247
 },
 "excluded_citizen_only": 0,
-"failed": 350,
-"immediate": 2,
-"interns": 2114,
-"jobs": 52252,
-"new_alerts": 2,
-"ok": 522,
-"ran_at": "2026-12-16 16:16 ET",
-"throttled": 350,
+"failed": 300,
+"immediate": 1,
+"interns": 3557,
+"jobs": 56118,
+"new_alerts": 1,
+"ok": 572,
+"ran_at": "2026-12-16 16:19 ET",
+"throttled": 300,
 "top_boards": 408,
-"top_ok": 381,
-"tracked_intern_postings": 29815
+"top_ok": 369,
+"tracked_intern_postings": 29818
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6397,6 +6397,7 @@
 "andersons|information security services": 1796331585,
 "anduril|aes business engineer systems": 1796061362,
 "anduril|business engineer systems": 1796081814,
+"anduril|connected engineer software warfare": 1797455995,
 "anduril|engineer optical": 1796154718,
 "anduril|engineer product sourcing": 1797447946,
 "anduril|engineering systems": 1797388766,
