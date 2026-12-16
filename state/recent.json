@@ -97601,5 +97601,24 @@
 "source": "smartrecruiters",
 "id": "sr:WesternDigital:744000167364669",
 "_ts": 1797402265
+},
+{
+"role_title": "ACOLSMB Intern",
+"company": "Airbus",
+"posted_at": "2026-12-16 01:45 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin---FAL-TJ-WC/ACOLSMB-Intern_JR10466547",
+"detected_at": "2026-12-16 01:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tianjin - FAL TJ WC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10466547",
+"_ts": 1797403521
 }
 ]
