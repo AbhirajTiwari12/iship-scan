@@ -5871,11 +5871,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 208,
-"ashby:context": 32,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 209,
+"ashby:context": 33,
 "ashby:cursor": 244,
 "ashby:lendable": 39,
-"ashby:limble": 53,
+"ashby:limble": 54,
 "ashby:parabola-io": 34,
 "ashby:the-robotics-company": 52,
 "greenhouse:60decibelsinc": 10,
@@ -5978,25 +5978,24 @@
 "fails_v": 2,
 "last_digest": 1797444124,
 "last_run": {
-"boards": 874,
-"duration_s": 184.1,
+"boards": 5117,
+"duration_s": 478.5,
 "errors": {
-"0": 303,
-"404": 1,
-"429": 32
+"404": 3,
+"429": 957
 },
 "excluded_citizen_only": 0,
-"failed": 336,
+"failed": 960,
 "immediate": 2,
-"interns": 2231,
-"jobs": 52810,
-"new_alerts": 2,
-"ok": 538,
-"ran_at": "2026-12-16 14:02 ET",
-"throttled": 335,
+"interns": 8862,
+"jobs": 185303,
+"new_alerts": 4,
+"ok": 4157,
+"ran_at": "2026-12-16 14:05 ET",
+"throttled": 957,
 "top_boards": 408,
-"top_ok": 390,
-"tracked_intern_postings": 29577
+"top_ok": 404,
+"tracked_intern_postings": 29591
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6023,7 +6022,7 @@
 "abbvie|all chemistry genders medicinal organic technology": 1796974710,
 "abbvie|analysis based bioinformatics llm phd spatial transcriptomics": 1797388169,
 "abbvie|analytical biologics d multiple r teams": 1796254462,
-"abbvie|analytical biologics development research": 1796654503,
+"abbvie|analytical biologics development research": 1797447946,
 "abbvie|analytical d peptide phd r science": 1796847192,
 "abbvie|approach methodologies nams new pharmacology safety translational": 1796848694,
 "abbvie|bio chemistry cmc control drug manufacturing substance": 1796072381,
@@ -6392,6 +6391,7 @@
 "anduril|aes business engineer systems": 1796061362,
 "anduril|business engineer systems": 1796081814,
 "anduril|engineer optical": 1796154718,
+"anduril|engineer product sourcing": 1797447946,
 "anduril|engineering systems": 1797388766,
 "anduril|manager program": 1797351208,
 "anduril|operational specialist support": 1797291452,
@@ -8802,6 +8802,7 @@
 "kla|engineering software": 1797433777,
 "kla|engineering system": 1796832886,
 "kla|engineering systems": 1796854629,
+"kla|field service": 1797447946,
 "kla|human resource": 1796539282,
 "kla|operations research simulation": 1796834252,
 "kla|reliability": 1797002850,
@@ -11765,6 +11766,7 @@
 "wolf trap foundation for the performing arts|33108 information technology": 1796507293,
 "wolverine world wide|ceo championed digital marketing": 1796654248,
 "wonderful|administration csr healthcare": 1796661254,
+"wonderful|center community csr fitness programs sports wonderful": 1797447946,
 "wonderful|education high school success wonderful": 1797446112,
 "wonderful|family scholar wellness wonderful": 1796845493,
 "wonderful|family wchi wellness wonderful": 1797280059,
@@ -11910,5 +11912,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1307
+"sweep_n": 1308
 }
