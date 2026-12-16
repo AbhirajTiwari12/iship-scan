@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797454815,
 "last_run": {
-"boards": 873,
-"duration_s": 222.2,
+"boards": 4921,
+"duration_s": 416.1,
 "errors": {
-"0": 46,
-"429": 249
+"0": 16,
+"429": 826
 },
-"excluded_citizen_only": 1,
-"failed": 295,
-"immediate": 1,
-"interns": 3527,
-"jobs": 56226,
-"new_alerts": 1,
-"ok": 578,
-"ran_at": "2026-12-16 17:05 ET",
-"throttled": 295,
+"excluded_citizen_only": 0,
+"failed": 842,
+"immediate": 0,
+"interns": 8887,
+"jobs": 183070,
+"new_alerts": 3,
+"ok": 4079,
+"ran_at": "2026-12-16 17:09 ET",
+"throttled": 842,
 "top_boards": 408,
-"top_ok": 372,
-"tracked_intern_postings": 29873
+"top_ok": 385,
+"tracked_intern_postings": 29876
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8023,6 +8023,7 @@
 "gelbergroup|graduation infrastructure part school time year": 1796507293,
 "gelber|graduation infrastructure part school time year": 1796414405,
 "genentech|": 1797441465,
+"genentech|a analytics center computational cscoe excellence sciences w workflows": 1797458972,
 "genentech|agentic ai aibt cscoe discovery drug": 1797271449,
 "genentech|agentic ai digital pathology": 1797453646,
 "genentech|agentic ai discovery drug": 1796946239,
@@ -8050,8 +8051,10 @@
 "genentech|biochemical cellular pharmacology": 1797018047,
 "genentech|biological chemistry": 1797373923,
 "genentech|biology cbm computational immunology medicine": 1797289223,
+"genentech|biology computational cvrm immunology interpretability mechanistic medicine": 1797458972,
 "genentech|biology computational medicine": 1797266637,
 "genentech|cardiovascular diseases metabolic modeling pharmacodynamics pharmacokinetics qsp renal tpkpd translational": 1796437091,
+"genentech|catalysts data digital": 1797458972,
 "genentech|cbm coe cs ophthamology": 1797018047,
 "genentech|cell development gene pharma process technical therapy": 1797004886,
 "genentech|cell development gene pharma technical therapy": 1796855880,
@@ -12024,5 +12027,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1320
+"sweep_n": 1321
 }
