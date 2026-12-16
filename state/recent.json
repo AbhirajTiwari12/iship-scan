@@ -96499,5 +96499,24 @@
 "source": "workday",
 "id": "wd:marmon:Marmon_Careers:JR0000047571",
 "_ts": 1797434635
+},
+{
+"role_title": "Bell Labs Fiber Optics Intl. Co-op",
+"company": "Nokia",
+"posted_at": "2026-12-16",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42880",
+"detected_at": "2026-12-16 10:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:42880",
+"_ts": 1797435035
 }
 ]
