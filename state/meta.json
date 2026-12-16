@@ -5939,7 +5939,7 @@
 "workday:lendingclub|wd1|external": 34,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 28,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 29,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:morningstar|wd5|Morningstar": 12,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797422748,
 "last_run": {
-"boards": 874,
-"duration_s": 196.8,
+"boards": 4924,
+"duration_s": 372.4,
 "errors": {
-"0": 61,
-"429": 268
+"0": 28,
+"403": 1,
+"429": 829
 },
-"excluded_citizen_only": 1,
-"failed": 329,
+"excluded_citizen_only": 0,
+"failed": 858,
 "immediate": 0,
-"interns": 3390,
-"jobs": 55144,
-"new_alerts": 2,
-"ok": 545,
-"ran_at": "2026-12-16 08:22 ET",
-"throttled": 329,
+"interns": 8611,
+"jobs": 182676,
+"new_alerts": 1,
+"ok": 4066,
+"ran_at": "2026-12-16 08:25 ET",
+"throttled": 857,
 "top_boards": 408,
-"top_ok": 352,
-"tracked_intern_postings": 29339
+"top_ok": 372,
+"tracked_intern_postings": 29341
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9159,6 +9160,7 @@
 "mayo clinic|claire eau htm": 1796243530,
 "mayo clinic|crosse htm la": 1796243530,
 "mayo clinic|design engineering mechanical undergraduate": 1796693761,
+"mayo clinic|graduate": 1797427552,
 "mayo clinic|htm": 1796658810,
 "mayo clinic|htm mankato": 1796243170,
 "mayo clinic|htm rochester": 1796243350,
@@ -11824,5 +11826,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1284
+"sweep_n": 1285
 }
