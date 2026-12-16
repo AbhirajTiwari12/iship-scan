@@ -5882,7 +5882,7 @@
 "greenhouse:abnormalsecurity": 48,
 "greenhouse:amca": 43,
 "greenhouse:apolloio": 55,
-"greenhouse:auctane": 54,
+"greenhouse:auctane": 55,
 "greenhouse:cribl": 43,
 "greenhouse:drivewealth": 27,
 "greenhouse:hankooktireamericacorp": 47,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 874,
-"duration_s": 201.3,
+"boards": 5116,
+"duration_s": 318.6,
 "errors": {
-"0": 45,
-"429": 269
+"0": 38,
+"404": 1,
+"429": 1002
 },
 "excluded_citizen_only": 0,
-"failed": 314,
-"immediate": 1,
-"interns": 3279,
-"jobs": 55706,
+"failed": 1041,
+"immediate": 0,
+"interns": 8438,
+"jobs": 181742,
 "new_alerts": 1,
-"ok": 560,
-"ran_at": "2026-12-16 02:41 ET",
-"throttled": 314,
+"ok": 4075,
+"ran_at": "2026-12-16 02:54 ET",
+"throttled": 1040,
 "top_boards": 408,
-"top_ok": 368,
-"tracked_intern_postings": 29225
+"top_ok": 358,
+"tracked_intern_postings": 29226
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10257,7 +10258,7 @@
 "robert bosch venture capital|ai research": 1796230471,
 "robert bosch venture capital|assistant hrbp": 1796696603,
 "robert bosch venture capital|at belgium bosch brussels opportunities": 1797243884,
-"robert bosch venture capital|bosch bqms hcp quality": 1796973306,
+"robert bosch venture capital|bosch bqms hcp quality": 1797407696,
 "robert bosch venture capital|bosch calibration hcp project": 1797389345,
 "robert bosch venture capital|bosch connected design ebike mandatory products prototyping systems ui ux": 1796133823,
 "robert bosch venture capital|bosch digitization hcp quality": 1797211304,
@@ -11799,5 +11800,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1261
+"sweep_n": 1262
 }
