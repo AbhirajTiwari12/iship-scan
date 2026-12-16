@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797438780,
 "last_run": {
-"boards": 4919,
-"duration_s": 356.5,
+"boards": 871,
+"duration_s": 194.9,
 "errors": {
-"0": 26,
-"429": 870
+"0": 39,
+"429": 268
 },
 "excluded_citizen_only": 0,
-"failed": 896,
-"immediate": 0,
-"interns": 8612,
-"jobs": 181833,
-"new_alerts": 2,
-"ok": 4023,
-"ran_at": "2026-12-16 11:48 ET",
-"throttled": 896,
+"failed": 307,
+"immediate": 1,
+"interns": 3379,
+"jobs": 55898,
+"new_alerts": 1,
+"ok": 564,
+"ran_at": "2026-12-16 11:54 ET",
+"throttled": 307,
 "top_boards": 408,
-"top_ok": 371,
-"tracked_intern_postings": 29473
+"top_ok": 374,
+"tracked_intern_postings": 29475
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9017,6 +9017,7 @@
 "lockheed martin|engineer integration systems vehicle": 1796784083,
 "lockheed martin|engineer math physics software": 1796872604,
 "lockheed martin|engineer modeling simulation systems": 1796168322,
+"lockheed martin|engineer n5 reliability": 1797440087,
 "lockheed martin|engineer radar systems": 1796122194,
 "lockheed martin|engineer reliability": 1796472941,
 "lockheed martin|engineer research": 1796168322,
