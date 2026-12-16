@@ -5980,23 +5980,23 @@
 "last_digest": 1797381192,
 "last_run": {
 "boards": 873,
-"duration_s": 189.0,
+"duration_s": 209.1,
 "errors": {
-"0": 50,
-"429": 277
+"0": 41,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 327,
-"immediate": 1,
-"interns": 3091,
-"jobs": 55035,
+"failed": 313,
+"immediate": 0,
+"interns": 3131,
+"jobs": 55521,
 "new_alerts": 1,
-"ok": 546,
-"ran_at": "2026-12-15 20:27 ET",
-"throttled": 327,
+"ok": 560,
+"ran_at": "2026-12-15 20:37 ET",
+"throttled": 313,
 "top_boards": 408,
-"top_ok": 357,
-"tracked_intern_postings": 28958
+"top_ok": 369,
+"tracked_intern_postings": 28961
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6271,7 +6271,7 @@
 "amentum|digital management pgs project records support": 1796248580,
 "amentum|dod engineering skillbridge software": 1796135272,
 "amentum|engineering mbse support systems": 1796934950,
-"amentum|engineering mechanical": 1796767493,
+"amentum|engineering mechanical": 1797385047,
 "amentum|engineering operations systems": 1796934950,
 "amentum|engineering technician": 1796916957,
 "amentum|environment health safety": 1796398758,
