@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797454815,
 "last_run": {
-"boards": 872,
-"duration_s": 204.0,
+"boards": 4920,
+"duration_s": 328.3,
 "errors": {
-"0": 303,
-"429": 43
+"0": 30,
+"429": 824
 },
 "excluded_citizen_only": 0,
-"failed": 346,
-"immediate": 1,
-"interns": 2141,
-"jobs": 52419,
-"new_alerts": 1,
-"ok": 526,
-"ran_at": "2026-12-16 16:35 ET",
-"throttled": 346,
+"failed": 854,
+"immediate": 5,
+"interns": 8743,
+"jobs": 182426,
+"new_alerts": 8,
+"ok": 4066,
+"ran_at": "2026-12-16 16:39 ET",
+"throttled": 854,
 "top_boards": 408,
-"top_ok": 385,
-"tracked_intern_postings": 29832
+"top_ok": 370,
+"tracked_intern_postings": 29854
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6687,7 +6687,7 @@
 "bank of montreal|10 analyst weeks": 1796051673,
 "bank of montreal|4 associate banking months personal": 1797444977,
 "bank of montreal|4 client conseiller hiver la le mois re stage victoriaville": 1796299568,
-"bank of montreal|4 client e la le mois repr sentant service t": 1797451998,
+"bank of montreal|4 client e la le mois repr sentant service t": 1797457152,
 "bank of montreal|4 engineer months software": 1796163367,
 "bank of montreal|analyst banking chicago corporate": 1796700555,
 "bank of montreal|analyst banking chicago corporate diversified leveraged": 1796700555,
@@ -7328,6 +7328,7 @@
 "clarios|engineering geneva il": 1796764459,
 "clarios|engineering ia oak red": 1796163367,
 "clarios|engineering modeling product": 1797362463,
+"clarios|excellence operations": 1797457152,
 "clarios|florence oe quality sc": 1797344556,
 "clarios|metalurgia": 1796260971,
 "clarios|services tech": 1796050557,
@@ -8707,6 +8708,7 @@
 "jll|boston ma pds": 1796693761,
 "jll|ct hartford pds": 1796849058,
 "jll|dc pds washington": 1796751973,
+"jll|design jll workplace": 1797457152,
 "jll|development fl jacksonville project services": 1796859814,
 "jll|engineer mechanical new ny york": 1796861985,
 "jll|facility louis mo reliability st": 1797014551,
@@ -11155,12 +11157,17 @@
 "state of north carolina|rehabilitation wildlife": 1796670103,
 "state of wisconsin investment board|data scientist": 1796157647,
 "state of wisconsin investment board|products structured": 1796273164,
+"state street|agentic ai engineering full jan june technology time": 1797457152,
+"state street|ai cybersecurity full jan june security technology time": 1797457152,
 "state street|ai engineering full jan june time": 1796865055,
 "state street|ai enterprise governance management risk state street": 1797266637,
 "state street|alpha state street": 1797450827,
 "state street|america asset management manager north relationship state street": 1796798912,
+"state street|analyst center cyber full jan june operations security time": 1797457152,
 "state street|analytics centralized enterprise management modeling operations risk": 1796139070,
 "state street|analytics centralized enterprise management modeling operations risk state street": 1796133823,
+"state street|data engineering full jan june product technology time": 1797457152,
+"state street|design full jan june time ui ux": 1797457152,
 "state street|engineer full jan june software time": 1796130354,
 "state street|engineering full jan june software time": 1796653709,
 "state street|liquidity product team": 1796254462,
@@ -12007,5 +12014,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1318
+"sweep_n": 1319
 }
