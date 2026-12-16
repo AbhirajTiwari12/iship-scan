@@ -5893,7 +5893,7 @@
 "greenhouse:udemy": 229,
 "greenhouse:xai": 238,
 "lever:3pillarglobal": 30,
-"lever:gravie": 27,
+"lever:gravie": 28,
 "lever:zushealth": 14,
 "rippling:duku-ai": 31,
 "workable:twgai": 44,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 872,
-"duration_s": 194.7,
+"boards": 4921,
+"duration_s": 371.4,
 "errors": {
-"0": 42,
-"429": 266
+"0": 20,
+"404": 1,
+"429": 806
 },
 "excluded_citizen_only": 0,
-"failed": 308,
+"failed": 827,
 "immediate": 0,
-"interns": 3460,
-"jobs": 56023,
-"new_alerts": 0,
-"ok": 564,
-"ran_at": "2026-12-16 04:59 ET",
-"throttled": 308,
+"interns": 8656,
+"jobs": 183058,
+"new_alerts": 1,
+"ok": 4094,
+"ran_at": "2026-12-16 05:02 ET",
+"throttled": 826,
 "top_boards": 408,
-"top_ok": 360,
-"tracked_intern_postings": 29280
+"top_ok": 378,
+"tracked_intern_postings": 29281
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7431,6 +7432,7 @@
 "crane|analytics data it programs": 1796149432,
 "crane|electrical electronics engineer power": 1796243530,
 "crane|electrical electronics engineering power": 1796416736,
+"crane|electrical engineering test": 1797415368,
 "crane|engineer manufacturing": 1796920730,
 "crane|engineer software": 1796429146,
 "crane|engineer test": 1796871708,
@@ -11809,5 +11811,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1270
+"sweep_n": 1271
 }
