@@ -5981,23 +5981,23 @@
 "last_digest": 1797373923,
 "last_run": {
 "boards": 873,
-"duration_s": 196.4,
+"duration_s": 207.3,
 "errors": {
-"0": 52,
-"429": 276
+"0": 42,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 328,
-"immediate": 4,
-"interns": 3069,
-"jobs": 54981,
-"new_alerts": 12,
-"ok": 545,
-"ran_at": "2026-12-15 19:06 ET",
-"throttled": 328,
+"failed": 314,
+"immediate": 1,
+"interns": 3142,
+"jobs": 55586,
+"new_alerts": 1,
+"ok": 559,
+"ran_at": "2026-12-15 19:12 ET",
+"throttled": 314,
 "top_boards": 408,
-"top_ok": 358,
-"tracked_intern_postings": 28879
+"top_ok": 366,
+"tracked_intern_postings": 28881
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6491,6 +6491,7 @@
 "asml|cs euv sustaining": 1797282713,
 "asml|cs uir": 1796771901,
 "asml|customer engineer support": 1796918411,
+"asml|data diagnostics intelligence": 1797379958,
 "asml|data engineer": 1796662593,
 "asml|database repair reuse": 1796405689,
 "asml|design engineer": 1796762127,
