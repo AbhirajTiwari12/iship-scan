@@ -96575,5 +96575,24 @@
 "source": "oracle",
 "id": "or:fa-exty-saasfaprod1:CX_1:121213",
 "_ts": 1797437987
+},
+{
+"role_title": "CPU Physical Design Engineering Intern",
+"company": "Intel",
+"posted_at": "2026-12-16",
+"link": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135",
+"detected_at": "2026-12-16 11:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "Austin, Santa Clara",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:quant-scraper-bigtech",
+"id": "fd:quant-scraper-bigtech:bs.com/en-US/External/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135",
+"_ts": 1797438385
 }
 ]
