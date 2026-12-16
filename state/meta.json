@@ -5980,23 +5980,23 @@
 "last_digest": 1797390112,
 "last_run": {
 "boards": 872,
-"duration_s": 189.1,
+"duration_s": 201.1,
 "errors": {
-"0": 47,
-"429": 253
+"0": 48,
+"429": 263
 },
 "excluded_citizen_only": 0,
-"failed": 300,
-"immediate": 0,
-"interns": 3448,
-"jobs": 56140,
+"failed": 311,
+"immediate": 1,
+"interns": 3329,
+"jobs": 55668,
 "new_alerts": 1,
-"ok": 572,
-"ran_at": "2026-12-16 04:13 ET",
-"throttled": 300,
+"ok": 561,
+"ran_at": "2026-12-16 04:16 ET",
+"throttled": 311,
 "top_boards": 408,
-"top_ok": 370,
-"tracked_intern_postings": 29243
+"top_ok": 369,
+"tracked_intern_postings": 29246
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6412,6 +6412,7 @@
 "applied materials|bachelor college degree engineer field graduate new program rotational s service": 1796393550,
 "applied materials|ca clara electrical engineer part phd santa time": 1796233808,
 "applied materials|ca clara engineering optics santa systems": 1796410239,
+"applied materials|customer d engineering f field m praktikum service": 1797412604,
 "applied materials|doctorate engineering film gloucester ma materials thin": 1797284695,
 "applied materials|engineer integration start student university up": 1796814087,
 "applied materials|engineer quantum technology": 1796180777,
