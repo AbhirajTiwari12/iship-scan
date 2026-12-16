@@ -5979,25 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 4923,
-"duration_s": 471.0,
+"boards": 873,
+"duration_s": 190.8,
 "errors": {
-"0": 41,
-"404": 1,
-"429": 778
+"0": 48,
+"429": 256
 },
-"excluded_citizen_only": 1,
-"failed": 820,
+"excluded_citizen_only": 0,
+"failed": 304,
 "immediate": 0,
-"interns": 8733,
-"jobs": 182928,
-"new_alerts": 2,
-"ok": 4103,
-"ran_at": "2026-12-16 06:30 ET",
-"throttled": 819,
+"interns": 3395,
+"jobs": 56079,
+"new_alerts": 1,
+"ok": 569,
+"ran_at": "2026-12-16 06:38 ET",
+"throttled": 304,
 "top_boards": 408,
-"top_ok": 358,
-"tracked_intern_postings": 29321
+"top_ok": 366,
+"tracked_intern_postings": 29324
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11351,6 +11350,7 @@
 "ttm technologies|chemical engineer": 1797215277,
 "ttm technologies|engineering mechanical": 1797215277,
 "turtle and hughes|data services": 1796415094,
+"twenty six defense|electrical engineer": 1797421089,
 "twin labs|core engineer platform research": 1796256397,
 "twitch interactive|engineering software": 1796370136,
 "two six technologies|research": 1797269604,

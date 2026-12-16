@@ -96442,5 +96442,24 @@
 "source": "ashby",
 "id": "ab:focused:7364c532-b36d-46f1-9739-5e835a08a001",
 "_ts": 1797420615
+},
+{
+"role_title": "Electrical Engineer Intern",
+"company": "Twenty-Six Defense",
+"posted_at": "2026-12-15 00:00 ET",
+"link": "https://jobs.dayforcehcm.com/en-US/twentysixd/ESACAREERSITE/jobs/10753",
+"detected_at": "2026-12-16 06:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "EE/ECE",
+"location": "Roanoke, VA",
+"dc_area": "VA/MD",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 42,
+"source": "feed:simplify",
+"id": "fd:simplify:cec7d9d3-36df-4897-bc6d-17553405e2fc",
+"_ts": 1797421089
 }
 ]
