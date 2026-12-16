@@ -5980,23 +5980,23 @@
 "last_digest": 1797454815,
 "last_run": {
 "boards": 873,
-"duration_s": 203.8,
+"duration_s": 197.0,
 "errors": {
-"0": 39,
-"429": 253
+"0": 43,
+"429": 246
 },
 "excluded_citizen_only": 0,
-"failed": 292,
-"immediate": 3,
-"interns": 3533,
-"jobs": 56534,
-"new_alerts": 4,
-"ok": 581,
-"ran_at": "2026-12-16 17:16 ET",
-"throttled": 292,
+"failed": 289,
+"immediate": 1,
+"interns": 3517,
+"jobs": 56570,
+"new_alerts": 1,
+"ok": 584,
+"ran_at": "2026-12-16 17:23 ET",
+"throttled": 289,
 "top_boards": 408,
-"top_ok": 387,
-"tracked_intern_postings": 29885
+"top_ok": 382,
+"tracked_intern_postings": 29891
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10083,6 +10083,7 @@
 "planet labs|ai engineer enterprise software": 1796956438,
 "planet labs|engineer spacecraft systems": 1796798912,
 "planet|ai engineer enterprise software": 1796951820,
+"planet|ai learning machine": 1797459798,
 "planet|collection operations planning space": 1797020741,
 "planet|engineer spacecraft systems": 1796770521,
 "planet|engineering spacecraft systems": 1796770521,
