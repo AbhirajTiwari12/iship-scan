@@ -96575,5 +96575,24 @@
 "source": "smartrecruiters",
 "id": "sr:Keenfinity:744000167398959",
 "_ts": 1797416546
+},
+{
+"role_title": "Student Worker",
+"company": "LEGO",
+"posted_at": "2026-12-16 05:28 ET (first seen)",
+"link": "https://lego.wd103.myworkdayjobs.com/LEGO_External/job/Brugge/Student-Worker_0000041089",
+"detected_at": "2026-12-16 05:28 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:lego:LEGO_External:Brugge",
+"_ts": 1797416886
 }
 ]

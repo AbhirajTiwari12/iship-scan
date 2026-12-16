@@ -5979,25 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 5114,
-"duration_s": 337.1,
+"boards": 872,
+"duration_s": 205.3,
 "errors": {
-"0": 25,
-"404": 1,
-"429": 1026
+"0": 45,
+"429": 253
 },
 "excluded_citizen_only": 0,
-"failed": 1052,
+"failed": 298,
 "immediate": 0,
-"interns": 8681,
-"jobs": 182440,
+"interns": 3431,
+"jobs": 56351,
 "new_alerts": 1,
-"ok": 4062,
-"ran_at": "2026-12-16 05:22 ET",
-"throttled": 1051,
+"ok": 574,
+"ran_at": "2026-12-16 05:28 ET",
+"throttled": 298,
 "top_boards": 408,
-"top_ok": 376,
-"tracked_intern_postings": 29291
+"top_ok": 375,
+"tracked_intern_postings": 29293
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8868,7 +8867,7 @@
 "legendcareers|data omics science": 1796963518,
 "legendcareers|data science translational": 1796963518,
 "lego|central execution sourcing student worker": 1796094725,
-"lego|student worker": 1796985353,
+"lego|student worker": 1797416886,
 "legrand|copper engineering": 1796945195,
 "legrand|electrical engineering part time": 1796907749,
 "legrand|engineering mechanical": 1796744159,
