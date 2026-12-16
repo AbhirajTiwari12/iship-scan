@@ -5893,7 +5893,7 @@
 "greenhouse:udemy": 229,
 "greenhouse:xai": 238,
 "lever:3pillarglobal": 30,
-"lever:gravie": 28,
+"lever:gravie": 29,
 "lever:zushealth": 14,
 "rippling:duku-ai": 31,
 "workable:twgai": 44,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 872,
-"duration_s": 191.6,
+"boards": 5114,
+"duration_s": 337.1,
 "errors": {
-"0": 246,
-"429": 124
+"0": 25,
+"404": 1,
+"429": 1026
 },
 "excluded_citizen_only": 0,
-"failed": 370,
-"immediate": 1,
-"interns": 2045,
-"jobs": 51868,
+"failed": 1052,
+"immediate": 0,
+"interns": 8681,
+"jobs": 182440,
 "new_alerts": 1,
-"ok": 502,
-"ran_at": "2026-12-16 05:19 ET",
-"throttled": 370,
+"ok": 4062,
+"ran_at": "2026-12-16 05:22 ET",
+"throttled": 1051,
 "top_boards": 408,
-"top_ok": 366,
-"tracked_intern_postings": 29289
+"top_ok": 376,
+"tracked_intern_postings": 29291
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8685,6 +8686,7 @@
 "kaiser permanente|level master s student temp": 1796774741,
 "kbra|modeling ny quantitative": 1796963518,
 "kearney and|group technology": 1796054615,
+"keenfinity|assistant buyer div f m strategic": 1797416546,
 "keenfinity|controlling group": 1796206503,
 "kehe distributors|analytics merchandising": 1797217009,
 "kenco management services|": 1796693761,
@@ -11811,5 +11813,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1271
+"sweep_n": 1272
 }
