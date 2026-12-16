@@ -5939,7 +5939,7 @@
 "workday:lendingclub|wd1|external": 34,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 29,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 30,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:morningstar|wd5|Morningstar": 12,
@@ -5979,25 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797427927,
 "last_run": {
-"boards": 874,
-"duration_s": 200.6,
+"boards": 4924,
+"duration_s": 462.8,
 "errors": {
-"0": 317,
+"0": 17,
 "403": 1,
-"429": 28
+"429": 837
 },
 "excluded_citizen_only": 0,
-"failed": 346,
+"failed": 855,
 "immediate": 1,
-"interns": 2146,
-"jobs": 52515,
+"interns": 8670,
+"jobs": 182521,
 "new_alerts": 1,
-"ok": 528,
-"ran_at": "2026-12-16 08:51 ET",
-"throttled": 345,
+"ok": 4069,
+"ran_at": "2026-12-16 08:54 ET",
+"throttled": 854,
 "top_boards": 408,
-"top_ok": 385,
-"tracked_intern_postings": 29349
+"top_ok": 382,
+"tracked_intern_postings": 29353
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8121,6 +8121,7 @@
 "globalfoundries|ai software": 1796419611,
 "globalfoundries|automation commercial systems": 1796343124,
 "globalfoundries|circuit design master or phd s": 1796259702,
+"globalfoundries|cpu design development ip processor risc v verification": 1797429296,
 "globalfoundries|design engineer verification": 1796395999,
 "globalfoundries|device engineering photonics silicon": 1796334312,
 "globalfoundries|engineering integration photonics process silicon": 1796302744,
@@ -11827,5 +11828,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1286
+"sweep_n": 1287
 }

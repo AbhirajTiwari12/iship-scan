@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern, FORGE",
-"company": "Wayve",
-"posted_at": "2026-12-02 08:52 ET",
-"link": "https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1",
-"detected_at": "2026-12-02 08:54 ET",
-"priority": "IMMEDIATE",
-"group": 0,
-"tier": "B+",
-"category": "General",
-"location": "London, United Kingdom | Vancouver, Canada | Sunnyvale, California USA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 91,
-"source": "ashby",
-"id": "ab:wayve:cc8748b7-4391-4a04-a302-75413ccd0ee1",
-"_ts": 1796219640
-},
-{
 "role_title": "4848 Intern- Product Design",
 "company": "Innovaccer",
 "posted_at": "2026-12-02",
@@ -96461,5 +96442,24 @@
 "source": "workday",
 "id": "wd:hpe:jobsathpe:1220457",
 "_ts": 1797429079
+},
+{
+"role_title": "CPU IP Design & Verification Intern – RISC-V Processor Development (Summer 2027)",
+"company": "GlobalFoundries",
+"posted_at": "2026-12-16 08:54 ET (first seen)",
+"link": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/CPU-IP-Design---Verification-Intern---RISC-V-Processor-Development--Summer-2027-_JR-2604031",
+"detected_at": "2026-12-16 08:54 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "USA - California - Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:globalfoundries:External:JR-2604031",
+"_ts": 1797429296
 }
 ]
