@@ -5885,7 +5885,7 @@
 "greenhouse:auctane": 55,
 "greenhouse:cribl": 43,
 "greenhouse:drivewealth": 27,
-"greenhouse:hankooktireamericacorp": 50,
+"greenhouse:hankooktireamericacorp": 51,
 "greenhouse:layerzerolabs": 12,
 "greenhouse:lucidbots": 44,
 "greenhouse:qgenda": 34,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 873,
-"duration_s": 190.8,
+"boards": 5115,
+"duration_s": 360.7,
 "errors": {
-"0": 48,
-"429": 256
+"0": 40,
+"404": 1,
+"429": 1032
 },
 "excluded_citizen_only": 0,
-"failed": 304,
+"failed": 1073,
 "immediate": 0,
-"interns": 3395,
-"jobs": 56079,
-"new_alerts": 1,
-"ok": 569,
-"ran_at": "2026-12-16 06:38 ET",
-"throttled": 304,
+"interns": 8569,
+"jobs": 181433,
+"new_alerts": 0,
+"ok": 4042,
+"ran_at": "2026-12-16 06:51 ET",
+"throttled": 1072,
 "top_boards": 408,
-"top_ok": 366,
-"tracked_intern_postings": 29324
+"top_ok": 359,
+"tracked_intern_postings": 29325
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11818,5 +11819,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1277
+"sweep_n": 1278
 }
