@@ -97126,5 +97126,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:ed7952ff-8be5-4c0d-8dad-4ec2865b306c",
 "_ts": 1797391096
+},
+{
+"role_title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
+"company": "Amazon",
+"posted_at": "2026-12-16",
+"link": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd",
+"detected_at": "2026-12-15 22:24 ET",
+"priority": "DIGEST",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "Seattle, Washington, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "MBA",
+"score": 79,
+"source": "amazon",
+"id": "amzn:10630537",
+"_ts": 1797391443
 }
 ]
