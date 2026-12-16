@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern: Quality Engineering (Summer 2027)",
-"company": "RTX",
-"posted_at": "2026-12-02 11:35 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01868898?s=gh-internships-2027",
-"detected_at": "2026-12-02 11:35 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "Other Eng",
-"location": "CT-EAST HARTFORD-ETC",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 66,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01868898",
-"_ts": 1796229344
-},
-{
 "role_title": "Hardware Engineer Intern",
 "company": "Rivet Industries",
 "posted_at": "2026-12-01 19:00 ET",
@@ -96575,5 +96556,24 @@
 "source": "icims",
 "id": "ic:careers-peraton:170088",
 "_ts": 1797438587
+},
+{
+"role_title": "3D Application Developer Intern",
+"company": "Arthrex",
+"posted_at": "2026-12-16 11:07 ET",
+"link": "https://careers.arthrex.com/NorthAmerica/job/Naples-3D-Application-Developer-Intern-FL-34108/1373643257/?ats=successfactors",
+"detected_at": "2026-12-16 11:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Naples, FL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:452ac267-74ff-4744-b436-9697adac9e2b",
+"_ts": 1797438975
 }
 ]

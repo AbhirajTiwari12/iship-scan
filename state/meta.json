@@ -5980,23 +5980,23 @@
 "last_digest": 1797438780,
 "last_run": {
 "boards": 871,
-"duration_s": 191.0,
+"duration_s": 214.2,
 "errors": {
-"0": 59,
-"429": 262
+"0": 67,
+"429": 271
 },
 "excluded_citizen_only": 0,
-"failed": 321,
+"failed": 338,
 "immediate": 0,
 "interns": 3344,
-"jobs": 55552,
-"new_alerts": 0,
-"ok": 550,
-"ran_at": "2026-12-16 11:33 ET",
-"throttled": 321,
+"jobs": 54830,
+"new_alerts": 1,
+"ok": 533,
+"ran_at": "2026-12-16 11:36 ET",
+"throttled": 338,
 "top_boards": 408,
-"top_ok": 357,
-"tracked_intern_postings": 29459
+"top_ok": 348,
+"tracked_intern_postings": 29461
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6477,6 +6477,7 @@
 "arm|engineer software": 1796769951,
 "arm|engineering gpu integration product software": 1796937369,
 "arrive logistics|account carrier representative": 1797275209,
+"arthrex|3d application developer": 1797438975,
 "asana|engineer software": 1796934458,
 "ascend learning|engineer software": 1797275209,
 "ascension|analyst technology": 1796816214,
