@@ -5876,7 +5876,7 @@
 "ashby:cursor": 244,
 "ashby:lendable": 35,
 "ashby:limble": 53,
-"ashby:parabola-io": 31,
+"ashby:parabola-io": 32,
 "ashby:the-robotics-company": 52,
 "greenhouse:60decibelsinc": 10,
 "greenhouse:abnormalsecurity": 48,
@@ -5886,7 +5886,7 @@
 "greenhouse:cribl": 43,
 "greenhouse:drivewealth": 27,
 "greenhouse:hankooktireamericacorp": 47,
-"greenhouse:layerzerolabs": 9,
+"greenhouse:layerzerolabs": 10,
 "greenhouse:lucidbots": 44,
 "greenhouse:qgenda": 34,
 "greenhouse:shein": 60,
@@ -5980,23 +5980,23 @@
 "last_digest": 1797390112,
 "last_run": {
 "boards": 872,
-"duration_s": 201.1,
+"duration_s": 187.9,
 "errors": {
-"0": 48,
-"429": 263
+"0": 59,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 311,
-"immediate": 1,
-"interns": 3329,
-"jobs": 55668,
-"new_alerts": 1,
-"ok": 561,
-"ran_at": "2026-12-16 04:16 ET",
-"throttled": 311,
+"failed": 331,
+"immediate": 0,
+"interns": 3268,
+"jobs": 55124,
+"new_alerts": 0,
+"ok": 541,
+"ran_at": "2026-12-16 04:30 ET",
+"throttled": 331,
 "top_boards": 408,
-"top_ok": 369,
-"tracked_intern_postings": 29246
+"top_ok": 359,
+"tracked_intern_postings": 29247
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11802,5 +11802,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1267
+"sweep_n": 1268
 }
