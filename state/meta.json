@@ -5980,24 +5980,23 @@
 "last_digest": 1797427927,
 "last_run": {
 "boards": 874,
-"duration_s": 202.7,
+"duration_s": 200.3,
 "errors": {
 "0": 54,
-"403": 1,
-"429": 258
+"429": 247
 },
 "excluded_citizen_only": 0,
-"failed": 313,
-"immediate": 0,
-"interns": 3426,
-"jobs": 55871,
-"new_alerts": 0,
-"ok": 561,
-"ran_at": "2026-12-16 08:32 ET",
-"throttled": 312,
+"failed": 301,
+"immediate": 1,
+"interns": 3409,
+"jobs": 56169,
+"new_alerts": 1,
+"ok": 573,
+"ran_at": "2026-12-16 08:35 ET",
+"throttled": 301,
 "top_boards": 408,
 "top_ok": 367,
-"tracked_intern_postings": 29343
+"tracked_intern_postings": 29346
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8117,7 +8116,7 @@
 "globalfoundries|advanced capability engineering fab manufacturing readiness": 1796318496,
 "globalfoundries|advanced dec engineering jul manufacturing": 1797410764,
 "globalfoundries|advanced dec engineering manufacturing may": 1796259702,
-"globalfoundries|advanced engineering equipment manufacturing process": 1796392212,
+"globalfoundries|advanced engineering equipment manufacturing process": 1797428134,
 "globalfoundries|ai software": 1796419611,
 "globalfoundries|automation commercial systems": 1796343124,
 "globalfoundries|circuit design master or phd s": 1796259702,
