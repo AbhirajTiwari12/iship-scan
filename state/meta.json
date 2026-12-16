@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797433379,
 "last_run": {
-"boards": 871,
-"duration_s": 193.5,
+"boards": 5112,
+"duration_s": 384.9,
 "errors": {
-"0": 52,
-"429": 273
+"0": 32,
+"429": 1031
 },
 "excluded_citizen_only": 0,
-"failed": 325,
-"immediate": 4,
-"interns": 3343,
-"jobs": 55229,
-"new_alerts": 6,
-"ok": 546,
-"ran_at": "2026-12-16 11:03 ET",
-"throttled": 325,
+"failed": 1063,
+"immediate": 0,
+"interns": 8583,
+"jobs": 182069,
+"new_alerts": 2,
+"ok": 4049,
+"ran_at": "2026-12-16 11:09 ET",
+"throttled": 1063,
 "top_boards": 408,
-"top_ok": 361,
-"tracked_intern_postings": 29433
+"top_ok": 364,
+"tracked_intern_postings": 29438
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9190,6 +9190,7 @@
 "mcgough construction|data science": 1796507293,
 "mckesson|design qa system": 1796931055,
 "mckesson|engineer software": 1796168322,
+"mckesson|pharmacy student": 1797437391,
 "mckinstry|ai": 1796427284,
 "mckinstry|ai development software": 1796427284,
 "mcwane|cmms tyler union": 1796395999,
@@ -9712,6 +9713,7 @@
 "northwell health|community health": 1796101462,
 "northwell health|corporate health pharmacy vivo": 1796835666,
 "northwell health|executive healthcare island staten": 1796058348,
+"northwell health|pharmacy vivohealth": 1797437391,
 "northwestern energy|analyst geospatial": 1796586270,
 "northwestern medicine|assistant forest hospital lake medicine northwestern physician pre program undergraduate": 1797000848,
 "northwestern medicine|assistant hospital memorial northwestern physician pre program undergraduate": 1797000848,
@@ -11857,5 +11859,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1295
+"sweep_n": 1296
 }
