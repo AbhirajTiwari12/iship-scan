@@ -5876,7 +5876,7 @@
 "ashby:cursor": 244,
 "ashby:lendable": 35,
 "ashby:limble": 53,
-"ashby:parabola-io": 30,
+"ashby:parabola-io": 31,
 "ashby:the-robotics-company": 52,
 "greenhouse:60decibelsinc": 10,
 "greenhouse:abnormalsecurity": 48,
@@ -5886,7 +5886,7 @@
 "greenhouse:cribl": 43,
 "greenhouse:drivewealth": 27,
 "greenhouse:hankooktireamericacorp": 47,
-"greenhouse:layerzerolabs": 8,
+"greenhouse:layerzerolabs": 9,
 "greenhouse:lucidbots": 44,
 "greenhouse:qgenda": 34,
 "greenhouse:shein": 60,
@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 880,
-"duration_s": 198.7,
+"boards": 872,
+"duration_s": 189.1,
 "errors": {
-"0": 48,
-"429": 262
+"0": 47,
+"429": 253
 },
 "excluded_citizen_only": 0,
-"failed": 310,
+"failed": 300,
 "immediate": 0,
-"interns": 3397,
-"jobs": 56200,
-"new_alerts": 0,
-"ok": 570,
-"ran_at": "2026-12-16 03:59 ET",
-"throttled": 310,
+"interns": 3448,
+"jobs": 56140,
+"new_alerts": 1,
+"ok": 572,
+"ran_at": "2026-12-16 04:13 ET",
+"throttled": 300,
 "top_boards": 408,
-"top_ok": 373,
-"tracked_intern_postings": 29240
+"top_ok": 370,
+"tracked_intern_postings": 29243
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10766,6 +10766,7 @@
 "smartsheet job ads|agent engineering software": 1796850738,
 "smartsheet job ads|ai engineering experience software team": 1797019907,
 "smartsheet job ads|ai experiences management product team": 1796693761,
+"smartsheet job ads|analytics operations revenue": 1797412411,
 "smartsheet job ads|engineer find software team": 1796699800,
 "smartsheet job ads|engineering find software team": 1796699402,
 "smartsheet job ads|engineering graph knowledge software": 1796758915,
@@ -11800,5 +11801,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1266
+"sweep_n": 1267
 }
