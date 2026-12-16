@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 874,
-"duration_s": 199.8,
+"boards": 4922,
+"duration_s": 344.4,
 "errors": {
-"0": 259,
-"429": 74
+"0": 31,
+"429": 853,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 333,
+"failed": 885,
 "immediate": 0,
-"interns": 2210,
-"jobs": 53192,
-"new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-15 22:14 ET",
-"throttled": 333,
+"interns": 8366,
+"jobs": 181746,
+"new_alerts": 3,
+"ok": 4037,
+"ran_at": "2026-12-15 22:18 ET",
+"throttled": 885,
 "top_boards": 408,
-"top_ok": 391,
-"tracked_intern_postings": 29053
+"top_ok": 366,
+"tracked_intern_postings": 29058
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9421,8 +9422,11 @@
 "motors|factors hmi human ux vehicle": 1796963518,
 "motors|it security": 1796963518,
 "mott macdonald|gis": 1796988972,
+"mouser|artificial development intelligence": 1797391096,
 "mouser|designer experience user uxd": 1796963518,
+"mouser|development engineer software": 1797391096,
 "mouser|engineer software": 1796948018,
+"mouser|engineer systems": 1797391096,
 "msig|cyber underwriting": 1796149432,
 "mubit|research": 1796256397,
 "mufg|": 1796761192,
@@ -11753,5 +11757,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1242
+"sweep_n": 1243
 }
