@@ -96556,5 +96556,24 @@
 "source": "icims",
 "id": "ic:careers-dewberry:19738",
 "_ts": 1797433984
+},
+{
+"role_title": "Chemist Spring Co-Op (Santa Clara, CA)",
+"company": "Applied Materials",
+"posted_at": "2026-12-16 10:19 ET (first seen)",
+"link": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Chemist-Spring-Co-Op--Santa-Clara--CA-_R2635685",
+"detected_at": "2026-12-16 10:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Santa Clara,CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:amat:External:R2635685",
+"_ts": 1797434396
 }
 ]

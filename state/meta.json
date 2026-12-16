@@ -5979,25 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797433379,
 "last_run": {
-"boards": 5113,
-"duration_s": 407.6,
+"boards": 871,
+"duration_s": 207.0,
 "errors": {
-"0": 21,
-"404": 1,
-"429": 1002
+"0": 286,
+"429": 74
 },
 "excluded_citizen_only": 0,
-"failed": 1024,
-"immediate": 2,
-"interns": 8799,
-"jobs": 183366,
-"new_alerts": 3,
-"ok": 4089,
-"ran_at": "2026-12-16 10:13 ET",
-"throttled": 1023,
+"failed": 360,
+"immediate": 1,
+"interns": 2147,
+"jobs": 51912,
+"new_alerts": 1,
+"ok": 511,
+"ran_at": "2026-12-16 10:19 ET",
+"throttled": 360,
 "top_boards": 408,
-"top_ok": 382,
-"tracked_intern_postings": 29385
+"top_ok": 372,
+"tracked_intern_postings": 29386
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6416,6 +6415,7 @@
 "applied materials|bachelor ca clara line management product s santa": 1796430353,
 "applied materials|bachelor college degree engineer field graduate locations multiple new program rotational s service": 1796319193,
 "applied materials|bachelor college degree engineer field graduate new program rotational s service": 1796393550,
+"applied materials|ca chemist clara santa": 1797434396,
 "applied materials|ca clara electrical engineer part phd santa time": 1796233808,
 "applied materials|ca clara engineering optics santa systems": 1796410239,
 "applied materials|customer d engineering f field m praktikum service": 1797412604,
