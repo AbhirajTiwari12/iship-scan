@@ -5980,23 +5980,23 @@
 "last_digest": 1797433379,
 "last_run": {
 "boards": 871,
-"duration_s": 197.4,
+"duration_s": 189.0,
 "errors": {
-"0": 70,
-"429": 270
+"0": 65,
+"429": 273
 },
 "excluded_citizen_only": 0,
-"failed": 340,
-"immediate": 1,
-"interns": 3329,
-"jobs": 54687,
+"failed": 338,
+"immediate": 0,
+"interns": 3297,
+"jobs": 54725,
 "new_alerts": 1,
-"ok": 531,
-"ran_at": "2026-12-16 11:26 ET",
-"throttled": 340,
+"ok": 533,
+"ran_at": "2026-12-16 11:29 ET",
+"throttled": 338,
 "top_boards": 408,
-"top_ok": 353,
-"tracked_intern_postings": 29458
+"top_ok": 355,
+"tracked_intern_postings": 29459
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9928,6 +9928,7 @@
 "pennsylvania state university|grant history museum natural pennsylvania program sea undergraduate": 1797266831,
 "pennsylvania state university|gtan operation part time": 1797266831,
 "pennsylvania state university|it part research time": 1797344556,
+"peraton|business information technology": 1797438587,
 "performance bankers|administrator information security": 1797400163,
 "persona ai|applications welding": 1796056686,
 "persona ai|collection data engineer": 1796831534,

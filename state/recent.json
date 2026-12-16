@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Field Service Representative -Intern",
-"company": "Veolia",
-"posted_at": "2026-12-02 11:25 ET",
-"link": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164837212",
-"detected_at": "2026-12-02 11:26 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Atlanta, GA, US",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "smartrecruiters",
-"id": "sr:VeoliaEnvironnementSA:744000164837212",
-"_ts": 1796228808
-},
-{
 "role_title": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
 "company": "AbbVie",
 "posted_at": "2026-12-02 11:30 ET",
@@ -96594,5 +96575,24 @@
 "source": "feed:quant-scraper-bigtech",
 "id": "fd:quant-scraper-bigtech:bs.com/en-US/External/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135",
 "_ts": 1797438385
+},
+{
+"role_title": "Summer 2027 Business Information Technology Intern",
+"company": "Peraton",
+"posted_at": "2026-12-16",
+"link": "https://careers-peraton.icims.com/jobs/170088/summer-2027-business-information-technology-intern/job",
+"detected_at": "2026-12-16 11:29 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "SWE",
+"location": "US, VA-Reston",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "icims",
+"id": "ic:careers-peraton:170088",
+"_ts": 1797438587
 }
 ]
