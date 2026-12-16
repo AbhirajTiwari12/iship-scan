@@ -5877,11 +5877,11 @@
 "ashby:lendable": 35,
 "ashby:limble": 53,
 "ashby:parabola-io": 30,
-"ashby:the-robotics-company": 50,
+"ashby:the-robotics-company": 51,
 "greenhouse:60decibelsinc": 6,
 "greenhouse:abnormalsecurity": 48,
 "greenhouse:amca": 38,
-"greenhouse:apolloio": 53,
+"greenhouse:apolloio": 54,
 "greenhouse:auctane": 51,
 "greenhouse:cribl": 39,
 "greenhouse:drivewealth": 27,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797381192,
 "last_run": {
-"boards": 873,
-"duration_s": 209.1,
+"boards": 5116,
+"duration_s": 302.8,
 "errors": {
-"0": 41,
-"429": 272
+"0": 29,
+"404": 2,
+"429": 1035
 },
 "excluded_citizen_only": 0,
-"failed": 313,
+"failed": 1066,
 "immediate": 0,
-"interns": 3131,
-"jobs": 55521,
-"new_alerts": 1,
-"ok": 560,
-"ran_at": "2026-12-15 20:37 ET",
-"throttled": 313,
+"interns": 8424,
+"jobs": 181924,
+"new_alerts": 2,
+"ok": 4050,
+"ran_at": "2026-12-15 20:41 ET",
+"throttled": 1064,
 "top_boards": 408,
-"top_ok": 369,
-"tracked_intern_postings": 28961
+"top_ok": 367,
+"tracked_intern_postings": 28963
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10204,8 +10205,9 @@
 "robert bosch venture capital|bosch connected design ebike mandatory products prototyping systems ui ux": 1796133823,
 "robert bosch venture capital|bosch digitization hcp quality": 1797211304,
 "robert bosch venture capital|bosch facility hcp management": 1796697135,
+"robert bosch venture capital|bosch hcp management quality systems": 1797385260,
 "robert bosch venture capital|bosch hcp metallurgical quality": 1797211304,
-"robert bosch venture capital|bosch hcp project quality": 1796973306,
+"robert bosch venture capital|bosch hcp project quality": 1797385260,
 "robert bosch venture capital|care contract customer fixed term": 1796300709,
 "robert bosch venture capital|chassis management product": 1797249134,
 "robert bosch venture capital|code developer it low operations": 1796188112,
@@ -11728,5 +11730,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1235
+"sweep_n": 1236
 }
