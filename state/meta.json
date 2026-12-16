@@ -5887,7 +5887,7 @@
 "greenhouse:drivewealth": 27,
 "greenhouse:hankooktireamericacorp": 52,
 "greenhouse:layerzerolabs": 12,
-"greenhouse:lucidbots": 46,
+"greenhouse:lucidbots": 47,
 "greenhouse:qgenda": 34,
 "greenhouse:shein": 60,
 "greenhouse:udemy": 229,
@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797433379,
 "last_run": {
-"boards": 5113,
-"duration_s": 397.9,
+"boards": 871,
+"duration_s": 182.1,
 "errors": {
-"0": 42,
-"429": 1026
+"0": 52,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 1068,
+"failed": 321,
 "immediate": 1,
-"interns": 8514,
-"jobs": 181236,
-"new_alerts": 4,
-"ok": 4045,
-"ran_at": "2026-12-16 10:44 ET",
-"throttled": 1068,
+"interns": 3413,
+"jobs": 55473,
+"new_alerts": 1,
+"ok": 550,
+"ran_at": "2026-12-16 10:56 ET",
+"throttled": 321,
 "top_boards": 408,
-"top_ok": 357,
-"tracked_intern_postings": 29413
+"top_ok": 361,
+"tracked_intern_postings": 29419
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9632,6 +9632,7 @@
 "nokia|international optics photonics": 1797435660,
 "nokia|mobile network system": 1797006133,
 "nokia|network optical passive": 1796651143,
+"nokia|optics photonics": 1797436613,
 "nokia|photonic test": 1797292535,
 "nordson|engineer manufacturing": 1797369892,
 "nordson|engineering ets platform": 1797369892,
@@ -11850,5 +11851,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1294
+"sweep_n": 1295
 }
