@@ -5980,23 +5980,23 @@
 "last_digest": 1797390112,
 "last_run": {
 "boards": 881,
-"duration_s": 200.0,
+"duration_s": 197.3,
 "errors": {
-"0": 42,
+"0": 62,
 "429": 280
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 0,
-"interns": 3249,
-"jobs": 55660,
-"new_alerts": 4,
-"ok": 559,
-"ran_at": "2026-12-16 01:17 ET",
-"throttled": 322,
+"failed": 342,
+"immediate": 1,
+"interns": 3213,
+"jobs": 55046,
+"new_alerts": 1,
+"ok": 539,
+"ran_at": "2026-12-16 01:24 ET",
+"throttled": 342,
 "top_boards": 408,
-"top_ok": 366,
-"tracked_intern_postings": 29210
+"top_ok": 353,
+"tracked_intern_postings": 29213
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11621,6 +11621,7 @@
 "western digital|degree development engineering hardware master research s studying": 1797125289,
 "western digital|engineer film material processes scientist thin": 1796317701,
 "western digital|engineer hdd test": 1796772828,
+"western digital|engineering firmware": 1797402265,
 "western digital|technical undergraduate": 1796728716,
 "western governors university|product software": 1797033945,
 "western governors university|technical": 1797217009,

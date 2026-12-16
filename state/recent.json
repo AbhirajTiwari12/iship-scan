@@ -97582,5 +97582,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:48e75b7b-c1dd-4927-9765-2174fa44b3f6",
 "_ts": 1797401861
+},
+{
+"role_title": "Intern, Firmware Engineering",
+"company": "Western Digital",
+"posted_at": "2026-12-16 01:23 ET",
+"link": "https://jobs.smartrecruiters.com/WesternDigital/744000167364669",
+"detected_at": "2026-12-16 01:24 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Embedded/Firmware",
+"location": "Petaling Jaya, Selangor, MY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "smartrecruiters",
+"id": "sr:WesternDigital:744000167364669",
+"_ts": 1797402265
 }
 ]
