@@ -5877,11 +5877,11 @@
 "ashby:lendable": 35,
 "ashby:limble": 53,
 "ashby:parabola-io": 30,
-"ashby:the-robotics-company": 49,
+"ashby:the-robotics-company": 50,
 "greenhouse:60decibelsinc": 6,
 "greenhouse:abnormalsecurity": 48,
 "greenhouse:amca": 38,
-"greenhouse:apolloio": 52,
+"greenhouse:apolloio": 53,
 "greenhouse:auctane": 51,
 "greenhouse:cribl": 39,
 "greenhouse:drivewealth": 27,
@@ -5980,23 +5980,23 @@
 "last_digest": 1797381192,
 "last_run": {
 "boards": 873,
-"duration_s": 199.0,
+"duration_s": 189.0,
 "errors": {
-"0": 48,
-"429": 270
+"0": 50,
+"429": 277
 },
 "excluded_citizen_only": 0,
-"failed": 318,
-"immediate": 0,
-"interns": 3090,
-"jobs": 55455,
-"new_alerts": 6,
-"ok": 555,
-"ran_at": "2026-12-15 20:18 ET",
-"throttled": 318,
+"failed": 327,
+"immediate": 1,
+"interns": 3091,
+"jobs": 55035,
+"new_alerts": 1,
+"ok": 546,
+"ran_at": "2026-12-15 20:27 ET",
+"throttled": 327,
 "top_boards": 408,
-"top_ok": 364,
-"tracked_intern_postings": 28957
+"top_ok": 357,
+"tracked_intern_postings": 28958
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8499,6 +8499,7 @@
 "intuitive surgical|engineering foundation intuitive mechanical": 1796753169,
 "intuitive surgical|engineering label manufacturing": 1796171972,
 "intuitive surgical|engineering manufacturing": 1796746482,
+"intuitive surgical|engineering manufacturing software": 1797384476,
 "intuitive surgical|engineering software": 1796170330,
 "intuitive surgical|imaging medical": 1796170330,
 "intuitivemachines|array engineering mechanism solar": 1797318584,
@@ -11727,5 +11728,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1234
+"sweep_n": 1235
 }

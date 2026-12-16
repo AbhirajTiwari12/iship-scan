@@ -96898,5 +96898,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/ashby-cobot-f4dc3335-555e-4b6e-9b47-5340cd8bafe1",
 "_ts": 1797383919
+},
+{
+"role_title": "Manufacturing Software Engineering Intern",
+"company": "Intuitive Surgical",
+"posted_at": "2026-12-15 20:23 ET",
+"link": "https://jobs.smartrecruiters.com/Intuitive/744000167342199",
+"detected_at": "2026-12-15 20:27 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Sunnyvale, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "smartrecruiters",
+"id": "sr:Intuitive:744000167342199",
+"_ts": 1797384476
 }
 ]
