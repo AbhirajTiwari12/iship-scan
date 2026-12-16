@@ -5891,7 +5891,7 @@
 "greenhouse:qgenda": 34,
 "greenhouse:shein": 60,
 "greenhouse:udemy": 229,
-"greenhouse:xai": 248,
+"greenhouse:xai": 249,
 "lever:3pillarglobal": 30,
 "lever:gravie": 31,
 "lever:zushealth": 14,
@@ -5979,26 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797427927,
 "last_run": {
-"boards": 873,
-"duration_s": 174.1,
+"boards": 5114,
+"duration_s": 391.3,
 "errors": {
-"0": 283,
-"403": 1,
+"0": 16,
 "404": 1,
-"429": 73
+"429": 1009
 },
-"excluded_citizen_only": 0,
-"failed": 358,
+"excluded_citizen_only": 1,
+"failed": 1026,
 "immediate": 1,
-"interns": 2091,
-"jobs": 52067,
-"new_alerts": 1,
-"ok": 515,
-"ran_at": "2026-12-16 09:39 ET",
-"throttled": 356,
+"interns": 8698,
+"jobs": 183112,
+"new_alerts": 2,
+"ok": 4088,
+"ran_at": "2026-12-16 09:42 ET",
+"throttled": 1025,
 "top_boards": 409,
-"top_ok": 369,
-"tracked_intern_postings": 29360
+"top_ok": 384,
+"tracked_intern_postings": 29367
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8487,6 +8486,7 @@
 "intact insurance specialty solutions|developer software": 1796342597,
 "intact|4 actuariat automne en hiver mois stage stagiaire t": 1796319553,
 "integration innovation i3|cybersecurity": 1796195790,
+"integration innovation i3|engineering mbse systems": 1797432168,
 "integration innovation i3|engineering software": 1796398971,
 "integration innovation i3|linux": 1797018774,
 "intel|agentic ai analytics data graduate science": 1797373923,
@@ -9162,6 +9162,7 @@
 "mastercard|city customer delivery mexico product": 1796319013,
 "mayo clinic|1 assignment dermatology graduate research year": 1796419200,
 "mayo clinic|ai computational pathology": 1796237785,
+"mayo clinic|building maintenance": 1797432168,
 "mayo clinic|claire eau htm": 1796243530,
 "mayo clinic|crosse htm la": 1796243530,
 "mayo clinic|design engineering mechanical undergraduate": 1796693761,
@@ -9605,6 +9606,7 @@
 "noblis|computer hardware integration": 1796744159,
 "nokia|6g bell labs radio systems": 1796748089,
 "nokia|asic bell labs platform research": 1796666276,
+"nokia|bell labs nokia research thermal": 1797432168,
 "nokia|circuits integrated photonic test": 1796988510,
 "nokia|dev hardware optical sensing": 1797006862,
 "nokia|developer hardware optical sensing": 1797031911,
@@ -11832,5 +11834,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1289
+"sweep_n": 1290
 }
