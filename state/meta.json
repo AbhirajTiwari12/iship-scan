@@ -5879,7 +5879,7 @@
 "ashby:parabola-io": 34,
 "ashby:the-robotics-company": 52,
 "greenhouse:60decibelsinc": 10,
-"greenhouse:abnormalsecurity": 49,
+"greenhouse:abnormalsecurity": 50,
 "greenhouse:amca": 43,
 "greenhouse:apolloio": 55,
 "greenhouse:auctane": 55,
@@ -5979,25 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797449430,
 "last_run": {
-"boards": 873,
-"duration_s": 195.5,
+"boards": 4921,
+"duration_s": 413.3,
 "errors": {
-"0": 54,
-"302": 1,
-"429": 264
+"0": 24,
+"404": 1,
+"429": 808
 },
-"excluded_citizen_only": 0,
-"failed": 319,
-"immediate": 1,
-"interns": 3400,
-"jobs": 55466,
-"new_alerts": 2,
-"ok": 554,
-"ran_at": "2026-12-16 15:09 ET",
-"throttled": 318,
+"excluded_citizen_only": 1,
+"failed": 833,
+"immediate": 2,
+"interns": 8757,
+"jobs": 182717,
+"new_alerts": 4,
+"ok": 4088,
+"ran_at": "2026-12-16 15:13 ET",
+"throttled": 832,
 "top_boards": 408,
-"top_ok": 358,
-"tracked_intern_postings": 29668
+"top_ok": 379,
+"tracked_intern_postings": 29688
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6189,6 +6189,7 @@
 "airbus|acoq6": 1796346598,
 "airbus|aerodynamic ai d driven f m simulations": 1796657215,
 "airbus|airbus cadiz discover i management programme vsm": 1797266831,
+"airbus|analyst data services short support term": 1797451998,
 "airbus|analytics data discover i sa": 1796041828,
 "airbus|applications developer engineering": 1797302231,
 "airbus|applications developer engineering long term": 1797294833,
@@ -6586,6 +6587,7 @@
 "atkinsrealis|coordinator project": 1796943374,
 "atkinsrealis|emergency management resilience": 1796139070,
 "atkinsrealis|engineering its systems": 1796051673,
+"atkinsrealis|engineering resources water": 1797451998,
 "atlantic health system|ambulatory operations": 1796252831,
 "atlantic health system|autism center child development": 1796166108,
 "atlantic health system|behavioral externship graduate health level": 1796144753,
@@ -6679,6 +6681,7 @@
 "bank of montreal|10 analyst weeks": 1796051673,
 "bank of montreal|4 associate banking months personal": 1797444977,
 "bank of montreal|4 client conseiller hiver la le mois re stage victoriaville": 1796299568,
+"bank of montreal|4 client e la le mois repr sentant service t": 1797451998,
 "bank of montreal|4 engineer months software": 1796163367,
 "bank of montreal|analyst banking chicago corporate": 1796700555,
 "bank of montreal|analyst banking chicago corporate diversified leveraged": 1796700555,
@@ -9494,6 +9497,7 @@
 "motorola solutions|ai edge engineering": 1796857091,
 "motorola solutions|analyst program soc": 1796161077,
 "motorola solutions|audio engineering software": 1796934045,
+"motorola solutions|business manager presale": 1797451998,
 "motorola solutions|chicago cyber hybrid security": 1796258097,
 "motorola solutions|communications engineering office systems": 1797372996,
 "motorola solutions|cyber security": 1797243100,
@@ -10485,7 +10489,7 @@
 "rockwell automation|digital management product": 1796424156,
 "rockwell automation|electrical engineering": 1796551167,
 "rockwell automation|engineer hardware motion power": 1796081814,
-"rockwell automation|engineering": 1796926745,
+"rockwell automation|engineering": 1797451998,
 "rockwell automation|engineering hardware motion power": 1796063363,
 "rockwellautomation|dec embedded engineer jun software": 1796549136,
 "rockwool|assistant excellence group operational student": 1797450239,
@@ -11945,5 +11949,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1312
+"sweep_n": 1313
 }
