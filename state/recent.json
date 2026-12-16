@@ -96423,5 +96423,24 @@
 "source": "workday",
 "id": "wd:sonyglobal:SonyGlobalCareers:JR-119784",
 "_ts": 1797431381
+},
+{
+"role_title": "Intern AA Business Excellence",
+"company": "AbbVie",
+"posted_at": "2026-12-16 09:30 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017480756",
+"detected_at": "2026-12-16 09:33 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Madrid, MD, ES",
+"dc_area": "VA/MD",
+"eligibility": "OK",
+"level": "",
+"score": 47,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017480756",
+"_ts": 1797431589
 }
 ]

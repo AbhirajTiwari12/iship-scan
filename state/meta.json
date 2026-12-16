@@ -5891,7 +5891,7 @@
 "greenhouse:qgenda": 34,
 "greenhouse:shein": 60,
 "greenhouse:udemy": 229,
-"greenhouse:xai": 245,
+"greenhouse:xai": 246,
 "lever:3pillarglobal": 30,
 "lever:gravie": 31,
 "lever:zushealth": 14,
@@ -5980,24 +5980,24 @@
 "last_digest": 1797427927,
 "last_run": {
 "boards": 873,
-"duration_s": 201.9,
+"duration_s": 204.9,
 "errors": {
-"0": 236,
+"0": 43,
 "404": 1,
-"429": 101
+"429": 251
 },
 "excluded_citizen_only": 0,
-"failed": 338,
-"immediate": 1,
-"interns": 2180,
-"jobs": 52795,
+"failed": 295,
+"immediate": 0,
+"interns": 3444,
+"jobs": 56351,
 "new_alerts": 1,
-"ok": 535,
-"ran_at": "2026-12-16 09:29 ET",
-"throttled": 337,
+"ok": 578,
+"ran_at": "2026-12-16 09:33 ET",
+"throttled": 294,
 "top_boards": 409,
-"top_ok": 382,
-"tracked_intern_postings": 29356
+"top_ok": 378,
+"tracked_intern_postings": 29358
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6013,6 +6013,7 @@
 "abbott|business cancer diagnostics general": 1796829226,
 "abbott|engineering": 1796725538,
 "abbott|science": 1796727030,
+"abbvie|aa business excellence": 1797431589,
 "abbvie|acceleration advanced ai capabilities global patient safety": 1797363279,
 "abbvie|adme phd qtas quantitative sciences translational": 1796842869,
 "abbvie|agentic ai phd": 1796325346,
