@@ -97392,5 +97392,24 @@
 "source": "workday",
 "id": "wd:ag:Airbus:JR10466547",
 "_ts": 1797403521
+},
+{
+"role_title": "Production Engineering Co-op",
+"company": "Johnson & Johnson",
+"posted_at": "2026-12-16 02:41 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-jj-jj-R-099226?s=gh-internships-2027",
+"detected_at": "2026-12-16 02:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Danvers, Massachusetts, United...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-jj-jj-R-099226",
+"_ts": 1797406897
 }
 ]

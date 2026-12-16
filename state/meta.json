@@ -5882,7 +5882,7 @@
 "greenhouse:abnormalsecurity": 48,
 "greenhouse:amca": 43,
 "greenhouse:apolloio": 55,
-"greenhouse:auctane": 53,
+"greenhouse:auctane": 54,
 "greenhouse:cribl": 43,
 "greenhouse:drivewealth": 27,
 "greenhouse:hankooktireamericacorp": 47,
@@ -5980,23 +5980,23 @@
 "last_digest": 1797390112,
 "last_run": {
 "boards": 874,
-"duration_s": 195.9,
+"duration_s": 201.3,
 "errors": {
-"0": 47,
-"429": 271
+"0": 45,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 318,
-"immediate": 0,
-"interns": 3249,
-"jobs": 55492,
-"new_alerts": 0,
-"ok": 556,
-"ran_at": "2026-12-16 02:32 ET",
-"throttled": 318,
+"failed": 314,
+"immediate": 1,
+"interns": 3279,
+"jobs": 55706,
+"new_alerts": 1,
+"ok": 560,
+"ran_at": "2026-12-16 02:41 ET",
+"throttled": 314,
 "top_boards": 408,
-"top_ok": 362,
-"tracked_intern_postings": 29223
+"top_ok": 368,
+"tracked_intern_postings": 29225
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8637,6 +8637,7 @@
 "johns hopkins applied physics laboratory|computing quantum research": 1797264414,
 "johns hopkins applied physics laboratory|development mission multi planning software": 1797027276,
 "johns hopkins applied physics laboratory|engineering neural": 1796774741,
+"johnson and johnson|engineering production": 1797406897,
 "johnson and johnson|j manufacturing": 1796245137,
 "johnson and johnson|jjt": 1796900684,
 "johnson controls|air chiller cooled engineering": 1797276217,
@@ -11798,5 +11799,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1260
+"sweep_n": 1261
 }
