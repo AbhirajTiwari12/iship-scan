@@ -5919,7 +5919,7 @@
 "workday:gdit|wd5|external_career_site": 15,
 "workday:geico|wd1|External": 6,
 "workday:gensler|wd1|genslercareers": 6,
-"workday:gen|wd1|careers": 25,
+"workday:gen|wd1|careers": 26,
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 13,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
@@ -5980,23 +5980,24 @@
 "last_digest": 1797427927,
 "last_run": {
 "boards": 874,
-"duration_s": 200.3,
+"duration_s": 200.6,
 "errors": {
-"0": 54,
-"429": 247
+"0": 317,
+"403": 1,
+"429": 28
 },
 "excluded_citizen_only": 0,
-"failed": 301,
+"failed": 346,
 "immediate": 1,
-"interns": 3409,
-"jobs": 56169,
+"interns": 2146,
+"jobs": 52515,
 "new_alerts": 1,
-"ok": 573,
-"ran_at": "2026-12-16 08:35 ET",
-"throttled": 301,
+"ok": 528,
+"ran_at": "2026-12-16 08:51 ET",
+"throttled": 345,
 "top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 29346
+"top_ok": 385,
+"tracked_intern_postings": 29349
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8214,6 +8215,7 @@
 "hewlett packard enterprise|ai efficiency": 1796929284,
 "hewlett packard enterprise|ai hpc sales specialist": 1796267323,
 "hewlett packard enterprise|analytics planning supply": 1796780065,
+"hewlett packard enterprise|apprentice engineer software": 1797429079,
 "hewlett packard enterprise|associate hpe labs research": 1796349395,
 "hewlett packard enterprise|associate research": 1796351771,
 "hewlett packard enterprise|automation engineering": 1796952873,
@@ -11825,5 +11827,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1285
+"sweep_n": 1286
 }
