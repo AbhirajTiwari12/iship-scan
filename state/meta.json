@@ -5887,7 +5887,7 @@
 "greenhouse:drivewealth": 27,
 "greenhouse:hankooktireamericacorp": 52,
 "greenhouse:layerzerolabs": 12,
-"greenhouse:lucidbots": 45,
+"greenhouse:lucidbots": 46,
 "greenhouse:qgenda": 34,
 "greenhouse:shein": 60,
 "greenhouse:udemy": 229,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797433379,
 "last_run": {
-"boards": 871,
-"duration_s": 207.0,
+"boards": 4920,
+"duration_s": 396.3,
 "errors": {
-"0": 286,
-"429": 74
+"0": 31,
+"404": 1,
+"429": 840
 },
 "excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 1,
-"interns": 2147,
-"jobs": 51912,
+"failed": 872,
+"immediate": 0,
+"interns": 8500,
+"jobs": 181454,
 "new_alerts": 1,
-"ok": 511,
-"ran_at": "2026-12-16 10:19 ET",
-"throttled": 360,
+"ok": 4048,
+"ran_at": "2026-12-16 10:23 ET",
+"throttled": 871,
 "top_boards": 408,
-"top_ok": 372,
-"tracked_intern_postings": 29386
+"top_ok": 369,
+"tracked_intern_postings": 29399
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9100,6 +9101,7 @@
 "marmon|data scientist": 1796586270,
 "marmon|design engineering": 1796401151,
 "marmon|engineer m365 sharepoint": 1796693761,
+"marmon|engineering fleet": 1797434635,
 "marmon|engineering maintenance": 1796401151,
 "marmon|engineering mechanical": 1796406530,
 "marmon|engineering process": 1797377317,
@@ -11840,5 +11842,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1292
+"sweep_n": 1293
 }
