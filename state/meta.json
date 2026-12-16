@@ -5980,23 +5980,23 @@
 "last_digest": 1797438780,
 "last_run": {
 "boards": 872,
-"duration_s": 198.9,
+"duration_s": 194.0,
 "errors": {
-"0": 69,
-"429": 263
+"0": 50,
+"429": 255
 },
 "excluded_citizen_only": 0,
-"failed": 332,
+"failed": 305,
 "immediate": 1,
-"interns": 3327,
-"jobs": 55051,
+"interns": 3414,
+"jobs": 56033,
 "new_alerts": 1,
-"ok": 540,
-"ran_at": "2026-12-16 12:30 ET",
-"throttled": 332,
+"ok": 567,
+"ran_at": "2026-12-16 12:33 ET",
+"throttled": 305,
 "top_boards": 408,
-"top_ok": 356,
-"tracked_intern_postings": 29508
+"top_ok": 366,
+"tracked_intern_postings": 29509
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6107,7 +6107,7 @@
 "aecom|electrical engineering": 1797265093,
 "aecom|engineer traffic": 1797432783,
 "aecom|engineering": 1796933631,
-"aecom|engineering environment": 1797442205,
+"aecom|engineering environment": 1797442408,
 "aecom|engineering environment sustainability": 1796906253,
 "aecom|engineering highway": 1796222439,
 "aecom|engineering ii": 1797009331,
