@@ -5980,23 +5980,23 @@
 "last_digest": 1797433379,
 "last_run": {
 "boards": 871,
-"duration_s": 198.4,
+"duration_s": 216.1,
 "errors": {
-"0": 53,
-"429": 271
+"0": 62,
+"429": 265
 },
-"excluded_citizen_only": 1,
-"failed": 324,
-"immediate": 1,
-"interns": 3321,
-"jobs": 55248,
+"excluded_citizen_only": 0,
+"failed": 327,
+"immediate": 0,
+"interns": 3266,
+"jobs": 55225,
 "new_alerts": 1,
-"ok": 547,
-"ran_at": "2026-12-16 10:30 ET",
-"throttled": 324,
+"ok": 544,
+"ran_at": "2026-12-16 10:33 ET",
+"throttled": 327,
 "top_boards": 408,
-"top_ok": 358,
-"tracked_intern_postings": 29401
+"top_ok": 352,
+"tracked_intern_postings": 29403
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6807,6 +6807,7 @@
 "bloom nutrition|tiktok": 1796828624,
 "bloomberg industry|ai enablement engineer": 1796256397,
 "bloomberg industry|ai enablement engineering": 1796319553,
+"bloomberg industry|analyst data": 1797435237,
 "bloomberg industry|automation engineering news": 1796402224,
 "bloomenergy|ai data edge model ms optimization phd science": 1796507293,
 "bloomenergy|engineering mlops ms phd software": 1796433791,
