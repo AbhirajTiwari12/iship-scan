@@ -5876,7 +5876,7 @@
 "ashby:cursor": 244,
 "ashby:lendable": 35,
 "ashby:limble": 53,
-"ashby:parabola-io": 32,
+"ashby:parabola-io": 33,
 "ashby:the-robotics-company": 52,
 "greenhouse:60decibelsinc": 10,
 "greenhouse:abnormalsecurity": 48,
@@ -5886,7 +5886,7 @@
 "greenhouse:cribl": 43,
 "greenhouse:drivewealth": 27,
 "greenhouse:hankooktireamericacorp": 47,
-"greenhouse:layerzerolabs": 10,
+"greenhouse:layerzerolabs": 11,
 "greenhouse:lucidbots": 44,
 "greenhouse:qgenda": 34,
 "greenhouse:shein": 60,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 872,
-"duration_s": 187.9,
+"boards": 4923,
+"duration_s": 310.5,
 "errors": {
-"0": 59,
-"429": 272
+"0": 23,
+"404": 2,
+"429": 861
 },
 "excluded_citizen_only": 0,
-"failed": 331,
+"failed": 886,
 "immediate": 0,
-"interns": 3268,
-"jobs": 55124,
-"new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-16 04:30 ET",
-"throttled": 331,
+"interns": 8489,
+"jobs": 181237,
+"new_alerts": 1,
+"ok": 4037,
+"ran_at": "2026-12-16 04:33 ET",
+"throttled": 884,
 "top_boards": 408,
-"top_ok": 359,
-"tracked_intern_postings": 29247
+"top_ok": 376,
+"tracked_intern_postings": 29252
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10318,6 +10319,7 @@
 "roche|acid d development f gene m nucleic sciences technical therapy": 1796292100,
 "roche|ai biology data science statistics translation": 1797400163,
 "roche|ai cscoe discovery drug infrastructure learning machine": 1797400163,
+"roche|ai digitalization gen knowledge lab systems": 1797413603,
 "roche|analytical development digital pharmaceutical sciences technical": 1796963518,
 "roche|antibody bioconjugation conjugates d expression f m master novel oligonucleotide s strategies thesis": 1796306428,
 "roche|applications sequencing workflows": 1796440769,
@@ -11802,5 +11804,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1268
+"sweep_n": 1269
 }
