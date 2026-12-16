@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797460530,
 "last_run": {
-"boards": 873,
-"duration_s": 212.9,
+"boards": 4921,
+"duration_s": 319.7,
 "errors": {
-"0": 297,
-"429": 39
+"0": 25,
+"429": 862
 },
 "excluded_citizen_only": 0,
-"failed": 336,
-"immediate": 0,
-"interns": 2135,
-"jobs": 52656,
-"new_alerts": 0,
-"ok": 537,
-"ran_at": "2026-12-16 17:35 ET",
-"throttled": 336,
+"failed": 887,
+"immediate": 1,
+"interns": 8624,
+"jobs": 180922,
+"new_alerts": 1,
+"ok": 4034,
+"ran_at": "2026-12-16 17:39 ET",
+"throttled": 887,
 "top_boards": 408,
-"top_ok": 382,
-"tracked_intern_postings": 29903
+"top_ok": 371,
+"tracked_intern_postings": 29912
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8343,6 +8343,7 @@
 "honeywell|access cyber iam identity management security": 1796769653,
 "honeywell|adv bachelos manufacturing": 1796057808,
 "honeywell|atlanta development engineer ga solution": 1796324767,
+"honeywell|bachelor design experience s user": 1797460764,
 "honeywell|bachelor engineering hse s": 1796262149,
 "honeywell|bachelor environment health s safety specialist": 1796260791,
 "honeywell|bachelor hse ne oh or s": 1797349039,
@@ -12033,5 +12034,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1322
+"sweep_n": 1323
 }
