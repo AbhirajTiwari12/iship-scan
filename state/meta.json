@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 207,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 208,
 "ashby:context": 32,
 "ashby:cursor": 244,
 "ashby:lendable": 39,
@@ -5978,24 +5978,25 @@
 "fails_v": 2,
 "last_digest": 1797444124,
 "last_run": {
-"boards": 873,
-"duration_s": 182.3,
+"boards": 874,
+"duration_s": 184.1,
 "errors": {
-"0": 242,
-"429": 68
+"0": 303,
+"404": 1,
+"429": 32
 },
 "excluded_citizen_only": 0,
-"failed": 310,
-"immediate": 1,
-"interns": 2297,
-"jobs": 53707,
-"new_alerts": 1,
-"ok": 563,
-"ran_at": "2026-12-16 13:56 ET",
-"throttled": 310,
+"failed": 336,
+"immediate": 2,
+"interns": 2231,
+"jobs": 52810,
+"new_alerts": 2,
+"ok": 538,
+"ran_at": "2026-12-16 14:02 ET",
+"throttled": 335,
 "top_boards": 408,
-"top_ok": 404,
-"tracked_intern_postings": 29575
+"top_ok": 390,
+"tracked_intern_postings": 29577
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10253,6 +10254,7 @@
 "renesas electronics|applications engineer field": 1797002355,
 "renesas electronics|d f m": 1797340779,
 "renesas electronics|design mixed signal system": 1797348254,
+"renesas electronics|design verification": 1797447757,
 "renesas electronics|engineer process": 1796747910,
 "renesas electronics|engineer validation": 1796991668,
 "renesas electronics|engineering lab reliability stress": 1796847987,
@@ -10622,6 +10624,7 @@
 "samsung research internship|memory personalization": 1796693761,
 "samsung research|3d computational designer specialist": 1796757593,
 "samsung research|6g ai algorithm communication design wireless": 1796161493,
+"samsung research|acceleration incubation tech": 1797447757,
 "samsung research|agent ai engineer learning machine research security": 1796783606,
 "samsung research|agent ai engineer ml research security": 1796776423,
 "samsung research|ai connectivity incubation research wireless": 1796844913,
