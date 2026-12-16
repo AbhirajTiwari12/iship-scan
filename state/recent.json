@@ -96936,5 +96936,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/sr-llnl-3743990017471707",
 "_ts": 1797381990
+},
+{
+"role_title": "Mechanical Engineer Intern — Rising Senior",
+"company": "CoBot",
+"posted_at": "2026-12-15 19:59 ET (first seen)",
+"link": "https://zapply.jobs/l/d/ashby-cobot-bf3aded4-d792-4ad1-b3c8-af21f642a494?s=gh-internships-2027",
+"detected_at": "2026-12-15 19:59 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Santa Clara",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/ashby-cobot-bf3aded4-d792-4ad1-b3c8-af21f642a494",
+"_ts": 1797382753
 }
 ]
