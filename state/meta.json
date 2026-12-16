@@ -5979,23 +5979,23 @@
 "last_digest": 1797460530,
 "last_run": {
 "boards": 873,
-"duration_s": 204.1,
+"duration_s": 206.5,
 "errors": {
-"0": 50,
-"429": 265
+"0": 54,
+"429": 276
 },
 "excluded_citizen_only": 0,
-"failed": 315,
-"immediate": 5,
-"interns": 3501,
-"jobs": 55526,
-"new_alerts": 8,
-"ok": 558,
-"ran_at": "2026-12-16 18:40 ET",
-"throttled": 315,
+"failed": 330,
+"immediate": 1,
+"interns": 3438,
+"jobs": 55251,
+"new_alerts": 2,
+"ok": 543,
+"ran_at": "2026-12-16 18:44 ET",
+"throttled": 330,
 "top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 29972
+"top_ok": 358,
+"tracked_intern_postings": 29976
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7823,6 +7823,7 @@
 "fieldpulse|ai manager product": 1796667083,
 "fieldpulse|it procurement": 1796745916,
 "fightcamp|engineer integration systems": 1797310507,
+"figure ai|developer productivity": 1797464647,
 "figure ai|engineer integration systems": 1797279652,
 "figure|automation test": 1797463407,
 "figure|developer productivity": 1797462227,
@@ -10138,6 +10139,7 @@
 "populous|architecture event": 1796586270,
 "populous|architecture landscape offices ojb studios various": 1796586270,
 "port authority ny nj|analysis data performance reporting": 1797033945,
+"port authority ny nj|analytics business data intelligence": 1797464647,
 "port authority ny nj|analytics data digital products": 1797451399,
 "port authority ny nj|engineering solutions technology": 1797138926,
 "port authority ny nj|planning regional": 1796920516,

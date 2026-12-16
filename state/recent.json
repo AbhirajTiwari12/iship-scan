@@ -96917,5 +96917,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:c1632ebd-2b48-48d5-8772-9068b62530b0",
 "_ts": 1797464439
+},
+{
+"role_title": "Developer Productivity Intern",
+"company": "Figure AI",
+"posted_at": "2026-12-16 18:09 ET",
+"link": "https://go.vansh.nyc/235",
+"detected_at": "2026-12-16 18:44 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "SWE",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 98,
+"source": "feed:vansh",
+"id": "fd:vansh:c736e724-fb7b-48bc-87b8-b7c9cc68bf56",
+"_ts": 1797464647
+},
+{
+"role_title": "Data Analytics and Business Intelligence Intern",
+"company": "Port Authority NY NJ",
+"posted_at": "2026-12-16 18:37 ET",
+"link": "https://go.vansh.nyc/236",
+"detected_at": "2026-12-16 18:44 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:8d3a2bca-0e9f-4092-b74b-3899c6280c37",
+"_ts": 1797464647
 }
 ]
