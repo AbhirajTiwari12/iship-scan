@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Industrial Engineer Co-op (Spring/Summer 2027)",
-"company": "RTX",
-"posted_at": "2026-12-02 00:02 ET (first seen)",
-"link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-NC-WILSON-4200--4200-Airport-Dr--BLDG-4200/Industrial-Engineer-Co-op--Spring-Summer-2027-_01887651",
-"detected_at": "2026-12-02 00:02 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "Other Eng",
-"location": "US-NC-WILSON-4200 ~ 4200 Airport Dr ~ BLDG 4200",
-"dc_area": "",
-"eligibility": "US_PERSON_OK (U.S. Person)",
-"level": "",
-"score": 68,
-"source": "workday",
-"id": "wd:globalhr:rec_rtx_ext_gateway:01887651",
-"_ts": 1796187752
-},
-{
 "role_title": "Power Delivery Engineering Intern",
 "company": "Leidos",
 "posted_at": "2026-12-02 00:05 ET (first seen)",
@@ -97107,5 +97088,43 @@
 "source": "oracle",
 "id": "or:emit:CX_2001:TRCR_2026-25029",
 "_ts": 1797396271
+},
+{
+"role_title": "Driver Apprentice-Road",
+"company": "FedEx Freight",
+"posted_at": "2026-12-16 00:03 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFROARoanoke/Driver-Apprentice-Road_RC7038-1",
+"detected_at": "2026-12-16 00:03 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFROA/Roanoke",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC7038",
+"_ts": 1797397433
+},
+{
+"role_title": "Early Career Intern – Offensive Security",
+"company": "Invesco",
+"posted_at": "2026-12-16 00:03 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-invesco-ivz-R-16145?s=gh-internships-2027",
+"detected_at": "2026-12-16 00:03 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Houston, Texas",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-invesco-ivz-R-16145",
+"_ts": 1797397433
 }
 ]
