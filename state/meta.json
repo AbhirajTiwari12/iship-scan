@@ -5973,30 +5973,29 @@
 "workday:unisys|wd5|External": 6,
 "workday:vanguard|wd5|vanguard_external": 6,
 "workday:vfc|wd5|vfc_careers": 6,
-"workday:vhr-otsuka|wd1|RecorExternal": 6,
-"workday:visa|wd5|visa_talent_portal": 6
+"workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
 "last_digest": 1797444124,
 "last_run": {
-"boards": 873,
-"duration_s": 204.3,
+"boards": 4921,
+"duration_s": 470.7,
 "errors": {
-"0": 53,
-"429": 269
+"0": 6,
+"429": 791
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 0,
-"interns": 3340,
-"jobs": 55375,
-"new_alerts": 0,
-"ok": 551,
-"ran_at": "2026-12-16 13:41 ET",
-"throttled": 322,
+"failed": 797,
+"immediate": 1,
+"interns": 8819,
+"jobs": 184129,
+"new_alerts": 2,
+"ok": 4124,
+"ran_at": "2026-12-16 13:44 ET",
+"throttled": 797,
 "top_boards": 408,
-"top_ok": 364,
-"tracked_intern_postings": 29564
+"top_ok": 394,
+"tracked_intern_postings": 29571
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8380,6 +8379,7 @@
 "hyundai|design hdca integrated solutions": 1796232149,
 "i 3 corps|engineering software": 1796402224,
 "i3 corps|engineering software": 1796507293,
+"ia financial|actuarial": 1797446693,
 "icapital network|ai": 1796852574,
 "icapital network|analytics data engineering governance": 1796661864,
 "icapital network|assurance quality": 1796693761,
@@ -9464,7 +9464,7 @@
 "moog|excellence operational": 1797266637,
 "moog|manufacturing": 1796154318,
 "moog|systems test": 1796951604,
-"morgan stanley|": 1797366871,
+"morgan stanley|": 1797446693,
 "morgan stanley|pwm": 1797345365,
 "morgan street|security": 1796867566,
 "morningstar|": 1796156081,
@@ -11906,5 +11906,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1306
+"sweep_n": 1307
 }

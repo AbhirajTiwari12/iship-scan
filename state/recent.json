@@ -96518,5 +96518,43 @@
 "source": "smartrecruiters",
 "id": "sr:TheWonderfulCompany:744000167503624",
 "_ts": 1797446112
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-16 13:44 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/New-York-New-York-United-States-of-America/Intern_JR047746",
+"detected_at": "2026-12-16 13:44 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "New York, New York, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR047746",
+"_ts": 1797446693
+},
+{
+"role_title": "Actuarial intern",
+"company": "iA Financial Group",
+"posted_at": "2026-12-16 13:44 ET (first seen)",
+"link": "https://ia.wd3.myworkdayjobs.com/Professional/job/Quebec-Quebec/Stagiaire-en-actuariat_JR10027497",
+"detected_at": "2026-12-16 13:44 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:ia:Professional:JR10027497",
+"_ts": 1797446693
 }
 ]
