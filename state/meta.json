@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797433379,
 "last_run": {
-"boards": 871,
-"duration_s": 204.4,
+"boards": 5113,
+"duration_s": 397.9,
 "errors": {
-"0": 61,
-"429": 258
+"0": 42,
+"429": 1026
 },
 "excluded_citizen_only": 0,
-"failed": 319,
-"immediate": 2,
-"interns": 3404,
-"jobs": 55450,
-"new_alerts": 3,
-"ok": 552,
-"ran_at": "2026-12-16 10:41 ET",
-"throttled": 319,
+"failed": 1068,
+"immediate": 1,
+"interns": 8514,
+"jobs": 181236,
+"new_alerts": 4,
+"ok": 4045,
+"ran_at": "2026-12-16 10:44 ET",
+"throttled": 1068,
 "top_boards": 408,
-"top_ok": 361,
-"tracked_intern_postings": 29407
+"top_ok": 357,
+"tracked_intern_postings": 29413
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7275,7 +7275,7 @@
 "city of olathe|maintenance park seasonal worker": 1797267850,
 "city of philadelphia|archival development planning": 1796922407,
 "city of philadelphia|development housing income mixed planning": 1796757795,
-"city of philadelphia|e h m o optimization": 1796999659,
+"city of philadelphia|e h m o optimization": 1797435869,
 "city of philadelphia|housing income mixed": 1796919570,
 "city of sioux falls|architecture ascend landscape": 1796867566,
 "city utilities of springfield|admin database it": 1796319553,
@@ -9482,6 +9482,7 @@
 "mouser|artificial development intelligence": 1797391096,
 "mouser|designer experience user uxd": 1796963518,
 "mouser|development engineer software": 1797391096,
+"mouser|engineer erp software": 1797435869,
 "mouser|engineer software": 1796948018,
 "mouser|engineer systems": 1797391096,
 "msig|cyber underwriting": 1796149432,
@@ -10288,6 +10289,7 @@
 "rivian|design fpga park research uiuc": 1796232149,
 "robert bosch venture capital|1 engineering hmjp injection manufacturing moe1 molding power solution": 1797299106,
 "robert bosch venture capital|a i integration": 1796936602,
+"robert bosch venture capital|administration recruitment support": 1797435869,
 "robert bosch venture capital|ai automation": 1796699998,
 "robert bosch venture capital|ai automation creative diablo tools": 1796054974,
 "robert bosch venture capital|ai automation design diablo digital tools": 1796056686,
@@ -10870,6 +10872,7 @@
 "sony music|design new onsite production york": 1796305108,
 "sony|ai content creation generative on protective research": 1796281725,
 "sony|ai creative engineer ethical lab protective research": 1797431381,
+"sony|evolving foundation models multimodal research self": 1797435869,
 "sourcebooks|adult editorial il naperville pen poisoned press": 1796867566,
 "sourcebooks|alexander editorial kwame stonefruit": 1796867566,
 "sourcebooks|art children editorial il illustration naperville s services": 1796867566,
@@ -11847,5 +11850,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1293
+"sweep_n": 1294
 }
