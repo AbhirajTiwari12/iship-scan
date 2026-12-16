@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Data Engineering Intern - AI & Analytics (May/June - December 2027)",
-"company": "Rivian and Volkswagen Group Technologies",
-"posted_at": "2026-12-02 16:37 ET",
-"link": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c",
-"detected_at": "2026-12-02 16:44 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "AI/ML",
-"location": "Palo Alto, California | Irvine, California",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 94,
-"source": "ashby",
-"id": "ab:rivianvw.tech:bd4056f5-e391-4d27-9314-70122a4fa34c",
-"_ts": 1796247860
-},
-{
 "role_title": "Area Leader Trainee Intern",
 "company": "7-Eleven",
 "posted_at": "2026-12-02 16:53 ET (first seen)",
@@ -97373,5 +97354,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-clarios-clarioscareers-WD50757",
 "_ts": 1797457152
+},
+{
+"role_title": "Security Research Intern, SPEAR Team",
+"company": "Microsoft",
+"posted_at": "2026-12-16 16:00 ET",
+"link": "https://go.vansh.nyc/232",
+"detected_at": "2026-12-16 16:44 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "Redmond, WA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "feed:vansh",
+"id": "fd:vansh:f43a258e-d63d-4baa-aad9-891b6aee157b",
+"_ts": 1797457485
+},
+{
+"role_title": "AI Customer Contact Testing Intern",
+"company": "Institute for Building Technology and Safety",
+"posted_at": "2026-12-14 05:50 ET",
+"link": "https://go.vansh.nyc/231",
+"detected_at": "2026-12-16 16:44 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Ashburn, VA",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 52,
+"source": "feed:vansh",
+"id": "fd:vansh:a7508a50-5d2b-407c-9613-944c3650d778",
+"_ts": 1797457485
 }
 ]
