@@ -5977,25 +5977,25 @@
 "workday:visa|wd5|visa_talent_portal": 6
 },
 "fails_v": 2,
-"last_digest": 1797433379,
+"last_digest": 1797438780,
 "last_run": {
 "boards": 871,
-"duration_s": 189.0,
+"duration_s": 191.0,
 "errors": {
-"0": 65,
-"429": 273
+"0": 59,
+"429": 262
 },
 "excluded_citizen_only": 0,
-"failed": 338,
+"failed": 321,
 "immediate": 0,
-"interns": 3297,
-"jobs": 54725,
-"new_alerts": 1,
-"ok": 533,
-"ran_at": "2026-12-16 11:29 ET",
-"throttled": 338,
+"interns": 3344,
+"jobs": 55552,
+"new_alerts": 0,
+"ok": 550,
+"ran_at": "2026-12-16 11:33 ET",
+"throttled": 321,
 "top_boards": 408,
-"top_ok": 355,
+"top_ok": 357,
 "tracked_intern_postings": 29459
 },
 "sigs": {
