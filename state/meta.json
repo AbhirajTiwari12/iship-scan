@@ -5978,24 +5978,24 @@
 "fails_v": 2,
 "last_digest": 1797460530,
 "last_run": {
-"boards": 5114,
-"duration_s": 441.4,
+"boards": 4922,
+"duration_s": 359.4,
 "errors": {
 "0": 19,
-"429": 989
+"429": 848
 },
 "excluded_citizen_only": 0,
-"failed": 1008,
-"immediate": 2,
-"interns": 8793,
-"jobs": 183573,
-"new_alerts": 4,
-"ok": 4106,
-"ran_at": "2026-12-16 18:26 ET",
-"throttled": 1008,
+"failed": 867,
+"immediate": 1,
+"interns": 8681,
+"jobs": 181977,
+"new_alerts": 3,
+"ok": 4055,
+"ran_at": "2026-12-16 18:34 ET",
+"throttled": 867,
 "top_boards": 408,
 "top_ok": 379,
-"tracked_intern_postings": 29955
+"tracked_intern_postings": 29964
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8056,12 +8056,14 @@
 "genentech|aibt cbm center computational excellence sciences": 1797441465,
 "genentech|aibt modeling perturb seq statistical": 1796943374,
 "genentech|analytical development digital pharmaceutical sciences technical": 1796846200,
+"genentech|analytics center computational cscoe excellence sciences": 1797464075,
 "genentech|banking bioprocess cell culture development operations pharma technical": 1796841930,
 "genentech|bioanalytical sciences": 1796285946,
 "genentech|biochemical cellular pharmacology": 1797018047,
 "genentech|biological chemistry": 1797373923,
 "genentech|biology cbm computational immunology medicine": 1797289223,
 "genentech|biology computational cvrm immunology interpretability mechanistic medicine": 1797458972,
+"genentech|biology computational cvrm immunology mechanistic medicine": 1797464075,
 "genentech|biology computational medicine": 1797266637,
 "genentech|cardiovascular diseases metabolic modeling pharmacodynamics pharmacokinetics qsp renal tpkpd translational": 1796437091,
 "genentech|catalysts data digital": 1797458972,
@@ -8356,6 +8358,7 @@
 "honeywell|bachelor hse ne oh or s": 1797349039,
 "honeywell|bachelor management materials s": 1796072864,
 "honeywell|bachelors engineer software": 1796073983,
+"honeywell|bachelors sourcing specialist strategic": 1797464075,
 "honeywell|chemical engineering level master s": 1796173909,
 "honeywell|controls masters project": 1796082606,
 "honeywell|cyber global masters security software": 1796773681,
@@ -12047,5 +12050,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1326
+"sweep_n": 1327
 }
