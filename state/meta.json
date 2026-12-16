@@ -5873,7 +5873,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 207,
 "ashby:context": 32,
-"ashby:cursor": 242,
+"ashby:cursor": 244,
 "ashby:lendable": 35,
 "ashby:limble": 53,
 "ashby:parabola-io": 30,
@@ -5977,27 +5977,26 @@
 "workday:visa|wd5|visa_talent_portal": 6
 },
 "fails_v": 2,
-"last_digest": 1797381192,
+"last_digest": 1797390112,
 "last_run": {
-"boards": 4924,
-"duration_s": 378.4,
+"boards": 874,
+"duration_s": 204.3,
 "errors": {
-"0": 16,
-"404": 1,
-"429": 846
+"0": 303,
+"429": 41
 },
 "excluded_citizen_only": 0,
-"failed": 863,
+"failed": 344,
 "immediate": 0,
-"interns": 8457,
-"jobs": 182221,
-"new_alerts": 1,
-"ok": 4061,
-"ran_at": "2026-12-15 21:49 ET",
-"throttled": 862,
-"top_boards": 409,
-"top_ok": 384,
-"tracked_intern_postings": 29034
+"interns": 2138,
+"jobs": 52876,
+"new_alerts": 0,
+"ok": 530,
+"ran_at": "2026-12-15 22:01 ET",
+"throttled": 344,
+"top_boards": 408,
+"top_ok": 382,
+"tracked_intern_postings": 29035
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
