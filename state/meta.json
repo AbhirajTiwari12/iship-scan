@@ -5979,25 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 4921,
-"duration_s": 371.4,
+"boards": 872,
+"duration_s": 189.6,
 "errors": {
-"0": 20,
-"404": 1,
-"429": 806
+"0": 50,
+"429": 257
 },
 "excluded_citizen_only": 0,
-"failed": 827,
-"immediate": 0,
-"interns": 8656,
-"jobs": 183058,
+"failed": 307,
+"immediate": 1,
+"interns": 3319,
+"jobs": 56021,
 "new_alerts": 1,
-"ok": 4094,
-"ran_at": "2026-12-16 05:02 ET",
-"throttled": 826,
+"ok": 565,
+"ran_at": "2026-12-16 05:09 ET",
+"throttled": 307,
 "top_boards": 408,
-"top_ok": 378,
-"tracked_intern_postings": 29281
+"top_ok": 359,
+"tracked_intern_postings": 29282
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6333,6 +6332,7 @@
 "ametek|ai analytics": 1797303892,
 "ametek|ai automation": 1797303892,
 "ametek|ai automation engineering": 1797303892,
+"ametek|electrical engineer": 1797415742,
 "ametek|engineer fpga": 1797303892,
 "ametek|engineering fpga": 1796898152,
 "amgen|affairs graduate obesity regulatory": 1797079073,

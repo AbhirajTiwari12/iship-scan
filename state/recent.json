@@ -96537,5 +96537,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-cranecompany-careers-JR103012",
 "_ts": 1797415368
+},
+{
+"role_title": "Electrical Engineer Intern",
+"company": "AMETEK",
+"posted_at": "2026-12-14 21:53 ET",
+"link": "https://jobs.ametek.com/job/Franklin-Electrical-Engineering-Intern-MA-02038/1458447100/?ats=successfactors",
+"detected_at": "2026-12-16 05:09 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "EE/ECE",
+"location": "Franklin, MA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 76,
+"source": "feed:simplify",
+"id": "fd:simplify:6613e8a2-33a6-4e4a-bf19-d42df748159a",
+"_ts": 1797415742
 }
 ]
