@@ -96575,5 +96575,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:4a82ca79-3125-4628-91d8-78784a6aab29",
 "_ts": 1797439516
+},
+{
+"role_title": "Intern - High School - Des Moines, IA",
+"company": "Berkshire Hathaway Energy",
+"posted_at": "2026-12-16",
+"link": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006226",
+"detected_at": "2026-12-16 11:48 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Des Moines, IA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:fa-essf-saasfaprod1:CX_1:10006226",
+"_ts": 1797439727
+},
+{
+"role_title": "Mechanical Engineering Intern (Summer 2027)",
+"company": "Quantum Space",
+"posted_at": "2026-12-16 11:49 ET",
+"link": "https://job-boards.greenhouse.io/quantumspacellc/jobs/4551277009",
+"detected_at": "2026-12-16 11:48 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Tulsa, OK",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 30,
+"source": "greenhouse",
+"id": "gh:quantumspacellc:4551277009",
+"_ts": 1797439727
 }
 ]

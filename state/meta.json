@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797438780,
 "last_run": {
-"boards": 871,
-"duration_s": 194.9,
+"boards": 4919,
+"duration_s": 356.5,
 "errors": {
-"0": 60,
-"429": 262
+"0": 26,
+"429": 870
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 1,
-"interns": 3339,
-"jobs": 55258,
+"failed": 896,
+"immediate": 0,
+"interns": 8612,
+"jobs": 181833,
 "new_alerts": 2,
-"ok": 549,
-"ran_at": "2026-12-16 11:45 ET",
-"throttled": 322,
+"ok": 4023,
+"ran_at": "2026-12-16 11:48 ET",
+"throttled": 896,
 "top_boards": 408,
-"top_ok": 358,
-"tracked_intern_postings": 29470
+"top_ok": 371,
+"tracked_intern_postings": 29473
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6761,6 +6761,7 @@
 "berkshire hathaway energy|agile delivery": 1797355554,
 "berkshire hathaway energy|clifton engineering ks": 1796326490,
 "berkshire hathaway energy|clifton ks manufacturing technician": 1797358305,
+"berkshire hathaway energy|des high ia moines school": 1797439727,
 "berkshire hathaway energy|ks pipeline sublette technician": 1796056686,
 "berkshire hathaway energy|midlands pipeline technician tx": 1796058348,
 "berkshire hathaway energy|ne palmyra pipeline technician": 1797278357,
@@ -10119,6 +10120,7 @@
 "qualcomm|fy27 hasharon hod integration system": 1796937369,
 "qualitest|ai center data excellence": 1796256397,
 "quality technology services|devops engineering software": 1796305108,
+"quantum space|engineering mechanical": 1797439727,
 "quest analytics|data engineer": 1797262665,
 "quinstreet|analytics graduates marketing performance program undergraduate": 1796868671,
 "r e mason|it opportunity part student time": 1796202102,
@@ -11870,5 +11872,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1298
+"sweep_n": 1299
 }
