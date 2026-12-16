@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Buyer - Intern",
-"company": "nVent",
-"posted_at": "2026-12-02 05:59 ET (first seen)",
-"link": "https://nvent.wd5.myworkdayjobs.com/nVent/job/Prejmer-RO/Buyer---Intern_R23514",
-"detected_at": "2026-12-02 05:59 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Prejmer, RO",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "workday",
-"id": "wd:nvent:nVent:R23514",
-"_ts": 1796209196
-},
-{
 "role_title": "BITS INTERN PUNE 2027",
 "company": "Deutsche Bank",
 "posted_at": "2026-12-02 06:20 ET (first seen)",
@@ -96480,5 +96461,24 @@
 "source": "oracle",
 "id": "or:ejwl:CX:26151819",
 "_ts": 1797417892
+},
+{
+"role_title": "Working Student - AI Enablement (f/m/d)",
+"company": "Focused",
+"posted_at": "2026-12-16 06:10 ET",
+"link": "https://jobs.ashbyhq.com/focused/668e0f59-6814-49e8-b4e1-d838c695d43c",
+"detected_at": "2026-12-16 06:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Darmstadt, DE",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "ashby",
+"id": "ab:focused:668e0f59-6814-49e8-b4e1-d838c695d43c",
+"_ts": 1797420039
 }
 ]

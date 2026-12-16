@@ -5885,7 +5885,7 @@
 "greenhouse:auctane": 55,
 "greenhouse:cribl": 43,
 "greenhouse:drivewealth": 27,
-"greenhouse:hankooktireamericacorp": 47,
+"greenhouse:hankooktireamericacorp": 49,
 "greenhouse:layerzerolabs": 12,
 "greenhouse:lucidbots": 44,
 "greenhouse:qgenda": 34,
@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 872,
-"duration_s": 197.7,
+"boards": 5115,
+"duration_s": 362.2,
 "errors": {
-"0": 48,
-"429": 260
+"404": 1,
+"429": 970
 },
 "excluded_citizen_only": 0,
-"failed": 308,
+"failed": 971,
 "immediate": 0,
-"interns": 3376,
-"jobs": 55884,
-"new_alerts": 0,
-"ok": 564,
-"ran_at": "2026-12-16 05:57 ET",
-"throttled": 308,
+"interns": 8782,
+"jobs": 183814,
+"new_alerts": 1,
+"ok": 4144,
+"ran_at": "2026-12-16 06:20 ET",
+"throttled": 970,
 "top_boards": 408,
-"top_ok": 360,
-"tracked_intern_postings": 29303
+"top_ok": 403,
+"tracked_intern_postings": 29307
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7826,6 +7826,7 @@
 "fluor|engineering part structural time": 1796947619,
 "fmc|agriculture field precision specialist": 1796142476,
 "fnbo|": 1796393550,
+"focused|ai d enablement f m student working": 1797420039,
 "foods|application developer": 1796427284,
 "foods|application developer hybrid onsite": 1796437931,
 "foot locker|automation genai": 1797291452,
@@ -11813,5 +11814,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1274
+"sweep_n": 1276
 }
