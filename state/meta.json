@@ -5978,24 +5978,24 @@
 "fails_v": 2,
 "last_digest": 1797460530,
 "last_run": {
-"boards": 873,
-"duration_s": 206.5,
+"boards": 5114,
+"duration_s": 441.4,
 "errors": {
-"0": 30,
-"429": 241
+"0": 19,
+"429": 989
 },
 "excluded_citizen_only": 0,
-"failed": 271,
-"immediate": 1,
-"interns": 3635,
-"jobs": 57233,
-"new_alerts": 2,
-"ok": 602,
-"ran_at": "2026-12-16 18:23 ET",
-"throttled": 271,
+"failed": 1008,
+"immediate": 2,
+"interns": 8793,
+"jobs": 183573,
+"new_alerts": 4,
+"ok": 4106,
+"ran_at": "2026-12-16 18:26 ET",
+"throttled": 1008,
 "top_boards": 408,
-"top_ok": 386,
-"tracked_intern_postings": 29950
+"top_ok": 379,
+"tracked_intern_postings": 29955
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6503,6 +6503,7 @@
 "asml|ai computational science source virtual": 1796074175,
 "asml|ai devops engineer": 1796839509,
 "asml|ai planning supply": 1797018774,
+"asml|algorithm beam e inspection": 1797463617,
 "asml|algorithm deep learning": 1796832886,
 "asml|alignment competency engineer metrology optical": 1796698850,
 "asml|analysis engineer mechanical": 1797451399,
@@ -7466,6 +7467,7 @@
 "costco|digital payment services": 1797291837,
 "cotiviti|analyst solutions technology temporary": 1796917355,
 "cowboy space|engineering software": 1796840811,
+"cowboy space|launch satellite": 1797463617,
 "cranecompany|engineer software": 1796693761,
 "cranecompany|engineering software": 1796439111,
 "crane|1 engineering part time": 1796159412,
@@ -7824,6 +7826,7 @@
 "figure|automation test": 1797463407,
 "figure|developer productivity": 1797462227,
 "figure|engineer integration systems": 1797275209,
+"figure|middleware": 1797463617,
 "financial technology partners|analyst executions group special": 1796703531,
 "firefly aerospace|assembly integration spacecraft test": 1796664709,
 "firefly aerospace|assurance quality": 1796666885,
@@ -10984,6 +10987,7 @@
 "smartsheet|ai engineering experience software team": 1797027276,
 "smartsheet|ai experiences management product team": 1796693761,
 "smartsheet|analytics operations revenue": 1797318053,
+"smartsheet|create engineering learning onboarding software team": 1797463617,
 "smartsheet|designer product team ux": 1797130887,
 "smartsheet|engineer find software team": 1796697135,
 "smartsheet|engineer management resource software team": 1796945665,
@@ -12043,5 +12047,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1325
+"sweep_n": 1326
 }
