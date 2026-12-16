@@ -5873,7 +5873,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 207,
 "ashby:context": 32,
-"ashby:cursor": 241,
+"ashby:cursor": 242,
 "ashby:lendable": 35,
 "ashby:limble": 53,
 "ashby:parabola-io": 30,
@@ -5979,25 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797381192,
 "last_run": {
-"boards": 876,
-"duration_s": 186.6,
+"boards": 4924,
+"duration_s": 378.4,
 "errors": {
-"0": 37,
+"0": 16,
 "404": 1,
-"429": 273
+"429": 846
 },
 "excluded_citizen_only": 0,
-"failed": 311,
+"failed": 863,
 "immediate": 0,
-"interns": 3182,
-"jobs": 55813,
-"new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-15 21:45 ET",
-"throttled": 310,
+"interns": 8457,
+"jobs": 182221,
+"new_alerts": 1,
+"ok": 4061,
+"ran_at": "2026-12-15 21:49 ET",
+"throttled": 862,
 "top_boards": 409,
-"top_ok": 372,
-"tracked_intern_postings": 29032
+"top_ok": 384,
+"tracked_intern_postings": 29034
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10222,6 +10222,7 @@
 "robert bosch venture capital|assistant hrbp": 1796696603,
 "robert bosch venture capital|at belgium bosch brussels opportunities": 1797243884,
 "robert bosch venture capital|bosch bqms hcp quality": 1796973306,
+"robert bosch venture capital|bosch calibration hcp project": 1797389345,
 "robert bosch venture capital|bosch connected design ebike mandatory products prototyping systems ui ux": 1796133823,
 "robert bosch venture capital|bosch digitization hcp quality": 1797211304,
 "robert bosch venture capital|bosch facility hcp management": 1796697135,
@@ -11750,5 +11751,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1240
+"sweep_n": 1241
 }
