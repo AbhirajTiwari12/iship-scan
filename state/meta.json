@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 218,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 219,
 "ashby:context": 36,
 "ashby:cursor": 244,
 "ashby:lendable": 39,
@@ -5895,7 +5895,7 @@
 "lever:3pillarglobal": 30,
 "lever:gravie": 31,
 "lever:zushealth": 14,
-"oracle:jpmc.fa.oraclecloud.com|CX_1001": 1,
+"oracle:jpmc.fa.oraclecloud.com|CX_1001": 2,
 "rippling:duku-ai": 31,
 "workable:twgai": 48,
 "workday:23andme|wd5|23": 8,
@@ -5980,25 +5980,25 @@
 "last_digest": 1797449430,
 "last_run": {
 "boards": 874,
-"duration_s": 201.8,
+"duration_s": 180.3,
 "errors": {
-"0": 33,
+"0": 45,
 "302": 1,
 "404": 1,
-"429": 259
+"429": 254
 },
-"excluded_citizen_only": 1,
-"failed": 294,
+"excluded_citizen_only": 0,
+"failed": 301,
 "immediate": 1,
-"interns": 3482,
-"jobs": 56534,
-"new_alerts": 4,
-"ok": 580,
-"ran_at": "2026-12-16 14:50 ET",
-"throttled": 292,
+"interns": 3449,
+"jobs": 56258,
+"new_alerts": 2,
+"ok": 573,
+"ran_at": "2026-12-16 14:53 ET",
+"throttled": 299,
 "top_boards": 408,
-"top_ok": 377,
-"tracked_intern_postings": 29626
+"top_ok": 375,
+"tracked_intern_postings": 29630
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8568,6 +8568,7 @@
 "intercontinental exchange|engineering program software": 1796050363,
 "intercontinental exchange|management product program": 1796246746,
 "interdigital|6g d ph ran research": 1796663676,
+"interdigital|researcher wifi wireless": 1797450827,
 "intermountain healthcare|actuarial": 1797352762,
 "intermountain healthcare|analyst data": 1796056686,
 "intermountain healthcare|cook": 1796668283,
@@ -11099,6 +11100,7 @@
 "state of wisconsin investment board|products structured": 1796273164,
 "state street|ai engineering full jan june time": 1796865055,
 "state street|ai enterprise governance management risk state street": 1797266637,
+"state street|alpha state street": 1797450827,
 "state street|america asset management manager north relationship state street": 1796798912,
 "state street|analytics centralized enterprise management modeling operations risk": 1796139070,
 "state street|analytics centralized enterprise management modeling operations risk state street": 1796133823,

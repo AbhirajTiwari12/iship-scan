@@ -1,24 +1,5 @@
 [
 {
-"role_title": "2027 AIMS Biologics Analytical Research & Development Intern",
-"company": "AbbVie",
-"posted_at": "2026-12-02 14:49 ET",
-"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017196804",
-"detected_at": "2026-12-02 14:50 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "Other Eng",
-"location": "North Chicago, IL, US",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 38,
-"source": "smartrecruiters",
-"id": "sr:AbbVie:3743990017196804",
-"_ts": 1796241026
-},
-{
 "role_title": "Mechanical Engineering Intern",
 "company": "AECOM",
 "posted_at": "2026-12-02 14:56 ET",
@@ -96689,5 +96670,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:c4702995-3362-4ae2-8eac-71f250f88369",
 "_ts": 1797450621
+},
+{
+"role_title": "State Street Alpha - Summer Internship 2027",
+"company": "State Street",
+"posted_at": "2026-12-16 14:53 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-statestreet-global-R-802438?s=gh-internships-2027",
+"detected_at": "2026-12-16 14:53 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Boston, Massachusetts",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-statestreet-global-R-802438",
+"_ts": 1797450827
+},
+{
+"role_title": "Intern, WIFI - Wireless Researcher",
+"company": "InterDigital",
+"posted_at": "2026-12-16 14:53 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-interdigital-interdigital-intern-REQ26-1182?s=gh-internships-2027",
+"detected_at": "2026-12-16 14:53 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Melville, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-interdigital-interdigital-intern-REQ26-1182",
+"_ts": 1797450827
 }
 ]
