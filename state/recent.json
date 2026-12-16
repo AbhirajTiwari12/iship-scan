@@ -97107,5 +97107,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249483",
 "_ts": 1797393258
+},
+{
+"role_title": "Franklin Electrical Engineering Intern MA 02038",
+"company": "AMETEK",
+"posted_at": "2026-12-13",
+"link": "https://zapply.jobs/l/d/successfactors-ametek-1458447100?s=gh-internships-2027",
+"detected_at": "2026-12-15 23:22 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "EE/ECE",
+"location": "Franklin, US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 74,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1458447100",
+"_ts": 1797394938
+},
+{
+"role_title": "Franklin Mechanical Engineering Intern MA 02038",
+"company": "AMETEK",
+"posted_at": "2026-12-13",
+"link": "https://zapply.jobs/l/d/successfactors-ametek-1458446800?s=gh-internships-2027",
+"detected_at": "2026-12-15 23:22 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Franklin, US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1458446800",
+"_ts": 1797394938
 }
 ]
