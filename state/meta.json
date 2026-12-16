@@ -5980,24 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797373923,
 "last_run": {
-"boards": 873,
-"duration_s": 193.1,
+"boards": 4921,
+"duration_s": 314.9,
 "errors": {
-"0": 37,
-"429": 268
+"0": 33,
+"429": 855
 },
 "excluded_citizen_only": 0,
-"failed": 305,
+"failed": 888,
 "immediate": 0,
-"interns": 3148,
-"jobs": 55731,
-"new_alerts": 0,
-"ok": 568,
-"ran_at": "2026-12-15 18:53 ET",
-"throttled": 305,
+"interns": 8309,
+"jobs": 181181,
+"new_alerts": 1,
+"ok": 4033,
+"ran_at": "2026-12-15 18:57 ET",
+"throttled": 888,
 "top_boards": 408,
-"top_ok": 385,
-"tracked_intern_postings": 28856
+"top_ok": 364,
+"tracked_intern_postings": 28860
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7318,6 +7318,7 @@
 "coldquanta|engineer mechanical opto": 1797309801,
 "coldquanta|engineering mechanical": 1797309801,
 "coldquanta|engineering software": 1797309801,
+"collaborative robotics|engineer mechanical rising senior": 1797379043,
 "collaborative robotics|platform swe": 1797371650,
 "colliers|rotterdam valuations": 1797235841,
 "colonial pipeline|cyber": 1797267850,
@@ -11675,5 +11676,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1228
+"sweep_n": 1229
 }
