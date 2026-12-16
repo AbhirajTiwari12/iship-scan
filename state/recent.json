@@ -97145,5 +97145,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000167354689",
 "_ts": 1797389345
+},
+{
+"role_title": "Marketing Communications Intern- Local AI Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-15 22:05 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Marketing-Communications-Intern--Local-AI-Summer-2027_JR2030499",
+"detected_at": "2026-12-15 22:05 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "AI/ML",
+"location": "US, CA, Santa Clara",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 104,
+"source": "workday",
+"id": "wd:nvidia:nvidiaexternalcareersite:JR2030499",
+"_ts": 1797390320
 }
 ]
