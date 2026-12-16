@@ -5893,7 +5893,7 @@
 "greenhouse:udemy": 229,
 "greenhouse:xai": 238,
 "lever:3pillarglobal": 30,
-"lever:gravie": 29,
+"lever:gravie": 30,
 "lever:zushealth": 14,
 "rippling:duku-ai": 31,
 "workable:twgai": 44,
@@ -5980,23 +5980,23 @@
 "last_digest": 1797390112,
 "last_run": {
 "boards": 872,
-"duration_s": 205.3,
+"duration_s": 204.8,
 "errors": {
-"0": 45,
-"429": 253
+"0": 51,
+"429": 275
 },
 "excluded_citizen_only": 0,
-"failed": 298,
+"failed": 326,
 "immediate": 0,
-"interns": 3431,
-"jobs": 56351,
+"interns": 3347,
+"jobs": 55228,
 "new_alerts": 1,
-"ok": 574,
-"ran_at": "2026-12-16 05:28 ET",
-"throttled": 298,
+"ok": 546,
+"ran_at": "2026-12-16 05:38 ET",
+"throttled": 326,
 "top_boards": 408,
-"top_ok": 375,
-"tracked_intern_postings": 29293
+"top_ok": 356,
+"tracked_intern_postings": 29297
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9095,6 +9095,7 @@
 "marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
 "marriott|aruba beverage carlton food ritz": 1797101241,
+"marriott|b excelsior f gallia hotel": 1797417481,
 "marriott|b f": 1796134482,
 "marriott|b f service": 1796623228,
 "marriott|b f university": 1796647181,
@@ -11812,5 +11813,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1272
+"sweep_n": 1273
 }
