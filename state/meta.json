@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797454815,
 "last_run": {
-"boards": 872,
-"duration_s": 202.6,
+"boards": 5113,
+"duration_s": 441.7,
 "errors": {
-"0": 63,
-"429": 246
+"0": 16,
+"429": 977
 },
 "excluded_citizen_only": 0,
-"failed": 309,
-"immediate": 0,
-"interns": 3387,
-"jobs": 55196,
-"new_alerts": 3,
-"ok": 563,
-"ran_at": "2026-12-16 16:51 ET",
-"throttled": 309,
+"failed": 993,
+"immediate": 3,
+"interns": 8857,
+"jobs": 183858,
+"new_alerts": 5,
+"ok": 4120,
+"ran_at": "2026-12-16 16:58 ET",
+"throttled": 993,
 "top_boards": 408,
-"top_ok": 376,
-"tracked_intern_postings": 29864
+"top_ok": 380,
+"tracked_intern_postings": 29870
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7660,6 +7660,7 @@
 "eaton|engineer manufacturing quality": 1796759442,
 "eaton|engineering": 1796853458,
 "echodyne|engineering software test": 1797077411,
+"echodyne|manager operations project": 1797458287,
 "ecolab|": 1796049808,
 "ecolab|engineering mining sales technical": 1796331405,
 "ecolab|planning tamheer": 1796279464,
@@ -8155,7 +8156,9 @@
 "general motors|computational continuum development materials research science": 1796862724,
 "general motors|controls engineer manufacturing": 1796862503,
 "general motors|de desarrollo digitales software soluciones y": 1797113931,
+"general motors|defense development lab modeling research simulation": 1797458287,
 "general motors|development magnetic materials research": 1797447169,
+"general motors|development metallurgist physical research steels": 1797458287,
 "general motors|development research safety system": 1796775487,
 "general motors|engineer environmental": 1796770717,
 "general motors|engineer manufacturing quality student": 1796862503,
@@ -9070,6 +9073,7 @@
 "lockheed martin|classified cyber security": 1796951604,
 "lockheed martin|college student technical": 1796168322,
 "lockheed martin|control flight hardware": 1796715815,
+"lockheed martin|cyber engineer software": 1797458287,
 "lockheed martin|cyber security": 1796784083,
 "lockheed martin|data engineer": 1797350029,
 "lockheed martin|design engineer layout pcb": 1796122194,
@@ -11912,7 +11916,7 @@
 "wsp|electrical engineering": 1797442606,
 "wsp|electrical engineering substation": 1796932740,
 "wsp|engineering geotechnical": 1796660044,
-"wsp|engineering mechanical": 1796660044,
+"wsp|engineering mechanical": 1797458287,
 "wsp|engineering resources water": 1797373398,
 "wsp|engineering structural": 1797373398,
 "wsp|engineering traffic": 1796743563,
@@ -12019,5 +12023,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1319
+"sweep_n": 1320
 }
