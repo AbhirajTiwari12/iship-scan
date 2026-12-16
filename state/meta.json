@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797438780,
 "last_run": {
-"boards": 871,
-"duration_s": 214.2,
+"boards": 5112,
+"duration_s": 320.7,
 "errors": {
-"0": 67,
-"429": 271
+"0": 49,
+"429": 1019
 },
 "excluded_citizen_only": 0,
-"failed": 338,
+"failed": 1068,
 "immediate": 0,
-"interns": 3344,
-"jobs": 54830,
-"new_alerts": 1,
-"ok": 533,
-"ran_at": "2026-12-16 11:36 ET",
-"throttled": 338,
+"interns": 8554,
+"jobs": 181734,
+"new_alerts": 3,
+"ok": 4044,
+"ran_at": "2026-12-16 11:39 ET",
+"throttled": 1068,
 "top_boards": 408,
-"top_ok": 348,
-"tracked_intern_postings": 29461
+"top_ok": 351,
+"tracked_intern_postings": 29466
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10734,7 +10734,7 @@
 "shure|data engineering": 1796310701,
 "shure|data global management product": 1797099998,
 "shure|embedded software": 1797099998,
-"sia partners|advisory ai cio consultant data final year": 1796116412,
+"sia partners|advisory ai cio consultant data final year": 1797439192,
 "sia partners|banking consultant final year": 1796117126,
 "sia partners|consultant energy utilities": 1797247380,
 "sia partners|consultant final management year": 1796132735,
@@ -11051,6 +11051,8 @@
 "statestreet|engineer full jan june software time": 1796154138,
 "stbancorp|management product systems": 1796061722,
 "stcu|community engagement": 1796847987,
+"steel dynamics|electrical engineering": 1797439192,
+"steel dynamics|engineering mechanical": 1797439192,
 "stevens capital management|developer": 1796507293,
 "stifel|1919 investment team": 1796149432,
 "stifel|analyst data": 1796852574,
@@ -11866,5 +11868,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1297
+"sweep_n": 1298
 }
