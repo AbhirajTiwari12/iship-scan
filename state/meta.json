@@ -5873,7 +5873,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 207,
 "ashby:context": 32,
-"ashby:cursor": 234,
+"ashby:cursor": 237,
 "ashby:lendable": 35,
 "ashby:limble": 53,
 "ashby:parabola-io": 30,
@@ -5980,24 +5980,24 @@
 "last_digest": 1797381192,
 "last_run": {
 "boards": 876,
-"duration_s": 194.5,
+"duration_s": 190.8,
 "errors": {
-"0": 221,
+"0": 41,
 "404": 1,
-"429": 89
+"429": 262
 },
 "excluded_citizen_only": 0,
-"failed": 311,
+"failed": 304,
 "immediate": 0,
-"interns": 2281,
-"jobs": 53948,
-"new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-15 21:16 ET",
-"throttled": 310,
+"interns": 3201,
+"jobs": 55904,
+"new_alerts": 1,
+"ok": 572,
+"ran_at": "2026-12-15 21:29 ET",
+"throttled": 303,
 "top_boards": 409,
-"top_ok": 390,
-"tracked_intern_postings": 28990
+"top_ok": 375,
+"tracked_intern_postings": 28995
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6021,6 +6021,7 @@
 "abbvie|aims analytical biologics development research": 1796241026,
 "abbvie|aims bioard": 1796173909,
 "abbvie|all chemistry genders medicinal organic technology": 1796974710,
+"abbvie|analysis based bioinformatics llm phd spatial transcriptomics": 1797388169,
 "abbvie|analytical biologics d multiple r teams": 1796254462,
 "abbvie|analytical biologics development research": 1796654503,
 "abbvie|analytical d peptide phd r science": 1796847192,
@@ -11733,5 +11734,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1238
+"sweep_n": 1239
 }

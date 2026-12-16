@@ -96917,5 +96917,24 @@
 "source": "workday",
 "id": "wd:nvidia:NVIDIAExternalCareerSite:JR2031549",
 "_ts": 1797385980
+},
+{
+"role_title": "2027 Bioinformatics Intern - Spatial Transcriptomics & LLM-based Spatial-Analysis (PhD)",
+"company": "AbbVie",
+"posted_at": "2026-12-15 21:28 ET",
+"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017473736",
+"detected_at": "2026-12-15 21:29 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "South San Francisco, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:AbbVie:3743990017473736",
+"_ts": 1797388169
 }
 ]
