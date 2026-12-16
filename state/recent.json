@@ -1,43 +1,5 @@
 [
 {
-"role_title": "HTM - Intern - Mankato",
-"company": "Mayo Clinic",
-"posted_at": "2026-12-02",
-"link": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396761",
-"detected_at": "2026-12-02 15:26 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Mankato, MN, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "oracle",
-"id": "or:fa-euwp-saasfaprod1:CX_1:396761",
-"_ts": 1796243170
-},
-{
-"role_title": "HTM - Intern - Rochester",
-"company": "Mayo Clinic",
-"posted_at": "2026-12-02",
-"link": "https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396753",
-"detected_at": "2026-12-02 15:29 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Rochester, MN, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "oracle",
-"id": "or:fa-euwp-saasfaprod1:CX_1:396753",
-"_ts": 1796243350
-},
-{
 "role_title": "HTM - Intern - La Crosse",
 "company": "Mayo Clinic",
 "posted_at": "2026-12-02",
@@ -96727,5 +96689,24 @@
 "source": "amazon",
 "id": "amzn:10631376",
 "_ts": 1797452416
+},
+{
+"role_title": "Hardware Lab Engineering Intern",
+"company": "Johnson Controls",
+"posted_at": "2026-12-16 15:30 ET (first seen)",
+"link": "https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/Hardware-Lab-Engineering-Intern_WD30287969",
+"detected_at": "2026-12-16 15:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "Glendale-Wisconsin-United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:jci:JCI:WD30287969",
+"_ts": 1797453025
 }
 ]

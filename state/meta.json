@@ -5980,23 +5980,23 @@
 "last_digest": 1797449430,
 "last_run": {
 "boards": 872,
-"duration_s": 200.0,
+"duration_s": 197.8,
 "errors": {
-"0": 304,
-"429": 38
+"0": 306,
+"429": 36
 },
-"excluded_citizen_only": 1,
+"excluded_citizen_only": 0,
 "failed": 342,
 "immediate": 1,
-"interns": 2096,
-"jobs": 52549,
+"interns": 2137,
+"jobs": 52367,
 "new_alerts": 1,
 "ok": 530,
-"ran_at": "2026-12-16 15:20 ET",
+"ran_at": "2026-12-16 15:30 ET",
 "throttled": 342,
 "top_boards": 408,
-"top_ok": 381,
-"tracked_intern_postings": 29690
+"top_ok": 375,
+"tracked_intern_postings": 29694
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8718,6 +8718,7 @@
 "johnson controls|controls tech": 1797344365,
 "johnson controls|digital engineering": 1796318833,
 "johnson controls|engineer software": 1796918817,
+"johnson controls|engineering hardware lab": 1797453025,
 "johnson controls|engineering manufacturing": 1796158872,
 "johnson controls|engineering mechanical": 1796244098,
 "johnson controls|engineering software": 1796923927,
