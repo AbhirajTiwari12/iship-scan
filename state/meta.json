@@ -5895,7 +5895,7 @@
 "lever:3pillarglobal": 30,
 "lever:gravie": 27,
 "lever:zushealth": 14,
-"rippling:duku-ai": 29,
+"rippling:duku-ai": 30,
 "workable:twgai": 44,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
@@ -5980,23 +5980,23 @@
 "last_digest": 1797390112,
 "last_run": {
 "boards": 880,
-"duration_s": 185.9,
+"duration_s": 214.1,
 "errors": {
-"0": 43,
-"429": 265
+"0": 278,
+"429": 72
 },
 "excluded_citizen_only": 0,
-"failed": 308,
-"immediate": 0,
-"interns": 3320,
-"jobs": 56167,
-"new_alerts": 0,
-"ok": 572,
-"ran_at": "2026-12-16 03:29 ET",
-"throttled": 308,
+"failed": 350,
+"immediate": 1,
+"interns": 2130,
+"jobs": 52515,
+"new_alerts": 1,
+"ok": 530,
+"ran_at": "2026-12-16 03:46 ET",
+"throttled": 350,
 "top_boards": 408,
 "top_ok": 382,
-"tracked_intern_postings": 29233
+"tracked_intern_postings": 29235
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8102,7 +8102,7 @@
 "gevernova|leadership management product program": 1797352762,
 "globalfoundries|advanced aug engineering manufacturing mar": 1796974897,
 "globalfoundries|advanced capability engineering fab manufacturing readiness": 1796318496,
-"globalfoundries|advanced dec engineering jul manufacturing": 1796882882,
+"globalfoundries|advanced dec engineering jul manufacturing": 1797410764,
 "globalfoundries|advanced dec engineering manufacturing may": 1796259702,
 "globalfoundries|advanced engineering equipment manufacturing process": 1796392212,
 "globalfoundries|ai software": 1796419611,
@@ -11800,5 +11800,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1264
+"sweep_n": 1265
 }
