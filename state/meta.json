@@ -5979,23 +5979,23 @@
 "last_digest": 1797460530,
 "last_run": {
 "boards": 873,
-"duration_s": 204.5,
+"duration_s": 206.5,
 "errors": {
-"0": 26,
-"429": 259
+"0": 30,
+"429": 241
 },
 "excluded_citizen_only": 0,
-"failed": 285,
-"immediate": 2,
-"interns": 3564,
-"jobs": 56834,
+"failed": 271,
+"immediate": 1,
+"interns": 3635,
+"jobs": 57233,
 "new_alerts": 2,
-"ok": 588,
-"ran_at": "2026-12-16 18:13 ET",
-"throttled": 285,
+"ok": 602,
+"ran_at": "2026-12-16 18:23 ET",
+"throttled": 271,
 "top_boards": 408,
-"top_ok": 384,
-"tracked_intern_postings": 29946
+"top_ok": 386,
+"tracked_intern_postings": 29950
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6997,6 +6997,7 @@
 "bristol myers squibb|binding computational genetics proteins rna splicing": 1796739756,
 "bristol myers squibb|bioanalytical medicine precision sciences translational undergraduate": 1796854286,
 "bristol myers squibb|bioinformatics computational genomics": 1796721506,
+"bristol myers squibb|biology discovery immunology": 1797463407,
 "bristol myers squibb|biology discovery immunology neuroscience": 1796738622,
 "bristol myers squibb|biomarker discovery neuroscience or translational": 1796738622,
 "bristol myers squibb|biomarker informatics neuroscience translational": 1796738622,
@@ -7820,6 +7821,7 @@
 "fieldpulse|it procurement": 1796745916,
 "fightcamp|engineer integration systems": 1797310507,
 "figure ai|engineer integration systems": 1797279652,
+"figure|automation test": 1797463407,
 "figure|developer productivity": 1797462227,
 "figure|engineer integration systems": 1797275209,
 "financial technology partners|analyst executions group special": 1796703531,
