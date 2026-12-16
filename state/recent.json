@@ -96727,5 +96727,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:f73c85c4-ae49-4e55-92aa-1e7465fd69b2",
 "_ts": 1797451399
+},
+{
+"role_title": "F135 EDSI SRI/IEG Summer Intern 2027 - Onsite",
+"company": "RTX",
+"posted_at": "2026-12-16 15:09 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01888022?s=gh-internships-2027",
+"detected_at": "2026-12-16 15:09 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "CT-EAST HARTFORD-ETC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01888022",
+"_ts": 1797451786
+},
+{
+"role_title": "2027 Summer Intern, Tech Incubation & Acceleration",
+"company": "Samsung Research America Internship",
+"posted_at": "2026-12-16 15:09 ET (first seen)",
+"link": "https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8981580002?s=gh-internships-2027",
+"detected_at": "2026-12-16 15:09 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "665 Clyde Avenue, Mountain...",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/greenhouse-samsungresearchamericainternship-8981580002",
+"_ts": 1797451786
 }
 ]
