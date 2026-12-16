@@ -5980,23 +5980,23 @@
 "last_digest": 1797422748,
 "last_run": {
 "boards": 874,
-"duration_s": 187.1,
+"duration_s": 191.8,
 "errors": {
-"0": 43,
+"0": 45,
 "429": 256
 },
 "excluded_citizen_only": 0,
-"failed": 299,
+"failed": 301,
 "immediate": 0,
-"interns": 3405,
-"jobs": 56379,
-"new_alerts": 0,
-"ok": 575,
-"ran_at": "2026-12-16 07:05 ET",
-"throttled": 299,
+"interns": 3475,
+"jobs": 56206,
+"new_alerts": 1,
+"ok": 573,
+"ran_at": "2026-12-16 07:15 ET",
+"throttled": 301,
 "top_boards": 408,
-"top_ok": 377,
-"tracked_intern_postings": 29329
+"top_ok": 372,
+"tracked_intern_postings": 29330
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8324,6 +8324,7 @@
 "hubinternational|security vulnerability": 1796305108,
 "hub|hub international program": 1796331585,
 "hucks|b it m office student": 1796586270,
+"hud|engineer research": 1797423342,
 "humanscale|design electrical engineer": 1796693761,
 "humanscale|design electrical engineering": 1796662982,
 "humble robotics|autonomy data engineer": 1796936602,
