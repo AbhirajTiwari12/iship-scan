@@ -5980,23 +5980,23 @@
 "last_digest": 1797390112,
 "last_run": {
 "boards": 872,
-"duration_s": 204.8,
+"duration_s": 216.6,
 "errors": {
-"0": 51,
-"429": 275
+"0": 57,
+"429": 267
 },
 "excluded_citizen_only": 0,
-"failed": 326,
+"failed": 324,
 "immediate": 0,
-"interns": 3347,
-"jobs": 55228,
+"interns": 3350,
+"jobs": 55380,
 "new_alerts": 1,
-"ok": 546,
-"ran_at": "2026-12-16 05:38 ET",
-"throttled": 326,
+"ok": 548,
+"ran_at": "2026-12-16 05:44 ET",
+"throttled": 324,
 "top_boards": 408,
-"top_ok": 356,
-"tracked_intern_postings": 29297
+"top_ok": 353,
+"tracked_intern_postings": 29300
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9110,7 +9110,7 @@
 "marriott|housekeeping": 1797312228,
 "marriott|kitchen": 1796643876,
 "marriott|progressive university": 1796153599,
-"marriott|university": 1797342037,
+"marriott|university": 1797417892,
 "marshberry|analyst data": 1796085251,
 "mars|category development strategic": 1796407709,
 "mars|development mars research snacking": 1796761192,

@@ -96461,5 +96461,24 @@
 "source": "oracle",
 "id": "or:ejwl:CX:26163499",
 "_ts": 1797417481
+},
+{
+"role_title": "University Intern",
+"company": "Marriott International",
+"posted_at": "2026-12-16",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26151819",
+"detected_at": "2026-12-16 05:44 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Sharjah, United Arab Emirates",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:ejwl:CX:26151819",
+"_ts": 1797417892
 }
 ]
