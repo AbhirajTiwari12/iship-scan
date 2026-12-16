@@ -5979,24 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797454815,
 "last_run": {
-"boards": 872,
-"duration_s": 178.8,
+"boards": 4920,
+"duration_s": 368.3,
 "errors": {
-"0": 51,
-"429": 254
+"0": 18,
+"429": 859
 },
 "excluded_citizen_only": 0,
-"failed": 305,
+"failed": 877,
 "immediate": 0,
-"interns": 3500,
-"jobs": 56048,
-"new_alerts": 0,
-"ok": 567,
-"ran_at": "2026-12-16 16:07 ET",
-"throttled": 305,
+"interns": 8774,
+"jobs": 182394,
+"new_alerts": 1,
+"ok": 4043,
+"ran_at": "2026-12-16 16:10 ET",
+"throttled": 877,
 "top_boards": 408,
-"top_ok": 373,
-"tracked_intern_postings": 29810
+"top_ok": 382,
+"tracked_intern_postings": 29813
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10930,6 +10930,7 @@
 "skyworks|circuit design frequency integrated radio": 1797031911,
 "skyworks|engineer test": 1796554997,
 "skyworks|modeling systems": 1796861099,
+"slack|phd research slack": 1797455424,
 "smartsheet job ads|agent engineering software": 1796850738,
 "smartsheet job ads|ai engineering experience software team": 1797019907,
 "smartsheet job ads|ai experiences management product team": 1796693761,
@@ -12001,5 +12002,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1316
+"sweep_n": 1317
 }
