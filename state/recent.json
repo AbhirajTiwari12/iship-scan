@@ -97088,5 +97088,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1458446800",
 "_ts": 1797394938
+},
+{
+"role_title": "Field Services Intern",
+"company": "WSP",
+"posted_at": "2026-12-16",
+"link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-25029",
+"detected_at": "2026-12-15 23:44 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Lancaster, PA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:emit:CX_2001:TRCR_2026-25029",
+"_ts": 1797396271
 }
 ]

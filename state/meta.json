@@ -5883,14 +5883,14 @@
 "greenhouse:amca": 38,
 "greenhouse:apolloio": 55,
 "greenhouse:auctane": 51,
-"greenhouse:cribl": 42,
+"greenhouse:cribl": 43,
 "greenhouse:drivewealth": 27,
 "greenhouse:hankooktireamericacorp": 47,
 "greenhouse:layerzerolabs": 8,
 "greenhouse:lucidbots": 44,
 "greenhouse:qgenda": 34,
 "greenhouse:shein": 60,
-"greenhouse:udemy": 225,
+"greenhouse:udemy": 226,
 "greenhouse:xai": 238,
 "lever:3pillarglobal": 30,
 "lever:gravie": 27,
@@ -5979,25 +5979,24 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 875,
-"duration_s": 192.5,
+"boards": 4924,
+"duration_s": 328.8,
 "errors": {
-"0": 49,
-"404": 1,
-"429": 260
+"404": 2,
+"429": 821
 },
 "excluded_citizen_only": 0,
-"failed": 310,
+"failed": 823,
 "immediate": 0,
-"interns": 3175,
-"jobs": 55586,
-"new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-15 23:41 ET",
-"throttled": 309,
+"interns": 8696,
+"jobs": 183751,
+"new_alerts": 1,
+"ok": 4101,
+"ran_at": "2026-12-15 23:44 ET",
+"throttled": 821,
 "top_boards": 409,
-"top_ok": 368,
-"tracked_intern_postings": 29085
+"top_ok": 403,
+"tracked_intern_postings": 29089
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11662,6 +11661,7 @@
 "wsp|engineering traffic": 1796743563,
 "wsp|environmental": 1797368227,
 "wsp|environmental planning": 1796757276,
+"wsp|field services": 1797396271,
 "wsp|gis": 1797303892,
 "wtw|actuarial careers dallas delivery early group tx": 1796244098,
 "wtw|actuarial careers delivery detroit early group mi": 1796244098,
@@ -11761,5 +11761,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1248
+"sweep_n": 1249
 }
