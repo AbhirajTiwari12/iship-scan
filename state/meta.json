@@ -5919,7 +5919,7 @@
 "workday:gdit|wd5|external_career_site": 15,
 "workday:geico|wd1|External": 6,
 "workday:gensler|wd1|genslercareers": 6,
-"workday:gen|wd1|careers": 24,
+"workday:gen|wd1|careers": 25,
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 13,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
@@ -5977,27 +5977,27 @@
 "workday:visa|wd5|visa_talent_portal": 6
 },
 "fails_v": 2,
-"last_digest": 1797422748,
+"last_digest": 1797427927,
 "last_run": {
-"boards": 4924,
-"duration_s": 372.4,
+"boards": 874,
+"duration_s": 202.7,
 "errors": {
-"0": 28,
+"0": 54,
 "403": 1,
-"429": 829
+"429": 258
 },
 "excluded_citizen_only": 0,
-"failed": 858,
+"failed": 313,
 "immediate": 0,
-"interns": 8611,
-"jobs": 182676,
-"new_alerts": 1,
-"ok": 4066,
-"ran_at": "2026-12-16 08:25 ET",
-"throttled": 857,
+"interns": 3426,
+"jobs": 55871,
+"new_alerts": 0,
+"ok": 561,
+"ran_at": "2026-12-16 08:32 ET",
+"throttled": 312,
 "top_boards": 408,
-"top_ok": 372,
-"tracked_intern_postings": 29341
+"top_ok": 367,
+"tracked_intern_postings": 29343
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
