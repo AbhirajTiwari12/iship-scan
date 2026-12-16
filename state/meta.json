@@ -5871,11 +5871,11 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 216,
-"ashby:context": 35,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 217,
+"ashby:context": 36,
 "ashby:cursor": 244,
 "ashby:lendable": 39,
-"ashby:limble": 56,
+"ashby:limble": 57,
 "ashby:parabola-io": 34,
 "ashby:the-robotics-company": 52,
 "greenhouse:60decibelsinc": 10,
@@ -5978,25 +5978,25 @@
 "fails_v": 2,
 "last_digest": 1797449430,
 "last_run": {
-"boards": 874,
-"duration_s": 198.7,
+"boards": 4924,
+"duration_s": 378.7,
 "errors": {
-"0": 52,
-"404": 1,
-"429": 271
+"0": 16,
+"404": 3,
+"429": 816
 },
 "excluded_citizen_only": 0,
-"failed": 324,
+"failed": 835,
 "immediate": 0,
-"interns": 3376,
-"jobs": 55308,
-"new_alerts": 0,
-"ok": 550,
-"ran_at": "2026-12-16 14:40 ET",
-"throttled": 323,
+"interns": 8693,
+"jobs": 182689,
+"new_alerts": 2,
+"ok": 4089,
+"ran_at": "2026-12-16 14:43 ET",
+"throttled": 832,
 "top_boards": 408,
-"top_ok": 362,
-"tracked_intern_postings": 29612
+"top_ok": 381,
+"tracked_intern_postings": 29618
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10440,6 +10440,7 @@
 "roche|development engineer systems": 1797350851,
 "roche|development hardware systems": 1796319013,
 "roche|digital excellence oe s": 1796292100,
+"roche|digital pathology": 1797450239,
 "roche|en field installation on programa roche specialist technician": 1797344003,
 "roche|engineering process": 1796860212,
 "roche|engineering site support technical": 1796922407,
@@ -10479,6 +10480,7 @@
 "rockwell automation|engineering": 1796926745,
 "rockwell automation|engineering hardware motion power": 1796063363,
 "rockwellautomation|dec embedded engineer jun software": 1796549136,
+"rockwool|assistant excellence group operational student": 1797450239,
 "rockwool|engineering": 1796754434,
 "rodriguez services|2026111440 engineer full r software stack": 1797324056,
 "rodriguez services|engineer full jr2026111440 software stack": 1797217009,
@@ -11927,5 +11929,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1310
+"sweep_n": 1311
 }
