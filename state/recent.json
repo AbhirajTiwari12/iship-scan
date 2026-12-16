@@ -96404,5 +96404,43 @@
 "source": "icims",
 "id": "ic:careers-cecinc:7283",
 "_ts": 1797425065
+},
+{
+"role_title": "Transportation Engineering Intern",
+"company": "Parsons",
+"posted_at": "2026-12-16 08:02 ET (first seen)",
+"link": "https://parsons.wd5.myworkdayjobs.com/Search/job/US---CA-San-Diego/Transportation-Engineering-Intern_R189678",
+"detected_at": "2026-12-16 08:02 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Other Eng",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 52,
+"source": "workday",
+"id": "wd:parsons:Search:US - CA, San Diego",
+"_ts": 1797426127
+},
+{
+"role_title": "Test Engineer Intern - Electrical Test",
+"company": "Crane Co.",
+"posted_at": "2026-12-15 19:00 ET",
+"link": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012",
+"detected_at": "2026-12-16 08:02 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "Burbank, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:b7b883ca-ced4-4511-b84b-fcafbe262aab",
+"_ts": 1797426127
 }
 ]
