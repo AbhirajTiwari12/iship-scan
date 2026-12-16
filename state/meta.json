@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797390112,
 "last_run": {
-"boards": 874,
-"duration_s": 211.9,
+"boards": 5115,
+"duration_s": 342.6,
 "errors": {
-"0": 248,
-"429": 97
+"0": 10,
+"429": 1007,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 345,
-"immediate": 1,
-"interns": 2235,
-"jobs": 52732,
-"new_alerts": 1,
-"ok": 529,
-"ran_at": "2026-12-15 22:05 ET",
-"throttled": 345,
+"failed": 1018,
+"immediate": 2,
+"interns": 8488,
+"jobs": 182740,
+"new_alerts": 3,
+"ok": 4097,
+"ran_at": "2026-12-15 22:08 ET",
+"throttled": 1018,
 "top_boards": 408,
-"top_ok": 381,
-"tracked_intern_postings": 29036
+"top_ok": 393,
+"tracked_intern_postings": 29052
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7995,6 +7996,7 @@
 "generac|ai engineering": 1796755377,
 "generac|consumer coordinator experience program": 1797267850,
 "generac|development operations training": 1797345546,
+"generac|engineering": 1797390536,
 "generac|engineering operations": 1797019120,
 "generac|sourcing": 1797267850,
 "general atlantic|analyst class wavebreak": 1796073584,
@@ -9682,7 +9684,7 @@
 "nvidia|agentic automation management program technical tools workflows": 1797016253,
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
-"nvidia|ai communications local marketing": 1797390320,
+"nvidia|ai communications local marketing": 1797390536,
 "nvidia|ai content creation gaming management mba pc product": 1796747394,
 "nvidia|ai developer performance soc technology": 1796305887,
 "nvidia|ai developer physical relations": 1797376479,
@@ -11125,6 +11127,7 @@
 "thermo fisher scientific|development research": 1796662982,
 "thermo fisher scientific|development research sr": 1796853458,
 "thermo fisher scientific|development software": 1795995503,
+"thermo fisher scientific|engineering manufacturing": 1797390536,
 "think academy education|recruiting": 1796949989,
 "thomas jefferson university|cybersecurity": 1797217009,
 "thomson reuters|applied research": 1796133823,
@@ -11751,5 +11754,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1241
+"sweep_n": 1242
 }
