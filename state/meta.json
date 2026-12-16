@@ -5980,23 +5980,23 @@
 "last_digest": 1797449430,
 "last_run": {
 "boards": 872,
-"duration_s": 203.1,
+"duration_s": 189.4,
 "errors": {
-"0": 161,
-"429": 133
+"0": 50,
+"429": 266
 },
 "excluded_citizen_only": 0,
-"failed": 294,
+"failed": 316,
 "immediate": 1,
-"interns": 3429,
-"jobs": 56411,
+"interns": 3433,
+"jobs": 55750,
 "new_alerts": 2,
-"ok": 578,
-"ran_at": "2026-12-16 15:46 ET",
-"throttled": 294,
+"ok": 556,
+"ran_at": "2026-12-16 15:50 ET",
+"throttled": 316,
 "top_boards": 408,
-"top_ok": 382,
-"tracked_intern_postings": 29735
+"top_ok": 363,
+"tracked_intern_postings": 29738
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6052,6 +6052,7 @@
 "abb|ai engineering erp": 1796147418,
 "abb|analytics data finance": 1796405066,
 "abb|application engineering": 1796058348,
+"abb|challenge lean manufacturing": 1797454213,
 "abb|challenge lean richmond va": 1797271449,
 "abb|common infrastructure is": 1796063947,
 "abb|computer engineering": 1796934045,
@@ -10648,6 +10649,7 @@
 "salesforce|devops engineer government security": 1796921283,
 "salesforce|engineer software": 1797245099,
 "salesforce|innovation q2c": 1796910171,
+"salesforce|phd research slack": 1797454213,
 "sallie mae|analytics": 1796056506,
 "sallie mae|college lending management product student": 1796830711,
 "sallie mae|engineering software": 1796088915,

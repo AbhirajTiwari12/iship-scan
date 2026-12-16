@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Opto-Electronic Subsystems Summer Intern",
-"company": "Nokia",
-"posted_at": "2026-12-02",
-"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42179",
-"detected_at": "2026-12-02 15:46 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "EE/ECE",
-"location": "United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 82,
-"source": "oracle",
-"id": "or:fa-evmr-saasfaprod1:CX_1:42179",
-"_ts": 1796244417
-},
-{
 "role_title": "J&J Manufacturing Co-op Spring 2027",
 "company": "Johnson & Johnson",
 "posted_at": "2026-12-02 15:58 ET (first seen)",
@@ -96670,5 +96651,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-259416",
 "_ts": 1797454006
+},
+{
+"role_title": "Lean Challenge Manufacturing Intern - Summer 2027",
+"company": "ABB",
+"posted_at": "2026-12-16 15:50 ET (first seen)",
+"link": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Selmer-Tennessee-USA/Lean-Challenge-Manufacturing-Intern---Summer-2027_JR00056233-1",
+"detected_at": "2026-12-16 15:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "Selmer, Tennessee, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "workday",
+"id": "wd:abb:external_career_page:JR00056233",
+"_ts": 1797454213
+},
+{
+"role_title": "Summer 2027 Intern - Slack Research, PhD",
+"company": "Salesforce",
+"posted_at": "2026-12-16 15:50 ET (first seen)",
+"link": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--PhD_JR371622",
+"detected_at": "2026-12-16 15:50 ET",
+"priority": "DIGEST",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "California - San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 64,
+"source": "workday",
+"id": "wd:salesforce:Futureforce_Internships:JR371622",
+"_ts": 1797454213
 }
 ]
