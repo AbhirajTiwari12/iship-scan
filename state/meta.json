@@ -5879,7 +5879,7 @@
 "ashby:parabola-io": 34,
 "ashby:the-robotics-company": 52,
 "greenhouse:60decibelsinc": 10,
-"greenhouse:abnormalsecurity": 51,
+"greenhouse:abnormalsecurity": 52,
 "greenhouse:amca": 43,
 "greenhouse:apolloio": 55,
 "greenhouse:auctane": 55,
@@ -5979,25 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797449430,
 "last_run": {
-"boards": 5114,
-"duration_s": 400.1,
+"boards": 4921,
+"duration_s": 357.0,
 "errors": {
-"0": 14,
+"0": 26,
 "404": 1,
-"429": 997
+"429": 825
 },
 "excluded_citizen_only": 0,
-"failed": 1012,
-"immediate": 3,
-"interns": 8681,
-"jobs": 183410,
-"new_alerts": 11,
-"ok": 4102,
-"ran_at": "2026-12-16 15:33 ET",
-"throttled": 1011,
+"failed": 852,
+"immediate": 0,
+"interns": 8671,
+"jobs": 182574,
+"new_alerts": 3,
+"ok": 4069,
+"ran_at": "2026-12-16 15:40 ET",
+"throttled": 851,
 "top_boards": 408,
-"top_ok": 388,
-"tracked_intern_postings": 29720
+"top_ok": 371,
+"tracked_intern_postings": 29730
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8008,6 +8008,7 @@
 "gelber|graduation infrastructure part school time year": 1796414405,
 "genentech|": 1797441465,
 "genentech|agentic ai aibt cscoe discovery drug": 1797271449,
+"genentech|agentic ai digital pathology": 1797453646,
 "genentech|agentic ai discovery drug": 1796946239,
 "genentech|agents design prescient reasoning scientific": 1797001391,
 "genentech|agents reasoning scientific": 1797004886,
@@ -8053,6 +8054,7 @@
 "genentech|discovery molecule pharmaceutics synthetic": 1796285946,
 "genentech|hillsboro operations technical": 1797449647,
 "genentech|imaging translational": 1797441465,
+"genentech|medicine ophthalmology translational": 1797453646,
 "genentech|medicine translational": 1796084464,
 "genentech|modeling pharmacodynamics pharmacokinetics qsp tpkpd translational": 1796439466,
 "genentech|molecule pharmaceutics synthesis": 1797354960,
@@ -11716,6 +11718,7 @@
 "voya financial|finance strategy technology": 1796319013,
 "vt industries|qa software": 1797019907,
 "vulcan elements|analysis engineering materials": 1797453227,
+"vulcan elements|design instructional": 1797453646,
 "vulcan elements|graduate metallization": 1797451399,
 "vulcan elements|materials process": 1797453227,
 "w j deutsch and sons|cybersecurity": 1796415094,
@@ -11963,5 +11966,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1314
+"sweep_n": 1315
 }
