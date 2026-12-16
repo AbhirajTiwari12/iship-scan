@@ -5980,23 +5980,23 @@
 "last_digest": 1797390112,
 "last_run": {
 "boards": 874,
-"duration_s": 201.9,
+"duration_s": 202.0,
 "errors": {
-"0": 54,
-"429": 276
+"0": 48,
+"429": 268
 },
 "excluded_citizen_only": 0,
-"failed": 330,
-"immediate": 0,
-"interns": 3153,
-"jobs": 55049,
-"new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-15 22:45 ET",
-"throttled": 330,
+"failed": 316,
+"immediate": 1,
+"interns": 3131,
+"jobs": 55485,
+"new_alerts": 1,
+"ok": 558,
+"ran_at": "2026-12-15 22:54 ET",
+"throttled": 316,
 "top_boards": 408,
-"top_ok": 360,
-"tracked_intern_postings": 29076
+"top_ok": 368,
+"tracked_intern_postings": 29077
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9612,6 +9612,7 @@
 "northrop grumman|ca electrical engineer mcclellan": 1797266637,
 "northrop grumman|ca engineer environmental health safety sunnyvale": 1796705501,
 "northrop grumman|ca engineer goleta manufacturing": 1796079268,
+"northrop grumman|ca engineer hills mechanical woodland": 1797393258,
 "northrop grumman|chantilly engineer software va": 1797000433,
 "northrop grumman|charlottesville engineer environmental health safety va": 1796143742,
 "northrop grumman|computer systems": 1796049988,
@@ -11757,5 +11758,5 @@
 "zynga|ai production": 1796324584,
 "|engineer": 1796859104
 },
-"sweep_n": 1244
+"sweep_n": 1245
 }
