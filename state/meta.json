@@ -5977,26 +5977,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1797449430,
+"last_digest": 1797454815,
 "last_run": {
-"boards": 872,
-"duration_s": 207.0,
+"boards": 5113,
+"duration_s": 410.8,
 "errors": {
-"0": 65,
-"429": 255
+"0": 31,
+"429": 989
 },
-"excluded_citizen_only": 1,
-"failed": 320,
+"excluded_citizen_only": 0,
+"failed": 1020,
 "immediate": 1,
-"interns": 3329,
-"jobs": 54745,
-"new_alerts": 23,
-"ok": 552,
-"ran_at": "2026-12-16 15:53 ET",
-"throttled": 320,
+"interns": 8718,
+"jobs": 183012,
+"new_alerts": 9,
+"ok": 4093,
+"ran_at": "2026-12-16 16:00 ET",
+"throttled": 1020,
 "top_boards": 408,
-"top_ok": 372,
-"tracked_intern_postings": 29785
+"top_ok": 369,
+"tracked_intern_postings": 29805
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6322,6 +6322,7 @@
 "american institutes for research|apprenticeship assistance based consultant learning technical work": 1797006133,
 "american university|assistant data oma program student": 1796832070,
 "americo were in this for life|cybersecurity": 1796586270,
+"amerisourcebergen|development it software": 1797454815,
 "ames construction|civil construction heavy program": 1797268503,
 "ames construction|engineering": 1796415094,
 "ametek|02038 electrical engineering franklin ma": 1797394938,
@@ -6514,6 +6515,7 @@
 "asml|chain engineer industrial supply": 1797358305,
 "asml|competency engineer g2m mechanical": 1796701459,
 "asml|competency engineer mechatronics test": 1796694924,
+"asml|computer data science vision": 1797454815,
 "asml|computing engineer high performance": 1796926177,
 "asml|connectivity design development electrical electronics engineering": 1796398971,
 "asml|cs duv engineer field service": 1797222686,
@@ -7578,6 +7580,7 @@
 "dewberry|civil engineering site": 1796072381,
 "dewberry|engineering wastewater water": 1796693761,
 "dewberry|survey": 1797432783,
+"dewberry|surveying": 1797454815,
 "dexcom|early interest": 1796849811,
 "diablo tools|ai automation creative diablo tools": 1796202102,
 "diablo tools|ai automation design diablo digital tools": 1796202102,
@@ -8252,6 +8255,7 @@
 "haskell|architecture landscape": 1796867566,
 "hcsc|analyst careers downers early grove systems": 1797267850,
 "healthcare|data science solventum": 1796693761,
+"healthcorps|education health teen": 1797454815,
 "hearst|delish editorial temporary": 1796759442,
 "hearst|news": 1796757276,
 "hearst|wisn": 1796936077,
@@ -10300,6 +10304,7 @@
 "rehlko|factory smart": 1796405901,
 "reingold|december design ui ux": 1796867566,
 "relex solutions|analyst technical": 1796386372,
+"reliance matrix|engineering software": 1797454815,
 "renesas electronics|analog design": 1796693761,
 "renesas electronics|analysis engineering failure": 1796846760,
 "renesas electronics|applications engineer field": 1797002355,
@@ -11509,7 +11514,7 @@
 "tsys|cyber security": 1796867566,
 "ttm technologies|chemical engineer": 1797215277,
 "ttm technologies|engineering mechanical": 1797215277,
-"turner and townsend|advisory": 1797440872,
+"turner and townsend|advisory": 1797454815,
 "turtle and hughes|data services": 1796415094,
 "twenty six defense|electrical engineer": 1797421089,
 "twin labs|core engineer platform research": 1796256397,
@@ -11745,6 +11750,9 @@
 "vt industries|qa software": 1797019907,
 "vulcan elements|analysis engineering materials": 1797453227,
 "vulcan elements|design instructional": 1797453646,
+"vulcan elements|engineering": 1797454815,
+"vulcan elements|engineering hmi scada": 1797454815,
+"vulcan elements|environmental health safety": 1797454815,
 "vulcan elements|graduate metallization": 1797451399,
 "vulcan elements|materials process": 1797453227,
 "w j deutsch and sons|cybersecurity": 1796415094,
@@ -11993,5 +12001,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1315
+"sweep_n": 1316
 }
