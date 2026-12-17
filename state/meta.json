@@ -5899,8 +5899,8 @@
 "lever:zushealth": 18,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 35,
-"workable:coldquanta": 8,
-"workable:twgai": 50,
+"workable:coldquanta": 9,
+"workable:twgai": 51,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
 "workday:allstate|wd5|sourcing_event": 6,
@@ -5997,24 +5997,25 @@
 "fails_v": 2,
 "last_digest": 1797508855,
 "last_run": {
-"boards": 858,
-"duration_s": 215.0,
+"boards": 4906,
+"duration_s": 403.4,
 "errors": {
-"0": 68,
-"429": 282
+"0": 25,
+"404": 2,
+"429": 888
 },
 "excluded_citizen_only": 0,
-"failed": 350,
-"immediate": 0,
-"interns": 3452,
-"jobs": 54227,
-"new_alerts": 1,
-"ok": 508,
-"ran_at": "2026-12-17 07:29 ET",
-"throttled": 350,
+"failed": 915,
+"immediate": 1,
+"interns": 8672,
+"jobs": 181148,
+"new_alerts": 4,
+"ok": 3991,
+"ran_at": "2026-12-17 07:33 ET",
+"throttled": 913,
 "top_boards": 398,
-"top_ok": 336,
-"tracked_intern_postings": 30320
+"top_ok": 364,
+"tracked_intern_postings": 30325
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6410,6 +6411,7 @@
 "analog devices|design pcb": 1796693761,
 "analog devices|development engineering process": 1796918203,
 "analog devices|engineering manufacturing test": 1796848501,
+"analog devices|engineering mechanical": 1797510814,
 "analog devices|engineering test": 1796659408,
 "analysis|boston data date master s science start": 1796415094,
 "analysis|data science": 1796265476,
@@ -8867,7 +8869,8 @@
 "kaiser permanente|level master s student temp": 1796774741,
 "kbra|modeling ny quantitative": 1796963518,
 "kearney and|group technology": 1796054615,
-"keenfinity|assistant buyer div f m strategic": 1797416546,
+"keenfinity|assistant buyer div f m strategic": 1797510814,
+"keenfinity|buyer div f m strategic": 1797510814,
 "keenfinity|controlling group": 1796206503,
 "kehe distributors|analytics merchandising": 1797217009,
 "kenco management services|": 1796693761,
@@ -10847,6 +10850,7 @@
 "sanofi|4 communication digital events months": 1797004886,
 "sanofi|6 ai content creation months": 1797263446,
 "sanofi|6 ai content data months science": 1796828074,
+"sanofi|6 biomarker data months sciences": 1797510814,
 "sanofi|6 data engineer ia months": 1796913916,
 "sanofi|6 development months mrna process": 1797004886,
 "sanofi|6 diseases months pharmacovigilance rare": 1796395612,
@@ -12168,5 +12172,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1380
+"sweep_n": 1381
 }
