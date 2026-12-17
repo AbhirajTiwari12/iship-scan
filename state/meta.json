@@ -5997,25 +5997,24 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 5096,
-"duration_s": 331.2,
+"boards": 856,
+"duration_s": 185.5,
 "errors": {
-"0": 31,
-"404": 1,
-"429": 1012
+"0": 42,
+"429": 261
 },
 "excluded_citizen_only": 0,
-"failed": 1044,
+"failed": 303,
 "immediate": 0,
-"interns": 8640,
-"jobs": 181515,
+"interns": 3535,
+"jobs": 55780,
 "new_alerts": 1,
-"ok": 4052,
-"ran_at": "2026-12-17 05:30 ET",
-"throttled": 1043,
+"ok": 553,
+"ran_at": "2026-12-17 05:35 ET",
+"throttled": 303,
 "top_boards": 398,
-"top_ok": 356,
-"tracked_intern_postings": 30263
+"top_ok": 364,
+"tracked_intern_postings": 30265
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8301,6 +8300,7 @@
 "great american insurance|hosting it": 1796058959,
 "green bay packaging careers|design engineer structural": 1797130887,
 "greenlancer energy|engineer software": 1796860212,
+"greenlancer|engineer software": 1797503739,
 "grimshaw architects|architectural": 1797400163,
 "grow financial federal credit union|analyst systems": 1796693761,
 "grvty|ai scientist": 1796668891,

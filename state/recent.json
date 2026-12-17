@@ -95739,5 +95739,24 @@
 "source": "smartrecruiters",
 "id": "sr:Wavestone1:744000167636264",
 "_ts": 1797503404
+},
+{
+"role_title": "Software Engineer Intern - Summer 2027 Internship",
+"company": "GreenLancer",
+"posted_at": "2026-12-17 05:21 ET",
+"link": "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc",
+"detected_at": "2026-12-17 05:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Detroit, MI",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:be6d6df3-6aff-4361-abb0-d7524155295d",
+"_ts": 1797503739
 }
 ]
