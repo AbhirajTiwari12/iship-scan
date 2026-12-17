@@ -94846,5 +94846,24 @@
 "source": "workday",
 "id": "wd:ms:private:JR047831",
 "_ts": 1797516505
+},
+{
+"role_title": "(USA) Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-17 09:18 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-MA-NORTH-OXFORD-02012-WM-SUPERCENTER/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2739290",
+"detected_at": "2026-12-17 09:18 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "(USA) MA NORTH OXFORD 02012 WM SUPERCENTER",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2739290",
+"_ts": 1797517093
 }
 ]
