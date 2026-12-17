@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Wi-Fi Research Co-op",
-"company": "Nokia",
-"posted_at": "2026-12-03",
-"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41022",
-"detected_at": "2026-12-02 21:10 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "Other Eng",
-"location": "United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 74,
-"source": "oracle",
-"id": "or:fa-evmr-saasfaprod1:CX_1:41022",
-"_ts": 1796263830
-},
-{
 "role_title": "ECC Design Engineering Intern",
 "company": "SK hynix memory solutions America Inc.",
 "posted_at": "2026-12-02 19:52 ET",
@@ -96480,5 +96461,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/ashby-antares-08f923d7-9989-4e4e-8e45-81dbfb95e483",
 "_ts": 1797473100
+},
+{
+"role_title": "2027 Future Talent Program - Global Security & Aviation Group Advocacy & Awareness - Intern",
+"company": "Merck & Co.",
+"posted_at": "2026-12-16 21:11 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-msd-searchjobs-R431524?s=gh-internships-2027",
+"detected_at": "2026-12-16 21:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "USA - New Jersey - Rahway",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-msd-searchjobs-R431524",
+"_ts": 1797473496
+},
+{
+"role_title": "2027 Future Talent Program - Global Security and Enterprise Resilience - Intern",
+"company": "Merck & Co.",
+"posted_at": "2026-12-16 21:11 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-msd-searchjobs-R431528?s=gh-internships-2027",
+"detected_at": "2026-12-16 21:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "USA - New Jersey - Rahway",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-msd-searchjobs-R431528",
+"_ts": 1797473496
 }
 ]
