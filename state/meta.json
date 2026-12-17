@@ -5883,7 +5883,7 @@
 "greenhouse:abnormalsecurity": 52,
 "greenhouse:amca": 47,
 "greenhouse:apolloio": 60,
-"greenhouse:auctane": 58,
+"greenhouse:auctane": 59,
 "greenhouse:cribl": 47,
 "greenhouse:drivewealth": 31,
 "greenhouse:hankooktireamericacorp": 52,
@@ -5898,7 +5898,7 @@
 "lever:gravie": 31,
 "lever:zushealth": 18,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
-"rippling:duku-ai": 31,
+"rippling:duku-ai": 32,
 "workable:coldquanta": 6,
 "workable:twgai": 48,
 "workday:23andme|wd5|23": 8,
@@ -5973,7 +5973,6 @@
 "workday:salesforce|wd12|External_Career_Site": 6,
 "workday:salesforce|wd12|Futureforce_Internships": 6,
 "workday:salesforce|wd12|Futureforce_NewGradRoles": 6,
-"workday:salesforce|wd12|Salesforce_Research": 6,
 "workday:semtech|wd1|SemtechCareers": 6,
 "workday:shi|wd12|shicareers": 6,
 "workday:smucker|wd5|US_External_Careers": 6,
@@ -5999,24 +5998,24 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 856,
-"duration_s": 204.3,
+"boards": 863,
+"duration_s": 208.0,
 "errors": {
-"0": 48,
-"429": 278
+"0": 59,
+"429": 274
 },
 "excluded_citizen_only": 0,
-"failed": 326,
+"failed": 333,
 "immediate": 0,
-"interns": 3431,
-"jobs": 54916,
+"interns": 3403,
+"jobs": 54893,
 "new_alerts": 0,
 "ok": 530,
-"ran_at": "2026-12-17 02:41 ET",
-"throttled": 326,
-"top_boards": 397,
-"top_ok": 349,
-"tracked_intern_postings": 30223
+"ran_at": "2026-12-17 03:09 ET",
+"throttled": 333,
+"top_boards": 398,
+"top_ok": 350,
+"tracked_intern_postings": 30226
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -12156,5 +12155,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1360
+"sweep_n": 1362
 }
