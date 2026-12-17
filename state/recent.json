@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Security Technical Intern",
-"company": "GDIT",
-"posted_at": "2026-12-03 17:29 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ231525?s=gh-internships-2027",
-"detected_at": "2026-12-03 17:29 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "SWE",
-"location": "USA MD Windsor Mill",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 76,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ231525",
-"_ts": 1796336954
-},
-{
 "role_title": "Robotics - System Admin Engineer Intern 2027",
 "company": "Amazon",
 "posted_at": "2026-12-03",
@@ -93155,5 +93136,24 @@
 "source": "smartrecruiters",
 "id": "sr:TheWonderfulCompany:744000167764598",
 "_ts": 1797546078
+},
+{
+"role_title": "Intern Soluciones Pacientes",
+"company": "Roche",
+"posted_at": "2026-12-17 17:32 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Mexico-City/Intern-Soluciones-Pacientes_202610-126485",
+"detected_at": "2026-12-17 17:32 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Mexico City",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:roche:roche-ext:202610-126485",
+"_ts": 1797546746
 }
 ]
