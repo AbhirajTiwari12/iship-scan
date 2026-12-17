@@ -5876,7 +5876,7 @@
 "ashby:cursor": 259,
 "ashby:lendable": 39,
 "ashby:limble": 57,
-"ashby:parabola-io": 34,
+"ashby:parabola-io": 35,
 "ashby:the-robotics-company": 57,
 "breezy:opensea": 6,
 "greenhouse:60decibelsinc": 14,
@@ -5887,7 +5887,7 @@
 "greenhouse:cribl": 47,
 "greenhouse:drivewealth": 31,
 "greenhouse:hankooktireamericacorp": 52,
-"greenhouse:layerzerolabs": 12,
+"greenhouse:layerzerolabs": 13,
 "greenhouse:lucidbots": 47,
 "greenhouse:qgenda": 38,
 "greenhouse:shein": 64,
@@ -5898,7 +5898,7 @@
 "lever:gravie": 31,
 "lever:zushealth": 18,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
-"rippling:duku-ai": 34,
+"rippling:duku-ai": 35,
 "workable:coldquanta": 6,
 "workable:twgai": 48,
 "workday:23andme|wd5|23": 8,
@@ -5987,7 +5987,6 @@
 "workday:tmobile|wd1|alumni": 6,
 "workday:trellix|wd1|EnterpriseCareers": 6,
 "workday:troweprice|wd5|TRowePrice": 15,
-"workday:tsc|wd12|TSC-Careers": 1,
 "workday:tysonfoods|wd5|TYIT": 6,
 "workday:umd|wd1|UMCP": 3,
 "workday:unisys|wd5|External": 6,
@@ -5999,24 +5998,24 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 863,
-"duration_s": 191.1,
+"boards": 855,
+"duration_s": 181.6,
 "errors": {
-"0": 64,
-"429": 284
+"0": 70,
+"429": 281
 },
 "excluded_citizen_only": 0,
-"failed": 348,
+"failed": 351,
 "immediate": 0,
-"interns": 3414,
-"jobs": 54454,
+"interns": 3437,
+"jobs": 54103,
 "new_alerts": 0,
-"ok": 515,
-"ran_at": "2026-12-17 03:39 ET",
-"throttled": 348,
+"ok": 504,
+"ran_at": "2026-12-17 04:09 ET",
+"throttled": 351,
 "top_boards": 398,
-"top_ok": 341,
-"tracked_intern_postings": 30243
+"top_ok": 339,
+"tracked_intern_postings": 30248
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -12158,5 +12157,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1364
+"sweep_n": 1366
 }
