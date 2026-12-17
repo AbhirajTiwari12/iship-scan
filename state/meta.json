@@ -5979,23 +5979,23 @@
 "last_digest": 1797460530,
 "last_run": {
 "boards": 873,
-"duration_s": 192.4,
+"duration_s": 205.8,
 "errors": {
-"0": 46,
-"429": 271
+"0": 53,
+"429": 274
 },
-"excluded_citizen_only": 1,
-"failed": 317,
-"immediate": 4,
-"interns": 3500,
-"jobs": 55863,
-"new_alerts": 5,
-"ok": 556,
-"ran_at": "2026-12-16 18:47 ET",
-"throttled": 317,
+"excluded_citizen_only": 0,
+"failed": 327,
+"immediate": 0,
+"interns": 3362,
+"jobs": 55194,
+"new_alerts": 1,
+"ok": 546,
+"ran_at": "2026-12-16 18:59 ET",
+"throttled": 327,
 "top_boards": 408,
-"top_ok": 365,
-"tracked_intern_postings": 29997
+"top_ok": 363,
+"tracked_intern_postings": 30000
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6209,7 +6209,7 @@
 "akamai technologies|management product": 1797361687,
 "akuna capital|quantitative research": 1797066568,
 "albertsons|graduate pharmacy": 1796770717,
-"albertsons|pharmacy student": 1797464439,
+"albertsons|pharmacy student": 1797465543,
 "alcami|calibration": 1796693761,
 "alcon|optics science vision": 1797068445,
 "alex lee|analytics data": 1797049694,
@@ -12065,5 +12065,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1327
+"sweep_n": 1328
 }
