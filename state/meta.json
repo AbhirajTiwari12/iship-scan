@@ -5886,7 +5886,7 @@
 "greenhouse:auctane": 59,
 "greenhouse:cribl": 47,
 "greenhouse:drivewealth": 31,
-"greenhouse:hankooktireamericacorp": 55,
+"greenhouse:hankooktireamericacorp": 56,
 "greenhouse:layerzerolabs": 13,
 "greenhouse:lucidbots": 47,
 "greenhouse:qgenda": 38,
@@ -5995,27 +5995,26 @@
 "workday:wisk|wd108|Wisk_Careers": 6
 },
 "fails_v": 2,
-"last_digest": 1797476657,
+"last_digest": 1797508855,
 "last_run": {
-"boards": 4905,
-"duration_s": 366.0,
+"boards": 858,
+"duration_s": 193.0,
 "errors": {
-"0": 30,
-"404": 1,
-"429": 876
+"0": 54,
+"429": 264
 },
 "excluded_citizen_only": 0,
-"failed": 907,
-"immediate": 0,
-"interns": 8609,
-"jobs": 180723,
+"failed": 318,
+"immediate": 1,
+"interns": 3534,
+"jobs": 55441,
 "new_alerts": 1,
-"ok": 3998,
-"ran_at": "2026-12-17 06:36 ET",
-"throttled": 906,
+"ok": 540,
+"ran_at": "2026-12-17 07:00 ET",
+"throttled": 318,
 "top_boards": 398,
-"top_ok": 360,
-"tracked_intern_postings": 30297
+"top_ok": 351,
+"tracked_intern_postings": 30317
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6300,6 +6299,7 @@
 "amca|engineering mechanical": 1797461466,
 "amcor|building engineering systems": 1796159980,
 "amcor|engineering": 1796747585,
+"amd|debug engineer gpu quality": 1797508855,
 "amentum|blast debris": 1796079268,
 "amentum|c gn": 1796926956,
 "amentum|c gn graduate": 1796926745,
@@ -12167,5 +12167,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1377
+"sweep_n": 1378
 }

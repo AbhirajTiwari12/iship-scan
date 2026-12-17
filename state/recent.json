@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Transformation Training Intern",
-"company": "APM Terminals",
-"posted_at": "2026-12-03 06:38 ET (first seen)",
-"link": "https://maersk.wd3.myworkdayjobs.com/APMT_Careers/job/USA-New-Jersey-Elizabeth-07207/Transformation-Training-Intern_R205666-1",
-"detected_at": "2026-12-03 06:38 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "AI/ML",
-"location": "USA, New Jersey, Elizabeth, 07207",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "workday",
-"id": "wd:maersk:APMT_Careers:R205666",
-"_ts": 1796297915
-},
-{
 "role_title": "GIS Analyst Intern",
 "company": "Dewberry",
 "posted_at": "2026-12-03 07:06 ET (first seen)",
@@ -95796,5 +95777,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:7c4c8877-f7aa-4ed6-8084-c2056cb6ff48",
 "_ts": 1797507395
+},
+{
+"role_title": "2027 Summer Intern - GPU Quality Debug Engineer",
+"company": "AMD",
+"posted_at": "2026-12-17",
+"link": "https://careers.amd.com/jobs/90304",
+"detected_at": "2026-12-17 07:00 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Other Eng",
+"location": "—",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 88,
+"source": "feed:quant-scraper-bigtech",
+"id": "fd:quant-scraper-bigtech:https://careers.amd.com/jobs/90304",
+"_ts": 1797508855
 }
 ]
