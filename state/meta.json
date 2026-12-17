@@ -5873,7 +5873,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 221,
 "ashby:context": 36,
-"ashby:cursor": 250,
+"ashby:cursor": 253,
 "ashby:lendable": 39,
 "ashby:limble": 57,
 "ashby:parabola-io": 34,
@@ -5980,24 +5980,24 @@
 "last_digest": 1797467556,
 "last_run": {
 "boards": 877,
-"duration_s": 211.1,
+"duration_s": 200.5,
 "errors": {
-"0": 52,
+"0": 50,
 "404": 1,
-"429": 271
+"429": 274
 },
 "excluded_citizen_only": 0,
-"failed": 324,
-"immediate": 3,
-"interns": 3468,
-"jobs": 55459,
-"new_alerts": 3,
-"ok": 553,
-"ran_at": "2026-12-16 21:23 ET",
-"throttled": 323,
+"failed": 325,
+"immediate": 4,
+"interns": 3447,
+"jobs": 55677,
+"new_alerts": 5,
+"ok": 552,
+"ran_at": "2026-12-16 21:36 ET",
+"throttled": 324,
 "top_boards": 409,
-"top_ok": 365,
-"tracked_intern_postings": 30113
+"top_ok": 363,
+"tracked_intern_postings": 30122
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8781,6 +8781,7 @@
 "johns hopkins applied physics laboratory|development mission multi planning software": 1797027276,
 "johns hopkins applied physics laboratory|engineering neural": 1796774741,
 "johnson and johnson|data quality science": 1797443935,
+"johnson and johnson|doc evidence post postdoctoral real scientist world": 1797474987,
 "johnson and johnson|engineering materials": 1797453227,
 "johnson and johnson|engineering production": 1797406897,
 "johnson and johnson|j manufacturing": 1796245137,
@@ -11041,6 +11042,7 @@
 "smartsheet|ai engineering experience software team": 1797027276,
 "smartsheet|ai experiences management product team": 1796693761,
 "smartsheet|analytics operations revenue": 1797318053,
+"smartsheet|create engineer learning onboarding software team": 1797474987,
 "smartsheet|create engineering learning onboarding software team": 1797463617,
 "smartsheet|designer product team ux": 1797130887,
 "smartsheet|engineer find software team": 1796697135,
@@ -11398,12 +11400,15 @@
 "tesla|cae drive engineer systems": 1796254462,
 "tesla|content engineer firmware integration vehicle": 1797291452,
 "tesla|design electronic engineer engineering systems vehicle": 1796254462,
+"tesla|development embedded engineer silicon software": 1797474987,
 "tesla|embedded engineer high software systems voltage": 1797291452,
 "tesla|engineer engineering firmware new programs": 1796774741,
 "tesla|engineer engineering product service support": 1796427284,
+"tesla|engineer engineering service software team toolbox": 1797474987,
 "tesla|engineer engineering test vehicle": 1796180777,
 "tesla|engineer hardware optimus validation": 1796180777,
 "tesla|engineer hardware validation": 1796180777,
+"tesla|engineer information learning machine security software": 1797474987,
 "tesla|engineer infrastructure si software": 1797366871,
 "tesla|engineer robotaxi software": 1796351771,
 "tesla|engineering manufacturing software test": 1796169894,
@@ -12106,5 +12111,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1338
+"sweep_n": 1339
 }
