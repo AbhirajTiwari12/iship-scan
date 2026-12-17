@@ -5980,23 +5980,23 @@
 "last_digest": 1797467556,
 "last_run": {
 "boards": 874,
-"duration_s": 203.4,
+"duration_s": 191.5,
 "errors": {
-"0": 279,
-"429": 70
+"0": 44,
+"429": 265
 },
 "excluded_citizen_only": 0,
-"failed": 349,
+"failed": 309,
 "immediate": 0,
-"interns": 2134,
-"jobs": 52419,
+"interns": 3422,
+"jobs": 55924,
 "new_alerts": 1,
-"ok": 525,
-"ran_at": "2026-12-16 20:08 ET",
-"throttled": 349,
+"ok": 565,
+"ran_at": "2026-12-16 20:15 ET",
+"throttled": 309,
 "top_boards": 408,
-"top_ok": 373,
-"tracked_intern_postings": 30071
+"top_ok": 377,
+"tracked_intern_postings": 30076
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6426,6 +6426,7 @@
 "apm terminals|training transformation": 1796297915,
 "apple|analog design ic or rf student working": 1795999879,
 "applied fluid power|": 1796314932,
+"applied materials|ai ca clara engineering learning machine master phd s santa": 1797470107,
 "applied materials|austin bachelor designer instructional s systems tx": 1796248580,
 "applied materials|austin bachelors engineer manufacturing tx": 1796758294,
 "applied materials|bachelor ca clara line management product s santa": 1796430353,
