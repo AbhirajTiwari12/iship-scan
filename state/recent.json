@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern - Engineering (Clifton, KS)",
-"company": "Berkshire Hathaway Energy",
-"posted_at": "2026-12-03",
-"link": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006163",
-"detected_at": "2026-12-03 14:34 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "Clifton, KS, United States",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 28,
-"source": "oracle",
-"id": "or:fa-essf-saasfaprod1:CX_1:10006163",
-"_ts": 1796326490
-},
-{
 "role_title": "Civil Engineering Intern - Water (Summer 2027)",
 "company": "Stantec",
 "posted_at": "2026-12-03",
@@ -94485,5 +94466,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:6d354e0a-328f-45e9-9ede-a49c31decb3f",
 "_ts": 1797536077
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-17 14:38 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Tulsa-Oklahoma-United-States-of-America/Intern_JR047913",
+"detected_at": "2026-12-17 14:38 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Tulsa, Oklahoma, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 85,
+"source": "workday",
+"id": "wd:ms:private:JR047913",
+"_ts": 1797536299
+},
+{
+"role_title": "North Austin - Land/Site Development, Internship",
+"company": "BGE",
+"posted_at": "2026-12-17 14:37 ET",
+"link": "https://job-boards.greenhouse.io/bgeinccampus/jobs/5514053008",
+"detected_at": "2026-12-17 14:38 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "greenhouse",
+"id": "gh:bgeinccampus:5514053008",
+"_ts": 1797536299
 }
 ]
