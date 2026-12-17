@@ -94371,5 +94371,24 @@
 "source": "feed:speedyapply",
 "id": "fd:speedyapply:https://job-boards.greenhouse.io/figureai/jobs/4736969006",
 "_ts": 1797529999
+},
+{
+"role_title": "Intern, Radiometry Software Engineering - Calibration & Validation",
+"company": "Planet",
+"posted_at": "2026-12-17 13:02 ET",
+"link": "https://job-boards.greenhouse.io/planetlabs/jobs/8496900",
+"detected_at": "2026-12-17 13:03 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Hardware/Chips",
+"location": "San Francisco, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "greenhouse",
+"id": "gh:planetlabs:8496900",
+"_ts": 1797530617
 }
 ]
