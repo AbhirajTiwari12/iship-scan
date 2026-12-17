@@ -5980,23 +5980,23 @@
 "last_digest": 1797476657,
 "last_run": {
 "boards": 875,
-"duration_s": 200.6,
+"duration_s": 203.9,
 "errors": {
-"0": 284,
-"429": 29
+"0": 199,
+"429": 119
 },
 "excluded_citizen_only": 0,
-"failed": 313,
-"immediate": 0,
-"interns": 2245,
-"jobs": 53648,
-"new_alerts": 0,
-"ok": 562,
-"ran_at": "2026-12-16 22:23 ET",
-"throttled": 313,
+"failed": 318,
+"immediate": 1,
+"interns": 3488,
+"jobs": 55735,
+"new_alerts": 2,
+"ok": 557,
+"ran_at": "2026-12-16 22:34 ET",
+"throttled": 318,
 "top_boards": 408,
-"top_ok": 396,
-"tracked_intern_postings": 30149
+"top_ok": 362,
+"tracked_intern_postings": 30156
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7762,6 +7762,7 @@
 "equifax|engineer process": 1796068667,
 "equinix|deployment engineering forward": 1797449647,
 "equipmentsharecom|design mechanical": 1797217009,
+"equitable|analytics insights marketing": 1797478441,
 "erac|management product": 1796084464,
 "ericsson|cybersecurity": 1796247509,
 "ericsson|engineer integration": 1796818312,
@@ -9942,6 +9943,7 @@
 "nvidia|design physical vlsi": 1796098761,
 "nvidia|engineer infrastructure software test": 1796058959,
 "nvidia|engineer integrity power rdss signal": 1796341487,
+"nvidia|engineer marketing technical": 1797478441,
 "nvidia|engineering jetson marketing on openshell robotics technical": 1797466710,
 "nvidia|management program technical": 1796331585,
 "nvidia|monai physio research": 1796752170,
@@ -12117,5 +12119,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1342
+"sweep_n": 1343
 }
