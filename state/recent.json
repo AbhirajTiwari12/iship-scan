@@ -1,24 +1,5 @@
 [
 {
-"role_title": "EID Intern/ Engineering",
-"company": "GE Healthcare",
-"posted_at": "2026-12-02 22:05 ET (first seen)",
-"link": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Ciudad-Juarez/EID-Intern--Engineering_R4050362-1",
-"detected_at": "2026-12-02 22:05 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "Other Eng",
-"location": "Ciudad Juarez",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 72,
-"source": "workday",
-"id": "wd:gehc:GEHC_ExternalSite:R4050362",
-"_ts": 1796267142
-},
-{
 "role_title": "HPC and AI Sales Specialist Intern",
 "company": "Hewlett Packard Enterprise",
 "posted_at": "2026-12-02 22:08 ET (first seen)",
@@ -96404,5 +96385,43 @@
 "source": "greenhouse",
 "id": "gh:lucidmotors:5290756007",
 "_ts": 1797476058
+},
+{
+"role_title": "Data Scientist Intern",
+"company": "Amazon",
+"posted_at": "2026-12-16 21:25 ET",
+"link": "https://amazon.jobs/en/jobs/10631567/data-scientist",
+"detected_at": "2026-12-16 22:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "Seattle, WA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "feed:simplify",
+"id": "fd:simplify:b8e605ac-68f2-4e38-a7b3-6e9049c8c977",
+"_ts": 1797476859
+},
+{
+"role_title": "AI/Machine Learning Engineering Intern",
+"company": "Applied Materials",
+"posted_at": "2026-12-15 19:00 ET",
+"link": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-AI-Machine-Learning-Engineering-Intern--Master-s-PhD--Santa-Clara--CA-_R2635961",
+"detected_at": "2026-12-16 22:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Santa Clara, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:simplify",
+"id": "fd:simplify:6f564b4e-3141-47e6-a262-28e6621b7f97",
+"_ts": 1797476859
 }
 ]
