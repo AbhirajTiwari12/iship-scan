@@ -5980,25 +5980,24 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 4930,
-"duration_s": 364.7,
+"boards": 882,
+"duration_s": 195.7,
 "errors": {
-"0": 32,
-"404": 2,
-"429": 900
+"0": 50,
+"429": 276
 },
 "excluded_citizen_only": 0,
-"failed": 934,
-"immediate": 1,
-"interns": 8582,
-"jobs": 180952,
-"new_alerts": 1,
-"ok": 3996,
-"ran_at": "2026-12-17 01:19 ET",
-"throttled": 932,
+"failed": 326,
+"immediate": 2,
+"interns": 3512,
+"jobs": 55748,
+"new_alerts": 2,
+"ok": 556,
+"ran_at": "2026-12-17 01:25 ET",
+"throttled": 326,
 "top_boards": 408,
-"top_ok": 367,
-"tracked_intern_postings": 30214
+"top_ok": 365,
+"tracked_intern_postings": 30216
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11279,6 +11278,8 @@
 "state street|analytics centralized enterprise management modeling operations risk state street": 1796133823,
 "state street|data engineering full jan june product technology time": 1797457152,
 "state street|design full jan june time ui ux": 1797457152,
+"state street|development full jan june stack time": 1797488736,
+"state street|engineer full intergration jan june services software time": 1797488736,
 "state street|engineer full jan june software time": 1796130354,
 "state street|engineering full jan june software time": 1796653709,
 "state street|liquidity product team": 1796254462,

@@ -96176,5 +96176,43 @@
 "source": "workday",
 "id": "wd:cat:CaterpillarCareers:R0000409485",
 "_ts": 1797488367
+},
+{
+"role_title": "Full Stack Development Intern, Full-time Internship (Jan - June 2027)",
+"company": "State Street",
+"posted_at": "2026-12-17 01:25 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-statestreet-global-R-801232?s=gh-internships-2027",
+"detected_at": "2026-12-17 01:25 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Quincy, Massachusetts",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-statestreet-global-R-801232",
+"_ts": 1797488736
+},
+{
+"role_title": "Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)",
+"company": "State Street",
+"posted_at": "2026-12-17 01:25 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-statestreet-global-R-801234?s=gh-internships-2027",
+"detected_at": "2026-12-17 01:25 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Quincy, Massachusetts",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-statestreet-global-R-801234",
+"_ts": 1797488736
 }
 ]
