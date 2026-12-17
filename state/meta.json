@@ -5873,7 +5873,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 221,
 "ashby:context": 36,
-"ashby:cursor": 256,
+"ashby:cursor": 258,
 "ashby:lendable": 39,
 "ashby:limble": 57,
 "ashby:parabola-io": 34,
@@ -5979,25 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797467556,
 "last_run": {
-"boards": 5118,
-"duration_s": 279.9,
+"boards": 877,
+"duration_s": 190.1,
 "errors": {
-"0": 26,
+"0": 53,
 "404": 1,
-"429": 1027
+"429": 274
 },
 "excluded_citizen_only": 0,
-"failed": 1054,
+"failed": 328,
 "immediate": 1,
-"interns": 8739,
-"jobs": 181638,
+"interns": 3454,
+"jobs": 55527,
 "new_alerts": 1,
-"ok": 4064,
-"ran_at": "2026-12-16 21:46 ET",
-"throttled": 1053,
+"ok": 549,
+"ran_at": "2026-12-16 21:54 ET",
+"throttled": 327,
 "top_boards": 409,
-"top_ok": 372,
-"tracked_intern_postings": 30123
+"top_ok": 354,
+"tracked_intern_postings": 30130
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9181,6 +9181,7 @@
 "lucid motors|ai engineering it": 1796755571,
 "lucid motors|ai governance strategy": 1796755159,
 "lucid motors|ai realization strategy value": 1796754979,
+"lucid motors|analyst it strategy": 1797476058,
 "lucid motors|applications engineering it": 1797383343,
 "lucid motors|engineer industrializatio n supplier": 1796788237,
 "lucid motors|engineer industrialization supplier": 1796773022,
