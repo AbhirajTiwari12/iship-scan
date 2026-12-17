@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 225,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 227,
 "ashby:context": 37,
 "ashby:cursor": 259,
 "ashby:lendable": 42,
@@ -6252,24 +6252,24 @@
 "last_digest": 1797530407,
 "last_run": {
 "boards": 844,
-"duration_s": 195.9,
+"duration_s": 216.8,
 "errors": {
-"0": 57,
+"0": 40,
 "404": 1,
-"429": 260
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 318,
-"immediate": 0,
-"interns": 3525,
-"jobs": 55502,
+"failed": 310,
+"immediate": 1,
+"interns": 3574,
+"jobs": 55599,
 "new_alerts": 1,
-"ok": 526,
-"ran_at": "2026-12-17 14:18 ET",
-"throttled": 317,
+"ok": 534,
+"ran_at": "2026-12-17 14:24 ET",
+"throttled": 309,
 "top_boards": 398,
-"top_ok": 351,
-"tracked_intern_postings": 30724
+"top_ok": 357,
+"tracked_intern_postings": 30734
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7251,6 +7251,7 @@
 "boston dynamics|electrical engineer platform": 1796693761,
 "boston dynamics|engineer manipulation mechanical": 1796239291,
 "boston dynamics|engineer mechanical platform": 1796829839,
+"boston dynamics|engineer systems test": 1797535480,
 "boston dynamics|manager program technical": 1796239291,
 "boston dynamics|quality supplier": 1796826736,
 "boston properties|data it services": 1796241747,

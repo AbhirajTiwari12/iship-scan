@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Hardware Engineer I (Intern) - United States",
-"company": "Cisco",
-"posted_at": "2026-12-03 14:22 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024535?s=gh-internships-2027",
-"detected_at": "2026-12-03 14:22 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "Hardware/Chips",
-"location": "San Jose California US",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 82,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-cisco-cisco-careers-2024535",
-"_ts": 1796325722
-},
-{
 "role_title": "Intern - Engineering (Clifton, KS)",
 "company": "Berkshire Hathaway Energy",
 "posted_at": "2026-12-03",
@@ -94276,5 +94257,24 @@
 "source": "microsoft",
 "id": "msft:1970393556986140",
 "_ts": 1797535097
+},
+{
+"role_title": "Systems Test Engineer Intern",
+"company": "Boston Dynamics",
+"posted_at": "2026-12-17 14:24 ET (first seen)",
+"link": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Systems-Test-Engineer-Intern_R3543",
+"detected_at": "2026-12-17 14:24 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Hardware/Chips",
+"location": "Waltham Office (POST)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 98,
+"source": "workday",
+"id": "wd:bostondynamics:Boston_Dynamics:R3543",
+"_ts": 1797535480
 }
 ]
