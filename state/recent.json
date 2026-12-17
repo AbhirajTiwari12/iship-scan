@@ -94371,5 +94371,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-amat-external-R2635955",
 "_ts": 1797531598
+},
+{
+"role_title": "Intern, Geometric Software Engineer",
+"company": "Planet",
+"posted_at": "2026-12-17 13:23 ET",
+"link": "https://job-boards.greenhouse.io/planetlabs/jobs/8458485",
+"detected_at": "2026-12-17 13:23 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "San Francisco, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "greenhouse",
+"id": "gh:planetlabs:8458485",
+"_ts": 1797531796
 }
 ]

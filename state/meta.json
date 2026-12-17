@@ -6255,23 +6255,23 @@
 "last_digest": 1797530407,
 "last_run": {
 "boards": 839,
-"duration_s": 193.9,
+"duration_s": 202.3,
 "errors": {
-"0": 51,
-"429": 271
+"0": 40,
+"429": 274
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 2,
-"interns": 3479,
-"jobs": 55190,
-"new_alerts": 2,
-"ok": 517,
-"ran_at": "2026-12-17 13:19 ET",
-"throttled": 322,
+"failed": 314,
+"immediate": 1,
+"interns": 3476,
+"jobs": 55360,
+"new_alerts": 1,
+"ok": 525,
+"ran_at": "2026-12-17 13:23 ET",
+"throttled": 314,
 "top_boards": 395,
-"top_ok": 346,
-"tracked_intern_postings": 30683
+"top_ok": 353,
+"tracked_intern_postings": 30684
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10550,6 +10550,7 @@
 "planet|collection operations planning space": 1797020741,
 "planet|employee experience": 1797529266,
 "planet|enablement human resources tech": 1797529999,
+"planet|engineer geometric software": 1797531796,
 "planet|engineer spacecraft systems": 1796770521,
 "planet|engineering spacecraft systems": 1796770521,
 "planet|rewards total": 1797531598,
