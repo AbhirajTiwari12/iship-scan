@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Pharmacy/Pharmacist Graduate Intern",
-"company": "Kroger",
-"posted_at": "2026-12-03 14:53 ET (first seen)",
-"link": "https://zapply.jobs/l/d/oracle-kroger-259109?s=gh-internships-2027",
-"detected_at": "2026-12-03 14:53 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Fishers, IN, United States",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "MS",
-"score": 39,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-259109",
-"_ts": 1796327609
-},
-{
 "role_title": "Intern",
 "company": "Morgan Stanley",
 "posted_at": "2026-12-03 14:56 ET (first seen)",
@@ -94542,5 +94523,43 @@
 "source": "workday",
 "id": "wd:unitytech:Unity:JOBREQ-2616258",
 "_ts": 1797537104
+},
+{
+"role_title": "US Advanced Manufacturing Equipment Engineering Intern, Junior (Summer 2027)",
+"company": "GlobalFoundries",
+"posted_at": "2026-12-17 14:55 ET (first seen)",
+"link": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Vermont---Essex-Junction/US-Advanced-Manufacturing-Equipment-Engineering-Intern--Junior--Summer-2027-_JR-2604656",
+"detected_at": "2026-12-17 14:55 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "USA - Vermont - Essex Junction",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "workday",
+"id": "wd:globalfoundries:External:JR-2604656",
+"_ts": 1797537305
+},
+{
+"role_title": "NORTH AUSTIN - Transportation, Internship",
+"company": "BGE",
+"posted_at": "2026-12-17 14:51 ET",
+"link": "https://job-boards.greenhouse.io/bgeinc/jobs/5514085008",
+"detected_at": "2026-12-17 14:55 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "greenhouse",
+"id": "gh:bgeinc:5514085008",
+"_ts": 1797537305
 }
 ]

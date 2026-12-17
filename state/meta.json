@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 233,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 234,
 "ashby:context": 39,
 "ashby:cursor": 259,
 "ashby:lendable": 42,
@@ -6252,24 +6252,24 @@
 "last_digest": 1797536077,
 "last_run": {
 "boards": 844,
-"duration_s": 197.5,
+"duration_s": 195.6,
 "errors": {
-"0": 61,
+"0": 272,
 "404": 1,
-"429": 260
+"429": 85
 },
-"excluded_citizen_only": 1,
-"failed": 322,
-"immediate": 1,
-"interns": 3519,
-"jobs": 55212,
-"new_alerts": 1,
-"ok": 522,
-"ran_at": "2026-12-17 14:51 ET",
-"throttled": 321,
+"excluded_citizen_only": 0,
+"failed": 358,
+"immediate": 2,
+"interns": 1983,
+"jobs": 51573,
+"new_alerts": 2,
+"ok": 486,
+"ran_at": "2026-12-17 14:55 ET",
+"throttled": 357,
 "top_boards": 398,
-"top_ok": 350,
-"tracked_intern_postings": 30769
+"top_ok": 361,
+"tracked_intern_postings": 30772
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7107,6 +7107,7 @@
 "bge|atlanta development land site": 1797514727,
 "bge|austin development land north site": 1797536702,
 "bge|austin north public works": 1797536904,
+"bge|austin north transportation": 1797537305,
 "bge|beach development land palm site west": 1796763270,
 "bge|development land nashville site": 1797536077,
 "bioagilytix|research scientific": 1796131086,
@@ -8582,6 +8583,7 @@
 "globalfoundries|advanced capability engineering fab manufacturing readiness": 1796318496,
 "globalfoundries|advanced dec engineering jul manufacturing": 1797410764,
 "globalfoundries|advanced dec engineering manufacturing may": 1796259702,
+"globalfoundries|advanced engineering equipment junior manufacturing": 1797537305,
 "globalfoundries|advanced engineering equipment manufacturing process": 1797428134,
 "globalfoundries|ai software": 1796419611,
 "globalfoundries|automation commercial systems": 1796343124,
