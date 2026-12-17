@@ -5997,25 +5997,24 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 5096,
-"duration_s": 393.4,
+"boards": 856,
+"duration_s": 187.2,
 "errors": {
-"0": 38,
-"404": 1,
-"429": 978
+"0": 53,
+"429": 273
 },
 "excluded_citizen_only": 0,
-"failed": 1017,
+"failed": 326,
 "immediate": 0,
-"interns": 8781,
-"jobs": 182021,
-"new_alerts": 2,
-"ok": 4079,
-"ran_at": "2026-12-17 05:00 ET",
-"throttled": 1016,
+"interns": 3476,
+"jobs": 55100,
+"new_alerts": 1,
+"ok": 530,
+"ran_at": "2026-12-17 05:06 ET",
+"throttled": 326,
 "top_boards": 398,
-"top_ok": 350,
-"tracked_intern_postings": 30258
+"top_ok": 352,
+"tracked_intern_postings": 30259
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -12060,6 +12059,7 @@
 "wsp|environmental planning": 1796757276,
 "wsp|field services": 1797396271,
 "wsp|gis": 1797303892,
+"wsp|grid intelligent solutions": 1797502012,
 "wsp|safety": 1797500301,
 "wtw|actuarial careers dallas delivery early group tx": 1796244098,
 "wtw|actuarial careers delivery detroit early group mi": 1796244098,
