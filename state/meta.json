@@ -5973,7 +5973,6 @@
 "workday:salesforce|wd12|Futureforce_Internships": 6,
 "workday:salesforce|wd12|Futureforce_NewGradRoles": 6,
 "workday:semtech|wd1|SemtechCareers": 6,
-"workday:shi|wd12|shicareers": 6,
 "workday:smucker|wd5|US_External_Careers": 6,
 "workday:snc|wd1|snc_external_career_site": 6,
 "workday:ssctech|wd1|ssctechnologies": 6,
@@ -5997,25 +5996,24 @@
 "fails_v": 2,
 "last_digest": 1797508855,
 "last_run": {
-"boards": 5101,
-"duration_s": 418.6,
+"boards": 859,
+"duration_s": 189.3,
 "errors": {
-"0": 16,
-"404": 2,
-"429": 1002
+"0": 46,
+"429": 267
 },
 "excluded_citizen_only": 0,
-"failed": 1020,
+"failed": 313,
 "immediate": 0,
-"interns": 8777,
-"jobs": 182636,
-"new_alerts": 1,
-"ok": 4081,
-"ran_at": "2026-12-17 07:53 ET",
-"throttled": 1018,
+"interns": 3581,
+"jobs": 55436,
+"new_alerts": 0,
+"ok": 546,
+"ran_at": "2026-12-17 08:00 ET",
+"throttled": 313,
 "top_boards": 398,
-"top_ok": 373,
-"tracked_intern_postings": 30334
+"top_ok": 368,
+"tracked_intern_postings": 30335
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
