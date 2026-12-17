@@ -5996,25 +5996,24 @@
 "fails_v": 2,
 "last_digest": 1797514400,
 "last_run": {
-"boards": 4907,
-"duration_s": 323.1,
+"boards": 859,
+"duration_s": 191.6,
 "errors": {
-"0": 34,
-"403": 1,
-"429": 893
+"0": 43,
+"429": 276
 },
 "excluded_citizen_only": 0,
-"failed": 928,
-"immediate": 0,
-"interns": 8738,
-"jobs": 180348,
-"new_alerts": 0,
-"ok": 3979,
-"ran_at": "2026-12-17 08:33 ET",
-"throttled": 927,
+"failed": 319,
+"immediate": 1,
+"interns": 3599,
+"jobs": 55342,
+"new_alerts": 1,
+"ok": 540,
+"ran_at": "2026-12-17 08:38 ET",
+"throttled": 319,
 "top_boards": 398,
-"top_ok": 352,
-"tracked_intern_postings": 30346
+"top_ok": 358,
+"tracked_intern_postings": 30349
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6833,6 +6832,7 @@
 "betanxt|engineering product": 1795999879,
 "betanxt|management product": 1795999879,
 "beumer|engineer mechanical": 1796412796,
+"bge|atlanta development land site": 1797514727,
 "bge|beach development land palm site west": 1796763270,
 "bioagilytix|research scientific": 1796131086,
 "biogen|audit it sox": 1796854286,
