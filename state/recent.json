@@ -93155,5 +93155,24 @@
 "source": "workday",
 "id": "wd:roche:roche-ext:202610-126485",
 "_ts": 1797546746
+},
+{
+"role_title": "Electrical Engineer (Power Design) - Intern",
+"company": "Lockheed Martin",
+"posted_at": "2026-12-17 17:39 ET (first seen)",
+"link": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477871472?s=gh-internships-2027",
+"detected_at": "2026-12-17 17:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "EE/ECE",
+"location": "Liverpool, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 80,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/eightfold-lockheedmartin-996477871472",
+"_ts": 1797547146
 }
 ]
