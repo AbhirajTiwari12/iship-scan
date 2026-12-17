@@ -5899,8 +5899,8 @@
 "lever:zushealth": 18,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 35,
-"workable:coldquanta": 6,
-"workable:twgai": 48,
+"workable:coldquanta": 8,
+"workable:twgai": 50,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
 "workday:allstate|wd5|sourcing_event": 6,
@@ -5998,23 +5998,23 @@
 "last_digest": 1797508855,
 "last_run": {
 "boards": 858,
-"duration_s": 193.0,
+"duration_s": 215.0,
 "errors": {
-"0": 54,
-"429": 264
+"0": 68,
+"429": 282
 },
 "excluded_citizen_only": 0,
-"failed": 318,
-"immediate": 1,
-"interns": 3534,
-"jobs": 55441,
+"failed": 350,
+"immediate": 0,
+"interns": 3452,
+"jobs": 54227,
 "new_alerts": 1,
-"ok": 540,
-"ran_at": "2026-12-17 07:00 ET",
-"throttled": 318,
+"ok": 508,
+"ran_at": "2026-12-17 07:29 ET",
+"throttled": 350,
 "top_boards": 398,
-"top_ok": 351,
-"tracked_intern_postings": 30317
+"top_ok": 336,
+"tracked_intern_postings": 30320
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7816,6 +7816,7 @@
 "eversource energy|apprentice electric mechanic substation utility": 1795995225,
 "eversource energy|artificial intelligence it security": 1796137326,
 "eversource energy|asset engineering management": 1797481914,
+"eversource energy|c compliance engineering p standards support": 1797510583,
 "eversource energy|c ct engineering p": 1797344556,
 "eversource energy|controls engineering nh protection": 1797481914,
 "eversource energy|ct distribution engineering hybrid schedule": 1796166108,
@@ -12167,5 +12168,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1378
+"sweep_n": 1380
 }
