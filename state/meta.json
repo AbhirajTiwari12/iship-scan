@@ -5880,7 +5880,7 @@
 "ashby:the-robotics-company": 57,
 "greenhouse:60decibelsinc": 14,
 "greenhouse:abnormalsecurity": 52,
-"greenhouse:amca": 44,
+"greenhouse:amca": 45,
 "greenhouse:apolloio": 60,
 "greenhouse:auctane": 55,
 "greenhouse:cribl": 47,
@@ -5890,7 +5890,7 @@
 "greenhouse:lucidbots": 47,
 "greenhouse:qgenda": 38,
 "greenhouse:shein": 64,
-"greenhouse:speechmatics": 1,
+"greenhouse:speechmatics": 2,
 "greenhouse:udemy": 244,
 "greenhouse:xai": 252,
 "lever:3pillarglobal": 34,
@@ -5980,24 +5980,25 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 882,
-"duration_s": 193.0,
+"boards": 4930,
+"duration_s": 364.7,
 "errors": {
-"0": 60,
-"429": 281
+"0": 32,
+"404": 2,
+"429": 900
 },
 "excluded_citizen_only": 0,
-"failed": 341,
-"immediate": 0,
-"interns": 3471,
-"jobs": 55148,
-"new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-17 01:16 ET",
-"throttled": 341,
+"failed": 934,
+"immediate": 1,
+"interns": 8582,
+"jobs": 180952,
+"new_alerts": 1,
+"ok": 3996,
+"ran_at": "2026-12-17 01:19 ET",
+"throttled": 932,
 "top_boards": 408,
-"top_ok": 360,
-"tracked_intern_postings": 30211
+"top_ok": 367,
+"tracked_intern_postings": 30214
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7170,6 +7171,7 @@
 "caterpillar|engineering": 1796398350,
 "caterpillar|graduates students": 1796041635,
 "caterpillar|information technology": 1796067225,
+"caterpillar|quality": 1797488367,
 "caterpillar|recruitment": 1796198495,
 "caterpillar|software": 1796198495,
 "catholic charities of the archdiocese|analytics development fund": 1797400163,
@@ -12132,5 +12134,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1354
+"sweep_n": 1355
 }
