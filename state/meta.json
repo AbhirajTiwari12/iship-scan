@@ -5873,7 +5873,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 221,
 "ashby:context": 36,
-"ashby:cursor": 258,
+"ashby:cursor": 259,
 "ashby:lendable": 39,
 "ashby:limble": 57,
 "ashby:parabola-io": 34,
@@ -5977,27 +5977,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1797467556,
+"last_digest": 1797476657,
 "last_run": {
-"boards": 877,
-"duration_s": 190.1,
+"boards": 875,
+"duration_s": 197.8,
 "errors": {
-"0": 53,
-"404": 1,
-"429": 274
+"0": 297,
+"429": 76
 },
 "excluded_citizen_only": 0,
-"failed": 328,
-"immediate": 1,
-"interns": 3454,
-"jobs": 55527,
-"new_alerts": 1,
-"ok": 549,
-"ran_at": "2026-12-16 21:54 ET",
-"throttled": 327,
-"top_boards": 409,
-"top_ok": 354,
-"tracked_intern_postings": 30130
+"failed": 373,
+"immediate": 0,
+"interns": 2042,
+"jobs": 51557,
+"new_alerts": 0,
+"ok": 502,
+"ran_at": "2026-12-16 22:04 ET",
+"throttled": 373,
+"top_boards": 408,
+"top_ok": 364,
+"tracked_intern_postings": 30132
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -12113,5 +12112,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1340
+"sweep_n": 1341
 }
