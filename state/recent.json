@@ -94960,5 +94960,43 @@
 "source": "greenhouse",
 "id": "gh:thenewyorktimes:4765079005",
 "_ts": 1797517862
+},
+{
+"role_title": "AI Intern (January 2027)",
+"company": "Vertiv",
+"posted_at": "2026-12-17",
+"link": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20293061",
+"detected_at": "2026-12-17 09:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "Huntsville, AL, United States | Westerville, OH, United States | Fort Lauderdale, FL, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "oracle",
+"id": "or:egup:CX:20293061",
+"_ts": 1797518234
+},
+{
+"role_title": "2027 Summer Engineering Co-Op - Morrow, GA",
+"company": "Sherwin-Williams",
+"posted_at": "2026-12-17 09:37 ET (first seen)",
+"link": "https://zapply.jobs/l/d/oracle-sherwin-williams-2625171?s=gh-internships-2027",
+"detected_at": "2026-12-17 09:37 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "Morrow, GA, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/oracle-sherwin-williams-2625171",
+"_ts": 1797518234
 }
 ]
