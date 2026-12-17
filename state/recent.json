@@ -95891,5 +95891,43 @@
 "source": "workday",
 "id": "wd:roche:roche-ext:202612-132253",
 "_ts": 1797511990
+},
+{
+"role_title": "2027, Americas, Returnship Program, Dallas, Operations, Seasonal Intern",
+"company": "Goldman Sachs",
+"posted_at": "2026-12-17",
+"link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191693",
+"detected_at": "2026-12-17 08:03 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Dallas, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "oracle",
+"id": "or:hdpc:LateralHiring:191693",
+"_ts": 1797512624
+},
+{
+"role_title": "Winter Internship",
+"company": "AtkinsRéalis",
+"posted_at": "2026-12-17 08:03 ET (first seen)",
+"link": "https://slihrms.wd3.myworkdayjobs.com/careers/job/HKKowloon_Harbour-City/Winter-Internship_R-164310",
+"detected_at": "2026-12-17 08:03 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "HK.Kowloon_Harbour City",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:slihrms:careers:R-164310",
+"_ts": 1797512624
 }
 ]

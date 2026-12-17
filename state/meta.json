@@ -5996,24 +5996,24 @@
 "fails_v": 2,
 "last_digest": 1797508855,
 "last_run": {
-"boards": 859,
-"duration_s": 189.3,
+"boards": 4907,
+"duration_s": 408.2,
 "errors": {
-"0": 46,
-"429": 267
+"0": 20,
+"429": 859
 },
 "excluded_citizen_only": 0,
-"failed": 313,
-"immediate": 0,
-"interns": 3581,
-"jobs": 55436,
-"new_alerts": 0,
-"ok": 546,
-"ran_at": "2026-12-17 08:00 ET",
-"throttled": 313,
+"failed": 879,
+"immediate": 1,
+"interns": 8760,
+"jobs": 182111,
+"new_alerts": 2,
+"ok": 4028,
+"ran_at": "2026-12-17 08:03 ET",
+"throttled": 879,
 "top_boards": 398,
-"top_ok": 368,
-"tracked_intern_postings": 30335
+"top_ok": 366,
+"tracked_intern_postings": 30337
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6625,6 +6625,7 @@
 "atalanta|engineer software": 1797400355,
 "atalanta|phd researcher software understanding": 1796289638,
 "ati|design engineering": 1796202102,
+"atkinsrealis|": 1797512624,
 "atkinsrealis|architecture": 1796390771,
 "atkinsrealis|coordinator jr project": 1796943374,
 "atkinsrealis|coordinator project": 1796943374,
@@ -8280,6 +8281,7 @@
 "gofundme|design product": 1797295636,
 "gofundme|engineer learning machine": 1796253918,
 "gofundme|engineer software": 1796261633,
+"goldman sachs|americas dallas operations program returnship seasonal": 1797512624,
 "goldman sachs|analyst multiple teams": 1797204712,
 "gordon food service|": 1796157647,
 "gordon food service|administrator associate network": 1796151086,
@@ -12175,5 +12177,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1382
+"sweep_n": 1383
 }
