@@ -5886,7 +5886,7 @@
 "greenhouse:auctane": 59,
 "greenhouse:cribl": 47,
 "greenhouse:drivewealth": 31,
-"greenhouse:hankooktireamericacorp": 52,
+"greenhouse:hankooktireamericacorp": 53,
 "greenhouse:layerzerolabs": 13,
 "greenhouse:lucidbots": 47,
 "greenhouse:qgenda": 38,
@@ -5997,24 +5997,25 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 857,
-"duration_s": 205.3,
+"boards": 4905,
+"duration_s": 431.8,
 "errors": {
-"0": 71,
-"429": 280
+"0": 19,
+"404": 1,
+"429": 840
 },
 "excluded_citizen_only": 0,
-"failed": 351,
-"immediate": 0,
-"interns": 3430,
-"jobs": 54131,
-"new_alerts": 0,
-"ok": 506,
-"ran_at": "2026-12-17 06:04 ET",
-"throttled": 351,
+"failed": 860,
+"immediate": 1,
+"interns": 8902,
+"jobs": 182338,
+"new_alerts": 1,
+"ok": 4045,
+"ran_at": "2026-12-17 06:08 ET",
+"throttled": 859,
 "top_boards": 398,
-"top_ok": 333,
-"tracked_intern_postings": 30268
+"top_ok": 371,
+"tracked_intern_postings": 30281
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6900,6 +6901,7 @@
 "boeing|all business conversion entry functions level program to": 1796049628,
 "boeing|all business conversion functions program to": 1796319373,
 "boeing|alva boeing engineering paid program": 1797380765,
+"boeing|boeing bsc engineering graduate paid program student": 1797505705,
 "boeing|boeing digital idt information paid program s security technology": 1796137861,
 "boeing|conversion engineering program to": 1796152309,
 "boeing|engineering": 1796156081,
@@ -12163,5 +12165,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1374
+"sweep_n": 1375
 }

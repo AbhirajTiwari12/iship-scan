@@ -95739,5 +95739,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000167642602",
 "_ts": 1797505124
+},
+{
+"role_title": "Boeing BSC Graduate Student Internship Program (Paid) – Engineering",
+"company": "The Boeing Company",
+"posted_at": "2026-12-17 06:08 ET (first seen)",
+"link": "https://boeing.wd1.myworkdayjobs.com/INTERN/job/USA---North-Charleston-SC/Boeing-BSC-Graduate-Student-Internship-Program--Paid----Engineering_JR2026531980",
+"detected_at": "2026-12-17 06:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "USA - North Charleston, SC",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "MS",
+"score": 68,
+"source": "workday",
+"id": "wd:boeing:INTERN:JR2026531980",
+"_ts": 1797505705
 }
 ]
