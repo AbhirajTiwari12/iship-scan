@@ -5996,24 +5996,24 @@
 "fails_v": 2,
 "last_digest": 1797508855,
 "last_run": {
-"boards": 4907,
-"duration_s": 408.2,
+"boards": 5098,
+"duration_s": 339.8,
 "errors": {
-"0": 20,
-"429": 859
+"0": 26,
+"429": 1026
 },
 "excluded_citizen_only": 0,
-"failed": 879,
-"immediate": 1,
-"interns": 8760,
-"jobs": 182111,
-"new_alerts": 2,
-"ok": 4028,
-"ran_at": "2026-12-17 08:03 ET",
-"throttled": 879,
+"failed": 1052,
+"immediate": 2,
+"interns": 8799,
+"jobs": 182223,
+"new_alerts": 4,
+"ok": 4046,
+"ran_at": "2026-12-17 08:23 ET",
+"throttled": 1052,
 "top_boards": 398,
-"top_ok": 366,
-"tracked_intern_postings": 30337
+"top_ok": 363,
+"tracked_intern_postings": 30344
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6360,6 +6360,8 @@
 "ametek|12498 information ny technology woodstock": 1796020494,
 "ametek|19426 collegeville engineering pa": 1797117771,
 "ametek|30339 atlanta engineering ga": 1796054974,
+"ametek|45414 dayton engineering oh": 1797513829,
+"ametek|46562 engineering pierceton": 1797513829,
 "ametek|60504 aurora excellence il operational": 1796635079,
 "ametek|77064 ai analytics houston tx": 1796210988,
 "ametek|92121 ai automation ca diego engineering san": 1796970824,
@@ -7865,7 +7867,7 @@
 "fedex freight|10580 apprentice driver road": 1797487866,
 "fedex freight|apprentice b class driver": 1796201448,
 "fedex freight|apprentice city driver": 1797492940,
-"fedex freight|apprentice driver road": 1797487866,
+"fedex freight|apprentice driver road": 1797513829,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|corporate services support undergraduate": 1796937563,
 "fidelity investments|data development quantitative science": 1796318833,
@@ -12064,6 +12066,7 @@
 "wsp|civil engineering": 1797373398,
 "wsp|construction engineering": 1796424894,
 "wsp|data science": 1797303892,
+"wsp|distribution power": 1797513829,
 "wsp|ecology restoration": 1796328680,
 "wsp|electrical engineering": 1797442606,
 "wsp|electrical engineering substation": 1796932740,
@@ -12177,5 +12180,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1383
+"sweep_n": 1384
 }
