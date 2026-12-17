@@ -5899,8 +5899,8 @@
 "lever:zushealth": 18,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 35,
-"workable:coldquanta": 9,
-"workable:twgai": 51,
+"workable:coldquanta": 10,
+"workable:twgai": 52,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
 "workday:allstate|wd5|sourcing_event": 6,
@@ -5997,24 +5997,25 @@
 "fails_v": 2,
 "last_digest": 1797508855,
 "last_run": {
-"boards": 858,
-"duration_s": 192.9,
+"boards": 5101,
+"duration_s": 418.6,
 "errors": {
-"0": 52,
-"429": 274
+"0": 16,
+"404": 2,
+"429": 1002
 },
 "excluded_citizen_only": 0,
-"failed": 326,
-"immediate": 1,
-"interns": 3489,
-"jobs": 54952,
-"new_alerts": 5,
-"ok": 532,
-"ran_at": "2026-12-17 07:40 ET",
-"throttled": 326,
+"failed": 1020,
+"immediate": 0,
+"interns": 8777,
+"jobs": 182636,
+"new_alerts": 1,
+"ok": 4081,
+"ran_at": "2026-12-17 07:53 ET",
+"throttled": 1018,
 "top_boards": 398,
-"top_ok": 354,
-"tracked_intern_postings": 30330
+"top_ok": 373,
+"tracked_intern_postings": 30334
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10589,6 +10590,7 @@
 "roche|12 1st an as business cardiometabolic core international ipm lab manager march months product rotkreuz team": 1796919570,
 "roche|12 6 bge development months rotkreuz sensor": 1797501616,
 "roche|12 6 biorepository months rotkreuz": 1796205715,
+"roche|12 9 aav basel engineering month research": 1797511990,
 "roche|12 basel development downstream months oligonucleotides process": 1797501616,
 "roche|12 commercialization consumer months rotkreuz team": 1796205715,
 "roche|12 engineering months software": 1797332340,
@@ -12175,5 +12177,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1381
+"sweep_n": 1382
 }
