@@ -5996,24 +5996,24 @@
 "fails_v": 2,
 "last_digest": 1797519692,
 "last_run": {
-"boards": 4903,
-"duration_s": 396.6,
+"boards": 856,
+"duration_s": 201.1,
 "errors": {
-"0": 15,
-"429": 845
+"0": 45,
+"429": 267
 },
-"excluded_citizen_only": 1,
-"failed": 860,
-"immediate": 0,
-"interns": 8812,
-"jobs": 182624,
-"new_alerts": 3,
-"ok": 4043,
-"ran_at": "2026-12-17 10:31 ET",
-"throttled": 860,
+"excluded_citizen_only": 0,
+"failed": 312,
+"immediate": 1,
+"interns": 3528,
+"jobs": 55390,
+"new_alerts": 1,
+"ok": 544,
+"ran_at": "2026-12-17 10:41 ET",
+"throttled": 312,
 "top_boards": 398,
-"top_ok": 375,
-"tracked_intern_postings": 30424
+"top_ok": 362,
+"tracked_intern_postings": 30425
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11896,6 +11896,7 @@
 "vertex pharmaceuticals|epidemiology": 1796742749,
 "vertex pharmaceuticals|programming statistical": 1796669883,
 "vertex|ai automation culture people": 1797346235,
+"vertiv|ai": 1797522083,
 "vertiv|ai january": 1797518234,
 "vertiv|engineering software": 1796329048,
 "vertiv|engineering test": 1797520112,
