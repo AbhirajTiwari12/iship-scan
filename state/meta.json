@@ -5893,7 +5893,7 @@
 "greenhouse:shein": 64,
 "greenhouse:speechmatics": 6,
 "greenhouse:udemy": 244,
-"greenhouse:xai": 252,
+"greenhouse:xai": 253,
 "lever:3pillarglobal": 34,
 "lever:gravie": 36,
 "lever:zushealth": 18,
@@ -5996,24 +5996,25 @@
 "fails_v": 2,
 "last_digest": 1797514400,
 "last_run": {
-"boards": 859,
-"duration_s": 194.1,
+"boards": 4904,
+"duration_s": 442.3,
 "errors": {
-"0": 43,
-"429": 276
+"0": 21,
+"404": 1,
+"429": 844
 },
 "excluded_citizen_only": 0,
-"failed": 319,
+"failed": 866,
 "immediate": 0,
-"interns": 3495,
-"jobs": 55373,
-"new_alerts": 0,
-"ok": 540,
-"ran_at": "2026-12-17 08:57 ET",
-"throttled": 319,
-"top_boards": 398,
-"top_ok": 354,
-"tracked_intern_postings": 30354
+"interns": 8819,
+"jobs": 181917,
+"new_alerts": 1,
+"ok": 4038,
+"ran_at": "2026-12-17 09:00 ET",
+"throttled": 865,
+"top_boards": 399,
+"top_ok": 370,
+"tracked_intern_postings": 30356
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10594,6 +10595,7 @@
 "roche|12 1st an as business cardiometabolic core international ipm lab manager march months product rotkreuz team": 1796919570,
 "roche|12 6 bge development months rotkreuz sensor": 1797501616,
 "roche|12 6 biorepository months rotkreuz": 1796205715,
+"roche|12 9 aav basel characterization months production": 1797516059,
 "roche|12 9 aav basel engineering month research": 1797511990,
 "roche|12 basel development downstream months oligonucleotides process": 1797501616,
 "roche|12 commercialization consumer months rotkreuz team": 1796205715,
@@ -12182,5 +12184,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1386
+"sweep_n": 1387
 }
