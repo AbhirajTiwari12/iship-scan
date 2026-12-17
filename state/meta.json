@@ -5996,24 +5996,24 @@
 "fails_v": 2,
 "last_digest": 1797519692,
 "last_run": {
-"boards": 856,
-"duration_s": 201.1,
+"boards": 5096,
+"duration_s": 353.7,
 "errors": {
-"0": 45,
-"429": 267
+"0": 30,
+"429": 1048
 },
-"excluded_citizen_only": 0,
-"failed": 312,
-"immediate": 1,
-"interns": 3528,
-"jobs": 55390,
-"new_alerts": 1,
-"ok": 544,
-"ran_at": "2026-12-17 10:41 ET",
-"throttled": 312,
+"excluded_citizen_only": 1,
+"failed": 1078,
+"immediate": 0,
+"interns": 8668,
+"jobs": 181189,
+"new_alerts": 6,
+"ok": 4018,
+"ran_at": "2026-12-17 10:51 ET",
+"throttled": 1078,
 "top_boards": 398,
-"top_ok": 362,
-"tracked_intern_postings": 30425
+"top_ok": 357,
+"tracked_intern_postings": 30440
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6828,7 +6828,8 @@
 "bernhard|electrical engineering": 1796226631,
 "bernhard|emerging engineering technologies": 1796139070,
 "bernhard|engineering": 1796423303,
-"bertelsmann|analyst soc": 1797520873,
+"bertelsmann|analyst soc": 1797522693,
+"bertelsmann|cyber engineer security": 1797522693,
 "betanxt|cloud infrastructure technology": 1795999879,
 "betanxt|engineering product": 1795999879,
 "betanxt|management product": 1795999879,
@@ -10469,6 +10470,7 @@
 "rescale|engineer hpc services": 1796548796,
 "rescue committee irc|case management resettlement spring2027": 1796134482,
 "rescue committee irc|immigration": 1796331585,
+"research innovations|expert fires matter operations subject targeting": 1797522693,
 "resonetics|engineering manufacturing": 1796418516,
 "respec|engineering geology student": 1797012788,
 "resultant|a chicago consulting hybrid m": 1796233245,
@@ -11830,6 +11832,7 @@
 "vantive|project": 1796028939,
 "varda space|engineering structures": 1796780065,
 "vcu health|ct prn radiology student worker": 1796063363,
+"velco|energy management operations system": 1797522693,
 "venerable|actuarial": 1796233808,
 "venerable|it": 1797124361,
 "veolia environnement|": 1796693761,
@@ -12080,11 +12083,13 @@
 "wpp media|associate client facing functions media program": 1796061722,
 "wpp media|associate corporate functions program": 1796061722,
 "wpp media|graduate media performance programmatic wpp": 1797246229,
+"wpromote|design experiential": 1797522693,
+"wpromote|experiential production": 1797522693,
 "wps health solutions|ai analyst data governance": 1797467556,
 "wps health solutions|analyst data": 1797381990,
 "wray ward|design digital": 1796202102,
 "wsp|advanced energy": 1797303892,
-"wsp|civil engineering": 1797521482,
+"wsp|civil engineering": 1797522693,
 "wsp|construction engineering": 1796424894,
 "wsp|data science": 1797303892,
 "wsp|distribution power": 1797519026,
@@ -12203,5 +12208,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1393
+"sweep_n": 1394
 }
