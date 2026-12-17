@@ -5998,23 +5998,23 @@
 "last_digest": 1797476657,
 "last_run": {
 "boards": 857,
-"duration_s": 200.7,
+"duration_s": 208.8,
 "errors": {
-"0": 296,
-"429": 39
+"0": 284,
+"429": 42
 },
 "excluded_citizen_only": 0,
-"failed": 335,
-"immediate": 2,
-"interns": 2129,
-"jobs": 52391,
-"new_alerts": 2,
-"ok": 522,
-"ran_at": "2026-12-17 06:18 ET",
-"throttled": 335,
+"failed": 326,
+"immediate": 0,
+"interns": 2140,
+"jobs": 52626,
+"new_alerts": 1,
+"ok": 531,
+"ran_at": "2026-12-17 06:22 ET",
+"throttled": 326,
 "top_boards": 398,
-"top_ok": 380,
-"tracked_intern_postings": 30288
+"top_ok": 381,
+"tracked_intern_postings": 30290
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8513,7 +8513,7 @@
 "icd|corporate": 1796245137,
 "icf|atlanta carolina ga operations program south": 1797380765,
 "icf|biologist tx wildlife": 1796696205,
-"icf|ca designer landscape": 1797466710,
+"icf|ca designer landscape": 1797506542,
 "icf|california energy engineer southern": 1796313057,
 "icf|california natural resources southern": 1796863981,
 "icf|md operations program va": 1796846200,

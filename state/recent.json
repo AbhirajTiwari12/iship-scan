@@ -95777,5 +95777,24 @@
 "source": "workday",
 "id": "wd:jabil:jabil_careers:J2472167",
 "_ts": 1797506337
+},
+{
+"role_title": "2027 Summer Intern, Landscape Designer (CA - Remote)",
+"company": "ICF International",
+"posted_at": "2026-12-17 06:22 ET (first seen)",
+"link": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/Sacramento-CA/XMLNAME-2027-Summer-Intern--Landscape-Designer--CA---Remote-_R2604127",
+"detected_at": "2026-12-17 06:22 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "General",
+"location": "Sacramento, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 55,
+"source": "workday",
+"id": "wd:icf:icfexternal_career_site:R2604127",
+"_ts": 1797506542
 }
 ]
