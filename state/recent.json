@@ -1,24 +1,5 @@
 [
 {
-"role_title": "2027 Cloud Solutions Engineer / Site Reliability Undergrad Intern",
-"company": "The Aerospace Corporation",
-"posted_at": "2026-12-03 06:18 ET (first seen)",
-"link": "https://aero.wd5.myworkdayjobs.com/external/job/El-Segundo-CA/XMLNAME-2027-Cloud-Solutions-Engineer---Site-Reliability-Undergrad-Intern_R016714",
-"detected_at": "2026-12-03 06:18 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "SWE",
-"location": "3 Locations",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 76,
-"source": "workday",
-"id": "wd:aero:external:R016714",
-"_ts": 1796296711
-},
-{
 "role_title": "Metrology & Calibration Internship",
 "company": "Sanofi",
 "posted_at": "2026-12-03 06:28 ET (first seen)",
@@ -95758,5 +95739,43 @@
 "source": "workday",
 "id": "wd:boeing:INTERN:JR2026531980",
 "_ts": 1797505705
+},
+{
+"role_title": "IT Business Engagement Intern",
+"company": "Jabil",
+"posted_at": "2026-12-17 06:18 ET (first seen)",
+"link": "https://jabil.wd5.myworkdayjobs.com/jabil_careers/job/St-PetersburgTampa-FL/IT-Business-Engagement-Intern_J2473438",
+"detected_at": "2026-12-17 06:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "St. Petersburg/Tampa, FL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:jabil:jabil_careers:J2473438",
+"_ts": 1797506337
+},
+{
+"role_title": "Engineering Intern",
+"company": "Jabil",
+"posted_at": "2026-12-17 06:18 ET (first seen)",
+"link": "https://jabil.wd5.myworkdayjobs.com/jabil_careers/job/Claremont-NH/Engineering-Intern_J2472167",
+"detected_at": "2026-12-17 06:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Claremont, NH",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:jabil:jabil_careers:J2472167",
+"_ts": 1797506337
 }
 ]
