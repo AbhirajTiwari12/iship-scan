@@ -5979,24 +5979,23 @@
 "fails_v": 2,
 "last_digest": 1797467556,
 "last_run": {
-"boards": 5117,
-"duration_s": 334.8,
+"boards": 874,
+"duration_s": 183.9,
 "errors": {
-"0": 30,
-"404": 3,
-"429": 990
+"0": 51,
+"429": 257
 },
 "excluded_citizen_only": 0,
-"failed": 1023,
-"immediate": 2,
-"interns": 8758,
-"jobs": 183076,
-"new_alerts": 3,
-"ok": 4094,
-"ran_at": "2026-12-16 20:21 ET",
-"throttled": 1020,
+"failed": 308,
+"immediate": 0,
+"interns": 3421,
+"jobs": 56045,
+"new_alerts": 0,
+"ok": 566,
+"ran_at": "2026-12-16 20:27 ET",
+"throttled": 308,
 "top_boards": 408,
-"top_ok": 369,
+"top_ok": 372,
 "tracked_intern_postings": 30082
 },
 "sigs": {
