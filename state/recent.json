@@ -93250,5 +93250,43 @@
 "source": "oracle",
 "id": "or:eewl:CX:12150",
 "_ts": 1797547916
+},
+{
+"role_title": "Marketing Application Developer Intern - Summer 2027",
+"company": "Rocket Companies",
+"posted_at": "2026-12-17 18:01 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084398?s=gh-internships-2027",
+"detected_at": "2026-12-17 18:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Detroit, MI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084398",
+"_ts": 1797548467
+},
+{
+"role_title": "Hospice/Camp Clover Summer Intern",
+"company": "Atlantic Health System",
+"posted_at": "2026-12-17",
+"link": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35331",
+"detected_at": "2026-12-17 18:01 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Morristown, NJ, United States",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (asylee)",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:erqh:CX_1001:35331",
+"_ts": 1797548467
 }
 ]
