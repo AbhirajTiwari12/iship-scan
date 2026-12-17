@@ -5876,7 +5876,7 @@
 "ashby:cursor": 259,
 "ashby:lendable": 39,
 "ashby:limble": 57,
-"ashby:parabola-io": 37,
+"ashby:parabola-io": 38,
 "ashby:the-robotics-company": 57,
 "breezy:opensea": 6,
 "greenhouse:60decibelsinc": 14,
@@ -5895,7 +5895,7 @@
 "greenhouse:udemy": 244,
 "greenhouse:xai": 252,
 "lever:3pillarglobal": 34,
-"lever:gravie": 31,
+"lever:gravie": 32,
 "lever:zushealth": 18,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 35,
@@ -5924,7 +5924,6 @@
 "workday:flir|wd1|flircareers": 6,
 "workday:fox|wd1|Domestic": 6,
 "workday:fticonsulting|wd108|FTIConsultingCareers": 6,
-"workday:fticonsulting|wd108|FTIConsultingCareersPrivate": 6,
 "workday:gapinc|wd1|GAPINC": 6,
 "workday:gdit|wd5|external_career_site": 15,
 "workday:geico|wd1|External": 6,
@@ -5998,24 +5997,25 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 855,
-"duration_s": 198.0,
+"boards": 5096,
+"duration_s": 393.4,
 "errors": {
-"0": 48,
-"429": 269
+"0": 38,
+"404": 1,
+"429": 978
 },
 "excluded_citizen_only": 0,
-"failed": 317,
+"failed": 1017,
 "immediate": 0,
-"interns": 3437,
-"jobs": 55171,
-"new_alerts": 1,
-"ok": 538,
-"ran_at": "2026-12-17 04:38 ET",
-"throttled": 317,
+"interns": 8781,
+"jobs": 182021,
+"new_alerts": 2,
+"ok": 4079,
+"ran_at": "2026-12-17 05:00 ET",
+"throttled": 1016,
 "top_boards": 398,
-"top_ok": 352,
-"tracked_intern_postings": 30252
+"top_ok": 350,
+"tracked_intern_postings": 30258
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10578,7 +10578,9 @@
 "rochester regional health|applications web": 1796052998,
 "roche|": 1796919570,
 "roche|12 1st an as business cardiometabolic core international ipm lab manager march months product rotkreuz team": 1796919570,
+"roche|12 6 bge development months rotkreuz sensor": 1797501616,
 "roche|12 6 biorepository months rotkreuz": 1796205715,
+"roche|12 basel development downstream months oligonucleotides process": 1797501616,
 "roche|12 commercialization consumer months rotkreuz team": 1796205715,
 "roche|12 engineering months software": 1797332340,
 "roche|12 international manager months neurology product rotkreuz": 1796661864,
@@ -12158,5 +12160,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1368
+"sweep_n": 1370
 }

@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Software Application Engineer Intern",
-"company": "KLA",
-"posted_at": "2026-12-03 04:51 ET (first seen)",
-"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Austin-TX/Software-Application-Engineer-Intern_2643260",
-"detected_at": "2026-12-03 04:51 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "SWE",
-"location": "2 Locations",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 87,
-"source": "workday",
-"id": "wd:kla:UR:2643260",
-"_ts": 1796291507
-},
-{
 "role_title": "Internship - Nucleic Acid Sciences for Gene Therapy Technical Development (m/f/d)",
 "company": "Roche",
 "posted_at": "2026-12-03 05:01 ET (first seen)",
@@ -95758,5 +95739,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:0bd6b639-e650-429c-b3cd-128c427e9cef",
 "_ts": 1797500301
+},
+{
+"role_title": "Internship in BGE Sensor Development (Rotkreuz, 6-12 months)",
+"company": "Roche",
+"posted_at": "2026-12-17 05:00 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Rotkreuz/Internship-in-BGE-Sensor-Development--Rotkreuz--6-12-months-_202612-132238",
+"detected_at": "2026-12-17 05:00 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "EE/ECE",
+"location": "Rotkreuz",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 46,
+"source": "workday",
+"id": "wd:roche:roche-ext:202612-132238",
+"_ts": 1797501616
+},
+{
+"role_title": "Internship - Downstream process development for oligonucleotides (12 Months in Basel)",
+"company": "Roche",
+"posted_at": "2026-12-17 05:00 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship---Downstream-process-development-for-oligonucleotides--12-Months-in-Basel-_202612-131820",
+"detected_at": "2026-12-17 05:00 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Basel",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:roche:roche-ext:202612-131820",
+"_ts": 1797501616
 }
 ]
