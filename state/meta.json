@@ -5922,7 +5922,7 @@
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 26,
 "workday:gilead|wd1|gileadcareers": 6,
-"workday:globalhr|wd5|Private_Posting_No_TMP": 13,
+"workday:globalhr|wd5|Private_Posting_No_TMP": 15,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 166,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
@@ -5980,23 +5980,23 @@
 "last_digest": 1797476657,
 "last_run": {
 "boards": 875,
-"duration_s": 203.9,
+"duration_s": 202.0,
 "errors": {
-"0": 199,
-"429": 119
+"0": 178,
+"429": 135
 },
 "excluded_citizen_only": 0,
-"failed": 318,
+"failed": 313,
 "immediate": 1,
-"interns": 3488,
-"jobs": 55735,
-"new_alerts": 2,
-"ok": 557,
-"ran_at": "2026-12-16 22:34 ET",
-"throttled": 318,
+"interns": 3410,
+"jobs": 55897,
+"new_alerts": 1,
+"ok": 562,
+"ran_at": "2026-12-16 22:52 ET",
+"throttled": 313,
 "top_boards": 408,
-"top_ok": 362,
-"tracked_intern_postings": 30156
+"top_ok": 367,
+"tracked_intern_postings": 30157
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6140,7 +6140,7 @@
 "aerospace|decontamination research surface undergraduate": 1796877262,
 "aerospace|dynamic environments undergraduate": 1796846200,
 "aerospace|dynamics flight graduate loads structural": 1797038337,
-"aerospace|dynamics flight loads structural undergraduate": 1797477235,
+"aerospace|dynamics flight loads structural undergraduate": 1797479570,
 "aerospace|effects electromagnetic environmental undergrad": 1796738622,
 "aerospace|electro engineering grad optical": 1797038337,
 "aerospace|electro engineering optical undergrad": 1797038337,
@@ -12119,5 +12119,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1343
+"sweep_n": 1344
 }
