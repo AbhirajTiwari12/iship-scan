@@ -5895,7 +5895,7 @@
 "greenhouse:udemy": 244,
 "greenhouse:xai": 252,
 "lever:3pillarglobal": 34,
-"lever:gravie": 32,
+"lever:gravie": 34,
 "lever:zushealth": 18,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 35,
@@ -5997,24 +5997,25 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 856,
-"duration_s": 187.2,
+"boards": 5096,
+"duration_s": 331.2,
 "errors": {
-"0": 53,
-"429": 273
+"0": 31,
+"404": 1,
+"429": 1012
 },
 "excluded_citizen_only": 0,
-"failed": 326,
+"failed": 1044,
 "immediate": 0,
-"interns": 3476,
-"jobs": 55100,
+"interns": 8640,
+"jobs": 181515,
 "new_alerts": 1,
-"ok": 530,
-"ran_at": "2026-12-17 05:06 ET",
-"throttled": 326,
+"ok": 4052,
+"ran_at": "2026-12-17 05:30 ET",
+"throttled": 1043,
 "top_boards": 398,
-"top_ok": 352,
-"tracked_intern_postings": 30259
+"top_ok": 356,
+"tracked_intern_postings": 30263
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11946,6 +11947,7 @@
 "watts water|engineering": 1796319553,
 "watts water|gps student worker": 1796147598,
 "wavestone|3 6 consultant cybersecurity from months to": 1796044785,
+"wavestone|6 consultant cybersecurity months": 1797503404,
 "wavestone|artificial consulting cybersecurity intelligence luxembourg wavestone": 1796899932,
 "wawa|engineering operations": 1796402224,
 "waymo|": 1796774741,
@@ -12160,5 +12162,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1370
+"sweep_n": 1372
 }
