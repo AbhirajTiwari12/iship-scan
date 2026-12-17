@@ -92927,5 +92927,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-sysco-syscocareers-R276005",
 "_ts": 1797551222
+},
+{
+"role_title": "Marketing Application Developer Intern - Summer 2027",
+"company": "Rocket Mortgage",
+"posted_at": "2026-12-17 18:50 ET (first seen)",
+"link": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Marketing-Application-Developer-Intern---Summer-2027_R-084398",
+"detected_at": "2026-12-17 18:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Detroit, MI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:quickenloans:rocket_careers:R-084398",
+"_ts": 1797551430
+},
+{
+"role_title": "Mechanical Engineering Intern",
+"company": "Teledyne",
+"posted_at": "2026-12-17 18:50 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-flir-flircareers-REQ35562?s=gh-internships-2027",
+"detected_at": "2026-12-17 18:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Miamisburg, OH",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-flir-flircareers-REQ35562",
+"_ts": 1797551430
 }
 ]
