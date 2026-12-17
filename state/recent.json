@@ -95169,5 +95169,24 @@
 "source": "smartrecruiters",
 "id": "sr:CityofPhiladelphia:744000167717939",
 "_ts": 1797524582
+},
+{
+"role_title": "Analog Mixed-Signal Integrated Circuit Design Intern",
+"company": "Skyworks",
+"posted_at": "2026-12-17 10:11 ET",
+"link": "https://careers.skyworksinc.com/job/Hillsboro-Analog-Mixed-Signal-Integrated-Circuit-Design-Summer-Intern-(May-Aug-'27)-OR-97006/1459492700/?ats=successfactors",
+"detected_at": "2026-12-17 11:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "Hillsboro, OR",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "feed:simplify",
+"id": "fd:simplify:c48f7dbf-55ec-40b8-a641-9b0303e457bc",
+"_ts": 1797525092
 }
 ]
