@@ -96100,5 +96100,24 @@
 "source": "feed:theoxiong",
 "id": "fd:theoxiong:https://swejoblists.com/jobs/developer-productivity-intern-summer-2027-fightcamp-53632",
 "_ts": 1797485374
+},
+{
+"role_title": "Intern, Manufacturing & Industrial Engineering",
+"company": "Moog",
+"posted_at": "2026-12-17 00:42 ET (first seen)",
+"link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Manufacturing---Industrial-Engineering_R-26-22127",
+"detected_at": "2026-12-17 00:42 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Other Eng",
+"location": "Buffalo, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 50,
+"source": "workday",
+"id": "wd:moog:moog_external_career_site:R-26-22127",
+"_ts": 1797486168
 }
 ]

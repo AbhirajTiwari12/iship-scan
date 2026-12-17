@@ -5878,7 +5878,7 @@
 "ashby:limble": 57,
 "ashby:parabola-io": 34,
 "ashby:the-robotics-company": 57,
-"greenhouse:60decibelsinc": 12,
+"greenhouse:60decibelsinc": 13,
 "greenhouse:abnormalsecurity": 52,
 "greenhouse:amca": 43,
 "greenhouse:apolloio": 60,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 879,
-"duration_s": 199.3,
+"boards": 5120,
+"duration_s": 342.4,
 "errors": {
-"0": 51,
-"429": 266
+"0": 35,
+"404": 1,
+"429": 1030
 },
 "excluded_citizen_only": 0,
-"failed": 317,
-"immediate": 1,
-"interns": 3437,
-"jobs": 55748,
-"new_alerts": 3,
-"ok": 562,
-"ran_at": "2026-12-17 00:29 ET",
-"throttled": 317,
+"failed": 1066,
+"immediate": 0,
+"interns": 8661,
+"jobs": 182029,
+"new_alerts": 1,
+"ok": 4054,
+"ran_at": "2026-12-17 00:42 ET",
+"throttled": 1065,
 "top_boards": 408,
-"top_ok": 364,
-"tracked_intern_postings": 30201
+"top_ok": 363,
+"tracked_intern_postings": 30203
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9578,7 +9579,7 @@
 "moog|ehs": 1796400284,
 "moog|electrical engineering": 1796861099,
 "moog|engineering facilities": 1797005935,
-"moog|engineering industrial manufacturing": 1797035013,
+"moog|engineering industrial manufacturing": 1797486168,
 "moog|engineering internships undergraduate wolverhampton": 1797359551,
 "moog|engineering manufacturing": 1796142977,
 "moog|engineering product": 1796861099,
@@ -12128,5 +12129,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1351
+"sweep_n": 1352
 }
