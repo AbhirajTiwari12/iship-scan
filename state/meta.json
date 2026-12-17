@@ -5893,7 +5893,7 @@
 "greenhouse:shein": 64,
 "greenhouse:speechmatics": 6,
 "greenhouse:udemy": 244,
-"greenhouse:xai": 259,
+"greenhouse:xai": 260,
 "lever:3pillarglobal": 34,
 "lever:gravie": 36,
 "lever:zushealth": 18,
@@ -5997,26 +5997,25 @@
 "fails_v": 2,
 "last_digest": 1797514400,
 "last_run": {
-"boards": 858,
-"duration_s": 181.8,
+"boards": 4904,
+"duration_s": 367.4,
 "errors": {
-"0": 282,
-"403": 1,
+"0": 23,
 "404": 1,
-"429": 83
+"429": 853
 },
 "excluded_citizen_only": 0,
-"failed": 367,
-"immediate": 0,
-"interns": 2021,
-"jobs": 51355,
-"new_alerts": 0,
-"ok": 491,
-"ran_at": "2026-12-17 09:27 ET",
-"throttled": 365,
+"failed": 877,
+"immediate": 1,
+"interns": 8641,
+"jobs": 180994,
+"new_alerts": 2,
+"ok": 4027,
+"ran_at": "2026-12-17 09:31 ET",
+"throttled": 876,
 "top_boards": 399,
-"top_ok": 359,
-"tracked_intern_postings": 30366
+"top_ok": 365,
+"tracked_intern_postings": 30371
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9778,6 +9777,7 @@
 "new york post|10 24 a digital hours news production week weeks": 1796439111,
 "new york post|10 24 a hours news reporting week weeks": 1796439111,
 "new york post|10 24 a hours page reporting six week weeks": 1796439111,
+"new york times|cybersecurity": 1797517862,
 "newmark|": 1796233245,
 "newyork presbyterian|diem per pharmacy": 1796332126,
 "nexstar|accounts payable": 1797267850,
@@ -11322,6 +11322,7 @@
 "state street|analytics centralized enterprise management modeling operations risk": 1796139070,
 "state street|analytics centralized enterprise management modeling operations risk state street": 1796133823,
 "state street|data engineering full jan june product technology time": 1797457152,
+"state street|data intelligence product state street team": 1797517862,
 "state street|design full jan june time ui ux": 1797457152,
 "state street|development full jan june stack time": 1797488736,
 "state street|engineer full intergration jan june services software time": 1797488736,
@@ -12187,5 +12188,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1388
+"sweep_n": 1389
 }
