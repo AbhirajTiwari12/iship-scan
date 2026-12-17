@@ -5877,11 +5877,11 @@
 "ashby:lendable": 39,
 "ashby:limble": 57,
 "ashby:parabola-io": 34,
-"ashby:the-robotics-company": 53,
+"ashby:the-robotics-company": 54,
 "greenhouse:60decibelsinc": 10,
 "greenhouse:abnormalsecurity": 52,
 "greenhouse:amca": 43,
-"greenhouse:apolloio": 56,
+"greenhouse:apolloio": 57,
 "greenhouse:auctane": 55,
 "greenhouse:cribl": 43,
 "greenhouse:drivewealth": 31,
@@ -5897,7 +5897,7 @@
 "lever:zushealth": 18,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 31,
-"workable:coldquanta": 5,
+"workable:coldquanta": 6,
 "workable:twgai": 48,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797467556,
 "last_run": {
-"boards": 874,
-"duration_s": 191.5,
+"boards": 5117,
+"duration_s": 334.8,
 "errors": {
-"0": 44,
-"429": 265
+"0": 30,
+"404": 3,
+"429": 990
 },
 "excluded_citizen_only": 0,
-"failed": 309,
-"immediate": 0,
-"interns": 3422,
-"jobs": 55924,
-"new_alerts": 1,
-"ok": 565,
-"ran_at": "2026-12-16 20:15 ET",
-"throttled": 309,
+"failed": 1023,
+"immediate": 2,
+"interns": 8758,
+"jobs": 183076,
+"new_alerts": 3,
+"ok": 4094,
+"ran_at": "2026-12-16 20:21 ET",
+"throttled": 1020,
 "top_boards": 408,
-"top_ok": 377,
-"tracked_intern_postings": 30076
+"top_ok": 369,
+"tracked_intern_postings": 30082
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6414,6 +6415,7 @@
 "annapurna labs u s|annapurna cloud development engineer hardware labs mechanical thermal": 1797278357,
 "antares nuclear|directed energy": 1797021496,
 "antares nuclear|engineering ms nuclear phd": 1796345449,
+"antares nuclear|engineering systems": 1797470486,
 "antares|directed energy": 1797025379,
 "antares|engineering ms nuclear phd": 1796348472,
 "anyware robotics|infrastructure robotics software": 1796207605,
@@ -10691,6 +10693,7 @@
 "rtx|engineer software": 1796083678,
 "rtx|engineering": 1796342597,
 "rtx|engineering general trident": 1796924689,
+"rtx|engineering imat systems": 1797470486,
 "rtx|engineering industrial": 1796693761,
 "rtx|engineering manufacturing": 1796331934,
 "rtx|engineering mechanical": 1796943156,
@@ -10701,6 +10704,7 @@
 "rtx|engineering quality": 1796229344,
 "rtx|engineering software": 1796147598,
 "rtx|engineering system": 1797351208,
+"rtx|engineering systems": 1797470486,
 "rtx|execution manufacturing mes system": 1796943156,
 "rtx|gen next onsite systems": 1796537329,
 "rtx|lab lead skillbridge": 1796274686,
@@ -12093,5 +12097,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1333
+"sweep_n": 1334
 }
