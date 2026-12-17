@@ -5888,7 +5888,7 @@
 "greenhouse:drivewealth": 31,
 "greenhouse:hankooktireamericacorp": 56,
 "greenhouse:layerzerolabs": 13,
-"greenhouse:lucidbots": 48,
+"greenhouse:lucidbots": 49,
 "greenhouse:qgenda": 38,
 "greenhouse:shein": 64,
 "greenhouse:speechmatics": 6,
@@ -5997,25 +5997,25 @@
 "fails_v": 2,
 "last_digest": 1797519692,
 "last_run": {
-"boards": 856,
-"duration_s": 194.4,
+"boards": 5096,
+"duration_s": 380.8,
 "errors": {
-"0": 55,
-"409": 1,
-"429": 269
+"0": 34,
+"404": 1,
+"429": 1010
 },
 "excluded_citizen_only": 0,
-"failed": 325,
+"failed": 1045,
 "immediate": 0,
-"interns": 3469,
-"jobs": 55087,
-"new_alerts": 1,
-"ok": 531,
-"ran_at": "2026-12-17 10:17 ET",
-"throttled": 324,
+"interns": 8722,
+"jobs": 181924,
+"new_alerts": 3,
+"ok": 4051,
+"ran_at": "2026-12-17 10:21 ET",
+"throttled": 1044,
 "top_boards": 398,
-"top_ok": 348,
-"tracked_intern_postings": 30404
+"top_ok": 357,
+"tracked_intern_postings": 30408
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6830,6 +6830,7 @@
 "bernhard|electrical engineering": 1796226631,
 "bernhard|emerging engineering technologies": 1796139070,
 "bernhard|engineering": 1796423303,
+"bertelsmann|analyst soc": 1797520873,
 "betanxt|cloud infrastructure technology": 1795999879,
 "betanxt|engineering product": 1795999879,
 "betanxt|management product": 1795999879,
@@ -7652,6 +7653,7 @@
 "dlhcorporation|1552 ai job support technology": 1796415094,
 "dlh|1552 ai job support technology": 1796408479,
 "dlh|ai support technology": 1796427284,
+"dlr|engineering mechanical": 1797520873,
 "dmc engineering|automation engineer seattle uw": 1797280059,
 "dmc engineering|engineer seattle systems test uw": 1797290379,
 "dmc engineering|engineer systems test": 1797293276,
@@ -10573,6 +10575,7 @@
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
 "robert bosch venture capital|diablo marketing npd technical tools": 1796755571,
 "robert bosch venture capital|digital management mandatory product strategy": 1797515497,
+"robert bosch venture capital|div emc engineer extracurricular f m test": 1797520873,
 "robert bosch venture capital|engineer production": 1797519026,
 "robert bosch venture capital|engineer project purchasing": 1796828074,
 "robert bosch venture capital|engineering manufacturing operations": 1796414405,
@@ -12199,5 +12202,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1391
+"sweep_n": 1392
 }
