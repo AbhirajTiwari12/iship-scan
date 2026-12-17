@@ -5998,25 +5998,24 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 4910,
-"duration_s": 369.2,
+"boards": 863,
+"duration_s": 199.3,
 "errors": {
-"0": 36,
-"404": 1,
-"429": 882
+"0": 48,
+"429": 282
 },
 "excluded_citizen_only": 0,
-"failed": 919,
-"immediate": 0,
-"interns": 8635,
-"jobs": 180752,
-"new_alerts": 2,
-"ok": 3991,
-"ran_at": "2026-12-17 03:13 ET",
-"throttled": 918,
+"failed": 330,
+"immediate": 1,
+"interns": 3442,
+"jobs": 55085,
+"new_alerts": 1,
+"ok": 533,
+"ran_at": "2026-12-17 03:25 ET",
+"throttled": 330,
 "top_boards": 398,
-"top_ok": 349,
-"tracked_intern_postings": 30228
+"top_ok": 356,
+"tracked_intern_postings": 30236
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7621,6 +7620,7 @@
 "denver|control mosquito quality water": 1797267850,
 "denver|fleet mechanic": 1796439111,
 "deutsche bank|bangalore bits": 1796210448,
+"deutsche bank|bank corporate coverage local tianjin": 1797495945,
 "deutsche bank|bits pune": 1796210448,
 "dewberry|analyst gis": 1796917355,
 "dewberry|architect landscape": 1797277194,
