@@ -5876,7 +5876,7 @@
 "ashby:cursor": 259,
 "ashby:lendable": 39,
 "ashby:limble": 57,
-"ashby:parabola-io": 35,
+"ashby:parabola-io": 37,
 "ashby:the-robotics-company": 57,
 "breezy:opensea": 6,
 "greenhouse:60decibelsinc": 14,
@@ -5999,23 +5999,23 @@
 "last_digest": 1797476657,
 "last_run": {
 "boards": 855,
-"duration_s": 181.6,
+"duration_s": 198.0,
 "errors": {
-"0": 70,
-"429": 281
+"0": 48,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 351,
+"failed": 317,
 "immediate": 0,
 "interns": 3437,
-"jobs": 54103,
-"new_alerts": 0,
-"ok": 504,
-"ran_at": "2026-12-17 04:09 ET",
-"throttled": 351,
+"jobs": 55171,
+"new_alerts": 1,
+"ok": 538,
+"ran_at": "2026-12-17 04:38 ET",
+"throttled": 317,
 "top_boards": 398,
-"top_ok": 339,
-"tracked_intern_postings": 30248
+"top_ok": 352,
+"tracked_intern_postings": 30252
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -12058,6 +12058,7 @@
 "wsp|environmental planning": 1796757276,
 "wsp|field services": 1797396271,
 "wsp|gis": 1797303892,
+"wsp|safety": 1797500301,
 "wtw|actuarial careers dallas delivery early group tx": 1796244098,
 "wtw|actuarial careers delivery detroit early group mi": 1796244098,
 "wtw|actuarial careers delivery early group pa philadelphia": 1796243530,
@@ -12157,5 +12158,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1366
+"sweep_n": 1368
 }
