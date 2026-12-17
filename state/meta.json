@@ -5894,6 +5894,7 @@
 "greenhouse:speechmatics": 6,
 "greenhouse:udemy": 244,
 "greenhouse:xai": 266,
+"icims:careers-americas.icims.com": 1,
 "lever:3pillarglobal": 34,
 "lever:gravie": 36,
 "lever:zushealth": 18,
@@ -5996,24 +5997,25 @@
 "fails_v": 2,
 "last_digest": 1797519692,
 "last_run": {
-"boards": 5096,
-"duration_s": 353.7,
+"boards": 856,
+"duration_s": 197.7,
 "errors": {
-"0": 30,
-"429": 1048
+"0": 46,
+"429": 261,
+"520": 1
 },
-"excluded_citizen_only": 1,
-"failed": 1078,
+"excluded_citizen_only": 0,
+"failed": 308,
 "immediate": 0,
-"interns": 8668,
-"jobs": 181189,
-"new_alerts": 6,
-"ok": 4018,
-"ran_at": "2026-12-17 10:51 ET",
-"throttled": 1078,
+"interns": 3545,
+"jobs": 55674,
+"new_alerts": 0,
+"ok": 548,
+"ran_at": "2026-12-17 10:57 ET",
+"throttled": 307,
 "top_boards": 398,
-"top_ok": 357,
-"tracked_intern_postings": 30440
+"top_ok": 359,
+"tracked_intern_postings": 30444
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
