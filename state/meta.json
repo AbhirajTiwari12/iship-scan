@@ -5878,7 +5878,7 @@
 "ashby:limble": 57,
 "ashby:parabola-io": 34,
 "ashby:the-robotics-company": 57,
-"greenhouse:60decibelsinc": 11,
+"greenhouse:60decibelsinc": 12,
 "greenhouse:abnormalsecurity": 52,
 "greenhouse:amca": 43,
 "greenhouse:apolloio": 60,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 879,
-"duration_s": 224.7,
+"boards": 4927,
+"duration_s": 354.1,
 "errors": {
-"0": 44,
-"429": 273
+"0": 29,
+"404": 1,
+"429": 884
 },
 "excluded_citizen_only": 0,
-"failed": 317,
+"failed": 914,
 "immediate": 0,
-"interns": 3491,
-"jobs": 55991,
-"new_alerts": 0,
-"ok": 562,
-"ran_at": "2026-12-17 00:19 ET",
-"throttled": 317,
+"interns": 8753,
+"jobs": 181661,
+"new_alerts": 1,
+"ok": 4013,
+"ran_at": "2026-12-17 00:23 ET",
+"throttled": 913,
 "top_boards": 408,
-"top_ok": 376,
-"tracked_intern_postings": 30184
+"top_ok": 369,
+"tracked_intern_postings": 30186
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8680,6 +8681,7 @@
 "intuitivemachines|communication engineering rf systems": 1797441465,
 "intuitivemachines|digital electrical engineering hardware": 1797441465,
 "intuitivemachines|electrical engineering test": 1797318584,
+"intuitivemachines|engineering mechanical": 1797485016,
 "intuitivemachines|infrastructure v": 1797441465,
 "intuitivemachines|materials testing": 1797318584,
 "intuitive|ai engineer ml": 1796069498,
@@ -12125,5 +12127,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1350
+"sweep_n": 1351
 }
