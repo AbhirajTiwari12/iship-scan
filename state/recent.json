@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Hardware & Design Verification Intern, BS - Summer 2027",
-"company": "Marvell",
-"posted_at": "2026-12-03 11:58 ET (first seen)",
-"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Hardware---Design-Verification-Intern--BS---Summer-2027_2603865-1",
-"detected_at": "2026-12-03 11:58 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Hardware/Chips",
-"location": "Santa Clara, CA",
-"dc_area": "",
-"eligibility": "US_PERSON_OK (permanent resident)",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:marvell:MarvellCareers:2603865",
-"_ts": 1796317106
-},
-{
-"role_title": "Product Engineering Intern - Falcon Guardian",
-"company": "Crowdstrike",
-"posted_at": "2026-12-03 12:01 ET (first seen)",
-"link": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Falcon-Guardian_R30622",
-"detected_at": "2026-12-03 12:01 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "Other Eng",
-"location": "2 Locations",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 82,
-"source": "workday",
-"id": "wd:crowdstrike:crowdstrikecareers:R30622",
-"_ts": 1796317311
-},
-{
 "role_title": "Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer",
 "company": "Western Digital",
 "posted_at": "2026-12-03 12:06 ET",
@@ -95169,5 +95131,24 @@
 "source": "oracle",
 "id": "or:cva:CX_3:10378",
 "_ts": 1797526445
+},
+{
+"role_title": "Controls Engineering Intern",
+"company": "Vulcan Elements",
+"posted_at": "2026-12-17 12:02 ET",
+"link": "https://job-boards.greenhouse.io/vulcanelements/jobs/5503766008",
+"detected_at": "2026-12-17 12:03 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Benson, North Carolina",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. Person)",
+"level": "",
+"score": 40,
+"source": "greenhouse",
+"id": "gh:vulcanelements:5503766008",
+"_ts": 1797527012
 }
 ]
