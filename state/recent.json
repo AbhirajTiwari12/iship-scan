@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Supply Chain Data Analytics Intern (Year Round)",
-"company": "Oshkosh Corporation",
-"posted_at": "2026-12-03 11:48 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49907?s=gh-internships-2027",
-"detected_at": "2026-12-03 11:48 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "SWE",
-"location": "Greenville, Wisconsin, United...",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 82,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49907",
-"_ts": 1796316533
-},
-{
 "role_title": "Hardware & Design Verification Intern, BS - Summer 2027",
 "company": "Marvell",
 "posted_at": "2026-12-03 11:52 ET (first seen)",
@@ -95150,5 +95131,24 @@
 "source": "feed:zshah",
 "id": "fd:zshah:oracle:ibqbjb.fa.ocs.oraclecloud.com:159306",
 "_ts": 1797526052
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Clear Lakes Dental Franchise",
+"posted_at": "2026-12-16 19:00 ET",
+"link": "https://go.vansh.nyc/23B",
+"detected_at": "2026-12-17 11:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Little Canada, MN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:76a42f15-f37e-4f24-845b-8ac0a1fca690",
+"_ts": 1797526244
 }
 ]
