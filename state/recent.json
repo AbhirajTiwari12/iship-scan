@@ -94352,5 +94352,43 @@
 "source": "smartrecruiters",
 "id": "sr:Intuitive:744000167741019",
 "_ts": 1797533334
+},
+{
+"role_title": "iOS / iPadOS Engineering Intern",
+"company": "Monolithic Power Systems, Inc.",
+"posted_at": "2026-12-17 13:21 ET",
+"link": "https://go.vansh.nyc/23N",
+"detected_at": "2026-12-17 13:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:vansh",
+"id": "fd:vansh:516e834e-e834-402f-8788-57e6171b4e6d",
+"_ts": 1797533536
+},
+{
+"role_title": "Project Manager - Summer Internship-CRD",
+"company": "State Street",
+"posted_at": "2026-12-17 13:52 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-statestreet-global-R-802513?s=gh-internships-2027",
+"detected_at": "2026-12-17 13:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Burlington Massachusetts",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-statestreet-global-R-802513",
+"_ts": 1797533536
 }
 ]

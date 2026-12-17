@@ -6256,23 +6256,23 @@
 "last_digest": 1797530407,
 "last_run": {
 "boards": 839,
-"duration_s": 197.7,
+"duration_s": 202.1,
 "errors": {
-"0": 49,
-"429": 280
+"0": 47,
+"429": 276
 },
 "excluded_citizen_only": 0,
-"failed": 329,
-"immediate": 1,
-"interns": 3416,
-"jobs": 55047,
-"new_alerts": 1,
-"ok": 510,
-"ran_at": "2026-12-17 13:48 ET",
-"throttled": 329,
+"failed": 323,
+"immediate": 2,
+"interns": 3448,
+"jobs": 55081,
+"new_alerts": 2,
+"ok": 516,
+"ran_at": "2026-12-17 13:52 ET",
+"throttled": 323,
 "top_boards": 395,
-"top_ok": 346,
-"tracked_intern_postings": 30699
+"top_ok": 351,
+"tracked_intern_postings": 30703
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9943,6 +9943,7 @@
 "mongodb|ai nyc people transformation": 1796738192,
 "monolithic power systems|applications engineer field": 1797013347,
 "monolithic power systems|engineer marketing product": 1796085611,
+"monolithic power systems|engineering ios ipados": 1797533536,
 "monolithic power systems|helpdesk it": 1796769114,
 "montage|beverage food supervisor": 1796320191,
 "montenson|analyst vermilion": 1796141278,
@@ -11698,6 +11699,7 @@
 "state street|analyst center cyber full jan june operations security time": 1797457152,
 "state street|analytics centralized enterprise management modeling operations risk": 1796139070,
 "state street|analytics centralized enterprise management modeling operations risk state street": 1796133823,
+"state street|crd manager project": 1797533536,
 "state street|data engineering full jan june product technology time": 1797457152,
 "state street|data intelligence product": 1797529266,
 "state street|data intelligence product state street team": 1797517862,
