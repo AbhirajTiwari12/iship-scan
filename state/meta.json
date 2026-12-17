@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 232,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 233,
 "ashby:context": 39,
 "ashby:cursor": 259,
 "ashby:lendable": 42,
@@ -6252,24 +6252,24 @@
 "last_digest": 1797536077,
 "last_run": {
 "boards": 844,
-"duration_s": 195.6,
+"duration_s": 197.5,
 "errors": {
-"0": 56,
+"0": 61,
 "404": 1,
-"429": 258
+"429": 260
 },
-"excluded_citizen_only": 0,
-"failed": 315,
+"excluded_citizen_only": 1,
+"failed": 322,
 "immediate": 1,
-"interns": 3491,
-"jobs": 55390,
+"interns": 3519,
+"jobs": 55212,
 "new_alerts": 1,
-"ok": 529,
-"ran_at": "2026-12-17 14:48 ET",
-"throttled": 314,
+"ok": 522,
+"ran_at": "2026-12-17 14:51 ET",
+"throttled": 321,
 "top_boards": 398,
-"top_ok": 356,
-"tracked_intern_postings": 30765
+"top_ok": 350,
+"tracked_intern_postings": 30769
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7998,6 +7998,7 @@
 "dropbox|analyst collections global": 1796942457,
 "due to several reasons|opportunities research students university ux": 1796202102,
 "duetti|employee experience": 1796331585,
+"duke energy|craft energy generation regulated renewable": 1797537104,
 "duolingo|animator technical thrive": 1796693761,
 "duolingo|creative technology thrive": 1796693761,
 "duolingo|designer motion thrive": 1796693761,
@@ -12135,6 +12136,7 @@
 "united wholesale mortgage|engagement grads program": 1796833324,
 "united wholesale mortgage|enterprise program technology": 1796762877,
 "united wholesale mortgage|program videography": 1796767493,
+"unity|ai engineer enterprise fellow office principal technical": 1797537104,
 "univera healthcare|ai available college engineering multiple openings": 1797049694,
 "universal health services|": 1797033945,
 "universal health services|analyst information security": 1797007255,
