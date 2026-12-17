@@ -5886,7 +5886,7 @@
 "greenhouse:auctane": 59,
 "greenhouse:cribl": 47,
 "greenhouse:drivewealth": 31,
-"greenhouse:hankooktireamericacorp": 54,
+"greenhouse:hankooktireamericacorp": 55,
 "greenhouse:layerzerolabs": 13,
 "greenhouse:lucidbots": 47,
 "greenhouse:qgenda": 38,
@@ -5997,24 +5997,25 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 5097,
-"duration_s": 394.2,
+"boards": 4905,
+"duration_s": 366.0,
 "errors": {
+"0": 30,
 "404": 1,
-"429": 992
+"429": 876
 },
 "excluded_citizen_only": 0,
-"failed": 993,
-"immediate": 1,
-"interns": 8948,
-"jobs": 184246,
+"failed": 907,
+"immediate": 0,
+"interns": 8609,
+"jobs": 180723,
 "new_alerts": 1,
-"ok": 4104,
-"ran_at": "2026-12-17 06:29 ET",
-"throttled": 992,
+"ok": 3998,
+"ran_at": "2026-12-17 06:36 ET",
+"throttled": 906,
 "top_boards": 398,
-"top_ok": 395,
-"tracked_intern_postings": 30295
+"top_ok": 360,
+"tracked_intern_postings": 30297
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11315,6 +11316,7 @@
 "stcu|community engagement": 1796847987,
 "steel dynamics|electrical engineering": 1797439192,
 "steel dynamics|engineering mechanical": 1797439192,
+"steelhead technologies|engineer software": 1797507395,
 "stevens capital management|developer": 1796507293,
 "stifel|1919 investment team": 1796149432,
 "stifel|analyst data": 1796852574,
@@ -12165,5 +12167,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1376
+"sweep_n": 1377
 }

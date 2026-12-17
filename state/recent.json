@@ -95777,5 +95777,24 @@
 "source": "workday",
 "id": "wd:gevernova:vernova_externalsite:R5062212",
 "_ts": 1797506961
+},
+{
+"role_title": "Software Engineer Co-op",
+"company": "Steelhead Technologies",
+"posted_at": "2026-12-17 06:23 ET",
+"link": "https://ats.rippling.com/steelhead-technologies-inc/jobs/00cf1198-1670-4fb0-a5b9-aa2a744e4fe0",
+"detected_at": "2026-12-17 06:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Calumet, MI",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. person)",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:7c4c8877-f7aa-4ed6-8084-c2056cb6ff48",
+"_ts": 1797507395
 }
 ]
