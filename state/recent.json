@@ -96119,5 +96119,43 @@
 "source": "workday",
 "id": "wd:moog:moog_external_career_site:R-26-22127",
 "_ts": 1797486168
+},
+{
+"role_title": "Paint Center ME intern",
+"company": "Airbus",
+"posted_at": "2026-12-17 00:57 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin---FAL-TJ-WC/Paint-Center-ME-intern_JR10466157",
+"detected_at": "2026-12-17 00:57 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tianjin - FAL TJ WC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10466157",
+"_ts": 1797487054
+},
+{
+"role_title": "EHS intern",
+"company": "Airbus",
+"posted_at": "2026-12-17 00:57 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin---FAL-TJ-WC/EHS-intern_JR10466993",
+"detected_at": "2026-12-17 00:57 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tianjin - FAL TJ WC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10466993",
+"_ts": 1797487054
 }
 ]

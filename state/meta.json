@@ -5878,7 +5878,7 @@
 "ashby:limble": 57,
 "ashby:parabola-io": 34,
 "ashby:the-robotics-company": 57,
-"greenhouse:60decibelsinc": 13,
+"greenhouse:60decibelsinc": 14,
 "greenhouse:abnormalsecurity": 52,
 "greenhouse:amca": 43,
 "greenhouse:apolloio": 60,
@@ -5980,23 +5980,23 @@
 "last_digest": 1797476657,
 "last_run": {
 "boards": 879,
-"duration_s": 194.8,
+"duration_s": 220.9,
 "errors": {
-"0": 43,
-"429": 273
+"0": 45,
+"429": 277
 },
 "excluded_citizen_only": 0,
-"failed": 316,
-"immediate": 0,
-"interns": 3479,
-"jobs": 55874,
-"new_alerts": 0,
-"ok": 563,
-"ran_at": "2026-12-17 00:48 ET",
-"throttled": 316,
+"failed": 322,
+"immediate": 2,
+"interns": 3460,
+"jobs": 55706,
+"new_alerts": 2,
+"ok": 557,
+"ran_at": "2026-12-17 00:57 ET",
+"throttled": 322,
 "top_boards": 408,
-"top_ok": 373,
-"tracked_intern_postings": 30203
+"top_ok": 370,
+"tracked_intern_postings": 30206
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -6198,12 +6198,14 @@
 "airbus|applications developer engineering long term": 1797294833,
 "airbus|c discover diz i project quality support team to transformation": 1796897042,
 "airbus|cabin engineering long term": 1796694302,
+"airbus|center me paint": 1797487054,
 "airbus|discover engineering i procurement services": 1796213193,
 "airbus|discover i illescas improvement performance plant": 1796920516,
 "airbus|discover i installation systems": 1796036506,
 "airbus|discover i production support": 1796213193,
 "airbus|discover illescas line maintenance new plant production support to": 1796049808,
 "airbus|dt f mair2027 methods stress": 1796048238,
+"airbus|ehs": 1797487054,
 "airbus|engineering mechanical": 1796339848,
 "airbus|mair2027 methods stress": 1796048238,
 "aires|application it support": 1796202102,
@@ -12128,5 +12130,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1352
+"sweep_n": 1353
 }
