@@ -5980,23 +5980,23 @@
 "last_digest": 1797476657,
 "last_run": {
 "boards": 875,
-"duration_s": 206.3,
+"duration_s": 200.6,
 "errors": {
-"0": 95,
-"429": 227
+"0": 284,
+"429": 29
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 2,
-"interns": 3395,
-"jobs": 54650,
-"new_alerts": 3,
-"ok": 553,
-"ran_at": "2026-12-16 22:13 ET",
-"throttled": 322,
+"failed": 313,
+"immediate": 0,
+"interns": 2245,
+"jobs": 53648,
+"new_alerts": 0,
+"ok": 562,
+"ran_at": "2026-12-16 22:23 ET",
+"throttled": 313,
 "top_boards": 408,
-"top_ok": 370,
-"tracked_intern_postings": 30147
+"top_ok": 396,
+"tracked_intern_postings": 30149
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -12117,5 +12117,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1341
+"sweep_n": 1342
 }
