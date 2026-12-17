@@ -6256,23 +6256,23 @@
 "last_digest": 1797530407,
 "last_run": {
 "boards": 839,
-"duration_s": 198.0,
+"duration_s": 197.7,
 "errors": {
-"0": 55,
-"429": 267
+"0": 49,
+"429": 280
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 0,
-"interns": 3417,
-"jobs": 55171,
+"failed": 329,
+"immediate": 1,
+"interns": 3416,
+"jobs": 55047,
 "new_alerts": 1,
-"ok": 517,
-"ran_at": "2026-12-17 13:45 ET",
-"throttled": 322,
+"ok": 510,
+"ran_at": "2026-12-17 13:48 ET",
+"throttled": 329,
 "top_boards": 395,
-"top_ok": 347,
-"tracked_intern_postings": 30694
+"top_ok": 346,
+"tracked_intern_postings": 30699
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9027,6 +9027,7 @@
 "intuitive surgical|ai engineering global operations solutions": 1796170330,
 "intuitive surgical|analytics data engineering science": 1796171972,
 "intuitive surgical|analytics data product science": 1796158331,
+"intuitive surgical|biological device medical reprocessing safety sterilization": 1797533334,
 "intuitive surgical|clinical development engineering": 1796170330,
 "intuitive surgical|computer engineer vision": 1796693761,
 "intuitive surgical|computer engineering vision": 1796693761,
