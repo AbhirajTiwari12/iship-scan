@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Earth System Modeling and Data Analyst Intern",
-"company": "Los Alamos National Laboratory",
-"posted_at": "2026-12-03 13:07 ET",
-"link": "https://go.vansh.nyc/1Rw",
-"detected_at": "2026-12-03 13:44 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "General",
-"location": "United States",
-"dc_area": "",
-"eligibility": "US_PERSON_OK (Permanent Resident)",
-"level": "",
-"score": 71,
-"source": "feed:vansh",
-"id": "fd:vansh:642fb1aa-e246-400c-bdfe-bcdb32c9f365",
-"_ts": 1796323440
-},
-{
-"role_title": "Engineer I Intern, VLA Data",
-"company": "CARIAD",
-"posted_at": "2026-12-03 12:46 ET",
-"link": "https://go.vansh.nyc/1Rx",
-"detected_at": "2026-12-03 13:44 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "Mountain View, CA",
-"dc_area": "",
-"eligibility": "US_PERSON_OK (permanent resident)",
-"level": "",
-"score": 30,
-"source": "feed:vansh",
-"id": "fd:vansh:3ba8125e-0393-479c-ad7a-269b541fd8bc",
-"_ts": 1796323440
-},
-{
 "role_title": "Civil Engineer Intern",
 "company": "Zachry Group",
 "posted_at": "2026-12-03",
@@ -94371,5 +94333,24 @@
 "source": "workday",
 "id": "wd:dover:Dover:Waukesha Bearings Corporation",
 "_ts": 1797532789
+},
+{
+"role_title": "Summer 2027 Intern, Statistical Programming (Remote)",
+"company": "Vertex Pharmaceuticals",
+"posted_at": "2026-12-17 13:45 ET (first seen)",
+"link": "https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410",
+"detected_at": "2026-12-17 13:45 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Boston, MA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:vrtx:vertex_intern:REQ-31410",
+"_ts": 1797533133
 }
 ]
