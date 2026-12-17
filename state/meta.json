@@ -5996,24 +5996,24 @@
 "fails_v": 2,
 "last_digest": 1797519692,
 "last_run": {
-"boards": 856,
-"duration_s": 185.9,
+"boards": 4903,
+"duration_s": 396.6,
 "errors": {
-"0": 52,
-"429": 274
+"0": 15,
+"429": 845
 },
 "excluded_citizen_only": 1,
-"failed": 326,
+"failed": 860,
 "immediate": 0,
-"interns": 3478,
-"jobs": 54862,
-"new_alerts": 0,
-"ok": 530,
-"ran_at": "2026-12-17 10:27 ET",
-"throttled": 326,
+"interns": 8812,
+"jobs": 182624,
+"new_alerts": 3,
+"ok": 4043,
+"ran_at": "2026-12-17 10:31 ET",
+"throttled": 860,
 "top_boards": 398,
-"top_ok": 350,
-"tracked_intern_postings": 30412
+"top_ok": 375,
+"tracked_intern_postings": 30424
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8205,7 +8205,7 @@
 "general dynamics mission systems|digital engineering": 1797282713,
 "general dynamics mission systems|electrical engineer": 1796327415,
 "general dynamics mission systems|electrical engineering": 1796267323,
-"general dynamics mission systems|engineer": 1796929907,
+"general dynamics mission systems|engineer": 1797521482,
 "general dynamics mission systems|engineer guidance": 1797012008,
 "general dynamics mission systems|engineer installation production support": 1797440872,
 "general dynamics mission systems|engineer mechanical": 1796224178,
@@ -9565,6 +9565,7 @@
 "milliman|casualty it milwaukee onsite property support": 1796415094,
 "mill|data infrastructure": 1796323072,
 "milwaukee brewers|business operations training": 1796771436,
+"milwaukee brewers|events meetings": 1797521482,
 "minitab|devops engineering software": 1796224899,
 "minitab|digital marketing": 1796071732,
 "minnesota childrens museum|costume design props": 1796305108,
@@ -12082,7 +12083,7 @@
 "wps health solutions|analyst data": 1797381990,
 "wray ward|design digital": 1796202102,
 "wsp|advanced energy": 1797303892,
-"wsp|civil engineering": 1797519026,
+"wsp|civil engineering": 1797521482,
 "wsp|construction engineering": 1796424894,
 "wsp|data science": 1797303892,
 "wsp|distribution power": 1797519026,
@@ -12090,6 +12091,7 @@
 "wsp|electrical engineering": 1797519692,
 "wsp|electrical engineering substation": 1796932740,
 "wsp|engineering geotechnical": 1796660044,
+"wsp|engineering line transmission": 1797521482,
 "wsp|engineering mechanical": 1797458287,
 "wsp|engineering resources water": 1797373398,
 "wsp|engineering structural": 1797373398,
@@ -12200,5 +12202,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1392
+"sweep_n": 1393
 }
