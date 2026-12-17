@@ -95017,5 +95017,24 @@
 "source": "workday",
 "id": "wd:ms:private:JR047760",
 "_ts": 1797518619
+},
+{
+"role_title": "Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-17 09:47 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-OK-NORMAN-05805-NEIGHBORHOOD-MARKET/Pharmacy-Pre-Grad-Intern---WM_R-2740864",
+"detected_at": "2026-12-17 09:47 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "(USA) OK NORMAN 05805 NEIGHBORHOOD MARKET",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2740864",
+"_ts": 1797518820
 }
 ]
