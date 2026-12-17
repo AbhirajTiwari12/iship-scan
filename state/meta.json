@@ -5877,11 +5877,11 @@
 "ashby:lendable": 39,
 "ashby:limble": 57,
 "ashby:parabola-io": 34,
-"ashby:the-robotics-company": 54,
+"ashby:the-robotics-company": 55,
 "greenhouse:60decibelsinc": 10,
 "greenhouse:abnormalsecurity": 52,
 "greenhouse:amca": 43,
-"greenhouse:apolloio": 57,
+"greenhouse:apolloio": 58,
 "greenhouse:auctane": 55,
 "greenhouse:cribl": 43,
 "greenhouse:drivewealth": 31,
@@ -5979,24 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797467556,
 "last_run": {
-"boards": 874,
-"duration_s": 183.9,
+"boards": 4923,
+"duration_s": 354.8,
 "errors": {
-"0": 51,
-"429": 257
+"0": 27,
+"404": 2,
+"429": 819
 },
 "excluded_citizen_only": 0,
-"failed": 308,
-"immediate": 0,
-"interns": 3421,
-"jobs": 56045,
-"new_alerts": 0,
-"ok": 566,
-"ran_at": "2026-12-16 20:27 ET",
-"throttled": 308,
+"failed": 848,
+"immediate": 3,
+"interns": 8691,
+"jobs": 182883,
+"new_alerts": 3,
+"ok": 4075,
+"ran_at": "2026-12-16 20:30 ET",
+"throttled": 846,
 "top_boards": 408,
 "top_ok": 372,
-"tracked_intern_postings": 30082
+"tracked_intern_postings": 30085
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9894,6 +9895,7 @@
 "nvent|engineering mechanical": 1796331585,
 "nvidia|acceleration ai optimization": 1797385980,
 "nvidia|acoustics heat recovery": 1797381401,
+"nvidia|advanced center cooling data engineering research": 1797471023,
 "nvidia|advanced data generation phd research simulation synthetic user": 1796363261,
 "nvidia|agent ai engineer platform software": 1796985353,
 "nvidia|agent ai evaluation generation research": 1796952170,
@@ -9907,8 +9909,10 @@
 "nvidia|ai content creation gaming management mba pc product": 1796747394,
 "nvidia|ai developer performance soc technology": 1796305887,
 "nvidia|ai developer physical relations": 1797376479,
+"nvidia|ai digital factory twin": 1797471023,
 "nvidia|ai engineer inference software systems": 1796254462,
 "nvidia|ai engineering inference software systems": 1796281910,
+"nvidia|ai fluids materials modeling surrogate thermals": 1797471023,
 "nvidia|ai local manager marketing mba product": 1796730681,
 "nvidia|ai management operations program technical": 1797016253,
 "nvidia|algorithm applied autonomous deep driving learning": 1796363261,
@@ -12096,5 +12100,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1334
+"sweep_n": 1335
 }
