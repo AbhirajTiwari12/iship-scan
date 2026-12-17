@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Senior Data Science Intern",
-"company": "Analysis Group",
-"posted_at": "2026-12-02 19:00 ET",
-"link": "https://datasciencecareers-analysisgroup.icims.com/jobs/3289/job?mobile=true&needsRedirect=false",
-"detected_at": "2026-12-02 21:37 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "AI/ML",
-"location": "Boston, MA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "feed:simplify",
-"id": "fd:simplify:f89e430a-e20b-409f-b831-ebac39a9354e",
-"_ts": 1796265476
-},
-{
-"role_title": "Data Science Intern",
-"company": "Analysis Group",
-"posted_at": "2026-12-02 19:00 ET",
-"link": "https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job?mobile=true&needsRedirect=false",
-"detected_at": "2026-12-02 21:37 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "AI/ML",
-"location": "Boston, MA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "feed:simplify",
-"id": "fd:simplify:a2597b81-a54a-42a0-854e-1f747c64fbcd",
-"_ts": 1796265476
-},
-{
 "role_title": "Software Engineer Intern - Connected Systems",
 "company": "Rivian and Volkswagen Group Technologies",
 "posted_at": "2026-12-02 19:00 ET",
@@ -96461,5 +96423,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:239ceb8f-5634-4723-b9f3-14df2d753a9b",
 "_ts": 1797474987
+},
+{
+"role_title": "Edgewood Manufacturing Intern NY 11717",
+"company": "AMETEK",
+"posted_at": "2026-12-15",
+"link": "https://zapply.jobs/l/d/successfactors-ametek-1459389000?s=gh-internships-2027",
+"detected_at": "2026-12-16 21:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Edgewood, US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1459389000",
+"_ts": 1797475575
 }
 ]
