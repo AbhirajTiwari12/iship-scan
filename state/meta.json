@@ -5909,6 +5909,7 @@
 "workday:bakerhughes|wd5|BakerHughes": 6,
 "workday:boarshead|wd1|BHC": 7,
 "workday:boeing|wd1|EXTERNAL_CAREERS": 7,
+"workday:broadcom|wd1|external_career": 1,
 "workday:capitalone|wd12|Capital_One": 6,
 "workday:conocophillips|wd1|External": 6,
 "workday:crowe|wd12|external_careers": 6,
@@ -5997,23 +5998,24 @@
 "last_digest": 1797519692,
 "last_run": {
 "boards": 856,
-"duration_s": 194.5,
+"duration_s": 194.4,
 "errors": {
-"0": 47,
-"429": 273
+"0": 55,
+"409": 1,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 320,
-"immediate": 1,
-"interns": 3520,
-"jobs": 55275,
+"failed": 325,
+"immediate": 0,
+"interns": 3469,
+"jobs": 55087,
 "new_alerts": 1,
-"ok": 536,
-"ran_at": "2026-12-17 10:08 ET",
-"throttled": 320,
+"ok": 531,
+"ran_at": "2026-12-17 10:17 ET",
+"throttled": 324,
 "top_boards": 398,
-"top_ok": 355,
-"tracked_intern_postings": 30400
+"top_ok": 348,
+"tracked_intern_postings": 30404
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11961,7 +11963,7 @@
 "walmart|apd automation corporate engineer": 1796920516,
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1797000433,
-"walmart|grad pharmacy pre wm": 1797518820,
+"walmart|grad pharmacy pre wm": 1797520675,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
 "walt disney|audio design disney entertainment live systems": 1797437987,
