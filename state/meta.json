@@ -5898,7 +5898,7 @@
 "lever:gravie": 31,
 "lever:zushealth": 18,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
-"rippling:duku-ai": 32,
+"rippling:duku-ai": 33,
 "workable:coldquanta": 6,
 "workable:twgai": 48,
 "workday:23andme|wd5|23": 8,
@@ -5998,24 +5998,25 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 863,
-"duration_s": 208.0,
+"boards": 4910,
+"duration_s": 369.2,
 "errors": {
-"0": 59,
-"429": 274
+"0": 36,
+"404": 1,
+"429": 882
 },
 "excluded_citizen_only": 0,
-"failed": 333,
+"failed": 919,
 "immediate": 0,
-"interns": 3403,
-"jobs": 54893,
-"new_alerts": 0,
-"ok": 530,
-"ran_at": "2026-12-17 03:09 ET",
-"throttled": 333,
+"interns": 8635,
+"jobs": 180752,
+"new_alerts": 2,
+"ok": 3991,
+"ran_at": "2026-12-17 03:13 ET",
+"throttled": 918,
 "top_boards": 398,
-"top_ok": 350,
-"tracked_intern_postings": 30226
+"top_ok": 349,
+"tracked_intern_postings": 30228
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7373,6 +7374,7 @@
 "clarios|florence oe quality sc": 1797344556,
 "clarios|metalurgia": 1796260971,
 "clarios|services tech": 1796050557,
+"clario|engineer software": 1797495185,
 "clarity innovations|engineer re vr": 1797359551,
 "clarityinnovates|engineer re vr": 1797454410,
 "clean harbors|chemical engineer": 1796395999,
@@ -8901,7 +8903,7 @@
 "kion|1 apprentice electrical": 1796654878,
 "kion|consulting service solution": 1796964448,
 "kion|controls engineering": 1797320257,
-"kion|delivery engineering optimization": 1797070739,
+"kion|delivery engineering optimization": 1797495185,
 "kion|engineering mechanical": 1796049988,
 "kion|quality": 1797320257,
 "kion|service": 1796801929,
@@ -12155,5 +12157,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1362
+"sweep_n": 1363
 }
