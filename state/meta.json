@@ -5893,7 +5893,7 @@
 "greenhouse:shein": 64,
 "greenhouse:speechmatics": 6,
 "greenhouse:udemy": 244,
-"greenhouse:xai": 257,
+"greenhouse:xai": 258,
 "lever:3pillarglobal": 34,
 "lever:gravie": 36,
 "lever:zushealth": 18,
@@ -5984,6 +5984,7 @@
 "workday:tmobile|wd1|External": 6,
 "workday:tmobile|wd1|alumni": 6,
 "workday:trellix|wd1|EnterpriseCareers": 6,
+"workday:trinzic|wd115|Trinzic_Careers": 1,
 "workday:troweprice|wd5|TRowePrice": 15,
 "workday:tysonfoods|wd5|TYIT": 6,
 "workday:umd|wd1|UMCP": 3,
@@ -5996,25 +5997,26 @@
 "fails_v": 2,
 "last_digest": 1797514400,
 "last_run": {
-"boards": 858,
-"duration_s": 198.6,
+"boards": 5097,
+"duration_s": 364.7,
 "errors": {
-"0": 33,
+"0": 32,
 "404": 1,
-"429": 260
+"429": 1020,
+"502": 1
 },
 "excluded_citizen_only": 0,
-"failed": 294,
+"failed": 1054,
 "immediate": 0,
-"interns": 3642,
-"jobs": 56165,
-"new_alerts": 1,
-"ok": 564,
-"ran_at": "2026-12-17 09:18 ET",
-"throttled": 293,
+"interns": 8775,
+"jobs": 182216,
+"new_alerts": 4,
+"ok": 4043,
+"ran_at": "2026-12-17 09:21 ET",
+"throttled": 1052,
 "top_boards": 399,
-"top_ok": 374,
-"tracked_intern_postings": 30359
+"top_ok": 358,
+"tracked_intern_postings": 30366
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7867,9 +7869,9 @@
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|10189 apprentice city driver": 1797484382,
 "fedex freight|10580 apprentice driver road": 1797487866,
-"fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1797492940,
-"fedex freight|apprentice driver road": 1797513829,
+"fedex freight|apprentice b class driver": 1797517295,
+"fedex freight|apprentice city driver": 1797517295,
+"fedex freight|apprentice driver road": 1797517295,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|corporate services support undergraduate": 1796937563,
 "fidelity investments|data development quantitative science": 1796318833,
@@ -8323,6 +8325,7 @@
 "gusto|engineer software": 1796062643,
 "haier|ai crowds insights lab synthetic": 1796415094,
 "haleon|6 chemistry jan modeling months preformulation product start": 1797040666,
+"halifax health|it": 1797517295,
 "handshake|engineer experience fellow senior software staff": 1797350851,
 "handshake|engineer software": 1797468753,
 "harbinger motors|control modules zonal": 1797038127,
@@ -12184,5 +12187,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1387
+"sweep_n": 1388
 }
