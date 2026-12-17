@@ -94276,5 +94276,43 @@
 "source": "workday",
 "id": "wd:bostondynamics:Boston_Dynamics:R3543",
 "_ts": 1797535480
+},
+{
+"role_title": "SOC Analyst Intern",
+"company": "Bertelsmann",
+"posted_at": "2026-12-17 14:16 ET",
+"link": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167743534",
+"detected_at": "2026-12-17 14:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "Riga, LV",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:Bertelsmann-Jobs:744000167743534",
+"_ts": 1797535701
+},
+{
+"role_title": "Intern - GIS",
+"company": "VELCO",
+"posted_at": "2026-12-17 14:28 ET (first seen)",
+"link": "https://velco.wd12.myworkdayjobs.com/VELCO/job/Rutland-VT/Intern---GIS_JR26-77",
+"detected_at": "2026-12-17 14:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Rutland, VT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:velco:VELCO:JR26-77",
+"_ts": 1797535701
 }
 ]
