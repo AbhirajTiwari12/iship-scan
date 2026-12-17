@@ -5895,7 +5895,7 @@
 "greenhouse:udemy": 244,
 "greenhouse:xai": 252,
 "lever:3pillarglobal": 34,
-"lever:gravie": 34,
+"lever:gravie": 36,
 "lever:zushealth": 18,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 35,
@@ -5997,24 +5997,25 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 856,
-"duration_s": 185.5,
+"boards": 5096,
+"duration_s": 356.8,
 "errors": {
-"0": 42,
-"429": 261
+"0": 50,
+"404": 1,
+"429": 1042
 },
 "excluded_citizen_only": 0,
-"failed": 303,
+"failed": 1093,
 "immediate": 0,
-"interns": 3535,
-"jobs": 55780,
+"interns": 8675,
+"jobs": 180127,
 "new_alerts": 1,
-"ok": 553,
-"ran_at": "2026-12-17 05:35 ET",
-"throttled": 303,
+"ok": 4003,
+"ran_at": "2026-12-17 05:58 ET",
+"throttled": 1092,
 "top_boards": 398,
-"top_ok": 364,
-"tracked_intern_postings": 30265
+"top_ok": 338,
+"tracked_intern_postings": 30267
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10527,6 +10528,7 @@
 "robert bosch venture capital|ai embedded system": 1796693761,
 "robert bosch venture capital|ai engineering native software": 1797489507,
 "robert bosch venture capital|ai research": 1796230471,
+"robert bosch venture capital|assistant digital engagement operations": 1797505124,
 "robert bosch venture capital|assistant hrbp": 1796696603,
 "robert bosch venture capital|at belgium bosch brussels opportunities": 1797243884,
 "robert bosch venture capital|bosch bqms hcp quality": 1797407696,
@@ -12162,5 +12164,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1372
+"sweep_n": 1374
 }

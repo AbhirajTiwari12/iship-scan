@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Software Engineer Intern - Applications - Infotainment & Mobile",
-"company": "Rivian and Volkswagen Group Technologies",
-"posted_at": "2026-12-01 19:00 ET",
-"link": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4/application?embed=true",
-"detected_at": "2026-12-03 05:40 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "SWE",
-"location": "Palo Alto, CA | Irvine, CA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 92,
-"source": "feed:simplify",
-"id": "fd:simplify:6636783e-d3e6-4159-8e47-6741855ccaea",
-"_ts": 1796294435
-},
-{
-"role_title": "Spring Co-op 2027 - Software Engineering, Security & Operations",
-"company": "Manulife",
-"posted_at": "2026-12-03",
-"link": "https://manulife.wd3.myworkdayjobs.com/mfcjh_adminjobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering--Security---Operations_JR26091121-1",
-"detected_at": "2026-12-03 05:51 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Boston, MA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "feed:applyguy",
-"id": "fd:applyguy:b1b437dd-4faf-464c-a129-4908a535b079",
-"_ts": 1796295103
-},
-{
 "role_title": "2027 Cloud Solutions Engineer / Site Reliability Undergrad Intern",
 "company": "The Aerospace Corporation",
 "posted_at": "2026-12-03 06:18 ET (first seen)",
@@ -95758,5 +95720,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:be6d6df3-6aff-4361-abb0-d7524155295d",
 "_ts": 1797503739
+},
+{
+"role_title": "[Internship] Digital Engagement & Operations Assistant Intern",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-17 05:46 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000167642602",
+"detected_at": "2026-12-17 05:58 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Thành phố Hồ Chí Minh, VN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000167642602",
+"_ts": 1797505124
 }
 ]
