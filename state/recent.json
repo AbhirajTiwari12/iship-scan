@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Civil Engineering Intern - Water (Summer 2027)",
-"company": "Stantec",
-"posted_at": "2026-12-03",
-"link": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007441",
-"detected_at": "2026-12-03 14:43 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "Boise, ID, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "oracle",
-"id": "or:hdhl:CX_1:1007441",
-"_ts": 1796327039
-},
-{
 "role_title": "Pharmacy/Pharmacist Graduate Intern",
 "company": "Kroger",
 "posted_at": "2026-12-03 14:53 ET (first seen)",
@@ -94504,5 +94485,24 @@
 "source": "greenhouse",
 "id": "gh:bgeinccampus:5514053008",
 "_ts": 1797536299
+},
+{
+"role_title": "North Austin - Land/Site Development, Internship",
+"company": "BGE",
+"posted_at": "2026-12-17 14:39 ET",
+"link": "https://job-boards.greenhouse.io/bgeinc/jobs/5514054008",
+"detected_at": "2026-12-17 14:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "101 W Louis Henna Blvd, Suite 400, Austin, Texas 78728",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "greenhouse",
+"id": "gh:bgeinc:5514054008",
+"_ts": 1797536702
 }
 ]

@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 230,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 231,
 "ashby:context": 39,
 "ashby:cursor": 259,
 "ashby:lendable": 42,
@@ -6251,26 +6251,25 @@
 "fails_v": 2,
 "last_digest": 1797536077,
 "last_run": {
-"boards": 4667,
-"duration_s": 399.5,
+"boards": 844,
+"duration_s": 197.9,
 "errors": {
-"0": 21,
-"404": 4,
-"429": 839,
-"504": 15
+"0": 302,
+"404": 1,
+"429": 42
 },
 "excluded_citizen_only": 0,
-"failed": 879,
-"immediate": 2,
-"interns": 7911,
-"jobs": 181131,
-"new_alerts": 2,
-"ok": 3788,
-"ran_at": "2026-12-17 14:38 ET",
-"throttled": 860,
+"failed": 345,
+"immediate": 1,
+"interns": 1991,
+"jobs": 52103,
+"new_alerts": 1,
+"ok": 499,
+"ran_at": "2026-12-17 14:45 ET",
+"throttled": 344,
 "top_boards": 398,
-"top_ok": 368,
-"tracked_intern_postings": 30760
+"top_ok": 378,
+"tracked_intern_postings": 30761
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7106,7 +7105,7 @@
 "betanxt|management product": 1795999879,
 "beumer|engineer mechanical": 1796412796,
 "bge|atlanta development land site": 1797514727,
-"bge|austin development land north site": 1797536299,
+"bge|austin development land north site": 1797536702,
 "bge|beach development land palm site west": 1796763270,
 "bge|development land nashville site": 1797536077,
 "bioagilytix|research scientific": 1796131086,
