@@ -1,43 +1,5 @@
 [
 {
-"role_title": "ECC Design Engineering Intern",
-"company": "SK hynix memory solutions America Inc.",
-"posted_at": "2026-12-02 19:52 ET",
-"link": "https://go.vansh.nyc/1PL",
-"detected_at": "2026-12-02 21:13 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "San Jose, CA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "feed:vansh",
-"id": "fd:vansh:3d1ecee8-50dc-40be-b13f-e38be25e3774",
-"_ts": 1796264010
-},
-{
-"role_title": "Internship - Experimental Physics & Measurement Development, Droplet Generator",
-"company": "ASML",
-"posted_at": "2026-12-02 21:16 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358235?s=gh-internships-2027",
-"detected_at": "2026-12-02 21:16 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "Other Eng",
-"location": "San Diego, CA, USA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 82,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358235",
-"_ts": 1796264190
-},
-{
 "role_title": "Factory Enablement Digital Engineer (Spring/Summer Co-op)",
 "company": "RTX",
 "posted_at": "2026-12-02 21:22 ET (first seen)",
@@ -96499,5 +96461,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-msd-searchjobs-R431528",
 "_ts": 1797473496
+},
+{
+"role_title": "Engineering Intern",
+"company": "Imerys",
+"posted_at": "2026-12-16 21:17 ET (first seen)",
+"link": "https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12379",
+"detected_at": "2026-12-16 21:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Johns Creek, Georgia, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:imerys:imerys-careers:REQ - 12379",
+"_ts": 1797473878
 }
 ]

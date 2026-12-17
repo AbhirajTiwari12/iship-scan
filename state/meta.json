@@ -5873,7 +5873,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 221,
 "ashby:context": 36,
-"ashby:cursor": 247,
+"ashby:cursor": 249,
 "ashby:lendable": 39,
 "ashby:limble": 57,
 "ashby:parabola-io": 34,
@@ -5979,25 +5979,25 @@
 "fails_v": 2,
 "last_digest": 1797467556,
 "last_run": {
-"boards": 877,
-"duration_s": 181.8,
+"boards": 5118,
+"duration_s": 343.6,
 "errors": {
-"0": 49,
+"0": 42,
 "404": 1,
-"429": 263
+"429": 986
 },
 "excluded_citizen_only": 0,
-"failed": 313,
+"failed": 1029,
 "immediate": 0,
-"interns": 3526,
-"jobs": 56039,
-"new_alerts": 2,
-"ok": 564,
-"ran_at": "2026-12-16 21:11 ET",
-"throttled": 312,
+"interns": 8700,
+"jobs": 182748,
+"new_alerts": 1,
+"ok": 4089,
+"ran_at": "2026-12-16 21:17 ET",
+"throttled": 1028,
 "top_boards": 409,
-"top_ok": 365,
-"tracked_intern_postings": 30100
+"top_ok": 357,
+"tracked_intern_postings": 30104
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8529,7 +8529,7 @@
 "imerys|chemical industrial": 1797364676,
 "imerys|electrical engineering": 1796898366,
 "imerys|engineer process": 1796898366,
-"imerys|engineering": 1797364676,
+"imerys|engineering": 1797473878,
 "imerys|engineering industrial": 1796898366,
 "imerys|environmental": 1797364676,
 "imerys|geology": 1797364676,
@@ -12103,5 +12103,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1337
+"sweep_n": 1338
 }
