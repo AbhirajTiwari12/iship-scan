@@ -94390,5 +94390,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-statestreet-global-R-802513",
 "_ts": 1797533536
+},
+{
+"role_title": "Atlantic Health Sports Medicine Summer Internship – Morristown",
+"company": "Atlantic Health System",
+"posted_at": "2026-12-17",
+"link": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34824",
+"detected_at": "2026-12-17 13:58 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Morristown, NJ, United States",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:erqh:CX_1001:34824",
+"_ts": 1797533931
 }
 ]
