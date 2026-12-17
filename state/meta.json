@@ -5888,16 +5888,16 @@
 "greenhouse:hankooktireamericacorp": 52,
 "greenhouse:layerzerolabs": 12,
 "greenhouse:lucidbots": 47,
-"greenhouse:qgenda": 36,
+"greenhouse:qgenda": 37,
 "greenhouse:shein": 64,
 "greenhouse:udemy": 229,
 "greenhouse:xai": 252,
-"lever:3pillarglobal": 32,
+"lever:3pillarglobal": 33,
 "lever:gravie": 31,
-"lever:zushealth": 16,
+"lever:zushealth": 17,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 31,
-"workable:coldquanta": 2,
+"workable:coldquanta": 3,
 "workable:twgai": 48,
 "workday:23andme|wd5|23": 8,
 "workday:aggreko|wd3|aggreko_careers_1": 6,
@@ -5977,27 +5977,27 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1797460530,
+"last_digest": 1797467556,
 "last_run": {
-"boards": 5118,
-"duration_s": 431.1,
+"boards": 4925,
+"duration_s": 382.7,
 "errors": {
-"0": 26,
+"0": 33,
 "404": 4,
-"429": 985
+"429": 836
 },
 "excluded_citizen_only": 0,
-"failed": 1015,
+"failed": 873,
 "immediate": 0,
-"interns": 8762,
-"jobs": 183566,
-"new_alerts": 3,
-"ok": 4103,
-"ran_at": "2026-12-16 19:25 ET",
-"throttled": 1011,
+"interns": 8634,
+"jobs": 182249,
+"new_alerts": 2,
+"ok": 4052,
+"ran_at": "2026-12-16 19:32 ET",
+"throttled": 869,
 "top_boards": 408,
-"top_ok": 372,
-"tracked_intern_postings": 30049
+"top_ok": 364,
+"tracked_intern_postings": 30057
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11676,6 +11676,7 @@
 "university of nevada reno|emergency med medicine program scribe student unr worker": 1797266831,
 "university of nevada reno|initiative leader new orientation student team worker": 1797266831,
 "university of phoenix|application engineer": 1796693761,
+"university of phoenix|data engineer": 1797467556,
 "university of south florida|analyst assistant cybersecurity student": 1797312228,
 "university of texas at austin|a assistant student unb v": 1796437931,
 "university of texas at austin|advising canfield coordinator program student success": 1796319553,
@@ -11969,6 +11970,7 @@
 "wpp media|associate client facing functions media program": 1796061722,
 "wpp media|associate corporate functions program": 1796061722,
 "wpp media|graduate media performance programmatic wpp": 1797246229,
+"wps health solutions|ai analyst data governance": 1797467556,
 "wps health solutions|analyst data": 1797381990,
 "wray ward|design digital": 1796202102,
 "wsp|advanced energy": 1797303892,
@@ -12086,5 +12088,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1330
+"sweep_n": 1331
 }
