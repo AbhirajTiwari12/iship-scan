@@ -5886,7 +5886,7 @@
 "greenhouse:auctane": 59,
 "greenhouse:cribl": 47,
 "greenhouse:drivewealth": 31,
-"greenhouse:hankooktireamericacorp": 53,
+"greenhouse:hankooktireamericacorp": 54,
 "greenhouse:layerzerolabs": 13,
 "greenhouse:lucidbots": 47,
 "greenhouse:qgenda": 38,
@@ -5997,24 +5997,24 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 857,
-"duration_s": 208.8,
+"boards": 5097,
+"duration_s": 394.2,
 "errors": {
-"0": 284,
-"429": 42
+"404": 1,
+"429": 992
 },
 "excluded_citizen_only": 0,
-"failed": 326,
-"immediate": 0,
-"interns": 2140,
-"jobs": 52626,
+"failed": 993,
+"immediate": 1,
+"interns": 8948,
+"jobs": 184246,
 "new_alerts": 1,
-"ok": 531,
-"ran_at": "2026-12-17 06:22 ET",
-"throttled": 326,
+"ok": 4104,
+"ran_at": "2026-12-17 06:29 ET",
+"throttled": 992,
 "top_boards": 398,
-"top_ok": 381,
-"tracked_intern_postings": 30290
+"top_ok": 395,
+"tracked_intern_postings": 30295
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -8062,6 +8062,7 @@
 "ge vernova|advanced electronics fellow ge power research vernova": 1796248580,
 "ge vernova|advisor field ge technical vernova": 1797042029,
 "ge vernova|advisory analyst avr functional ge scs vernova": 1796329048,
+"ge vernova|ai assistant partner": 1797506961,
 "ge vernova|application consulting engineer": 1796393550,
 "ge vernova|conversion engineering power storage": 1797022211,
 "ge vernova|culture inclusion jan may to": 1796937168,
@@ -12164,5 +12165,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1375
+"sweep_n": 1376
 }

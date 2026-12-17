@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Metrology & Calibration Internship",
-"company": "Sanofi",
-"posted_at": "2026-12-03 06:28 ET (first seen)",
-"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Anagni/Metrology---Calibration-Internship_R2880189",
-"detected_at": "2026-12-03 06:28 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Anagni",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:sanofi:SanofiCareers:R2880189",
-"_ts": 1796297305
-},
-{
-"role_title": "Intern, Portfolio Valuation",
-"company": "Kroll",
-"posted_at": "2026-12-03",
-"link": "https://hcxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/21014674",
-"detected_at": "2026-12-03 06:28 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Nashville, TN, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "oracle",
-"id": "or:hcxs:CX_1:21014674",
-"_ts": 1796297305
-},
-{
 "role_title": "Transformation Training Intern",
 "company": "APM Terminals",
 "posted_at": "2026-12-03 06:38 ET (first seen)",
@@ -95796,5 +95758,24 @@
 "source": "workday",
 "id": "wd:icf:icfexternal_career_site:R2604127",
 "_ts": 1797506542
+},
+{
+"role_title": "AI Partner Assistant Intern",
+"company": "GE Vernova",
+"posted_at": "2026-12-17 06:29 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/SuZhou/AI-Partner-Assistant-Intern_R5062212-2",
+"detected_at": "2026-12-17 06:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "SuZhou",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:R5062212",
+"_ts": 1797506961
 }
 ]
