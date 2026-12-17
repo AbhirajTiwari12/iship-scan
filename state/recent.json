@@ -95188,5 +95188,43 @@
 "source": "workday",
 "id": "wd:gehc:GEHC_ExternalSite:R4050795",
 "_ts": 1797523847
+},
+{
+"role_title": "R&D Project Management Office Intern (Biomedical or Mechanical Engineering)",
+"company": "Becton Dickinson",
+"posted_at": "2026-12-17 11:13 ET (first seen)",
+"link": "https://bdx.wd1.myworkdayjobs.com/EXTERNAL_CAREER_SITE_USA/job/USA-NJ---Franklin-Lakes/R-D-Project-Management-Office-Intern--Biomedical-or-Mechanical-Engineering-_R-562490-1",
+"detected_at": "2026-12-17 11:13 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "USA NJ - Franklin Lakes",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:bdx:EXTERNAL_CAREER_SITE_USA:R-562490",
+"_ts": 1797524030
+},
+{
+"role_title": "#DISCOVER I 2027-2028/ FMRE BP Internship Cadiz",
+"company": "Airbus",
+"posted_at": "2026-12-17 11:13 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Cadiz-Area/XMLNAME--DISCOVER-I-2027-2028--FMRE-BP-Internship-Cadiz_JR10455971",
+"detected_at": "2026-12-17 11:13 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Cadiz Area",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10455971",
+"_ts": 1797524030
 }
 ]
