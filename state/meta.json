@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 231,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 232,
 "ashby:context": 39,
 "ashby:cursor": 259,
 "ashby:lendable": 42,
@@ -6252,24 +6252,24 @@
 "last_digest": 1797536077,
 "last_run": {
 "boards": 844,
-"duration_s": 197.9,
+"duration_s": 195.6,
 "errors": {
-"0": 302,
+"0": 56,
 "404": 1,
-"429": 42
+"429": 258
 },
 "excluded_citizen_only": 0,
-"failed": 345,
+"failed": 315,
 "immediate": 1,
-"interns": 1991,
-"jobs": 52103,
+"interns": 3491,
+"jobs": 55390,
 "new_alerts": 1,
-"ok": 499,
-"ran_at": "2026-12-17 14:45 ET",
-"throttled": 344,
+"ok": 529,
+"ran_at": "2026-12-17 14:48 ET",
+"throttled": 314,
 "top_boards": 398,
-"top_ok": 378,
-"tracked_intern_postings": 30761
+"top_ok": 356,
+"tracked_intern_postings": 30765
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7106,6 +7106,7 @@
 "beumer|engineer mechanical": 1796412796,
 "bge|atlanta development land site": 1797514727,
 "bge|austin development land north site": 1797536702,
+"bge|austin north public works": 1797536904,
 "bge|beach development land palm site west": 1796763270,
 "bge|development land nashville site": 1797536077,
 "bioagilytix|research scientific": 1796131086,
