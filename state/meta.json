@@ -5880,7 +5880,7 @@
 "ashby:the-robotics-company": 57,
 "greenhouse:60decibelsinc": 14,
 "greenhouse:abnormalsecurity": 52,
-"greenhouse:amca": 43,
+"greenhouse:amca": 44,
 "greenhouse:apolloio": 60,
 "greenhouse:auctane": 55,
 "greenhouse:cribl": 47,
@@ -5890,6 +5890,7 @@
 "greenhouse:lucidbots": 47,
 "greenhouse:qgenda": 38,
 "greenhouse:shein": 64,
+"greenhouse:speechmatics": 1,
 "greenhouse:udemy": 244,
 "greenhouse:xai": 252,
 "lever:3pillarglobal": 34,
@@ -5979,24 +5980,25 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 879,
-"duration_s": 220.9,
+"boards": 5124,
+"duration_s": 291.6,
 "errors": {
-"0": 45,
-"429": 277
+"0": 34,
+"404": 2,
+"429": 1042
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 2,
-"interns": 3460,
-"jobs": 55706,
-"new_alerts": 2,
-"ok": 557,
-"ran_at": "2026-12-17 00:57 ET",
-"throttled": 322,
+"failed": 1078,
+"immediate": 0,
+"interns": 8681,
+"jobs": 181400,
+"new_alerts": 3,
+"ok": 4046,
+"ran_at": "2026-12-17 01:11 ET",
+"throttled": 1076,
 "top_boards": 408,
-"top_ok": 370,
-"tracked_intern_postings": 30206
+"top_ok": 362,
+"tracked_intern_postings": 30210
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7837,9 +7839,10 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "fedex freight|10189 apprentice city driver": 1797484382,
+"fedex freight|10580 apprentice driver road": 1797487866,
 "fedex freight|apprentice b class driver": 1796201448,
-"fedex freight|apprentice city driver": 1797484382,
-"fedex freight|apprentice driver road": 1797397433,
+"fedex freight|apprentice city driver": 1797487866,
+"fedex freight|apprentice driver road": 1797487866,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|corporate services support undergraduate": 1796937563,
 "fidelity investments|data development quantitative science": 1796318833,
@@ -12130,5 +12133,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1353
+"sweep_n": 1354
 }
