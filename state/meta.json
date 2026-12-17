@@ -5880,7 +5880,7 @@
 "ashby:the-robotics-company": 57,
 "greenhouse:60decibelsinc": 14,
 "greenhouse:abnormalsecurity": 52,
-"greenhouse:amca": 45,
+"greenhouse:amca": 46,
 "greenhouse:apolloio": 60,
 "greenhouse:auctane": 55,
 "greenhouse:cribl": 47,
@@ -5890,7 +5890,7 @@
 "greenhouse:lucidbots": 47,
 "greenhouse:qgenda": 38,
 "greenhouse:shein": 64,
-"greenhouse:speechmatics": 2,
+"greenhouse:speechmatics": 3,
 "greenhouse:udemy": 244,
 "greenhouse:xai": 252,
 "lever:3pillarglobal": 34,
@@ -5980,24 +5980,25 @@
 "fails_v": 2,
 "last_digest": 1797476657,
 "last_run": {
-"boards": 882,
-"duration_s": 195.7,
+"boards": 5124,
+"duration_s": 334.3,
 "errors": {
-"0": 50,
-"429": 276
+"0": 32,
+"404": 2,
+"429": 1057
 },
 "excluded_citizen_only": 0,
-"failed": 326,
-"immediate": 2,
-"interns": 3512,
-"jobs": 55748,
-"new_alerts": 2,
-"ok": 556,
-"ran_at": "2026-12-17 01:25 ET",
-"throttled": 326,
+"failed": 1091,
+"immediate": 0,
+"interns": 8687,
+"jobs": 181660,
+"new_alerts": 1,
+"ok": 4033,
+"ran_at": "2026-12-17 01:38 ET",
+"throttled": 1089,
 "top_boards": 408,
-"top_ok": 365,
-"tracked_intern_postings": 30216
+"top_ok": 367,
+"tracked_intern_postings": 30218
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10505,6 +10506,7 @@
 "robert bosch venture capital|ai automation diablo production tools video": 1796055578,
 "robert bosch venture capital|ai computer data div embedded engineer extracurricular f m vision": 1796042899,
 "robert bosch venture capital|ai embedded system": 1796693761,
+"robert bosch venture capital|ai engineering native software": 1797489507,
 "robert bosch venture capital|ai research": 1796230471,
 "robert bosch venture capital|assistant hrbp": 1796696603,
 "robert bosch venture capital|at belgium bosch brussels opportunities": 1797243884,
@@ -12135,5 +12137,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1355
+"sweep_n": 1356
 }
