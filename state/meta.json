@@ -5996,24 +5996,24 @@
 "fails_v": 2,
 "last_digest": 1797514400,
 "last_run": {
-"boards": 859,
-"duration_s": 191.6,
+"boards": 5098,
+"duration_s": 349.0,
 "errors": {
-"0": 43,
-"429": 276
+"0": 34,
+"429": 1046
 },
 "excluded_citizen_only": 0,
-"failed": 319,
-"immediate": 1,
-"interns": 3599,
-"jobs": 55342,
+"failed": 1080,
+"immediate": 0,
+"interns": 8673,
+"jobs": 181337,
 "new_alerts": 1,
-"ok": 540,
-"ran_at": "2026-12-17 08:38 ET",
-"throttled": 319,
+"ok": 4018,
+"ran_at": "2026-12-17 08:51 ET",
+"throttled": 1080,
 "top_boards": 398,
-"top_ok": 358,
-"tracked_intern_postings": 30349
+"top_ok": 352,
+"tracked_intern_postings": 30353
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10563,6 +10563,7 @@
 "robert bosch venture capital|design engineering mechanical": 1796756127,
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
 "robert bosch venture capital|diablo marketing npd technical tools": 1796755571,
+"robert bosch venture capital|digital management mandatory product strategy": 1797515497,
 "robert bosch venture capital|engineer project purchasing": 1796828074,
 "robert bosch venture capital|engineering manufacturing operations": 1796414405,
 "robert bosch venture capital|engineering motorsport": 1796937760,
@@ -12181,5 +12182,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1385
+"sweep_n": 1386
 }
