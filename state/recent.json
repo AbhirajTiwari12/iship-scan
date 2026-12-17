@@ -94523,5 +94523,43 @@
 "source": "oracle",
 "id": "or:fa-evfm-saasfaprod1:CX_1029:16935",
 "_ts": 1797539194
+},
+{
+"role_title": "iOS / iPadOS Engineer Intern",
+"company": "Monolithic Power Systems",
+"posted_at": "2026-12-16 19:00 ET",
+"link": "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose---California/iOS---iPadOS-Engineering-Intern_R-2190",
+"detected_at": "2026-12-17 15:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:simplify",
+"id": "fd:simplify:a3a94ea7-96a7-4b23-a014-229e4e35596f",
+"_ts": 1797539738
+},
+{
+"role_title": "Software Development Intern",
+"company": "Paccar",
+"posted_at": "2026-12-17 14:57 ET",
+"link": "https://jobs.paccar.com/job/McKinney-Software-Development-Summer-2027-TX-75069/1467454833/?ats=successfactors",
+"detected_at": "2026-12-17 15:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "McKinney, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "feed:simplify",
+"id": "fd:simplify:07166977-0f43-4e6b-8382-d7e51eab8091",
+"_ts": 1797539738
 }
 ]
