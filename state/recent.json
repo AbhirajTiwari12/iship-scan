@@ -95150,5 +95150,24 @@
 "source": "smartrecruiters",
 "id": "sr:HarvardUniversity:3743990017508876",
 "_ts": 1797519692
+},
+{
+"role_title": "Test Engineering Intern (Summer 2027)",
+"company": "Vertiv",
+"posted_at": "2026-12-17",
+"link": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/20284957",
+"detected_at": "2026-12-17 10:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Huntsville, AL, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "oracle",
+"id": "or:egup:CX:20284957",
+"_ts": 1797520112
 }
 ]

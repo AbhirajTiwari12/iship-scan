@@ -5996,25 +5996,24 @@
 "fails_v": 2,
 "last_digest": 1797519692,
 "last_run": {
-"boards": 4903,
-"duration_s": 415.2,
+"boards": 856,
+"duration_s": 194.5,
 "errors": {
-"0": 32,
-"404": 1,
-"429": 880
+"0": 47,
+"429": 273
 },
 "excluded_citizen_only": 0,
-"failed": 913,
-"immediate": 0,
-"interns": 8679,
-"jobs": 179627,
-"new_alerts": 4,
-"ok": 3990,
-"ran_at": "2026-12-17 10:01 ET",
-"throttled": 912,
+"failed": 320,
+"immediate": 1,
+"interns": 3520,
+"jobs": 55275,
+"new_alerts": 1,
+"ok": 536,
+"ran_at": "2026-12-17 10:08 ET",
+"throttled": 320,
 "top_boards": 398,
-"top_ok": 354,
-"tracked_intern_postings": 30397
+"top_ok": 355,
+"tracked_intern_postings": 30400
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -11895,7 +11894,7 @@
 "vertex|ai automation culture people": 1797346235,
 "vertiv|ai january": 1797518234,
 "vertiv|engineering software": 1796329048,
-"vertiv|engineering test": 1796843064,
+"vertiv|engineering test": 1797520112,
 "veterans united|area city kansas seo": 1797267850,
 "vhb|architect landscape": 1796963518,
 "vhb|design landscape": 1796963518,
