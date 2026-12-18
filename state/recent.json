@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Software Delivery Intern",
-"company": "Trekbikes",
-"posted_at": "2026-12-04",
-"link": "https://trekbikes.wd1.myworkdayjobs.com/trek/job/Waterloo-Wisconsin/Software-Delivery-Intern_Trek116085",
-"detected_at": "2026-12-04 13:24 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Waterloo, WI",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "feed:applyguy",
-"id": "fd:applyguy:a3bbaec4-3cd4-437a-9609-458fafab95fe",
-"_ts": 1796408672
-},
-{
 "role_title": "2027 Abbott Operations Internship Program",
 "company": "Abbott",
 "posted_at": "2026-12-04 13:31 ET (first seen)",
@@ -93725,5 +93706,43 @@
 "source": "oracle",
 "id": "or:ejko:CX_2:14823",
 "_ts": 1797618180
+},
+{
+"role_title": "GE Vernova Global Projects Transformation Intern 2027",
+"company": "GE Vernova",
+"posted_at": "2026-12-18 13:29 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Schenectady/GE-Vernova-Global-Projects-Transformation-Intern-2027_R5050469-2?utm_source=zapply",
+"detected_at": "2026-12-18 13:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Schenectady",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "feed:zapply",
+"id": "fd:zapply:ernalSite/job/Schenectady/GE-Vernova-Global-Projects-Transformation-Intern-2027_R5050469-2",
+"_ts": 1797618562
+},
+{
+"role_title": "University, 2027 Spring Technologist Intern",
+"company": "Booz Allen Hamilton",
+"posted_at": "2026-12-18 13:29 ET (first seen)",
+"link": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Honolulu-HI/University--2027-Spring-Technologist-Intern_R0255374?utm_source=zapply",
+"detected_at": "2026-12-18 13:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Honolulu, HI",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "feed:zapply",
+"id": "fd:zapply:kdayjobs.com/bah_jobs/job/Honolulu-HI/University--2027-Spring-Technologist-Intern_R0255374",
+"_ts": 1797618562
 }
 ]
