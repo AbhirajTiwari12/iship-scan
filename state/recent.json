@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Software Engineering Intern",
-"company": "Pacific Defense",
-"posted_at": "2026-12-02 19:00 ET",
-"link": "https://go.vansh.nyc/1S1",
-"detected_at": "2026-12-03 19:44 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Mukilteo, WA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "feed:vansh",
-"id": "fd:vansh:758ede4c-6c65-47e0-b31d-9a21138f7419",
-"_ts": 1796345057
-},
-{
 "role_title": "Curation Internship - Summer 2027",
 "company": "OpenSesame",
 "posted_at": "2026-12-03 19:48 ET",
@@ -92699,5 +92680,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-labcorp-external-2644382",
 "_ts": 1797554595
+},
+{
+"role_title": "Summer Intern System Integration and Test Engineer",
+"company": "Echodyne",
+"posted_at": "2026-12-17 19:45 ET",
+"link": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4736983006",
+"detected_at": "2026-12-17 19:49 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "Kirkland, WA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (green card)",
+"level": "",
+"score": 40,
+"source": "greenhouse",
+"id": "gh:echodyneinternships:4736983006",
+"_ts": 1797554980
+},
+{
+"role_title": "Ambulatory Analyst Intern",
+"company": "Atlantic Health System",
+"posted_at": "2026-12-18",
+"link": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/35335",
+"detected_at": "2026-12-17 19:49 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Morristown, NJ, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:erqh:CX_1001:35335",
+"_ts": 1797554980
 }
 ]
