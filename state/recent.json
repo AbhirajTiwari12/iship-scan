@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Data Engineer Intern",
-"company": "Arkbluecross",
-"posted_at": "2026-12-04",
-"link": "https://arkbluecross.wd1.myworkdayjobs.com/abcbs_external_careers/job/Little-Rock-AR/Data-Engineer-Intern_R0013896",
-"detected_at": "2026-12-03 20:13 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Little Rock, AR",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "feed:applyguy",
-"id": "fd:applyguy:694755e4-a27d-449a-8b1e-cf30affc220a",
-"_ts": 1796346806
-},
-{
-"role_title": "Pharmacy Pre-Grad Intern - WM",
-"company": "Walmart",
-"posted_at": "2026-12-03 20:16 ET (first seen)",
-"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Pearl-MS/Pharmacy-Pre-Grad-Intern---WM_R-2726140",
-"detected_at": "2026-12-03 20:16 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Pearl, MS",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 39,
-"source": "workday",
-"id": "wd:walmart:Non-WorkdayInternal:R-2726140",
-"_ts": 1796347005
-},
-{
 "role_title": "Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and Bonding-Induced Overlay",
 "company": "KLA",
 "posted_at": "2026-12-03 20:20 ET (first seen)",
@@ -92718,5 +92680,24 @@
 "source": "workday",
 "id": "wd:centene:Centene_External:1667723",
 "_ts": 1797556318
+},
+{
+"role_title": "Cybersecurity Intern",
+"company": "Extant Aerospace",
+"posted_at": "2026-12-17 20:07 ET",
+"link": "https://go.vansh.nyc/248",
+"detected_at": "2026-12-17 20:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Melbourne, FL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:vansh",
+"id": "fd:vansh:459e603f-7fb8-4fcc-83c2-44ec76bcdd78",
+"_ts": 1797556727
 }
 ]
