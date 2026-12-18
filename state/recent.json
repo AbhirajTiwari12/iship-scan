@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Driver Apprentice-City",
-"company": "FedEx Freight",
-"posted_at": "2026-12-04 08:17 ET (first seen)",
-"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFCINCinnaminson/Driver-Apprentice-City_RC6682",
-"detected_at": "2026-12-04 08:17 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Embedded/Firmware",
-"location": "FXF-US/USA/FXFCIN/Cinnaminson",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "workday",
-"id": "wd:freight:FXF_External_Career_Site:RC6682",
-"_ts": 1796390223
-},
-{
 "role_title": "Architecture Intern",
 "company": "AtkinsRéalis",
 "posted_at": "2026-12-04 08:26 ET (first seen)",
@@ -93554,5 +93535,43 @@
 "source": "oracle",
 "id": "or:ejwl:CX:26163800",
 "_ts": 1797599699
+},
+{
+"role_title": "Summer Internship 2027 - Stavanger",
+"company": "Accenture",
+"posted_at": "2026-12-18 08:24 ET (first seen)",
+"link": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Stavanger/Summer-Internship-2027---Stavanger_R00382951",
+"detected_at": "2026-12-18 08:24 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "General",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 55,
+"source": "workday",
+"id": "wd:accenture:AccentureCareers:R00382951",
+"_ts": 1797600275
+},
+{
+"role_title": "Intern Digital Campaign Management (m/f/d)",
+"company": "Bertelsmann",
+"posted_at": "2026-12-18 08:13 ET",
+"link": "https://jobs.smartrecruiters.com/Bertelsmann-Jobs/744000167881379",
+"detected_at": "2026-12-18 08:24 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Vienna, AT",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:Bertelsmann-Jobs:744000167881379",
+"_ts": 1797600275
 }
 ]
