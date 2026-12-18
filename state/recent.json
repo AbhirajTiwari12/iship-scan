@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Magnetics Systems Engineering Intern",
-"company": "Texas Instruments",
-"posted_at": "2026-12-04",
-"link": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016327",
-"detected_at": "2026-12-04 17:08 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Other Eng",
-"location": "Santa Clara, CA, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 79,
-"source": "oracle",
-"id": "or:edbz:CX:25016327",
-"_ts": 1796422137
-},
-{
-"role_title": "Internship: Securities Operations Service Specialist",
-"company": "Computershare",
-"posted_at": "2026-12-04",
-"link": "https://fa-evdq-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/13284",
-"detected_at": "2026-12-04 17:08 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "oracle",
-"id": "or:fa-evdq-saasfaprod1:CX_2001:13284",
-"_ts": 1796422137
-},
-{
 "role_title": "Mechanical Lab Engineering Intern (May/June - December 2027)",
 "company": "Rivian and Volkswagen Group Technologies",
 "posted_at": "2026-12-04 17:08 ET",
@@ -93307,5 +93269,24 @@
 "source": "oracle",
 "id": "or:ebcs:CX_1:46849",
 "_ts": 1797631452
+},
+{
+"role_title": "2027 Digital Product Management & Transformation Summer Intern",
+"company": "Santander",
+"posted_at": "2026-12-18",
+"link": "https://santander.wd3.myworkdayjobs.com/santandercareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
+"detected_at": "2026-12-18 17:10 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York City, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:12a8c071-5165-4fec-aaa4-c1df190513da",
+"_ts": 1797631831
 }
 ]
