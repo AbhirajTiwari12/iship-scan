@@ -93459,5 +93459,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Claremont-NH/EHS-Intern_J2473256",
 "_ts": 1797583169
+},
+{
+"role_title": "Internship - Digital Solutions for Cross-Functional R&D-Projects - REF101511D",
+"company": "Continental",
+"posted_at": "2026-12-18 03:48 ET",
+"link": "https://jobs.smartrecruiters.com/Continental/744000167828758",
+"detected_at": "2026-12-18 03:49 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Hannover, NDS, DE",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "smartrecruiters",
+"id": "sr:Continental:744000167828758",
+"_ts": 1797583767
 }
 ]
