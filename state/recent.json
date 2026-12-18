@@ -1,24 +1,5 @@
 [
 {
-"role_title": "4 Yr Undergrad Intern I",
-"company": "City of Charlotte",
-"posted_at": "2026-12-04 17:36 ET (first seen)",
-"link": "https://charlottenc.wd12.myworkdayjobs.com/citgov/job/Charlotte-Mecklenburg-Government-Center/XMLNAME-4-Yr-Undergrad-Intern-I_JR105008",
-"detected_at": "2026-12-04 17:36 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Charlotte-Mecklenburg Government Center",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 31,
-"source": "workday",
-"id": "wd:charlottenc:citgov:JR105008",
-"_ts": 1796423768
-},
-{
 "role_title": "Research Intern - AI System Architecture Modeling and Performance",
 "company": "Microsoft",
 "posted_at": "2026-12-04 17:26 ET",
@@ -93269,5 +93250,43 @@
 "source": "greenhouse",
 "id": "gh:forwardnetworks:8228749003",
 "_ts": 1797633147
+},
+{
+"role_title": "Research Intern - AI Systems Architecture & Codesign",
+"company": "Microsoft",
+"posted_at": "2026-12-18 17:06 ET",
+"link": "https://apply.careers.microsoft.com/careers/job/1970393557140508",
+"detected_at": "2026-12-18 17:38 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "United States, California, Mountain View | United States, Washington, Redmond",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "microsoft",
+"id": "msft:1970393557140508",
+"_ts": 1797633526
+},
+{
+"role_title": "Front-End Software Engineering Intern (Summer 27')",
+"company": "Evolv Technologies Inc.",
+"posted_at": "2026-12-18",
+"link": "https://apply.workable.com/evolv-technology/j/164E81E772/",
+"detected_at": "2026-12-18 17:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Waltham, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:b74efcef-a0c5-4394-8ec4-c81e113b390f",
+"_ts": 1797633526
 }
 ]
