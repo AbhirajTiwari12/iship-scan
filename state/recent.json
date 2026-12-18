@@ -93611,5 +93611,24 @@
 "source": "workday",
 "id": "wd:ag:Airbus:JR10467152",
 "_ts": 1797594145
+},
+{
+"role_title": "Student Worker",
+"company": "GE Healthcare",
+"posted_at": "2026-12-18 06:46 ET (first seen)",
+"link": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Herlev/Student-Worker_R4051247-1",
+"detected_at": "2026-12-18 06:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Herlev",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:gehc:GEHC_ExternalSite:R4051247",
+"_ts": 1797594362
 }
 ]
