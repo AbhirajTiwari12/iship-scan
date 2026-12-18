@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern/Co-op - Manufacturing - Spring 2027 Opportunities",
-"company": "Baker Hughes",
-"posted_at": "2026-12-04 17:51 ET (first seen)",
-"link": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-TX-10575-Red-Bluff-Road/Intern-Co-op---Manufacturing---Spring-2027-Opportunities_R169113",
-"detected_at": "2026-12-04 17:51 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "Other Eng",
-"location": "US-TX-10575 Red Bluff Road",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 36,
-"source": "workday",
-"id": "wd:bakerhughes:BakerHughes:R169113",
-"_ts": 1796424703
-},
-{
 "role_title": "Pharmacy Intern",
 "company": "CVS Health",
 "posted_at": "2026-12-04 17:54 ET (first seen)",
@@ -93136,5 +93117,43 @@
 "source": "workday",
 "id": "wd:moog:moog_external_career_site:R-26-21961",
 "_ts": 1797634127
+},
+{
+"role_title": "Automated Spectrum Test System Development (ASPECT 2.0) Intern",
+"company": "Idaho National Laboratory",
+"posted_at": "2026-12-16 19:00 ET",
+"link": "https://go.vansh.nyc/25j",
+"detected_at": "2026-12-18 17:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Idaho Falls, ID",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "feed:vansh",
+"id": "fd:vansh:6608c502-a700-485e-9ba4-c17d109102ef",
+"_ts": 1797634357
+},
+{
+"role_title": "Front-End Software Engineering Intern",
+"company": "Evolv Technologies",
+"posted_at": "2026-12-17 19:00 ET",
+"link": "https://go.vansh.nyc/25n",
+"detected_at": "2026-12-18 17:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Waltham, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:a55151c7-1d6b-4185-8a64-249b5d3ead67",
+"_ts": 1797634357
 }
 ]
