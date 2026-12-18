@@ -6242,23 +6242,23 @@
 "last_digest": 1797616973,
 "last_run": {
 "boards": 853,
-"duration_s": 184.0,
+"duration_s": 188.9,
 "errors": {
-"0": 45,
-"429": 277
+"0": 50,
+"429": 281
 },
 "excluded_citizen_only": 0,
-"failed": 322,
+"failed": 331,
 "immediate": 1,
-"interns": 3594,
-"jobs": 55526,
+"interns": 3517,
+"jobs": 55060,
 "new_alerts": 1,
-"ok": 531,
-"ran_at": "2026-12-18 13:32 ET",
-"throttled": 322,
+"ok": 522,
+"ran_at": "2026-12-18 13:39 ET",
+"throttled": 331,
 "top_boards": 403,
-"top_ok": 364,
-"tracked_intern_postings": 32222
+"top_ok": 354,
+"tracked_intern_postings": 32224
 },
 "sigs": {
 "2026 summer intern program|electrical endeavour engineering infrastructure": 1797614773,
@@ -10397,7 +10397,7 @@
 "nokia|fi research wi": 1796263830,
 "nokia|information quantum research": 1796897956,
 "nokia|international optics photonics": 1797435660,
-"nokia|mobile network system": 1797006133,
+"nokia|mobile network system": 1797619154,
 "nokia|network optical passive": 1796651143,
 "nokia|optics photonics": 1797436613,
 "nokia|photonic test": 1797292535,
