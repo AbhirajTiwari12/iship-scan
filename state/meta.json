@@ -6242,23 +6242,23 @@
 "last_digest": 1797616973,
 "last_run": {
 "boards": 853,
-"duration_s": 194.8,
+"duration_s": 184.0,
 "errors": {
-"0": 50,
-"429": 281
+"0": 45,
+"429": 277
 },
 "excluded_citizen_only": 0,
-"failed": 331,
-"immediate": 2,
-"interns": 3549,
-"jobs": 55191,
-"new_alerts": 2,
-"ok": 522,
-"ran_at": "2026-12-18 13:29 ET",
-"throttled": 331,
+"failed": 322,
+"immediate": 1,
+"interns": 3594,
+"jobs": 55526,
+"new_alerts": 1,
+"ok": 531,
+"ran_at": "2026-12-18 13:32 ET",
+"throttled": 322,
 "top_boards": 403,
-"top_ok": 359,
-"tracked_intern_postings": 32221
+"top_ok": 364,
+"tracked_intern_postings": 32222
 },
 "sigs": {
 "2026 summer intern program|electrical endeavour engineering infrastructure": 1797614773,
@@ -6857,7 +6857,7 @@
 "asml|engineer field service": 1797462810,
 "asml|engineer firmware": 1796151086,
 "asml|engineer industrial mechanical": 1796068667,
-"asml|engineer inspection metrology process qc": 1797617378,
+"asml|engineer inspection metrology process qc": 1797618761,
 "asml|engineer manufacturing": 1796959701,
 "asml|engineer mechanical": 1797602634,
 "asml|engineer mechatronics": 1796851776,

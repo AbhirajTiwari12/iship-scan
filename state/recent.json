@@ -1,43 +1,5 @@
 [
 {
-"role_title": "2027 Abbott Operations Internship Program",
-"company": "Abbott",
-"posted_at": "2026-12-04 13:31 ET (first seen)",
-"link": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Abbott-Park/XMLNAME-2027-Abbott-Operations-Internship-Program_31160134",
-"detected_at": "2026-12-04 13:31 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "General",
-"location": "United States - Illinois - Abbott Park",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 77,
-"source": "workday",
-"id": "wd:abbott:abbottcareers:31160134",
-"_ts": 1796409090
-},
-{
-"role_title": "Data Science Engineer (PhD Coop)",
-"company": "Honeywell",
-"posted_at": "2026-12-04",
-"link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159328",
-"detected_at": "2026-12-04 13:31 ET",
-"priority": "DIGEST",
-"group": 1,
-"tier": "C",
-"category": "AI/ML",
-"location": "Atlanta, GA, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "PhD",
-"score": 63,
-"source": "oracle",
-"id": "or:ibqbjb:Honeywell:159328",
-"_ts": 1796409090
-},
-{
 "role_title": "Pricing Desk Intern - Summer 2027",
 "company": "Rocket Companies",
 "posted_at": "2026-12-04 13:34 ET (first seen)",
@@ -93744,5 +93706,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:kdayjobs.com/bah_jobs/job/Honolulu-HI/University--2027-Spring-Technologist-Intern_R0255374",
 "_ts": 1797618562
+},
+{
+"role_title": "Internship - Process Engineer (Metrology, Inspection, and QC)",
+"company": "ASML",
+"posted_at": "2026-12-18 13:32 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer--Metrology--Inspection--and-QC-_J-00360200",
+"detected_at": "2026-12-18 13:32 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Hardware/Chips",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00360200",
+"_ts": 1797618761
 }
 ]
