@@ -6241,26 +6241,24 @@
 "fails_v": 2,
 "last_digest": 1797606041,
 "last_run": {
-"boards": 4669,
-"duration_s": 322.7,
+"boards": 852,
+"duration_s": 205.1,
 "errors": {
-"0": 45,
-"404": 1,
-"429": 844,
-"504": 11
+"0": 288,
+"429": 89
 },
 "excluded_citizen_only": 0,
-"failed": 901,
+"failed": 377,
 "immediate": 1,
-"interns": 7859,
-"jobs": 180410,
-"new_alerts": 2,
-"ok": 3768,
-"ran_at": "2026-12-18 10:31 ET",
-"throttled": 889,
+"interns": 1934,
+"jobs": 51041,
+"new_alerts": 1,
+"ok": 475,
+"ran_at": "2026-12-18 10:36 ET",
+"throttled": 377,
 "top_boards": 403,
-"top_ok": 348,
-"tracked_intern_postings": 31969
+"top_ok": 359,
+"tracked_intern_postings": 31970
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9792,7 +9790,7 @@
 "marvell|architecture switch": 1797377742,
 "marvell|ba bs development talent technical": 1797551222,
 "marvell|bachelor corporate philanthropy s": 1796330793,
-"marvell|bs design digital ic": 1797607867,
+"marvell|bs design digital ic": 1797608194,
 "marvell|bs design hardware verification": 1796317106,
 "marvell|bs design rtl": 1796664709,
 "marvell|bs engineer learning machine ms": 1796780941,
