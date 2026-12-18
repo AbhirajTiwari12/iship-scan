@@ -6239,27 +6239,26 @@
 "workday:vhr-otsuka|wd1|RecorExternal": 6
 },
 "fails_v": 2,
-"last_digest": 1797611720,
+"last_digest": 1797616973,
 "last_run": {
-"boards": 854,
-"duration_s": 191.3,
+"boards": 853,
+"duration_s": 187.5,
 "errors": {
-"0": 37,
-"302": 1,
-"429": 269
+"0": 52,
+"429": 257
 },
 "excluded_citizen_only": 0,
-"failed": 307,
-"immediate": 0,
-"interns": 3626,
-"jobs": 56095,
+"failed": 309,
+"immediate": 1,
+"interns": 3642,
+"jobs": 55936,
 "new_alerts": 1,
-"ok": 547,
-"ran_at": "2026-12-18 12:59 ET",
-"throttled": 306,
+"ok": 544,
+"ran_at": "2026-12-18 13:02 ET",
+"throttled": 309,
 "top_boards": 403,
-"top_ok": 372,
-"tracked_intern_postings": 32189
+"top_ok": 360,
+"tracked_intern_postings": 32190
 },
 "sigs": {
 "2026 summer intern program|electrical endeavour engineering infrastructure": 1797614773,
@@ -9729,6 +9728,7 @@
 "lucid motors|ai governance strategy": 1796755159,
 "lucid motors|ai realization strategy value": 1796754979,
 "lucid motors|ame developmnent tech": 1797615915,
+"lucid motors|ame ext vehicle": 1797616973,
 "lucid motors|ame powertrain": 1797613069,
 "lucid motors|analyst it strategy": 1797476058,
 "lucid motors|applications engineering it": 1797383343,

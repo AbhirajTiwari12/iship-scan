@@ -93744,5 +93744,24 @@
 "source": "oracle",
 "id": "or:eofd:CX_1001:805045",
 "_ts": 1797616777
+},
+{
+"role_title": "AME Intern - Vehicle ExT",
+"company": "Lucid Motors",
+"posted_at": "2026-12-18 13:00 ET",
+"link": "https://lucidmotors.com/careers/search/5290820007?gh_jid=5290820007",
+"detected_at": "2026-12-18 13:02 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Phoenix, AZ",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "greenhouse",
+"id": "gh:lucidmotors:5290820007",
+"_ts": 1797616973
 }
 ]
