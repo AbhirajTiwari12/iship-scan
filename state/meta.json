@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 239,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 240,
 "ashby:context": 41,
 "ashby:cursor": 274,
 "ashby:lendable": 45,
@@ -6241,26 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797616973,
 "last_run": {
-"boards": 4869,
-"duration_s": 330.6,
+"boards": 854,
+"duration_s": 187.5,
 "errors": {
-"0": 20,
-"404": 3,
-"429": 1008,
-"504": 15
+"0": 299,
+"404": 1,
+"429": 39
 },
 "excluded_citizen_only": 0,
-"failed": 1046,
-"immediate": 1,
-"interns": 7993,
-"jobs": 182095,
+"failed": 339,
+"immediate": 3,
+"interns": 2086,
+"jobs": 52636,
 "new_alerts": 3,
-"ok": 3823,
-"ran_at": "2026-12-18 14:11 ET",
-"throttled": 1028,
+"ok": 515,
+"ran_at": "2026-12-18 14:17 ET",
+"throttled": 338,
 "top_boards": 403,
-"top_ok": 376,
-"tracked_intern_postings": 32278
+"top_ok": 380,
+"tracked_intern_postings": 32288
 },
 "sigs": {
 "2026 summer intern program|electrical endeavour engineering infrastructure": 1797614773,
@@ -8742,6 +8741,9 @@
 "gofundme|engineer learning machine": 1796253918,
 "gofundme|engineer software": 1796261633,
 "gofundme|infrastructure security": 1797605440,
+"goldman sachs|americas area city controllers new program returnship seasonal york": 1797621439,
+"goldman sachs|americas audit dallas internal program returnship seasonal technology": 1797621439,
+"goldman sachs|americas controllers dallas program returnship seasonal": 1797621439,
 "goldman sachs|americas dallas operations program returnship seasonal": 1797620908,
 "goldman sachs|analyst multiple teams": 1797204712,
 "gordon food service|": 1796157647,
