@@ -93041,5 +93041,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:5841b04d-aaf9-443f-a826-bb948411c649",
 "_ts": 1797635937
+},
+{
+"role_title": "2027 Summer Technology Internship",
+"company": "United Talent Agency",
+"posted_at": "2026-12-18 18:21 ET",
+"link": "https://jobs.ashbyhq.com/united-talent-agency/60a5daf6-c89e-4c52-9041-4ab3ba3310fc",
+"detected_at": "2026-12-18 18:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Los Angeles Office",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "ashby",
+"id": "ab:united-talent-agency:60a5daf6-c89e-4c52-9041-4ab3ba3310fc",
+"_ts": 1797636530
+},
+{
+"role_title": "Intern for Client Services UK team",
+"company": "ING",
+"posted_at": "2026-12-18 18:28 ET (first seen)",
+"link": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/Bratislava/Intern-for-Client-Services-UK-team_REQ-10126386",
+"detected_at": "2026-12-18 18:28 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Bratislava",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:ing:icsgblcor:REQ-10126386",
+"_ts": 1797636530
 }
 ]
