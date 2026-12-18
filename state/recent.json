@@ -93364,5 +93364,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000167843212",
 "_ts": 1797588536
+},
+{
+"role_title": "Medical Affairs Intern – Neurology",
+"company": "Sanofi",
+"posted_at": "2026-12-18 05:27 ET (first seen)",
+"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/sterbro/Medical-Affairs-Intern---Neurology_R2882716",
+"detected_at": "2026-12-18 05:27 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Østerbro",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:sanofi:SanofiCareers:R2882716",
+"_ts": 1797589636
 }
 ]
