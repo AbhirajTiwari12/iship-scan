@@ -92756,5 +92756,24 @@
 "source": "feed:trakker-hardware",
 "id": "fd:trakker-hardware:18788167",
 "_ts": 1797557544
+},
+{
+"role_title": "Internship - Production Engineer",
+"company": "ASML",
+"posted_at": "2026-12-17 20:35 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Production-Engineer_J-00360696",
+"detected_at": "2026-12-17 20:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00360696",
+"_ts": 1797557749
 }
 ]
