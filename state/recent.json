@@ -93136,5 +93136,24 @@
 "source": "workday",
 "id": "wd:asml:asmlext1:J-00357271",
 "_ts": 1797613745
+},
+{
+"role_title": "Bell Labs RFIC Design Intern",
+"company": "Nokia",
+"posted_at": "2026-12-18",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/43011",
+"detected_at": "2026-12-18 12:12 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:43011",
+"_ts": 1797613950
 }
 ]
