@@ -1,24 +1,5 @@
 [
 {
-"role_title": "ACOLP1 Intern",
-"company": "Airbus",
-"posted_at": "2026-12-04 00:20 ET (first seen)",
-"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin-Area/ACOLP1-Intern_JR10462985",
-"detected_at": "2026-12-04 00:20 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "General",
-"location": "Tianjin Area",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 71,
-"source": "workday",
-"id": "wd:ag:Airbus:JR10462985",
-"_ts": 1796361622
-},
-{
 "role_title": "Cybersecurity Internship - 2027 Intake",
 "company": "DXC Technology",
 "posted_at": "2026-12-04 00:25 ET (first seen)",
@@ -92775,5 +92756,24 @@
 "source": "workday",
 "id": "wd:intuitivemachines:lanterisspace:R24669",
 "_ts": 1797571159
+},
+{
+"role_title": "Intern - PhD, Physical AI Engineering",
+"company": "Symbotic",
+"posted_at": "2026-12-18 00:24 ET (first seen)",
+"link": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202?utm_source=zapply",
+"detected_at": "2026-12-18 00:24 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "USA Wilmington,  MA -",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "PhD",
+"score": 23,
+"source": "feed:zapply",
+"id": "fd:zapply:.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Intern--Machine-Learning-Ops_R8202",
+"_ts": 1797571462
 }
 ]
