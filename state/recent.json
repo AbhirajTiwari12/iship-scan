@@ -92585,5 +92585,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:87787d35-0687-4c78-9abb-3dc51c952331",
 "_ts": 1797561435
+},
+{
+"role_title": "2027 Technology Risk Management Summer Intern",
+"company": "Santander",
+"posted_at": "2026-12-17 21:52 ET (first seen)",
+"link": "https://zapply.jobs/l/d/workday-santander-santandercareers-Req1642709?s=gh-internships-2027",
+"detected_at": "2026-12-17 21:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Dallas",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:https://zapply.jobs/l/d/workday-santander-santandercareers-Req1642709",
+"_ts": 1797562366
 }
 ]
