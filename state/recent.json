@@ -93782,5 +93782,43 @@
 "source": "feed:dreamwork",
 "id": "fd:dreamwork:398ba240-cc91-4d84-a738-dfcdb072087a",
 "_ts": 1797614773
+},
+{
+"role_title": "Intern, Design Engineering - Embedded Systems",
+"company": "Moog",
+"posted_at": "2026-12-18",
+"link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Blacksburg-VA/Intern--Design-Engineering---Embedded-Systems_R-26-22086",
+"detected_at": "2026-12-18 12:32 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Embedded/Firmware",
+"location": "Blacksburg, VA",
+"dc_area": "VA/MD",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:applyguy",
+"id": "fd:applyguy:bc427a53-c9f9-4b04-817e-0a3d75063ac9",
+"_ts": 1797615142
+},
+{
+"role_title": "Software Engineer Intern Summer 2027",
+"company": "Investure",
+"posted_at": "2026-12-18",
+"link": "https://investure.bamboohr.com/careers/87",
+"detected_at": "2026-12-18 12:32 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Charlottesville, VA",
+"dc_area": "VA/MD",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 44,
+"source": "feed:applyguy",
+"id": "fd:applyguy:39ce4907-0549-47ad-b8b6-aa9b583350de",
+"_ts": 1797615142
 }
 ]
