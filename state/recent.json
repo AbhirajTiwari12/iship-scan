@@ -93516,5 +93516,43 @@
 "source": "greenhouse",
 "id": "gh:braze:8494675",
 "_ts": 1797607648
+},
+{
+"role_title": "Digital IC Design Intern, BS - Summer 2027",
+"company": "Marvell",
+"posted_at": "2026-12-18 10:31 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers2/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2603853",
+"detected_at": "2026-12-18 10:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "Santa Clara, CA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers2:2603853",
+"_ts": 1797607867
+},
+{
+"role_title": "Restoration Ecology Intern - Spring 2027",
+"company": "WSP",
+"posted_at": "2026-12-18",
+"link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101398",
+"detected_at": "2026-12-18 10:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "San Diego, CA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:emit:CX_2001:101398",
+"_ts": 1797607867
 }
 ]
