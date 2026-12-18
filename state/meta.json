@@ -6242,23 +6242,23 @@
 "last_digest": 1797606041,
 "last_run": {
 "boards": 852,
-"duration_s": 203.1,
+"duration_s": 199.4,
 "errors": {
-"0": 47,
-"429": 258
+"0": 295,
+"429": 72
 },
 "excluded_citizen_only": 1,
-"failed": 305,
-"immediate": 2,
-"interns": 3635,
-"jobs": 56064,
-"new_alerts": 6,
-"ok": 547,
-"ran_at": "2026-12-18 11:08 ET",
-"throttled": 305,
+"failed": 367,
+"immediate": 0,
+"interns": 1944,
+"jobs": 51480,
+"new_alerts": 0,
+"ok": 485,
+"ran_at": "2026-12-18 11:11 ET",
+"throttled": 367,
 "top_boards": 403,
-"top_ok": 371,
-"tracked_intern_postings": 32008
+"top_ok": 360,
+"tracked_intern_postings": 32009
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -7399,6 +7399,7 @@
 "caci|analyst intelligence": 1796824681,
 "caci|application developer": 1797370312,
 "caci|cleared engineer software": 1796055385,
+"caci|cyber engineering": 1797610313,
 "caci|cyber security": 1797352116,
 "caci|development engineer software": 1797346623,
 "caci|digital processing signal": 1796319553,
