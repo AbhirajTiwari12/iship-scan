@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Operations Management Leadership Program - Internship",
-"company": "GE Healthcare",
-"posted_at": "2026-12-04 12:58 ET (first seen)",
-"link": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Waukesha/Operations-Management-Leadership-Program---Internship_R4046211-1",
-"detected_at": "2026-12-04 12:58 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "General",
-"location": "11 Locations",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 77,
-"source": "workday",
-"id": "wd:gehc:GEHC_ExternalSite:R4046211",
-"_ts": 1796407115
-},
-{
-"role_title": "New Product Development Engineering Intern",
-"company": "Littelfuse",
-"posted_at": "2026-12-04 12:58 ET (first seen)",
-"link": "https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-University-Relations/job/Champaign---Oak-Street/New-Product-Development-Engineering-Intern_JR-113129",
-"detected_at": "2026-12-04 12:58 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "Other Eng",
-"location": "Champaign - Oak Street",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 66,
-"source": "workday",
-"id": "wd:littelfuse:Littelfuse-University-Relations:JR-113129",
-"_ts": 1796407115
-},
-{
 "role_title": "Electrical Engineer Intern",
 "company": "Coherent",
 "posted_at": "2026-12-04",
@@ -93763,5 +93725,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:yworkdayjobs.com/Careers/job/Saddle-Brook-New-Jersey/Mechanical-Engineer-Intern_JR102780-1",
 "_ts": 1797616414
+},
+{
+"role_title": "Pharmacy Student Intern",
+"company": "Albertsons",
+"posted_at": "2026-12-18",
+"link": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/805045",
+"detected_at": "2026-12-18 12:59 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Scottsdale, AZ, United States | Mesa, AZ, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:eofd:CX_1001:805045",
+"_ts": 1797616777
 }
 ]
