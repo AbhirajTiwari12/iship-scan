@@ -93573,5 +93573,24 @@
 "source": "workday",
 "id": "wd:zeissgroup:External:JR_1056190",
 "_ts": 1797593175
+},
+{
+"role_title": "Engineering Intern",
+"company": "AtkinsRéalis",
+"posted_at": "2026-12-18 06:36 ET (first seen)",
+"link": "https://slihrms.wd3.myworkdayjobs.com/careers/job/SG50-Cuscaden-RoadHPL-House/Engineering-Intern_R-173878",
+"detected_at": "2026-12-18 06:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "SG.50 Cuscaden Road.HPL House",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "workday",
+"id": "wd:slihrms:careers:R-173878",
+"_ts": 1797593796
 }
 ]
