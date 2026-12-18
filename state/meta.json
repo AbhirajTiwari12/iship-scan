@@ -6242,23 +6242,23 @@
 "last_digest": 1797600671,
 "last_run": {
 "boards": 855,
-"duration_s": 190.6,
+"duration_s": 208.7,
 "errors": {
-"0": 223,
-"429": 100
+"0": 42,
+"429": 253
 },
 "excluded_citizen_only": 0,
-"failed": 323,
+"failed": 295,
 "immediate": 1,
-"interns": 3423,
-"jobs": 54365,
-"new_alerts": 2,
-"ok": 532,
-"ran_at": "2026-12-18 08:48 ET",
-"throttled": 323,
+"interns": 3651,
+"jobs": 56538,
+"new_alerts": 1,
+"ok": 560,
+"ran_at": "2026-12-18 08:51 ET",
+"throttled": 295,
 "top_boards": 403,
-"top_ok": 369,
-"tracked_intern_postings": 31918
+"top_ok": 367,
+"tracked_intern_postings": 31919
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -10475,7 +10475,7 @@
 "nvidia|engineer integrity power rdss signal": 1796341487,
 "nvidia|engineer marketing technical": 1797478441,
 "nvidia|engineering jetson marketing on openshell robotics technical": 1797466710,
-"nvidia|management nemotron program technical": 1797601699,
+"nvidia|management nemotron program technical": 1797601894,
 "nvidia|management program technical": 1796331585,
 "nvidia|monai physio research": 1796752170,
 "nwis|developer software": 1797443540,

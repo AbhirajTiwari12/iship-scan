@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)",
-"company": "GlobalFoundries",
-"posted_at": "2026-12-04 08:50 ET (first seen)",
-"link": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---New-York---Malta/Advanced-Manufacturing-Engineering-Intern--Process---Equipment--Summer-2027-_JR-2604586",
-"detected_at": "2026-12-04 08:50 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Other Eng",
-"location": "USA - New York - Malta",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 77,
-"source": "workday",
-"id": "wd:globalfoundries:External:JR-2604586",
-"_ts": 1796392212
-},
-{
 "role_title": "Intern Consulting Application Engineer",
 "company": "GE Vernova",
 "posted_at": "2026-12-04 09:12 ET (first seen)",
@@ -93592,5 +93573,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:0202eac4-9d97-4818-97e8-a16862cb3a23",
 "_ts": 1797601699
+},
+{
+"role_title": "Technical Program Management Intern, Nemotron - Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-18 08:51 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Program-Management-Intern--Nemotron---Summer-2027_JR2031578",
+"detected_at": "2026-12-18 08:51 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "SWE",
+"location": "US, CA, Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 106,
+"source": "workday",
+"id": "wd:nvidia:NVIDIAExternalCareerSite:JR2031578",
+"_ts": 1797601894
 }
 ]
