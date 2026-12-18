@@ -1,24 +1,5 @@
 [
 {
-"role_title": "NIQ Early Career Program: Internship – Intern Analyst CS",
-"company": "NielsenIQ",
-"posted_at": "2026-12-04 12:06 ET",
-"link": "https://jobs.smartrecruiters.com/NielsenIQ/744000165297424",
-"detected_at": "2026-12-04 12:08 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Milano, MI, IT",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "smartrecruiters",
-"id": "sr:NielsenIQ:744000165297424",
-"_ts": 1796404098
-},
-{
 "role_title": "Product Engineer Co-Op",
 "company": "Howmet Aerospace",
 "posted_at": "2026-12-04",
@@ -93136,5 +93117,24 @@
 "source": "ashby",
 "id": "ab:shield:7fba650d-8b90-4a60-a4f1-13e09126d12f",
 "_ts": 1797613550
+},
+{
+"role_title": "Internship - Optical Engineer (Co-op)",
+"company": "ASML",
+"posted_at": "2026-12-18 12:09 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Optical-Engineer--Co-op-_J-00357271",
+"detected_at": "2026-12-18 12:09 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00357271",
+"_ts": 1797613745
 }
 ]
