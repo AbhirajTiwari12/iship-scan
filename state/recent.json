@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Embedded Solutions-Intern",
-"company": "Altera",
-"posted_at": "2026-12-04 18:40 ET (first seen)",
-"link": "https://altera.wd1.myworkdayjobs.com/altera/job/San-Jose-California-United-States/Embedded-Solutions-Intern_R03581",
-"detected_at": "2026-12-04 18:40 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Embedded/Firmware",
-"location": "San Jose, California, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:altera:altera:R03581",
-"_ts": 1796427640
-},
-{
 "role_title": "Large Model Algorithm Researcher Intern",
 "company": "Tencent",
 "posted_at": "2026-12-04 18:53 ET (first seen)",
@@ -92927,5 +92908,24 @@
 "source": "workday",
 "id": "wd:intuitivemachines:lanterisspace:R24660",
 "_ts": 1797637162
+},
+{
+"role_title": "Intern - SSD Firmware",
+"company": "Micron",
+"posted_at": "2026-12-18",
+"link": "https://micron.wd1.myworkdayjobs.com/external/job/San-Jose-CA/Intern---SSD-Firmware_JR120703",
+"detected_at": "2026-12-18 18:48 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Embedded/Firmware",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:applyguy",
+"id": "fd:applyguy:1e97cd51-508f-4362-bdbc-fcd8addf30fb",
+"_ts": 1797637728
 }
 ]

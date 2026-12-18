@@ -6241,26 +6241,24 @@
 "fails_v": 2,
 "last_digest": 1797633147,
 "last_run": {
-"boards": 4669,
-"duration_s": 366.0,
+"boards": 853,
+"duration_s": 209.4,
 "errors": {
-"0": 25,
-"404": 1,
-"429": 892,
-"504": 9
+"0": 47,
+"429": 270
 },
 "excluded_citizen_only": 0,
-"failed": 927,
-"immediate": 0,
-"interns": 7938,
-"jobs": 179670,
+"failed": 317,
+"immediate": 1,
+"interns": 3682,
+"jobs": 55791,
 "new_alerts": 1,
-"ok": 3742,
-"ran_at": "2026-12-18 18:39 ET",
-"throttled": 917,
+"ok": 536,
+"ran_at": "2026-12-18 18:48 ET",
+"throttled": 317,
 "top_boards": 403,
-"top_ok": 366,
-"tracked_intern_postings": 32606
+"top_ok": 359,
+"tracked_intern_postings": 32612
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10136,6 +10134,7 @@
 "micron|dram pi": 1796244098,
 "micron|engineer hbm verification": 1796122194,
 "micron|engineer it software": 1796343736,
+"micron|firmware ssd": 1797637728,
 "microsoft|accelerator data pathfinding research": 1797285068,
 "microsoft|account management": 1796388455,
 "microsoft|agility crypto hardware research root trust": 1796177219,
