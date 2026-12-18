@@ -92756,5 +92756,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://jobs.ashbyhq.com/cobot/f4dc3335-555e-4b6e-9b47-5340cd8bafe1",
 "_ts": 1797570230
+},
+{
+"role_title": "Intern, Structures Design Engineering",
+"company": "Intuitivemachines",
+"posted_at": "2026-12-18 00:19 ET (first seen)",
+"link": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Mountain-View-CA/Intern--Structures-Design-Engineering_R24669",
+"detected_at": "2026-12-18 00:19 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. person)",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:intuitivemachines:lanterisspace:R24669",
+"_ts": 1797571159
 }
 ]
