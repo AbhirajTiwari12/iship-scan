@@ -93535,5 +93535,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:fceead39-b0e5-4b02-8d4e-6728dbd1e602",
 "_ts": 1797599104
+},
+{
+"role_title": "6 Month University Co-Op, Food & Beverage Focused",
+"company": "Marriott International",
+"posted_at": "2026-12-18",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163800",
+"detected_at": "2026-12-18 08:14 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Scottsdale, AZ, United States | Phoenix, AZ, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:ejwl:CX:26163800",
+"_ts": 1797599699
 }
 ]
