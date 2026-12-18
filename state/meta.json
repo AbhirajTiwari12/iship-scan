@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 237,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 238,
 "ashby:context": 40,
 "ashby:cursor": 274,
 "ashby:lendable": 45,
@@ -6242,24 +6242,24 @@
 "last_digest": 1797616973,
 "last_run": {
 "boards": 854,
-"duration_s": 191.0,
+"duration_s": 192.3,
 "errors": {
-"0": 302,
+"0": 261,
 "404": 1,
-"429": 32
+"429": 66
 },
 "excluded_citizen_only": 0,
-"failed": 335,
+"failed": 328,
 "immediate": 1,
-"interns": 2051,
-"jobs": 52569,
+"interns": 2056,
+"jobs": 52901,
 "new_alerts": 1,
-"ok": 519,
-"ran_at": "2026-12-18 14:05 ET",
-"throttled": 334,
+"ok": 526,
+"ran_at": "2026-12-18 14:08 ET",
+"throttled": 327,
 "top_boards": 403,
-"top_ok": 376,
-"tracked_intern_postings": 32270
+"top_ok": 391,
+"tracked_intern_postings": 32271
 },
 "sigs": {
 "2026 summer intern program|electrical endeavour engineering infrastructure": 1797614773,
@@ -8740,7 +8740,7 @@
 "gofundme|engineer learning machine": 1796253918,
 "gofundme|engineer software": 1796261633,
 "gofundme|infrastructure security": 1797605440,
-"goldman sachs|americas dallas operations program returnship seasonal": 1797512624,
+"goldman sachs|americas dallas operations program returnship seasonal": 1797620908,
 "goldman sachs|analyst multiple teams": 1797204712,
 "gordon food service|": 1796157647,
 "gordon food service|administrator associate network": 1796151086,

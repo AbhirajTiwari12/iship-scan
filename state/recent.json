@@ -93839,5 +93839,24 @@
 "source": "oracle",
 "id": "or:egup:CX:20279288",
 "_ts": 1797620713
+},
+{
+"role_title": "2027 | Americas | Returnship Program | Dallas | Operations | Seasonal Intern",
+"company": "Goldman Sachs",
+"posted_at": "2026-12-18",
+"link": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/191813",
+"detected_at": "2026-12-18 14:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Dallas, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "oracle",
+"id": "or:hdpc:LateralHiring:191813",
+"_ts": 1797620908
 }
 ]
