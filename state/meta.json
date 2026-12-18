@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 236,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 237,
 "ashby:context": 40,
 "ashby:cursor": 274,
 "ashby:lendable": 45,
@@ -6242,24 +6242,24 @@
 "last_digest": 1797616973,
 "last_run": {
 "boards": 854,
-"duration_s": 192.7,
+"duration_s": 191.0,
 "errors": {
-"0": 304,
+"0": 302,
 "404": 1,
-"429": 38
+"429": 32
 },
 "excluded_citizen_only": 0,
-"failed": 343,
+"failed": 335,
 "immediate": 1,
-"interns": 2065,
-"jobs": 52402,
+"interns": 2051,
+"jobs": 52569,
 "new_alerts": 1,
-"ok": 511,
-"ran_at": "2026-12-18 14:01 ET",
-"throttled": 342,
+"ok": 519,
+"ran_at": "2026-12-18 14:05 ET",
+"throttled": 334,
 "top_boards": 403,
-"top_ok": 387,
-"tracked_intern_postings": 32268
+"top_ok": 376,
+"tracked_intern_postings": 32270
 },
 "sigs": {
 "2026 summer intern program|electrical endeavour engineering infrastructure": 1797614773,
@@ -12603,6 +12603,7 @@
 "vertiv|electrical engineering": 1797532412,
 "vertiv|engineering software": 1796329048,
 "vertiv|engineering test": 1797520112,
+"vertiv|innovation technical": 1797620713,
 "veterans united|area city kansas seo": 1797267850,
 "vhb|architect landscape": 1796963518,
 "vhb|design landscape": 1796963518,
