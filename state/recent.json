@@ -93478,5 +93478,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:lifornia---Thousand-Oaks/Global-Development-Biosimilars-Grad-Intern--Summer-2027-_R-264826",
 "_ts": 1797609391
+},
+{
+"role_title": "Intern - Software Development Engineer",
+"company": "GM financial",
+"posted_at": "2026-12-18",
+"link": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261496",
+"detected_at": "2026-12-18 11:00 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Irving, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "oracle",
+"id": "or:fa-exvu-saasfaprod1:CX_1:261496",
+"_ts": 1797609603
 }
 ]
