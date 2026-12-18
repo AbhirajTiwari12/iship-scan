@@ -93497,5 +93497,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:9aec578b-eede-428d-a791-ff33f1a26e1a",
 "_ts": 1797590313
+},
+{
+"role_title": "Intern - Systems Engineer (Spring 2027)",
+"company": "Itron",
+"posted_at": "2026-12-18 05:44 ET (first seen)",
+"link": "https://itron.wd5.myworkdayjobs.com/Early_Careers/job/United-States-of-America-South-Carolina-West-Union/Intern---Systems-Engineer--Spring-2027-_JR102789-1",
+"detected_at": "2026-12-18 05:44 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "United States of America, South Carolina, West Union",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:itron:Early_Careers:JR102789",
+"_ts": 1797590676
 }
 ]
