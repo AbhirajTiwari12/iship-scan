@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Business Intelligence (BI) Intern - 2027",
-"company": "DXC Technology",
-"posted_at": "2026-12-04 00:59 ET (first seen)",
-"link": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/MYS---PETALING-JAYA/Business-Intelligence--BI--Intern---2027_51590965",
-"detected_at": "2026-12-04 00:59 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "General",
-"location": "MYS - PETALING JAYA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 69,
-"source": "workday",
-"id": "wd:dxctechnology:dxcjobs:51590965",
-"_ts": 1796363994
-},
-{
 "role_title": "2027 Power and Analog Circuit Engineering Undergrad Intern",
 "company": "Aerospace Corporation",
 "posted_at": "2026-12-04 01:40 ET (first seen)",
@@ -92718,5 +92699,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:yworkdayjobs.com/external/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116718",
 "_ts": 1797573233
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Spscommerce",
+"posted_at": "2026-12-18",
+"link": "https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
+"detected_at": "2026-12-18 01:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Minneapolis, MN",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:450f3256-6e2a-49f4-9019-ef222a7d315e",
+"_ts": 1797574508
+},
+{
+"role_title": "IT Software Development Intern",
+"company": "Myhrabc",
+"posted_at": "2026-12-17",
+"link": "https://myhrabc.wd5.myworkdayjobs.com/global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039",
+"detected_at": "2026-12-18 01:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Conshohocken, PA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:7b49fff3-087b-48cf-a3f8-7c3a4ebaff99",
+"_ts": 1797574508
 }
 ]
