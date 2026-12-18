@@ -93744,5 +93744,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:Oaks/Undergrad-Co-op---Manufacturing-Continuous-Improvement-and-Capacity-Planning_R-264279",
 "_ts": 1797602634
+},
+{
+"role_title": "Process Engineer Intern - VMEC",
+"company": "Micron Technology",
+"posted_at": "2026-12-18 09:11 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116718",
+"detected_at": "2026-12-18 09:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "Manassas, VA -  Fab 6",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 94,
+"source": "workday",
+"id": "wd:micron:External:JR116718",
+"_ts": 1797603062
 }
 ]
