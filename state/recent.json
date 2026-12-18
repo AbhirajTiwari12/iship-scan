@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Software Engineering Intern",
-"company": "Twitch Interactive, Inc.",
-"posted_at": "2026-12-04 02:42 ET (first seen)",
-"link": "https://zapply.jobs/l/d/amazon-de8af805-4809-4c2f-893b-9e34ab68bcdd?s=gh-internships-2027",
-"detected_at": "2026-12-04 02:42 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "San Francisco, CA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/amazon-de8af805-4809-4c2f-893b-9e34ab68bcdd",
-"_ts": 1796370136
-},
-{
 "role_title": "Trading and Research Intern",
 "company": "Capula",
 "posted_at": "2026-12-03 19:00 ET",
@@ -92813,5 +92794,24 @@
 "source": "workday",
 "id": "wd:vantive:Vantive:JR - 199680",
 "_ts": 1797579271
+},
+{
+"role_title": "Insurance Product Analyst Intern",
+"company": "Aaaie",
+"posted_at": "2026-12-18",
+"link": "https://aaaie.wd1.myworkdayjobs.com/csaacareers2/job/Arizona---Home-Teleworkers/Insurance-Product-Analyst-Intern_R7999",
+"detected_at": "2026-12-18 02:57 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Home Teleworkers, AZ",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:applyguy",
+"id": "fd:applyguy:a3edffec-1c07-4067-8270-f3157ff9a615",
+"_ts": 1797580669
 }
 ]
