@@ -93611,5 +93611,24 @@
 "source": "workday",
 "id": "wd:gehc:GEHC_ExternalSite:R4051247",
 "_ts": 1797594362
+},
+{
+"role_title": "Digital Technology Intern",
+"company": "Shell",
+"posted_at": "2026-12-18 07:06 ET (first seen)",
+"link": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813",
+"detected_at": "2026-12-18 07:06 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Texas - Houston - Woodcreek",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:shell:ShellCareers:R216813",
+"_ts": 1797595589
 }
 ]
