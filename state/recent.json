@@ -93193,5 +93193,24 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers:2604511",
 "_ts": 1797611921
+},
+{
+"role_title": "AME Intern - Powertrain",
+"company": "Lucid Motors",
+"posted_at": "2026-12-18 11:43 ET",
+"link": "https://lucidmotors.com/careers/search/5290822007?gh_jid=5290822007",
+"detected_at": "2026-12-18 11:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Phoenix, AZ",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "greenhouse",
+"id": "gh:lucidmotors:5290822007",
+"_ts": 1797612322
 }
 ]

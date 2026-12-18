@@ -6242,23 +6242,23 @@
 "last_digest": 1797611720,
 "last_run": {
 "boards": 852,
-"duration_s": 207.3,
+"duration_s": 193.1,
 "errors": {
-"0": 52,
-"429": 272
+"0": 46,
+"429": 276
 },
 "excluded_citizen_only": 0,
-"failed": 324,
+"failed": 322,
 "immediate": 1,
-"interns": 3597,
-"jobs": 55577,
+"interns": 3578,
+"jobs": 55520,
 "new_alerts": 1,
-"ok": 528,
-"ran_at": "2026-12-18 11:38 ET",
-"throttled": 324,
+"ok": 530,
+"ran_at": "2026-12-18 11:45 ET",
+"throttled": 322,
 "top_boards": 403,
-"top_ok": 357,
-"tracked_intern_postings": 32037
+"top_ok": 359,
+"tracked_intern_postings": 32039
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
@@ -9700,6 +9700,7 @@
 "lucid motors|ai engineering it": 1796755571,
 "lucid motors|ai governance strategy": 1796755159,
 "lucid motors|ai realization strategy value": 1796754979,
+"lucid motors|ame powertrain": 1797612322,
 "lucid motors|analyst it strategy": 1797476058,
 "lucid motors|applications engineering it": 1797383343,
 "lucid motors|engineer industrializatio n supplier": 1796788237,
