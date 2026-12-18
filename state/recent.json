@@ -92718,5 +92718,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-amgen-careers-R-264802",
 "_ts": 1797561004
+},
+{
+"role_title": "Internship - Process Engineer",
+"company": "ASML",
+"posted_at": "2026-12-17 21:33 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Process-Engineer_J-00360156",
+"detected_at": "2026-12-17 21:33 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Hardware/Chips",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 92,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00360156",
+"_ts": 1797561205
 }
 ]
