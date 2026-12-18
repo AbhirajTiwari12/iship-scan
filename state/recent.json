@@ -93516,5 +93516,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:c248b9ca-7a06-4ade-8f6b-15c2a6b79435",
 "_ts": 1797622419
+},
+{
+"role_title": "Application Engineering Intern",
+"company": "Renesas Electronics",
+"posted_at": "2026-12-18 14:36 ET",
+"link": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167955439",
+"detected_at": "2026-12-18 14:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Palm Bay, Florida, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "smartrecruiters",
+"id": "sr:RenesasElectronics:744000167955439",
+"_ts": 1797622629
+},
+{
+"role_title": "DALLAS - Transportation, Internship",
+"company": "BGE",
+"posted_at": "2026-12-18 14:36 ET",
+"link": "https://job-boards.greenhouse.io/bgeinc/jobs/5515449008",
+"detected_at": "2026-12-18 14:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "700 North Pearl Street, Suite 2100 Dallas, Texas 75201 | 2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "greenhouse",
+"id": "gh:bgeinc:5515449008",
+"_ts": 1797622629
 }
 ]

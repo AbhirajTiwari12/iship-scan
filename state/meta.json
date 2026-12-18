@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 244,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 245,
 "ashby:context": 42,
 "ashby:cursor": 274,
 "ashby:lendable": 45,
@@ -6242,24 +6242,24 @@
 "last_digest": 1797622214,
 "last_run": {
 "boards": 854,
-"duration_s": 205.7,
+"duration_s": 195.9,
 "errors": {
-"0": 44,
+"0": 158,
 "404": 1,
-"429": 254
+"429": 157
 },
 "excluded_citizen_only": 0,
-"failed": 299,
-"immediate": 6,
-"interns": 3625,
-"jobs": 56082,
-"new_alerts": 8,
-"ok": 555,
-"ran_at": "2026-12-18 14:33 ET",
-"throttled": 298,
+"failed": 316,
+"immediate": 2,
+"interns": 3497,
+"jobs": 55084,
+"new_alerts": 2,
+"ok": 538,
+"ran_at": "2026-12-18 14:37 ET",
+"throttled": 315,
 "top_boards": 403,
-"top_ok": 376,
-"tracked_intern_postings": 32323
+"top_ok": 380,
+"tracked_intern_postings": 32327
 },
 "sigs": {
 "2026 summer intern program|electrical endeavour engineering infrastructure": 1797614773,
@@ -7134,7 +7134,7 @@
 "bge|austin north public works": 1797536904,
 "bge|austin north transportation": 1797537305,
 "bge|beach development land palm site west": 1796763270,
-"bge|dallas transportation": 1797621104,
+"bge|dallas transportation": 1797622629,
 "bge|development land nashville site": 1797536077,
 "bge|development land raleigh site": 1797538005,
 "bge|fort public works worth": 1797619692,
@@ -11085,6 +11085,7 @@
 "renaissance|affairs government": 1797621647,
 "renesas electronics|analog design": 1796693761,
 "renesas electronics|analysis engineering failure": 1796846760,
+"renesas electronics|application engineering": 1797622629,
 "renesas electronics|applications engineer field": 1797002355,
 "renesas electronics|d f m": 1797340779,
 "renesas electronics|design mixed signal system": 1797348254,
