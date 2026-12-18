@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 241,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 242,
 "ashby:context": 42,
 "ashby:cursor": 274,
 "ashby:lendable": 45,
@@ -6241,26 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797616973,
 "last_run": {
-"boards": 4676,
-"duration_s": 362.6,
+"boards": 854,
+"duration_s": 196.0,
 "errors": {
-"0": 25,
-"404": 3,
-"429": 844,
-"504": 15
+"0": 247,
+"404": 1,
+"429": 73
 },
 "excluded_citizen_only": 0,
-"failed": 887,
-"immediate": 4,
-"interns": 7956,
-"jobs": 181157,
-"new_alerts": 8,
-"ok": 3789,
-"ran_at": "2026-12-18 14:20 ET",
-"throttled": 869,
+"failed": 321,
+"immediate": 2,
+"interns": 2119,
+"jobs": 53133,
+"new_alerts": 2,
+"ok": 533,
+"ran_at": "2026-12-18 14:26 ET",
+"throttled": 320,
 "top_boards": 403,
-"top_ok": 369,
-"tracked_intern_postings": 32305
+"top_ok": 380,
+"tracked_intern_postings": 32310
 },
 "sigs": {
 "2026 summer intern program|electrical endeavour engineering infrastructure": 1797614773,
@@ -7140,6 +7139,7 @@
 "bge|development land raleigh site": 1797538005,
 "bge|fort public works worth": 1797619692,
 "bge|fort survey worth": 1797620516,
+"bge|frisco transportation": 1797622014,
 "bge|tampa transportation": 1797603886,
 "bgis|18 assessor building condition contract month": 1797614773,
 "bioagilytix|research scientific": 1796131086,
@@ -10812,6 +10812,7 @@
 "planet|employee experience": 1797529266,
 "planet|enablement human resources tech": 1797529999,
 "planet|engineer geometric software": 1797531796,
+"planet|engineer rf": 1797622014,
 "planet|engineer spacecraft systems": 1796770521,
 "planet|engineering spacecraft systems": 1796770521,
 "planet|rewards total": 1797531598,

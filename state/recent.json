@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Sales Tech Internship- Summer 2027",
-"company": "Crowdstrike",
-"posted_at": "2026-12-04 14:21 ET (first seen)",
-"link": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Sales-Tech-Internship--Summer-2027_R30806",
-"detected_at": "2026-12-04 14:21 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "SWE",
-"location": "3 Locations",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 94,
-"source": "workday",
-"id": "wd:crowdstrike:crowdstrikecareers:R30806",
-"_ts": 1796412076
-},
-{
 "role_title": "U.S. Banking Ignite Internship Program - Summer 2027",
 "company": "BMO",
 "posted_at": "2026-12-04 14:27 ET (first seen)",
@@ -93516,5 +93497,43 @@
 "source": "greenhouse",
 "id": "gh:renaissancelearning-nam:5508493008",
 "_ts": 1797621647
+},
+{
+"role_title": "Intern, RF Engineer",
+"company": "Planet",
+"posted_at": "2026-12-18 14:24 ET",
+"link": "https://job-boards.greenhouse.io/planetlabs/jobs/8458221",
+"detected_at": "2026-12-18 14:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Hardware/Chips",
+"location": "San Francisco, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "greenhouse",
+"id": "gh:planetlabs:8458221",
+"_ts": 1797622014
+},
+{
+"role_title": "FRISCO - Transportation, Internship",
+"company": "BGE",
+"posted_at": "2026-12-18 14:26 ET",
+"link": "https://job-boards.greenhouse.io/bgeinc/jobs/5515421008",
+"detected_at": "2026-12-18 14:26 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "2595 Dallas Pkwy., Suite 101, Frisco, Texas 75034",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "greenhouse",
+"id": "gh:bgeinc:5515421008",
+"_ts": 1797622014
 }
 ]
