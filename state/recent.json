@@ -93383,5 +93383,24 @@
 "source": "workday",
 "id": "wd:sanofi:SanofiCareers:R2882716",
 "_ts": 1797589636
+},
+{
+"role_title": "Summer Internship 2027 - Trondheim",
+"company": "Accenture",
+"posted_at": "2026-12-18 05:34 ET (first seen)",
+"link": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Trondheim/Summer-Internship-2027---Trondheim_R00382939",
+"detected_at": "2026-12-18 05:34 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "General",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 55,
+"source": "workday",
+"id": "wd:accenture:AccentureCareers:R00382939",
+"_ts": 1797590095
 }
 ]
