@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern, Design Engineering",
-"company": "Moog",
-"posted_at": "2026-12-04 16:46 ET (first seen)",
-"link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Design-Engineering_R-26-19981",
-"detected_at": "2026-12-04 16:46 ET",
-"priority": "DIGEST",
-"group": 2,
-"tier": "C-",
-"category": "Other Eng",
-"location": "Torrance, CA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 52,
-"source": "workday",
-"id": "wd:moog:moog_external_career_site:R-26-19981",
-"_ts": 1796420814
-},
-{
 "role_title": "Internship - Mechatronics Engineer",
 "company": "ASML",
 "posted_at": "2026-12-04 16:56 ET (first seen)",
@@ -93440,5 +93421,24 @@
 "source": "oracle",
 "id": "or:emit:CX_2001:101518",
 "_ts": 1797630302
+},
+{
+"role_title": "Privacy Launch Intern (Summer 2027)",
+"company": "Crowdstrike",
+"posted_at": "2026-12-18 16:50 ET (first seen)",
+"link": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Privacy-Launch-Intern--Summer-2027-_R30580",
+"detected_at": "2026-12-18 16:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:crowdstrike:crowdstrikecareers:R30580",
+"_ts": 1797630646
 }
 ]
