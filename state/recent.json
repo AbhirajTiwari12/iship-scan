@@ -93478,5 +93478,43 @@
 "source": "smartrecruiters",
 "id": "sr:Continental:744000167828758",
 "_ts": 1797583767
+},
+{
+"role_title": "Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)",
+"company": "Meta",
+"posted_at": "2026-12-18",
+"link": "https://www.metacareers.com/jobs/1559676779328422/",
+"detected_at": "2026-12-18 04:09 ET",
+"priority": "DIGEST",
+"group": 0,
+"tier": "A-",
+"category": "AI/ML",
+"location": "Burlingame",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "PhD",
+"score": 85,
+"source": "feed:quant-scraper-bigtech",
+"id": "fd:quant-scraper-bigtech:https://www.metacareers.com/jobs/1559676779328422/",
+"_ts": 1797584940
+},
+{
+"role_title": "(2027) Data Scientist - PhD Intern",
+"company": "Roblox",
+"posted_at": "2026-12-17",
+"link": "https://careers.roblox.com/jobs/8242619?gh_jid=8242619",
+"detected_at": "2026-12-18 04:09 ET",
+"priority": "DIGEST",
+"group": 0,
+"tier": "B+",
+"category": "AI/ML",
+"location": "San Mateo",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 83,
+"source": "feed:quant-scraper-bigtech",
+"id": "fd:quant-scraper-bigtech:https://careers.roblox.com/jobs/8242619",
+"_ts": 1797584940
 }
 ]
