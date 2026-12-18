@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Intern,Customs",
-"company": "Freudenberg Group",
-"posted_at": "2026-12-04 03:31 ET (first seen)",
-"link": "https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Wuxi/Intern-Customs_R_00107583",
-"detected_at": "2026-12-04 03:31 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Wuxi",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "workday",
-"id": "wd:freudenberg:freudenberg-group:Intern-Customs_R_00107583",
-"_ts": 1796373080
-},
-{
-"role_title": "Software Engineer Intern",
-"company": "Amazon",
-"posted_at": "2026-12-04 02:57 ET",
-"link": "https://amazon.jobs/en/jobs/10619681/software-engineering-intern",
-"detected_at": "2026-12-04 03:37 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "SWE",
-"location": "SF",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 94,
-"source": "feed:simplify",
-"id": "fd:simplify:bf8f3e5d-9739-46a8-9429-6ddda5c16645",
-"_ts": 1796373442
-},
-{
 "role_title": "Intern / Apprentice",
 "company": "Diebold Nixdorf",
 "posted_at": "2026-12-04",
@@ -93478,5 +93440,24 @@
 "source": "workday",
 "id": "wd:generalmotors:Careers_GM:JR-202621649",
 "_ts": 1797582211
+},
+{
+"role_title": "Environmental Health & Safety Intern",
+"company": "Jabil",
+"posted_at": "2026-12-17",
+"link": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Claremont-NH/EHS-Intern_J2473256?utm_source=zapply",
+"detected_at": "2026-12-18 03:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Claremont, NH",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "feed:zapply",
+"id": "fd:zapply:https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Claremont-NH/EHS-Intern_J2473256",
+"_ts": 1797583169
 }
 ]
