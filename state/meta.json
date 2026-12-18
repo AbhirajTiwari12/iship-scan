@@ -5991,7 +5991,7 @@
 "icims:careers-gd-ots.icims.com": 6,
 "icims:careers-gdbiw.icims.com": 21,
 "icims:careers-gdeb.icims.com": 6,
-"icims:careers-gdms.icims.com": 10,
+"icims:careers-gdms.icims.com": 11,
 "icims:careers-geosyntec.icims.com": 6,
 "icims:careers-gilbaneco.icims.com": 10,
 "icims:careers-glotech.icims.com": 10,
@@ -6243,25 +6243,25 @@
 "fails_v": 2,
 "last_digest": 1797562882,
 "last_run": {
-"boards": 4857,
-"duration_s": 440.2,
+"boards": 854,
+"duration_s": 197.4,
 "errors": {
-"0": 14,
-"429": 906,
-"504": 6
+"0": 31,
+"429": 269,
+"504": 1
 },
-"excluded_citizen_only": 1,
-"failed": 926,
+"excluded_citizen_only": 0,
+"failed": 301,
 "immediate": 0,
-"interns": 8069,
-"jobs": 184163,
+"interns": 3528,
+"jobs": 56258,
 "new_alerts": 0,
-"ok": 3931,
-"ran_at": "2026-12-17 22:11 ET",
-"throttled": 920,
+"ok": 553,
+"ran_at": "2026-12-17 22:19 ET",
+"throttled": 300,
 "top_boards": 402,
-"top_ok": 383,
-"tracked_intern_postings": 31092
+"top_ok": 368,
+"tracked_intern_postings": 31096
 },
 "sigs": {
 "7 eleven|area leader trainee": 1796248400,
