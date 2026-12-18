@@ -93592,5 +93592,24 @@
 "source": "workday",
 "id": "wd:slihrms:careers:R-173878",
 "_ts": 1797593796
+},
+{
+"role_title": "Intern in Dynamic Systems (f/m)",
+"company": "Airbus",
+"posted_at": "2026-12-18 06:42 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Lodz/Intern-in-Dynamic-Systems--f-m-_JR10467152",
+"detected_at": "2026-12-18 06:42 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Lodz",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10467152",
+"_ts": 1797594145
 }
 ]
