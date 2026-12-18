@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Internship- Repair & Reuse Database",
-"company": "ASML",
-"posted_at": "2026-12-04 12:34 ET (first seen)",
-"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Repair---Reuse-Database_J-00358614",
-"detected_at": "2026-12-04 12:34 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "SWE",
-"location": "San Diego, CA, USA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 92,
-"source": "workday",
-"id": "wd:asml:asmlext1:J-00358614",
-"_ts": 1796405689
-},
-{
-"role_title": "Digital Verification Intern",
-"company": "Cadence Design Systems",
-"posted_at": "2026-12-04 12:34 ET (first seen)",
-"link": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CESSON-SEVIGNE-01/Digital-Verification-Intern_R57455",
-"detected_at": "2026-12-04 12:34 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Hardware/Chips",
-"location": "CESSON SEVIGNE 01",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:cadence:External_Careers:R57455",
-"_ts": 1796405689
-},
-{
 "role_title": "Tech & Data Program Summer 2027 - Data Engineer Intern (Chicago)",
 "company": "The Hartford",
 "posted_at": "2026-12-04",
@@ -93820,5 +93782,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:39ce4907-0549-47ad-b8b6-aa9b583350de",
 "_ts": 1797615142
+},
+{
+"role_title": "Product Design Mechanical Engineer (Summer Co-op)",
+"company": "Verkada",
+"posted_at": "2026-12-18 12:34 ET",
+"link": "https://job-boards.greenhouse.io/verkada/jobs/5326620007",
+"detected_at": "2026-12-18 12:35 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Other Eng",
+"location": "San Mateo, CA United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 88,
+"source": "greenhouse",
+"id": "gh:verkada:5326620007",
+"_ts": 1797615343
 }
 ]
