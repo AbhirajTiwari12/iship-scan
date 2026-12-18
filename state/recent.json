@@ -92623,5 +92623,43 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:0b26aaf5-0680-4a65-9dc2-485ccadd3008",
 "_ts": 1797564155
+},
+{
+"role_title": "Software Engineer Intern - Ground & Operations",
+"company": "Lux Aeterna",
+"posted_at": "2026-12-17 22:07 ET",
+"link": "https://luxaeterna.applytojob.com/apply/ooNs6gfpcW/Summer-Internship-Software-Engineering-Intern-Ground-Operations",
+"detected_at": "2026-12-17 22:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Denver, CO",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. person)",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:ccdddf21-e63b-47b2-9b27-10fffabb6a4d",
+"_ts": 1797564902
+},
+{
+"role_title": "Electrical Engineer Intern",
+"company": "Lux Aeterna",
+"posted_at": "2026-12-17 22:07 ET",
+"link": "https://luxaeterna.applytojob.com/apply/jKU5tMYH31/Summer-Internship-Electrical-Engineer",
+"detected_at": "2026-12-17 22:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "EE/ECE",
+"location": "Denver, CO",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (U.S. person)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:a9bd420b-1884-4532-ac88-4a28d57df889",
+"_ts": 1797564902
 }
 ]
