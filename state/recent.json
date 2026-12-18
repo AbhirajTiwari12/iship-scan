@@ -93554,5 +93554,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:3fd7253d-2183-4a1a-be02-d0335201c3de",
 "_ts": 1797600887
+},
+{
+"role_title": "#DISCOVER I 2027-2028 TECHNOLOGY PARTNERSHIPS INTERN",
+"company": "Airbus",
+"posted_at": "2026-12-18 08:41 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--DISCOVER-I-2027-2028-TECHNOLOGY-PARTNERSHIPS-INTERN_JR10457370",
+"detected_at": "2026-12-18 08:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Getafe Area",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10457370",
+"_ts": 1797601290
 }
 ]
