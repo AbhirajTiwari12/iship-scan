@@ -93668,5 +93668,24 @@
 "source": "ashby",
 "id": "ab:hudson-pacific-properties:274543ab-0f02-43a5-a80e-10ecdf4636a9",
 "_ts": 1797622830
+},
+{
+"role_title": "Topological Quantum Computing Intern",
+"company": "Nokia",
+"posted_at": "2026-12-18",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42800",
+"detected_at": "2026-12-18 14:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "oracle",
+"id": "or:fa-evmr-saasfaprod1:CX_1:42800",
+"_ts": 1797623172
 }
 ]

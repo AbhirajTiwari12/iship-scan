@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 246,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 247,
 "ashby:context": 43,
 "ashby:cursor": 274,
 "ashby:lendable": 45,
@@ -6241,26 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797622214,
 "last_run": {
-"boards": 4869,
-"duration_s": 338.7,
+"boards": 854,
+"duration_s": 206.2,
 "errors": {
-"0": 21,
-"404": 3,
-"429": 1000,
-"504": 15
+"0": 46,
+"404": 1,
+"429": 277
 },
-"excluded_citizen_only": 1,
-"failed": 1039,
-"immediate": 0,
-"interns": 8009,
-"jobs": 181980,
-"new_alerts": 6,
-"ok": 3830,
-"ran_at": "2026-12-18 14:40 ET",
-"throttled": 1021,
+"excluded_citizen_only": 0,
+"failed": 324,
+"immediate": 1,
+"interns": 3615,
+"jobs": 55419,
+"new_alerts": 1,
+"ok": 530,
+"ran_at": "2026-12-18 14:46 ET",
+"throttled": 323,
 "top_boards": 403,
-"top_ok": 370,
-"tracked_intern_postings": 32349
+"top_ok": 357,
+"tracked_intern_postings": 32353
 },
 "sigs": {
 "2026 summer intern program|electrical endeavour engineering infrastructure": 1797614773,
@@ -10414,6 +10413,7 @@
 "nokia|bell labs nokia research thermal": 1797432168,
 "nokia|circuit frequency integrated radio research": 1797436990,
 "nokia|circuits integrated photonic test": 1796988510,
+"nokia|computing quantum topological": 1797623172,
 "nokia|design rfic": 1797622419,
 "nokia|dev hardware optical sensing": 1797006862,
 "nokia|developer hardware optical sensing": 1797031911,
