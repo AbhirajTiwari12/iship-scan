@@ -93288,5 +93288,43 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:b74efcef-a0c5-4394-8ec4-c81e113b390f",
 "_ts": 1797633526
+},
+{
+"role_title": "2027 Summer Intern - Translational Medicine - OMNI",
+"company": "Genentech",
+"posted_at": "2026-12-18 17:42 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Medicine---OMNI_202611-130281",
+"detected_at": "2026-12-18 17:42 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "South San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202611-130281",
+"_ts": 1797633729
+},
+{
+"role_title": "2027 Summer Intern - Biochemical Cellular Pharmacology",
+"company": "Genentech",
+"posted_at": "2026-12-18 17:42 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Biochemical-Cellular-Pharmacology_202612-132013-1",
+"detected_at": "2026-12-18 17:42 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "South San Francisco",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202612-132013",
+"_ts": 1797633729
 }
 ]
