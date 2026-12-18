@@ -92718,5 +92718,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://zapply.jobs/l/d/workday-hitachi-hitachi-R0156121",
 "_ts": 1797555328
+},
+{
+"role_title": "Tech Internship in the Office of Chief Trial Counsel",
+"company": "The State Bar of California",
+"posted_at": "2026-12-18",
+"link": "https://egsd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/21155",
+"detected_at": "2026-12-17 19:59 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Los Angeles, CA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "oracle",
+"id": "or:egsd:CX:21155",
+"_ts": 1797555553
 }
 ]
