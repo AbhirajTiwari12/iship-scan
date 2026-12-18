@@ -1,24 +1,5 @@
 [
 {
-"role_title": "News Intern (Spring 2027)",
-"company": "Sinclair",
-"posted_at": "2026-12-04",
-"link": "https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17724",
-"detected_at": "2026-12-04 08:44 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "El Paso, TX, United States | Green Bay, WI, United States | Cedar Rapids, IA, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "oracle",
-"id": "or:edyy:CX_2002:17724",
-"_ts": 1796391871
-},
-{
 "role_title": "Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027)",
 "company": "GlobalFoundries",
 "posted_at": "2026-12-04 08:50 ET (first seen)",
@@ -93573,5 +93554,43 @@
 "source": "workday",
 "id": "wd:ag:Airbus:JR10457370",
 "_ts": 1797601290
+},
+{
+"role_title": "Technical Program Management Intern, Nemotron - Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-18",
+"link": "https://jobs.nvidia.com/careers/job/893399406708",
+"detected_at": "2026-12-18 08:48 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "SWE",
+"location": "Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 106,
+"source": "feed:quant-scraper-bigtech",
+"id": "fd:quant-scraper-bigtech:https://jobs.nvidia.com/careers/job/893399406708",
+"_ts": 1797601699
+},
+{
+"role_title": "V&V Infrastructure Intern",
+"company": "Lanteris Space",
+"posted_at": "2026-12-16 12:21 ET",
+"link": "https://go.vansh.nyc/24G",
+"detected_at": "2026-12-18 08:48 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:0202eac4-9d97-4818-97e8-a16862cb3a23",
+"_ts": 1797601699
 }
 ]
