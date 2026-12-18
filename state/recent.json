@@ -1,24 +1,5 @@
 [
 {
-"role_title": "CNC Machine Mechanic Intern",
-"company": "Graco",
-"posted_at": "2026-12-04 18:05 ET (first seen)",
-"link": "https://graco.wd501.myworkdayjobs.com/Graco_Careers/job/Anoka-Minnesota-USA/CNC-Machine-Mechanic-Intern_R0023183",
-"detected_at": "2026-12-04 18:05 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Anoka, Minnesota, USA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "workday",
-"id": "wd:graco:Graco_Careers:R0023183",
-"_ts": 1796425525
-},
-{
 "role_title": "Pharmacy Pre-Grad Intern - WM",
 "company": "Walmart",
 "posted_at": "2026-12-04 18:11 ET (first seen)",
@@ -93041,5 +93022,24 @@
 "source": "workday",
 "id": "wd:baicommunications:external:JR1620",
 "_ts": 1797634993
+},
+{
+"role_title": "Front-End Software Engineer Intern",
+"company": "Evolve Technology",
+"posted_at": "2026-12-18 17:32 ET",
+"link": "https://apply.workable.com/evolv-technology/j/164E81E772/apply",
+"detected_at": "2026-12-18 18:09 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Waltham, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:d86007a2-41a4-4d02-a8bf-9ae9bc9a63f8",
+"_ts": 1797635397
 }
 ]
