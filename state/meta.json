@@ -6241,26 +6241,24 @@
 "fails_v": 2,
 "last_digest": 1797633147,
 "last_run": {
-"boards": 4669,
-"duration_s": 341.8,
+"boards": 853,
+"duration_s": 191.9,
 "errors": {
-"0": 18,
-"404": 1,
-"429": 825,
-"504": 9
+"0": 40,
+"429": 262
 },
 "excluded_citizen_only": 0,
-"failed": 853,
+"failed": 302,
 "immediate": 0,
-"interns": 8026,
-"jobs": 181990,
+"interns": 3684,
+"jobs": 56277,
 "new_alerts": 1,
-"ok": 3816,
-"ran_at": "2026-12-18 18:09 ET",
-"throttled": 843,
+"ok": 551,
+"ran_at": "2026-12-18 18:18 ET",
+"throttled": 302,
 "top_boards": 403,
-"top_ok": 376,
-"tracked_intern_postings": 32579
+"top_ok": 374,
+"tracked_intern_postings": 32580
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6728,6 +6726,7 @@
 "apex analytix|application developer": 1797015183,
 "apex clean energy|associate construction": 1797628506,
 "apex companies|engineering": 1796924689,
+"apex technology|engineering fpga software": 1797635937,
 "apexanalytix|application developer": 1797024870,
 "apex|engineering fpga software": 1797626837,
 "apm terminals|landside": 1797320257,

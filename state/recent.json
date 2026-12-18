@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Pharmacy Pre-Grad Intern - WM",
-"company": "Walmart",
-"posted_at": "2026-12-04 18:11 ET (first seen)",
-"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-AL-BIRMINGHAM-02713-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2728317",
-"detected_at": "2026-12-04 18:11 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "(USA) AL BIRMINGHAM 02713 WM SUPERCENTER | (USA) AL SPRINGVILLE 03386 WM SUPERCENTER | (USA) AL CULLMAN 07280 WM SUPERCENTER | (USA) AL GARDENDALE 01201 WM SUPE",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:walmart:Non-WorkdayInternal:R-2728317",
-"_ts": 1796425909
-},
-{
 "role_title": "Service Engineer Intern - Product Support Engineer - Service Engineering",
 "company": "Tesla",
 "posted_at": "2026-12-04 18:06 ET",
@@ -93041,5 +93022,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:d86007a2-41a4-4d02-a8bf-9ae9bc9a63f8",
 "_ts": 1797635397
+},
+{
+"role_title": "Software Engineering Intern, FPGA",
+"company": "Apex Technology, Inc.",
+"posted_at": "2026-12-18 15:42 ET",
+"link": "https://go.vansh.nyc/25o",
+"detected_at": "2026-12-18 18:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "Los Angeles, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:5841b04d-aaf9-443f-a826-bb948411c649",
+"_ts": 1797635937
 }
 ]
