@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Westerly Engineering Intern RI 02891",
-"company": "AMETEK",
-"posted_at": "2026-12-02",
-"link": "https://zapply.jobs/l/d/successfactors-ametek-1455744200?s=gh-internships-2027",
-"detected_at": "2026-12-04 23:33 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "Other Eng",
-"location": "Westerly, US",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 66,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/successfactors-ametek-1455744200",
-"_ts": 1796445192
-},
-{
 "role_title": "Internship - Trading Operations Analyst",
 "company": "Virtu Financial",
 "posted_at": "2026-12-04",
@@ -91065,5 +91046,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:d3c5f835-e357-459d-9f1b-052aed6405fa",
 "_ts": 1797654080
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Proofpoint",
+"posted_at": "2026-12-18 23:42 ET (first seen)",
+"link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/Software-Engineer-Intern_R15177-1",
+"detected_at": "2026-12-18 23:42 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:proofpoint:proofpointcareers:R15177",
+"_ts": 1797655354
+},
+{
+"role_title": "AI Engineer Intern",
+"company": "Proofpoint",
+"posted_at": "2026-12-18 23:42 ET (first seen)",
+"link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1",
+"detected_at": "2026-12-18 23:42 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "7 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:proofpoint:proofpointcareers:R15172",
+"_ts": 1797655354
 }
 ]
