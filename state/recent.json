@@ -92205,5 +92205,24 @@
 "source": "workday",
 "id": "wd:flir:flircareers:REQ35562",
 "_ts": 1797714860
+},
+{
+"role_title": "Summer 2027 CSOC Internship",
+"company": "T-Mobile",
+"posted_at": "2026-12-19 16:34 ET (first seen)",
+"link": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277?utm_source=zapply",
+"detected_at": "2026-12-19 16:34 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "Bellevue Washington",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277",
+"_ts": 1797716050
 }
 ]
