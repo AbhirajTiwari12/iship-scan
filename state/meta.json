@@ -6052,7 +6052,7 @@
 "icims:careers-lmi.icims.com": 19,
 "icims:careers-lowesfoods.icims.com": 14,
 "icims:careers-lynker.icims.com": 14,
-"icims:careers-magaero.icims.com": 25,
+"icims:careers-magaero.icims.com": 27,
 "icims:careers-magnera.icims.com": 10,
 "icims:careers-marinerfinance.icims.com": 10,
 "icims:careers-markon.icims.com": 36,
@@ -6533,26 +6533,24 @@
 "fails_v": 2,
 "last_digest": 1797649339,
 "last_run": {
-"boards": 4675,
-"duration_s": 380.7,
+"boards": 673,
+"duration_s": 123.2,
 "errors": {
-"404": 1,
-"429": 892,
-"503": 9,
-"504": 7
+"429": 183,
+"504": 1
 },
 "excluded_citizen_only": 0,
-"failed": 909,
+"failed": 184,
 "immediate": 0,
-"interns": 7668,
-"jobs": 179526,
-"new_alerts": 1,
-"ok": 3766,
-"ran_at": "2026-12-19 05:10 ET",
-"throttled": 901,
+"interns": 3452,
+"jobs": 54156,
+"new_alerts": 0,
+"ok": 489,
+"ran_at": "2026-12-19 05:20 ET",
+"throttled": 183,
 "top_boards": 324,
-"top_ok": 319,
-"tracked_intern_postings": 32817
+"top_ok": 324,
+"tracked_intern_postings": 32818
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
