@@ -91084,5 +91084,24 @@
 "source": "workday",
 "id": "wd:proofpoint:proofpointcareers:R15172",
 "_ts": 1797655354
+},
+{
+"role_title": "Business, Enterprise & Corporate Functions Intern",
+"company": "Rolls-Royce",
+"posted_at": "2026-12-18 23:46 ET (first seen)",
+"link": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Tukang/Business--Enterprise---Corporate-Functions-Intern_JR6165264",
+"detected_at": "2026-12-18 23:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:rollsroyce:Intern_Graduate:JR6165264",
+"_ts": 1797655563
 }
 ]
