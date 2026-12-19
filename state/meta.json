@@ -6411,25 +6411,24 @@
 "fails_v": 2,
 "last_digest": 1797687022,
 "last_run": {
-"boards": 4700,
-"duration_s": 406.1,
+"boards": 698,
+"duration_s": 163.7,
 "errors": {
-"429": 934,
-"503": 4,
-"504": 7
+"429": 194,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 945,
-"immediate": 0,
-"interns": 7776,
-"jobs": 179256,
-"new_alerts": 0,
-"ok": 3755,
-"ran_at": "2026-12-19 08:30 ET",
-"throttled": 938,
+"failed": 195,
+"immediate": 1,
+"interns": 3459,
+"jobs": 54670,
+"new_alerts": 1,
+"ok": 503,
+"ran_at": "2026-12-19 08:37 ET",
+"throttled": 195,
 "top_boards": 331,
 "top_ok": 325,
-"tracked_intern_postings": 32850
+"tracked_intern_postings": 32851
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12572,6 +12571,7 @@
 "think academy education|recruiting": 1796949989,
 "thomas jefferson university|cybersecurity": 1797217009,
 "thomson reuters|applied research": 1796133823,
+"thomson reuters|engineer software": 1797687432,
 "thornton tomasetti|ai computer vision": 1797010042,
 "thornton tomasetti|bridge engineer": 1796147238,
 "thornton tomasetti|engineer structrual": 1797259924,

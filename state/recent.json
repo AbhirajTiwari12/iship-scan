@@ -91654,5 +91654,24 @@
 "source": "workday",
 "id": "wd:homedepot:careerdepot:Req191968",
 "_ts": 1797685926
+},
+{
+"role_title": "Software Engineer Co-Op",
+"company": "Thomson Reuters",
+"posted_at": "2026-12-18",
+"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587?utm_source=zapply",
+"detected_at": "2026-12-19 08:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Rochester New York",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:er_Site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587",
+"_ts": 1797687432
 }
 ]
