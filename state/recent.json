@@ -91122,5 +91122,43 @@
 "source": "workday",
 "id": "wd:rollsroyce:Intern_Graduate:JR6165265",
 "_ts": 1797658542
+},
+{
+"role_title": "VMEC Manufacturing Engineering Intern (Summer 2027)",
+"company": "BAE Systems",
+"posted_at": "2026-12-19 02:18 ET (first seen)",
+"link": "https://jobs.baesystems.com/global/en/job/133628BR/VMEC-Manufacturing-Engineering-Intern-Summer-2027?utm_source=zapply",
+"detected_at": "2026-12-19 02:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Manassas, Virginia",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 78,
+"source": "feed:zapply",
+"id": "fd:zapply:bs.baesystems.com/global/en/job/133628BR/VMEC-Manufacturing-Engineering-Intern-Summer-2027",
+"_ts": 1797664696
+},
+{
+"role_title": "Tactical Solutions Systems Engineering Intern, Summer 2027",
+"company": "BAE Systems",
+"posted_at": "2026-12-18",
+"link": "https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027?utm_source=zapply",
+"detected_at": "2026-12-19 02:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Westminster, Colorado",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:stems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027",
+"_ts": 1797664696
 }
 ]
