@@ -91483,5 +91483,24 @@
 "source": "workday",
 "id": "wd:cvshealth:Private_Postings_Intern_Conversion_ONLY:R1023695",
 "_ts": 1797679560
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2026-12-19 06:29 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/CO---Denver/Pharmacy-Intern_R1136135-1",
+"detected_at": "2026-12-19 06:29 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "CO - Denver | VA - Alexandria",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 53,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R1136135",
+"_ts": 1797679740
 }
 ]
