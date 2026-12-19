@@ -1,42 +1,32 @@
-# Internship digest — Sat Dec 19, 04:01 PM ET
+# Internship digest — Sat Dec 19, 05:32 PM ET
 
-**4 new** since the last digest · 73 more from the past 12h still worth applying to.
+**3 new** since the last digest · 63 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 1 new
+## Group 1 · Prestigious / high-signal (B to C) — 2 new
 
-- **Astera Labs** — [Signal Integrity Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005)  
-  San Jose, CA · posted 2026-12-19 14:52 ET · B · Hardware/Chips
+- **T-Mobile** — [Summer 2027 CSOC Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277?utm_source=zapply)  
+  Bellevue Washington · posted 2026-12-19 16:34 ET (first seen) · C+ · General · ❔ eligibility unverified
+- **Teledyne** — [Mechanical Engineering Intern](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Miamisburg-OH/Mechanical-Engineering-Intern_REQ35562)  
+  US - Miamisburg, OH · posted 2026-12-19 16:14 ET (first seen) · C · Other Eng · ❔ eligibility unverified
 
-## Group 4 · Big-name non-tech companies with software teams — 3 new
+## Group 3 · Smaller / lesser-known companies — 1 new
 
-- **Travelers** — [Business Insurance Underwriting Professional Development Program Internship (BI UPDP Intern)](https://travelers.wd5.myworkdayjobs.com/External/job/CA---Diamond-Bar/Business-Insurance-Underwriting-Professional-Development-Program-Internship--BI-UPDP-Intern-_R-53094)  
-  CA - Diamond Bar · posted 2026-12-19 15:50 ET (first seen) · G4 · General
-- **Travelers** — [Claim Professional Development Program Internship (CPDP Intern)](https://travelers.wd5.myworkdayjobs.com/External/job/NV---Las-Vegas/Claim-Professional-Development-Program-Internship--CPDP-Intern-_R-52831)  
-  NV - Las Vegas · posted 2026-12-19 15:50 ET (first seen) · G4 · General
-- **Voya Financial** — [Summer Student - Private Market Loan Settlement](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Scottsdale-AZ/Summer-Student---Private-Market-Loan-Settlement_JR0033548)  
-  Scottsdale, AZ · posted 2026-12-19 15:50 ET (first seen) · G4 · General
+- **Newmark Group** — [Newmark Management Consulting Intern](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250949)  
+  TX, United States · posted 2026-12-19 · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
-- **Visa** — [Visa Consulting & Analytics (VCA) Intern](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/MX---Mexico-City-Mexico/Intern_REF086154W)  
-  MX - Mexico City, Mexico · posted 2026-12-19 05:04 ET (first seen) · C+ · SWE
+- **Astera Labs** — [Signal Integrity Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005)  
+  San Jose, CA · posted 2026-12-19 14:52 ET · B · Hardware/Chips
 - **Thomson Reuters** — [Software Engineer Co-Op](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587?utm_source=zapply)  
   Rochester New York · posted 2026-12-18 · C+ · SWE · ❔ eligibility unverified
-- **Nokia** — [Opto-Electronic Integration Research Co-op](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824)  
-  New Providence, NJ · posted 2026-12-16 10:32 ET · C+ · EE/ECE · ❔ eligibility unverified
-- **Visa** — [Client Services Intern](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/MX---Mexico-City-Mexico/Client-Services-Intern_REF086152W)  
-  MX - Mexico City, Mexico · posted 2026-12-19 05:04 ET (first seen) · C+ · General
 - **Leidos** — [Technical Writing and Knowledge Management Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Writing-and-Knowledge-Management-Intern_R-00198791?utm_source=zapply)  
-  6314 Remote/Teleworker US · posted 2026-12-18 · C · SWE · ❔ eligibility unverified
-- **Leidos** — [Network Orchestration and Analytics Engineering Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788?utm_source=zapply)  
   6314 Remote/Teleworker US · posted 2026-12-18 · C · SWE · ❔ eligibility unverified
 - **AMETEK** — [Aurora Manufacturing Engineer Spring Intern IL 60504](https://jobs.ametek.com/job/Aurora-Manufacturing-Engineer-Spring-Intern-IL-60504/1452079200/?utm_source=zapply)  
   Aurora, US · posted 2026-12-18 · C · Other Eng
-- **Viavi Solutions** — [Mechanical Engineering Intern](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/St-Etienne-FRA/Mechanical-Engineering-Intern_260005498)  
-  St. Etienne, FRA · posted 2026-12-19 04:39 ET (first seen) · C · Other Eng · ❔ eligibility unverified
 
 ### Group 0 · Reach (A+ to B+)
 
@@ -91,10 +81,6 @@
   Austin, TX | Miami, FL · posted 2026-12-19 06:43 ET · AI/ML
 - **Vanderlande Industries** — [Controls Support Engineer - Intern](https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1)  
   US Remote · posted 2026-12-19 05:51 ET (first seen) · Embedded/Firmware
-- **Santander** — [2027 Data & Analytics Summer Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833)  
-  2 Locations · posted 2026-12-19 04:24 ET (first seen) · SWE
-- **Santander** — [2027 Digital Product Management & Transformation Summer Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856)  
-  2 Locations · posted 2026-12-19 04:24 ET (first seen) · SWE
 - **PKFOD** — [Cybersecurity Intern](https://go.vansh.nyc/25W)  
   New York, NY · posted 2026-12-18 17:21 ET · General
 - **Arup** — [Architectural Design Intern (Summer 2027)](https://www.dreamworkhq.com/job/eb1d75ad-1de0-424e-94f3-5cda37827b63?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -121,12 +107,16 @@
   Culver City, CA · posted 2026-12-18 21:33 ET · General
 - **Guardian Credit Union External** — [INTERN Business Intelligence](https://www.dreamworkhq.com/job/cc1ed882-e4bd-457c-8a31-54ca97689239?utm_source=github&utm_campaign=gh-tech-internships)  
   Prattville, Alabama, 36066, United States · posted 2026-12-18 21:31 ET · General
-- **Lonza** — [Intern Data Management and Process Monitoring 80-100%](https://lonza.wd3.myworkdayjobs.com/lonza_careers/job/CH---Visp/Intern-Data-Management-and-Process-Monitoring-80-100-_R81661)  
-  CH - Visp · posted 2026-12-19 05:10 ET (first seen) · General
-- **TELUS** — [Internship Defined Benefit Pension Administration](https://lifeworks.wd3.myworkdayjobs.com/External/job/Toronto-Ontario-Canada/Internship-Defined-Benefit-Pension-Administration_R-23593)  
-  2 Locations · posted 2026-12-19 04:24 ET (first seen) · General
 - **ERM** — [Summer Student Field Biologists (Wildlife)](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Vancouver-Canada/Summer-Student-Field-Biologists--Wildlife-_R00033220-1)  
   5 Locations · posted 2026-12-19 06:08 ET (first seen) · General · ❔ eligibility unverified
+- **Corbion** — [Data Lab Intern](https://www.dreamworkhq.com/job/1d57a0d8-d3df-44d7-91e5-af146f1117c4?utm_source=github&utm_campaign=gh-tech-internships)  
+  Lenexa · posted 2026-12-18 21:52 ET · Other Eng
+- **IDEAL Industries** — [Design Engineering Intern](https://www.dreamworkhq.com/job/2f43af5e-52aa-4dee-9339-e08d676a0892?utm_source=github&utm_campaign=gh-tech-internships)  
+  Sycamore, IL, US · posted 2026-12-18 21:46 ET · Other Eng
+- **Bass Pro Shops** — [Product Development Intern-Industrial Design](https://www.dreamworkhq.com/job/dd55c3c8-e7e3-4cc3-8095-796b6d2f0c17?utm_source=github&utm_campaign=gh-tech-internships)  
+  Springfield, MO (Bass Pro Shops Base Camp) · posted 2026-12-18 21:43 ET · Other Eng
+- **ICS** — [Lighting Design Engineer Internship - Summer 2027](https://www.dreamworkhq.com/job/aba0bbf7-9f27-438d-8ed0-5d84ad69241e?utm_source=github&utm_campaign=gh-tech-internships)  
+  Long Beach, CA, USA · posted 2026-12-18 21:36 ET · Other Eng
 
 ### Group 4 · Big-name non-tech companies with software teams
 
@@ -138,18 +128,14 @@
   IN-INDIANAPOLIS, 220 VIRGINIA AVE · posted 2026-12-19 06:26 ET (first seen) · G4 · SWE
 - **The Home Depot** — [2027 Summer Internship - Data Science & Analytics](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968)  
   STORE SUPPORT CENTER, ATLANTA - 9090 · posted 2026-12-19 08:12 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
-- **American Family Insurance Group** — [Summer 2027 Intern- Enterprise Platform Functions](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/MA-Boston/Summer-2027-Intern--Enterprise-Platform-Functions_R39434)  
-  2 Locations · posted 2026-12-19 05:30 ET (first seen) · G4 · SWE · ❔ eligibility unverified
-- **American Family Insurance Group** — [Internal Data and Analytics Audit Intern - Summer 2027](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Internal-Data-and-Analytics-Intern---Summer-2027_R39401)  
-  WI Madison · posted 2026-12-19 05:30 ET (first seen) · G4 · SWE · ❔ eligibility unverified
+- **Travelers** — [Business Insurance Underwriting Professional Development Program Internship (BI UPDP Intern)](https://travelers.wd5.myworkdayjobs.com/External/job/CA---Diamond-Bar/Business-Insurance-Underwriting-Professional-Development-Program-Internship--BI-UPDP-Intern-_R-53094)  
+  CA - Diamond Bar · posted 2026-12-19 15:50 ET (first seen) · G4 · General
+- **Travelers** — [Claim Professional Development Program Internship (CPDP Intern)](https://travelers.wd5.myworkdayjobs.com/External/job/NV---Las-Vegas/Claim-Professional-Development-Program-Internship--CPDP-Intern-_R-52831)  
+  NV - Las Vegas · posted 2026-12-19 15:50 ET (first seen) · G4 · General
+- **Voya Financial** — [Summer Student - Private Market Loan Settlement](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Scottsdale-AZ/Summer-Student---Private-Market-Loan-Settlement_JR0033548)  
+  Scottsdale, AZ · posted 2026-12-19 15:50 ET (first seen) · G4 · General
 - **CVS Health** — [Underwriting Corporate Internship – Summer 2027 (Undergraduate)](https://cvshealth.wd1.myworkdayjobs.com/Private_Postings_Intern_Conversion_ONLY/job/CT---Hartford/Underwriting-Corporate-Internship---Summer-2027--Undergraduate-_R1023695)  
   CT - Hartford · posted 2026-12-19 06:26 ET (first seen) · G4 · General
 - **Cardinal Health** — [Operations Internship (Summer 2027)](https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/IL-Waukegan-MWDC/Operations-Internship--Summer-2027-_20186343)  
   IL-Waukegan-MWDC · posted 2026-12-19 06:19 ET (first seen) · G4 · General
-- **Bristol Myers Squibb** — [Upstream Weekend Bioprocess Associate Co-Op (Part-Time)](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Devens---MA---US/Upstream-Weekend-Bioprocess-Associate-Co-Op--Part-Time-_R1609741)  
-  Devens - MA - US · posted 2026-12-19 04:06 ET (first seen) · G4 · General
-- **Bristol Myers Squibb** — [Summer 2027 Intern, Cell Therapy Drug Product Process Development](https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738)  
-  Seattle 400 Dexter - WA - US · posted 2026-12-19 04:06 ET (first seen) · G4 · General
-- **American Family Insurance Group** — [Enterprise Data Intern](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Enterprise-Data-Intern_R39527-1)  
-  WI Madison · posted 2026-12-19 05:30 ET (first seen) · G4 · General · ❔ eligibility unverified
 
