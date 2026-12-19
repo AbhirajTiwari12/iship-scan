@@ -91388,5 +91388,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:/job/6314-RemoteTeleworker-US/Technical-Writing-and-Knowledge-Management-Intern_R-00198791",
 "_ts": 1797676576
+},
+{
+"role_title": "Controls Support Engineer - Intern",
+"company": "Vanderlande Industries",
+"posted_at": "2026-12-19 05:51 ET (first seen)",
+"link": "https://vanderlande.wd3.myworkdayjobs.com/careers/job/US-Remote/Controls-Support-Engineer---Intern_JR39106-1",
+"detected_at": "2026-12-19 05:51 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "US Remote",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:vanderlande:careers:JR39106",
+"_ts": 1797677466
 }
 ]
