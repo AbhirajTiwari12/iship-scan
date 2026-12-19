@@ -1,24 +1,5 @@
 [
 {
-"role_title": "MLOps Software Engineering Intern (MS/PhD)",
-"company": "Bloomenergy",
-"posted_at": "2026-12-05",
-"link": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612",
-"detected_at": "2026-12-04 20:23 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "San Jose, CA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "PhD",
-"score": 23,
-"source": "feed:applyguy",
-"id": "fd:applyguy:2043a1fd-e27e-4ec6-8903-b61463fa5846",
-"_ts": 1796433791
-},
-{
 "role_title": "Intern – Lab",
 "company": "LabCorp",
 "posted_at": "2026-12-04 20:30 ET (first seen)",
@@ -92528,5 +92509,43 @@
 "source": "feed:trakker-hardware",
 "id": "fd:trakker-hardware:18794277",
 "_ts": 1797643108
+},
+{
+"role_title": "Technical Analyst Intern - Summer 2027",
+"company": "National Interstate Insurance",
+"posted_at": "2026-12-18 20:25 ET (first seen)",
+"link": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015?utm_source=zapply",
+"detected_at": "2026-12-18 20:25 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Cincinnati, OH",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:jobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Analyst-Intern---Summer-2027_R10015",
+"_ts": 1797643507
+},
+{
+"role_title": "Inside Sales Engineer Intern",
+"company": "Crane Co.",
+"posted_at": "2026-12-18 20:25 ET (first seen)",
+"link": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Marion-North-Carolina/Inside-Sales-Engineer-Intern_JR102583?utm_source=zapply",
+"detected_at": "2026-12-18 20:25 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Marion, North Carolina",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:.myworkdayjobs.com/Careers/job/Marion-North-Carolina/Inside-Sales-Engineer-Intern_JR102583",
+"_ts": 1797643507
 }
 ]
