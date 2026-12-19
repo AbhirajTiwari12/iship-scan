@@ -1,11 +1,20 @@
-# Internship digest — Sat Dec 19, 02:33 PM ET
+# Internship digest — Sat Dec 19, 04:01 PM ET
 
-**1 new** since the last digest · 74 more from the past 12h still worth applying to.
+**4 new** since the last digest · 73 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 1 new
+## Group 1 · Prestigious / high-signal (B to C) — 1 new
 
-- **Setpoint Medical Corporation** — [Software/Firmware Engineering Internship/Co-Op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318)  
-  Valencia, CA · posted 2026-12-19 · Embedded/Firmware
+- **Astera Labs** — [Signal Integrity Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005)  
+  San Jose, CA · posted 2026-12-19 14:52 ET · B · Hardware/Chips
+
+## Group 4 · Big-name non-tech companies with software teams — 3 new
+
+- **Travelers** — [Business Insurance Underwriting Professional Development Program Internship (BI UPDP Intern)](https://travelers.wd5.myworkdayjobs.com/External/job/CA---Diamond-Bar/Business-Insurance-Underwriting-Professional-Development-Program-Internship--BI-UPDP-Intern-_R-53094)  
+  CA - Diamond Bar · posted 2026-12-19 15:50 ET (first seen) · G4 · General
+- **Travelers** — [Claim Professional Development Program Internship (CPDP Intern)](https://travelers.wd5.myworkdayjobs.com/External/job/NV---Las-Vegas/Claim-Professional-Development-Program-Internship--CPDP-Intern-_R-52831)  
+  NV - Las Vegas · posted 2026-12-19 15:50 ET (first seen) · G4 · General
+- **Voya Financial** — [Summer Student - Private Market Loan Settlement](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Scottsdale-AZ/Summer-Student---Private-Market-Loan-Settlement_JR0033548)  
+  Scottsdale, AZ · posted 2026-12-19 15:50 ET (first seen) · G4 · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -24,14 +33,10 @@
   6314 Remote/Teleworker US · posted 2026-12-18 · C · SWE · ❔ eligibility unverified
 - **Leidos** — [Network Orchestration and Analytics Engineering Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Network-Orchestration-and-Analytics-Engineering-Intern_R-00198788?utm_source=zapply)  
   6314 Remote/Teleworker US · posted 2026-12-18 · C · SWE · ❔ eligibility unverified
-- **Schweitzer Engineering Laboratories** — [Electrical Engineering Intern - Automation](https://selinc.wd1.myworkdayjobs.com/SEL/job/Georgia---Alpharetta/Electrical-Engineering-Intern---Automation_2026-22686)  
-  Georgia - Alpharetta · posted 2026-12-19 03:43 ET (first seen) · C · SWE · ❔ eligibility unverified
 - **AMETEK** — [Aurora Manufacturing Engineer Spring Intern IL 60504](https://jobs.ametek.com/job/Aurora-Manufacturing-Engineer-Spring-Intern-IL-60504/1452079200/?utm_source=zapply)  
   Aurora, US · posted 2026-12-18 · C · Other Eng
 - **Viavi Solutions** — [Mechanical Engineering Intern](https://viavisolutions.wd1.myworkdayjobs.com/careers/job/St-Etienne-FRA/Mechanical-Engineering-Intern_260005498)  
   St. Etienne, FRA · posted 2026-12-19 04:39 ET (first seen) · C · Other Eng · ❔ eligibility unverified
-- **Schweitzer Engineering Laboratories** — [Engineering Intern](https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Engineering-Intern_2026-26075-1)  
-  3 Locations · posted 2026-12-19 03:43 ET (first seen) · C · Other Eng · ❔ eligibility unverified
 
 ### Group 0 · Reach (A+ to B+)
 
@@ -44,6 +49,8 @@
 
 - **Apex Tool Group** — [Product Management Intern- GEARWRENCH](https://www.dreamworkhq.com/job/f3c9a2da-077c-44c4-bb87-9cee93d335df?utm_source=github&utm_campaign=gh-tech-internships)  
   US - Hunt Valley, MD · posted 2026-12-18 21:49 ET · General · 📍VA/MD
+- **Setpoint Medical Corporation** — [Software/Firmware Engineering Internship/Co-Op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318)  
+  Valencia, CA · posted 2026-12-19 · Embedded/Firmware
 - **Clera** — [Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f)  
   United States · posted 2026-12-19 12:13 ET · Hardware/Chips
 - **Elementbiosciences** — [AI Intern](https://www.dreamworkhq.com/job/55569a9f-5084-4d08-a093-6016c5811cf4?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -120,8 +127,6 @@
   2 Locations · posted 2026-12-19 04:24 ET (first seen) · General
 - **ERM** — [Summer Student Field Biologists (Wildlife)](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Vancouver-Canada/Summer-Student-Field-Biologists--Wildlife-_R00033220-1)  
   5 Locations · posted 2026-12-19 06:08 ET (first seen) · General · ❔ eligibility unverified
-- **Corbion** — [Data Lab Intern](https://www.dreamworkhq.com/job/1d57a0d8-d3df-44d7-91e5-af146f1117c4?utm_source=github&utm_campaign=gh-tech-internships)  
-  Lenexa · posted 2026-12-18 21:52 ET · Other Eng
 
 ### Group 4 · Big-name non-tech companies with software teams
 
