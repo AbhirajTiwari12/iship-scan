@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Research Assistant Intern (TEMP)",
-"company": "University of Miami",
-"posted_at": "2026-12-05 04:31 ET (first seen)",
-"link": "https://umiami.wd1.myworkdayjobs.com/UMCareerStaff/job/Miami-FL/Research-Assistant-Intern--TEMP-_R100103717",
-"detected_at": "2026-12-05 04:31 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "Miami, FL",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "workday",
-"id": "wd:umiami:UMCareerStaff:R100103717",
-"_ts": 1796463085
-},
-{
-"role_title": "Payer Relations Intern",
-"company": "Tactile Medical",
-"posted_at": "2026-12-03 16:53 ET",
-"link": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009",
-"detected_at": "2026-12-05 04:37 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Minneapolis, MN",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "feed:simplify",
-"id": "fd:simplify:04c53469-2eb9-4dfa-9c39-559e2833adfd",
-"_ts": 1796463464
-},
-{
 "role_title": "Year-Round Investment Services Intern",
 "company": "Simmons Bank",
 "posted_at": "2026-12-05 04:40 ET (first seen)",
@@ -91274,5 +91236,24 @@
 "source": "workday",
 "id": "wd:lifeworks:External:R-23593",
 "_ts": 1797672264
+},
+{
+"role_title": "Mechanical Engineering Intern",
+"company": "Viavi Solutions",
+"posted_at": "2026-12-19 04:39 ET (first seen)",
+"link": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/St-Etienne-FRA/Mechanical-Engineering-Intern_260005498",
+"detected_at": "2026-12-19 04:39 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "St. Etienne, FRA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:viavisolutions:careers:260005498",
+"_ts": 1797673149
 }
 ]
