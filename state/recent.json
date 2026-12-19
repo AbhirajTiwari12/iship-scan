@@ -92452,5 +92452,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:com/frs/job/Chicago-IL/Summer-2027-Intern---Information-and-Library-Science_R-0000033639-1",
 "_ts": 1797640551
+},
+{
+"role_title": "Software Engineering Intern (PhD)",
+"company": "Uber",
+"posted_at": "2026-12-19",
+"link": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243",
+"detected_at": "2026-12-18 19:44 ET",
+"priority": "DIGEST",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "San Francisco, CA, United States | Seattle, WA, United States | Sunnyvale, CA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 79,
+"source": "oracle",
+"id": "or:iaziqy:CX_1:306243",
+"_ts": 1797641078
 }
 ]
