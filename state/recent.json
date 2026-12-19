@@ -91103,5 +91103,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:2ce1c0a7-4f18-42f4-a367-5beaf5a8df47",
 "_ts": 1797648201
+},
+{
+"role_title": "Empirical Research Intern",
+"company": "Redwood Research",
+"posted_at": "2026-12-18 19:00 ET",
+"link": "https://jobs.ashbyhq.com/redwoodresearch/15c935f7-bdd3-4a58-aa6d-3686e85f8b24/application?embed=true",
+"detected_at": "2026-12-18 22:05 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Berkeley, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:860eb396-9db2-4e40-bdff-8096c0e54d00",
+"_ts": 1797649553
 }
 ]
