@@ -91635,5 +91635,24 @@
 "source": "workday",
 "id": "wd:freudenberg:freudenberg-group:Global-Safety-Engineering-Intern_R_00111211",
 "_ts": 1797683682
+},
+{
+"role_title": "2027 Summer Internship - Data Science & Analytics",
+"company": "The Home Depot",
+"posted_at": "2026-12-19 08:12 ET (first seen)",
+"link": "https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968",
+"detected_at": "2026-12-19 08:12 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "STORE SUPPORT CENTER, ATLANTA - 9090",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "workday",
+"id": "wd:homedepot:careerdepot:Req191968",
+"_ts": 1797685926
 }
 ]
