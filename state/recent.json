@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Security Technical Intern",
-"company": "General Dynamics Information Technology",
-"posted_at": "2026-12-04 19:00 ET",
-"link": "https://go.vansh.nyc/1Ta",
-"detected_at": "2026-12-05 00:12 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "SWE",
-"location": "Windsor Mill, MD",
-"dc_area": "VA/MD",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 82,
-"source": "feed:vansh",
-"id": "fd:vansh:14c21807-beeb-442c-b623-ed3382f76efc",
-"_ts": 1796447571
-},
-{
 "role_title": "Aviation - Intern",
 "company": "Michael Baker International",
 "posted_at": "2026-12-05",
@@ -91084,5 +91065,24 @@
 "source": "workday",
 "id": "wd:rollsroyce:Intern_Graduate:JR6165264",
 "_ts": 1797655563
+},
+{
+"role_title": "Intern IT - Desk Support",
+"company": "Generac",
+"posted_at": "2026-12-19 00:13 ET (first seen)",
+"link": "https://generac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287?utm_source=zapply",
+"detected_at": "2026-12-19 00:13 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Waukesha, WI - USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:erac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287",
+"_ts": 1797657232
 }
 ]
