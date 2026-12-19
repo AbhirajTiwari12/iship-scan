@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Software Engineering Intern",
-"company": "Teradyne",
-"posted_at": "2026-12-03 11:57 ET",
-"link": "https://go.vansh.nyc/1SU",
-"detected_at": "2026-12-04 19:54 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "SWE",
-"location": "Tualatin, OR",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "feed:vansh",
-"id": "fd:vansh:70db6464-de61-45b6-862e-fda3e027ecde",
-"_ts": 1796432059
-},
-{
 "role_title": "MLOps Software Engineering Intern (MS/PhD)",
 "company": "Bloomenergy",
 "posted_at": "2026-12-05",
@@ -92471,5 +92452,43 @@
 "source": "oracle",
 "id": "or:iaziqy:CX_1:306243",
 "_ts": 1797641078
+},
+{
+"role_title": "Upstream Weekend Bioprocess Associate Co-Op (Part-Time)",
+"company": "Bristol Myers Squibb",
+"posted_at": "2026-12-18 20:03 ET (first seen)",
+"link": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Devens---MA---US/Upstream-Weekend-Bioprocess-Associate-Co-Op--Part-Time-_R1609741?utm_source=zapply",
+"detected_at": "2026-12-18 20:03 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Devens - MA - US",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:/bms/job/Devens---MA---US/Upstream-Weekend-Bioprocess-Associate-Co-Op--Part-Time-_R1609741",
+"_ts": 1797642210
+},
+{
+"role_title": "Intern",
+"company": "Globus Medical",
+"posted_at": "2026-12-18 20:03 ET (first seen)",
+"link": "https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Intern_JR108118?utm_source=zapply",
+"detected_at": "2026-12-18 20:03 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Audubon, PA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Intern_JR108118",
+"_ts": 1797642210
 }
 ]
