@@ -5873,7 +5873,7 @@
 "fails": {
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 250,
 "ashby:context": 44,
-"ashby:cursor": 281,
+"ashby:cursor": 282,
 "ashby:lendable": 45,
 "ashby:limble": 65,
 "ashby:oligo": 10,
@@ -6241,25 +6241,24 @@
 "fails_v": 2,
 "last_digest": 1797640352,
 "last_run": {
-"boards": 4865,
-"duration_s": 348.7,
+"boards": 857,
+"duration_s": 201.5,
 "errors": {
-"0": 16,
+"0": 251,
 "404": 1,
-"429": 1005,
-"504": 9
+"429": 99
 },
 "excluded_citizen_only": 0,
-"failed": 1031,
+"failed": 351,
 "immediate": 0,
-"interns": 8102,
-"jobs": 182584,
-"new_alerts": 1,
-"ok": 3834,
-"ran_at": "2026-12-18 21:27 ET",
-"throttled": 1021,
+"interns": 2021,
+"jobs": 52211,
+"new_alerts": 0,
+"ok": 506,
+"ran_at": "2026-12-18 21:33 ET",
+"throttled": 350,
 "top_boards": 404,
-"top_ok": 380,
+"top_ok": 378,
 "tracked_intern_postings": 32743
 },
 "sigs": {
