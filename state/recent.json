@@ -91388,5 +91388,24 @@
 "source": "workday",
 "id": "wd:vanderlande:careers:JR39106",
 "_ts": 1797677466
+},
+{
+"role_title": "Summer Student Field Biologists (Wildlife)",
+"company": "ERM",
+"posted_at": "2026-12-19 06:08 ET (first seen)",
+"link": "https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Vancouver-Canada/Summer-Student-Field-Biologists--Wildlife-_R00033220-1",
+"detected_at": "2026-12-19 06:08 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "5 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "workday",
+"id": "wd:erm:ERM_Careers:R00033220",
+"_ts": 1797678535
 }
 ]
