@@ -91084,5 +91084,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:erac.wd5.myworkdayjobs.com/External/job/Waukesha-WI---USA/Intern-IT---Desk-Support_JR19287",
 "_ts": 1797657232
+},
+{
+"role_title": "Early Career Intern - Engineering",
+"company": "Invesco",
+"posted_at": "2026-12-19 00:26 ET (first seen)",
+"link": "https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1?utm_source=zapply",
+"detected_at": "2026-12-19 00:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Atlanta, Georgia",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1",
+"_ts": 1797657961
 }
 ]
