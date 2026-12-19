@@ -91350,5 +91350,24 @@
 "source": "workday",
 "id": "wd:amfam:AmFamGroupInternCareers:R39527",
 "_ts": 1797676216
+},
+{
+"role_title": "Data Engineer Intern - Fleet Data, Self-Driving",
+"company": "Tesla",
+"posted_at": "2026-12-19 05:13 ET",
+"link": "https://www.tesla.com/careers/search/job/293527",
+"detected_at": "2026-12-19 05:33 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A-",
+"category": "SWE",
+"location": "Palo Alto, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 100,
+"source": "feed:simplify",
+"id": "fd:simplify:a01b6daa-fc16-4e66-891f-ca5ed57862c4",
+"_ts": 1797676396
 }
 ]
