@@ -91103,5 +91103,24 @@
 "source": "workday",
 "id": "wd:kiongroup:kiongroup:JR-0100549",
 "_ts": 1797650763
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Uber",
+"posted_at": "2026-12-18 22:01 ET",
+"link": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243",
+"detected_at": "2026-12-18 22:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "Seattle, WA | SF | Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 92,
+"source": "feed:simplify",
+"id": "fd:simplify:283d8903-1e6c-4f2a-b30a-604085849933",
+"_ts": 1797651346
 }
 ]
