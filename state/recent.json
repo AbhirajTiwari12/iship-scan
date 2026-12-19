@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Software Engineering Intern",
-"company": "Starfish Space",
-"posted_at": "2026-12-04 23:05 ET",
-"link": "https://jobs.ashbyhq.com/starfish-space-inc/f45f0297-e21f-4c74-bf22-d8c30e72db9e",
-"detected_at": "2026-12-04 23:18 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Tukwila, Washington",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "feed:zshah",
-"id": "fd:zshah:ashby:starfish-space-inc:f45f0297-e21f-4c74-bf22-d8c30e72db9e",
-"_ts": 1796444282
-},
-{
 "role_title": "Westerly Engineering Intern RI 02891",
 "company": "AMETEK",
 "posted_at": "2026-12-02",
@@ -91065,5 +91046,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:283d8903-1e6c-4f2a-b30a-604085849933",
 "_ts": 1797651346
+},
+{
+"role_title": "Site Reliability Engineering Intern",
+"company": "Disney",
+"posted_at": "2026-12-18 23:06 ET",
+"link": "https://go.vansh.nyc/25T",
+"detected_at": "2026-12-18 23:21 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Orlando, FL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "feed:vansh",
+"id": "fd:vansh:d3c5f835-e357-459d-9f1b-052aed6405fa",
+"_ts": 1797654080
 }
 ]
