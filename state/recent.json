@@ -92091,5 +92091,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:0a6b520c-c2cb-4b0a-babf-8bd4317d4878",
 "_ts": 1797701138
+},
+{
+"role_title": "Software/Firmware Engineering Internship/Co-Op",
+"company": "Setpoint Medical Corporation",
+"posted_at": "2026-12-19",
+"link": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
+"detected_at": "2026-12-19 14:33 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Valencia, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:applyguy",
+"id": "fd:applyguy:9731c48f-1cdf-4324-a409-b4a34eb151a0",
+"_ts": 1797708791
 }
 ]

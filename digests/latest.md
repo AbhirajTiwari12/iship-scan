@@ -1,13 +1,11 @@
-# Internship digest — Sat Dec 19, 01:06 PM ET
+# Internship digest — Sat Dec 19, 02:33 PM ET
 
-**2 new** since the last digest · 74 more from the past 12h still worth applying to.
+**1 new** since the last digest · 74 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 2 new
+## Group 3 · Smaller / lesser-known companies — 1 new
 
-- **Clera** — [Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f)  
-  United States · posted 2026-12-19 12:13 ET · Hardware/Chips
-- **PKFOD** — [Cybersecurity Intern](https://go.vansh.nyc/25W)  
-  New York, NY · posted 2026-12-18 17:21 ET · General
+- **Setpoint Medical Corporation** — [Software/Firmware Engineering Internship/Co-Op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318)  
+  Valencia, CA · posted 2026-12-19 · Embedded/Firmware
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -20,8 +18,6 @@
   Rochester New York · posted 2026-12-18 · C+ · SWE · ❔ eligibility unverified
 - **Nokia** — [Opto-Electronic Integration Research Co-op](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824)  
   New Providence, NJ · posted 2026-12-16 10:32 ET · C+ · EE/ECE · ❔ eligibility unverified
-- **BAE Systems** — [VMEC Manufacturing Engineering Intern (Summer 2027)](https://jobs.baesystems.com/global/en/job/133628BR/VMEC-Manufacturing-Engineering-Intern-Summer-2027?utm_source=zapply)  
-  Manassas, Virginia · posted 2026-12-19 02:18 ET (first seen) · C · Other Eng · 📍DC · ❔ eligibility unverified
 - **Visa** — [Client Services Intern](https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/MX---Mexico-City-Mexico/Client-Services-Intern_REF086152W)  
   MX - Mexico City, Mexico · posted 2026-12-19 05:04 ET (first seen) · C+ · General
 - **Leidos** — [Technical Writing and Knowledge Management Intern](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Technical-Writing-and-Knowledge-Management-Intern_R-00198791?utm_source=zapply)  
@@ -36,8 +32,6 @@
   St. Etienne, FRA · posted 2026-12-19 04:39 ET (first seen) · C · Other Eng · ❔ eligibility unverified
 - **Schweitzer Engineering Laboratories** — [Engineering Intern](https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Engineering-Intern_2026-26075-1)  
   3 Locations · posted 2026-12-19 03:43 ET (first seen) · C · Other Eng · ❔ eligibility unverified
-- **BAE Systems** — [Tactical Solutions Systems Engineering Intern, Summer 2027](https://jobs.baesystems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027?utm_source=zapply)  
-  Westminster, Colorado · posted 2026-12-18 · C · Other Eng · ❔ eligibility unverified
 
 ### Group 0 · Reach (A+ to B+)
 
@@ -50,6 +44,8 @@
 
 - **Apex Tool Group** — [Product Management Intern- GEARWRENCH](https://www.dreamworkhq.com/job/f3c9a2da-077c-44c4-bb87-9cee93d335df?utm_source=github&utm_campaign=gh-tech-internships)  
   US - Hunt Valley, MD · posted 2026-12-18 21:49 ET · General · 📍VA/MD
+- **Clera** — [Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/75aac028-a5c2-4947-bf89-65da8818b96f)  
+  United States · posted 2026-12-19 12:13 ET · Hardware/Chips
 - **Elementbiosciences** — [AI Intern](https://www.dreamworkhq.com/job/55569a9f-5084-4d08-a093-6016c5811cf4?utm_source=github&utm_campaign=gh-tech-internships)  
   San Diego - Headquarters · posted 2026-12-19 06:01 ET · AI/ML
 - **Applied Visions & Software Design Solutions** — [Embedded Systems Engineering Intern – Summer 2027](https://www.dreamworkhq.com/job/33ac7fdd-b42c-47d1-ac01-a4e6031636bd?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -92,6 +88,8 @@
   2 Locations · posted 2026-12-19 04:24 ET (first seen) · SWE
 - **Santander** — [2027 Digital Product Management & Transformation Summer Intern](https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856)  
   2 Locations · posted 2026-12-19 04:24 ET (first seen) · SWE
+- **PKFOD** — [Cybersecurity Intern](https://go.vansh.nyc/25W)  
+  New York, NY · posted 2026-12-18 17:21 ET · General
 - **Arup** — [Architectural Design Intern (Summer 2027)](https://www.dreamworkhq.com/job/eb1d75ad-1de0-424e-94f3-5cda37827b63?utm_source=github&utm_campaign=gh-tech-internships)  
   New York, New York, United States · posted 2026-12-18 21:53 ET · General
 - **Thenewyorktimes** — [Cybersecurity Intern](https://www.dreamworkhq.com/job/2d9b66f1-9ae6-4656-aef4-7d2b0c503d5c?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -124,10 +122,6 @@
   5 Locations · posted 2026-12-19 06:08 ET (first seen) · General · ❔ eligibility unverified
 - **Corbion** — [Data Lab Intern](https://www.dreamworkhq.com/job/1d57a0d8-d3df-44d7-91e5-af146f1117c4?utm_source=github&utm_campaign=gh-tech-internships)  
   Lenexa · posted 2026-12-18 21:52 ET · Other Eng
-- **IDEAL Industries** — [Design Engineering Intern](https://www.dreamworkhq.com/job/2f43af5e-52aa-4dee-9339-e08d676a0892?utm_source=github&utm_campaign=gh-tech-internships)  
-  Sycamore, IL, US · posted 2026-12-18 21:46 ET · Other Eng
-- **Bass Pro Shops** — [Product Development Intern-Industrial Design](https://www.dreamworkhq.com/job/dd55c3c8-e7e3-4cc3-8095-796b6d2f0c17?utm_source=github&utm_campaign=gh-tech-internships)  
-  Springfield, MO (Bass Pro Shops Base Camp) · posted 2026-12-18 21:43 ET · Other Eng
 
 ### Group 4 · Big-name non-tech companies with software teams
 
