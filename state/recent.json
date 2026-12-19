@@ -91502,5 +91502,24 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R1136135",
 "_ts": 1797679740
+},
+{
+"role_title": "Physical Systems & AI Spring Intern (Austin)",
+"company": "Exowatt",
+"posted_at": "2026-12-19 06:43 ET",
+"link": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e",
+"detected_at": "2026-12-19 06:46 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Austin, TX | Miami, FL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "lever",
+"id": "lv:exowatt:dd76f84c-43c2-457b-b0ed-71ca14481d3e",
+"_ts": 1797680819
 }
 ]
