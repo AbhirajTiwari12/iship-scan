@@ -91236,5 +91236,24 @@
 "source": "workday",
 "id": "wd:visa:Visa_Early_Careers:REF086152W",
 "_ts": 1797674698
+},
+{
+"role_title": "Opto-Electronic Integration Research Co-op",
+"company": "Nokia",
+"posted_at": "2026-12-16 10:32 ET",
+"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824",
+"detected_at": "2026-12-19 05:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "EE/ECE",
+"location": "New Providence, NJ",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 80,
+"source": "feed:simplify",
+"id": "fd:simplify:4b1ac9bf-c179-484a-9d8e-e3a0944754dd",
+"_ts": 1797674878
 }
 ]
