@@ -1,28 +1,11 @@
-# Internship digest — Sat Dec 19, 08:30 AM ET
+# Internship digest — Sat Dec 19, 10:02 AM ET
 
-**8 new** since the last digest · 42 more from the past 12h still worth applying to.
+**1 new** since the last digest · 46 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 7 new
+## Group 1 · Prestigious / high-signal (B to C) — 1 new
 
-- **Freudenberg Group** — [Quality & HSE Engineering Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Quality---HSE-Engineering-Intern_R_00111116)  
-  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
-- **Freudenberg Group** — [Global Engineering Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Global-Engineering-Intern_R_00111117)  
-  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
-- **Freudenberg Group** — [Engineering Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Engineering-Intern_R_00111055)  
-  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
-- **Freudenberg Group** — [Quality Assurance Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Quality-Assurance-Intern_R_00111050)  
-  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
-- **Freudenberg Group** — [Chemical Regulations Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Chemical-Regulations-Intern_R_00111190)  
-  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
-- **Freudenberg Group** — [Manufacturing Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Manufacturing-Intern_R_00111058)  
-  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
-- **Freudenberg Group** — [Global Safety Engineering Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Global-Safety-Engineering-Intern_R_00111211)  
-  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
-
-## Group 4 · Big-name non-tech companies with software teams — 1 new
-
-- **The Home Depot** — [2027 Summer Internship - Data Science & Analytics](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968)  
-  STORE SUPPORT CENTER, ATLANTA - 9090 · posted 2026-12-19 08:12 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
+- **Thomson Reuters** — [Software Engineer Co-Op](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587?utm_source=zapply)  
+  Rochester New York · posted 2026-12-18 · C+ · SWE · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -41,8 +24,6 @@
   7 Locations · posted 2026-12-18 23:42 ET (first seen) · C+ · AI/ML · ❔ eligibility unverified
 - **Nokia** — [Opto-Electronic Integration Research Co-op](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42824)  
   New Providence, NJ · posted 2026-12-16 10:32 ET · C+ · EE/ECE · ❔ eligibility unverified
-- **Block** — [Applied Research Intern, Proactive Intelligence & Customer World Models (PhD / Graduate Co-op)](https://block.xyz/careers/jobs/5108007008?gh_jid=5108007008)  
-  San Francisco · posted 2026-12-18 · B · AI/ML · PhD
 - **BAE Systems** — [VMEC Manufacturing Engineering Intern (Summer 2027)](https://jobs.baesystems.com/global/en/job/133628BR/VMEC-Manufacturing-Engineering-Intern-Summer-2027?utm_source=zapply)  
   Manassas, Virginia · posted 2026-12-19 02:18 ET (first seen) · C · Other Eng · 📍DC · ❔ eligibility unverified
 - **Rolls-Royce** — [Engineering, Technology & Safety Intern](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Engineering--Technology---Safety-Intern_JR6165265)  
@@ -91,14 +72,22 @@
   CH - Visp · posted 2026-12-19 05:10 ET (first seen) · General
 - **TELUS** — [Internship Defined Benefit Pension Administration](https://lifeworks.wd3.myworkdayjobs.com/External/job/Toronto-Ontario-Canada/Internship-Defined-Benefit-Pension-Administration_R-23593)  
   2 Locations · posted 2026-12-19 04:24 ET (first seen) · General
-- **Newmark Group** — [Newmark Management Consulting Intern](https://hdow.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/250953)  
-  IN, United States · posted 2026-12-19 · General
 - **ERM** — [Summer Student Field Biologists (Wildlife)](https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Vancouver-Canada/Summer-Student-Field-Biologists--Wildlife-_R00033220-1)  
   5 Locations · posted 2026-12-19 06:08 ET (first seen) · General · ❔ eligibility unverified
-- **Rubrik Job Board** — [Product Management Intern (Identity Resilience), Summer 2027](https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140)  
-  Palo Alto, CA · posted 2026-12-18 · General · ❔ eligibility unverified
-- **Intuitivemachines** — [Intern, Composites Manufacturing Engineering](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Mountain-View-CA/Intern--Composites-Manufacturing-Engineering_R24550)  
-  Mountain View, CA · posted 2026-12-18 20:41 ET (first seen) · Other Eng · ✅ US Person (PR ok)
+- **Freudenberg Group** — [Quality & HSE Engineering Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Quality---HSE-Engineering-Intern_R_00111116)  
+  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
+- **Freudenberg Group** — [Global Engineering Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Global-Engineering-Intern_R_00111117)  
+  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
+- **Freudenberg Group** — [Engineering Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Engineering-Intern_R_00111055)  
+  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
+- **Freudenberg Group** — [Quality Assurance Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Quality-Assurance-Intern_R_00111050)  
+  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
+- **Freudenberg Group** — [Chemical Regulations Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Chemical-Regulations-Intern_R_00111190)  
+  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
+- **Freudenberg Group** — [Manufacturing Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Manufacturing-Intern_R_00111058)  
+  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
+- **Freudenberg Group** — [Global Safety Engineering Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Global-Safety-Engineering-Intern_R_00111211)  
+  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
 - **Invesco** — [Early Career Intern - Engineering](https://invesco.wd1.myworkdayjobs.com/IVZ/job/Atlanta-Georgia/Early-Career-Intern---Engineering_R-16341-1?utm_source=zapply)  
   Atlanta, Georgia · posted 2026-12-19 00:26 ET (first seen) · Other Eng · ❔ eligibility unverified
 
@@ -108,6 +97,8 @@
   CO - Denver | VA - Alexandria · posted 2026-12-19 06:29 ET (first seen) · G4 · General · 📍DC
 - **Elevance Health** — [Data Analytics Intern- Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Data-Analytics-Intern--Summer-2027_JR208613)  
   IN-INDIANAPOLIS, 220 VIRGINIA AVE · posted 2026-12-19 06:26 ET (first seen) · G4 · SWE
+- **The Home Depot** — [2027 Summer Internship - Data Science & Analytics](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968)  
+  STORE SUPPORT CENTER, ATLANTA - 9090 · posted 2026-12-19 08:12 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
 - **American Family Insurance Group** — [Summer 2027 Intern- Enterprise Platform Functions](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/MA-Boston/Summer-2027-Intern--Enterprise-Platform-Functions_R39434)  
   2 Locations · posted 2026-12-19 05:30 ET (first seen) · G4 · SWE · ❔ eligibility unverified
 - **American Family Insurance Group** — [Internal Data and Analytics Audit Intern - Summer 2027](https://amfam.wd1.myworkdayjobs.com/AmFamGroupInternCareers/job/WI-Madison/Internal-Data-and-Analytics-Intern---Summer-2027_R39401)  
