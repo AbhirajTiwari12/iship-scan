@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Technical Intern",
-"company": "Leidos",
-"posted_at": "2026-12-04",
-"link": "https://zapply.jobs/l/d/workday-leidos-external-R-00198247?s=gh-internships-2027",
-"detected_at": "2026-12-05 04:52 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "SWE",
-"location": "6314 Remote/Teleworker US",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 76,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-leidos-external-R-00198247",
-"_ts": 1796464376
-},
-{
 "role_title": "Machine Learning Engineer - Summer Intern",
 "company": "Seven Research",
 "posted_at": "2026-12-05 05:50 ET",
@@ -91217,5 +91198,43 @@
 "source": "workday",
 "id": "wd:viavisolutions:careers:260005498",
 "_ts": 1797673149
+},
+{
+"role_title": "Visa Consulting & Analytics (VCA) Intern",
+"company": "Visa",
+"posted_at": "2026-12-19 05:04 ET (first seen)",
+"link": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/MX---Mexico-City-Mexico/Intern_REF086154W",
+"detected_at": "2026-12-19 05:04 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "MX - Mexico City, Mexico",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:visa:Visa_Early_Careers:REF086154W",
+"_ts": 1797674698
+},
+{
+"role_title": "Client Services Intern",
+"company": "Visa",
+"posted_at": "2026-12-19 05:04 ET (first seen)",
+"link": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/MX---Mexico-City-Mexico/Client-Services-Intern_REF086152W",
+"detected_at": "2026-12-19 05:04 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "MX - Mexico City, Mexico",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:visa:Visa_Early_Careers:REF086152W",
+"_ts": 1797674698
 }
 ]
