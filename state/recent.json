@@ -91141,5 +91141,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:stems.com/global/en/job/129548BR/Tactical-Solutions-Systems-Engineering-Intern-Summer-2027",
 "_ts": 1797664696
+},
+{
+"role_title": "Electrical Engineering Intern - Automation",
+"company": "Schweitzer Engineering Laboratories",
+"posted_at": "2026-12-19 03:43 ET (first seen)",
+"link": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Georgia---Alpharetta/Electrical-Engineering-Intern---Automation_2026-22686",
+"detected_at": "2026-12-19 03:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Georgia - Alpharetta",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:selinc:SEL:2026-22686",
+"_ts": 1797669788
+},
+{
+"role_title": "Engineering Intern",
+"company": "Schweitzer Engineering Laboratories",
+"posted_at": "2026-12-19 03:43 ET (first seen)",
+"link": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Engineering-Intern_2026-26075-1",
+"detected_at": "2026-12-19 03:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:selinc:SEL:2026-26075",
+"_ts": 1797669788
 }
 ]
