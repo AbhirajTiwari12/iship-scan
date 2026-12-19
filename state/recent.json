@@ -92129,5 +92129,24 @@
 "source": "ashby",
 "id": "ab:clera:75aac028-a5c2-4947-bf89-65da8818b96f",
 "_ts": 1797700723
+},
+{
+"role_title": "Cybersecurity Intern",
+"company": "PKFOD",
+"posted_at": "2026-12-18 17:21 ET",
+"link": "https://go.vansh.nyc/25W",
+"detected_at": "2026-12-19 12:25 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:vansh",
+"id": "fd:vansh:0a6b520c-c2cb-4b0a-babf-8bd4317d4878",
+"_ts": 1797701138
 }
 ]

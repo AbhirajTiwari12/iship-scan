@@ -6368,26 +6368,24 @@
 "fails_v": 2,
 "last_digest": 1797697969,
 "last_run": {
-"boards": 4555,
-"duration_s": 411.9,
+"boards": 734,
+"duration_s": 188.7,
 "errors": {
-"0": 2,
-"404": 3,
-"429": 783,
-"504": 16
+"0": 5,
+"429": 212
 },
 "excluded_citizen_only": 0,
-"failed": 804,
+"failed": 217,
 "immediate": 0,
-"interns": 7813,
-"jobs": 179953,
+"interns": 3554,
+"jobs": 55135,
 "new_alerts": 1,
-"ok": 3751,
-"ran_at": "2026-12-19 12:18 ET",
-"throttled": 785,
+"ok": 517,
+"ran_at": "2026-12-19 12:25 ET",
+"throttled": 217,
 "top_boards": 347,
-"top_ok": 333,
-"tracked_intern_postings": 32983
+"top_ok": 330,
+"tracked_intern_postings": 32988
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11079,6 +11077,7 @@
 "pivotal aero|quality": 1797271449,
 "pivotal software|quality": 1797275209,
 "pkfod careers|cybersecurity": 1797697773,
+"pkfod|cybersecurity": 1797701138,
 "planate management|fl it operations orlando": 1796661254,
 "planet labs|ai edge": 1797552354,
 "planet labs|ai engineer enterprise software": 1796956438,
