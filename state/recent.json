@@ -91331,5 +91331,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:11fe9f28-3c6a-47ba-9923-0a2c9191e450",
 "_ts": 1797758431
+},
+{
+"role_title": "Kent Electrical Engineering Intern Summer 2027 OH 44240",
+"company": "AMETEK",
+"posted_at": "2026-12-20 05:58 ET (first seen)",
+"link": "https://jobs.ametek.com/job/Kent-Electrical-Engineering-Intern-Summer-2027-OH-44240/1443124100/?utm_source=zapply",
+"detected_at": "2026-12-20 05:58 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "EE/ECE",
+"location": "Kent, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:://jobs.ametek.com/job/Kent-Electrical-Engineering-Intern-Summer-2027-OH-44240/1443124100/",
+"_ts": 1797764331
+},
+{
+"role_title": "Eighty Four Engineering Intern Eighty Four, PA PA 15330",
+"company": "AMETEK",
+"posted_at": "2026-12-20 05:58 ET (first seen)",
+"link": "https://jobs.ametek.com/job/Eighty-Four-Engineering-Intern-Eighty-Four%2C-PA-PA-15330/1443019200/?utm_source=zapply",
+"detected_at": "2026-12-20 05:58 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Eighty Four, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "feed:zapply",
+"id": "fd:zapply:/jobs.ametek.com/job/Eighty-Four-Engineering-Intern-Eighty-Four%2C-PA-PA-15330/1443019200/",
+"_ts": 1797764331
 }
 ]
