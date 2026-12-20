@@ -6246,25 +6246,24 @@
 "fails_v": 2,
 "last_digest": 1797800411,
 "last_run": {
-"boards": 4857,
-"duration_s": 377.9,
+"boards": 856,
+"duration_s": 187.6,
 "errors": {
-"0": 42,
-"404": 1,
-"429": 886
+"0": 31,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 929,
+"failed": 303,
 "immediate": 0,
-"interns": 7640,
-"jobs": 182309,
+"interns": 3231,
+"jobs": 55971,
 "new_alerts": 1,
-"ok": 3928,
-"ran_at": "2026-12-20 16:29 ET",
-"throttled": 928,
+"ok": 553,
+"ran_at": "2026-12-20 16:35 ET",
+"throttled": 303,
 "top_boards": 403,
-"top_ok": 359,
-"tracked_intern_postings": 33145
+"top_ok": 366,
+"tracked_intern_postings": 33146
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6300,6 +6299,7 @@
 "abbvie|approach methodologies nams new pharmacology safety translational": 1796848694,
 "abbvie|bio chemistry cmc control drug manufacturing substance": 1796072381,
 "abbvie|biocmc chemistry control developability manufacturing": 1796407709,
+"abbvie|business data engineering software solutions technology undergraduate": 1797802544,
 "abbvie|calibration": 1797529789,
 "abbvie|center excellence factors human": 1796665373,
 "abbvie|chemistry computational phd": 1796844372,
