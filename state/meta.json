@@ -5890,7 +5890,7 @@
 "greenhouse:auctane": 71,
 "greenhouse:breezecash": 6,
 "greenhouse:cribl": 59,
-"greenhouse:defenseunicorns": 7,
+"greenhouse:defenseunicorns": 8,
 "greenhouse:drivewealth": 46,
 "greenhouse:hankooktireamericacorp": 68,
 "greenhouse:interwellhealth": 10,
@@ -6246,25 +6246,24 @@
 "fails_v": 2,
 "last_digest": 1797800411,
 "last_run": {
-"boards": 4857,
-"duration_s": 447.4,
+"boards": 856,
+"duration_s": 205.6,
 "errors": {
-"0": 41,
-"404": 1,
-"429": 939
+"0": 45,
+"429": 276
 },
 "excluded_citizen_only": 0,
-"failed": 981,
+"failed": 321,
 "immediate": 0,
-"interns": 7521,
-"jobs": 182026,
-"new_alerts": 0,
-"ok": 3876,
-"ran_at": "2026-12-20 16:03 ET",
-"throttled": 980,
+"interns": 3215,
+"jobs": 55287,
+"new_alerts": 2,
+"ok": 535,
+"ran_at": "2026-12-20 16:19 ET",
+"throttled": 321,
 "top_boards": 403,
-"top_ok": 363,
-"tracked_intern_postings": 33140
+"top_ok": 352,
+"tracked_intern_postings": 33143
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7705,6 +7704,7 @@
 "chicago transit authority|analyst data transit yearlong": 1797785001,
 "chicago transit authority|analytics data project": 1797787285,
 "chicago transit authority|analytics data project yearlong": 1797785001,
+"chicago transit authority|analytics planning transportation": 1797801587,
 "chicago transit authority|analytics planning transportation yearlong": 1797785001,
 "chicago transit authority|certification engineer safety security yearlong": 1797785001,
 "chicago transit authority|design elearning instructional yearlong": 1797785001,
@@ -9207,6 +9207,7 @@
 "independence blue cross|analyst analytics college reporting sales": 1797529266,
 "independence blue cross|analyst analytics reporting sales": 1797529789,
 "indiana department of correction|analytics data governor idoh office s": 1797785001,
+"indiana department of correction|analytics data governor office s": 1797801587,
 "indiana university foundation|c daniel fundraising philanthropy program smith": 1797266347,
 "indianapolis colts|analytics business season": 1797049694,
 "indianapolis colts|photographic season services": 1797217009,
@@ -13201,5 +13202,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1708
+"sweep_n": 1709
 }
