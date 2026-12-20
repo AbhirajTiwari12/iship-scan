@@ -91502,5 +91502,24 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2737269",
 "_ts": 1797730892
+},
+{
+"role_title": "Software Engineering Intern- Summer 2027",
+"company": "Aggreko",
+"posted_at": "2026-12-20 01:06 ET (first seen)",
+"link": "https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790",
+"detected_at": "2026-12-20 01:06 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Glasgow",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:aggreko:aggreko_careers_1:JR22790",
+"_ts": 1797746773
 }
 ]
