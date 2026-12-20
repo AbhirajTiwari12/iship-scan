@@ -1,4 +1,4 @@
-# Internship digest — Sun Dec 20, 10:00 AM ET
+# Internship digest — Sun Dec 20, 11:32 AM ET
 
 **0 new** since the last digest · 6 more from the past 12h still worth applying to.
 
