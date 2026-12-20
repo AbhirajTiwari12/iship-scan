@@ -91255,5 +91255,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:/jobs.ametek.com/job/Eighty-Four-Engineering-Intern-Eighty-Four%2C-PA-PA-15330/1443019200/",
 "_ts": 1797764331
+},
+{
+"role_title": "AI Data Strategy Intern",
+"company": "Unanet",
+"posted_at": "2026-12-18 12:04 ET",
+"link": "https://go.vansh.nyc/26h",
+"detected_at": "2026-12-20 08:23 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Remote | United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:2b7e5d14-2fec-4945-b2d9-da4a52a23250",
+"_ts": 1797773010
 }
 ]
