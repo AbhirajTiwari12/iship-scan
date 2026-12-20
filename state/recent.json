@@ -90856,5 +90856,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:a0d79306-417f-4f74-bd85-18f8985d9d2b",
 "_ts": 1797801587
+},
+{
+"role_title": "Internship in Advanced Development of ZEISS Medical Technology (f/m/x)",
+"company": "Zeiss",
+"posted_at": "2026-12-20 16:29 ET (first seen)",
+"link": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Internship-in-Advanced-Development-of-ZEISS-Medical-Technology--f-m-x-_JR_1055913",
+"detected_at": "2026-12-20 16:29 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Oberkochen",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:zeissgroup:External:JR_1055913",
+"_ts": 1797802163
 }
 ]

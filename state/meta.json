@@ -5890,7 +5890,7 @@
 "greenhouse:auctane": 71,
 "greenhouse:breezecash": 6,
 "greenhouse:cribl": 59,
-"greenhouse:defenseunicorns": 8,
+"greenhouse:defenseunicorns": 9,
 "greenhouse:drivewealth": 46,
 "greenhouse:hankooktireamericacorp": 68,
 "greenhouse:interwellhealth": 10,
@@ -6246,24 +6246,25 @@
 "fails_v": 2,
 "last_digest": 1797800411,
 "last_run": {
-"boards": 856,
-"duration_s": 205.6,
+"boards": 4857,
+"duration_s": 377.9,
 "errors": {
-"0": 45,
-"429": 276
+"0": 42,
+"404": 1,
+"429": 886
 },
 "excluded_citizen_only": 0,
-"failed": 321,
+"failed": 929,
 "immediate": 0,
-"interns": 3215,
-"jobs": 55287,
-"new_alerts": 2,
-"ok": 535,
-"ran_at": "2026-12-20 16:19 ET",
-"throttled": 321,
+"interns": 7640,
+"jobs": 182309,
+"new_alerts": 1,
+"ok": 3928,
+"ran_at": "2026-12-20 16:29 ET",
+"throttled": 928,
 "top_boards": 403,
-"top_ok": 352,
-"tracked_intern_postings": 33143
+"top_ok": 359,
+"tracked_intern_postings": 33145
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13160,6 +13161,7 @@
 "zebra|engineer firmware software": 1796693761,
 "zebra|engineer software": 1796853876,
 "zededa|career early internships opportunistic": 1797354510,
+"zeiss|advanced development f m medical technology x zeiss": 1797802163,
 "zeiss|analysis coating development f m x": 1797133816,
 "zeiss|automation f flexible m platform robotics x": 1796738192,
 "zeiss|cfd effects f m simulation triboelectric x": 1796319553,
@@ -13202,5 +13204,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1709
+"sweep_n": 1710
 }
