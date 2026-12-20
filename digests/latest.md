@@ -1,8 +1,13 @@
-# Internship digest — Sat Dec 19, 07:31 PM ET
+# Internship digest — Sat Dec 19, 10:00 PM ET
 
-**0 new** since the last digest · 56 more from the past 12h still worth applying to.
+**2 new** since the last digest · 47 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 4 · Big-name non-tech companies with software teams — 2 new
+
+- **Walmart** — [(USA) Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Pontiac-IL/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2737269)  
+  Pontiac, IL | Kankakee, IL | Watseka, IL · posted 2026-12-19 20:41 ET (first seen) · G4 · General
+- **Walmart** — [(USA) Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-IL-MORRIS-00844-WM-SUPERCENTER/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2737083)  
+  (USA) IL MORRIS 00844 WM SUPERCENTER | Bourbonnais, IL · posted 2026-12-19 20:30 ET (first seen) · G4 · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -11,8 +16,6 @@ _No new postings since the last digest._
 
 - **Astera Labs** — [Signal Integrity Engineer Intern](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4728581005)  
   San Jose, CA · posted 2026-12-19 14:52 ET · B · Hardware/Chips
-- **Thomson Reuters** — [Software Engineer Co-Op](https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/United-States-of-America-Rochester-New-York/Software-Engineer-Co-Op_JREQ203587?utm_source=zapply)  
-  Rochester New York · posted 2026-12-18 · C+ · SWE · ❔ eligibility unverified
 - **T-Mobile** — [Summer 2027 CSOC Internship](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-CSOC-Internship_REQ386277?utm_source=zapply)  
   Bellevue Washington · posted 2026-12-19 16:34 ET (first seen) · C+ · General · ❔ eligibility unverified
 - **Teledyne** — [Mechanical Engineering Intern](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Miamisburg-OH/Mechanical-Engineering-Intern_REQ35562)  
@@ -103,15 +106,11 @@ _No new postings since the last digest._
   Long Beach, CA, USA · posted 2026-12-18 21:36 ET · Other Eng
 - **Global GP** — [Data Engineering Intern](https://www.dreamworkhq.com/job/26a54d1a-f400-4f8a-9c30-2419fa30750f?utm_source=github&utm_campaign=gh-tech-internships)  
   Newton · posted 2026-12-18 21:32 ET · Other Eng
-- **Freudenberg Group** — [Quality & HSE Engineering Intern](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Howell-MI/Quality---HSE-Engineering-Intern_R_00111116)  
-  Howell, MI · posted 2026-12-19 07:34 ET (first seen) · Other Eng
 
 ### Group 4 · Big-name non-tech companies with software teams
 
 - **Signet Jewelers** — [DBA Intern – Database Operations & Automation](https://www.dreamworkhq.com/job/f71bc356-d27e-472c-b8db-ea0704ad4c2b?utm_source=github&utm_campaign=gh-tech-internships)  
   Support Center - Irving, TX · posted 2026-12-18 21:44 ET · G4 · SWE
-- **The Home Depot** — [2027 Summer Internship - Data Science & Analytics](https://homedepot.wd5.myworkdayjobs.com/careerdepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/XMLNAME-2027-Summer-Internship---Data-Science---Analytics_Req191968)  
-  STORE SUPPORT CENTER, ATLANTA - 9090 · posted 2026-12-19 08:12 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
 - **Travelers** — [Business Insurance Underwriting Professional Development Program Internship (BI UPDP Intern)](https://travelers.wd5.myworkdayjobs.com/External/job/CA---Diamond-Bar/Business-Insurance-Underwriting-Professional-Development-Program-Internship--BI-UPDP-Intern-_R-53094)  
   CA - Diamond Bar · posted 2026-12-19 15:50 ET (first seen) · G4 · General
 - **Travelers** — [Claim Professional Development Program Internship (CPDP Intern)](https://travelers.wd5.myworkdayjobs.com/External/job/NV---Las-Vegas/Claim-Professional-Development-Program-Internship--CPDP-Intern-_R-52831)  
