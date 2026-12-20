@@ -1,11 +1,8 @@
-# Internship digest — Sun Dec 20, 08:32 AM ET
+# Internship digest — Sun Dec 20, 10:00 AM ET
 
-**1 new** since the last digest · 6 more from the past 12h still worth applying to.
+**0 new** since the last digest · 6 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 1 new
-
-- **Unanet** — [AI Data Strategy Intern](https://go.vansh.nyc/26h)  
-  Remote | United States · posted 2026-12-18 12:04 ET · AI/ML
+_No new postings since the last digest._
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -21,13 +18,10 @@
 
 ### Group 3 · Smaller / lesser-known companies
 
+- **Unanet** — [AI Data Strategy Intern](https://go.vansh.nyc/26h)  
+  Remote | United States · posted 2026-12-18 12:04 ET · AI/ML
 - **Unanet** — [AI Builder Intern](https://go.vansh.nyc/26g)  
   Remote | United States · posted 2026-12-18 12:03 ET · AI/ML
 - **Aggreko** — [Software Engineering Intern- Summer 2027](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790)  
   Glasgow · posted 2026-12-20 01:06 ET (first seen) · SWE
-
-### Group 4 · Big-name non-tech companies with software teams
-
-- **Walmart** — [(USA) Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Pontiac-IL/XMLNAME--USA--Pharmacy-Pre-Grad-Intern---WM_R-2737269)  
-  Pontiac, IL | Kankakee, IL | Watseka, IL · posted 2026-12-19 20:41 ET (first seen) · G4 · General
 
