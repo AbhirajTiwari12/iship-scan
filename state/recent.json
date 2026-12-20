@@ -90837,5 +90837,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:ff30553f-121f-4706-b864-7f19c7a749c0",
 "_ts": 1797787285
+},
+{
+"role_title": "CT Technologist Intern",
+"company": "Ascension",
+"posted_at": "2026-12-20 15:49 ET (first seen)",
+"link": "https://jobs.ascension.org/us/en/job/AHEAHUUS38739EXTERNALENUS/CT-Technologist-Intern?utm_source=zapply",
+"detected_at": "2026-12-20 15:49 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Murfreesboro, TN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:zapply",
+"id": "fd:zapply:https://jobs.ascension.org/us/en/job/AHEAHUUS38739EXTERNALENUS/CT-Technologist-Intern",
+"_ts": 1797799794
 }
 ]
