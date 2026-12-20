@@ -1,8 +1,22 @@
-# Internship digest — Sun Dec 20, 01:00 PM ET
+# Internship digest — Sun Dec 20, 02:31 PM ET
 
-**36 new** since the last digest · 6 more from the past 12h still worth applying to.
+**0 new** since the last digest · 41 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 36 new
+_No new postings since the last digest._
+
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
+
+- **Johnson & Johnson** — [Forward Deployed AI Engineering Fellow (Director)](https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Forward-Deployed-Engineering-Fellow--Director-_R-117087-1)  
+  Titusville, New Jersey, United States of America · posted 2026-12-20 03:14 ET (first seen) · C+ · AI/ML · ❔ eligibility unverified
+- **AMETEK** — [Kent Electrical Engineering Intern Summer 2027 OH 44240](https://jobs.ametek.com/job/Kent-Electrical-Engineering-Intern-Summer-2027-OH-44240/1443124100/?utm_source=zapply)  
+  Kent, US · posted 2026-12-20 05:58 ET (first seen) · C · EE/ECE
+- **AMETEK** — [Eighty Four Engineering Intern Eighty Four, PA PA 15330](https://jobs.ametek.com/job/Eighty-Four-Engineering-Intern-Eighty-Four%2C-PA-PA-15330/1443019200/?utm_source=zapply)  
+  Eighty Four, US · posted 2026-12-20 05:58 ET (first seen) · C · Other Eng
+
+### Group 3 · Smaller / lesser-known companies
 
 - **Chicago Transit Authority** — [Project and Data Analytics Intern](https://go.vansh.nyc/26o)  
   Chicago, IL · posted 2026-12-19 16:09 ET · SWE
@@ -42,6 +56,10 @@
   70 Speedwell Ave · posted 2026-12-19 21:31 ET · SWE
 - **Sunset Studios** — [2027 NextGen Summer Internship - Information Technology (IT)](https://www.dreamworkhq.com/job/086a6913-fd4e-48e6-bf7a-3169fc264b87?utm_source=github&utm_campaign=gh-tech-internships)  
   Hollywood CA · posted 2026-12-19 15:00 ET · SWE
+- **Unanet** — [AI Data Strategy Intern](https://go.vansh.nyc/26h)  
+  Remote | United States · posted 2026-12-18 12:04 ET · AI/ML
+- **Unanet** — [AI Builder Intern](https://go.vansh.nyc/26g)  
+  Remote | United States · posted 2026-12-18 12:03 ET · AI/ML
 - **Chicago Transit Authority** — [Transit Data Analyst Intern](https://go.vansh.nyc/26l)  
   Chicago, IL · posted 2026-12-19 08:05 ET · General
 - **Chicago Transit Authority** — [Safety Computer Asset/Data Analysis Intern](https://go.vansh.nyc/26m)  
@@ -76,25 +94,4 @@
   3 Locations · posted 2026-12-20 12:05 ET (first seen) · General · ❔ eligibility unverified
 - **Saint-Gobain** — [Manufacturing Data & Business Intelligence Intern](https://www.dreamworkhq.com/job/8ed90a48-e030-4f76-97b3-159fc864435a?utm_source=github&utm_campaign=gh-tech-internships)  
   New York · posted 2026-12-19 21:43 ET · Other Eng
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 1 · Prestigious / high-signal (B to C)
-
-- **Johnson & Johnson** — [Forward Deployed AI Engineering Fellow (Director)](https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Forward-Deployed-Engineering-Fellow--Director-_R-117087-1)  
-  Titusville, New Jersey, United States of America · posted 2026-12-20 03:14 ET (first seen) · C+ · AI/ML · ❔ eligibility unverified
-- **AMETEK** — [Kent Electrical Engineering Intern Summer 2027 OH 44240](https://jobs.ametek.com/job/Kent-Electrical-Engineering-Intern-Summer-2027-OH-44240/1443124100/?utm_source=zapply)  
-  Kent, US · posted 2026-12-20 05:58 ET (first seen) · C · EE/ECE
-- **AMETEK** — [Eighty Four Engineering Intern Eighty Four, PA PA 15330](https://jobs.ametek.com/job/Eighty-Four-Engineering-Intern-Eighty-Four%2C-PA-PA-15330/1443019200/?utm_source=zapply)  
-  Eighty Four, US · posted 2026-12-20 05:58 ET (first seen) · C · Other Eng
-
-### Group 3 · Smaller / lesser-known companies
-
-- **Unanet** — [AI Data Strategy Intern](https://go.vansh.nyc/26h)  
-  Remote | United States · posted 2026-12-18 12:04 ET · AI/ML
-- **Unanet** — [AI Builder Intern](https://go.vansh.nyc/26g)  
-  Remote | United States · posted 2026-12-18 12:03 ET · AI/ML
-- **Aggreko** — [Software Engineering Intern- Summer 2027](https://aggreko.wd3.myworkdayjobs.com/aggreko_careers_1/job/Glasgow/Software-Engineering-Intern--Summer-2027_JR22790)  
-  Glasgow · posted 2026-12-20 01:06 ET (first seen) · SWE
 
