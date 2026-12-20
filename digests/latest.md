@@ -1,11 +1,20 @@
-# Internship digest — Sun Dec 20, 04:00 PM ET
+# Internship digest — Sun Dec 20, 05:34 PM ET
 
-**1 new** since the last digest · 40 more from the past 12h still worth applying to.
+**4 new** since the last digest · 40 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 1 new
+## Group 3 · Smaller / lesser-known companies — 3 new
 
-- **Ascension** — [CT Technologist Intern](https://jobs.ascension.org/us/en/job/AHEAHUUS38739EXTERNALENUS/CT-Technologist-Intern?utm_source=zapply)  
-  Murfreesboro, TN · posted 2026-12-20 15:49 ET (first seen) · General
+- **Zeiss** — [Internship in Advanced Development of ZEISS Medical Technology (f/m/x)](https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Internship-in-Advanced-Development-of-ZEISS-Medical-Technology--f-m-x-_JR_1055913)  
+  Oberkochen · posted 2026-12-20 16:29 ET (first seen) · SWE
+- **Chicago Transit Authority** — [Transportation Planning Analytics Intern](https://go.vansh.nyc/26r)  
+  Chicago, IL · posted 2026-12-19 08:00 ET · SWE
+- **Indiana Department of Correction** — [Governor's Intern, Office of Data and Analytics](https://go.vansh.nyc/26s)  
+  United States · posted 2026-12-19 08:07 ET · SWE
+
+## Group 4 · Big-name non-tech companies with software teams — 1 new
+
+- **AbbVie** — [2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)](https://jobs.smartrecruiters.com/AbbVie/3743990017553036)  
+  North Chicago, IL, US · posted 2026-12-20 16:33 ET · G4 · SWE
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -59,8 +68,8 @@
   Hollywood CA · posted 2026-12-19 15:00 ET · SWE
 - **Unanet** — [AI Data Strategy Intern](https://go.vansh.nyc/26h)  
   Remote | United States · posted 2026-12-18 12:04 ET · AI/ML
-- **Unanet** — [AI Builder Intern](https://go.vansh.nyc/26g)  
-  Remote | United States · posted 2026-12-18 12:03 ET · AI/ML
+- **Ascension** — [CT Technologist Intern](https://jobs.ascension.org/us/en/job/AHEAHUUS38739EXTERNALENUS/CT-Technologist-Intern?utm_source=zapply)  
+  Murfreesboro, TN · posted 2026-12-20 15:49 ET (first seen) · General
 - **Chicago Transit Authority** — [Transit Data Analyst Intern](https://go.vansh.nyc/26l)  
   Chicago, IL · posted 2026-12-19 08:05 ET · General
 - **Chicago Transit Authority** — [Safety Computer Asset/Data Analysis Intern](https://go.vansh.nyc/26m)  
