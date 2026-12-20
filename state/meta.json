@@ -6244,25 +6244,25 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1797795103,
+"last_digest": 1797800411,
 "last_run": {
 "boards": 856,
-"duration_s": 201.8,
+"duration_s": 208.0,
 "errors": {
-"0": 29,
-"429": 257
+"0": 49,
+"429": 252
 },
 "excluded_citizen_only": 0,
-"failed": 286,
+"failed": 301,
 "immediate": 0,
-"interns": 3307,
-"jobs": 56424,
-"new_alerts": 1,
-"ok": 570,
-"ran_at": "2026-12-20 15:49 ET",
-"throttled": 286,
-"top_boards": 404,
-"top_ok": 376,
+"interns": 3242,
+"jobs": 56008,
+"new_alerts": 0,
+"ok": 555,
+"ran_at": "2026-12-20 16:00 ET",
+"throttled": 301,
+"top_boards": 403,
+"top_ok": 365,
 "tracked_intern_postings": 33140
 },
 "sigs": {

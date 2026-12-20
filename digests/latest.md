@@ -1,16 +1,17 @@
-# Internship digest — Sun Dec 20, 02:31 PM ET
+# Internship digest — Sun Dec 20, 04:00 PM ET
 
-**0 new** since the last digest · 41 more from the past 12h still worth applying to.
+**1 new** since the last digest · 40 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 3 · Smaller / lesser-known companies — 1 new
+
+- **Ascension** — [CT Technologist Intern](https://jobs.ascension.org/us/en/job/AHEAHUUS38739EXTERNALENUS/CT-Technologist-Intern?utm_source=zapply)  
+  Murfreesboro, TN · posted 2026-12-20 15:49 ET (first seen) · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
-- **Johnson & Johnson** — [Forward Deployed AI Engineering Fellow (Director)](https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/Forward-Deployed-Engineering-Fellow--Director-_R-117087-1)  
-  Titusville, New Jersey, United States of America · posted 2026-12-20 03:14 ET (first seen) · C+ · AI/ML · ❔ eligibility unverified
 - **AMETEK** — [Kent Electrical Engineering Intern Summer 2027 OH 44240](https://jobs.ametek.com/job/Kent-Electrical-Engineering-Intern-Summer-2027-OH-44240/1443124100/?utm_source=zapply)  
   Kent, US · posted 2026-12-20 05:58 ET (first seen) · C · EE/ECE
 - **AMETEK** — [Eighty Four Engineering Intern Eighty Four, PA PA 15330](https://jobs.ametek.com/job/Eighty-Four-Engineering-Intern-Eighty-Four%2C-PA-PA-15330/1443019200/?utm_source=zapply)  
