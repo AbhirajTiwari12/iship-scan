@@ -91046,5 +91046,24 @@
 "source": "oracle",
 "id": "or:fa-etyr-saasfaprod1:CX_2:4510",
 "_ts": 1797834202
+},
+{
+"role_title": "Summer Intern 2027, Drug Metabolism & Pharmacokinetics",
+"company": "Vertex Pharmaceuticals",
+"posted_at": "2026-12-21 02:58 ET (first seen)",
+"link": "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/San-Diego-CA/Summer-Intern-2027--Drug-Metabolism---Pharmacokinetics_REQ-31305-1",
+"detected_at": "2026-12-21 02:58 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "San Diego, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:vrtx:vertex_careers:REQ-31305",
+"_ts": 1797839930
 }
 ]

@@ -5887,7 +5887,7 @@
 "greenhouse:abnormalsecurity": 68,
 "greenhouse:amca": 62,
 "greenhouse:apolloio": 78,
-"greenhouse:auctane": 74,
+"greenhouse:auctane": 75,
 "greenhouse:breezecash": 10,
 "greenhouse:cribl": 63,
 "greenhouse:defenseunicorns": 11,
@@ -6242,23 +6242,23 @@
 "last_digest": 1797822240,
 "last_run": {
 "boards": 861,
-"duration_s": 200.9,
+"duration_s": 185.6,
 "errors": {
-"0": 54,
-"429": 279
+"0": 39,
+"429": 275
 },
 "excluded_citizen_only": 0,
-"failed": 333,
+"failed": 314,
 "immediate": 0,
-"interns": 2918,
-"jobs": 54874,
-"new_alerts": 0,
-"ok": 528,
-"ran_at": "2026-12-21 02:46 ET",
-"throttled": 333,
+"interns": 2956,
+"jobs": 55572,
+"new_alerts": 1,
+"ok": 547,
+"ran_at": "2026-12-21 02:58 ET",
+"throttled": 314,
 "top_boards": 403,
-"top_ok": 353,
-"tracked_intern_postings": 33230
+"top_ok": 363,
+"tracked_intern_postings": 33233
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12872,6 +12872,7 @@
 "vertex pharmaceuticals|biometrics evidence real world": 1796669241,
 "vertex pharmaceuticals|characterization physical structural": 1797443935,
 "vertex pharmaceuticals|chemistry medicinal": 1797444977,
+"vertex pharmaceuticals|drug metabolism pharmacokinetics": 1797839930,
 "vertex pharmaceuticals|engagement patient site": 1796741353,
 "vertex pharmaceuticals|epidemiology": 1796742749,
 "vertex pharmaceuticals|programming statistical": 1797533133,
@@ -13213,5 +13214,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1752
+"sweep_n": 1753
 }
