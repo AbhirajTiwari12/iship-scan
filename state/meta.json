@@ -6291,23 +6291,23 @@
 "last_digest": 1797892231,
 "last_run": {
 "boards": 864,
-"duration_s": 199.5,
+"duration_s": 211.7,
 "errors": {
-"0": 63,
-"429": 267
+"0": 60,
+"429": 270
 },
 "excluded_citizen_only": 0,
 "failed": 330,
-"immediate": 1,
-"interns": 2779,
-"jobs": 54518,
-"new_alerts": 1,
+"immediate": 2,
+"interns": 2808,
+"jobs": 54812,
+"new_alerts": 2,
 "ok": 534,
-"ran_at": "2026-12-21 18:27 ET",
+"ran_at": "2026-12-21 18:30 ET",
 "throttled": 330,
 "top_boards": 405,
-"top_ok": 353,
-"tracked_intern_postings": 33957
+"top_ok": 359,
+"tracked_intern_postings": 33959
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6965,6 +6965,7 @@
 "asml|engineer inspection metrology process qc": 1797619347,
 "asml|engineer manufacturing": 1796959701,
 "asml|engineer mechanical": 1797602634,
+"asml|engineer mechanical optical production": 1797895837,
 "asml|engineer mechatronics": 1796851776,
 "asml|engineer operations proto": 1796748089,
 "asml|engineer optical": 1797614773,
@@ -13096,6 +13097,7 @@
 "verizon|consumer engineering group marketing technology verizon": 1796144753,
 "verizon|consumer experience gen group next rep verizon": 1796144753,
 "verkada|design engineer mechanical product": 1797615343,
+"verkada|engineer hardware": 1797895837,
 "versiti|cyber is security student": 1797529266,
 "vertex pharmaceuticals|analytical control development drug strategy substance": 1797624631,
 "vertex pharmaceuticals|analytics human people research resources": 1796155721,

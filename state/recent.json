@@ -90647,5 +90647,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/",
 "_ts": 1797895633
+},
+{
+"role_title": "Hardware Engineer (Summer Co-Op 2027)",
+"company": "Verkada",
+"posted_at": "2026-12-21 18:28 ET",
+"link": "https://job-boards.greenhouse.io/verkada/jobs/5331186007",
+"detected_at": "2026-12-21 18:30 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Hardware/Chips",
+"location": "San Mateo, CA United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 98,
+"source": "greenhouse",
+"id": "gh:verkada:5331186007",
+"_ts": 1797895837
+},
+{
+"role_title": "Internship -  Production Engineer (Optical/Mechanical)",
+"company": "ASML",
+"posted_at": "2026-12-21 18:30 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship----Production-Engineer--Optical-Mechanical-_J-00359993",
+"detected_at": "2026-12-21 18:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "Wilton, CT, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00359993",
+"_ts": 1797895837
 }
 ]
