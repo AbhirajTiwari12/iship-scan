@@ -5880,7 +5880,7 @@
 "ashby:dittoai": 14,
 "ashby:lendable": 54,
 "ashby:limble": 73,
-"ashby:oligo": 21,
+"ashby:oligo": 22,
 "ashby:parabola-io": 54,
 "ashby:the-robotics-company": 75,
 "greenhouse:60decibelsinc": 30,
@@ -5900,7 +5900,7 @@
 "greenhouse:shein": 79,
 "greenhouse:speechmatics": 23,
 "greenhouse:udemy": 300,
-"greenhouse:xai": 314,
+"greenhouse:xai": 315,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6241,25 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797859968,
 "last_run": {
-"boards": 4862,
-"duration_s": 507.6,
+"boards": 4667,
+"duration_s": 316.8,
 "errors": {
-"0": 54,
+"0": 53,
 "404": 2,
-"429": 1052
+"429": 869
 },
 "excluded_citizen_only": 0,
-"failed": 1108,
+"failed": 924,
 "immediate": 0,
-"interns": 6921,
-"jobs": 176649,
-"new_alerts": 2,
-"ok": 3754,
-"ran_at": "2026-12-21 09:28 ET",
-"throttled": 1106,
+"interns": 6950,
+"jobs": 178227,
+"new_alerts": 3,
+"ok": 3743,
+"ran_at": "2026-12-21 09:36 ET",
+"throttled": 922,
 "top_boards": 404,
-"top_ok": 344,
-"tracked_intern_postings": 33373
+"top_ok": 346,
+"tracked_intern_postings": 33378
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10381,6 +10381,8 @@
 "morningstar|design": 1796151949,
 "morningstar|design link partner": 1796156563,
 "moss and associates|conversion ii safety technician": 1796154318,
+"motional|behaviors engineering phd research": 1797863816,
+"motional|data engineering foundry infrastructure ms phd": 1797863816,
 "motorola solutions|ai edge engineer": 1796861099,
 "motorola solutions|ai edge engineering": 1796857091,
 "motorola solutions|analyst program soc": 1796161077,
@@ -12973,7 +12975,7 @@
 "walmart|apd automation corporate engineer": 1796920516,
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1797000433,
-"walmart|grad pharmacy pre wm": 1797730892,
+"walmart|grad pharmacy pre wm": 1797863816,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
 "walt disney|audio design disney entertainment live systems": 1797437987,
@@ -13230,5 +13232,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1780
+"sweep_n": 1781
 }
