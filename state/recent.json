@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern",
-"company": "JBT Marel",
-"posted_at": "2026-12-06 21:34 ET (first seen)",
-"link": "https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/CN---Kunshan/Intern_23565",
-"detected_at": "2026-12-06 21:34 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "CN - Kunshan",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "workday",
-"id": "wd:jbtm:jbt_marel_career_site:23565",
-"_ts": 1796610856
-},
-{
 "role_title": "Engine Diagnostics Analytics and Data Engineer – Intern Summer 2027 - Onsite/Remote",
 "company": "RTX",
 "posted_at": "2026-12-07",
@@ -91103,5 +91084,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000168058164",
 "_ts": 1797816126
+},
+{
+"role_title": "Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite)",
+"company": "RTX",
+"posted_at": "2026-12-20 21:41 ET (first seen)",
+"link": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619?utm_source=zapply",
+"detected_at": "2026-12-20 21:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "MA-CAMBRIDGE-BBN05",
+"dc_area": "",
+"eligibility": "OK",
+"level": "MS",
+"score": 78,
+"source": "feed:zapply",
+"id": "fd:zapply:-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619",
+"_ts": 1797820918
 }
 ]
