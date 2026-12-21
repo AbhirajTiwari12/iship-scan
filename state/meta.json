@@ -5923,7 +5923,7 @@
 "ashby:bridger": 18,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 292,
 "ashby:context": 56,
-"ashby:corvus-robotics": 15,
+"ashby:corvus-robotics": 16,
 "ashby:cursor": 314,
 "ashby:dittoai": 18,
 "ashby:lendable": 58,
@@ -5932,7 +5932,7 @@
 "ashby:parabola-io": 54,
 "ashby:the-robotics-company": 75,
 "greenhouse:60decibelsinc": 30,
-"greenhouse:abnormalsecurity": 69,
+"greenhouse:abnormalsecurity": 70,
 "greenhouse:amca": 62,
 "greenhouse:apolloio": 78,
 "greenhouse:auctane": 75,
@@ -5941,7 +5941,7 @@
 "greenhouse:defenseunicorns": 11,
 "greenhouse:drivewealth": 50,
 "greenhouse:hankooktireamericacorp": 72,
-"greenhouse:interwellhealth": 11,
+"greenhouse:interwellhealth": 12,
 "greenhouse:layerzerolabs": 24,
 "greenhouse:lucidbots": 60,
 "greenhouse:qgenda": 53,
@@ -6289,24 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797881471,
 "last_run": {
-"boards": 865,
-"duration_s": 191.7,
+"boards": 4720,
+"duration_s": 413.5,
 "errors": {
-"0": 310,
-"429": 40
+"0": 21,
+"404": 3,
+"429": 828
 },
 "excluded_citizen_only": 0,
-"failed": 350,
-"immediate": 0,
-"interns": 2051,
-"jobs": 52441,
-"new_alerts": 0,
-"ok": 515,
-"ran_at": "2026-12-21 15:16 ET",
-"throttled": 350,
+"failed": 852,
+"immediate": 1,
+"interns": 7113,
+"jobs": 181854,
+"new_alerts": 3,
+"ok": 3868,
+"ran_at": "2026-12-21 15:20 ET",
+"throttled": 849,
 "top_boards": 406,
-"top_ok": 379,
-"tracked_intern_postings": 33751
+"top_ok": 386,
+"tracked_intern_postings": 33760
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9058,6 +9059,7 @@
 "henry ford health|alliance analytics college data health hybrid mi plan troy": 1797880332,
 "henry ford health|alliance college health hybrid mi operations plan product troy": 1797880332,
 "henry ford health|analytics college data": 1797883832,
+"henry ford health|analytics data": 1797884426,
 "here technologies|ai physical research": 1797271856,
 "hermeus|avionics engineering manufacturing": 1796926177,
 "heron power|connected engineer software systems": 1797293276,
@@ -9733,6 +9735,7 @@
 "koch industries|digital molex": 1796180967,
 "koch industries|engineer software": 1797163981,
 "koch|data engineering": 1797547916,
+"kodiak robotics|application general hardware internships": 1797884426,
 "komatsu|data science": 1796987248,
 "komatsu|hardware": 1796987248,
 "komatsu|robotics": 1796987248,
@@ -11923,7 +11926,7 @@
 "sanofi|quality systems": 1796976251,
 "santander|analyst markets program sales trading": 1796065580,
 "santander|analytics data": 1797672264,
-"santander|development model risk": 1797883832,
+"santander|development model risk": 1797884426,
 "santander|digital management product": 1797877387,
 "santander|digital management product transformation": 1797672264,
 "santander|management risk technology": 1797562366,
@@ -13391,5 +13394,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1804
+"sweep_n": 1805
 }
