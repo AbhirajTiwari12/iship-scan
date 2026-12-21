@@ -6242,23 +6242,23 @@
 "last_digest": 1797876034,
 "last_run": {
 "boards": 861,
-"duration_s": 210.7,
+"duration_s": 194.5,
 "errors": {
 "0": 45,
-"429": 284
+"429": 283
 },
 "excluded_citizen_only": 0,
-"failed": 329,
-"immediate": 1,
-"interns": 2808,
-"jobs": 54648,
-"new_alerts": 1,
-"ok": 532,
-"ran_at": "2026-12-21 13:00 ET",
-"throttled": 329,
+"failed": 328,
+"immediate": 2,
+"interns": 2887,
+"jobs": 54750,
+"new_alerts": 2,
+"ok": 533,
+"ran_at": "2026-12-21 13:04 ET",
+"throttled": 328,
 "top_boards": 403,
-"top_ok": 361,
-"tracked_intern_postings": 33542
+"top_ok": 358,
+"tracked_intern_postings": 33547
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11593,8 +11593,8 @@
 "royal bank of canada|12 8 developer months operations opportunities software student technology": 1797225872,
 "royal bank of canada|4 8 automation engineering months operations opportunities quality student technology": 1797433984,
 "royal bank of canada|4 8 borealis engineer learning machine months opportunities rbc software student": 1797225872,
-"royal bank of canada|4 aml fiu grm months": 1797872265,
-"royal bank of canada|4 aml grm investigator months": 1797874031,
+"royal bank of canada|4 aml fiu grm months": 1797876252,
+"royal bank of canada|4 aml grm investigator months": 1797876252,
 "royal bank of canada|4 analyst capital coo group markets months": 1797264624,
 "royal bank of canada|4 associate months operations opportunities student technology": 1797871411,
 "royal bank of canada|4 business months operations opportunities student support technology": 1797225872,
