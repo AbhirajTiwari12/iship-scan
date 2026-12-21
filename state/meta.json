@@ -5877,7 +5877,7 @@
 "ashby:context": 52,
 "ashby:corvus-robotics": 14,
 "ashby:cursor": 314,
-"ashby:dittoai": 16,
+"ashby:dittoai": 17,
 "ashby:lendable": 58,
 "ashby:limble": 73,
 "ashby:oligo": 23,
@@ -6241,24 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797876034,
 "last_run": {
-"boards": 861,
-"duration_s": 211.7,
+"boards": 4866,
+"duration_s": 481.4,
 "errors": {
-"0": 65,
-"429": 287
+"0": 50,
+"404": 1,
+"429": 982
 },
 "excluded_citizen_only": 0,
-"failed": 352,
+"failed": 1033,
 "immediate": 1,
-"interns": 2746,
-"jobs": 53761,
-"new_alerts": 2,
-"ok": 509,
-"ran_at": "2026-12-21 13:40 ET",
-"throttled": 352,
+"interns": 7069,
+"jobs": 179292,
+"new_alerts": 6,
+"ok": 3833,
+"ran_at": "2026-12-21 13:44 ET",
+"throttled": 1032,
 "top_boards": 403,
-"top_ok": 337,
-"tracked_intern_postings": 33583
+"top_ok": 358,
+"tracked_intern_postings": 33590
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6452,6 +6453,7 @@
 "air liquide|engineer junior": 1797870599,
 "air space intelligence|27 engineer software": 1797369090,
 "air space intelligence|engineer software": 1797365090,
+"airbnb|data guest host phd science": 1797878649,
 "airbus|": 1797319332,
 "airbus|1 a350 discover i line production s19 support": 1796042179,
 "airbus|27 airframe master": 1796048058,
@@ -7150,6 +7152,7 @@
 "bayesianhealth|data science": 1796867566,
 "bcm one|ai automation": 1796081814,
 "bdo canada|administration brandon or": 1796409284,
+"bdo canada|assurance locations multiple or": 1797878649,
 "bdo canada|cornwall fr i or": 1796417967,
 "bdo canada|fr i or": 1796417967,
 "becklar|design web": 1797529266,
@@ -10114,6 +10117,8 @@
 "maysteel|cad design": 1796202102,
 "mbda|6 apprenticeship degree engineering level software": 1796737092,
 "mbda|engineer placement software undergraduate": 1796217902,
+"mcgill university|302 assistant comp computer course school science undergraduate": 1797878649,
+"mcgill university|317 assistant e f f26 graduate math student": 1797878649,
 "mcgill university|assistant c development it web": 1797040666,
 "mcgough construction|data science": 1796507293,
 "mckesson|design qa system": 1796931055,
@@ -10289,6 +10294,7 @@
 "microsoft|ai efficient research": 1797440872,
 "microsoft|ai engineer llm ml opportunities redmond software students university": 1796112596,
 "microsoft|ai gpu inference optimization research": 1797359551,
+"microsoft|ai interaction learning msr research": 1797878649,
 "microsoft|applied locations multiple opportunities phd science": 1797535097,
 "microsoft|applied opportunities phd science turing": 1796177219,
 "microsoft|applied opportunities scientist turing": 1796177219,
@@ -11530,6 +11536,7 @@
 "roche|campus english portuguese program spanish trilingual university": 1796661864,
 "roche|catalysts data digital": 1797529266,
 "roche|chapter network rds sequencing software": 1796838576,
+"roche|chemistry reagent technologies": 1797878649,
 "roche|computational csi definition diagnostic informatics lab pathology product rds roche science solution": 1796292100,
 "roche|computational csi diagnostic informatics lab pathology rds roche science solution": 1796439664,
 "roche|computational informatics lab pathology science solution": 1796483261,
@@ -13297,5 +13304,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1797
+"sweep_n": 1798
 }
