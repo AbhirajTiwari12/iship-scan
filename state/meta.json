@@ -5873,7 +5873,7 @@
 "fails": {
 "ashby:ai-bio": 13,
 "ashby:bridger": 18,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 279,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 280,
 "ashby:context": 52,
 "ashby:corvus-robotics": 14,
 "ashby:cursor": 314,
@@ -6241,25 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797876034,
 "last_run": {
-"boards": 4670,
-"duration_s": 357.8,
+"boards": 862,
+"duration_s": 196.3,
 "errors": {
-"0": 55,
+"0": 37,
 "404": 1,
-"429": 892
+"429": 286
 },
 "excluded_citizen_only": 0,
-"failed": 948,
-"immediate": 5,
-"interns": 6954,
-"jobs": 177451,
-"new_alerts": 7,
-"ok": 3722,
-"ran_at": "2026-12-21 13:52 ET",
-"throttled": 947,
+"failed": 324,
+"immediate": 1,
+"interns": 2831,
+"jobs": 54747,
+"new_alerts": 1,
+"ok": 538,
+"ran_at": "2026-12-21 14:02 ET",
+"throttled": 323,
 "top_boards": 403,
-"top_ok": 348,
-"tracked_intern_postings": 33599
+"top_ok": 363,
+"tracked_intern_postings": 33601
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7202,6 +7202,7 @@
 "bge|fort public works worth": 1797619692,
 "bge|fort survey worth": 1797620516,
 "bge|frisco transportation": 1797622014,
+"bge|houston hydraulics hydrology": 1797879732,
 "bge|houston public works": 1797872265,
 "bge|houston roadway transportation": 1797878215,
 "bge|houston survey": 1797874359,
