@@ -6241,25 +6241,24 @@
 "fails_v": 2,
 "last_digest": 1797876034,
 "last_run": {
-"boards": 4866,
-"duration_s": 327.9,
+"boards": 861,
+"duration_s": 186.6,
 "errors": {
-"0": 44,
-"404": 1,
-"429": 1021
+"0": 47,
+"429": 280
 },
 "excluded_citizen_only": 0,
-"failed": 1066,
+"failed": 327,
 "immediate": 1,
-"interns": 7053,
-"jobs": 179873,
-"new_alerts": 2,
-"ok": 3800,
-"ran_at": "2026-12-21 13:14 ET",
-"throttled": 1065,
+"interns": 2785,
+"jobs": 54710,
+"new_alerts": 1,
+"ok": 534,
+"ran_at": "2026-12-21 13:19 ET",
+"throttled": 327,
 "top_boards": 403,
-"top_ok": 360,
-"tracked_intern_postings": 33557
+"top_ok": 361,
+"tracked_intern_postings": 33559
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7194,6 +7193,7 @@
 "bge|development frisco land site": 1797624399,
 "bge|development land nashville site": 1797536077,
 "bge|development land raleigh site": 1797538005,
+"bge|engineering houston structural transportation": 1797877182,
 "bge|fort public works worth": 1797619692,
 "bge|fort survey worth": 1797620516,
 "bge|frisco transportation": 1797622014,

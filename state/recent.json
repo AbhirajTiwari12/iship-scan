@@ -88557,5 +88557,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:s/job/Rockrimmon-Colorado-Springs-CO/New-Product-Introduction-Engineering-Intern_REQ-15881",
 "_ts": 1797876849
+},
+{
+"role_title": "HOUSTON - Structural Engineering - Transportation, Internship",
+"company": "BGE",
+"posted_at": "2026-12-21 13:19 ET",
+"link": "https://job-boards.greenhouse.io/bgeinccampus/jobs/5517372008",
+"detected_at": "2026-12-21 13:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "10777 Westheimer Road, Suite 400, Houston, Texas 77042",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "greenhouse",
+"id": "gh:bgeinccampus:5517372008",
+"_ts": 1797877182
 }
 ]
