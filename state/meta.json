@@ -5350,6 +5350,7 @@
 "workday:ptc|wd1|ptc": 1795995225,
 "workday:publicpartnerships|wd1|ppl": 1795999879,
 "workday:pultegroup|wd1|PGI": 1795995225,
+"workday:puma|wd502|jobs_at_puma": 1797882622,
 "workday:pureinsurance|wd5|pure": 1795995225,
 "workday:pvh|wd1|PVH_Careers": 1795999879,
 "workday:pwc|wd3|Global_Campus_Careers": 1795995225,
@@ -5920,13 +5921,13 @@
 "fails": {
 "ashby:ai-bio": 13,
 "ashby:bridger": 18,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 290,
-"ashby:context": 55,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 291,
+"ashby:context": 56,
 "ashby:corvus-robotics": 14,
 "ashby:cursor": 314,
 "ashby:dittoai": 18,
 "ashby:lendable": 58,
-"ashby:limble": 76,
+"ashby:limble": 77,
 "ashby:oligo": 23,
 "ashby:parabola-io": 54,
 "ashby:the-robotics-company": 75,
@@ -6288,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797881471,
 "last_run": {
-"boards": 4923,
-"duration_s": 524.4,
+"boards": 4726,
+"duration_s": 392.8,
 "errors": {
-"0": 34,
+"0": 25,
 "404": 3,
-"429": 1073
+"429": 844
 },
 "excluded_citizen_only": 0,
-"failed": 1110,
-"immediate": 0,
-"interns": 7151,
-"jobs": 180829,
-"new_alerts": 0,
-"ok": 3813,
-"ran_at": "2026-12-21 14:41 ET",
-"throttled": 1107,
+"failed": 872,
+"immediate": 1,
+"interns": 7229,
+"jobs": 182489,
+"new_alerts": 3,
+"ok": 3854,
+"ran_at": "2026-12-21 14:50 ET",
+"throttled": 869,
 "top_boards": 405,
-"top_ok": 376,
-"tracked_intern_postings": 33705
+"top_ok": 390,
+"tracked_intern_postings": 33715
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8133,6 +8134,7 @@
 "csl|data engineering": 1797379563,
 "cummings electrical|services social": 1797263446,
 "cummins|chemical positions systems": 1796915601,
+"curtiss wright|": 1797882622,
 "curtiss wright|engineer systems": 1796169894,
 "curtiss wright|engineering mechanical": 1796327996,
 "curtiss wright|engineering systems": 1796140004,
@@ -8180,6 +8182,7 @@
 "danaher|computer systems validation": 1797275209,
 "danaher|d process r research": 1796693761,
 "danaher|engineer hardware": 1796888256,
+"danaher|engineering hardware": 1797882622,
 "danaher|management product": 1796933095,
 "dartmouth health|dartmouth hitchcock programs undergraduate": 1797342819,
 "datadog|phd research science": 1796052261,
@@ -8313,6 +8316,7 @@
 "electric power engineers|cybersecurity": 1796397156,
 "element biosciences|ai": 1797602634,
 "element biosciences|automation software test": 1797631452,
+"element biosciences|development software": 1797882622,
 "elementbiosciences|ai": 1797697773,
 "elevance health companies|behavioral health management product": 1796507293,
 "elevance health|analytics clinical graduate": 1796832070,
@@ -13372,5 +13376,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1802
+"sweep_n": 1803
 }
