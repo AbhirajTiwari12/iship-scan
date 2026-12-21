@@ -90286,5 +90286,43 @@
 "source": "greenhouse",
 "id": "gh:oscar:8484120",
 "_ts": 1797865948
+},
+{
+"role_title": "Data Science Intern",
+"company": "Applied Research Associates",
+"posted_at": "2026-12-21 10:08 ET",
+"link": "https://go.vansh.nyc/26D",
+"detected_at": "2026-12-21 10:19 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "AI/ML",
+"location": "Alexandria, VA",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "feed:vansh",
+"id": "fd:vansh:08d3baae-e7d4-42ec-9e70-c29a240534a6",
+"_ts": 1797866349
+},
+{
+"role_title": "Business Transformation Intern (UAE National)",
+"company": "Parsons",
+"posted_at": "2026-12-21 10:19 ET (first seen)",
+"link": "https://parsons.wd5.myworkdayjobs.com/search/job/AE---Dubai/Business-Transformation-Intern--UAE-National-_R189763",
+"detected_at": "2026-12-21 10:19 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "General",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 55,
+"source": "workday",
+"id": "wd:parsons:search:AE - Dubai",
+"_ts": 1797866349
 }
 ]

@@ -6241,23 +6241,23 @@
 "last_digest": 1797865455,
 "last_run": {
 "boards": 860,
-"duration_s": 188.6,
+"duration_s": 203.3,
 "errors": {
-"0": 33,
-"429": 267
+"0": 61,
+"429": 270
 },
 "excluded_citizen_only": 0,
-"failed": 300,
-"immediate": 1,
-"interns": 2978,
-"jobs": 55731,
-"new_alerts": 1,
-"ok": 560,
-"ran_at": "2026-12-21 10:12 ET",
-"throttled": 300,
+"failed": 331,
+"immediate": 0,
+"interns": 2867,
+"jobs": 54619,
+"new_alerts": 2,
+"ok": 529,
+"ran_at": "2026-12-21 10:19 ET",
+"throttled": 331,
 "top_boards": 403,
-"top_ok": 373,
-"tracked_intern_postings": 33397
+"top_ok": 347,
+"tracked_intern_postings": 33399
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6772,6 +6772,7 @@
 "applied materials|engineer quantum technology": 1796180777,
 "applied materials|engineering optics systems": 1796429146,
 "applied materials|line management product": 1796437931,
+"applied research associates|data science": 1797866349,
 "applied visions and software design solutions|embedded engineering systems": 1797697773,
 "apply for the software engineer intern job|engineer job software": 1797049694,
 "aptiv|engineering": 1796089444,
@@ -10888,7 +10889,7 @@
 "panera bread|it program support": 1796437271,
 "paradigm design|architectural": 1796867566,
 "parsons|": 1797262665,
-"parsons|business national transformation uae": 1797864137,
+"parsons|business national transformation uae": 1797866349,
 "parsons|computer engineer": 1797291452,
 "parsons|computer engineering": 1796424156,
 "parsons|computer robotics vision": 1796149252,
