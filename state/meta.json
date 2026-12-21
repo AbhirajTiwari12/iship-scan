@@ -6242,24 +6242,23 @@
 "last_digest": 1797871009,
 "last_run": {
 "boards": 861,
-"duration_s": 213.6,
+"duration_s": 197.3,
 "errors": {
-"0": 50,
-"403": 1,
-"429": 277
+"0": 45,
+"429": 268
 },
 "excluded_citizen_only": 0,
-"failed": 328,
-"immediate": 0,
-"interns": 2779,
-"jobs": 54610,
+"failed": 313,
+"immediate": 1,
+"interns": 2861,
+"jobs": 55166,
 "new_alerts": 1,
-"ok": 533,
-"ran_at": "2026-12-21 12:11 ET",
-"throttled": 327,
+"ok": 548,
+"ran_at": "2026-12-21 12:15 ET",
+"throttled": 313,
 "top_boards": 403,
-"top_ok": 359,
-"tracked_intern_postings": 33508
+"top_ok": 369,
+"tracked_intern_postings": 33509
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7181,6 +7180,7 @@
 "betanxt|engineering product": 1795999879,
 "betanxt|management product": 1795999879,
 "beumer|engineer mechanical": 1796412796,
+"bge|architecture houston landscape planning": 1797873336,
 "bge|atlanta development land site": 1797514727,
 "bge|austin development land north site": 1797536702,
 "bge|austin north public works": 1797536904,
