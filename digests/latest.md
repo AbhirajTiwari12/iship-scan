@@ -1,8 +1,30 @@
-# Internship digest — Sun Dec 20, 05:34 PM ET
+# Internship digest — Sun Dec 20, 07:33 PM ET
 
-**4 new** since the last digest · 40 more from the past 12h still worth applying to.
+**8 new** since the last digest · 42 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 3 new
+## Group 3 · Smaller / lesser-known companies — 8 new
+
+- **Allegion** — [Summer Intern -- Product Assurance Test Engineer](https://allegion.wd5.myworkdayjobs.com/careers/job/Farmington-CT/Summer-Intern----Product-Assurance-Test-Engineer_JR38645-1)  
+  Farmington, CT · posted 2026-12-20 18:24 ET (first seen) · Hardware/Chips
+- **Hewlett Packard (HP)** — [Software and Engineering Intern Roles - Imaging and Print](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142)  
+  Corvallis, Oregon, United States · posted 2026-12-20 18:24 ET (first seen) · SWE
+- **Blue Cross and Blue Shield of North Carolina** — [February 2027 SkillBridge Intern (Military Engagement Advisor) *Open to Active Duty US Military Only*](https://bcbsnc.wd5.myworkdayjobs.com/bcbsnc/job/Remote/XMLNAME-2026-SkillBridge-Intern--Open-to-Active-Duty-US-Military-Only----US-Remote-_RQ0017856)  
+  Remote · posted 2026-12-20 18:24 ET (first seen) · General
+- **Globus Medical** — [Intern](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Intern_JR108118)  
+  Audubon, PA · posted 2026-12-20 18:24 ET (first seen) · General
+- **First Quality** — [Instructional Designer Intern](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-McElhattan/Instructional-Designer-Intern_R12439)  
+  US PA McElhattan | US PA Lewistown · posted 2026-12-20 18:24 ET (first seen) · General · ❔ eligibility unverified
+- **Allegion** — [Summer Intern – Mechanical Engineer – Indianapolis, IN](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-2)  
+  Indianapolis, IN - Hague Rd · posted 2026-12-20 18:24 ET (first seen) · Other Eng
+- **City Utilities of Springfield** — [Natural Gas & Water Engineer Intern](https://cityutilities.wd5.myworkdayjobs.com/Careers/job/Springfield-MO/Natural-Gas---Water-Engineer-Intern_R26_501)  
+  Springfield, MO · posted 2026-12-20 18:24 ET (first seen) · Other Eng
+- **Globus Medical** — [Project Engineer Co-Op](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Pennsylvania---Collegeville/Project-Engineer-Co-Op_JR108130)  
+  2 Locations | Audubon, PA · posted 2026-12-20 18:24 ET (first seen) · Other Eng
+
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 3 · Smaller / lesser-known companies
 
 - **Zeiss** — [Internship in Advanced Development of ZEISS Medical Technology (f/m/x)](https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Internship-in-Advanced-Development-of-ZEISS-Medical-Technology--f-m-x-_JR_1055913)  
   Oberkochen · posted 2026-12-20 16:29 ET (first seen) · SWE
@@ -10,24 +32,6 @@
   Chicago, IL · posted 2026-12-19 08:00 ET · SWE
 - **Indiana Department of Correction** — [Governor's Intern, Office of Data and Analytics](https://go.vansh.nyc/26s)  
   United States · posted 2026-12-19 08:07 ET · SWE
-
-## Group 4 · Big-name non-tech companies with software teams — 1 new
-
-- **AbbVie** — [2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)](https://jobs.smartrecruiters.com/AbbVie/3743990017553036)  
-  North Chicago, IL, US · posted 2026-12-20 16:33 ET · G4 · SWE
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 1 · Prestigious / high-signal (B to C)
-
-- **AMETEK** — [Kent Electrical Engineering Intern Summer 2027 OH 44240](https://jobs.ametek.com/job/Kent-Electrical-Engineering-Intern-Summer-2027-OH-44240/1443124100/?utm_source=zapply)  
-  Kent, US · posted 2026-12-20 05:58 ET (first seen) · C · EE/ECE
-- **AMETEK** — [Eighty Four Engineering Intern Eighty Four, PA PA 15330](https://jobs.ametek.com/job/Eighty-Four-Engineering-Intern-Eighty-Four%2C-PA-PA-15330/1443019200/?utm_source=zapply)  
-  Eighty Four, US · posted 2026-12-20 05:58 ET (first seen) · C · Other Eng
-
-### Group 3 · Smaller / lesser-known companies
-
 - **Chicago Transit Authority** — [Project and Data Analytics Intern](https://go.vansh.nyc/26o)  
   Chicago, IL · posted 2026-12-19 16:09 ET · SWE
 - **Indiana Department of Correction** — [Governor's Summer Intern - IDOH - Office of Data and Analytics](https://www.dreamworkhq.com/job/adc292a5-db7c-4a9d-9954-51abc4373389?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -102,6 +106,9 @@
   Chicago, IL · posted 2026-12-19 19:31 ET · General
 - **NatWest Group** — [ET India HeadStart Interns 2027](https://rbs.wd3.myworkdayjobs.com/rbs/job/Gurugram/ET-India-HeadStart-Interns-2027_R-00289722)  
   3 Locations · posted 2026-12-20 12:05 ET (first seen) · General · ❔ eligibility unverified
-- **Saint-Gobain** — [Manufacturing Data & Business Intelligence Intern](https://www.dreamworkhq.com/job/8ed90a48-e030-4f76-97b3-159fc864435a?utm_source=github&utm_campaign=gh-tech-internships)  
-  New York · posted 2026-12-19 21:43 ET · Other Eng
+
+### Group 4 · Big-name non-tech companies with software teams
+
+- **AbbVie** — [2027 Business Technology Solutions Intern - Data & Software Engineering (Undergraduate)](https://jobs.smartrecruiters.com/AbbVie/3743990017553036)  
+  North Chicago, IL, US · posted 2026-12-20 16:33 ET · G4 · SWE
 
