@@ -6242,23 +6242,23 @@
 "last_digest": 1797871009,
 "last_run": {
 "boards": 860,
-"duration_s": 199.0,
+"duration_s": 201.7,
 "errors": {
-"0": 65,
-"429": 263
+"0": 40,
+"429": 260
 },
-"excluded_citizen_only": 1,
-"failed": 328,
-"immediate": 0,
-"interns": 2841,
-"jobs": 54693,
+"excluded_citizen_only": 0,
+"failed": 300,
+"immediate": 1,
+"interns": 2942,
+"jobs": 55664,
 "new_alerts": 1,
-"ok": 532,
-"ran_at": "2026-12-21 11:36 ET",
-"throttled": 328,
+"ok": 560,
+"ran_at": "2026-12-21 11:43 ET",
+"throttled": 300,
 "top_boards": 403,
-"top_ok": 349,
-"tracked_intern_postings": 33475
+"top_ok": 368,
+"tracked_intern_postings": 33484
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11578,7 +11578,7 @@
 "royal bank of canada|4 8 automation engineering months operations opportunities quality student technology": 1797433984,
 "royal bank of canada|4 8 borealis engineer learning machine months opportunities rbc software student": 1797225872,
 "royal bank of canada|4 analyst capital coo group markets months": 1797264624,
-"royal bank of canada|4 associate months operations opportunities student technology": 1797870599,
+"royal bank of canada|4 associate months operations opportunities student technology": 1797871411,
 "royal bank of canada|4 business months operations opportunities student support technology": 1797225872,
 "royal bank of canada|4 capital developer halifax markets months opportunities qts software student": 1797469123,
 "royal bank of canada|advisor banking client greater personal region student vancouver": 1797447370,
