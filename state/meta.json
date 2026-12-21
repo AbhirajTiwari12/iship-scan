@@ -5918,13 +5918,13 @@
 "fails": {
 "ashby:ai-bio": 13,
 "ashby:bridger": 18,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 284,
-"ashby:context": 53,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 285,
+"ashby:context": 54,
 "ashby:corvus-robotics": 14,
 "ashby:cursor": 314,
 "ashby:dittoai": 18,
 "ashby:lendable": 58,
-"ashby:limble": 74,
+"ashby:limble": 75,
 "ashby:oligo": 23,
 "ashby:parabola-io": 54,
 "ashby:the-robotics-company": 75,
@@ -6286,25 +6286,25 @@
 "fails_v": 2,
 "last_digest": 1797876034,
 "last_run": {
-"boards": 865,
-"duration_s": 208.2,
+"boards": 4726,
+"duration_s": 396.1,
 "errors": {
-"0": 59,
-"404": 1,
-"429": 269
+"0": 27,
+"404": 3,
+"429": 863
 },
 "excluded_citizen_only": 0,
-"failed": 329,
+"failed": 893,
 "immediate": 0,
-"interns": 2813,
-"jobs": 54610,
-"new_alerts": 1,
-"ok": 536,
-"ran_at": "2026-12-21 14:17 ET",
-"throttled": 328,
+"interns": 7149,
+"jobs": 181585,
+"new_alerts": 3,
+"ok": 3833,
+"ran_at": "2026-12-21 14:21 ET",
+"throttled": 890,
 "top_boards": 405,
-"top_ok": 355,
-"tracked_intern_postings": 33676
+"top_ok": 384,
+"tracked_intern_postings": 33689
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10072,6 +10072,7 @@
 "marmon|acs engineering": 1796408163,
 "marmon|ai data development services": 1796742324,
 "marmon|analytics business data science": 1796586270,
+"marmon|category manager": 1797880873,
 "marmon|control inventory management material": 1796742324,
 "marmon|data engineering": 1797578469,
 "marmon|data erp reporting": 1796742324,
@@ -13190,10 +13191,10 @@
 "wonderful|analytics csr data health wellness": 1797450621,
 "wonderful|analytics csr data health wellness wonderful": 1797529266,
 "wonderful|center community csr fitness programs sports wonderful": 1797447946,
-"wonderful|education high school success wonderful": 1797634993,
+"wonderful|education high school success wonderful": 1797880873,
 "wonderful|entomology": 1797621104,
 "wonderful|family scholar wellness wonderful": 1796845493,
-"wonderful|family wchi wellness wonderful": 1797280059,
+"wonderful|family wchi wellness wonderful": 1797880873,
 "wonderful|high scholar school success wonderful": 1797018774,
 "wonderful|physical scholar wellness wonderful": 1797031911,
 "wonderful|physical wchi wellness wonderful": 1797546078,
@@ -13360,5 +13361,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1800
+"sweep_n": 1801
 }
