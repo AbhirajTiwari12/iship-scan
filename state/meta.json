@@ -6239,26 +6239,26 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1797854592,
+"last_digest": 1797859968,
 "last_run": {
-"boards": 861,
-"duration_s": 192.1,
+"boards": 4860,
+"duration_s": 497.6,
 "errors": {
-"0": 67,
-"429": 266
+"0": 52,
+"429": 1065
 },
 "excluded_citizen_only": 0,
-"failed": 333,
-"immediate": 1,
-"interns": 2912,
-"jobs": 54653,
-"new_alerts": 1,
-"ok": 528,
-"ran_at": "2026-12-21 08:19 ET",
-"throttled": 333,
+"failed": 1117,
+"immediate": 0,
+"interns": 7037,
+"jobs": 178304,
+"new_alerts": 2,
+"ok": 3743,
+"ran_at": "2026-12-21 08:32 ET",
+"throttled": 1117,
 "top_boards": 403,
-"top_ok": 345,
-"tracked_intern_postings": 33351
+"top_ok": 346,
+"tracked_intern_postings": 33354
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9739,6 +9739,8 @@
 "lego|student worker": 1797416886,
 "legrand|copper engineering": 1796945195,
 "legrand|electrical engineering part time": 1796907749,
+"legrand|engineer industrial": 1797859968,
+"legrand|engineer mechanical": 1797859968,
 "legrand|engineering mechanical": 1796744159,
 "legrand|engineering quality": 1796080345,
 "legrand|maintenance tooling": 1796668891,
@@ -13220,5 +13222,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1775
+"sweep_n": 1776
 }

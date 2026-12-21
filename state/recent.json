@@ -90837,5 +90837,43 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers:2605266",
 "_ts": 1797859194
+},
+{
+"role_title": "Mechanical Engineer Intern",
+"company": "Legrand",
+"posted_at": "2026-12-21",
+"link": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322",
+"detected_at": "2026-12-21 08:32 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Concord, NC, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:iadugs:CX_1001:2322",
+"_ts": 1797859968
+},
+{
+"role_title": "Industrial Engineer Intern",
+"company": "Legrand",
+"posted_at": "2026-12-21",
+"link": "https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2319",
+"detected_at": "2026-12-21 08:32 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Concord, NC, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:iadugs:CX_1001:2319",
+"_ts": 1797859968
 }
 ]

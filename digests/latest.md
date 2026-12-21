@@ -1,13 +1,32 @@
-# Internship digest — Mon Dec 21, 07:03 AM ET
+# Internship digest — Mon Dec 21, 08:32 AM ET
 
-**18 new** since the last digest · 7 more from the past 12h still worth applying to.
+**4 new** since the last digest · 19 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 1 new
+## Group 1 · Prestigious / high-signal (B to C) — 2 new
+
+- **Marvell** — [AI engineer intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266)  
+  Petah-Tikva · posted 2026-12-21 08:19 ET (first seen) · B- · AI/ML · ✅ US Person (PR ok)
+- **NCR Voyix** — [Software Engineer Intern](https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242)  
+  BATH, GBR · posted 2026-12-21 07:43 ET (first seen) · C · SWE
+
+## Group 3 · Smaller / lesser-known companies — 2 new
+
+- **Legrand** — [Mechanical Engineer Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2322)  
+  Concord, NC, United States · posted 2026-12-21 · Other Eng
+- **Legrand** — [Industrial Engineer Intern](https://iadugs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2319)  
+  Concord, NC, United States · posted 2026-12-21 · Other Eng
+
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
 
 - **Sandia National Laboratories** — [Intern Rd Undergraduate Summer Computer Science Research Institute Csri Onsite](https://go.vansh.nyc/26B)  
   Albuquerque, NM · posted 2026-12-20 20:08 ET · B · SWE · ❔ eligibility unverified
+- **RTX** — [Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619?utm_source=zapply)  
+  MA-CAMBRIDGE-BBN05 · posted 2026-12-20 21:41 ET (first seen) · C · AI/ML · MS
 
-## Group 3 · Smaller / lesser-known companies — 14 new
+### Group 3 · Smaller / lesser-known companies
 
 - **Vusion** — [Solution Engineer (Intern)](https://jobs.smartrecruiters.com/VusionGroupSA/744000168213263)  
   Alcobendas, MD, ES · posted 2026-12-21 06:39 ET · Other Eng · 📍VA/MD
@@ -38,7 +57,7 @@
 - **Ascension** — [Respiratory Therapy Intern Critical Care](https://jobs.ascension.org/us/en/job/AHEAHUUS39436EXTERNALENUS/Respiratory-Therapy-Intern-Critical-Care?utm_source=zapply)  
   Indianapolis, IN · posted 2026-12-19 · General
 
-## Group 4 · Big-name non-tech companies with software teams — 3 new
+### Group 4 · Big-name non-tech companies with software teams
 
 - **Roche** — [Internship in Data Science](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Internship-in-Data-Science_202612-132080)  
   Basel · posted 2026-12-21 06:02 ET (first seen) · G4 · AI/ML
@@ -46,27 +65,4 @@
   San Diego, CA · posted 2026-12-21 02:58 ET (first seen) · G4 · General
 - **Walmart** — [Pharmacy Pre-Grad Intern - WM - 229](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-AR-TRUMANN-00229-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM---229_R-2736610)  
   (USA) AR TRUMANN 00229 WM SUPERCENTER · posted 2026-12-20 22:46 ET (first seen) · G4 · General
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 1 · Prestigious / high-signal (B to C)
-
-- **RTX** — [Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619?utm_source=zapply)  
-  MA-CAMBRIDGE-BBN05 · posted 2026-12-20 21:41 ET (first seen) · C · AI/ML · MS
-
-### Group 3 · Smaller / lesser-known companies
-
-- **Robert Bosch Venture Capital** — [[Bosch HcP - Internship] AI Deployment & Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164)  
-  An Phuoc Commune, Dong Nai, VN · posted 2026-12-20 20:12 ET · AI/ML
-- **Siemens Digital Industries Software** — [Strategic Student Program Software Development Intern](https://go.vansh.nyc/26v)  
-  Mason, OH · posted 2026-12-20 20:08 ET · SWE · ❔ eligibility unverified
-- **Siemens Digital Industries Software** — [Strategic Student Program Software Engineering Intern](https://go.vansh.nyc/26w)  
-  Costa Mesa, CA · posted 2026-12-20 20:08 ET · SWE · ❔ eligibility unverified
-- **Siemens Digital Industries Software** — [Strategic Student Program AI Software Development Intern](https://go.vansh.nyc/26x)  
-  Mason, OH · posted 2026-12-20 20:08 ET · AI/ML · ❔ eligibility unverified
-- **Siemens Digital Industries Software** — [Strategic Student Program Infrastructure Security Software Engineering Intern](https://go.vansh.nyc/26y)  
-  Huntsville, AL · posted 2026-12-20 20:08 ET · SWE · ❔ eligibility unverified
-- **My 7 Elevenhr** — [Data Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Data-Engineer-Intern_R26_6281)  
-  SSC Irving, TX · posted 2026-12-20 · SWE · ❔ eligibility unverified
 
