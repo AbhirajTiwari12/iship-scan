@@ -125,6 +125,11 @@
 "token": "aiprise"
 },
 {
+"name": "Air Space Intelligence",
+"ats": "ashby",
+"token": "airspace-intelligence.com"
+},
+{
 "name": "Airbyte",
 "ats": "ashby",
 "token": "airbyte"
@@ -213,6 +218,11 @@
 "name": "Ando",
 "ats": "ashby",
 "token": "ando"
+},
+{
+"name": "Angi",
+"ats": "ashby",
+"token": "angi"
 },
 {
 "name": "Angle Health",
@@ -935,6 +945,11 @@
 "token": "coverdash"
 },
 {
+"name": "CoW DAO",
+"ats": "ashby",
+"token": "cow-dao"
+},
+{
 "name": "Cowboy Space",
 "ats": "ashby",
 "token": "cowboyspace"
@@ -943,6 +958,11 @@
 "name": "Creatify Lab",
 "ats": "ashby",
 "token": "creatify"
+},
+{
+"name": "Credo",
+"ats": "ashby",
+"token": "credo"
 },
 {
 "name": "Cribl",
@@ -1275,6 +1295,11 @@
 "token": "exegy"
 },
 {
+"name": "Exponential Security Labs",
+"ats": "ashby",
+"token": "exponential"
+},
+{
 "name": "Extropic",
 "ats": "ashby",
 "token": "extropic"
@@ -1448,6 +1473,11 @@
 "name": "Frec Markets, Inc.",
 "ats": "ashby",
 "token": "frec"
+},
+{
+"name": "Freetrade",
+"ats": "ashby",
+"token": "freetrade"
 },
 {
 "name": "Frontier Health",
@@ -1740,6 +1770,11 @@
 "token": "healf"
 },
 {
+"name": "Hedge Specialty",
+"ats": "ashby",
+"token": "hedge"
+},
+{
 "name": "Hedra",
 "ats": "ashby",
 "token": "hedra"
@@ -1753,6 +1788,11 @@
 "name": "Heliux",
 "ats": "ashby",
 "token": "heliux"
+},
+{
+"name": "Helsing",
+"ats": "ashby",
+"token": "282fac21-5bf2-4821-b2e2-c3b80daa375d"
 },
 {
 "name": "Heron Data",
@@ -1840,6 +1880,11 @@
 "token": "hopper"
 },
 {
+"name": "Horizon Intelligence Labs",
+"ats": "ashby",
+"token": "horizon-intelligence-labs"
+},
+{
 "name": "Horizon3.ai",
 "ats": "ashby",
 "token": "horizon3ai"
@@ -1853,6 +1898,11 @@
 "name": "Hubs.is",
 "ats": "ashby",
 "token": "hubs.is"
+},
+{
+"name": "HUD",
+"ats": "ashby",
+"token": "hud"
 },
 {
 "name": "Hudson Pacific Properties",
@@ -2575,6 +2625,11 @@
 "token": "moderntreasury"
 },
 {
+"name": "Monaco",
+"ats": "ashby",
+"token": "monaco"
+},
+{
 "name": "Monarch Money",
 "ats": "ashby",
 "token": "monarchmoney"
@@ -3000,6 +3055,11 @@
 "token": "packz"
 },
 {
+"name": "Palisade Research",
+"ats": "ashby",
+"token": "palisade-research"
+},
+{
 "name": "Pangram Labs",
 "ats": "ashby",
 "token": "pangramlabs"
@@ -3018,6 +3078,11 @@
 "name": "Parallel Web Systems",
 "ats": "ashby",
 "token": "parallel"
+},
+{
+"name": "Parambil",
+"ats": "ashby",
+"token": "parambil"
 },
 {
 "name": "Parasail",
@@ -3123,6 +3188,11 @@
 "name": "Phil",
 "ats": "ashby",
 "token": "phil"
+},
+{
+"name": "Philo Labs",
+"ats": "ashby",
+"token": "philolabs"
 },
 {
 "name": "Phlair",
@@ -3365,6 +3435,11 @@
 "token": "radiant-industries"
 },
 {
+"name": "Radical Health",
+"ats": "ashby",
+"token": "radical-health"
+},
+{
 "name": "Railway",
 "ats": "ashby",
 "token": "railway"
@@ -3423,6 +3498,11 @@
 "name": "Redly Games",
 "ats": "ashby",
 "token": "redlygames"
+},
+{
+"name": "Redwood Research",
+"ats": "ashby",
+"token": "redwoodresearch"
 },
 {
 "name": "Reevo",
@@ -3538,6 +3618,11 @@
 "name": "Rhoda AI",
 "ats": "ashby",
 "token": "rhoda-ai"
+},
+{
+"name": "Ria Money Transfer",
+"ats": "ashby",
+"token": "ria-money-transfer"
 },
 {
 "name": "Rilla",
@@ -4270,6 +4355,11 @@
 "token": "turn-river"
 },
 {
+"name": "Tutor Intelligence",
+"ats": "ashby",
+"token": "tutor-intelligence"
+},
+{
 "name": "Twin Labs",
 "ats": "ashby",
 "token": "twin-so"
@@ -4680,6 +4770,11 @@
 "token": "matrix-design-group"
 },
 {
+"name": "NationsBenefits",
+"ats": "breezy",
+"token": "nationsbenefits"
+},
+{
 "name": "Navaide",
 "ats": "breezy",
 "token": "navaide"
@@ -4718,6 +4813,11 @@
 "name": "Pyrovio",
 "ats": "breezy",
 "token": "pyrovio"
+},
+{
+"name": "Q-Block Computing",
+"ats": "breezy",
+"token": "q-block-computing"
 },
 {
 "name": "Seasats",
@@ -5535,6 +5635,11 @@
 "token": "betatechnologiesinc"
 },
 {
+"name": "Beta Technologies",
+"ats": "greenhouse",
+"token": "summer2027"
+},
+{
 "name": "BetterHelp",
 "ats": "greenhouse",
 "token": "betterhelpcom"
@@ -5733,6 +5838,11 @@
 "name": "BTI360",
 "ats": "greenhouse",
 "token": "bti36021"
+},
+{
+"name": "BTIG",
+"ats": "greenhouse",
+"token": "btig27"
 },
 {
 "name": "Bugcrowd",
@@ -7945,6 +8055,11 @@
 "token": "keyfactorinc"
 },
 {
+"name": "Keyfactor",
+"ats": "greenhouse",
+"token": "keyfactorinccampusrecruiting"
+},
+{
 "name": "Khan Academy",
 "ats": "greenhouse",
 "token": "khanacademy"
@@ -8570,6 +8685,11 @@
 "token": "neo4j"
 },
 {
+"name": "Neptune Medical",
+"ats": "greenhouse",
+"token": "neptunemedical"
+},
+{
 "name": "Neptune North",
 "ats": "greenhouse",
 "token": "neptunenorth"
@@ -8773,6 +8893,11 @@
 "name": "Octaura",
 "ats": "greenhouse",
 "token": "octaura"
+},
+{
+"name": "Oddball",
+"ats": "greenhouse",
+"token": "oddball"
 },
 {
 "name": "OfferUp",
@@ -10453,6 +10578,11 @@
 "name": "TripArc",
 "ats": "greenhouse",
 "token": "triparc"
+},
+{
+"name": "Triple Point",
+"ats": "greenhouse",
+"token": "triplepointllp"
 },
 {
 "name": "Trove Brands",
@@ -15550,6 +15680,11 @@
 "token": "camlin-careers"
 },
 {
+"name": "Canada Rocket Company",
+"ats": "rippling",
+"token": "canada-rocket-company"
+},
+{
 "name": "Capacity",
 "ats": "rippling",
 "token": "capacity"
@@ -15590,6 +15725,11 @@
 "token": "colheli"
 },
 {
+"name": "Computational Physics",
+"ats": "rippling",
+"token": "cpi"
+},
+{
 "name": "Concept Plus",
 "ats": "rippling",
 "token": "conceptplus"
@@ -15613,6 +15753,11 @@
 "name": "Cruise Planners",
 "ats": "rippling",
 "token": "cruiseplanners"
+},
+{
+"name": "Cyngyn",
+"ats": "rippling",
+"token": "cyngn"
 },
 {
 "name": "D-Wave Quantum",
@@ -15648,6 +15793,11 @@
 "name": "Dialogue Health Technologies",
 "ats": "rippling",
 "token": "dialogue-en"
+},
+{
+"name": "Disco",
+"ats": "rippling",
+"token": "careers-at-disco"
 },
 {
 "name": "DLB Associates",
@@ -15720,6 +15870,11 @@
 "token": "eridu-ai"
 },
 {
+"name": "EVgo",
+"ats": "rippling",
+"token": "evgo-careers"
+},
+{
 "name": "exacare ai",
 "ats": "rippling",
 "token": "exacare-inc"
@@ -15743,6 +15898,11 @@
 "name": "FlexGen",
 "ats": "rippling",
 "token": "external-job-board"
+},
+{
+"name": "Fogsphere",
+"ats": "rippling",
+"token": "fogsphere"
 },
 {
 "name": "Forterra",
@@ -15798,6 +15958,16 @@
 "name": "Golden Analytics",
 "ats": "rippling",
 "token": "golden"
+},
+{
+"name": "Gournay Consulting",
+"ats": "rippling",
+"token": "gournay-consulting"
+},
+{
+"name": "GreenLancer",
+"ats": "rippling",
+"token": "greenlancer"
 },
 {
 "name": "Hunter Strategy",
@@ -16215,6 +16385,11 @@
 "token": "stag-careers"
 },
 {
+"name": "Steelhead Technologies",
+"ats": "rippling",
+"token": "steelhead-technologies-inc"
+},
+{
 "name": "Studycast",
 "ats": "rippling",
 "token": "core-sound-imaging"
@@ -16345,9 +16520,19 @@
 "token": "vortex-companies-llc"
 },
 {
+"name": "Walden Robotics",
+"ats": "rippling",
+"token": "walden-robotics"
+},
+{
 "name": "Whc",
 "ats": "rippling",
 "token": "whc"
+},
+{
+"name": "WhiteMatter",
+"ats": "rippling",
+"token": "quilr-inc"
 },
 {
 "name": "Wildfire Defense Systems, Inc.",
@@ -16983,6 +17168,11 @@
 "name": "Harvard University",
 "ats": "smartrecruiters",
 "token": "HarvardUniversity"
+},
+{
+"name": "Henry Ford Health",
+"ats": "smartrecruiters",
+"token": "HenryFordHealth1"
 },
 {
 "name": "HireVue",
@@ -17870,6 +18060,11 @@
 "token": "VeoliaEnvironnementSA"
 },
 {
+"name": "Veolia",
+"ats": "smartrecruiters",
+"token": "Veolia"
+},
+{
 "name": "Versant",
 "ats": "smartrecruiters",
 "token": "Versant3"
@@ -18160,6 +18355,11 @@
 "token": "brady-martz"
 },
 {
+"name": "Burford Capital",
+"ats": "workable",
+"token": "burford-capital"
+},
+{
 "name": "Caddi Workflow Automation",
 "ats": "workable",
 "token": "trycaddi"
@@ -18440,6 +18640,11 @@
 "token": "flexion-robotics"
 },
 {
+"name": "FLO EV Charging",
+"ats": "workable",
+"token": "flo-addenergie"
+},
+{
 "name": "Focus Group",
 "ats": "workable",
 "token": "focus-group"
@@ -18568,6 +18773,11 @@
 "name": "Infleqtion",
 "ats": "workable",
 "token": "coldquanta"
+},
+{
+"name": "Infleqtion",
+"ats": "workable",
+"token": "infleqtion"
 },
 {
 "name": "Informed Solutions",
@@ -18833,6 +19043,11 @@
 "name": "Persimmons.ai",
 "ats": "workable",
 "token": "persimmons-ai"
+},
+{
+"name": "PGTEK",
+"ats": "workable",
+"token": "pgtek"
 },
 {
 "name": "Phoenix Software",
@@ -21140,6 +21355,11 @@
 "token": "canadiantirecorporation|wd3|Enterprise_External_Careers_Site"
 },
 {
+"name": "Canal Barge",
+"ats": "workday",
+"token": "canalbarge|wd5|cbc"
+},
+{
 "name": "Candescent",
 "ats": "workday",
 "token": "candescent|wd501|Hiring"
@@ -22325,6 +22545,11 @@
 "token": "dukeenergy|wd1|search"
 },
 {
+"name": "Duly Health and Care",
+"ats": "workday",
+"token": "dulyhealthandcare|wd1|Duly"
+},
+{
 "name": "Dutch Bros",
 "ats": "workday",
 "token": "dutchbros|wd1|DBShops"
@@ -22413,6 +22638,11 @@
 "name": "Elevance Health",
 "ats": "workday",
 "token": "elevancehealth|wd1|ELV-ET"
+},
+{
+"name": "Elliott Davis",
+"ats": "workday",
+"token": "elliottdavis|wd5|ED"
 },
 {
 "name": "Elsevier",
@@ -23108,6 +23338,11 @@
 "name": "GAF",
 "ats": "workday",
 "token": "gafsgi|wd5|GAF_Careers"
+},
+{
+"name": "Galderma",
+"ats": "workday",
+"token": "galderma|wd3|External"
 },
 {
 "name": "GAP",
@@ -24375,6 +24610,11 @@
 "token": "kantar|wd3|kantar"
 },
 {
+"name": "KBP Brands",
+"ats": "workday",
+"token": "kbpbrands|wd1|Careers"
+},
+{
 "name": "KBR",
 "ats": "workday",
 "token": "kbr|wd5|KBR_Careers"
@@ -24708,6 +24948,11 @@
 "name": "Lilly USA",
 "ats": "workday",
 "token": "lilly|wd115|cmp"
+},
+{
+"name": "Lilly USA",
+"ats": "workday",
+"token": "lilly|wd115|LLY"
 },
 {
 "name": "Lineage Logistics",
@@ -26140,6 +26385,11 @@
 "token": "peak6group|wd1|CapMan"
 },
 {
+"name": "PEAK6",
+"ats": "workday",
+"token": "peak6group|wd1|PEAK6"
+},
+{
 "name": "Pennant Group",
 "ats": "workday",
 "token": "pennant|wd1|PennantServicesCareerSite"
@@ -26188,6 +26438,11 @@
 "name": "PETRONAS Canada",
 "ats": "workday",
 "token": "petronascanada|wd3|PETRONASCanada"
+},
+{
+"name": "PetSafe Brands",
+"ats": "workday",
+"token": "radiosystemscorporation|wd501|psbcareers"
 },
 {
 "name": "Pew Research Center",
@@ -26523,6 +26778,11 @@
 "name": "PulteGroup",
 "ats": "workday",
 "token": "pultegroup|wd1|PGI"
+},
+{
+"name": "Puma",
+"ats": "workday",
+"token": "puma|wd502|jobs_at_puma"
 },
 {
 "name": "PURE Insurance",
@@ -26880,6 +27140,11 @@
 "token": "rollsroyce|wd3|professional"
 },
 {
+"name": "Rosendin",
+"ats": "workday",
+"token": "rosendin|wd1|Careers"
+},
+{
 "name": "Roswell Park Comprehensive Cancer Center",
 "ats": "workday",
 "token": "roswellpark|wd5|ExternalCareers"
@@ -26898,6 +27163,11 @@
 "name": "Royal Bank of Canada",
 "ats": "workday",
 "token": "rbc|wd3|ExternalPrivatePostingStudents"
+},
+{
+"name": "Rsli",
+"ats": "workday",
+"token": "rsli|wd503|rsli-confidential"
 },
 {
 "name": "RSM",
@@ -27110,6 +27380,11 @@
 "token": "sglottery|wd5|ScientificGamesExternalCareers"
 },
 {
+"name": "SciPlay",
+"ats": "workday",
+"token": "lnw|wd5|SciPlayExternalCareersSite"
+},
+{
 "name": "Scottish Water",
 "ats": "workday",
 "token": "scottishwater|wd3|External_Careers"
@@ -27238,6 +27513,11 @@
 "name": "Shoppers Drug Mart",
 "ats": "workday",
 "token": "myview|wd3|sdm_careers"
+},
+{
+"name": "SIDEARM Sports",
+"ats": "workday",
+"token": "learfield|wd5|SIDEARM"
 },
 {
 "name": "Sidley Austin",
@@ -27548,6 +27828,11 @@
 "name": "State Employees' Credit Union",
 "ats": "workday",
 "token": "ncsecu|wd1|secu"
+},
+{
+"name": "State of Georgia",
+"ats": "workday",
+"token": "georgia|wd5|TGC"
 },
 {
 "name": "State of Nebraska",
@@ -28155,6 +28440,11 @@
 "token": "tplink|wd503|External"
 },
 {
+"name": "Trafigura",
+"ats": "workday",
+"token": "trafigura|wd3|TrafiguraCareerSite"
+},
+{
 "name": "Tranetechnologies",
 "ats": "workday",
 "token": "tranetechnologies|wd12|trane_technologies_careers"
@@ -28563,6 +28853,11 @@
 "name": "UserTesting",
 "ats": "workday",
 "token": "usertesting|wd12|UserTesting"
+},
+{
+"name": "UTA",
+"ats": "workday",
+"token": "rideuta|wd12|uta"
 },
 {
 "name": "Valeo",
