@@ -6243,24 +6243,24 @@
 "fails_v": 2,
 "last_digest": 1797822240,
 "last_run": {
-"boards": 860,
-"duration_s": 187.8,
+"boards": 4857,
+"duration_s": 376.6,
 "errors": {
-"0": 63,
-"429": 290
+"0": 22,
+"429": 993
 },
 "excluded_citizen_only": 0,
-"failed": 353,
+"failed": 1015,
 "immediate": 0,
-"interns": 2897,
-"jobs": 54143,
-"new_alerts": 0,
-"ok": 507,
-"ran_at": "2026-12-20 22:24 ET",
-"throttled": 353,
+"interns": 7392,
+"jobs": 182013,
+"new_alerts": 1,
+"ok": 3842,
+"ran_at": "2026-12-20 22:46 ET",
+"throttled": 1015,
 "top_boards": 403,
-"top_ok": 340,
-"tracked_intern_postings": 33192
+"top_ok": 377,
+"tracked_intern_postings": 33195
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12950,6 +12950,7 @@
 "wabtec|welding": 1796053358,
 "wade trim|3217 planner": 1796859488,
 "walmart|1825 grad pharmacy pre wm": 1797511223,
+"walmart|229 grad pharmacy pre wm": 1797824817,
 "walmart|3573 grad pharmacy pre wm": 1797511223,
 "walmart|4387 grad pharmacy pre wm": 1797352762,
 "walmart|apd automation corporate engineer": 1796920516,
@@ -13212,5 +13213,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1734
+"sweep_n": 1736
 }
