@@ -6291,23 +6291,23 @@
 "last_digest": 1797886934,
 "last_run": {
 "boards": 865,
-"duration_s": 205.8,
+"duration_s": 207.1,
 "errors": {
-"0": 40,
-"429": 271
+"0": 50,
+"429": 279
 },
 "excluded_citizen_only": 0,
-"failed": 311,
+"failed": 329,
 "immediate": 1,
-"interns": 2901,
-"jobs": 55457,
+"interns": 2821,
+"jobs": 54876,
 "new_alerts": 1,
-"ok": 554,
-"ran_at": "2026-12-21 16:26 ET",
-"throttled": 311,
+"ok": 536,
+"ran_at": "2026-12-21 16:35 ET",
+"throttled": 329,
 "top_boards": 405,
-"top_ok": 373,
-"tracked_intern_postings": 33863
+"top_ok": 363,
+"tracked_intern_postings": 33873
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9747,6 +9747,7 @@
 "kla|operations research simulation": 1796834252,
 "kla|reliability": 1797002850,
 "kla|research scientist": 1796141278,
+"kla|software": 1797888957,
 "kleinfelder|engineering wastewater water": 1796395999,
 "kleinfelder|resources water": 1796316126,
 "kleinfelder|wastewater water": 1797264624,

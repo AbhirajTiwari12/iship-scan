@@ -90077,5 +90077,24 @@
 "source": "workday",
 "id": "wd:nvidia:nvidiaexternalcareersite:JR2031589",
 "_ts": 1797888361
+},
+{
+"role_title": "Software Intern",
+"company": "KLA",
+"posted_at": "2026-12-21 16:35 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/UR/job/Milpitas-CA/Software-Intern_2642700",
+"detected_at": "2026-12-21 16:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Milpitas, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:kla:UR:2642700",
+"_ts": 1797888957
 }
 ]
