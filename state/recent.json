@@ -88785,5 +88785,43 @@
 "source": "greenhouse",
 "id": "gh:motional:8240747003",
 "_ts": 1797874980
+},
+{
+"role_title": "GEV Cores and Castings Materials Internship – 2027",
+"company": "GE Vernova",
+"posted_at": "2026-12-21 12:46 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Schenectady/GEV-Cores-and-Castings-Materials-Internship---2027_R5059557-1?utm_source=zapply",
+"detected_at": "2026-12-21 12:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Schenectady",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:ExternalSite/job/Schenectady/GEV-Cores-and-Castings-Materials-Internship---2027_R5059557-1",
+"_ts": 1797875177
+},
+{
+"role_title": "Spring Actuarial Intern  - Part-Time",
+"company": "GuideWell Mutual",
+"posted_at": "2026-12-21",
+"link": "https://fa-etum-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42528",
+"detected_at": "2026-12-21 12:46 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "oracle",
+"id": "or:fa-etum-saasfaprod1:CX_1:42528",
+"_ts": 1797875177
 }
 ]
