@@ -6194,7 +6194,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
-"workday:huntelec|wd501|HuntElectric_Careers": 2,
+"workday:huntelec|wd501|HuntElectric_Careers": 3,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6241,24 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797865455,
 "last_run": {
-"boards": 4859,
-"duration_s": 467.6,
+"boards": 4664,
+"duration_s": 406.2,
 "errors": {
-"0": 40,
-"429": 1046
+"0": 47,
+"403": 1,
+"429": 840
 },
 "excluded_citizen_only": 0,
-"failed": 1086,
-"immediate": 0,
-"interns": 7125,
-"jobs": 178822,
-"new_alerts": 0,
-"ok": 3773,
-"ran_at": "2026-12-21 11:21 ET",
-"throttled": 1086,
+"failed": 888,
+"immediate": 2,
+"interns": 7067,
+"jobs": 179248,
+"new_alerts": 4,
+"ok": 3776,
+"ran_at": "2026-12-21 11:29 ET",
+"throttled": 887,
 "top_boards": 403,
-"top_ok": 360,
-"tracked_intern_postings": 33457
+"top_ok": 352,
+"tracked_intern_postings": 33469
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6449,6 +6450,7 @@
 "agilent technologies|automation engineering full global manufacturing time": 1796987248,
 "air combat effectiveness consulting|ai application developer": 1796440397,
 "air combat effectiveness consulting|ai application developer part time": 1796437931,
+"air liquide|engineer junior": 1797870599,
 "air space intelligence|27 engineer software": 1797369090,
 "air space intelligence|engineer software": 1797365090,
 "airbus|": 1797319332,
@@ -10249,6 +10251,7 @@
 "micron|engineer hbm verification": 1796122194,
 "micron|engineer it software": 1796343736,
 "micron|firmware ssd": 1797637728,
+"microsoft|acceleration algorithms inference research": 1797870599,
 "microsoft|accelerator data pathfinding research": 1797285068,
 "microsoft|account management": 1796388455,
 "microsoft|agility crypto hardware research root trust": 1796177219,
@@ -11575,6 +11578,7 @@
 "royal bank of canada|4 8 automation engineering months operations opportunities quality student technology": 1797433984,
 "royal bank of canada|4 8 borealis engineer learning machine months opportunities rbc software student": 1797225872,
 "royal bank of canada|4 analyst capital coo group markets months": 1797264624,
+"royal bank of canada|4 associate months operations opportunities student technology": 1797870599,
 "royal bank of canada|4 business months operations opportunities student support technology": 1797225872,
 "royal bank of canada|4 capital developer halifax markets months opportunities qts software student": 1797469123,
 "royal bank of canada|advisor banking client greater personal region student vancouver": 1797447370,
@@ -13151,6 +13155,7 @@
 "wtw|benefits careers early health midwest": 1796665373,
 "wtw|benefits careers early health southeast": 1797615915,
 "wtw|benefits careers early health west": 1796319553,
+"wtw|captive careers early insurance management solutions": 1797870599,
 "wtw|careers compensation early new rewards work york": 1796837396,
 "wtw|careers early group memphis national processing": 1796240011,
 "wtw|careers early outsourcing part pension time": 1797604301,
@@ -13249,5 +13254,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1788
+"sweep_n": 1789
 }
