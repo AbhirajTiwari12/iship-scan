@@ -6240,25 +6240,24 @@
 "fails_v": 2,
 "last_digest": 1797865455,
 "last_run": {
-"boards": 4670,
-"duration_s": 488.9,
+"boards": 860,
+"duration_s": 188.6,
 "errors": {
-"0": 46,
-"404": 2,
-"429": 873
+"0": 33,
+"429": 267
 },
 "excluded_citizen_only": 0,
-"failed": 921,
-"immediate": 0,
-"interns": 7061,
-"jobs": 179451,
-"new_alerts": 2,
-"ok": 3749,
-"ran_at": "2026-12-21 10:04 ET",
-"throttled": 919,
+"failed": 300,
+"immediate": 1,
+"interns": 2978,
+"jobs": 55731,
+"new_alerts": 1,
+"ok": 560,
+"ran_at": "2026-12-21 10:12 ET",
+"throttled": 300,
 "top_boards": 403,
-"top_ok": 358,
-"tracked_intern_postings": 33396
+"top_ok": 373,
+"tracked_intern_postings": 33397
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10839,6 +10838,7 @@
 "oregon state university|developer eecs graduate student web": 1797366871,
 "oregon state university|extension osu": 1796693761,
 "orion|": 1796662982,
+"oscar health|design product": 1797865948,
 "oscar health|manager product technical": 1797367830,
 "oshkosh|advanced manufacturing": 1797383130,
 "oshkosh|advanced manufacturing masters": 1797383130,
