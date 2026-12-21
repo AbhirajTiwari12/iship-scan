@@ -6194,7 +6194,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
-"workday:huntelec|wd501|HuntElectric_Careers": 3,
+"workday:huntelec|wd501|HuntElectric_Careers": 4,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6241,24 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797871009,
 "last_run": {
-"boards": 4859,
-"duration_s": 448.0,
+"boards": 4664,
+"duration_s": 441.8,
 "errors": {
-"0": 50,
-"429": 917
+"0": 41,
+"403": 1,
+"429": 888
 },
 "excluded_citizen_only": 0,
-"failed": 967,
-"immediate": 0,
-"interns": 7162,
-"jobs": 180193,
+"failed": 930,
+"immediate": 2,
+"interns": 7061,
+"jobs": 178747,
 "new_alerts": 4,
-"ok": 3892,
-"ran_at": "2026-12-21 11:49 ET",
-"throttled": 967,
+"ok": 3734,
+"ran_at": "2026-12-21 11:57 ET",
+"throttled": 929,
 "top_boards": 403,
-"top_ok": 353,
-"tracked_intern_postings": 33498
+"top_ok": 357,
+"tracked_intern_postings": 33503
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7193,6 +7194,7 @@
 "bge|fort public works worth": 1797619692,
 "bge|fort survey worth": 1797620516,
 "bge|frisco transportation": 1797622014,
+"bge|houston public works": 1797872265,
 "bge|tampa transportation": 1797603886,
 "bgis|18 assessor building condition contract month": 1797614773,
 "bioagilytix|research scientific": 1796131086,
@@ -8715,6 +8717,7 @@
 "genentech|chemistry discovery intern2025": 1797373923,
 "genentech|chemistry molecule process synthetic": 1797365299,
 "genentech|computer development engineering focus pharma science technical": 1797010042,
+"genentech|development device pharma technical": 1797872265,
 "genentech|development dry lab laboratory or pharma technical wet": 1797547916,
 "genentech|development engineering focus manufacturing pharma technical": 1797547916,
 "genentech|development microbiology pharma pmv purification technical virology": 1796846200,
@@ -10396,6 +10399,7 @@
 "motional|behaviors engineering research": 1797869331,
 "motional|data engineer foundry infrastructure": 1797869331,
 "motional|data engineering foundry infrastructure ms phd": 1797863816,
+"motional|engineering infrastructure ms onboard operating phd system": 1797872265,
 "motorola solutions|ai edge engineer": 1796861099,
 "motorola solutions|ai edge engineering": 1796857091,
 "motorola solutions|analyst program soc": 1796161077,
@@ -11579,6 +11583,7 @@
 "royal bank of canada|12 8 developer months operations opportunities software student technology": 1797225872,
 "royal bank of canada|4 8 automation engineering months operations opportunities quality student technology": 1797433984,
 "royal bank of canada|4 8 borealis engineer learning machine months opportunities rbc software student": 1797225872,
+"royal bank of canada|4 aml fiu grm months": 1797872265,
 "royal bank of canada|4 analyst capital coo group markets months": 1797264624,
 "royal bank of canada|4 associate months operations opportunities student technology": 1797871411,
 "royal bank of canada|4 business months operations opportunities student support technology": 1797225872,
@@ -13259,5 +13264,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1790
+"sweep_n": 1791
 }
