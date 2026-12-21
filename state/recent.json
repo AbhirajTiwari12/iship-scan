@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Passive Optical Network Intern",
-"company": "Nokia",
-"posted_at": "2026-12-07",
-"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42544",
-"detected_at": "2026-12-07 08:45 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "SWE",
-"location": "United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 84,
-"source": "oracle",
-"id": "or:fa-evmr-saasfaprod1:CX_1:42544",
-"_ts": 1796651143
-},
-{
 "role_title": "Logistics Technical Writing Internship",
 "company": "Bosch Group",
 "posted_at": "2026-12-07 08:57 ET (first seen)",
@@ -90837,5 +90818,24 @@
 "source": "greenhouse",
 "id": "gh:cortland:4561732009",
 "_ts": 1797860486
+},
+{
+"role_title": "Internship System Test Automation",
+"company": "Philips",
+"posted_at": "2026-12-21 08:51 ET (first seen)",
+"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Internship-System-Test-Automation_597122",
+"detected_at": "2026-12-21 08:51 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Best",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:philips:jobs-and-careers:597122",
+"_ts": 1797861066
 }
 ]

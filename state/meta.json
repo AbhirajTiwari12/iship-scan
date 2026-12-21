@@ -6241,25 +6241,24 @@
 "fails_v": 2,
 "last_digest": 1797859968,
 "last_run": {
-"boards": 4667,
-"duration_s": 388.3,
+"boards": 861,
+"duration_s": 201.5,
 "errors": {
-"0": 51,
-"403": 1,
-"429": 873
+"0": 62,
+"429": 279
 },
 "excluded_citizen_only": 0,
-"failed": 925,
-"immediate": 0,
-"interns": 7096,
-"jobs": 179105,
+"failed": 341,
+"immediate": 1,
+"interns": 2842,
+"jobs": 54392,
 "new_alerts": 1,
-"ok": 3742,
-"ran_at": "2026-12-21 08:41 ET",
-"throttled": 924,
+"ok": 520,
+"ran_at": "2026-12-21 08:51 ET",
+"throttled": 341,
 "top_boards": 403,
-"top_ok": 351,
-"tracked_intern_postings": 33356
+"top_ok": 349,
+"tracked_intern_postings": 33358
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10962,6 +10961,7 @@
 "philips|apprentice d r": 1796091630,
 "philips|at ct ra suzhou": 1796283117,
 "philips|automated molding vision": 1796811255,
+"philips|automation system test": 1797861066,
 "philips|bedford ma operations service": 1796598017,
 "philips|biotechnology chemistry costa microbiology philips program rica": 1796695995,
 "philips|ca d diego disposables npi r san": 1797359139,
