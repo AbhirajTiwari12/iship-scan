@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 12,
+"ashby:ai-bio": 13,
 "ashby:bridger": 18,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 279,
 "ashby:context": 52,
@@ -5895,7 +5895,7 @@
 "greenhouse:hankooktireamericacorp": 72,
 "greenhouse:interwellhealth": 10,
 "greenhouse:layerzerolabs": 24,
-"greenhouse:lucidbots": 59,
+"greenhouse:lucidbots": 60,
 "greenhouse:qgenda": 53,
 "greenhouse:shein": 79,
 "greenhouse:speechmatics": 23,
@@ -6241,24 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797865455,
 "last_run": {
-"boards": 860,
-"duration_s": 188.6,
+"boards": 4865,
+"duration_s": 492.7,
 "errors": {
-"0": 49,
-"429": 272
+"0": 43,
+"404": 2,
+"429": 1023
 },
 "excluded_citizen_only": 0,
-"failed": 321,
-"immediate": 1,
-"interns": 2947,
-"jobs": 55075,
-"new_alerts": 1,
-"ok": 539,
-"ran_at": "2026-12-21 10:43 ET",
-"throttled": 321,
+"failed": 1068,
+"immediate": 0,
+"interns": 7182,
+"jobs": 179028,
+"new_alerts": 3,
+"ok": 3797,
+"ran_at": "2026-12-21 10:52 ET",
+"throttled": 1066,
 "top_boards": 403,
-"top_ok": 353,
-"tracked_intern_postings": 33415
+"top_ok": 358,
+"tracked_intern_postings": 33425
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8404,7 +8405,7 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "federal reserve system|information library science": 1797640551,
-"fedex freight|10189 apprentice city driver": 1797866759,
+"fedex freight|10189 apprentice city driver": 1797868364,
 "fedex freight|10580 apprentice driver road": 1797830063,
 "fedex freight|10591 apprentice b class driver": 1797519026,
 "fedex freight|apprentice b class driver": 1797517295,
@@ -10383,6 +10384,7 @@
 "morningstar|design": 1796151949,
 "morningstar|design link partner": 1796156563,
 "moss and associates|conversion ii safety technician": 1796154318,
+"motional|actions engineering motion phd planning research": 1797868364,
 "motional|behaviors engineering phd research": 1797863816,
 "motional|data engineering foundry infrastructure ms phd": 1797863816,
 "motorola solutions|ai edge engineer": 1796861099,
@@ -12710,6 +12712,7 @@
 "uhaul|development software": 1796748629,
 "ul research institutes|data fire institute research safety science": 1796867566,
 "ul solutions|apprentice automation laboratory process technician": 1797018774,
+"ul solutions|client services": 1797868364,
 "ul solutions|laboratory sar": 1796644488,
 "uline|development software": 1796139070,
 "uline|digital marketing": 1796941345,
@@ -13240,5 +13243,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1785
+"sweep_n": 1786
 }
