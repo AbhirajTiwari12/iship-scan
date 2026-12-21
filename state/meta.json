@@ -5880,7 +5880,7 @@
 "ashby:dittoai": 14,
 "ashby:lendable": 54,
 "ashby:limble": 73,
-"ashby:oligo": 20,
+"ashby:oligo": 21,
 "ashby:parabola-io": 54,
 "ashby:the-robotics-company": 75,
 "greenhouse:60decibelsinc": 30,
@@ -5900,7 +5900,7 @@
 "greenhouse:shein": 79,
 "greenhouse:speechmatics": 23,
 "greenhouse:udemy": 300,
-"greenhouse:xai": 309,
+"greenhouse:xai": 314,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6241,25 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797859968,
 "last_run": {
-"boards": 4667,
-"duration_s": 368.8,
+"boards": 4862,
+"duration_s": 507.6,
 "errors": {
-"0": 53,
+"0": 54,
 "404": 2,
-"429": 880
+"429": 1052
 },
 "excluded_citizen_only": 0,
-"failed": 935,
-"immediate": 2,
-"interns": 7006,
-"jobs": 178098,
-"new_alerts": 3,
-"ok": 3732,
-"ran_at": "2026-12-21 09:09 ET",
-"throttled": 933,
+"failed": 1108,
+"immediate": 0,
+"interns": 6921,
+"jobs": 176649,
+"new_alerts": 2,
+"ok": 3754,
+"ran_at": "2026-12-21 09:28 ET",
+"throttled": 1106,
 "top_boards": 404,
-"top_ok": 346,
-"tracked_intern_postings": 33370
+"top_ok": 344,
+"tracked_intern_postings": 33373
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8944,6 +8944,7 @@
 "healthcorps|education health teen": 1797454815,
 "hearst|audience team": 1797524582,
 "hearst|delish editorial temporary": 1796759442,
+"hearst|local news": 1797863288,
 "hearst|news": 1796757276,
 "hearst|wisn": 1796936077,
 "heartflowinc|analyst information security": 1796770521,
@@ -11876,6 +11877,7 @@
 "sharkninjaoperatingllc|ai analytics applied": 1796305108,
 "sharkninja|ai analytics applied": 1796140724,
 "sharkninja|ai hr operations": 1796152669,
+"sharkninja|august development may ninja product to": 1797863288,
 "sharkninja|development january june ninja product to": 1796742324,
 "sharkninja|development january june product shark to": 1796737092,
 "sharkninja|development product": 1796745706,
@@ -13228,5 +13230,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1779
+"sweep_n": 1780
 }
