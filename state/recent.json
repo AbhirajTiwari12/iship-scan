@@ -89963,5 +89963,43 @@
 "source": "oracle",
 "id": "or:emit:CX_2001:101688",
 "_ts": 1797887329
+},
+{
+"role_title": "Treasury Accounting AI Solution Engineer Intern - Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-21 16:16 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589",
+"detected_at": "2026-12-21 16:16 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "AI/ML",
+"location": "US, CA, Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 106,
+"source": "workday",
+"id": "wd:nvidia:NVIDIAExternalCareerSite:JR2031589",
+"_ts": 1797887785
+},
+{
+"role_title": "Aviation Planning Intern",
+"company": "AECOM",
+"posted_at": "2026-12-21 16:11 ET",
+"link": "https://jobs.smartrecruiters.com/AECOM2/744000168313989",
+"detected_at": "2026-12-21 16:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Philadelphia, PA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "smartrecruiters",
+"id": "sr:AECOM2:744000168313989",
+"_ts": 1797887785
 }
 ]
