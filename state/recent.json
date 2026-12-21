@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Pharmacy Intern",
-"company": "CVS Health",
-"posted_at": "2026-12-07 05:29 ET (first seen)",
-"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/CA---Sacramento/Pharmacy-Intern_R1124157",
-"detected_at": "2026-12-07 05:29 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "CA - Sacramento | VA - Chesterfield | IN - Crown Point | IN - Sellersburg | IA - Cedar Rapids | TX - Lewisville | PA - Souderton | WI - Racine | PA - Paoli | WI",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:cvshealth:cvs_health_careers:R1124157",
-"_ts": 1796639388
-},
-{
 "role_title": "Internship \"Development CTC Academy\" (d/f/m)",
 "company": "Airbus",
 "posted_at": "2026-12-07 05:38 ET (first seen)",
@@ -90932,5 +90913,43 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000168197530",
 "_ts": 1797847504
+},
+{
+"role_title": "Internship in Product Management and Digital Strategy",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-21 05:33 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000168202699",
+"detected_at": "2026-12-21 05:32 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "München, BY, DE",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000168202699",
+"_ts": 1797849141
+},
+{
+"role_title": "Internship - Environmental, Health and Safety Analyst - M&A Team",
+"company": "ERM",
+"posted_at": "2026-12-21 05:32 ET (first seen)",
+"link": "https://erm.wd3.myworkdayjobs.com/ERM_Careers/job/Madrid-Spain/Internship---Environmental--Health-and-Safety-Analyst---M-A-Team_R00033203-1",
+"detected_at": "2026-12-21 05:32 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:erm:ERM_Careers:R00033203",
+"_ts": 1797849141
 }
 ]

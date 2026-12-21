@@ -6163,7 +6163,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 49,
-"lever:gravie": 51,
+"lever:gravie": 53,
 "lever:zushealth": 33,
 "rippling:duku-ai": 51,
 "workable:coldquanta": 21,
@@ -6241,24 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797822240,
 "last_run": {
-"boards": 862,
-"duration_s": 192.9,
+"boards": 4861,
+"duration_s": 506.6,
 "errors": {
-"0": 50,
-"429": 277
+"0": 36,
+"404": 1,
+"429": 1017
 },
 "excluded_citizen_only": 0,
-"failed": 327,
+"failed": 1054,
 "immediate": 0,
-"interns": 2913,
-"jobs": 54971,
-"new_alerts": 0,
-"ok": 535,
-"ran_at": "2026-12-21 05:10 ET",
-"throttled": 327,
+"interns": 7099,
+"jobs": 178380,
+"new_alerts": 2,
+"ok": 3807,
+"ran_at": "2026-12-21 05:32 ET",
+"throttled": 1053,
 "top_boards": 403,
-"top_ok": 358,
-"tracked_intern_postings": 33251
+"top_ok": 362,
+"tracked_intern_postings": 33260
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8320,6 +8321,7 @@
 "ericsson|cybersecurity": 1796247509,
 "ericsson|engineer integration": 1796818312,
 "ericsson|verification": 1797332977,
+"erm|a analyst environmental health m safety team": 1797849141,
 "erm|biologists field student wildlife": 1797678535,
 "erm|environmental health safety": 1796388455,
 "esri|arcgis engineering product": 1796195790,
@@ -11411,6 +11413,7 @@
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
 "robert bosch venture capital|diablo marketing npd technical tools": 1796755571,
 "robert bosch venture capital|digital management mandatory product strategy": 1797515497,
+"robert bosch venture capital|digital management product strategy": 1797849141,
 "robert bosch venture capital|div emc engineer extracurricular f m test": 1797520873,
 "robert bosch venture capital|div extracurricular f hardware m test": 1797588536,
 "robert bosch venture capital|engineer production": 1797519026,
@@ -13215,5 +13218,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1762
+"sweep_n": 1764
 }
