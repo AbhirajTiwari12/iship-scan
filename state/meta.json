@@ -5885,7 +5885,7 @@
 "ashby:the-robotics-company": 75,
 "greenhouse:60decibelsinc": 30,
 "greenhouse:abnormalsecurity": 68,
-"greenhouse:amca": 59,
+"greenhouse:amca": 60,
 "greenhouse:apolloio": 78,
 "greenhouse:auctane": 71,
 "greenhouse:breezecash": 10,
@@ -6241,24 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797822240,
 "last_run": {
-"boards": 869,
-"duration_s": 210.1,
+"boards": 4681,
+"duration_s": 348.9,
 "errors": {
-"0": 316,
-"429": 43
+"0": 23,
+"404": 1,
+"429": 839
 },
 "excluded_citizen_only": 0,
-"failed": 359,
+"failed": 863,
 "immediate": 0,
-"interns": 2047,
-"jobs": 52311,
-"new_alerts": 0,
-"ok": 510,
-"ran_at": "2026-12-21 01:19 ET",
-"throttled": 359,
+"interns": 7251,
+"jobs": 180889,
+"new_alerts": 1,
+"ok": 3818,
+"ran_at": "2026-12-21 01:23 ET",
+"throttled": 862,
 "top_boards": 403,
-"top_ok": 376,
-"tracked_intern_postings": 33220
+"top_ok": 385,
+"tracked_intern_postings": 33222
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7769,7 +7770,7 @@
 "city of greeley|ai development testing": 1797263227,
 "city of new york|aide analyst business college qa": 1797063803,
 "city of new york|design engineer": 1796305108,
-"city of oklahoma city|city part round time year": 1796106182,
+"city of oklahoma city|city part round time year": 1797834202,
 "city of olathe|aquatics recreation": 1797267850,
 "city of olathe|camps parties recreation": 1797267850,
 "city of olathe|human reasources": 1797267850,
@@ -13213,5 +13214,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1746
+"sweep_n": 1747
 }

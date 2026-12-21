@@ -91122,5 +91122,24 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC7159",
 "_ts": 1797833587
+},
+{
+"role_title": "Intern (Part-Time/Year-Round) - City",
+"company": "City of Oklahoma City",
+"posted_at": "2026-12-21",
+"link": "https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4510",
+"detected_at": "2026-12-21 01:23 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Oklahoma  City, OK, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:fa-etyr-saasfaprod1:CX_2:4510",
+"_ts": 1797834202
 }
 ]
