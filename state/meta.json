@@ -5947,7 +5947,7 @@
 "greenhouse:lucidbots": 60,
 "greenhouse:qgenda": 53,
 "greenhouse:shein": 83,
-"greenhouse:speechmatics": 24,
+"greenhouse:speechmatics": 25,
 "greenhouse:udemy": 300,
 "greenhouse:xai": 320,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6290,24 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1797892231,
 "last_run": {
-"boards": 864,
-"duration_s": 192.9,
+"boards": 4719,
+"duration_s": 343.9,
 "errors": {
-"0": 46,
-"429": 265
+"0": 31,
+"404": 1,
+"429": 831
 },
 "excluded_citizen_only": 0,
-"failed": 311,
-"immediate": 1,
-"interns": 2864,
-"jobs": 55385,
-"new_alerts": 1,
-"ok": 553,
-"ran_at": "2026-12-21 18:11 ET",
-"throttled": 311,
+"failed": 863,
+"immediate": 0,
+"interns": 7107,
+"jobs": 181323,
+"new_alerts": 2,
+"ok": 3856,
+"ran_at": "2026-12-21 18:14 ET",
+"throttled": 862,
 "top_boards": 405,
-"top_ok": 369,
-"tracked_intern_postings": 33941
+"top_ok": 377,
+"tracked_intern_postings": 33954
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6730,6 +6731,7 @@
 "amgen|global health impact inclusive undergrad": 1796844149,
 "amgen|grad regulatory writing": 1797288643,
 "amh|field services": 1796749232,
+"amh|hcm systems": 1797894886,
 "amh|management resident": 1797630302,
 "amneal new jersey|49 control design engineering equipment pw troubleshooting": 1796963518,
 "amperesand|engineering quality": 1797283516,
@@ -10170,7 +10172,7 @@
 "marriott|housekeeping": 1797312228,
 "marriott|kitchen": 1796643876,
 "marriott|progressive university": 1796153599,
-"marriott|university": 1797417892,
+"marriott|university": 1797894886,
 "marshberry|analyst data": 1796085251,
 "mars|category development strategic": 1796407709,
 "mars|development mars research snacking": 1796761192,
@@ -13452,5 +13454,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1816
+"sweep_n": 1817
 }

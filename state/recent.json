@@ -90590,5 +90590,43 @@
 "source": "workday",
 "id": "wd:ag:Airbus:JR10437881",
 "_ts": 1797894675
+},
+{
+"role_title": "University Intern-US",
+"company": "Marriott International",
+"posted_at": "2026-12-21",
+"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26152639",
+"detected_at": "2026-12-21 18:14 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Kapalua, HI, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:ejwl:CX:26152639",
+"_ts": 1797894886
+},
+{
+"role_title": "HCM Systems Intern",
+"company": "AMH",
+"posted_at": "2026-12-21 18:14 ET (first seen)",
+"link": "https://amh.wd12.myworkdayjobs.com/External_Careers/job/Las-Vegas-NV/HCM-Systems-Intern_JR102535",
+"detected_at": "2026-12-21 18:14 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Las Vegas, NV",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:amh:External_Careers:JR102535",
+"_ts": 1797894886
 }
 ]
