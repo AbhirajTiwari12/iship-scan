@@ -6290,25 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797886934,
 "last_run": {
-"boards": 4718,
-"duration_s": 361.6,
+"boards": 865,
+"duration_s": 205.8,
 "errors": {
-"0": 28,
-"404": 1,
-"429": 857
+"0": 40,
+"429": 271
 },
 "excluded_citizen_only": 0,
-"failed": 886,
-"immediate": 0,
-"interns": 7029,
-"jobs": 180861,
-"new_alerts": 3,
-"ok": 3832,
-"ran_at": "2026-12-21 16:19 ET",
-"throttled": 885,
+"failed": 311,
+"immediate": 1,
+"interns": 2901,
+"jobs": 55457,
+"new_alerts": 1,
+"ok": 554,
+"ran_at": "2026-12-21 16:26 ET",
+"throttled": 311,
 "top_boards": 405,
-"top_ok": 378,
-"tracked_intern_postings": 33861
+"top_ok": 373,
+"tracked_intern_postings": 33863
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10898,7 +10897,7 @@
 "nvent|buyer": 1796209196,
 "nvent|engineering mechanical": 1796331585,
 "nvidia|acceleration ai optimization": 1797385980,
-"nvidia|accounting ai engineer solution treasury": 1797887785,
+"nvidia|accounting ai engineer solution treasury": 1797888361,
 "nvidia|acoustics heat recovery": 1797381401,
 "nvidia|advanced center cooling data engineering research": 1797471384,
 "nvidia|advanced data generation phd research simulation synthetic user": 1796363261,
