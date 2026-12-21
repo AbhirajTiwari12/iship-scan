@@ -5939,7 +5939,7 @@
 "greenhouse:auctane": 75,
 "greenhouse:breezecash": 10,
 "greenhouse:cribl": 63,
-"greenhouse:defenseunicorns": 12,
+"greenhouse:defenseunicorns": 13,
 "greenhouse:drivewealth": 50,
 "greenhouse:hankooktireamericacorp": 72,
 "greenhouse:interwellhealth": 14,
@@ -6290,24 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1797886934,
 "last_run": {
-"boards": 865,
-"duration_s": 194.6,
+"boards": 4718,
+"duration_s": 361.6,
 "errors": {
-"0": 291,
-"429": 86
+"0": 28,
+"404": 1,
+"429": 857
 },
 "excluded_citizen_only": 0,
-"failed": 377,
-"immediate": 2,
-"interns": 1998,
-"jobs": 51345,
-"new_alerts": 2,
-"ok": 488,
-"ran_at": "2026-12-21 16:16 ET",
-"throttled": 377,
+"failed": 886,
+"immediate": 0,
+"interns": 7029,
+"jobs": 180861,
+"new_alerts": 3,
+"ok": 3832,
+"ran_at": "2026-12-21 16:19 ET",
+"throttled": 885,
 "top_boards": 405,
-"top_ok": 356,
-"tracked_intern_postings": 33845
+"top_ok": 378,
+"tracked_intern_postings": 33861
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7097,6 +7098,7 @@
 "bae systems|engineering manufacturing vmec": 1797664696,
 "bae systems|engineering solutions systems tactical": 1797664696,
 "bah|developer games mclean software university va": 1796869747,
+"bah|engineer software": 1797887997,
 "baird|analytics data finance": 1796861099,
 "baker hughes|ai d f generative m": 1796119799,
 "baker hughes|analyst d f m product": 1796135632,
@@ -7609,6 +7611,7 @@
 "capital one|current data master s science": 1796047518,
 "capital one|current data phd science": 1796047878,
 "captech consulting|associate consultant data dec engineering graduating": 1797886539,
+"captech consulting|associate consultant dec experience graduating user": 1797887997,
 "captiveaire systems|sales technical": 1796861099,
 "capula|research trading": 1796371945,
 "cardinal health|nuclear pharmacy": 1796662982,
@@ -9584,6 +9587,7 @@
 "jll|boston ma pds": 1796693761,
 "jll|chicago il pds": 1797623743,
 "jll|ct hartford pds": 1796849058,
+"jll|ct pds stamford": 1797887997,
 "jll|dc pds washington": 1796751973,
 "jll|design jll workplace": 1797457152,
 "jll|development fl jacksonville project services": 1796859814,
@@ -13428,5 +13432,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1808
+"sweep_n": 1809
 }
