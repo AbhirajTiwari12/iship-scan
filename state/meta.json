@@ -6290,24 +6290,23 @@
 "last_digest": 1797881471,
 "last_run": {
 "boards": 865,
-"duration_s": 196.1,
+"duration_s": 200.2,
 "errors": {
-"0": 300,
-"404": 1,
-"429": 35
+"0": 296,
+"429": 39
 },
 "excluded_citizen_only": 0,
-"failed": 336,
+"failed": 335,
 "immediate": 1,
-"interns": 2106,
-"jobs": 52766,
+"interns": 2048,
+"jobs": 52901,
 "new_alerts": 1,
-"ok": 529,
-"ran_at": "2026-12-21 14:56 ET",
+"ok": 530,
+"ran_at": "2026-12-21 15:07 ET",
 "throttled": 335,
-"top_boards": 405,
+"top_boards": 406,
 "top_ok": 389,
-"tracked_intern_postings": 33717
+"tracked_intern_postings": 33718
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6752,6 +6751,7 @@
 "analog devices|design jan june pcb": 1796693761,
 "analog devices|design pcb": 1796693761,
 "analog devices|development engineering process": 1796918203,
+"analog devices|engineering integration systems": 1797883626,
 "analog devices|engineering manufacturing test": 1796848501,
 "analog devices|engineering mechanical": 1797510814,
 "analog devices|engineering test": 1796659408,
