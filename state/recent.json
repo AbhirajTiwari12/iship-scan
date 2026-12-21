@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Logistics Technical Writing Internship",
-"company": "Robert Bosch Venture Capital",
-"posted_at": "2026-12-07 07:44 ET",
-"link": "https://jobs.smartrecruiters.com/BoschGroup/744000165741529",
-"detected_at": "2026-12-07 07:42 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Pineville, NC, US",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "smartrecruiters",
-"id": "sr:BoschGroup:744000165741529",
-"_ts": 1796647369
-},
-{
 "role_title": "Internship Manufacturing",
 "company": "Red Bull",
 "posted_at": "2026-12-07 07:51 ET",
@@ -90837,5 +90818,24 @@
 "source": "smartrecruiters",
 "id": "sr:VusionGroupSA:744000168213263",
 "_ts": 1797853391
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "NCR Voyix",
+"posted_at": "2026-12-21 07:43 ET (first seen)",
+"link": "https://ncr.wd1.myworkdayjobs.com/ext_non_us/job/BATH-GBR/Software-Engineer-Intern-_R0159242",
+"detected_at": "2026-12-21 07:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "BATH, GBR",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:ncr:ext_non_us:R0159242",
+"_ts": 1797857008
 }
 ]

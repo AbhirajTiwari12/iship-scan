@@ -6166,8 +6166,8 @@
 "lever:gravie": 54,
 "lever:zushealth": 33,
 "rippling:duku-ai": 51,
-"workable:coldquanta": 23,
-"workable:twgai": 66,
+"workable:coldquanta": 24,
+"workable:twgai": 67,
 "workday:23andme|wd5|23": 8,
 "workday:ameriprise|wd5|Ameriprise": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -6241,24 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797854592,
 "last_run": {
-"boards": 862,
-"duration_s": 196.8,
+"boards": 4673,
+"duration_s": 407.8,
 "errors": {
-"0": 64,
-"429": 282
+"0": 24,
+"404": 2,
+"429": 820
 },
 "excluded_citizen_only": 0,
-"failed": 346,
-"immediate": 0,
-"interns": 2888,
-"jobs": 54301,
-"new_alerts": 0,
-"ok": 516,
-"ran_at": "2026-12-21 07:39 ET",
-"throttled": 346,
+"failed": 846,
+"immediate": 1,
+"interns": 7384,
+"jobs": 181427,
+"new_alerts": 1,
+"ok": 3827,
+"ran_at": "2026-12-21 07:43 ET",
+"throttled": 844,
 "top_boards": 403,
-"top_ok": 349,
-"tracked_intern_postings": 33316
+"top_ok": 383,
+"tracked_intern_postings": 33317
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10495,7 +10496,7 @@
 "nc careers|data groundwater quality visualization": 1796693761,
 "nc careers|design education horticulture": 1796693761,
 "ncr atleos|automation robotics": 1796117839,
-"ncr voyix|engineer software": 1796424516,
+"ncr voyix|engineer software": 1797857008,
 "ncr|engineer software": 1796417557,
 "nebo agency|engineering full stack": 1796772301,
 "nebo|engineer full stack": 1796693761,
@@ -13219,5 +13220,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1772
+"sweep_n": 1773
 }
