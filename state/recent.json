@@ -89336,5 +89336,24 @@
 "source": "workday",
 "id": "wd:alliance:nissanjobs:R00217433",
 "_ts": 1797884844
+},
+{
+"role_title": "Summer 2027 Product Manager, AI Consumer Services Internship",
+"company": "Tmobile",
+"posted_at": "2026-12-21",
+"link": "https://tmobile.wd1.myworkdayjobs.com/external/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
+"detected_at": "2026-12-21 15:30 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Bellevue, WA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:32dfd97f-1c50-40bf-947b-ea27f47de98a",
+"_ts": 1797885051
 }
 ]

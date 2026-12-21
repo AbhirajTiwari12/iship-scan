@@ -6290,23 +6290,23 @@
 "last_digest": 1797881471,
 "last_run": {
 "boards": 865,
-"duration_s": 202.9,
+"duration_s": 193.8,
 "errors": {
-"0": 245,
-"429": 92
+"0": 205,
+"429": 112
 },
 "excluded_citizen_only": 0,
-"failed": 337,
-"immediate": 3,
-"interns": 2086,
-"jobs": 52814,
-"new_alerts": 3,
-"ok": 528,
-"ran_at": "2026-12-21 15:27 ET",
-"throttled": 337,
+"failed": 317,
+"immediate": 0,
+"interns": 2779,
+"jobs": 54717,
+"new_alerts": 1,
+"ok": 548,
+"ran_at": "2026-12-21 15:30 ET",
+"throttled": 317,
 "top_boards": 406,
-"top_ok": 390,
-"tracked_intern_postings": 33764
+"top_ok": 370,
+"tracked_intern_postings": 33765
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12709,6 +12709,7 @@
 "tmna services|application bala cynwyd development engineering hybrid pa software": 1797785001,
 "tmna services|bala cynwyd full hybrid information pa technology time": 1796305108,
 "tmnas|application bala cynwyd development engineering hybrid pa software": 1797617583,
+"tmobile|ai consumer manager product services": 1797885051,
 "tmobile|ai data engineering intelligence software": 1796411618,
 "tmobile|chain engineering reliability site supply technology": 1796170330,
 "tmobile|engineer fintech platforms software": 1797039336,
