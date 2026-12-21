@@ -90229,5 +90229,43 @@
 "source": "workday",
 "id": "wd:imh:IntermountainCareers:R192930",
 "_ts": 1797890866
+},
+{
+"role_title": "ESCI Safer Design & Manufacturing Intern",
+"company": "Apple",
+"posted_at": "2026-12-21 17:10 ET",
+"link": "https://jobs.apple.com/en-us/details/200683925/esci-safer-design-manufacturing-intern",
+"detected_at": "2026-12-21 17:14 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "Other Eng",
+"location": "Cupertino",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 96,
+"source": "apple",
+"id": "aapl:200683925",
+"_ts": 1797891258
+},
+{
+"role_title": "Intern-Engineering (Product Validation)",
+"company": "Microchip Technology",
+"posted_at": "2026-12-21 17:14 ET (first seen)",
+"link": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/AZ---Chandler/Intern-Engineering--Product-Validation-_R4824-26",
+"detected_at": "2026-12-21 17:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "AZ - Chandler",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workdaysite",
+"id": "wd:microchiphr:External:R4824-26",
+"_ts": 1797891258
 }
 ]
