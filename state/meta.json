@@ -5880,7 +5880,7 @@
 "ashby:dittoai": 14,
 "ashby:lendable": 54,
 "ashby:limble": 73,
-"ashby:oligo": 22,
+"ashby:oligo": 23,
 "ashby:parabola-io": 54,
 "ashby:the-robotics-company": 75,
 "greenhouse:60decibelsinc": 30,
@@ -5900,7 +5900,7 @@
 "greenhouse:shein": 79,
 "greenhouse:speechmatics": 23,
 "greenhouse:udemy": 300,
-"greenhouse:xai": 317,
+"greenhouse:xai": 320,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6241,25 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797859968,
 "last_run": {
-"boards": 861,
-"duration_s": 188.9,
+"boards": 4862,
+"duration_s": 503.9,
 "errors": {
-"0": 75,
-"404": 1,
-"429": 279
+"0": 14,
+"404": 2,
+"429": 1029
 },
 "excluded_citizen_only": 0,
-"failed": 355,
+"failed": 1045,
 "immediate": 1,
-"interns": 2804,
-"jobs": 53815,
-"new_alerts": 1,
-"ok": 506,
-"ran_at": "2026-12-21 09:45 ET",
-"throttled": 354,
+"interns": 7208,
+"jobs": 180576,
+"new_alerts": 3,
+"ok": 3817,
+"ran_at": "2026-12-21 09:55 ET",
+"throttled": 1043,
 "top_boards": 404,
-"top_ok": 340,
-"tracked_intern_postings": 33383
+"top_ok": 388,
+"tracked_intern_postings": 33389
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7933,6 +7933,7 @@
 "copart|analyst product technology": 1797373398,
 "copart|engineer erp software": 1797608404,
 "copart|engineer software": 1797603886,
+"copart|engineering software": 1797864929,
 "copeland|support technical": 1796437271,
 "corbion|data lab": 1797697773,
 "corcept therapeutics|access heor market rwe": 1797356169,
@@ -10374,7 +10375,7 @@
 "moog|excellence operational": 1797266637,
 "moog|manufacturing": 1796154318,
 "moog|systems test": 1796951604,
-"morgan stanley|": 1797864342,
+"morgan stanley|": 1797864929,
 "morgan stanley|pwm": 1797345365,
 "morgan street|security": 1796867566,
 "morningstar|": 1796156081,
@@ -11395,7 +11396,7 @@
 "robert bosch venture capital|ai bosch deployment digitalization hcp quality": 1797816126,
 "robert bosch venture capital|ai computer data div embedded engineer extracurricular f m vision": 1796042899,
 "robert bosch venture capital|ai embedded system": 1796693761,
-"robert bosch venture capital|ai engineering native software": 1797489507,
+"robert bosch venture capital|ai engineering native software": 1797864929,
 "robert bosch venture capital|ai research": 1796230471,
 "robert bosch venture capital|assistant digital engagement operations": 1797505124,
 "robert bosch venture capital|assistant engineering genai knowledge": 1797519026,
@@ -13233,5 +13234,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1781
+"sweep_n": 1782
 }
