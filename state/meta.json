@@ -5892,7 +5892,7 @@
 "greenhouse:cribl": 63,
 "greenhouse:defenseunicorns": 11,
 "greenhouse:drivewealth": 46,
-"greenhouse:hankooktireamericacorp": 68,
+"greenhouse:hankooktireamericacorp": 69,
 "greenhouse:interwellhealth": 10,
 "greenhouse:layerzerolabs": 24,
 "greenhouse:lucidbots": 57,
@@ -6241,25 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797822240,
 "last_run": {
-"boards": 4666,
-"duration_s": 291.5,
+"boards": 4866,
+"duration_s": 333.8,
 "errors": {
-"0": 37,
+"0": 45,
 "404": 1,
-"429": 877
+"429": 1044
 },
 "excluded_citizen_only": 0,
-"failed": 915,
+"failed": 1090,
 "immediate": 0,
-"interns": 7158,
-"jobs": 178998,
-"new_alerts": 1,
-"ok": 3751,
-"ran_at": "2026-12-21 05:44 ET",
-"throttled": 914,
-"top_boards": 403,
-"top_ok": 363,
-"tracked_intern_postings": 33262
+"interns": 7141,
+"jobs": 179460,
+"new_alerts": 2,
+"ok": 3776,
+"ran_at": "2026-12-21 06:02 ET",
+"throttled": 1089,
+"top_boards": 404,
+"top_ok": 360,
+"tracked_intern_postings": 33265
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11413,7 +11413,7 @@
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
 "robert bosch venture capital|diablo marketing npd technical tools": 1796755571,
 "robert bosch venture capital|digital management mandatory product strategy": 1797515497,
-"robert bosch venture capital|digital management product strategy": 1797849868,
+"robert bosch venture capital|digital management product strategy": 1797850923,
 "robert bosch venture capital|div emc engineer extracurricular f m test": 1797520873,
 "robert bosch venture capital|div extracurricular f hardware m test": 1797588536,
 "robert bosch venture capital|engineer production": 1797519026,
@@ -11481,6 +11481,7 @@
 "roche|control processes quality technology": 1797008355,
 "roche|data enterprise management master": 1797586313,
 "roche|data optimization science strategies workforce": 1797243884,
+"roche|data science": 1797850923,
 "roche|definition multiple product teams": 1796266751,
 "roche|department development diseases donor early infectious molecular research screening within": 1797468753,
 "roche|development early lab molecular research": 1797442606,
@@ -13218,5 +13219,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1765
+"sweep_n": 1766
 }
