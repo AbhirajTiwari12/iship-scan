@@ -90514,5 +90514,24 @@
 "source": "workday",
 "id": "wd:parsons:Search:AE - Dubai",
 "_ts": 1797864137
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-21 09:45 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Pasadena-California-United-States-of-America/Intern_JR047957",
+"detected_at": "2026-12-21 09:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Pasadena, California, United States of America | Remote, Massachusetts, United States of America | Atlanta, Georgia, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR047957",
+"_ts": 1797864342
 }
 ]
