@@ -6239,28 +6239,26 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1797871009,
+"last_digest": 1797876034,
 "last_run": {
-"boards": 4677,
-"duration_s": 339.9,
+"boards": 861,
+"duration_s": 210.7,
 "errors": {
-"0": 40,
-"403": 2,
-"404": 3,
-"429": 893
+"0": 45,
+"429": 284
 },
 "excluded_citizen_only": 0,
-"failed": 938,
-"immediate": 2,
-"interns": 7004,
-"jobs": 178963,
-"new_alerts": 2,
-"ok": 3739,
-"ran_at": "2026-12-21 12:54 ET",
-"throttled": 933,
+"failed": 329,
+"immediate": 1,
+"interns": 2808,
+"jobs": 54648,
+"new_alerts": 1,
+"ok": 532,
+"ran_at": "2026-12-21 13:00 ET",
+"throttled": 329,
 "top_boards": 403,
-"top_ok": 367,
-"tracked_intern_postings": 33539
+"top_ok": 361,
+"tracked_intern_postings": 33542
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6864,6 +6862,7 @@
 "asml|application engineer qa software": 1797450621,
 "asml|applications engineer": 1796398971,
 "asml|applications engineer field": 1796319193,
+"asml|applications yieldstar": 1797876034,
 "asml|author knowledge management technical": 1796758502,
 "asml|automation bench test": 1796140184,
 "asml|business process": 1796747910,

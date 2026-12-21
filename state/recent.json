@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Bell Labs Platform & ASIC Research Intern",
-"company": "Nokia",
-"posted_at": "2026-12-07",
-"link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41797",
-"detected_at": "2026-12-07 12:57 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "Hardware/Chips",
-"location": "United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 84,
-"source": "oracle",
-"id": "or:fa-evmr-saasfaprod1:CX_1:41797",
-"_ts": 1796666276
-},
-{
 "role_title": "University - Summer 2027 Quantum Computing Research Intern",
 "company": "Booz Allen Hamilton",
 "posted_at": "2026-12-07 13:01 ET (first seen)",
@@ -88709,5 +88690,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
 "_ts": 1797875690
+},
+{
+"role_title": "Internship- YieldStar Applications",
+"company": "ASML",
+"posted_at": "2026-12-21 13:00 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Hillsboro-OR-USA/Internship--YieldStar-Applications_J-00360975",
+"detected_at": "2026-12-21 13:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Hillsboro, OR, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 85,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00360975",
+"_ts": 1797876034
 }
 ]
