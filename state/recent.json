@@ -90381,5 +90381,24 @@
 "source": "workday",
 "id": "wd:asml:asmlext1:J-00361971",
 "_ts": 1797892231
+},
+{
+"role_title": "2027 Research Engineering Intern – PhD – Infrastructure  (ML Evaluation)",
+"company": "Motional",
+"posted_at": "2026-12-21 17:36 ET",
+"link": "https://motional.com/open-positions/?gh_jid=8241034003#/8241034003",
+"detected_at": "2026-12-21 17:37 ET",
+"priority": "DIGEST",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "Boston, Massachusetts, United States; Pittsburgh, Pennsylvania, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "PhD",
+"score": 79,
+"source": "greenhouse",
+"id": "gh:motional:8241034003",
+"_ts": 1797892638
 }
 ]
