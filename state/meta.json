@@ -5882,11 +5882,11 @@
 "ashby:limble": 73,
 "ashby:oligo": 18,
 "ashby:parabola-io": 50,
-"ashby:the-robotics-company": 70,
+"ashby:the-robotics-company": 71,
 "greenhouse:60decibelsinc": 26,
 "greenhouse:abnormalsecurity": 68,
 "greenhouse:amca": 58,
-"greenhouse:apolloio": 73,
+"greenhouse:apolloio": 74,
 "greenhouse:auctane": 71,
 "greenhouse:breezecash": 6,
 "greenhouse:cribl": 59,
@@ -6245,24 +6245,24 @@
 "fails_v": 2,
 "last_digest": 1797813184,
 "last_run": {
-"boards": 859,
-"duration_s": 195.5,
+"boards": 860,
+"duration_s": 191.7,
 "errors": {
-"0": 51,
-"429": 286
+"0": 60,
+"429": 259
 },
 "excluded_citizen_only": 0,
-"failed": 337,
+"failed": 319,
 "immediate": 0,
-"interns": 2982,
-"jobs": 54676,
-"new_alerts": 0,
-"ok": 522,
-"ran_at": "2026-12-20 19:59 ET",
-"throttled": 337,
+"interns": 3048,
+"jobs": 55192,
+"new_alerts": 4,
+"ok": 541,
+"ran_at": "2026-12-20 20:18 ET",
+"throttled": 319,
 "top_boards": 404,
-"top_ok": 354,
-"tracked_intern_postings": 33180
+"top_ok": 362,
+"tracked_intern_postings": 33187
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11899,10 +11899,14 @@
 "sia partners|consultant energy utilities": 1797247380,
 "sia partners|consultant final management year": 1796132735,
 "sidearm sports|intelligence partner": 1797608404,
+"siemens digital industries software|ai development program software strategic student": 1797815931,
 "siemens digital industries software|assurance ebs program quality software strategic student": 1797182288,
 "siemens digital industries software|development eda hav program software strategic student": 1797182288,
 "siemens digital industries software|development eda program software strategic student": 1797182288,
 "siemens digital industries software|development lcs program software strategic student": 1797182288,
+"siemens digital industries software|development program software strategic student": 1797815931,
+"siemens digital industries software|engineering infrastructure program security software strategic student": 1797815931,
+"siemens digital industries software|engineering program software strategic student": 1797815931,
 "siemens|assurance ebs quality software": 1797163981,
 "siemens|development graduate ops research software sw": 1797349039,
 "sierra nevada|electrical engineering": 1796079268,
@@ -13208,5 +13212,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1724
+"sweep_n": 1725
 }
