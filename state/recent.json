@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Logistics Technical Writing Internship",
-"company": "Bosch Group",
-"posted_at": "2026-12-07 08:57 ET (first seen)",
-"link": "https://zapply.jobs/l/d/sr-BoschGroup-744000165741529?s=gh-internships-2027",
-"detected_at": "2026-12-07 08:57 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "SWE",
-"location": "Pineville, NC",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 87,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/sr-BoschGroup-744000165741529",
-"_ts": 1796651871
-},
-{
 "role_title": "Instrumentation & Controls Engineer Intern or Co-Op (Summer 2027)",
 "company": "Nexus Engineering Group",
 "posted_at": "2026-12-07 09:02 ET",
@@ -90837,5 +90818,43 @@
 "source": "workday",
 "id": "wd:philips:jobs-and-careers:597122",
 "_ts": 1797861066
+},
+{
+"role_title": "10189: Driver Apprentice-City",
+"company": "FedEx Freight",
+"posted_at": "2026-12-21 09:01 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFNNWNorth-Newark/XMLNAME-10189--Driver-Apprentice-City_RC7182",
+"detected_at": "2026-12-21 09:01 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFNNW/North Newark",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC7182",
+"_ts": 1797861666
+},
+{
+"role_title": "Internship - Mechanical Engineering - AI-Ready Data Centre Cooling",
+"company": "ING",
+"posted_at": "2026-12-21 09:01 ET (first seen)",
+"link": "https://ing.wd3.myworkdayjobs.com/icsgblcor/job/WP-Rotterdam---Wilgenplas/Internship---Mechanical-Engineering---AI-Ready-Data-Centre-Cooling_REQ-10126523",
+"detected_at": "2026-12-21 09:01 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "WP (Rotterdam - Wilgenplas)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:ing:icsgblcor:REQ-10126523",
+"_ts": 1797861666
 }
 ]

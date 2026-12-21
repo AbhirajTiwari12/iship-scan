@@ -5880,7 +5880,7 @@
 "ashby:dittoai": 14,
 "ashby:lendable": 54,
 "ashby:limble": 73,
-"ashby:oligo": 18,
+"ashby:oligo": 19,
 "ashby:parabola-io": 54,
 "ashby:the-robotics-company": 75,
 "greenhouse:60decibelsinc": 30,
@@ -5900,7 +5900,7 @@
 "greenhouse:shein": 79,
 "greenhouse:speechmatics": 23,
 "greenhouse:udemy": 300,
-"greenhouse:xai": 307,
+"greenhouse:xai": 308,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6241,24 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797859968,
 "last_run": {
-"boards": 861,
-"duration_s": 201.5,
+"boards": 4862,
+"duration_s": 447.3,
 "errors": {
-"0": 62,
-"429": 279
+"0": 42,
+"404": 2,
+"429": 996
 },
 "excluded_citizen_only": 0,
-"failed": 341,
-"immediate": 1,
-"interns": 2842,
-"jobs": 54392,
-"new_alerts": 1,
-"ok": 520,
-"ran_at": "2026-12-21 08:51 ET",
-"throttled": 341,
-"top_boards": 403,
-"top_ok": 349,
-"tracked_intern_postings": 33358
+"failed": 1040,
+"immediate": 0,
+"interns": 7147,
+"jobs": 180623,
+"new_alerts": 2,
+"ok": 3822,
+"ran_at": "2026-12-21 09:01 ET",
+"throttled": 1038,
+"top_boards": 404,
+"top_ok": 358,
+"tracked_intern_postings": 33364
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8401,7 +8402,7 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "federal reserve system|information library science": 1797640551,
-"fedex freight|10189 apprentice city driver": 1797830063,
+"fedex freight|10189 apprentice city driver": 1797861666,
 "fedex freight|10580 apprentice driver road": 1797830063,
 "fedex freight|10591 apprentice b class driver": 1797519026,
 "fedex freight|apprentice b class driver": 1797517295,
@@ -9250,6 +9251,7 @@
 "ingredion|controls engineering process": 1797344556,
 "ingredion|engineering": 1797266831,
 "ing|26 27 fba wb": 1796132735,
+"ing|ai centre cooling data engineering mechanical ready": 1797861666,
 "ing|client services team uk": 1797636530,
 "ing|design research": 1796828074,
 "ing|fec i": 1797602106,
@@ -13224,5 +13226,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1777
+"sweep_n": 1778
 }
