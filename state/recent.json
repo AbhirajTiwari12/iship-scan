@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Mainframe Software Engineer Apprentice",
-"company": "U.S. Bank",
-"posted_at": "2026-12-07",
-"link": "https://usbank.wd1.myworkdayjobs.com/us_bank_careers/job/Hopkins-MN/Mainframe-Software-Engineer-Apprentice_2026-0037168",
-"detected_at": "2026-12-07 04:39 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "SWE",
-"location": "Hopkins, MN",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 46,
-"source": "feed:applyguy",
-"id": "fd:applyguy:529db883-a036-4876-ae83-1bd0e6289cf9",
-"_ts": 1796636387
-},
-{
-"role_title": "1st Shift- Maintenance Intern MG01- Clarksville Plant",
-"company": "Tyson Foods",
-"posted_at": "2026-12-07 04:46 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0500675?s=gh-internships-2027",
-"detected_at": "2026-12-07 04:46 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Clarksville Plant -...",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 39,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-tysonfoods-tsn-R0500675",
-"_ts": 1796636795
-},
-{
 "role_title": "Pharmacy Intern",
 "company": "CVS Health",
 "posted_at": "2026-12-07 05:29 ET (first seen)",
@@ -90951,5 +90913,24 @@
 "source": "workday",
 "id": "wd:vrtx:vertex_careers:REQ-31305",
 "_ts": 1797839930
+},
+{
+"role_title": "Paid Internship in AI Application Team (f/m)",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-21 05:05 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000168197530",
+"detected_at": "2026-12-21 05:05 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Warszawa, Województwo mazowieckie, PL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000168197530",
+"_ts": 1797847504
 }
 ]
