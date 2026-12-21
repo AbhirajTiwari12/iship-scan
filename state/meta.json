@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 11,
+"ashby:ai-bio": 12,
 "ashby:bridger": 18,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 279,
 "ashby:context": 52,
@@ -6194,6 +6194,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
+"workday:huntelec|wd501|HuntElectric_Careers": 1,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6240,25 +6241,26 @@
 "fails_v": 2,
 "last_digest": 1797865455,
 "last_run": {
-"boards": 4865,
-"duration_s": 434.3,
+"boards": 4670,
+"duration_s": 384.6,
 "errors": {
-"0": 52,
-"404": 2,
-"429": 989
+"0": 46,
+"403": 1,
+"404": 1,
+"429": 853
 },
 "excluded_citizen_only": 0,
-"failed": 1043,
+"failed": 901,
 "immediate": 0,
-"interns": 7052,
-"jobs": 179625,
-"new_alerts": 1,
-"ok": 3822,
-"ran_at": "2026-12-21 10:25 ET",
-"throttled": 1041,
+"interns": 7051,
+"jobs": 179390,
+"new_alerts": 2,
+"ok": 3769,
+"ran_at": "2026-12-21 10:33 ET",
+"throttled": 899,
 "top_boards": 403,
-"top_ok": 353,
-"tracked_intern_postings": 33402
+"top_ok": 357,
+"tracked_intern_postings": 33405
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8676,6 +8678,7 @@
 "genentech|ai biology translation": 1797449647,
 "genentech|ai cscoe discovery drug infrastructure learning machine": 1797359551,
 "genentech|ai discovery drug": 1796922407,
+"genentech|ai discovery drug genentech molecule roche small team": 1797867212,
 "genentech|ai engineering evaluation intelligence operational test": 1797523265,
 "genentech|aibt": 1797010042,
 "genentech|aibt cbm center computational excellence sciences": 1797441465,
@@ -10546,6 +10549,7 @@
 "new york post|10 24 a hours news reporting week weeks": 1796439111,
 "new york post|10 24 a hours page reporting six week weeks": 1796439111,
 "new york times|cybersecurity": 1797517862,
+"new york times|global operations program security": 1797867212,
 "newmark|": 1796233245,
 "newmark|consulting management newmark": 1797716443,
 "newyork presbyterian|diem per pharmacy": 1796332126,
@@ -13237,5 +13241,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1784
+"sweep_n": 1785
 }
