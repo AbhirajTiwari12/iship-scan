@@ -88595,5 +88595,24 @@
 "source": "oracle",
 "id": "or:ebcs:CX_1:46825",
 "_ts": 1797880332
+},
+{
+"role_title": "Intern, Electrical Engineering",
+"company": "Moog",
+"posted_at": "2026-12-21 14:17 ET (first seen)",
+"link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Torrance-CA/Intern--Electrical-Engineering_R-26-19824",
+"detected_at": "2026-12-21 14:17 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "EE/ECE",
+"location": "Torrance, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 60,
+"source": "workday",
+"id": "wd:moog:moog_external_career_site:R-26-19824",
+"_ts": 1797880646
 }
 ]

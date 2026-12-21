@@ -5918,7 +5918,7 @@
 "fails": {
 "ashby:ai-bio": 13,
 "ashby:bridger": 18,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 283,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 284,
 "ashby:context": 53,
 "ashby:corvus-robotics": 14,
 "ashby:cursor": 314,
@@ -6286,25 +6286,25 @@
 "fails_v": 2,
 "last_digest": 1797876034,
 "last_run": {
-"boards": 4923,
-"duration_s": 310.8,
+"boards": 865,
+"duration_s": 208.2,
 "errors": {
-"0": 74,
-"404": 3,
-"429": 1063
+"0": 59,
+"404": 1,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 1140,
+"failed": 329,
 "immediate": 0,
-"interns": 6880,
-"jobs": 179106,
-"new_alerts": 3,
-"ok": 3783,
-"ran_at": "2026-12-21 14:12 ET",
-"throttled": 1137,
+"interns": 2813,
+"jobs": 54610,
+"new_alerts": 1,
+"ok": 536,
+"ran_at": "2026-12-21 14:17 ET",
+"throttled": 328,
 "top_boards": 405,
-"top_ok": 335,
-"tracked_intern_postings": 33673
+"top_ok": 355,
+"tracked_intern_postings": 33676
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10456,7 +10456,7 @@
 "moog|design embedded engineering systems": 1797615915,
 "moog|design engineering": 1796951604,
 "moog|ehs": 1797634127,
-"moog|electrical engineering": 1797876642,
+"moog|electrical engineering": 1797880646,
 "moog|engineering facilities": 1797005935,
 "moog|engineering industrial manufacturing": 1797486168,
 "moog|engineering internships undergraduate wolverhampton": 1797359551,
