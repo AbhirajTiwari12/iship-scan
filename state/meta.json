@@ -6189,7 +6189,7 @@
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 18,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 201,
+"workday:gtsgbu|wd3|Careers": 202,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
@@ -6242,23 +6242,24 @@
 "last_digest": 1797871009,
 "last_run": {
 "boards": 861,
-"duration_s": 202.0,
+"duration_s": 213.6,
 "errors": {
-"0": 48,
-"429": 282
+"0": 50,
+"403": 1,
+"429": 277
 },
 "excluded_citizen_only": 0,
-"failed": 330,
-"immediate": 1,
-"interns": 2815,
-"jobs": 54563,
+"failed": 328,
+"immediate": 0,
+"interns": 2779,
+"jobs": 54610,
 "new_alerts": 1,
-"ok": 531,
-"ran_at": "2026-12-21 12:08 ET",
-"throttled": 330,
+"ok": 533,
+"ran_at": "2026-12-21 12:11 ET",
+"throttled": 327,
 "top_boards": 403,
-"top_ok": 364,
-"tracked_intern_postings": 33506
+"top_ok": 359,
+"tracked_intern_postings": 33508
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13240,6 +13241,7 @@
 "zoetis services|global manufacturing technology": 1797267850,
 "zoetis services|information security": 1796319553,
 "zoetis services|managed services": 1796139070,
+"zoetis|affairs corporate": 1797873119,
 "zoetis|ai assistant development": 1796244098,
 "zoetis|animal behavior laboratory veterinarian": 1796740993,
 "zoetis|control quality": 1797289597,

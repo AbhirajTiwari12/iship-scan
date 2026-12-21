@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Software Engineer Intern, AI Enablement (USA)",
-"company": "Pinterest",
-"posted_at": "2026-12-07 12:07 ET",
-"link": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
-"detected_at": "2026-12-07 12:11 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "AI/ML",
-"location": "San Francisco, CA, US; Seattle, WA, US",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 94,
-"source": "greenhouse",
-"id": "gh:pinterest:8443043",
-"_ts": 1796663483
-},
-{
-"role_title": "Pharmacy Graduate Intern",
-"company": "Albertsons",
-"posted_at": "2026-12-07",
-"link": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/800994",
-"detected_at": "2026-12-07 12:11 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Grand Junction, CO, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "MS",
-"score": 41,
-"source": "oracle",
-"id": "or:eofd:CX_1001:800994",
-"_ts": 1796663483
-},
-{
 "role_title": "Materials & Processes and Mechanical Disciplines Engineering Intern (Summer 2027) (Onsite)",
 "company": "RTX",
 "posted_at": "2026-12-07 12:14 ET (first seen)",
@@ -88918,5 +88880,24 @@
 "source": "workday",
 "id": "wd:intel:External:JR0286814",
 "_ts": 1797872912
+},
+{
+"role_title": "Corporate Affairs Intern",
+"company": "Zoetis",
+"posted_at": "2026-12-21 12:11 ET (first seen)",
+"link": "https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/Corporate-Affairs-Intern_JR00022411-2?utm_source=zapply",
+"detected_at": "2026-12-21 12:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Parsippany",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply://zoetis.wd5.myworkdayjobs.com/zoetis/job/Parsippany/Corporate-Affairs-Intern_JR00022411-2",
+"_ts": 1797873119
 }
 ]
