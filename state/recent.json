@@ -90457,5 +90457,24 @@
 "source": "workday",
 "id": "wd:cibc:search:2620147",
 "_ts": 1797893154
+},
+{
+"role_title": "Engineering/Construction Project Controls PP&C Intern  (Masters level)",
+"company": "Honeywell",
+"posted_at": "2026-12-21 18:01 ET (first seen)",
+"link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160311?utm_source=zapply",
+"detected_at": "2026-12-21 18:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Embedded/Firmware",
+"location": "Rosemont, IL, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "MS",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:ps://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160311",
+"_ts": 1797894098
 }
 ]

@@ -6290,24 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797892231,
 "last_run": {
-"boards": 4721,
-"duration_s": 345.6,
+"boards": 864,
+"duration_s": 189.0,
 "errors": {
-"0": 32,
-"429": 845
+"0": 31,
+"429": 270
 },
 "excluded_citizen_only": 0,
-"failed": 877,
+"failed": 301,
 "immediate": 1,
-"interns": 7232,
-"jobs": 181718,
-"new_alerts": 3,
-"ok": 3844,
-"ran_at": "2026-12-21 17:45 ET",
-"throttled": 877,
-"top_boards": 406,
-"top_ok": 374,
-"tracked_intern_postings": 33922
+"interns": 2910,
+"jobs": 55755,
+"new_alerts": 1,
+"ok": 563,
+"ran_at": "2026-12-21 18:01 ET",
+"throttled": 301,
+"top_boards": 405,
+"top_ok": 379,
+"tracked_intern_postings": 33930
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9169,6 +9169,7 @@
 "honeywell|bachelor management materials s": 1796072864,
 "honeywell|bachelors engineer software": 1796073983,
 "honeywell|bachelors sourcing specialist strategic": 1797464075,
+"honeywell|c construction controls engineering level masters pp project": 1797894098,
 "honeywell|chemical engineering level master s": 1796173909,
 "honeywell|controls masters project": 1796082606,
 "honeywell|cyber global masters security software": 1796773681,
