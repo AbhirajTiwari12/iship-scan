@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Apprentice - Technology",
-"company": "Target",
-"posted_at": "2026-12-07 09:55 ET (first seen)",
-"link": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1",
-"detected_at": "2026-12-07 09:55 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "SWE",
-"location": "2 Locations",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 48,
-"source": "workday",
-"id": "wd:target:targetcareers:R0000483032",
-"_ts": 1796655355
-},
-{
 "role_title": "IP Design Engineering Student Worker",
 "company": "Intel",
 "posted_at": "2026-12-07 10:05 ET (first seen)",
@@ -90495,5 +90476,43 @@
 "source": "workday",
 "id": "wd:copart:copart:JR113335",
 "_ts": 1797864929
+},
+{
+"role_title": "Clinica Study Unit Internship",
+"company": "Sanofi",
+"posted_at": "2026-12-21 10:04 ET (first seen)",
+"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Milano/Clinica-Study-Unit-Internship_R2884248",
+"detected_at": "2026-12-21 10:04 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Milano",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:sanofi:SanofiCareers:R2884248",
+"_ts": 1797865455
+},
+{
+"role_title": "Immigration Intern",
+"company": "Vialto Partners",
+"posted_at": "2026-12-21 10:04 ET (first seen)",
+"link": "https://vialto.wd107.myworkdayjobs.com/vialtoexternalcareers/job/Cape-Town/Immigration-Intern_REQ909446",
+"detected_at": "2026-12-21 10:04 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Cape Town",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:vialto:vialtoexternalcareers:REQ909446",
+"_ts": 1797865455
 }
 ]

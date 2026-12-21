@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 9,
+"ashby:ai-bio": 10,
 "ashby:bridger": 18,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 279,
 "ashby:context": 52,
@@ -5895,7 +5895,7 @@
 "greenhouse:hankooktireamericacorp": 72,
 "greenhouse:interwellhealth": 10,
 "greenhouse:layerzerolabs": 24,
-"greenhouse:lucidbots": 57,
+"greenhouse:lucidbots": 58,
 "greenhouse:qgenda": 53,
 "greenhouse:shein": 79,
 "greenhouse:speechmatics": 23,
@@ -6178,7 +6178,6 @@
 "workday:cvshealth|wd1|CVS_Health_Careers": 6,
 "workday:cw|wd1|external": 6,
 "workday:disney|wd5|disneycareer": 6,
-"workday:disney|wd5|disneycareerdc": 6,
 "workday:draftkings|wd1|Campus_Career_Portal": 6,
 "workday:draftkings|wd1|Employee_Referral_Portal": 6,
 "workday:ecolab|wd1|ecolab_external": 6,
@@ -6239,27 +6238,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1797859968,
+"last_digest": 1797865455,
 "last_run": {
-"boards": 4862,
-"duration_s": 503.9,
+"boards": 4670,
+"duration_s": 488.9,
 "errors": {
-"0": 14,
+"0": 46,
 "404": 2,
-"429": 1029
+"429": 873
 },
 "excluded_citizen_only": 0,
-"failed": 1045,
-"immediate": 1,
-"interns": 7208,
-"jobs": 180576,
-"new_alerts": 3,
-"ok": 3817,
-"ran_at": "2026-12-21 09:55 ET",
-"throttled": 1043,
-"top_boards": 404,
-"top_ok": 388,
-"tracked_intern_postings": 33389
+"failed": 921,
+"immediate": 0,
+"interns": 7061,
+"jobs": 179451,
+"new_alerts": 2,
+"ok": 3749,
+"ran_at": "2026-12-21 10:04 ET",
+"throttled": 919,
+"top_boards": 403,
+"top_ok": 358,
+"tracked_intern_postings": 33396
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11772,6 +11771,7 @@
 "sanofi|cambridge evidence generation ma medical": 1797347869,
 "sanofi|cambridge large ma molecule research": 1797257736,
 "sanofi|cambridge ma opportunities": 1797263446,
+"sanofi|clinica study unit": 1797865455,
 "sanofi|ds manufacturing pa swiftwater": 1796135632,
 "sanofi|engineering pa process swiftwater": 1796749232,
 "sanofi|factory pa smart swiftwater": 1796145976,
@@ -12905,6 +12905,7 @@
 "veterans united|area city kansas seo": 1797267850,
 "vhb|architect landscape": 1796963518,
 "vhb|design landscape": 1796963518,
+"vialto partners|immigration": 1797865455,
 "viasat|ai fellow intelligence market research": 1797031911,
 "viasat|automation engineer system test": 1796959159,
 "viasat|cybersecurity engineer software": 1796702713,
@@ -13234,5 +13235,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1782
+"sweep_n": 1783
 }
