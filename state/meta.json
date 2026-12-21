@@ -6290,24 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797886934,
 "last_run": {
-"boards": 4721,
-"duration_s": 348.2,
+"boards": 870,
+"duration_s": 200.7,
 "errors": {
-"0": 40,
-"429": 832
+"0": 49,
+"429": 261
 },
 "excluded_citizen_only": 0,
-"failed": 872,
-"immediate": 2,
-"interns": 7234,
-"jobs": 181583,
-"new_alerts": 4,
-"ok": 3849,
-"ran_at": "2026-12-21 17:18 ET",
-"throttled": 872,
+"failed": 310,
+"immediate": 1,
+"interns": 2916,
+"jobs": 55347,
+"new_alerts": 1,
+"ok": 560,
+"ran_at": "2026-12-21 17:23 ET",
+"throttled": 310,
 "top_boards": 406,
-"top_ok": 367,
-"tracked_intern_postings": 33904
+"top_ok": 371,
+"tracked_intern_postings": 33907
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8312,6 +8312,7 @@
 "eaton|coolers design engineer nitrogen product": 1796138710,
 "eaton|d engineering r": 1797868874,
 "eaton|design engineer": 1797365090,
+"eaton|ehs": 1797891838,
 "eaton|engineer environmental": 1796052818,
 "eaton|engineer manufacturing": 1796759442,
 "eaton|engineer manufacturing mechanical": 1796053358,
