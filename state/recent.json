@@ -88804,5 +88804,43 @@
 "source": "workday",
 "id": "wd:pae:amentum_careers:R0178953",
 "_ts": 1797874359
+},
+{
+"role_title": "Internship-Algoritm Apps Engineer",
+"company": "ASML",
+"posted_at": "2026-12-21 12:36 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Algoritm-Apps-Engineer_J-00361586",
+"detected_at": "2026-12-21 12:36 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Other Eng",
+"location": "San Jose, CA, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00361586",
+"_ts": 1797874567
+},
+{
+"role_title": "2027 Summer Intern - Manufacturing Controls Engineer",
+"company": "General Motors",
+"posted_at": "2026-12-21 12:36 ET (first seen)",
+"link": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Arlington-Texas-United-States-of-America/XMLNAME-2027-Summer-Intern---Manufacturing-Controls-Engineer_JR-202618844",
+"detected_at": "2026-12-21 12:36 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Embedded/Firmware",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:generalmotors:Careers_GM:JR-202618844",
+"_ts": 1797874567
 }
 ]
