@@ -88671,5 +88671,24 @@
 "source": "workday",
 "id": "wd:marmon:Marmon_Internships:JR0000047659",
 "_ts": 1797880873
+},
+{
+"role_title": "2027 Summer Change Management Intern (4 months)",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-21 14:31 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/MONTRAL-Quebec-Canada/XMLNAME-2027-Summer-Change-Management-Intern--4-months-_R-0000195638-1",
+"detected_at": "2026-12-21 14:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:rbc:RBCEARLYTALENT1:R-0000195638",
+"_ts": 1797881471
 }
 ]

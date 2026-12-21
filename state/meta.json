@@ -5918,7 +5918,7 @@
 "fails": {
 "ashby:ai-bio": 13,
 "ashby:bridger": 18,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 285,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 287,
 "ashby:context": 54,
 "ashby:corvus-robotics": 14,
 "ashby:cursor": 314,
@@ -6284,27 +6284,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1797876034,
+"last_digest": 1797881471,
 "last_run": {
-"boards": 4726,
-"duration_s": 396.1,
+"boards": 865,
+"duration_s": 181.3,
 "errors": {
-"0": 27,
-"404": 3,
-"429": 863
+"0": 235,
+"404": 1,
+"429": 110
 },
 "excluded_citizen_only": 0,
-"failed": 893,
-"immediate": 0,
-"interns": 7149,
-"jobs": 181585,
-"new_alerts": 3,
-"ok": 3833,
-"ran_at": "2026-12-21 14:21 ET",
-"throttled": 890,
+"failed": 346,
+"immediate": 1,
+"interns": 2065,
+"jobs": 52560,
+"new_alerts": 1,
+"ok": 519,
+"ran_at": "2026-12-21 14:31 ET",
+"throttled": 345,
 "top_boards": 405,
-"top_ok": 384,
-"tracked_intern_postings": 33689
+"top_ok": 378,
+"tracked_intern_postings": 33691
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11676,6 +11676,7 @@
 "royal bank of canada|4 associate months operations opportunities student technology": 1797871411,
 "royal bank of canada|4 business months operations opportunities student support technology": 1797225872,
 "royal bank of canada|4 capital developer halifax markets months opportunities qts software student": 1797469123,
+"royal bank of canada|4 change management months": 1797881471,
 "royal bank of canada|advisor banking client greater personal region student vancouver": 1797447370,
 "royal bank of canada|advisor banking client manitoba personal": 1797284106,
 "royal bank of canada|advisor banking client nova personal scotia student": 1796878232,
