@@ -6290,23 +6290,23 @@
 "last_digest": 1797881471,
 "last_run": {
 "boards": 865,
-"duration_s": 193.8,
+"duration_s": 203.5,
 "errors": {
-"0": 205,
-"429": 112
+"0": 317,
+"429": 36
 },
 "excluded_citizen_only": 0,
-"failed": 317,
-"immediate": 0,
-"interns": 2779,
-"jobs": 54717,
-"new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-21 15:30 ET",
-"throttled": 317,
+"failed": 353,
+"immediate": 2,
+"interns": 2084,
+"jobs": 52253,
+"new_alerts": 2,
+"ok": 512,
+"ran_at": "2026-12-21 15:37 ET",
+"throttled": 353,
 "top_boards": 406,
-"top_ok": 370,
-"tracked_intern_postings": 33765
+"top_ok": 384,
+"tracked_intern_postings": 33767
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8494,6 +8494,7 @@
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|corporate services support undergraduate": 1796937563,
 "fidelity investments|data development quantitative science": 1796318833,
+"fidelity investments|interns targeted": 1797885439,
 "fieldpulse|ai manager product": 1796667083,
 "fieldpulse|it procurement": 1796745916,
 "fightcamp|53632 campaign com developer fightcamp github https internships jobs medium productivity readme source swejoblists utm": 1797485374,
@@ -9107,7 +9108,7 @@
 "hitachi|environmental health safety": 1796962791,
 "hitachi|manufacturing smart": 1797568454,
 "hitachi|planner project": 1796747394,
-"hitachi|power research system": 1797883832,
+"hitachi|power research system": 1797885439,
 "hitachi|robotics": 1797568454,
 "hmh|engineering mechanical": 1796844372,
 "hntb|architect": 1796268549,
