@@ -6203,7 +6203,7 @@
 "workday:lendingclub|wd1|external": 36,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 36,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 37,
 "workday:mars|wd3|external": 6,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
@@ -6241,24 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797859968,
 "last_run": {
-"boards": 4860,
-"duration_s": 497.6,
+"boards": 4667,
+"duration_s": 388.3,
 "errors": {
-"0": 52,
-"429": 1065
+"0": 51,
+"403": 1,
+"429": 873
 },
 "excluded_citizen_only": 0,
-"failed": 1117,
+"failed": 925,
 "immediate": 0,
-"interns": 7037,
-"jobs": 178304,
-"new_alerts": 2,
-"ok": 3743,
-"ran_at": "2026-12-21 08:32 ET",
-"throttled": 1117,
+"interns": 7096,
+"jobs": 179105,
+"new_alerts": 1,
+"ok": 3742,
+"ran_at": "2026-12-21 08:41 ET",
+"throttled": 924,
 "top_boards": 403,
-"top_ok": 346,
-"tracked_intern_postings": 33354
+"top_ok": 351,
+"tracked_intern_postings": 33356
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7985,6 +7986,7 @@
 "corsair|engineering reliability site": 1797582014,
 "corsair|engineering software": 1797582014,
 "corsair|marketing technical": 1797582014,
+"cortland|atlanta ga investments": 1797860486,
 "coserv|engineer software": 1797291452,
 "costar|arlington engineer security va": 1796072381,
 "costar|data richmond science va": 1796393976,
@@ -13222,5 +13224,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1776
+"sweep_n": 1777
 }
