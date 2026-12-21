@@ -6242,23 +6242,23 @@
 "last_digest": 1797876034,
 "last_run": {
 "boards": 861,
-"duration_s": 215.0,
+"duration_s": 211.7,
 "errors": {
-"0": 28,
-"429": 268
+"0": 65,
+"429": 287
 },
 "excluded_citizen_only": 0,
-"failed": 296,
+"failed": 352,
 "immediate": 1,
-"interns": 2985,
-"jobs": 55710,
-"new_alerts": 3,
-"ok": 565,
-"ran_at": "2026-12-21 13:36 ET",
-"throttled": 296,
+"interns": 2746,
+"jobs": 53761,
+"new_alerts": 2,
+"ok": 509,
+"ran_at": "2026-12-21 13:40 ET",
+"throttled": 352,
 "top_boards": 403,
-"top_ok": 369,
-"tracked_intern_postings": 33581
+"top_ok": 337,
+"tracked_intern_postings": 33583
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6909,7 +6909,7 @@
 "asml|engineer process": 1797561205,
 "asml|engineer production": 1797557749,
 "asml|engineer sequence": 1797343188,
-"asml|engineer software": 1796139070,
+"asml|engineer software": 1797878434,
 "asml|engineering metrology non optical product": 1796237605,
 "asml|engineering optical": 1796237605,
 "asml|euv hbo sustaining": 1796694511,
@@ -7661,6 +7661,7 @@
 "center for strategic and studies|american innovation renewing": 1797011686,
 "center for strategic and studies|critical fellow minerals program security": 1796743563,
 "center for strategic and studies|issues nuclear on project": 1796655919,
+"centerfield|6 engineer month software": 1797878434,
 "centerfield|engineer software": 1797874031,
 "centerstone|bachelor level": 1796162785,
 "centerstone|level master": 1796747585,
