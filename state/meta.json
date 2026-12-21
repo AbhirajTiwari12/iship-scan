@@ -6194,7 +6194,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
-"workday:huntelec|wd501|HuntElectric_Careers": 1,
+"workday:huntelec|wd501|HuntElectric_Careers": 2,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6241,25 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797865455,
 "last_run": {
-"boards": 4865,
-"duration_s": 492.7,
+"boards": 4664,
+"duration_s": 452.2,
 "errors": {
-"0": 43,
-"404": 2,
-"429": 1023
+"0": 46,
+"403": 1,
+"429": 881
 },
 "excluded_citizen_only": 0,
-"failed": 1068,
-"immediate": 0,
-"interns": 7182,
-"jobs": 179028,
-"new_alerts": 3,
-"ok": 3797,
-"ran_at": "2026-12-21 10:52 ET",
-"throttled": 1066,
+"failed": 928,
+"immediate": 1,
+"interns": 6937,
+"jobs": 178459,
+"new_alerts": 2,
+"ok": 3736,
+"ran_at": "2026-12-21 11:01 ET",
+"throttled": 927,
 "top_boards": 403,
-"top_ok": 358,
-"tracked_intern_postings": 33425
+"top_ok": 353,
+"tracked_intern_postings": 33429
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8219,6 +8219,7 @@
 "eaton|air design engineer product refueling to": 1796121462,
 "eaton|chain quality": 1796053358,
 "eaton|coolers design engineer nitrogen product": 1796138710,
+"eaton|d engineering r": 1797868874,
 "eaton|design engineer": 1797365090,
 "eaton|engineer environmental": 1796052818,
 "eaton|engineer manufacturing": 1796759442,
@@ -12146,6 +12147,7 @@
 "stanley black and decker|cae engineering materials": 1796331405,
 "stantec|applied research water": 1796304179,
 "stantec|architectural": 1796234959,
+"stantec|buildings engineering process": 1797868874,
 "stantec|civil community development engineering": 1796217902,
 "stantec|civil engineering": 1797519026,
 "stantec|civil engineering transportation": 1796228343,
@@ -13243,5 +13245,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1786
+"sweep_n": 1787
 }
