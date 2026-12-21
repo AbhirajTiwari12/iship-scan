@@ -5892,7 +5892,7 @@
 "greenhouse:cribl": 63,
 "greenhouse:defenseunicorns": 11,
 "greenhouse:drivewealth": 46,
-"greenhouse:hankooktireamericacorp": 71,
+"greenhouse:hankooktireamericacorp": 72,
 "greenhouse:interwellhealth": 10,
 "greenhouse:layerzerolabs": 24,
 "greenhouse:lucidbots": 57,
@@ -6241,25 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797822240,
 "last_run": {
-"boards": 4866,
-"duration_s": 512.5,
+"boards": 4672,
+"duration_s": 358.6,
 "errors": {
-"0": 28,
+"0": 32,
 "404": 1,
-"429": 1070
+"429": 869
 },
 "excluded_citizen_only": 0,
-"failed": 1099,
+"failed": 902,
 "immediate": 0,
-"interns": 7191,
-"jobs": 179303,
-"new_alerts": 0,
-"ok": 3767,
-"ran_at": "2026-12-21 06:34 ET",
-"throttled": 1098,
+"interns": 7044,
+"jobs": 179588,
+"new_alerts": 1,
+"ok": 3770,
+"ran_at": "2026-12-21 06:43 ET",
+"throttled": 901,
 "top_boards": 404,
-"top_ok": 380,
-"tracked_intern_postings": 33281
+"top_ok": 374,
+"tracked_intern_postings": 33282
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12943,6 +12943,7 @@
 "vulcan elements|graduate metallization": 1797451399,
 "vulcan elements|materials process": 1797453227,
 "vulcanelements|design instructional": 1797614773,
+"vusion|engineer solution": 1797853391,
 "w j deutsch and sons|cybersecurity": 1796415094,
 "w r berkley|actuarial": 1796241747,
 "w r berkley|architecture enterprise": 1797376897,
@@ -13219,5 +13220,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1768
+"sweep_n": 1769
 }
