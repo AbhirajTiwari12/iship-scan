@@ -6290,25 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797886934,
 "last_run": {
-"boards": 4718,
-"duration_s": 361.8,
+"boards": 865,
+"duration_s": 185.8,
 "errors": {
-"0": 33,
-"404": 1,
-"429": 840
+"0": 41,
+"429": 253
 },
 "excluded_citizen_only": 0,
-"failed": 874,
-"immediate": 0,
-"interns": 7097,
-"jobs": 181295,
+"failed": 294,
+"immediate": 1,
+"interns": 2921,
+"jobs": 55845,
 "new_alerts": 1,
-"ok": 3844,
-"ran_at": "2026-12-21 16:48 ET",
-"throttled": 873,
+"ok": 571,
+"ran_at": "2026-12-21 16:58 ET",
+"throttled": 294,
 "top_boards": 405,
 "top_ok": 375,
-"tracked_intern_postings": 33878
+"tracked_intern_postings": 33883
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10453,6 +10452,7 @@
 "mitre|analytics data economic research": 1796075264,
 "mitre|cyber engineer operations": 1796022707,
 "mitre|electronics embedded prototype security": 1796064866,
+"mitre|engineer sensors underwater": 1797890283,
 "mitre|engineer systems": 1796255536,
 "mitre|futures tech": 1796022707,
 "mkg productions|designer graphic": 1796305108,

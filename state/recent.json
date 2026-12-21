@@ -90115,5 +90115,24 @@
 "source": "workday",
 "id": "wd:slihrms:careers:R-174189",
 "_ts": 1797889712
+},
+{
+"role_title": "Underwater Sensors Engineer Intern",
+"company": "MITRE",
+"posted_at": "2026-12-19",
+"link": "https://careers.mitre.org/us/en/job/R118077/Underwater-Sensors-Engineer-Intern?utm_source=zapply",
+"detected_at": "2026-12-21 16:58 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Bedford, Massachusetts",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "feed:zapply",
+"id": "fd:zapply:https://careers.mitre.org/us/en/job/R118077/Underwater-Sensors-Engineer-Intern",
+"_ts": 1797890283
 }
 ]
