@@ -5883,7 +5883,7 @@
 "ashby:oligo": 18,
 "ashby:parabola-io": 50,
 "ashby:the-robotics-company": 75,
-"greenhouse:60decibelsinc": 27,
+"greenhouse:60decibelsinc": 28,
 "greenhouse:abnormalsecurity": 68,
 "greenhouse:amca": 58,
 "greenhouse:apolloio": 78,
@@ -6242,24 +6242,25 @@
 "fails_v": 2,
 "last_digest": 1797822240,
 "last_run": {
-"boards": 867,
-"duration_s": 206.3,
+"boards": 4676,
+"duration_s": 333.7,
 "errors": {
-"0": 302,
-"429": 32
+"0": 28,
+"404": 1,
+"429": 886
 },
 "excluded_citizen_only": 0,
-"failed": 334,
-"immediate": 0,
-"interns": 2106,
-"jobs": 53148,
-"new_alerts": 0,
-"ok": 533,
-"ran_at": "2026-12-21 00:20 ET",
-"throttled": 334,
+"failed": 915,
+"immediate": 1,
+"interns": 7155,
+"jobs": 179343,
+"new_alerts": 1,
+"ok": 3761,
+"ran_at": "2026-12-21 00:24 ET",
+"throttled": 914,
 "top_boards": 403,
-"top_ok": 393,
-"tracked_intern_postings": 33207
+"top_ok": 378,
+"tracked_intern_postings": 33208
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11728,6 +11729,7 @@
 "samsung|computational designer": 1796867566,
 "samsung|management product": 1797351208,
 "samsung|marketing mobile networks strategy": 1797274009,
+"sandia national laboratories|computer csri institute onsite rd research science undergraduate": 1797830663,
 "sandia national laboratories|cyber initiatives security undergraduate": 1795995225,
 "sanofi|3 4 ai data months science to": 1797263446,
 "sanofi|4 communication digital events months": 1797004886,
@@ -13213,5 +13215,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1742
+"sweep_n": 1743
 }
