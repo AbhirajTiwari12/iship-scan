@@ -90628,5 +90628,24 @@
 "source": "workday",
 "id": "wd:amh:External_Careers:JR102535",
 "_ts": 1797894886
+},
+{
+"role_title": "Pasadena Intern Integrated Production Services Design CA 91107",
+"company": "AMETEK",
+"posted_at": "2026-12-21 18:27 ET (first seen)",
+"link": "https://jobs.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/?utm_source=zapply",
+"detected_at": "2026-12-21 18:27 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Pasadena, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "feed:zapply",
+"id": "fd:zapply:.ametek.com/job/Pasadena-Intern-Integrated-Production-Services-Design-CA-91107/1460543100/",
+"_ts": 1797895633
 }
 ]

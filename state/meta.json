@@ -6290,25 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797892231,
 "last_run": {
-"boards": 4719,
-"duration_s": 343.9,
+"boards": 864,
+"duration_s": 199.5,
 "errors": {
-"0": 31,
-"404": 1,
-"429": 831
+"0": 63,
+"429": 267
 },
 "excluded_citizen_only": 0,
-"failed": 863,
-"immediate": 0,
-"interns": 7107,
-"jobs": 181323,
-"new_alerts": 2,
-"ok": 3856,
-"ran_at": "2026-12-21 18:14 ET",
-"throttled": 862,
+"failed": 330,
+"immediate": 1,
+"interns": 2779,
+"jobs": 54518,
+"new_alerts": 1,
+"ok": 534,
+"ran_at": "2026-12-21 18:27 ET",
+"throttled": 330,
 "top_boards": 405,
-"top_ok": 377,
-"tracked_intern_postings": 33954
+"top_ok": 353,
+"tracked_intern_postings": 33957
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6703,6 +6702,7 @@
 "ametek|60504 aurora engineer il manufacturing": 1797679560,
 "ametek|60504 aurora excellence il operational": 1796635079,
 "ametek|77064 ai analytics houston tx": 1796210988,
+"ametek|91107 ca design integrated pasadena production services": 1797895633,
 "ametek|92121 ai automation ca diego engineering san": 1796970824,
 "ametek|92121 ca diego engineering fpga san": 1796971100,
 "ametek|92865 ai automation ca orange": 1797290379,
