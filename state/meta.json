@@ -5883,7 +5883,7 @@
 "ashby:oligo": 18,
 "ashby:parabola-io": 50,
 "ashby:the-robotics-company": 75,
-"greenhouse:60decibelsinc": 26,
+"greenhouse:60decibelsinc": 27,
 "greenhouse:abnormalsecurity": 68,
 "greenhouse:amca": 58,
 "greenhouse:apolloio": 78,
@@ -6242,25 +6242,25 @@
 "fails_v": 2,
 "last_digest": 1797822240,
 "last_run": {
-"boards": 4674,
-"duration_s": 329.6,
+"boards": 4871,
+"duration_s": 371.0,
 "errors": {
-"0": 29,
-"404": 3,
-"429": 823
+"0": 28,
+"404": 1,
+"429": 990
 },
 "excluded_citizen_only": 0,
-"failed": 855,
+"failed": 1019,
 "immediate": 0,
-"interns": 7353,
-"jobs": 181110,
-"new_alerts": 1,
-"ok": 3819,
-"ran_at": "2026-12-20 23:55 ET",
-"throttled": 852,
-"top_boards": 404,
-"top_ok": 376,
-"tracked_intern_postings": 33199
+"interns": 7337,
+"jobs": 181599,
+"new_alerts": 4,
+"ok": 3852,
+"ran_at": "2026-12-21 00:14 ET",
+"throttled": 1018,
+"top_boards": 403,
+"top_ok": 386,
+"tracked_intern_postings": 33206
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8401,12 +8401,12 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "federal reserve system|information library science": 1797640551,
-"fedex freight|10189 apprentice city driver": 1797524582,
-"fedex freight|10580 apprentice driver road": 1797487866,
+"fedex freight|10189 apprentice city driver": 1797830063,
+"fedex freight|10580 apprentice driver road": 1797830063,
 "fedex freight|10591 apprentice b class driver": 1797519026,
 "fedex freight|apprentice b class driver": 1797517295,
-"fedex freight|apprentice city driver": 1797615915,
-"fedex freight|apprentice driver road": 1797581088,
+"fedex freight|apprentice city driver": 1797830063,
+"fedex freight|apprentice driver road": 1797830063,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|corporate services support undergraduate": 1796937563,
 "fidelity investments|data development quantitative science": 1796318833,
@@ -13214,5 +13214,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1741
+"sweep_n": 1742
 }
