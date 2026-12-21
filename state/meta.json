@@ -5876,7 +5876,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 279,
 "ashby:context": 52,
 "ashby:corvus-robotics": 14,
-"ashby:cursor": 311,
+"ashby:cursor": 313,
 "ashby:dittoai": 14,
 "ashby:lendable": 54,
 "ashby:limble": 73,
@@ -6235,7 +6235,6 @@
 "workday:tysonfoods|wd5|TYIT": 6,
 "workday:umd|wd1|UMCP": 3,
 "workday:unilever|wd3|Unilever_Experienced_Professionals": 6,
-"workday:unisys|wd5|External": 6,
 "workday:vanguard|wd5|vanguard_external": 6,
 "workday:vfc|wd5|vfc_careers": 6,
 "workday:vhr-otsuka|wd1|RecorExternal": 6,
@@ -6244,24 +6243,24 @@
 "fails_v": 2,
 "last_digest": 1797813184,
 "last_run": {
-"boards": 861,
-"duration_s": 207.5,
+"boards": 4863,
+"duration_s": 510.1,
 "errors": {
-"0": 201,
+"0": 22,
 "404": 1,
-"429": 119
+"429": 1049
 },
 "excluded_citizen_only": 0,
-"failed": 321,
-"immediate": 1,
-"interns": 2995,
-"jobs": 54394,
-"new_alerts": 1,
-"ok": 540,
-"ran_at": "2026-12-20 21:41 ET",
-"throttled": 320,
+"failed": 1072,
+"immediate": 0,
+"interns": 7321,
+"jobs": 178569,
+"new_alerts": 0,
+"ok": 3791,
+"ran_at": "2026-12-20 21:48 ET",
+"throttled": 1071,
 "top_boards": 404,
-"top_ok": 369,
+"top_ok": 381,
 "tracked_intern_postings": 33190
 },
 "sigs": {
@@ -13214,5 +13213,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1731
+"sweep_n": 1732
 }
