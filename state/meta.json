@@ -6241,26 +6241,24 @@
 "fails_v": 2,
 "last_digest": 1797865455,
 "last_run": {
-"boards": 4670,
-"duration_s": 384.6,
+"boards": 860,
+"duration_s": 188.6,
 "errors": {
-"0": 46,
-"403": 1,
-"404": 1,
-"429": 853
+"0": 49,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 901,
-"immediate": 0,
-"interns": 7051,
-"jobs": 179390,
-"new_alerts": 2,
-"ok": 3769,
-"ran_at": "2026-12-21 10:33 ET",
-"throttled": 899,
+"failed": 321,
+"immediate": 1,
+"interns": 2947,
+"jobs": 55075,
+"new_alerts": 1,
+"ok": 539,
+"ran_at": "2026-12-21 10:43 ET",
+"throttled": 321,
 "top_boards": 403,
-"top_ok": 357,
-"tracked_intern_postings": 33405
+"top_ok": 353,
+"tracked_intern_postings": 33415
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10966,6 +10964,7 @@
 "philips|adoption fi healthcare li non thesis": 1796657833,
 "philips|advanced engineer manufacturing mn plymouth": 1796082174,
 "philips|affairs minneapolis mn regulatory": 1797277762,
+"philips|ai enablement master non program thesis": 1797867795,
 "philips|all customer genders order": 1797284695,
 "philips|all factory genders management order transportation": 1797284695,
 "philips|all fulfillment genders order": 1796343124,
