@@ -5871,7 +5871,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 10,
+"ashby:ai-bio": 11,
 "ashby:bridger": 18,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 279,
 "ashby:context": 52,
@@ -5895,7 +5895,7 @@
 "greenhouse:hankooktireamericacorp": 72,
 "greenhouse:interwellhealth": 10,
 "greenhouse:layerzerolabs": 24,
-"greenhouse:lucidbots": 58,
+"greenhouse:lucidbots": 59,
 "greenhouse:qgenda": 53,
 "greenhouse:shein": 79,
 "greenhouse:speechmatics": 23,
@@ -6240,24 +6240,25 @@
 "fails_v": 2,
 "last_digest": 1797865455,
 "last_run": {
-"boards": 860,
-"duration_s": 203.3,
+"boards": 4865,
+"duration_s": 434.3,
 "errors": {
-"0": 61,
-"429": 270
+"0": 52,
+"404": 2,
+"429": 989
 },
 "excluded_citizen_only": 0,
-"failed": 331,
+"failed": 1043,
 "immediate": 0,
-"interns": 2867,
-"jobs": 54619,
-"new_alerts": 2,
-"ok": 529,
-"ran_at": "2026-12-21 10:19 ET",
-"throttled": 331,
+"interns": 7052,
+"jobs": 179625,
+"new_alerts": 1,
+"ok": 3822,
+"ran_at": "2026-12-21 10:25 ET",
+"throttled": 1041,
 "top_boards": 403,
-"top_ok": 347,
-"tracked_intern_postings": 33399
+"top_ok": 353,
+"tracked_intern_postings": 33402
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8403,7 +8404,7 @@
 "federal reserve system|c generalist p": 1796146428,
 "federal reserve system|construction planning program": 1796320191,
 "federal reserve system|information library science": 1797640551,
-"fedex freight|10189 apprentice city driver": 1797861666,
+"fedex freight|10189 apprentice city driver": 1797866759,
 "fedex freight|10580 apprentice driver road": 1797830063,
 "fedex freight|10591 apprentice b class driver": 1797519026,
 "fedex freight|apprentice b class driver": 1797517295,
@@ -13236,5 +13237,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1783
+"sweep_n": 1784
 }
