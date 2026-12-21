@@ -5877,7 +5877,7 @@
 "ashby:context": 52,
 "ashby:corvus-robotics": 14,
 "ashby:cursor": 314,
-"ashby:dittoai": 14,
+"ashby:dittoai": 15,
 "ashby:lendable": 58,
 "ashby:limble": 73,
 "ashby:oligo": 23,
@@ -6241,24 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797876034,
 "last_run": {
-"boards": 861,
-"duration_s": 204.3,
+"boards": 4866,
+"duration_s": 327.9,
 "errors": {
-"0": 51,
-"429": 283
+"0": 44,
+"404": 1,
+"429": 1021
 },
 "excluded_citizen_only": 0,
-"failed": 334,
-"immediate": 0,
-"interns": 2826,
-"jobs": 54533,
-"new_alerts": 1,
-"ok": 527,
-"ran_at": "2026-12-21 13:10 ET",
-"throttled": 334,
+"failed": 1066,
+"immediate": 1,
+"interns": 7053,
+"jobs": 179873,
+"new_alerts": 2,
+"ok": 3800,
+"ran_at": "2026-12-21 13:14 ET",
+"throttled": 1065,
 "top_boards": 403,
-"top_ok": 356,
-"tracked_intern_postings": 33549
+"top_ok": 360,
+"tracked_intern_postings": 33557
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7582,6 +7583,7 @@
 "carpenter technology|engineering process": 1796139546,
 "carrier|assistant engineering lab": 1796407709,
 "carrier|automation building engineer systems": 1797020741,
+"carrier|engineer quality": 1797876849,
 "carrier|engineering general": 1796402919,
 "carrier|engineering mechanical": 1796948018,
 "carrier|engineering quality": 1796420032,
@@ -8301,6 +8303,7 @@
 "entegris|associate icps research": 1796747585,
 "entegris|chain data digital it ops supply": 1796937369,
 "entegris|d r": 1797344556,
+"entegris|engineering introduction new product": 1797876849,
 "entegris|engineering manufacturing": 1796740571,
 "entegris|engineering npi": 1796738812,
 "entegris|excellence operational": 1796740571,
@@ -13281,5 +13284,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1795
+"sweep_n": 1796
 }
