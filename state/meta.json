@@ -5880,7 +5880,7 @@
 "ashby:dittoai": 14,
 "ashby:lendable": 54,
 "ashby:limble": 73,
-"ashby:oligo": 19,
+"ashby:oligo": 20,
 "ashby:parabola-io": 54,
 "ashby:the-robotics-company": 75,
 "greenhouse:60decibelsinc": 30,
@@ -5900,7 +5900,7 @@
 "greenhouse:shein": 79,
 "greenhouse:speechmatics": 23,
 "greenhouse:udemy": 300,
-"greenhouse:xai": 308,
+"greenhouse:xai": 309,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6241,25 +6241,25 @@
 "fails_v": 2,
 "last_digest": 1797859968,
 "last_run": {
-"boards": 4862,
-"duration_s": 447.3,
+"boards": 4667,
+"duration_s": 368.8,
 "errors": {
-"0": 42,
+"0": 53,
 "404": 2,
-"429": 996
+"429": 880
 },
 "excluded_citizen_only": 0,
-"failed": 1040,
-"immediate": 0,
-"interns": 7147,
-"jobs": 180623,
-"new_alerts": 2,
-"ok": 3822,
-"ran_at": "2026-12-21 09:01 ET",
-"throttled": 1038,
+"failed": 935,
+"immediate": 2,
+"interns": 7006,
+"jobs": 178098,
+"new_alerts": 3,
+"ok": 3732,
+"ran_at": "2026-12-21 09:09 ET",
+"throttled": 933,
 "top_boards": 404,
-"top_ok": 358,
-"tracked_intern_postings": 33364
+"top_ok": 346,
+"tracked_intern_postings": 33370
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7154,6 +7154,7 @@
 "becton dickinson|d new r": 1796162605,
 "becton dickinson|d r": 1796162605,
 "becton dickinson|electrical mechanical technician": 1796753374,
+"becton dickinson|global technician": 1797862154,
 "beli|data science": 1797239058,
 "beli|engineer software": 1797239058,
 "berkley|data science": 1796415094,
@@ -10949,7 +10950,7 @@
 "phi air medical|hseq safety": 1797449647,
 "phi air medical|safety": 1797442606,
 "philadelphia gas works|data engineering science services": 1797009532,
-"philips|": 1796026937,
+"philips|": 1797862154,
 "philips|account all genders key": 1797026300,
 "philips|acoustics bothell engineering ultrasound wa": 1796831534,
 "philips|adoption fi healthcare li non thesis": 1796657833,
@@ -11466,6 +11467,7 @@
 "roche|6 ai as basel march months patient simulation": 1796383370,
 "roche|6 ai basel discovery drug learning machine months": 1796719852,
 "roche|6 antibody d development f m month": 1796317893,
+"roche|6 basel data insights months real world": 1797862154,
 "roche|acid d development f gene m nucleic sciences technical therapy": 1796292100,
 "roche|ai biology data science statistics translation": 1797400163,
 "roche|ai cscoe discovery drug infrastructure learning machine": 1797400163,
@@ -13226,5 +13228,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1778
+"sweep_n": 1779
 }
