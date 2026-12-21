@@ -6290,24 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797886934,
 "last_run": {
-"boards": 865,
-"duration_s": 185.8,
+"boards": 4919,
+"duration_s": 387.5,
 "errors": {
-"0": 41,
-"429": 253
+"0": 40,
+"429": 955
 },
 "excluded_citizen_only": 0,
-"failed": 294,
+"failed": 995,
 "immediate": 1,
-"interns": 2921,
-"jobs": 55845,
-"new_alerts": 1,
-"ok": 571,
-"ran_at": "2026-12-21 16:58 ET",
-"throttled": 294,
-"top_boards": 405,
-"top_ok": 375,
-"tracked_intern_postings": 33883
+"interns": 7183,
+"jobs": 183007,
+"new_alerts": 5,
+"ok": 3924,
+"ran_at": "2026-12-21 17:07 ET",
+"throttled": 995,
+"top_boards": 406,
+"top_ok": 368,
+"tracked_intern_postings": 33890
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8503,7 +8503,7 @@
 "fedex freight|10580 apprentice driver road": 1797873538,
 "fedex freight|10591 apprentice b class driver": 1797519026,
 "fedex freight|apprentice b class driver": 1797517295,
-"fedex freight|apprentice city driver": 1797833587,
+"fedex freight|apprentice city driver": 1797890866,
 "fedex freight|apprentice driver road": 1797873538,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|corporate services support undergraduate": 1796937563,
@@ -9084,6 +9084,7 @@
 "hermeus|avionics engineering manufacturing": 1796926177,
 "heron power|connected engineer software systems": 1797293276,
 "heron power|connected engineering software systems": 1797285262,
+"heron power|electronics engineer power": 1797890866,
 "hewlett packard enterprise|admin ai engineer hpc hw service sw system": 1796064326,
 "hewlett packard enterprise|ai efficiency": 1796929284,
 "hewlett packard enterprise|ai hpc sales specialist": 1796267323,
@@ -9454,6 +9455,7 @@
 "intercontinental exchange|management product program": 1796246746,
 "interdigital|6g d ph ran research": 1796663676,
 "interdigital|researcher wifi wireless": 1797450827,
+"intermountain healthcare|2 hospital pharmacy": 1797890866,
 "intermountain healthcare|actuarial": 1797352762,
 "intermountain healthcare|analyst data": 1796056686,
 "intermountain healthcare|cook": 1796668283,
@@ -10330,6 +10332,7 @@
 "microchip technology|engineer high power solutions": 1796254462,
 "microchip technology|engineering hps": 1796274146,
 "microchip technology|engineering product technician yield": 1796752170,
+"microchip technology|engineering product validation": 1797890866,
 "micron technology|": 1796653709,
 "micron technology|6 analysis failure month physical technician": 1797458733,
 "micron technology|advanced analysis characterization semiconductor tem": 1797883832,
@@ -10897,6 +10900,7 @@
 "nrel|graduate undergraduate": 1797443935,
 "nucor|1 automation controls engineering level nsmem": 1796122194,
 "nucor|engineer software": 1796025610,
+"nuro|ms phd reconstruction scenario": 1797890866,
 "nvent|buyer": 1796209196,
 "nvent|engineering mechanical": 1796331585,
 "nvidia|acceleration ai optimization": 1797385980,
@@ -13434,5 +13438,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1811
+"sweep_n": 1812
 }
