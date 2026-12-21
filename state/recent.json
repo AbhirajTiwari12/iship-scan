@@ -88899,5 +88899,24 @@
 "source": "workday",
 "id": "wd:hpe:jobsathpe:1214256",
 "_ts": 1797872712
+},
+{
+"role_title": "2026 Fall Recruiting New Mexico WPM Undergrad Intern",
+"company": "Intel",
+"posted_at": "2026-12-21 12:08 ET (first seen)",
+"link": "https://intel.wd1.myworkdayjobs.com/External/job/US-New-Mexico-Albuquerque/XMLNAME-2026-Fall-Recruiting-New-Mexico-WPM-Undergrad-Intern_JR0286814",
+"detected_at": "2026-12-21 12:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "US, New Mexico, Albuquerque",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 80,
+"source": "workday",
+"id": "wd:intel:External:JR0286814",
+"_ts": 1797872912
 }
 ]
