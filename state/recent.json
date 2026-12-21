@@ -90932,5 +90932,24 @@
 "source": "workday",
 "id": "wd:erm:ERM_Careers:R00033203",
 "_ts": 1797849141
+},
+{
+"role_title": "Internship in Product Management and Digital Strategy",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-21 05:39 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000168203939",
+"detected_at": "2026-12-21 05:44 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "München, BY, DE",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000168203939",
+"_ts": 1797849868
 }
 ]
