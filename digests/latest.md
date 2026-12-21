@@ -1,31 +1,36 @@
-# Internship digest — Sun Dec 20, 07:33 PM ET
+# Internship digest — Sun Dec 20, 10:04 PM ET
 
-**8 new** since the last digest · 42 more from the past 12h still worth applying to.
+**7 new** since the last digest · 49 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 8 new
+## Group 1 · Prestigious / high-signal (B to C) — 1 new
 
-- **Allegion** — [Summer Intern -- Product Assurance Test Engineer](https://allegion.wd5.myworkdayjobs.com/careers/job/Farmington-CT/Summer-Intern----Product-Assurance-Test-Engineer_JR38645-1)  
-  Farmington, CT · posted 2026-12-20 18:24 ET (first seen) · Hardware/Chips
-- **Hewlett Packard (HP)** — [Software and Engineering Intern Roles - Imaging and Print](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142)  
-  Corvallis, Oregon, United States · posted 2026-12-20 18:24 ET (first seen) · SWE
-- **Blue Cross and Blue Shield of North Carolina** — [February 2027 SkillBridge Intern (Military Engagement Advisor) *Open to Active Duty US Military Only*](https://bcbsnc.wd5.myworkdayjobs.com/bcbsnc/job/Remote/XMLNAME-2026-SkillBridge-Intern--Open-to-Active-Duty-US-Military-Only----US-Remote-_RQ0017856)  
-  Remote · posted 2026-12-20 18:24 ET (first seen) · General
-- **Globus Medical** — [Intern](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Intern_JR108118)  
-  Audubon, PA · posted 2026-12-20 18:24 ET (first seen) · General
-- **First Quality** — [Instructional Designer Intern](https://firstquality.wd5.myworkdayjobs.com/firstquality/job/US-PA-McElhattan/Instructional-Designer-Intern_R12439)  
-  US PA McElhattan | US PA Lewistown · posted 2026-12-20 18:24 ET (first seen) · General · ❔ eligibility unverified
-- **Allegion** — [Summer Intern – Mechanical Engineer – Indianapolis, IN](https://allegion.wd5.myworkdayjobs.com/careers/job/Indianapolis-IN---Hague-Rd/Summer-Intern---Mechanical-Engineer---Golden--CO_JR37455-2)  
-  Indianapolis, IN - Hague Rd · posted 2026-12-20 18:24 ET (first seen) · Other Eng
-- **City Utilities of Springfield** — [Natural Gas & Water Engineer Intern](https://cityutilities.wd5.myworkdayjobs.com/Careers/job/Springfield-MO/Natural-Gas---Water-Engineer-Intern_R26_501)  
-  Springfield, MO · posted 2026-12-20 18:24 ET (first seen) · Other Eng
-- **Globus Medical** — [Project Engineer Co-Op](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Pennsylvania---Collegeville/Project-Engineer-Co-Op_JR108130)  
-  2 Locations | Audubon, PA · posted 2026-12-20 18:24 ET (first seen) · Other Eng
+- **RTX** — [Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619?utm_source=zapply)  
+  MA-CAMBRIDGE-BBN05 · posted 2026-12-20 21:41 ET (first seen) · C · AI/ML · MS
+
+## Group 3 · Smaller / lesser-known companies — 6 new
+
+- **Robert Bosch Venture Capital** — [[Bosch HcP - Internship] AI Deployment & Quality Digitalization Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168058164)  
+  An Phuoc Commune, Dong Nai, VN · posted 2026-12-20 20:12 ET · AI/ML
+- **Siemens Digital Industries Software** — [Strategic Student Program Software Development Intern](https://go.vansh.nyc/26v)  
+  Mason, OH · posted 2026-12-20 20:08 ET · SWE · ❔ eligibility unverified
+- **Siemens Digital Industries Software** — [Strategic Student Program Software Engineering Intern](https://go.vansh.nyc/26w)  
+  Costa Mesa, CA · posted 2026-12-20 20:08 ET · SWE · ❔ eligibility unverified
+- **Siemens Digital Industries Software** — [Strategic Student Program AI Software Development Intern](https://go.vansh.nyc/26x)  
+  Mason, OH · posted 2026-12-20 20:08 ET · AI/ML · ❔ eligibility unverified
+- **Siemens Digital Industries Software** — [Strategic Student Program Infrastructure Security Software Engineering Intern](https://go.vansh.nyc/26y)  
+  Huntsville, AL · posted 2026-12-20 20:08 ET · SWE · ❔ eligibility unverified
+- **My 7 Elevenhr** — [Data Engineer Intern](https://my7elevenhr.wd12.myworkdayjobs.com/careers/job/SSC-Irving-TX/Data-Engineer-Intern_R26_6281)  
+  SSC Irving, TX · posted 2026-12-20 · SWE · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 3 · Smaller / lesser-known companies
 
+- **Allegion** — [Summer Intern -- Product Assurance Test Engineer](https://allegion.wd5.myworkdayjobs.com/careers/job/Farmington-CT/Summer-Intern----Product-Assurance-Test-Engineer_JR38645-1)  
+  Farmington, CT · posted 2026-12-20 18:24 ET (first seen) · Hardware/Chips
+- **Hewlett Packard (HP)** — [Software and Engineering Intern Roles - Imaging and Print](https://hp.wd5.myworkdayjobs.com/EXTEU-AC-CareerSite/job/Corvallis-Oregon-United-States/Software-and-Engineering-Intern-Roles---Imaging-and-Print_3168142)  
+  Corvallis, Oregon, United States · posted 2026-12-20 18:24 ET (first seen) · SWE
 - **Zeiss** — [Internship in Advanced Development of ZEISS Medical Technology (f/m/x)](https://zeissgroup.wd3.myworkdayjobs.com/External/job/Oberkochen/Internship-in-Advanced-Development-of-ZEISS-Medical-Technology--f-m-x-_JR_1055913)  
   Oberkochen · posted 2026-12-20 16:29 ET (first seen) · SWE
 - **Chicago Transit Authority** — [Transportation Planning Analytics Intern](https://go.vansh.nyc/26r)  
@@ -70,8 +75,10 @@
   70 Speedwell Ave · posted 2026-12-19 21:31 ET · SWE
 - **Sunset Studios** — [2027 NextGen Summer Internship - Information Technology (IT)](https://www.dreamworkhq.com/job/086a6913-fd4e-48e6-bf7a-3169fc264b87?utm_source=github&utm_campaign=gh-tech-internships)  
   Hollywood CA · posted 2026-12-19 15:00 ET · SWE
-- **Unanet** — [AI Data Strategy Intern](https://go.vansh.nyc/26h)  
-  Remote | United States · posted 2026-12-18 12:04 ET · AI/ML
+- **Blue Cross and Blue Shield of North Carolina** — [February 2027 SkillBridge Intern (Military Engagement Advisor) *Open to Active Duty US Military Only*](https://bcbsnc.wd5.myworkdayjobs.com/bcbsnc/job/Remote/XMLNAME-2026-SkillBridge-Intern--Open-to-Active-Duty-US-Military-Only----US-Remote-_RQ0017856)  
+  Remote · posted 2026-12-20 18:24 ET (first seen) · General
+- **Globus Medical** — [Intern](https://globusmedical.wd5.myworkdayjobs.com/GMED_Careers/job/Audubon-PA/Intern_JR108118)  
+  Audubon, PA · posted 2026-12-20 18:24 ET (first seen) · General
 - **Ascension** — [CT Technologist Intern](https://jobs.ascension.org/us/en/job/AHEAHUUS38739EXTERNALENUS/CT-Technologist-Intern?utm_source=zapply)  
   Murfreesboro, TN · posted 2026-12-20 15:49 ET (first seen) · General
 - **Chicago Transit Authority** — [Transit Data Analyst Intern](https://go.vansh.nyc/26l)  
@@ -100,12 +107,6 @@
   USA - Illinois - Chicago · posted 2026-12-19 21:35 ET · General
 - **United Methodist Communities** — [Summer Internship-Artist in Residence](https://www.dreamworkhq.com/job/acaa8141-264d-4382-a8a9-0863ce47124c?utm_source=github&utm_campaign=gh-tech-internships)  
   Ocean City, NJ · posted 2026-12-19 21:33 ET · General
-- **Gentherm** — [Designer Intern](https://www.dreamworkhq.com/job/917d0ee4-6467-4070-8dd2-5c20ae3cbd66?utm_source=github&utm_campaign=gh-tech-internships)  
-  Racine · posted 2026-12-19 21:33 ET · General
-- **CodeHS** — [Summer Curriculum Development Intern](https://www.dreamworkhq.com/job/05b0013d-bcd6-41e1-be2d-5a522d04e045?utm_source=github&utm_campaign=gh-tech-internships)  
-  Chicago, IL · posted 2026-12-19 19:31 ET · General
-- **NatWest Group** — [ET India HeadStart Interns 2027](https://rbs.wd3.myworkdayjobs.com/rbs/job/Gurugram/ET-India-HeadStart-Interns-2027_R-00289722)  
-  3 Locations · posted 2026-12-20 12:05 ET (first seen) · General · ❔ eligibility unverified
 
 ### Group 4 · Big-name non-tech companies with software teams
 
