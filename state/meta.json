@@ -5887,7 +5887,7 @@
 "greenhouse:abnormalsecurity": 68,
 "greenhouse:amca": 62,
 "greenhouse:apolloio": 78,
-"greenhouse:auctane": 72,
+"greenhouse:auctane": 74,
 "greenhouse:breezecash": 10,
 "greenhouse:cribl": 63,
 "greenhouse:defenseunicorns": 11,
@@ -6242,23 +6242,23 @@
 "last_digest": 1797822240,
 "last_run": {
 "boards": 861,
-"duration_s": 199.6,
+"duration_s": 200.9,
 "errors": {
-"0": 47,
-"429": 281
+"0": 54,
+"429": 279
 },
 "excluded_citizen_only": 0,
-"failed": 328,
+"failed": 333,
 "immediate": 0,
-"interns": 2967,
-"jobs": 54888,
+"interns": 2918,
+"jobs": 54874,
 "new_alerts": 0,
-"ok": 533,
-"ran_at": "2026-12-21 02:17 ET",
-"throttled": 328,
+"ok": 528,
+"ran_at": "2026-12-21 02:46 ET",
+"throttled": 333,
 "top_boards": 403,
-"top_ok": 360,
-"tracked_intern_postings": 33228
+"top_ok": 353,
+"tracked_intern_postings": 33230
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13213,5 +13213,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1750
+"sweep_n": 1752
 }
