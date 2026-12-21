@@ -6290,25 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797892231,
 "last_run": {
-"boards": 4915,
-"duration_s": 380.6,
+"boards": 864,
+"duration_s": 192.9,
 "errors": {
-"0": 26,
-"404": 1,
-"429": 1003
+"0": 46,
+"429": 265
 },
 "excluded_citizen_only": 0,
-"failed": 1030,
-"immediate": 0,
-"interns": 7220,
-"jobs": 182240,
-"new_alerts": 5,
-"ok": 3885,
-"ran_at": "2026-12-21 18:04 ET",
-"throttled": 1029,
+"failed": 311,
+"immediate": 1,
+"interns": 2864,
+"jobs": 55385,
+"new_alerts": 1,
+"ok": 553,
+"ran_at": "2026-12-21 18:11 ET",
+"throttled": 311,
 "top_boards": 405,
-"top_ok": 376,
-"tracked_intern_postings": 33939
+"top_ok": 369,
+"tracked_intern_postings": 33941
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6520,6 +6519,7 @@
 "airbus|acolsmb": 1797403521,
 "airbus|acoq6": 1796346598,
 "airbus|aerodynamic ai d driven f m simulations": 1796657215,
+"airbus|ai digital transformation": 1797894675,
 "airbus|airbus cadiz discover i management programme vsm": 1797266831,
 "airbus|analyst data services short support term": 1797451998,
 "airbus|analyst data services support": 1797464439,

@@ -90571,5 +90571,24 @@
 "source": "workday",
 "id": "wd:cibc:campus:2620147",
 "_ts": 1797894291
+},
+{
+"role_title": "Summer Internship - Digital/AI Transformation",
+"company": "Airbus",
+"posted_at": "2026-12-21 18:11 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Herndon-Area-VA/Summer-Internship---Digital-AI-Transformation_JR10437881",
+"detected_at": "2026-12-21 18:11 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "AI/ML",
+"location": "Herndon Area, VA",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 90,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10437881",
+"_ts": 1797894675
 }
 ]
