@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Electrical Validation Intern",
-"company": "Intel",
-"posted_at": "2026-12-07 11:10 ET (first seen)",
-"link": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Electrical-Validation-Intern_JR0287287",
-"detected_at": "2026-12-07 11:10 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Hardware/Chips",
-"location": "US, Oregon, Hillsboro",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:intel:External:JR0287287",
-"_ts": 1796659820
-},
-{
 "role_title": "Instrument Production Intern",
 "company": "LGC Group",
 "posted_at": "2026-12-07 11:12 ET",
@@ -89659,5 +89640,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:22288233-d68f-4758-a8b0-7627bee39760",
 "_ts": 1797869331
+},
+{
+"role_title": "Equipment Engineer Intern - VMEC",
+"company": "Micron Technology",
+"posted_at": "2026-12-21 11:12 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Equipment-Engineer-Intern---VMEC_JR116573",
+"detected_at": "2026-12-21 11:12 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Manassas, VA -  Fab 6",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 86,
+"source": "workday",
+"id": "wd:micron:External:JR116573",
+"_ts": 1797869540
 }
 ]

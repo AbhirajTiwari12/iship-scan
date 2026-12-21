@@ -6242,23 +6242,23 @@
 "last_digest": 1797865455,
 "last_run": {
 "boards": 860,
-"duration_s": 204.9,
+"duration_s": 189.5,
 "errors": {
-"0": 63,
-"429": 272
+"0": 290,
+"429": 88
 },
 "excluded_citizen_only": 0,
-"failed": 335,
-"immediate": 3,
-"interns": 2882,
-"jobs": 54486,
-"new_alerts": 4,
-"ok": 525,
-"ran_at": "2026-12-21 11:08 ET",
-"throttled": 335,
+"failed": 378,
+"immediate": 1,
+"interns": 1931,
+"jobs": 51211,
+"new_alerts": 1,
+"ok": 482,
+"ran_at": "2026-12-21 11:12 ET",
+"throttled": 378,
 "top_boards": 403,
-"top_ok": 354,
-"tracked_intern_postings": 33447
+"top_ok": 357,
+"tracked_intern_postings": 33448
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10225,6 +10225,7 @@
 "micron technology|dram engineer product quality yield": 1797318584,
 "micron technology|dram pi": 1796252147,
 "micron technology|dram tse": 1797368227,
+"micron technology|engineer equipment vmec": 1797869540,
 "micron technology|engineer hbm verification": 1796076870,
 "micron technology|engineer it software": 1796344843,
 "micron technology|engineer keg tse": 1797433777,
