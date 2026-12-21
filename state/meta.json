@@ -5873,7 +5873,7 @@
 "fails": {
 "ashby:ai-bio": 13,
 "ashby:bridger": 18,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 280,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 282,
 "ashby:context": 52,
 "ashby:corvus-robotics": 14,
 "ashby:cursor": 314,
@@ -6242,24 +6242,24 @@
 "last_digest": 1797876034,
 "last_run": {
 "boards": 862,
-"duration_s": 196.3,
+"duration_s": 190.6,
 "errors": {
-"0": 37,
+"0": 55,
 "404": 1,
-"429": 286
+"429": 275
 },
 "excluded_citizen_only": 0,
-"failed": 324,
+"failed": 331,
 "immediate": 1,
-"interns": 2831,
-"jobs": 54747,
+"interns": 2767,
+"jobs": 54481,
 "new_alerts": 1,
-"ok": 538,
-"ran_at": "2026-12-21 14:02 ET",
-"throttled": 323,
+"ok": 531,
+"ran_at": "2026-12-21 14:08 ET",
+"throttled": 330,
 "top_boards": 403,
-"top_ok": 363,
-"tracked_intern_postings": 33601
+"top_ok": 355,
+"tracked_intern_postings": 33606
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11638,6 +11638,7 @@
 "royal bank of canada|advisor client": 1797529789,
 "royal bank of canada|advisor client laval student": 1797275437,
 "royal bank of canada|advisor client student": 1797358922,
+"royal bank of canada|analyst banking capital corporate markets": 1797880137,
 "royal bank of canada|banking north ontario personal western": 1797284106,
 "royal bank of canada|banking operations pco personal": 1797224679,
 "royal bank of canada|british columbia indigenous student": 1796060659,

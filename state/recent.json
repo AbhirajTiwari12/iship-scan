@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern",
-"company": "Morgan Stanley",
-"posted_at": "2026-12-07 14:08 ET (first seen)",
-"link": "https://ms.wd5.myworkdayjobs.com/External/job/Chicago-Illinois-United-States-of-America/Intern_JR047330-1",
-"detected_at": "2026-12-07 14:08 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "General",
-"location": "Chicago, Illinois, United States of America",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 85,
-"source": "workday",
-"id": "wd:ms:External:JR047330",
-"_ts": 1796670508
-},
-{
 "role_title": "Embodied AI Intern - Advanced Manufacturing",
 "company": "Meta",
 "posted_at": "2026-12-07 18:15 ET",
@@ -88538,5 +88519,24 @@
 "source": "greenhouse",
 "id": "gh:bgeinc:5517453008",
 "_ts": 1797879732
+},
+{
+"role_title": "2028 Capital Markets, Corporate Banking Summer Analyst",
+"company": "Royal Bank of Canada",
+"posted_at": "2026-12-21 14:08 ET (first seen)",
+"link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/New-York-New-York-United-States-of-America/XMLNAME-2028-Capital-Markets--Corporate-Banking-Summer-Analyst_R-0000194802",
+"detected_at": "2026-12-21 14:08 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "New York, New York, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 77,
+"source": "workday",
+"id": "wd:rbc:ExternalPrivatePostingStudents:R-0000194802",
+"_ts": 1797880137
 }
 ]
