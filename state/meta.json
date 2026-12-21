@@ -6241,24 +6241,24 @@
 "fails_v": 2,
 "last_digest": 1797871009,
 "last_run": {
-"boards": 860,
-"duration_s": 201.7,
+"boards": 4859,
+"duration_s": 448.0,
 "errors": {
-"0": 40,
-"429": 260
+"0": 50,
+"429": 917
 },
 "excluded_citizen_only": 0,
-"failed": 300,
-"immediate": 1,
-"interns": 2942,
-"jobs": 55664,
-"new_alerts": 1,
-"ok": 560,
-"ran_at": "2026-12-21 11:43 ET",
-"throttled": 300,
+"failed": 967,
+"immediate": 0,
+"interns": 7162,
+"jobs": 180193,
+"new_alerts": 4,
+"ok": 3892,
+"ran_at": "2026-12-21 11:49 ET",
+"throttled": 967,
 "top_boards": 403,
-"top_ok": 368,
-"tracked_intern_postings": 33484
+"top_ok": 353,
+"tracked_intern_postings": 33498
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8231,6 +8231,7 @@
 "echodyne|engineer integration system test": 1797554980,
 "echodyne|engineering software test": 1797077411,
 "echodyne|manager operations project": 1797458287,
+"eclerx|program": 1797871799,
 "ecolab|": 1796049808,
 "ecolab|engineering mining sales technical": 1796331405,
 "ecolab|planning tamheer": 1796279464,
@@ -8699,6 +8700,7 @@
 "genentech|biology cbm computational immunology medicine": 1797289223,
 "genentech|biology computational cvrm immunology interpretability mechanistic medicine": 1797458972,
 "genentech|biology computational cvrm immunology mechanistic medicine": 1797464075,
+"genentech|biology computational hybrid oncology position research": 1797871799,
 "genentech|biology computational medicine": 1797266637,
 "genentech|biotransformation drug group metabolism pharmacokinetics": 1797529266,
 "genentech|cardiovascular diseases metabolic modeling pharmacodynamics pharmacokinetics qsp renal tpkpd translational": 1796437091,
@@ -11967,6 +11969,7 @@
 "signet jewelers|information security": 1796065580,
 "signetjewelers|aws developer": 1796083678,
 "signetjewelers|developer": 1796083678,
+"signify|ai data digitalization operations quality": 1797871799,
 "signify|development engineer mechanics": 1796898366,
 "sila nanotechnologies|": 1796774975,
 "silna health|ai applied engineer": 1797352762,
@@ -13212,6 +13215,7 @@
 "zebra|engineer firmware software": 1796693761,
 "zebra|engineer software": 1796853876,
 "zededa|career early internships opportunistic": 1797354510,
+"zeiss|activation command contextual f generation interaction m next system voice with x": 1797871799,
 "zeiss|advanced development f m medical technology x zeiss": 1797802163,
 "zeiss|analysis coating development f m x": 1797133816,
 "zeiss|automation f flexible m platform robotics x": 1796738192,
@@ -13255,5 +13259,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1789
+"sweep_n": 1790
 }
