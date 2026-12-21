@@ -6290,24 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797886934,
 "last_run": {
-"boards": 870,
-"duration_s": 193.7,
+"boards": 4721,
+"duration_s": 348.2,
 "errors": {
-"0": 321,
-"429": 37
+"0": 40,
+"429": 832
 },
 "excluded_citizen_only": 0,
-"failed": 358,
+"failed": 872,
 "immediate": 2,
-"interns": 2080,
-"jobs": 52297,
-"new_alerts": 2,
-"ok": 512,
-"ran_at": "2026-12-21 17:14 ET",
-"throttled": 358,
+"interns": 7234,
+"jobs": 181583,
+"new_alerts": 4,
+"ok": 3849,
+"ran_at": "2026-12-21 17:18 ET",
+"throttled": 872,
 "top_boards": 406,
-"top_ok": 381,
-"tracked_intern_postings": 33892
+"top_ok": 367,
+"tracked_intern_postings": 33904
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6924,6 +6924,7 @@
 "asml|automation bench test": 1796140184,
 "asml|business process": 1796747910,
 "asml|chain engineer industrial supply": 1797358305,
+"asml|community engagement society": 1797891486,
 "asml|competency engineer g2m mechanical": 1796701459,
 "asml|competency engineer mechatronics test": 1796694924,
 "asml|computer data engineering science vision": 1797465866,
@@ -7135,7 +7136,7 @@
 "bank of montreal|analyst banking corporate new york": 1796700555,
 "bank of montreal|analyst data regulatory": 1796054615,
 "bank of montreal|analyst global markets new technical york": 1796068858,
-"bank of montreal|analyst global markets new york": 1796080345,
+"bank of montreal|analyst global markets new york": 1797891486,
 "bank of montreal|analyst global markets technical": 1796083678,
 "bank of montreal|associate global markets mfe": 1797289223,
 "bank of montreal|banking corporate global markets new york": 1796700555,
@@ -8316,6 +8317,7 @@
 "eaton|engineer manufacturing mechanical": 1796053358,
 "eaton|engineer manufacturing quality": 1796759442,
 "eaton|engineering": 1796853458,
+"eaton|operations": 1797891486,
 "echodyne|engineer integration system test": 1797554980,
 "echodyne|engineering software test": 1797077411,
 "echodyne|manager operations project": 1797458287,
@@ -8815,6 +8817,7 @@
 "genentech|center computational excellence genentech gred sciences": 1797262871,
 "genentech|center computational excellence sciences": 1797264414,
 "genentech|chemistry computational": 1797361687,
+"genentech|chemistry discovery": 1797891486,
 "genentech|chemistry discovery intern2025": 1797373923,
 "genentech|chemistry molecule process synthetic": 1797365299,
 "genentech|computer development engineering focus pharma science technical": 1797010042,
@@ -13439,5 +13442,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1812
+"sweep_n": 1813
 }
