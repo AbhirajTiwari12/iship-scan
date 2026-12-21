@@ -5921,7 +5921,7 @@
 "fails": {
 "ashby:ai-bio": 13,
 "ashby:bridger": 18,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 291,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 292,
 "ashby:context": 56,
 "ashby:corvus-robotics": 14,
 "ashby:cursor": 314,
@@ -6289,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797881471,
 "last_run": {
-"boards": 4726,
-"duration_s": 392.8,
+"boards": 865,
+"duration_s": 196.1,
 "errors": {
-"0": 25,
-"404": 3,
-"429": 844
+"0": 300,
+"404": 1,
+"429": 35
 },
 "excluded_citizen_only": 0,
-"failed": 872,
+"failed": 336,
 "immediate": 1,
-"interns": 7229,
-"jobs": 182489,
-"new_alerts": 3,
-"ok": 3854,
-"ran_at": "2026-12-21 14:50 ET",
-"throttled": 869,
+"interns": 2106,
+"jobs": 52766,
+"new_alerts": 1,
+"ok": 529,
+"ran_at": "2026-12-21 14:56 ET",
+"throttled": 335,
 "top_boards": 405,
-"top_ok": 390,
-"tracked_intern_postings": 33715
+"top_ok": 389,
+"tracked_intern_postings": 33717
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9595,6 +9595,7 @@
 "johnson controls|apprentice security service": 1796318833,
 "johnson controls|best sales security systems": 1797611353,
 "johnson controls|compressor design engineer": 1797305771,
+"johnson controls|controls engineer systems": 1797883019,
 "johnson controls|controls hvac systems": 1796923927,
 "johnson controls|controls tech": 1797344365,
 "johnson controls|digital engineering": 1796318833,

@@ -88918,5 +88918,24 @@
 "source": "greenhouse",
 "id": "gh:elementbiosciences:6293648004",
 "_ts": 1797882622
+},
+{
+"role_title": "Controls Systems Engineer Intern",
+"company": "Johnson Controls",
+"posted_at": "2026-12-21 14:56 ET (first seen)",
+"link": "https://jci.wd5.myworkdayjobs.com/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Controls-Systems-Engineer-Intern_WD30288488",
+"detected_at": "2026-12-21 14:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Embedded/Firmware",
+"location": "New Freedom-Pennsylvania-United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:jci:JCI:WD30288488",
+"_ts": 1797883019
 }
 ]
