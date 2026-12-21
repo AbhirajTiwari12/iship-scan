@@ -90818,5 +90818,24 @@
 "source": "workday",
 "id": "wd:ncr:ext_non_us:R0159242",
 "_ts": 1797857008
+},
+{
+"role_title": "AI engineer intern",
+"company": "Marvell",
+"posted_at": "2026-12-21 08:19 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Petah-Tikva/AI-engineer-intern_2605266",
+"detected_at": "2026-12-21 08:19 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Petah-Tikva",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers:2605266",
+"_ts": 1797859194
 }
 ]

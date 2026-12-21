@@ -6203,7 +6203,7 @@
 "workday:lendingclub|wd1|external": 36,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 35,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 36,
 "workday:mars|wd3|external": 6,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
@@ -6242,23 +6242,23 @@
 "last_digest": 1797854592,
 "last_run": {
 "boards": 861,
-"duration_s": 193.1,
+"duration_s": 192.1,
 "errors": {
-"0": 65,
-"429": 280
+"0": 67,
+"429": 266
 },
 "excluded_citizen_only": 0,
-"failed": 345,
-"immediate": 0,
-"interns": 2864,
-"jobs": 54108,
-"new_alerts": 0,
-"ok": 516,
-"ran_at": "2026-12-21 08:10 ET",
-"throttled": 345,
+"failed": 333,
+"immediate": 1,
+"interns": 2912,
+"jobs": 54653,
+"new_alerts": 1,
+"ok": 528,
+"ran_at": "2026-12-21 08:19 ET",
+"throttled": 333,
 "top_boards": 403,
 "top_ok": 345,
-"tracked_intern_postings": 33349
+"tracked_intern_postings": 33351
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10030,6 +10030,7 @@
 "marvell|ai applied ml ms research scientist": 1796080345,
 "marvell|ai ba bs enablement legal": 1796856583,
 "marvell|ai enablement legal": 1796859104,
+"marvell|ai engineer": 1797859194,
 "marvell|application engineer": 1797113202,
 "marvell|architecture ms switch": 1797367622,
 "marvell|architecture switch": 1797377742,
@@ -13219,5 +13220,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1774
+"sweep_n": 1775
 }
