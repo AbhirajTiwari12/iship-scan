@@ -5882,11 +5882,11 @@
 "ashby:limble": 73,
 "ashby:oligo": 18,
 "ashby:parabola-io": 50,
-"ashby:the-robotics-company": 71,
+"ashby:the-robotics-company": 72,
 "greenhouse:60decibelsinc": 26,
 "greenhouse:abnormalsecurity": 68,
 "greenhouse:amca": 58,
-"greenhouse:apolloio": 74,
+"greenhouse:apolloio": 75,
 "greenhouse:auctane": 71,
 "greenhouse:breezecash": 6,
 "greenhouse:cribl": 59,
@@ -6245,24 +6245,25 @@
 "fails_v": 2,
 "last_digest": 1797813184,
 "last_run": {
-"boards": 860,
-"duration_s": 191.7,
+"boards": 4864,
+"duration_s": 480.9,
 "errors": {
-"0": 60,
-"429": 259
+"0": 32,
+"404": 2,
+"429": 1079
 },
 "excluded_citizen_only": 0,
-"failed": 319,
+"failed": 1113,
 "immediate": 0,
-"interns": 3048,
-"jobs": 55192,
-"new_alerts": 4,
-"ok": 541,
-"ran_at": "2026-12-20 20:18 ET",
-"throttled": 319,
+"interns": 7299,
+"jobs": 177584,
+"new_alerts": 1,
+"ok": 3751,
+"ran_at": "2026-12-20 20:22 ET",
+"throttled": 1111,
 "top_boards": 404,
-"top_ok": 362,
-"tracked_intern_postings": 33187
+"top_ok": 378,
+"tracked_intern_postings": 33188
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11381,6 +11382,7 @@
 "robert bosch venture capital|ai automation design diablo digital tools": 1796056686,
 "robert bosch venture capital|ai automation diablo digital marketing tools": 1796053909,
 "robert bosch venture capital|ai automation diablo production tools video": 1796055578,
+"robert bosch venture capital|ai bosch deployment digitalization hcp quality": 1797816126,
 "robert bosch venture capital|ai computer data div embedded engineer extracurricular f m vision": 1796042899,
 "robert bosch venture capital|ai embedded system": 1796693761,
 "robert bosch venture capital|ai engineering native software": 1797489507,
@@ -13212,5 +13214,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1725
+"sweep_n": 1726
 }
