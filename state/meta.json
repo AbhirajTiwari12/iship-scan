@@ -5888,8 +5888,8 @@
 "greenhouse:amca": 58,
 "greenhouse:apolloio": 78,
 "greenhouse:auctane": 71,
-"greenhouse:breezecash": 9,
-"greenhouse:cribl": 62,
+"greenhouse:breezecash": 10,
+"greenhouse:cribl": 63,
 "greenhouse:defenseunicorns": 11,
 "greenhouse:drivewealth": 46,
 "greenhouse:hankooktireamericacorp": 68,
@@ -5899,7 +5899,7 @@
 "greenhouse:qgenda": 53,
 "greenhouse:shein": 79,
 "greenhouse:speechmatics": 23,
-"greenhouse:udemy": 299,
+"greenhouse:udemy": 300,
 "greenhouse:xai": 307,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6242,25 +6242,25 @@
 "fails_v": 2,
 "last_digest": 1797822240,
 "last_run": {
-"boards": 4869,
-"duration_s": 492.1,
+"boards": 4674,
+"duration_s": 329.6,
 "errors": {
-"0": 23,
+"0": 29,
 "404": 3,
-"429": 1009
+"429": 823
 },
 "excluded_citizen_only": 0,
-"failed": 1035,
+"failed": 855,
 "immediate": 0,
-"interns": 7401,
-"jobs": 181024,
-"new_alerts": 0,
-"ok": 3834,
-"ran_at": "2026-12-20 23:47 ET",
-"throttled": 1032,
+"interns": 7353,
+"jobs": 181110,
+"new_alerts": 1,
+"ok": 3819,
+"ran_at": "2026-12-20 23:55 ET",
+"throttled": 852,
 "top_boards": 404,
-"top_ok": 386,
-"tracked_intern_postings": 33197
+"top_ok": 376,
+"tracked_intern_postings": 33199
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6841,6 +6841,7 @@
 "asana|engineer software": 1796934458,
 "ascend learning|engineer software": 1797275209,
 "ascension|analyst technology": 1796816214,
+"ascension|care critical respiratory therapy": 1797828944,
 "ascension|ct technologist": 1797799794,
 "ascension|data science": 1796947619,
 "ascension|imaging": 1797343188,
@@ -13213,5 +13214,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1740
+"sweep_n": 1741
 }

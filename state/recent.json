@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Machine Learning Engineer Intern (Canada)",
-"company": "Workday",
-"posted_at": "2026-12-06 23:54 ET (first seen)",
-"link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806",
-"detected_at": "2026-12-06 23:54 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "AI/ML",
-"location": "2 Locations",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:workday:Workday_Early_Career:JR-0110806",
-"_ts": 1796619251
-},
-{
 "role_title": "GPU Compiler Engineering Intern",
 "company": "Intel",
 "posted_at": "2026-12-07 00:00 ET (first seen)",
@@ -91103,5 +91084,24 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2736610",
 "_ts": 1797824817
+},
+{
+"role_title": "Respiratory Therapy Intern Critical Care",
+"company": "Ascension",
+"posted_at": "2026-12-19",
+"link": "https://jobs.ascension.org/us/en/job/AHEAHUUS39436EXTERNALENUS/Respiratory-Therapy-Intern-Critical-Care?utm_source=zapply",
+"detected_at": "2026-12-20 23:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Indianapolis, IN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:zapply",
+"id": "fd:zapply:ascension.org/us/en/job/AHEAHUUS39436EXTERNALENUS/Respiratory-Therapy-Intern-Critical-Care",
+"_ts": 1797828944
 }
 ]
