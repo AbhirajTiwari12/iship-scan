@@ -6288,26 +6288,26 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1797886934,
+"last_digest": 1797892231,
 "last_run": {
 "boards": 870,
-"duration_s": 200.7,
+"duration_s": 197.2,
 "errors": {
-"0": 49,
-"429": 261
+"0": 50,
+"429": 256
 },
 "excluded_citizen_only": 0,
-"failed": 310,
+"failed": 306,
 "immediate": 1,
-"interns": 2916,
-"jobs": 55347,
+"interns": 2926,
+"jobs": 55747,
 "new_alerts": 1,
-"ok": 560,
-"ran_at": "2026-12-21 17:23 ET",
-"throttled": 310,
+"ok": 564,
+"ran_at": "2026-12-21 17:30 ET",
+"throttled": 306,
 "top_boards": 406,
-"top_ok": 371,
-"tracked_intern_postings": 33907
+"top_ok": 369,
+"tracked_intern_postings": 33908
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6924,7 +6924,7 @@
 "asml|automation bench test": 1796140184,
 "asml|business process": 1796747910,
 "asml|chain engineer industrial supply": 1797358305,
-"asml|community engagement society": 1797891486,
+"asml|community engagement society": 1797892231,
 "asml|competency engineer g2m mechanical": 1796701459,
 "asml|competency engineer mechatronics test": 1796694924,
 "asml|computer data engineering science vision": 1797465866,

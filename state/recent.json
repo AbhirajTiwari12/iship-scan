@@ -90362,5 +90362,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://eaton.eightfold.ai/careers/job/687240739496",
 "_ts": 1797891838
+},
+{
+"role_title": "Internship- Society & Community Engagement",
+"company": "ASML",
+"posted_at": "2026-12-21 17:30 ET (first seen)",
+"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--Society---Community-Engagement_J-00361971",
+"detected_at": "2026-12-21 17:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "San Jose, CA, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:asml:asmlext1:J-00361971",
+"_ts": 1797892231
 }
 ]
