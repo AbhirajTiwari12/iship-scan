@@ -6290,24 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797892231,
 "last_run": {
-"boards": 4919,
-"duration_s": 500.3,
+"boards": 4721,
+"duration_s": 345.6,
 "errors": {
-"0": 27,
-"429": 1061
+"0": 32,
+"429": 845
 },
 "excluded_citizen_only": 0,
-"failed": 1088,
-"immediate": 0,
-"interns": 7136,
-"jobs": 179904,
-"new_alerts": 1,
-"ok": 3831,
-"ran_at": "2026-12-21 17:37 ET",
-"throttled": 1088,
+"failed": 877,
+"immediate": 1,
+"interns": 7232,
+"jobs": 181718,
+"new_alerts": 3,
+"ok": 3844,
+"ran_at": "2026-12-21 17:45 ET",
+"throttled": 877,
 "top_boards": 406,
-"top_ok": 379,
-"tracked_intern_postings": 33915
+"top_ok": 374,
+"tracked_intern_postings": 33922
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7812,6 +7812,7 @@
 "cibc|analyst banking energy houston infrastructure investment": 1797581655,
 "cibc|analyst banking energy infrastructure investment": 1797581655,
 "cibc|boston investment management manager mmip multi platform private wealth": 1796147598,
+"cibc|buy chicago equity research side": 1797893154,
 "cibc|data reporting science": 1797278357,
 "cibc|engineer software": 1796081814,
 "cibc|engineering software": 1796320191,
@@ -9790,6 +9791,7 @@
 "kroger|dayton pharmacy": 1796763473,
 "kroger|engineering facility king soopers": 1796927601,
 "kroger|enterprise sourcing": 1796921632,
+"kroger|grad pharmacist": 1797893154,
 "kroger|graduate pharmacist pharmacy": 1796327609,
 "kroger|graduate pharmacist pharmacy student": 1797611353,
 "kroger|kentucky northern pharmacy": 1796763473,
@@ -10070,6 +10072,7 @@
 "lucid motors|ai governance strategy": 1796755159,
 "lucid motors|ai realization strategy value": 1796754979,
 "lucid motors|ame developmnent tech": 1797615915,
+"lucid motors|ame engineering logistics": 1797893154,
 "lucid motors|ame ext vehicle": 1797616973,
 "lucid motors|ame powertrain": 1797613069,
 "lucid motors|analyst it strategy": 1797476058,
@@ -13444,5 +13447,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1814
+"sweep_n": 1815
 }
