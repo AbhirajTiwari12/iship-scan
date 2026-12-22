@@ -6291,23 +6291,23 @@
 "last_digest": 1797899520,
 "last_run": {
 "boards": 867,
-"duration_s": 209.8,
+"duration_s": 200.3,
 "errors": {
-"0": 236,
-"429": 104
+"0": 48,
+"429": 271
 },
 "excluded_citizen_only": 0,
-"failed": 340,
+"failed": 319,
 "immediate": 1,
-"interns": 2057,
-"jobs": 52932,
+"interns": 2859,
+"jobs": 55114,
 "new_alerts": 1,
-"ok": 527,
-"ran_at": "2026-12-21 20:14 ET",
-"throttled": 340,
+"ok": 548,
+"ran_at": "2026-12-21 20:18 ET",
+"throttled": 319,
 "top_boards": 406,
-"top_ok": 384,
-"tracked_intern_postings": 34049
+"top_ok": 370,
+"tracked_intern_postings": 34051
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7420,6 +7420,7 @@
 "bosch|ai automation diablo digital marketing tools": 1796057257,
 "bosch|ai automation diablo production tools video": 1796059684,
 "bosch|ai embedded system": 1796693761,
+"bosch|ai foundation ml models": 1797902288,
 "bosch|ai research": 1796234599,
 "bosch|design engineering mechanical": 1796760218,
 "bosch|diablo marketing npd technical tools": 1796758708,

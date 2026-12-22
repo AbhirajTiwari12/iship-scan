@@ -91293,5 +91293,24 @@
 "source": "workday",
 "id": "wd:thermofisher:ThermoFisherCareers:R-01376866",
 "_ts": 1797902074
+},
+{
+"role_title": "AI/ML: Foundation Models - Intern",
+"company": "Bosch Group",
+"posted_at": "2026-12-21 20:18 ET (first seen)",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399?utm_source=zapply",
+"detected_at": "2026-12-21 20:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "feed:zapply-ml",
+"id": "fd:zapply-ml:https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
+"_ts": 1797902288
 }
 ]
