@@ -5942,7 +5942,7 @@
 "greenhouse:cribl": 67,
 "greenhouse:defenseunicorns": 15,
 "greenhouse:drivewealth": 50,
-"greenhouse:hankooktireamericacorp": 72,
+"greenhouse:hankooktireamericacorp": 73,
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 60,
@@ -6289,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797908590,
 "last_run": {
-"boards": 4718,
-"duration_s": 351.8,
+"boards": 4920,
+"duration_s": 423.3,
 "errors": {
-"0": 18,
+"0": 32,
 "404": 1,
-"429": 861
+"429": 1011
 },
 "excluded_citizen_only": 0,
-"failed": 880,
-"immediate": 1,
-"interns": 6965,
-"jobs": 180828,
-"new_alerts": 1,
-"ok": 3838,
-"ran_at": "2026-12-22 05:46 ET",
-"throttled": 879,
-"top_boards": 405,
-"top_ok": 385,
-"tracked_intern_postings": 34228
+"failed": 1044,
+"immediate": 0,
+"interns": 7160,
+"jobs": 181983,
+"new_alerts": 2,
+"ok": 3876,
+"ran_at": "2026-12-22 06:05 ET",
+"throttled": 1043,
+"top_boards": 406,
+"top_ok": 377,
+"tracked_intern_postings": 34233
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11652,7 +11652,7 @@
 "robert bosch venture capital|design engineering mechanical": 1796756127,
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
 "robert bosch venture capital|diablo marketing npd technical tools": 1796755571,
-"robert bosch venture capital|digital management mandatory product strategy": 1797515497,
+"robert bosch venture capital|digital management mandatory product strategy": 1797937555,
 "robert bosch venture capital|digital management product strategy": 1797935848,
 "robert bosch venture capital|div emc engineer extracurricular f m test": 1797520873,
 "robert bosch venture capital|div extracurricular f hardware m test": 1797588536,
@@ -11702,7 +11702,7 @@
 "roche|6 antibody d development f m month": 1796317893,
 "roche|6 basel data insights months real world": 1797862154,
 "roche|acid d development f gene m nucleic sciences technical therapy": 1796292100,
-"roche|ai applied computational": 1797931251,
+"roche|ai applied computational": 1797937555,
 "roche|ai biology data science statistics translation": 1797400163,
 "roche|ai cscoe discovery drug infrastructure learning machine": 1797400163,
 "roche|ai digitalization gen knowledge lab systems": 1797413603,
@@ -13535,5 +13535,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1865
+"sweep_n": 1866
 }
