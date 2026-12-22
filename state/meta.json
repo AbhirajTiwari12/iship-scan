@@ -5931,11 +5931,11 @@
 "ashby:limble": 77,
 "ashby:oligo": 23,
 "ashby:parabola-io": 54,
-"ashby:the-robotics-company": 75,
+"ashby:the-robotics-company": 76,
 "greenhouse:60decibelsinc": 30,
 "greenhouse:abnormalsecurity": 72,
 "greenhouse:amca": 62,
-"greenhouse:apolloio": 78,
+"greenhouse:apolloio": 79,
 "greenhouse:auctane": 75,
 "greenhouse:breezecash": 10,
 "greenhouse:cribl": 63,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1797899520,
 "last_run": {
-"boards": 867,
-"duration_s": 193.3,
+"boards": 4920,
+"duration_s": 503.9,
 "errors": {
-"0": 263,
-"401": 1,
-"429": 84
+"0": 33,
+"404": 2,
+"429": 953
 },
 "excluded_citizen_only": 0,
-"failed": 348,
+"failed": 988,
 "immediate": 1,
-"interns": 2169,
-"jobs": 52552,
+"interns": 7359,
+"jobs": 183009,
 "new_alerts": 1,
-"ok": 519,
-"ran_at": "2026-12-21 19:56 ET",
-"throttled": 347,
+"ok": 3932,
+"ran_at": "2026-12-21 20:00 ET",
+"throttled": 986,
 "top_boards": 406,
 "top_ok": 375,
-"tracked_intern_postings": 34043
+"tracked_intern_postings": 34047
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11755,7 +11755,7 @@
 "rockwell automation|engineer hardware motion power": 1796081814,
 "rockwell automation|engineering": 1797451998,
 "rockwell automation|engineering hardware motion power": 1796063363,
-"rockwell automation|fy27": 1797901007,
+"rockwell automation|fy27": 1797901204,
 "rockwellautomation|dec embedded engineer jun software": 1796549136,
 "rockwool|assistant excellence group operational student": 1797450239,
 "rockwool|engineering": 1796754434,
@@ -13483,5 +13483,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1823
+"sweep_n": 1824
 }
