@@ -5930,7 +5930,7 @@
 "ashby:dittoai": 18,
 "ashby:lendable": 58,
 "ashby:limble": 77,
-"ashby:oligo": 23,
+"ashby:oligo": 24,
 "ashby:parabola-io": 58,
 "ashby:the-robotics-company": 80,
 "breezy:opensea": 6,
@@ -5951,7 +5951,7 @@
 "greenhouse:shein": 83,
 "greenhouse:speechmatics": 27,
 "greenhouse:udemy": 313,
-"greenhouse:xai": 320,
+"greenhouse:xai": 321,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6309,24 +6309,25 @@
 "fails_v": 2,
 "last_digest": 1797946244,
 "last_run": {
-"boards": 4894,
-"duration_s": 554.4,
+"boards": 4699,
+"duration_s": 448.1,
 "errors": {
-"0": 40,
-"429": 1038
+"0": 26,
+"404": 2,
+"429": 847
 },
-"excluded_citizen_only": 0,
-"failed": 1078,
-"immediate": 0,
-"interns": 6922,
-"jobs": 179697,
-"new_alerts": 2,
-"ok": 3816,
-"ran_at": "2026-12-22 08:58 ET",
-"throttled": 1078,
-"top_boards": 393,
-"top_ok": 352,
-"tracked_intern_postings": 34265
+"excluded_citizen_only": 1,
+"failed": 875,
+"immediate": 1,
+"interns": 7139,
+"jobs": 181393,
+"new_alerts": 1,
+"ok": 3824,
+"ran_at": "2026-12-22 09:07 ET",
+"throttled": 873,
+"top_boards": 394,
+"top_ok": 369,
+"tracked_intern_postings": 34272
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11966,6 +11967,7 @@
 "saic|ai cybersecurity soc": 1797014133,
 "saic|business management": 1797458733,
 "saic|engineer mechanical": 1796913141,
+"saic|i technical": 1797948470,
 "saic|ii technical": 1797001193,
 "saic|technical": 1797036756,
 "saint gobain|business data intelligence manufacturing": 1797785001,
@@ -12149,7 +12151,7 @@
 "self help credit union|clean energy impact": 1797899520,
 "semianalysis|ai tokenomics": 1796591814,
 "semtech|applications engineer placement university year": 1796960529,
-"semtech|engineering test": 1796091810,
+"semtech|engineering test": 1797948470,
 "semtech|integrity placement signal university validation year": 1796960529,
 "semtech|planning": 1796960529,
 "sentinel technologies|network operations": 1796932740,
@@ -13559,5 +13561,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1878
+"sweep_n": 1879
 }
