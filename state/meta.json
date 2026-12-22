@@ -5950,9 +5950,9 @@
 "greenhouse:omnicomhealth": 6,
 "greenhouse:qgenda": 57,
 "greenhouse:shein": 87,
-"greenhouse:speechmatics": 27,
+"greenhouse:speechmatics": 28,
 "greenhouse:udemy": 313,
-"greenhouse:unlimitedtechnology": 5,
+"greenhouse:unlimitedtechnology": 6,
 "greenhouse:xai": 332,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6298,24 +6298,25 @@
 "fails_v": 2,
 "last_digest": 1797978619,
 "last_run": {
-"boards": 860,
-"duration_s": 186.6,
+"boards": 4908,
+"duration_s": 313.2,
 "errors": {
-"0": 48,
-"429": 276
+"0": 51,
+"404": 2,
+"429": 1034
 },
 "excluded_citizen_only": 0,
-"failed": 324,
-"immediate": 1,
-"interns": 2972,
-"jobs": 54791,
+"failed": 1087,
+"immediate": 0,
+"interns": 7097,
+"jobs": 180405,
 "new_alerts": 1,
-"ok": 536,
-"ran_at": "2026-12-22 18:01 ET",
-"throttled": 324,
+"ok": 3821,
+"ran_at": "2026-12-22 18:10 ET",
+"throttled": 1085,
 "top_boards": 400,
-"top_ok": 364,
-"tracked_intern_postings": 34725
+"top_ok": 350,
+"tracked_intern_postings": 34727
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9580,6 +9581,7 @@
 "intermountain healthcare|actuarial": 1797352762,
 "intermountain healthcare|analyst data": 1796056686,
 "intermountain healthcare|cook": 1796668283,
+"intermountain healthcare|hospital inpatient pharmacy": 1797981059,
 "intermountain healthcare|support system": 1796159412,
 "internships|development software": 1796770521,
 "intersystems|affairs government": 1797523265,
@@ -13710,5 +13712,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1915
+"sweep_n": 1916
 }
