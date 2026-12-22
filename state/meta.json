@@ -5950,7 +5950,7 @@
 "greenhouse:omnicomhealth": 6,
 "greenhouse:qgenda": 57,
 "greenhouse:shein": 87,
-"greenhouse:speechmatics": 28,
+"greenhouse:speechmatics": 29,
 "greenhouse:udemy": 313,
 "greenhouse:unlimitedtechnology": 6,
 "greenhouse:xai": 332,
@@ -6298,24 +6298,25 @@
 "fails_v": 2,
 "last_digest": 1797978619,
 "last_run": {
-"boards": 860,
-"duration_s": 177.5,
+"boards": 4711,
+"duration_s": 365.8,
 "errors": {
-"0": 61,
-"429": 287
+"0": 32,
+"404": 1,
+"429": 880
 },
 "excluded_citizen_only": 0,
-"failed": 348,
-"immediate": 0,
-"interns": 2760,
-"jobs": 54003,
-"new_alerts": 0,
-"ok": 512,
-"ran_at": "2026-12-22 18:19 ET",
-"throttled": 348,
+"failed": 913,
+"immediate": 1,
+"interns": 7011,
+"jobs": 180010,
+"new_alerts": 2,
+"ok": 3798,
+"ran_at": "2026-12-22 18:22 ET",
+"throttled": 912,
 "top_boards": 400,
-"top_ok": 344,
-"tracked_intern_postings": 34728
+"top_ok": 367,
+"tracked_intern_postings": 34734
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6960,6 +6961,7 @@
 "asml|automation bench test": 1796140184,
 "asml|business process": 1796747910,
 "asml|chain engineer industrial supply": 1797358305,
+"asml|coating engineer optical process": 1797981756,
 "asml|community engagement society": 1797892231,
 "asml|competency engineer g2m mechanical": 1796701459,
 "asml|competency engineer mechatronics test": 1796694924,
@@ -9484,6 +9486,7 @@
 "infleqtion|engineering software": 1797308321,
 "infleqtion|physicist quantum": 1797307699,
 "infleqtion|qgg": 1797307699,
+"infleqtion|qsw quantum software": 1797981756,
 "informa|engineer software": 1796213385,
 "infrastructure|automation baggage controls designer electrical engineering handling systems": 1796747585,
 "infrastructure|bridge designer engineering": 1796437931,
@@ -13711,5 +13714,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1916
+"sweep_n": 1917
 }
