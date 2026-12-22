@@ -6308,24 +6308,24 @@
 "fails_v": 2,
 "last_digest": 1797951836,
 "last_run": {
-"boards": 846,
-"duration_s": 204.2,
+"boards": 4893,
+"duration_s": 543.2,
 "errors": {
-"0": 46,
-"429": 263
+"0": 27,
+"429": 1062
 },
 "excluded_citizen_only": 0,
-"failed": 309,
-"immediate": 1,
-"interns": 2854,
-"jobs": 54753,
+"failed": 1089,
+"immediate": 0,
+"interns": 6930,
+"jobs": 179239,
 "new_alerts": 1,
-"ok": 537,
-"ran_at": "2026-12-22 11:17 ET",
-"throttled": 309,
+"ok": 3804,
+"ran_at": "2026-12-22 11:21 ET",
+"throttled": 1089,
 "top_boards": 393,
-"top_ok": 361,
-"tracked_intern_postings": 34319
+"top_ok": 366,
+"tracked_intern_postings": 34320
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12463,6 +12463,7 @@
 "stantec|engineering mining structural": 1797361185,
 "stantec|engineering structural": 1796743563,
 "stantec|environmental": 1796336590,
+"stantec|infrastructure planning transportation": 1797956462,
 "staples|ai chain data supply": 1796056686,
 "staples|engineer enterprise platforms pricing product software": 1796242230,
 "staples|engineer marketing software technology": 1797293276,
@@ -13575,5 +13576,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1887
+"sweep_n": 1888
 }
