@@ -5930,7 +5930,7 @@
 "ashby:dittoai": 18,
 "ashby:lendable": 58,
 "ashby:limble": 77,
-"ashby:oligo": 25,
+"ashby:oligo": 27,
 "ashby:parabola-io": 58,
 "ashby:the-robotics-company": 80,
 "breezy:opensea": 6,
@@ -5951,7 +5951,7 @@
 "greenhouse:shein": 83,
 "greenhouse:speechmatics": 27,
 "greenhouse:udemy": 313,
-"greenhouse:xai": 326,
+"greenhouse:xai": 332,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6310,24 +6310,24 @@
 "last_digest": 1797946244,
 "last_run": {
 "boards": 4896,
-"duration_s": 447.1,
+"duration_s": 522.3,
 "errors": {
-"0": 23,
+"0": 27,
 "404": 2,
-"429": 992
+"429": 1016
 },
 "excluded_citizen_only": 0,
-"failed": 1017,
+"failed": 1045,
 "immediate": 0,
-"interns": 7056,
-"jobs": 181867,
-"new_alerts": 1,
-"ok": 3879,
-"ran_at": "2026-12-22 09:28 ET",
-"throttled": 1015,
+"interns": 7138,
+"jobs": 180986,
+"new_alerts": 5,
+"ok": 3851,
+"ran_at": "2026-12-22 09:54 ET",
+"throttled": 1043,
 "top_boards": 394,
-"top_ok": 369,
-"tracked_intern_postings": 34280
+"top_ok": 367,
+"tracked_intern_postings": 34292
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7786,6 +7786,10 @@
 "centric brands|design handbags program": 1797375109,
 "centric brands|design packaging program": 1797375109,
 "centric brands|development product production program": 1797375109,
+"centrica|business management": 1797951276,
+"centrica|engineering": 1797951276,
+"centrica|people": 1797951276,
+"centrica|technology": 1797951276,
 "centricbrands|accessories cold design program weather": 1797529266,
 "centricbrands|apparel design kids program": 1797529266,
 "centricbrands|design handbag program": 1797529266,
@@ -8685,6 +8689,7 @@
 "freese and nichols|mechanical part plumbing time": 1796049988,
 "fresenius medical care|intake jaya negeri petaling sembilan": 1796738192,
 "freudenberg|": 1797038923,
+"freudenberg|ai d f finance m technology": 1797951276,
 "freudenberg|assurance quality": 1797683682,
 "freudenberg|chemical regulations": 1797683682,
 "freudenberg|customs": 1796373080,
@@ -13563,5 +13568,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1880
+"sweep_n": 1882
 }
