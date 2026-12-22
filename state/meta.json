@@ -5925,7 +5925,7 @@
 "ashby:bridger": 22,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
 "ashby:context": 60,
-"ashby:corvus-robotics": 21,
+"ashby:corvus-robotics": 22,
 "ashby:cursor": 327,
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
@@ -5935,7 +5935,7 @@
 "ashby:the-robotics-company": 80,
 "breezy:opensea": 6,
 "greenhouse:60decibelsinc": 35,
-"greenhouse:abnormalsecurity": 75,
+"greenhouse:abnormalsecurity": 76,
 "greenhouse:adelphirealworld": 6,
 "greenhouse:amca": 66,
 "greenhouse:apolloio": 83,
@@ -5945,7 +5945,7 @@
 "greenhouse:defenseunicorns": 15,
 "greenhouse:drivewealth": 54,
 "greenhouse:hankooktireamericacorp": 76,
-"greenhouse:interwellhealth": 17,
+"greenhouse:interwellhealth": 18,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 64,
 "greenhouse:omnicomhealth": 6,
@@ -6303,25 +6303,25 @@
 "fails_v": 2,
 "last_digest": 1797968133,
 "last_run": {
-"boards": 4904,
-"duration_s": 472.3,
+"boards": 4707,
+"duration_s": 552.1,
 "errors": {
-"0": 26,
+"0": 11,
 "404": 3,
-"429": 1054
+"429": 745
 },
 "excluded_citizen_only": 0,
-"failed": 1083,
-"immediate": 0,
-"interns": 7016,
-"jobs": 180209,
-"new_alerts": 2,
-"ok": 3821,
-"ran_at": "2026-12-22 15:48 ET",
-"throttled": 1080,
+"failed": 759,
+"immediate": 3,
+"interns": 7420,
+"jobs": 184693,
+"new_alerts": 3,
+"ok": 3948,
+"ran_at": "2026-12-22 15:57 ET",
+"throttled": 756,
 "top_boards": 400,
-"top_ok": 375,
-"tracked_intern_postings": 34605
+"top_ok": 394,
+"tracked_intern_postings": 34621
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6392,6 +6392,7 @@
 "abb|electrical engineering": 1796146878,
 "abb|engineering manufacturing": 1797271449,
 "abb|engineering mechanical": 1796147418,
+"abb|engineering mechanical project": 1797973020,
 "abb|engineering multiphysics": 1796147418,
 "abb|engineering product": 1797279861,
 "abb|engineering systems": 1796059324,
@@ -10503,7 +10504,7 @@
 "micron technology|dram pi": 1796252147,
 "micron technology|dram tse": 1797368227,
 "micron technology|engineer equipment vmec": 1797896533,
-"micron technology|engineer hbm system": 1797968933,
+"micron technology|engineer hbm system": 1797973020,
 "micron technology|engineer hbm verification": 1796076870,
 "micron technology|engineer industrial sic": 1797936406,
 "micron technology|engineer it software": 1796344843,
@@ -12927,6 +12928,7 @@
 "thermo fisher scientific|development research": 1797902074,
 "thermo fisher scientific|development research sr": 1796853458,
 "thermo fisher scientific|development software": 1795995503,
+"thermo fisher scientific|engineer manufacturing": 1797973020,
 "thermo fisher scientific|engineering manufacturing": 1797390536,
 "think academy education|recruiting": 1796949989,
 "thomas jefferson university|cybersecurity": 1797217009,
@@ -13681,5 +13683,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1906
+"sweep_n": 1907
 }
