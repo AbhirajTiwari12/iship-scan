@@ -5925,7 +5925,7 @@
 "ashby:bridger": 22,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
 "ashby:context": 60,
-"ashby:corvus-robotics": 18,
+"ashby:corvus-robotics": 19,
 "ashby:cursor": 327,
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
@@ -5935,7 +5935,7 @@
 "ashby:the-robotics-company": 80,
 "breezy:opensea": 6,
 "greenhouse:60decibelsinc": 35,
-"greenhouse:abnormalsecurity": 72,
+"greenhouse:abnormalsecurity": 73,
 "greenhouse:adelphirealworld": 6,
 "greenhouse:amca": 66,
 "greenhouse:apolloio": 83,
@@ -5945,7 +5945,7 @@
 "greenhouse:defenseunicorns": 15,
 "greenhouse:drivewealth": 54,
 "greenhouse:hankooktireamericacorp": 76,
-"greenhouse:interwellhealth": 14,
+"greenhouse:interwellhealth": 15,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 64,
 "greenhouse:omnicomhealth": 6,
@@ -6303,24 +6303,25 @@
 "fails_v": 2,
 "last_digest": 1797968133,
 "last_run": {
-"boards": 855,
-"duration_s": 193.2,
+"boards": 4904,
+"duration_s": 512.9,
 "errors": {
-"0": 59,
-"429": 263
+"0": 44,
+"404": 3,
+"429": 1093
 },
-"excluded_citizen_only": 2,
-"failed": 322,
-"immediate": 0,
-"interns": 2773,
-"jobs": 54350,
-"new_alerts": 0,
-"ok": 533,
-"ran_at": "2026-12-22 15:12 ET",
-"throttled": 322,
+"excluded_citizen_only": 0,
+"failed": 1140,
+"immediate": 1,
+"interns": 6954,
+"jobs": 179151,
+"new_alerts": 1,
+"ok": 3764,
+"ran_at": "2026-12-22 15:19 ET",
+"throttled": 1137,
 "top_boards": 400,
-"top_ok": 361,
-"tracked_intern_postings": 34566
+"top_ok": 352,
+"tracked_intern_postings": 34571
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11071,7 +11072,7 @@
 "nvidia|ai developer physical relations": 1797376479,
 "nvidia|ai digital factory twin": 1797471384,
 "nvidia|ai engineer inference software systems": 1796254462,
-"nvidia|ai engineer marketing physical technical": 1797969518,
+"nvidia|ai engineer marketing physical technical": 1797970765,
 "nvidia|ai engineering inference software systems": 1796281910,
 "nvidia|ai fluids materials modeling surrogate thermals": 1797471384,
 "nvidia|ai local manager marketing mba product": 1796730681,
@@ -13672,5 +13673,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1903
+"sweep_n": 1904
 }
