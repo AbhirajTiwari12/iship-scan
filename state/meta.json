@@ -5945,7 +5945,7 @@
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 24,
 "greenhouse:lucidbots": 60,
-"greenhouse:qgenda": 56,
+"greenhouse:qgenda": 57,
 "greenhouse:shein": 83,
 "greenhouse:speechmatics": 27,
 "greenhouse:udemy": 300,
@@ -6211,9 +6211,9 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 52,
+"lever:3pillarglobal": 53,
 "lever:gravie": 54,
-"lever:zushealth": 36,
+"lever:zushealth": 37,
 "rippling:duku-ai": 51,
 "workable:coldquanta": 24,
 "workable:twgai": 67,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1797899520,
 "last_run": {
-"boards": 4920,
-"duration_s": 493.4,
+"boards": 4723,
+"duration_s": 387.9,
 "errors": {
-"0": 48,
+"0": 46,
 "404": 3,
-"429": 1042
+"429": 848
 },
 "excluded_citizen_only": 0,
-"failed": 1093,
-"immediate": 1,
-"interns": 7109,
-"jobs": 180472,
-"new_alerts": 4,
-"ok": 3827,
-"ran_at": "2026-12-21 19:32 ET",
-"throttled": 1090,
+"failed": 897,
+"immediate": 0,
+"interns": 7098,
+"jobs": 180688,
+"new_alerts": 1,
+"ok": 3826,
+"ran_at": "2026-12-21 19:40 ET",
+"throttled": 894,
 "top_boards": 406,
-"top_ok": 357,
-"tracked_intern_postings": 34033
+"top_ok": 362,
+"tracked_intern_postings": 34038
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11359,6 +11359,7 @@
 "pultegroup|land utah": 1797344365,
 "pure fishing|photography product": 1797529266,
 "puris|engineer software": 1797881864,
+"puris|engineering software": 1797900034,
 "pvh|business calvin controller hilfiger klein tommy": 1796492340,
 "qts data centers|development product software team": 1796870825,
 "qts data centers|devops engineering software": 1796207605,
@@ -13481,5 +13482,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1822
+"sweep_n": 1823
 }
