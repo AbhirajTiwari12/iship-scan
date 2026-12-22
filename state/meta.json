@@ -6263,7 +6263,7 @@
 "workday:lendingclub|wd1|external": 36,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 37,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 38,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:monolithicpower|wd12|MPS_Careers": 6,
 "workday:montrose|wd1|meg": 6,
@@ -6310,23 +6310,23 @@
 "last_digest": 1797946244,
 "last_run": {
 "boards": 4894,
-"duration_s": 529.5,
+"duration_s": 554.4,
 "errors": {
 "0": 40,
-"429": 1127
+"429": 1038
 },
 "excluded_citizen_only": 0,
-"failed": 1167,
+"failed": 1078,
 "immediate": 0,
-"interns": 6882,
-"jobs": 177800,
-"new_alerts": 0,
-"ok": 3727,
-"ran_at": "2026-12-22 08:30 ET",
-"throttled": 1167,
+"interns": 6922,
+"jobs": 179697,
+"new_alerts": 2,
+"ok": 3816,
+"ran_at": "2026-12-22 08:58 ET",
+"throttled": 1078,
 "top_boards": 393,
-"top_ok": 350,
-"tracked_intern_postings": 34256
+"top_ok": 352,
+"tracked_intern_postings": 34265
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11634,6 +11634,7 @@
 "robert bosch venture capital|1 engineering hmjp injection manufacturing moe1 molding power solution": 1797299106,
 "robert bosch venture capital|a i integration": 1796936602,
 "robert bosch venture capital|administration recruitment support": 1797435869,
+"robert bosch venture capital|agentic ai engineering platform software": 1797947897,
 "robert bosch venture capital|ai application f m paid team": 1797847504,
 "robert bosch venture capital|ai automation": 1796699998,
 "robert bosch venture capital|ai automation creative diablo tools": 1796054974,
@@ -12439,6 +12440,7 @@
 "stantec|architectural": 1796234959,
 "stantec|buildings engineering process": 1797868874,
 "stantec|civil community development engineering": 1796217902,
+"stantec|civil energy engineering geotechnical resources": 1797947897,
 "stantec|civil engineering": 1797519026,
 "stantec|civil engineering transportation": 1796228343,
 "stantec|civil engineering water": 1796327039,
@@ -13557,5 +13559,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1876
+"sweep_n": 1878
 }
