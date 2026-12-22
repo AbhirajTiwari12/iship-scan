@@ -6304,23 +6304,23 @@
 "last_digest": 1797968133,
 "last_run": {
 "boards": 855,
-"duration_s": 199.9,
+"duration_s": 196.0,
 "errors": {
-"0": 37,
-"429": 278
+"0": 234,
+"429": 119
 },
 "excluded_citizen_only": 0,
-"failed": 315,
-"immediate": 0,
-"interns": 2846,
-"jobs": 55055,
+"failed": 353,
+"immediate": 1,
+"interns": 2054,
+"jobs": 52063,
 "new_alerts": 1,
-"ok": 540,
-"ran_at": "2026-12-22 15:35 ET",
-"throttled": 315,
+"ok": 502,
+"ran_at": "2026-12-22 15:38 ET",
+"throttled": 353,
 "top_boards": 400,
-"top_ok": 370,
-"tracked_intern_postings": 34576
+"top_ok": 377,
+"tracked_intern_postings": 34579
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10203,6 +10203,7 @@
 "lucid motors|engineer industrialization supplier": 1796773022,
 "lucid motors|engineering it salesforce": 1796848694,
 "lucid motors|infrastructure it": 1796152309,
+"lumentum|developer management office program support sw": 1797971906,
 "lux aeterna|electrical engineer": 1797564902,
 "lux aeterna|engineer ground operations software": 1797564902,
 "lux aeterna|engineering ground operations software": 1796424156,

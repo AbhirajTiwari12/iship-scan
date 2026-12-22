@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Internship- Design Engineer",
-"company": "ASML",
-"posted_at": "2026-12-08 15:35 ET (first seen)",
-"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--Design-Engineer_J-00359216",
-"detected_at": "2026-12-08 15:35 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "Other Eng",
-"location": "San Jose, CA, USA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 84,
-"source": "workday",
-"id": "wd:asml:asmlext1:J-00359216",
-"_ts": 1796762127
-},
-{
 "role_title": "Machine Learning Engineer Intern",
 "company": "Waymo",
 "posted_at": "2026-12-08 15:08 ET",
@@ -83522,5 +83503,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:is/job/Kalamazoo---Downtown-Portage-Street/Pharmaceutical-Formulations-Intern_JR00021716-2",
 "_ts": 1797971703
+},
+{
+"role_title": "Internship - SW Developer Support - Program Management Office",
+"company": "Lumentum",
+"posted_at": "2026-12-22 15:38 ET (first seen)",
+"link": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729",
+"detected_at": "2026-12-22 15:38 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "USA - CA - San Jose (Ridder)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "workday",
+"id": "wd:lumentum:LITE:20261729",
+"_ts": 1797971906
 }
 ]
