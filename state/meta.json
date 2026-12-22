@@ -5923,7 +5923,7 @@
 "ashby:ai-bio": 17,
 "ashby:apiphany": 6,
 "ashby:bridger": 22,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 301,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 302,
 "ashby:context": 58,
 "ashby:corvus-robotics": 18,
 "ashby:cursor": 327,
@@ -6305,24 +6305,24 @@
 "last_digest": 1797968133,
 "last_run": {
 "boards": 854,
-"duration_s": 194.3,
+"duration_s": 183.4,
 "errors": {
-"0": 38,
+"0": 291,
 "404": 1,
-"429": 267
+"429": 86
 },
 "excluded_citizen_only": 0,
-"failed": 306,
-"immediate": 0,
-"interns": 2866,
-"jobs": 54962,
+"failed": 378,
+"immediate": 1,
+"interns": 1941,
+"jobs": 50804,
 "new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-22 14:42 ET",
-"throttled": 305,
+"ok": 476,
+"ran_at": "2026-12-22 14:45 ET",
+"throttled": 377,
 "top_boards": 398,
-"top_ok": 369,
-"tracked_intern_postings": 34520
+"top_ok": 354,
+"tracked_intern_postings": 34522
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11228,6 +11228,7 @@
 "payments|cyber security": 1796787467,
 "payment|3 cyber security": 1796963518,
 "payment|cyber security": 1796963518,
+"paypal|ai learning machine": 1797968745,
 "paypal|engineer software": 1796384995,
 "pbk architects|architectural collegiate": 1796305108,
 "pdt partners|phd postdoctoral quantitative research": 1796709615,
