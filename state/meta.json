@@ -6213,7 +6213,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 53,
-"lever:gravie": 56,
+"lever:gravie": 57,
 "lever:zushealth": 37,
 "rippling:duku-ai": 55,
 "workable:coldquanta": 24,
@@ -6289,24 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797908590,
 "last_run": {
-"boards": 868,
-"duration_s": 193.8,
+"boards": 4915,
+"duration_s": 540.5,
 "errors": {
-"0": 46,
-"429": 259
+"0": 23,
+"404": 1,
+"429": 1041
 },
 "excluded_citizen_only": 0,
-"failed": 305,
-"immediate": 1,
-"interns": 2885,
-"jobs": 55638,
+"failed": 1065,
+"immediate": 0,
+"interns": 6965,
+"jobs": 180503,
 "new_alerts": 1,
-"ok": 563,
-"ran_at": "2026-12-22 05:30 ET",
-"throttled": 305,
+"ok": 3850,
+"ran_at": "2026-12-22 05:37 ET",
+"throttled": 1064,
 "top_boards": 405,
-"top_ok": 371,
-"tracked_intern_postings": 34224
+"top_ok": 380,
+"tracked_intern_postings": 34226
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11651,7 +11652,7 @@
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
 "robert bosch venture capital|diablo marketing npd technical tools": 1796755571,
 "robert bosch venture capital|digital management mandatory product strategy": 1797515497,
-"robert bosch venture capital|digital management product strategy": 1797850923,
+"robert bosch venture capital|digital management product strategy": 1797935848,
 "robert bosch venture capital|div emc engineer extracurricular f m test": 1797520873,
 "robert bosch venture capital|div extracurricular f hardware m test": 1797588536,
 "robert bosch venture capital|engineer production": 1797519026,
@@ -13533,5 +13534,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1863
+"sweep_n": 1864
 }

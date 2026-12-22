@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Site Planning Intern (all genders)",
-"company": "Philips",
-"posted_at": "2026-12-08 05:32 ET (first seen)",
-"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Lodz/Site-Planning-Intern--all-genders-_596778",
-"detected_at": "2026-12-08 05:32 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "General",
-"location": "Lodz",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 75,
-"source": "workday",
-"id": "wd:philips:jobs-and-careers:596778",
-"_ts": 1796725941
-},
-{
 "role_title": "Internship Science",
 "company": "Abbott",
 "posted_at": "2026-12-08 05:50 ET (first seen)",
@@ -86733,5 +86714,24 @@
 "source": "workday",
 "id": "wd:ag:Airbus:JR10467243",
 "_ts": 1797935459
+},
+{
+"role_title": "Internship in Product Management and Digital Strategy",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-22 05:40 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000168493609",
+"detected_at": "2026-12-22 05:37 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "München, BY, DE",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000168493609",
+"_ts": 1797935848
 }
 ]
