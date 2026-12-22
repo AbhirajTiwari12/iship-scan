@@ -6309,23 +6309,23 @@
 "last_digest": 1797962428,
 "last_run": {
 "boards": 849,
-"duration_s": 213.6,
+"duration_s": 188.8,
 "errors": {
-"0": 50,
-"429": 289
+"0": 49,
+"429": 287
 },
-"excluded_citizen_only": 4,
-"failed": 339,
-"immediate": 5,
-"interns": 2764,
-"jobs": 53978,
-"new_alerts": 37,
-"ok": 510,
-"ran_at": "2026-12-22 13:38 ET",
-"throttled": 339,
+"excluded_citizen_only": 0,
+"failed": 336,
+"immediate": 0,
+"interns": 2779,
+"jobs": 53964,
+"new_alerts": 2,
+"ok": 513,
+"ran_at": "2026-12-22 13:47 ET",
+"throttled": 336,
 "top_boards": 395,
-"top_ok": 342,
-"tracked_intern_postings": 34463
+"top_ok": 347,
+"tracked_intern_postings": 34465
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12156,6 +12156,7 @@
 "savannah river national laboratory|aspire engineer global security software undergraduate": 1797958314,
 "savannah river national laboratory|aspire engineer global security undergraduate": 1797622830,
 "savannah river national laboratory|aspire facility global mobile nuclear security undergraduate": 1797877387,
+"savannah river national laboratory|engineer global security software undergraduate": 1797965276,
 "savvas|humanities": 1797049694,
 "savvas|literacy": 1797049694,
 "savvas|math": 1796963518,
@@ -12754,6 +12755,7 @@
 "tahoe therapeutics|learning machine research": 1797303892,
 "takeda|analytics data program quality systems": 1797614773,
 "takeda|analytics data quality systems": 1797547916,
+"takeda|business excellence": 1797965276,
 "takeda|d data program quality r science": 1796867566,
 "takeda|d data quality r science": 1796755377,
 "takeda|data engineer process": 1796717309,
