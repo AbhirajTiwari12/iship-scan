@@ -5945,7 +5945,7 @@
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 24,
 "greenhouse:lucidbots": 60,
-"greenhouse:qgenda": 55,
+"greenhouse:qgenda": 56,
 "greenhouse:shein": 83,
 "greenhouse:speechmatics": 27,
 "greenhouse:udemy": 300,
@@ -6211,9 +6211,9 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 51,
+"lever:3pillarglobal": 52,
 "lever:gravie": 54,
-"lever:zushealth": 35,
+"lever:zushealth": 36,
 "rippling:duku-ai": 51,
 "workable:coldquanta": 24,
 "workable:twgai": 67,
@@ -6288,26 +6288,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1797892231,
+"last_digest": 1797899520,
 "last_run": {
-"boards": 867,
-"duration_s": 211.4,
+"boards": 4920,
+"duration_s": 493.4,
 "errors": {
-"0": 63,
-"429": 275
+"0": 48,
+"404": 3,
+"429": 1042
 },
 "excluded_citizen_only": 0,
-"failed": 338,
+"failed": 1093,
 "immediate": 1,
-"interns": 2783,
-"jobs": 54556,
-"new_alerts": 1,
-"ok": 529,
-"ran_at": "2026-12-21 19:28 ET",
-"throttled": 338,
+"interns": 7109,
+"jobs": 180472,
+"new_alerts": 4,
+"ok": 3827,
+"ran_at": "2026-12-21 19:32 ET",
+"throttled": 1090,
 "top_boards": 406,
-"top_ok": 356,
-"tracked_intern_postings": 34017
+"top_ok": 357,
+"tracked_intern_postings": 34033
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10933,6 +10934,7 @@
 "nucor|1 automation controls engineering level nsmem": 1796122194,
 "nucor|engineer software": 1796025610,
 "nuro|ms phd reconstruction scenario": 1797890866,
+"nuro|reconstruction scenario": 1797899520,
 "nvent|buyer": 1796209196,
 "nvent|engineering mechanical": 1796331585,
 "nvidia|acceleration ai optimization": 1797385980,
@@ -11544,6 +11546,7 @@
 "richmond national|cyber security": 1797217009,
 "richmond national|data department it": 1796947619,
 "richmond national|data it": 1797049694,
+"riddell|ai automation": 1797899520,
 "riot games|anti cheat engineering masters phd": 1796803213,
 "riot games|art graphics motion": 1796803213,
 "riot games|art illustration tactics teamfight": 1796859814,
@@ -12072,6 +12075,7 @@
 "secretariat|engineering sciences": 1796999659,
 "securian financial|application apprentice data development engineering": 1796774741,
 "sec|management product": 1797370854,
+"self help credit union|clean energy impact": 1797899520,
 "semianalysis|ai tokenomics": 1796591814,
 "semtech|applications engineer placement university year": 1796960529,
 "semtech|engineering test": 1796091810,
@@ -12917,6 +12921,7 @@
 "turner and townsend|advisory": 1797454815,
 "turtle and hughes|data services": 1796415094,
 "twenty six defense|electrical engineer": 1797421089,
+"twenty six defense|embedded engineer software": 1797899520,
 "twin labs|core engineer platform research": 1796256397,
 "twitch interactive|engineering software": 1796370136,
 "two six technologies|research": 1797269604,
@@ -13476,5 +13481,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1821
+"sweep_n": 1822
 }
