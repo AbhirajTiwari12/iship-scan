@@ -6308,24 +6308,24 @@
 "fails_v": 2,
 "last_digest": 1797951836,
 "last_run": {
-"boards": 4696,
-"duration_s": 434.7,
+"boards": 846,
+"duration_s": 204.2,
 "errors": {
-"0": 21,
-"429": 873
+"0": 46,
+"429": 263
 },
 "excluded_citizen_only": 0,
-"failed": 894,
+"failed": 309,
 "immediate": 1,
-"interns": 7006,
-"jobs": 180290,
-"new_alerts": 3,
-"ok": 3802,
-"ran_at": "2026-12-22 11:00 ET",
-"throttled": 894,
+"interns": 2854,
+"jobs": 54753,
+"new_alerts": 1,
+"ok": 537,
+"ran_at": "2026-12-22 11:17 ET",
+"throttled": 309,
 "top_boards": 393,
-"top_ok": 370,
-"tracked_intern_postings": 34316
+"top_ok": 361,
+"tracked_intern_postings": 34319
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8791,6 +8791,7 @@
 "ge vernova|engineer ge gridos software test vernova": 1796952677,
 "ge vernova|engineer ge manufacturing vernova": 1797462810,
 "ge vernova|engineering ge grid vernova": 1796911640,
+"ge vernova|engineering ge lean manufacturing vernova": 1797956253,
 "ge vernova|engineering ge service steam vernova": 1797456933,
 "ge vernova|engineering manufacturing": 1796847757,
 "ge vernova|gas ge greenville manufacturing power vernova": 1796859814,
