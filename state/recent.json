@@ -91122,5 +91122,24 @@
 "source": "workday",
 "id": "wd:slihrms:careers:R-174187",
 "_ts": 1797898385
+},
+{
+"role_title": "Technical Account Management Intern (Barcelona, ESP)",
+"company": "Crowdstrike",
+"posted_at": "2026-12-21 19:28 ET (first seen)",
+"link": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Spain---Remote/Technical-Account-Management-Intern--Barcelona--ESP-_R31286",
+"detected_at": "2026-12-21 19:28 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "Spain - Remote",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 92,
+"source": "workday",
+"id": "wd:crowdstrike:crowdstrikecareers:R31286",
+"_ts": 1797899305
 }
 ]

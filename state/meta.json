@@ -6290,25 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797892231,
 "last_run": {
-"boards": 4723,
-"duration_s": 342.6,
+"boards": 867,
+"duration_s": 211.4,
 "errors": {
-"0": 45,
-"404": 3,
-"429": 862
+"0": 63,
+"429": 275
 },
 "excluded_citizen_only": 0,
-"failed": 910,
-"immediate": 0,
-"interns": 7132,
-"jobs": 180833,
-"new_alerts": 2,
-"ok": 3813,
-"ran_at": "2026-12-21 19:13 ET",
-"throttled": 907,
+"failed": 338,
+"immediate": 1,
+"interns": 2783,
+"jobs": 54556,
+"new_alerts": 1,
+"ok": 529,
+"ran_at": "2026-12-21 19:28 ET",
+"throttled": 338,
 "top_boards": 406,
-"top_ok": 363,
-"tracked_intern_postings": 34010
+"top_ok": 356,
+"tracked_intern_postings": 34017
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8135,6 +8134,7 @@
 "crocs|ai applied": 1797293276,
 "crocs|business intelligence": 1797293276,
 "cross insurance|development software": 1796967558,
+"crowdstrike|account barcelona esp management technical": 1797899305,
 "crowdstrike|ai launch research": 1796053358,
 "crowdstrike|analytics data explorer sales": 1796382785,
 "crowdstrike|analytics launch marketing": 1797442606,
