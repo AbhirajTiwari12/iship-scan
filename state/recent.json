@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern, Product Engineering",
-"company": "Renesas Electronics",
-"posted_at": "2026-12-08 03:17 ET",
-"link": "https://jobs.smartrecruiters.com/RenesasElectronics/744000165924760",
-"detected_at": "2026-12-08 03:20 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Other Eng",
-"location": "Lviv, UA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 79,
-"source": "smartrecruiters",
-"id": "sr:RenesasElectronics:744000165924760",
-"_ts": 1796718041
-},
-{
 "role_title": "Machine Learning & AI Intern – Drug Discovery (Basel, 6 months)",
 "company": "Roche",
 "posted_at": "2026-12-08 03:50 ET (first seen)",
@@ -86771,5 +86752,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://jobs.ametek.com/job/Milford-OMNI-Student-Intern-NH-03055/1460565600/",
 "_ts": 1797926256
+},
+{
+"role_title": "Research Intern - High-Voltage Conditioning & Testing",
+"company": "KLA",
+"posted_at": "2026-12-22 03:30 ET (first seen)",
+"link": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1?utm_source=zapply",
+"detected_at": "2026-12-22 03:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Milpitas, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:zapply",
+"id": "fd:zapply:tps://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Research-Scientist-Intern_2643516-1",
+"_ts": 1797928248
+},
+{
+"role_title": "Intern, Quality Operations",
+"company": "Insulet",
+"posted_at": "2026-12-22 03:30 ET (first seen)",
+"link": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/Gelang-Patah-Johor/Intern--Quality-Operations_REQ-2026-19859",
+"detected_at": "2026-12-22 03:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Gelang Patah, Johor",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "workday",
+"id": "wd:insulet:insuletcareers:REQ-2026-19859",
+"_ts": 1797928248
 }
 ]
