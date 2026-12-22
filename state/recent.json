@@ -90932,5 +90932,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:7121efd2-e0b1-41f4-8e28-c02b91948bec",
 "_ts": 1797897301
+},
+{
+"role_title": "Long-Term Internship - A320 Liaison Engineering",
+"company": "Airbus",
+"posted_at": "2026-12-21 18:58 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Mobile-Area-AL/Long-Term-Internship---A320-Liaison-Engineering_JR10467799",
+"detected_at": "2026-12-21 18:58 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Mobile Area, AL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10467799",
+"_ts": 1797897502
 }
 ]

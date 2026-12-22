@@ -6291,23 +6291,23 @@
 "last_digest": 1797892231,
 "last_run": {
 "boards": 864,
-"duration_s": 196.9,
+"duration_s": 197.0,
 "errors": {
-"0": 64,
-"429": 277
+"0": 46,
+"429": 265
 },
-"excluded_citizen_only": 1,
-"failed": 341,
-"immediate": 2,
-"interns": 2794,
-"jobs": 54143,
-"new_alerts": 3,
-"ok": 523,
-"ran_at": "2026-12-21 18:55 ET",
-"throttled": 341,
+"excluded_citizen_only": 0,
+"failed": 311,
+"immediate": 1,
+"interns": 2855,
+"jobs": 55295,
+"new_alerts": 1,
+"ok": 553,
+"ran_at": "2026-12-21 18:58 ET",
+"throttled": 311,
 "top_boards": 405,
-"top_ok": 347,
-"tracked_intern_postings": 33994
+"top_ok": 363,
+"tracked_intern_postings": 33995
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6508,6 +6508,7 @@
 "airbus|": 1797319332,
 "airbus|1 a350 discover i line production s19 support": 1796042179,
 "airbus|27 airframe master": 1796048058,
+"airbus|a320 engineering liaison long term": 1797897502,
 "airbus|a330 chief discover engineer i office": 1796135092,
 "airbus|a330 discover htp i production support": 1796213193,
 "airbus|academy ctc d development f m": 1796639904,
