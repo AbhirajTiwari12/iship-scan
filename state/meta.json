@@ -6301,23 +6301,23 @@
 "last_digest": 1797973577,
 "last_run": {
 "boards": 858,
-"duration_s": 175.7,
+"duration_s": 194.9,
 "errors": {
-"0": 270,
-"429": 33
+"0": 257,
+"429": 34
 },
 "excluded_citizen_only": 0,
-"failed": 303,
-"immediate": 0,
-"interns": 2155,
-"jobs": 53764,
-"new_alerts": 0,
-"ok": 555,
-"ran_at": "2026-12-22 16:06 ET",
-"throttled": 303,
+"failed": 291,
+"immediate": 1,
+"interns": 2179,
+"jobs": 54190,
+"new_alerts": 1,
+"ok": 567,
+"ran_at": "2026-12-22 16:09 ET",
+"throttled": 291,
 "top_boards": 400,
 "top_ok": 398,
-"tracked_intern_postings": 34622
+"tracked_intern_postings": 34623
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8812,7 +8812,7 @@
 "ge vernova|ai assistant partner": 1797506961,
 "ge vernova|application consulting engineer": 1796393550,
 "ge vernova|application engineering pcs": 1797634769,
-"ge vernova|automation design electrical engineering improvement instrumentation process systems": 1797968133,
+"ge vernova|automation design electrical engineering improvement instrumentation process systems": 1797973758,
 "ge vernova|castings cores gev materials": 1797877387,
 "ge vernova|conversion engineering power storage": 1797022211,
 "ge vernova|conversion jan may power solutions storage": 1797634769,
