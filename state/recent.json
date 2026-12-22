@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern – Technician (Yield and Product Engineering)",
-"company": "Microchip Technology",
-"posted_at": "2026-12-08 12:39 ET (first seen)",
-"link": "https://wd5.myworkdaysite.com/recruiting/microchiphr/External/job/MA---Lawrence/Intern---Technician--Yield-and-Product-Engineering-_R5093-26",
-"detected_at": "2026-12-08 12:39 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Other Eng",
-"location": "MA - Lawrence",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 79,
-"source": "workdaysite",
-"id": "wd:microchiphr:External:R5093-26",
-"_ts": 1796751564
-},
-{
 "role_title": "Research Intern, MONAI-Physio — Summer 2027",
 "company": "NVIDIA",
 "posted_at": "2026-12-08 12:42 ET (first seen)",
@@ -83427,5 +83408,24 @@
 "source": "workday",
 "id": "wd:kla:UR:2643790",
 "_ts": 1797960642
+},
+{
+"role_title": "GE Vernova Lean Manufacturing Engineering Intern - Summer 2027",
+"company": "GE Vernova",
+"posted_at": "2026-12-22 12:41 ET (first seen)",
+"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Chamblee/GE-Vernova-Lean-Manufacturing-Engineering-Intern---Summer-2027_R5062180-2",
+"detected_at": "2026-12-22 12:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Chamblee",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:gevernova:vernova_externalsite:R5062180",
+"_ts": 1797961289
 }
 ]

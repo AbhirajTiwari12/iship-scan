@@ -6306,25 +6306,24 @@
 "fails_v": 2,
 "last_digest": 1797957024,
 "last_run": {
-"boards": 4711,
-"duration_s": 434.9,
+"boards": 849,
+"duration_s": 200.3,
 "errors": {
-"0": 38,
-"404": 3,
-"429": 876
+"0": 59,
+"429": 265
 },
 "excluded_citizen_only": 0,
-"failed": 917,
-"immediate": 3,
-"interns": 6934,
-"jobs": 179650,
-"new_alerts": 3,
-"ok": 3794,
-"ran_at": "2026-12-22 12:30 ET",
-"throttled": 914,
+"failed": 324,
+"immediate": 1,
+"interns": 2717,
+"jobs": 54277,
+"new_alerts": 1,
+"ok": 525,
+"ran_at": "2026-12-22 12:41 ET",
+"throttled": 324,
 "top_boards": 395,
-"top_ok": 368,
-"tracked_intern_postings": 34366
+"top_ok": 349,
+"tracked_intern_postings": 34368
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8797,7 +8796,7 @@
 "ge vernova|engineer ge gridos software test vernova": 1796952677,
 "ge vernova|engineer ge manufacturing vernova": 1797462810,
 "ge vernova|engineering ge grid vernova": 1796911640,
-"ge vernova|engineering ge lean manufacturing vernova": 1797956253,
+"ge vernova|engineering ge lean manufacturing vernova": 1797961289,
 "ge vernova|engineering ge service steam vernova": 1797456933,
 "ge vernova|engineering manufacturing": 1796847757,
 "ge vernova|gas ge greenville manufacturing power vernova": 1796859814,
