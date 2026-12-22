@@ -5934,7 +5934,7 @@
 "ashby:the-robotics-company": 80,
 "greenhouse:60decibelsinc": 35,
 "greenhouse:abnormalsecurity": 72,
-"greenhouse:amca": 63,
+"greenhouse:amca": 65,
 "greenhouse:apolloio": 83,
 "greenhouse:auctane": 75,
 "greenhouse:breezecash": 14,
@@ -6289,24 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797908590,
 "last_run": {
-"boards": 874,
-"duration_s": 198.4,
+"boards": 4930,
+"duration_s": 344.8,
 "errors": {
-"0": 298,
-"429": 73
+"0": 53,
+"404": 1,
+"429": 1058
 },
 "excluded_citizen_only": 0,
-"failed": 371,
+"failed": 1112,
 "immediate": 0,
-"interns": 2046,
-"jobs": 51958,
-"new_alerts": 0,
-"ok": 503,
-"ran_at": "2026-12-22 01:19 ET",
-"throttled": 371,
+"interns": 7006,
+"jobs": 180329,
+"new_alerts": 1,
+"ok": 3818,
+"ran_at": "2026-12-22 01:42 ET",
+"throttled": 1111,
 "top_boards": 405,
-"top_ok": 366,
-"tracked_intern_postings": 34170
+"top_ok": 355,
+"tracked_intern_postings": 34177
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12325,6 +12326,7 @@
 "snorkel ai|research": 1796178661,
 "snorkel ai|research rl": 1796169894,
 "societe generale de surveillance sgs|helpdesk it": 1797491107,
+"societe generale de surveillance sgs|national student uae": 1797921743,
 "socotec|construction engineering materials technician": 1797618180,
 "solar turbines|ehs": 1797266831,
 "solar turbines|engineering": 1796411618,
@@ -13523,5 +13525,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1846
+"sweep_n": 1848
 }
