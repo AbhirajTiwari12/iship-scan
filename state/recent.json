@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Internship - Engineering",
-"company": "Abbott",
-"posted_at": "2026-12-08 05:25 ET (first seen)",
-"link": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Ireland--Cootehill--Dromore-West/Internship---Engineering_31155780",
-"detected_at": "2026-12-08 05:25 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "Other Eng",
-"location": "2 Locations",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 72,
-"source": "workday",
-"id": "wd:abbott:abbottcareers:31155780",
-"_ts": 1796725538
-},
-{
 "role_title": "Site Planning Intern (all genders)",
 "company": "Philips",
 "posted_at": "2026-12-08 05:32 ET (first seen)",
@@ -86733,5 +86714,24 @@
 "source": "workday",
 "id": "wd:jd:Campus_Career_Site:JR104976",
 "_ts": 1797934700
+},
+{
+"role_title": "Internship (d/f/m) in the field of Aircraft Fire Protection",
+"company": "Airbus",
+"posted_at": "2026-12-22 05:30 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bremen/Internship--d-f-m--in-the-field-of-Aircraft-Fire-Protection_JR10467243",
+"detected_at": "2026-12-22 05:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Bremen",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10467243",
+"_ts": 1797935459
 }
 ]

@@ -6289,25 +6289,24 @@
 "fails_v": 2,
 "last_digest": 1797908590,
 "last_run": {
-"boards": 4718,
-"duration_s": 377.1,
+"boards": 868,
+"duration_s": 193.8,
 "errors": {
-"0": 26,
-"404": 1,
-"429": 840
+"0": 46,
+"429": 259
 },
 "excluded_citizen_only": 0,
-"failed": 867,
-"immediate": 0,
-"interns": 7019,
-"jobs": 181378,
+"failed": 305,
+"immediate": 1,
+"interns": 2885,
+"jobs": 55638,
 "new_alerts": 1,
-"ok": 3851,
-"ran_at": "2026-12-22 05:18 ET",
-"throttled": 866,
+"ok": 563,
+"ran_at": "2026-12-22 05:30 ET",
+"throttled": 305,
 "top_boards": 405,
-"top_ok": 380,
-"tracked_intern_postings": 34223
+"top_ok": 371,
+"tracked_intern_postings": 34224
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6523,6 +6522,7 @@
 "airbus|aerodynamic ai d driven f m simulations": 1796657215,
 "airbus|ai digital transformation": 1797894675,
 "airbus|airbus cadiz discover i management programme vsm": 1797266831,
+"airbus|aircraft d f field fire m protection": 1797935459,
 "airbus|analyst data services short support term": 1797451998,
 "airbus|analyst data services support": 1797464439,
 "airbus|analytics data discover i sa": 1796041828,
