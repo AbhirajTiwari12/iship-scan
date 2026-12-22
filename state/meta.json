@@ -5932,7 +5932,7 @@
 "ashby:oligo": 23,
 "ashby:parabola-io": 54,
 "ashby:the-robotics-company": 80,
-"greenhouse:60decibelsinc": 30,
+"greenhouse:60decibelsinc": 31,
 "greenhouse:abnormalsecurity": 72,
 "greenhouse:amca": 62,
 "greenhouse:apolloio": 83,
@@ -6289,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797908590,
 "last_run": {
-"boards": 870,
-"duration_s": 206.3,
+"boards": 4729,
+"duration_s": 337.2,
 "errors": {
-"0": 57,
+"0": 27,
 "404": 1,
-"429": 282
+"429": 858
 },
 "excluded_citizen_only": 0,
-"failed": 340,
+"failed": 886,
 "immediate": 0,
-"interns": 2818,
-"jobs": 54616,
-"new_alerts": 0,
-"ok": 530,
-"ran_at": "2026-12-21 23:57 ET",
-"throttled": 339,
-"top_boards": 406,
-"top_ok": 352,
-"tracked_intern_postings": 34159
+"interns": 7190,
+"jobs": 181814,
+"new_alerts": 1,
+"ok": 3843,
+"ran_at": "2026-12-22 00:00 ET",
+"throttled": 885,
+"top_boards": 405,
+"top_ok": 386,
+"tracked_intern_postings": 34160
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9520,6 +9520,7 @@
 "intuitivemachines|design engineering structures": 1797571159,
 "intuitivemachines|digital electrical engineering hardware": 1797441465,
 "intuitivemachines|electrical engineering test": 1797318584,
+"intuitivemachines|engineering manufacturing structures": 1797915644,
 "intuitivemachines|engineering mechanical": 1797485016,
 "intuitivemachines|infrastructure it": 1797632050,
 "intuitivemachines|infrastructure v": 1797441465,
@@ -13523,5 +13524,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1840
+"sweep_n": 1841
 }

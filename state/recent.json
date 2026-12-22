@@ -1,24 +1,5 @@
 [
 {
-"role_title": "AV Producer INTERN",
-"company": "Microsoft",
-"posted_at": "2026-12-08 00:00 ET (first seen)",
-"link": "https://zapply.jobs/l/d/microsoft-200069959?s=gh-internships-2027",
-"detected_at": "2026-12-08 00:00 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "General",
-"location": "United States",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 85,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/microsoft-200069959",
-"_ts": 1796706021
-},
-{
 "role_title": "ACOLFE Intern",
 "company": "Airbus",
 "posted_at": "2026-12-08 00:13 ET (first seen)",
@@ -87113,5 +87094,24 @@
 "source": "oracle",
 "id": "or:ejwl:CX:26165620",
 "_ts": 1797909734
+},
+{
+"role_title": "Intern, Structures Manufacturing Engineering",
+"company": "Intuitivemachines",
+"posted_at": "2026-12-22 00:00 ET (first seen)",
+"link": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/Mountain-View-CA/Intern--Structures-Manufacturing-Engineering_R24592",
+"detected_at": "2026-12-22 00:00 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Mountain View, CA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:intuitivemachines:lanterisspace:R24592",
+"_ts": 1797915644
 }
 ]
