@@ -5952,7 +5952,7 @@
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 27,
 "greenhouse:udemy": 313,
-"greenhouse:unlimitedtechnology": 2,
+"greenhouse:unlimitedtechnology": 3,
 "greenhouse:xai": 332,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6292,32 +6292,31 @@
 "workday:troweprice|wd5|TRowePrice": 17,
 "workday:tysonfoods|wd5|TYIT": 6,
 "workday:umd|wd1|UMCP": 3,
-"workday:vanguard|wd5|vanguard_external": 6,
 "workday:vfc|wd5|vfc_careers": 6,
 "workday:vhr-otsuka|wd1|RecorExternal": 6,
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1797973577,
+"last_digest": 1797978619,
 "last_run": {
 "boards": 863,
-"duration_s": 213.3,
+"duration_s": 202.7,
 "errors": {
-"0": 44,
-"429": 269
+"0": 242,
+"429": 118
 },
 "excluded_citizen_only": 0,
-"failed": 313,
+"failed": 360,
 "immediate": 0,
-"interns": 2895,
-"jobs": 55308,
-"new_alerts": 2,
-"ok": 550,
-"ran_at": "2026-12-22 17:20 ET",
-"throttled": 313,
+"interns": 2069,
+"jobs": 52068,
+"new_alerts": 0,
+"ok": 503,
+"ran_at": "2026-12-22 17:30 ET",
+"throttled": 360,
 "top_boards": 401,
-"top_ok": 372,
-"tracked_intern_postings": 34709
+"top_ok": 370,
+"tracked_intern_postings": 34712
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13709,5 +13708,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1912
+"sweep_n": 1913
 }
