@@ -5927,7 +5927,7 @@
 "ashby:context": 56,
 "ashby:corvus-robotics": 18,
 "ashby:cursor": 327,
-"ashby:dittoai": 22,
+"ashby:dittoai": 23,
 "ashby:lendable": 62,
 "ashby:limble": 77,
 "ashby:oligo": 27,
@@ -5936,7 +5936,7 @@
 "breezy:opensea": 6,
 "greenhouse:60decibelsinc": 35,
 "greenhouse:abnormalsecurity": 72,
-"greenhouse:adelphirealworld": 2,
+"greenhouse:adelphirealworld": 3,
 "greenhouse:amca": 66,
 "greenhouse:apolloio": 83,
 "greenhouse:auctane": 79,
@@ -5948,7 +5948,7 @@
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 64,
-"greenhouse:omnicomhealth": 3,
+"greenhouse:omnicomhealth": 4,
 "greenhouse:qgenda": 57,
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 27,
@@ -6308,25 +6308,25 @@
 "fails_v": 2,
 "last_digest": 1797962428,
 "last_run": {
-"boards": 4902,
-"duration_s": 495.4,
+"boards": 4705,
+"duration_s": 410.5,
 "errors": {
-"0": 53,
+"0": 21,
 "404": 3,
-"429": 1086
+"429": 866
 },
 "excluded_citizen_only": 0,
-"failed": 1142,
-"immediate": 0,
-"interns": 6890,
-"jobs": 177722,
-"new_alerts": 3,
-"ok": 3760,
-"ran_at": "2026-12-22 13:51 ET",
-"throttled": 1139,
+"failed": 890,
+"immediate": 1,
+"interns": 6976,
+"jobs": 180466,
+"new_alerts": 2,
+"ok": 3815,
+"ran_at": "2026-12-22 13:59 ET",
+"throttled": 887,
 "top_boards": 395,
-"top_ok": 343,
-"tracked_intern_postings": 34475
+"top_ok": 374,
+"tracked_intern_postings": 34477
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10645,7 +10645,7 @@
 "moog|excellence operational": 1797266637,
 "moog|manufacturing": 1796154318,
 "moog|systems test": 1796951604,
-"morgan stanley|": 1797952633,
+"morgan stanley|": 1797965981,
 "morgan stanley|pwm": 1797345365,
 "morgan street|security": 1796867566,
 "morningstar|": 1796156081,
@@ -13062,6 +13062,7 @@
 "trimedx|biomedical engineering": 1796739936,
 "trimedx|biomedical engineering skillbridge": 1797345546,
 "trinity life sciences|analytics associate commercial": 1797962428,
+"trinity life sciences|client tech": 1797965981,
 "trinzic|automation development planetary sampling": 1797364676,
 "trinzic|engineer mechanical": 1797350851,
 "triple crown|architectural design": 1797529266,
@@ -13646,5 +13647,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1898
+"sweep_n": 1899
 }

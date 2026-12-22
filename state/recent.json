@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Mechanical Design Engineering Intern",
-"company": "Robert Bosch Venture Capital",
-"posted_at": "2026-12-08 13:51 ET",
-"link": "https://jobs.smartrecruiters.com/BoschGroup/744000166047202",
-"detected_at": "2026-12-08 13:55 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "Fort Lauderdale, FL, US",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "smartrecruiters",
-"id": "sr:BoschGroup:744000166047202",
-"_ts": 1796756127
-},
-{
 "role_title": "Mechanical Engineering Intern – Intuitive Foundation",
 "company": "Intuitive",
 "posted_at": "2026-12-08 14:07 ET (first seen)",
@@ -83807,5 +83788,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:rkdayjobs.com/AVAV/job/Albuquerque-NM/Systems-Engineering-Intern---Space-Technologies_9250",
 "_ts": 1797965468
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-22 13:59 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Pepper-Pike-Ohio-United-States-of-America/Intern_JR048233",
+"detected_at": "2026-12-22 13:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Pepper Pike, Ohio, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 85,
+"source": "workday",
+"id": "wd:ms:private:JR048233",
+"_ts": 1797965981
+},
+{
+"role_title": "Client Tech Summer Intern",
+"company": "Trinity Life Sciences",
+"posted_at": "2026-12-22 13:59 ET (first seen)",
+"link": "https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/Waltham-MA---Headquarters/Client-Tech-Summer-Intern_JR100860",
+"detected_at": "2026-12-22 13:59 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:trinitylifesciences:Trinity:JR100860",
+"_ts": 1797965981
 }
 ]
