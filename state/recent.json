@@ -86714,5 +86714,24 @@
 "source": "workday",
 "id": "wd:roche:roche-ext:202612-132593",
 "_ts": 1797931251
+},
+{
+"role_title": "JD Young Quality Control Internship",
+"company": "JINGDONG",
+"posted_at": "2026-12-22 05:18 ET (first seen)",
+"link": "https://jd.wd103.myworkdayjobs.com/Campus_Career_Site/job/USA-California/JD-Young-Quality-Control-Internship_JR104976-1",
+"detected_at": "2026-12-22 05:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "USA-California",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:jd:Campus_Career_Site:JR104976",
+"_ts": 1797934700
 }
 ]

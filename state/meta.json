@@ -6213,7 +6213,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 53,
-"lever:gravie": 55,
+"lever:gravie": 56,
 "lever:zushealth": 37,
 "rippling:duku-ai": 55,
 "workable:coldquanta": 24,
@@ -6289,24 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797908590,
 "last_run": {
-"boards": 868,
-"duration_s": 188.4,
+"boards": 4718,
+"duration_s": 377.1,
 "errors": {
-"0": 57,
-"429": 273
+"0": 26,
+"404": 1,
+"429": 840
 },
 "excluded_citizen_only": 0,
-"failed": 330,
+"failed": 867,
 "immediate": 0,
-"interns": 2847,
-"jobs": 54855,
-"new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-22 05:14 ET",
-"throttled": 330,
+"interns": 7019,
+"jobs": 181378,
+"new_alerts": 1,
+"ok": 3851,
+"ran_at": "2026-12-22 05:18 ET",
+"throttled": 866,
 "top_boards": 405,
-"top_ok": 352,
-"tracked_intern_postings": 34222
+"top_ok": 380,
+"tracked_intern_postings": 34223
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9617,6 +9618,7 @@
 "jencap|houston insurance tx": 1796412796,
 "jencap|insurance ma worcester": 1796412796,
 "jencap|insurance new ny york": 1796835666,
+"jingdong|control jd quality young": 1797934700,
 "jll|26 27 boston leasing ma": 1796400464,
 "jll|advisory houston tx valuations": 1796421610,
 "jll|analytics atlanta data ga": 1796408163,
@@ -13531,5 +13533,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1862
+"sweep_n": 1863
 }
