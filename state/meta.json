@@ -6299,23 +6299,23 @@
 "last_digest": 1797978619,
 "last_run": {
 "boards": 860,
-"duration_s": 217.1,
+"duration_s": 204.7,
 "errors": {
-"0": 31,
-"429": 280
+"0": 40,
+"429": 281
 },
 "excluded_citizen_only": 0,
-"failed": 311,
-"immediate": 2,
-"interns": 2947,
-"jobs": 55372,
-"new_alerts": 8,
-"ok": 549,
-"ran_at": "2026-12-22 18:32 ET",
-"throttled": 311,
+"failed": 321,
+"immediate": 1,
+"interns": 2951,
+"jobs": 54825,
+"new_alerts": 1,
+"ok": 539,
+"ran_at": "2026-12-22 18:35 ET",
+"throttled": 321,
 "top_boards": 400,
-"top_ok": 375,
-"tracked_intern_postings": 34747
+"top_ok": 373,
+"tracked_intern_postings": 34748
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6960,6 +6960,7 @@
 "asml|automation bench test": 1796140184,
 "asml|business process": 1796747910,
 "asml|chain engineer industrial supply": 1797358305,
+"asml|cleaning contamination control engineer optical process": 1797982553,
 "asml|coating engineer optical process": 1797981756,
 "asml|community engagement society": 1797892231,
 "asml|competency engineer g2m mechanical": 1796701459,
