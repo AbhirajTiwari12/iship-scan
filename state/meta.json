@@ -5928,7 +5928,7 @@
 "ashby:corvus-robotics": 18,
 "ashby:cursor": 327,
 "ashby:dittoai": 18,
-"ashby:lendable": 61,
+"ashby:lendable": 62,
 "ashby:limble": 77,
 "ashby:oligo": 27,
 "ashby:parabola-io": 58,
@@ -5942,13 +5942,13 @@
 "greenhouse:breezecash": 14,
 "greenhouse:cribl": 67,
 "greenhouse:defenseunicorns": 15,
-"greenhouse:drivewealth": 53,
+"greenhouse:drivewealth": 54,
 "greenhouse:hankooktireamericacorp": 76,
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 64,
 "greenhouse:qgenda": 57,
-"greenhouse:shein": 86,
+"greenhouse:shein": 87,
 "greenhouse:speechmatics": 27,
 "greenhouse:udemy": 313,
 "greenhouse:xai": 332,
@@ -6247,7 +6247,7 @@
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
 "workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
-"workday:gtsgbu|wd3|Careers": 214,
+"workday:gtsgbu|wd3|Careers": 216,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
@@ -6306,24 +6306,26 @@
 "fails_v": 2,
 "last_digest": 1797957024,
 "last_run": {
-"boards": 849,
-"duration_s": 200.3,
+"boards": 4908,
+"duration_s": 523.2,
 "errors": {
-"0": 59,
-"429": 265
+"0": 35,
+"403": 1,
+"404": 3,
+"429": 1084
 },
 "excluded_citizen_only": 0,
-"failed": 324,
-"immediate": 1,
-"interns": 2717,
-"jobs": 54277,
+"failed": 1123,
+"immediate": 0,
+"interns": 7000,
+"jobs": 179333,
 "new_alerts": 1,
-"ok": 525,
-"ran_at": "2026-12-22 12:41 ET",
-"throttled": 324,
+"ok": 3785,
+"ran_at": "2026-12-22 12:51 ET",
+"throttled": 1119,
 "top_boards": 395,
-"top_ok": 349,
-"tracked_intern_postings": 34368
+"top_ok": 366,
+"tracked_intern_postings": 34371
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8069,6 +8071,7 @@
 "copart|accounts receivable": 1797266347,
 "copart|ai engineer": 1797460185,
 "copart|analyst product technology": 1797373398,
+"copart|analyst strategic": 1797961883,
 "copart|engineer erp software": 1797608404,
 "copart|engineer software": 1797603886,
 "copart|engineering software": 1797864929,
@@ -13590,5 +13593,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1893
+"sweep_n": 1894
 }
