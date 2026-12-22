@@ -6290,24 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797908590,
 "last_run": {
-"boards": 866,
-"duration_s": 207.1,
+"boards": 4912,
+"duration_s": 529.9,
 "errors": {
-"0": 73,
-"429": 250
+"0": 25,
+"429": 1063
 },
 "excluded_citizen_only": 0,
-"failed": 323,
-"immediate": 2,
-"interns": 2743,
-"jobs": 54228,
+"failed": 1088,
+"immediate": 0,
+"interns": 7060,
+"jobs": 180332,
 "new_alerts": 2,
-"ok": 543,
-"ran_at": "2026-12-21 22:18 ET",
-"throttled": 323,
+"ok": 3824,
+"ran_at": "2026-12-21 22:22 ET",
+"throttled": 1088,
 "top_boards": 405,
-"top_ok": 373,
-"tracked_intern_postings": 34138
+"top_ok": 379,
+"tracked_intern_postings": 34142
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10179,7 +10179,7 @@
 "marriott|aruba beverage carlton food ritz": 1797101241,
 "marriott|aruba carlton engineering ritz": 1797614773,
 "marriott|b excelsior f gallia hotel": 1797417481,
-"marriott|b f": 1796134482,
+"marriott|b f": 1797909734,
 "marriott|b f service": 1796623228,
 "marriott|b f university": 1796647181,
 "marriott|beverage food": 1796140184,
@@ -10194,6 +10194,7 @@
 "marriott|housekeeping": 1797312228,
 "marriott|kitchen": 1796643876,
 "marriott|progressive university": 1796153599,
+"marriott|rooms": 1797909734,
 "marriott|university": 1797894886,
 "marshberry|analyst data": 1796085251,
 "mars|category development strategic": 1796407709,
@@ -13522,5 +13523,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1833
+"sweep_n": 1834
 }
