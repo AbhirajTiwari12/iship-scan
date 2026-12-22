@@ -5931,11 +5931,11 @@
 "ashby:limble": 77,
 "ashby:oligo": 23,
 "ashby:parabola-io": 54,
-"ashby:the-robotics-company": 78,
+"ashby:the-robotics-company": 79,
 "greenhouse:60decibelsinc": 30,
 "greenhouse:abnormalsecurity": 72,
 "greenhouse:amca": 62,
-"greenhouse:apolloio": 81,
+"greenhouse:apolloio": 82,
 "greenhouse:auctane": 75,
 "greenhouse:breezecash": 10,
 "greenhouse:cribl": 63,
@@ -6243,7 +6243,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
-"workday:huntelec|wd501|HuntElectric_Careers": 7,
+"workday:huntelec|wd501|HuntElectric_Careers": 8,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6290,25 +6290,26 @@
 "fails_v": 2,
 "last_digest": 1797899520,
 "last_run": {
-"boards": 4920,
-"duration_s": 557.9,
+"boards": 4725,
+"duration_s": 294.2,
 "errors": {
-"0": 26,
+"0": 69,
+"403": 1,
 "404": 2,
-"429": 1075
+"429": 890
 },
-"excluded_citizen_only": 0,
-"failed": 1103,
+"excluded_citizen_only": 3,
+"failed": 962,
 "immediate": 0,
-"interns": 7146,
-"jobs": 181127,
+"interns": 6992,
+"jobs": 178908,
 "new_alerts": 0,
-"ok": 3817,
-"ran_at": "2026-12-21 20:28 ET",
-"throttled": 1101,
+"ok": 3763,
+"ran_at": "2026-12-21 20:38 ET",
+"throttled": 959,
 "top_boards": 406,
-"top_ok": 384,
-"tracked_intern_postings": 34053
+"top_ok": 338,
+"tracked_intern_postings": 34061
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10012,6 +10013,7 @@
 "loblaw companies|analyst engineering pey student": 1796745329,
 "loblaw companies|pharmacy": 1796423303,
 "lockheed martin|ai": 1796835666,
+"lockheed martin|ai apps factory team": 1797903492,
 "lockheed martin|ai chain intelligence supply": 1796428388,
 "lockheed martin|ai digital health it solutions": 1796853876,
 "lockheed martin|analyst is multifunctional": 1797267310,
@@ -10022,6 +10024,7 @@
 "lockheed martin|classified cyber grand prairie security tx": 1797275209,
 "lockheed martin|classified cyber security": 1796951604,
 "lockheed martin|college student technical": 1796168322,
+"lockheed martin|computer vision": 1797903492,
 "lockheed martin|control flight hardware": 1796715815,
 "lockheed martin|cyber engineer software": 1797458287,
 "lockheed martin|cyber security": 1796784083,
@@ -10031,6 +10034,7 @@
 "lockheed martin|design engineer systems": 1796168322,
 "lockheed martin|devsecops engineering": 1796784083,
 "lockheed martin|drone engineer software suas": 1796122194,
+"lockheed martin|electrical electronics engineering": 1797903492,
 "lockheed martin|electrical engineer": 1796168322,
 "lockheed martin|electrical engineering": 1797362463,
 "lockheed martin|embedded engineering software": 1796122194,
@@ -13485,5 +13489,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1826
+"sweep_n": 1827
 }
