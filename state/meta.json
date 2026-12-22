@@ -5950,7 +5950,7 @@
 "greenhouse:omnicomhealth": 6,
 "greenhouse:qgenda": 57,
 "greenhouse:shein": 87,
-"greenhouse:speechmatics": 30,
+"greenhouse:speechmatics": 31,
 "greenhouse:udemy": 313,
 "greenhouse:unlimitedtechnology": 6,
 "greenhouse:xai": 332,
@@ -6298,25 +6298,25 @@
 "fails_v": 2,
 "last_digest": 1797978619,
 "last_run": {
-"boards": 4907,
-"duration_s": 522.4,
+"boards": 4711,
+"duration_s": 346.1,
 "errors": {
-"0": 25,
+"0": 45,
 "404": 1,
-"429": 1060
+"429": 884
 },
 "excluded_citizen_only": 0,
-"failed": 1086,
-"immediate": 0,
-"interns": 6963,
-"jobs": 179554,
-"new_alerts": 0,
-"ok": 3821,
-"ran_at": "2026-12-22 18:42 ET",
-"throttled": 1085,
+"failed": 930,
+"immediate": 1,
+"interns": 7114,
+"jobs": 179909,
+"new_alerts": 5,
+"ok": 3781,
+"ran_at": "2026-12-22 18:51 ET",
+"throttled": 929,
 "top_boards": 400,
-"top_ok": 376,
-"tracked_intern_postings": 34748
+"top_ok": 351,
+"tracked_intern_postings": 34766
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7022,6 +7022,7 @@
 "astera labs|engineer integrity signal": 1797710905,
 "astera|research": 1797962428,
 "astranis|associate it support technician": 1797620312,
+"astranis|avionics": 1797983499,
 "astrazeneca|3d assay cell development engagers models oncology t tumor": 1797002547,
 "astrazeneca|adc design mechanistic modeling phd": 1797262871,
 "astrazeneca|ai antibody benchmarking biologics bispecific characterization design engineering guided": 1796930662,
@@ -10287,6 +10288,7 @@
 "marmon|engineering mechanical": 1796406530,
 "marmon|engineering process": 1797377317,
 "marmon|planning production": 1796406530,
+"marmon|production": 1797983499,
 "marmon|welder": 1797011686,
 "marriott|104 b club f residences russian speaker w": 1796819699,
 "marriott|104 b club f residences w": 1796819699,
@@ -10621,9 +10623,11 @@
 "mitre|futures tech": 1796022707,
 "mkg productions|designer graphic": 1796305108,
 "modernatx|focus m maintenance o operations software": 1796415094,
+"moderna|biometrics": 1797983499,
 "moderna|design engineering mrna": 1796314932,
 "moderna|development technical": 1797036575,
 "moderna|disease epidemiology global infectious rare safety": 1797964686,
+"moderna|disease epidemiology infectious": 1797983499,
 "moderna|engineering facilities plant project": 1796230471,
 "moderna|excellence operational": 1796235883,
 "moderna|focus m maintenance o operations software": 1796265105,
@@ -13587,6 +13591,7 @@
 "wpromote|experiential production": 1797522693,
 "wps health solutions|ai analyst data governance": 1797467556,
 "wps health solutions|analyst data": 1797381990,
+"wps|applications integration": 1797983499,
 "wray ward|design digital": 1796202102,
 "wsp|advanced energy": 1797303892,
 "wsp|career early electrical engineer": 1797630302,
@@ -13723,5 +13728,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1918
+"sweep_n": 1919
 }
