@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 13,
+"ashby:ai-bio": 14,
 "ashby:apiphany": 6,
 "ashby:bridger": 22,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 292,
@@ -5946,7 +5946,7 @@
 "greenhouse:hankooktireamericacorp": 76,
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 26,
-"greenhouse:lucidbots": 60,
+"greenhouse:lucidbots": 61,
 "greenhouse:qgenda": 57,
 "greenhouse:shein": 83,
 "greenhouse:speechmatics": 27,
@@ -6307,27 +6307,27 @@
 "workday:wisk|wd108|Wisk_Careers": 6
 },
 "fails_v": 2,
-"last_digest": 1797946244,
+"last_digest": 1797951836,
 "last_run": {
-"boards": 4896,
-"duration_s": 522.3,
+"boards": 4701,
+"duration_s": 400.4,
 "errors": {
-"0": 27,
+"0": 59,
 "404": 2,
-"429": 1016
+"429": 887
 },
 "excluded_citizen_only": 0,
-"failed": 1045,
-"immediate": 0,
-"interns": 7138,
-"jobs": 180986,
-"new_alerts": 5,
-"ok": 3851,
-"ran_at": "2026-12-22 09:54 ET",
-"throttled": 1043,
-"top_boards": 394,
-"top_ok": 367,
-"tracked_intern_postings": 34292
+"failed": 948,
+"immediate": 1,
+"interns": 6916,
+"jobs": 179111,
+"new_alerts": 2,
+"ok": 3753,
+"ran_at": "2026-12-22 10:03 ET",
+"throttled": 946,
+"top_boards": 393,
+"top_ok": 338,
+"tracked_intern_postings": 34294
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7476,6 +7476,7 @@
 "boston dynamics|engineer multiple software teams": 1797624399,
 "boston dynamics|engineer systems test": 1797535480,
 "boston dynamics|general logistics robotics software stretch team": 1797610931,
+"boston dynamics|management quality system": 1797951836,
 "boston dynamics|manager program technical": 1796239291,
 "boston dynamics|multiple software teams": 1797611720,
 "boston dynamics|quality supplier": 1796826736,
@@ -12900,6 +12901,7 @@
 "toro|digital hammerhead marketing": 1797266831,
 "toro|ditch ehs environment health safety witch": 1796147598,
 "toro|ditch engineering test witch": 1797362463,
+"toshiba commerce|engineering": 1797951836,
 "toshiba electronic components|engineer firmware": 1797554210,
 "toshiba electronic components|engineer servo": 1797554210,
 "touro university|assistant graduate gst media": 1797264414,
@@ -13568,5 +13570,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1882
+"sweep_n": 1883
 }
