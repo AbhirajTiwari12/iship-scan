@@ -5941,7 +5941,7 @@
 "greenhouse:auctane": 79,
 "greenhouse:breezecash": 14,
 "greenhouse:cribl": 67,
-"greenhouse:defenseunicorns": 16,
+"greenhouse:defenseunicorns": 17,
 "greenhouse:drivewealth": 54,
 "greenhouse:hankooktireamericacorp": 76,
 "greenhouse:interwellhealth": 18,
@@ -6300,25 +6300,25 @@
 "fails_v": 2,
 "last_digest": 1797973577,
 "last_run": {
-"boards": 4905,
-"duration_s": 451.5,
+"boards": 4708,
+"duration_s": 378.4,
 "errors": {
-"0": 13,
+"0": 51,
 "404": 1,
-"429": 977
+"429": 849
 },
-"excluded_citizen_only": 1,
-"failed": 991,
+"excluded_citizen_only": 0,
+"failed": 901,
 "immediate": 0,
-"interns": 7297,
-"jobs": 183642,
-"new_alerts": 7,
-"ok": 3914,
-"ran_at": "2026-12-22 16:18 ET",
-"throttled": 990,
+"interns": 7011,
+"jobs": 180432,
+"new_alerts": 2,
+"ok": 3807,
+"ran_at": "2026-12-22 16:26 ET",
+"throttled": 900,
 "top_boards": 400,
-"top_ok": 392,
-"tracked_intern_postings": 34653
+"top_ok": 350,
+"tracked_intern_postings": 34656
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7876,7 +7876,7 @@
 "cibc|data reporting science": 1797278357,
 "cibc|engineer software": 1796081814,
 "cibc|engineering software": 1796320191,
-"cibc|loan operations": 1797972527,
+"cibc|loan operations": 1797974792,
 "cigna|accredo product": 1796740379,
 "cigna|analytics business": 1796823540,
 "cintas|compliance governance it risk security": 1796591814,
@@ -8896,6 +8896,7 @@
 "genentech|biology cbm computational immunology medicine": 1797289223,
 "genentech|biology computational cvrm immunology interpretability mechanistic medicine": 1797458972,
 "genentech|biology computational cvrm immunology mechanistic medicine": 1797464075,
+"genentech|biology computational gred medicine": 1797974792,
 "genentech|biology computational hybrid oncology position research": 1797871799,
 "genentech|biology computational medicine": 1797266637,
 "genentech|biotransformation drug group metabolism pharmacokinetics": 1797529266,
@@ -13688,5 +13689,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1908
+"sweep_n": 1909
 }

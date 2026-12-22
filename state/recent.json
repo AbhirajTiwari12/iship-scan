@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Technical Documentation Writer Summer Intern",
-"company": "Nokia",
-"posted_at": "2026-12-08 16:23 ET (first seen)",
-"link": "https://zapply.jobs/l/d/oracle-nokia-42523?s=gh-internships-2027",
-"detected_at": "2026-12-08 16:23 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "SWE",
-"location": "United States",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 82,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/oracle-nokia-42523",
-"_ts": 1796764996
-},
-{
 "role_title": "Information Security Engineering Intern (Detection & Response), Summer 2027",
 "company": "LinkedIn",
 "posted_at": "2026-12-08 16:25 ET",
@@ -83199,5 +83180,43 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:c4d77fd1-043c-4d12-a360-0fc9c84f8261",
 "_ts": 1797974320
+},
+{
+"role_title": "2027 Summer Intern - Computational Biology and Medicine (gRED)",
+"company": "Genentech",
+"posted_at": "2026-12-22 16:26 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Computational-Biology-and-Medicine--gRED-_202612-132617",
+"detected_at": "2026-12-22 16:26 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "South San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202612-132617",
+"_ts": 1797974792
+},
+{
+"role_title": "2027 Summer Intern - Loan Operations",
+"company": "CIBC",
+"posted_at": "2026-12-22 16:26 ET (first seen)",
+"link": "https://cibc.wd3.myworkdayjobs.com/search/job/Chicago-IL/XMLNAME-2027-Summer-Intern---Loan-Operations_2620128-1",
+"detected_at": "2026-12-22 16:26 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Chicago, IL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:cibc:search:2620128",
+"_ts": 1797974792
 }
 ]
