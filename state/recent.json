@@ -86752,5 +86752,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000168496043",
 "_ts": 1797937555
+},
+{
+"role_title": "Intern Digital Customer Excellence",
+"company": "Roche",
+"posted_at": "2026-12-22 06:44 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Grenzach/Intern-Digital-Customer-Excellence_202612-132214-1",
+"detected_at": "2026-12-22 06:44 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Grenzach",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:roche:roche-ext:202612-132214",
+"_ts": 1797939898
 }
 ]

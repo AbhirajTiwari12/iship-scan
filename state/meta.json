@@ -5942,7 +5942,7 @@
 "greenhouse:cribl": 67,
 "greenhouse:defenseunicorns": 15,
 "greenhouse:drivewealth": 50,
-"greenhouse:hankooktireamericacorp": 75,
+"greenhouse:hankooktireamericacorp": 76,
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 60,
@@ -6289,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797908590,
 "last_run": {
-"boards": 4920,
-"duration_s": 565.5,
+"boards": 4724,
+"duration_s": 293.8,
 "errors": {
-"0": 31,
+"0": 42,
 "404": 1,
-"429": 1080
+"429": 879
 },
 "excluded_citizen_only": 0,
-"failed": 1112,
+"failed": 922,
 "immediate": 0,
-"interns": 7085,
-"jobs": 180330,
-"new_alerts": 0,
-"ok": 3808,
-"ran_at": "2026-12-22 06:35 ET",
-"throttled": 1111,
+"interns": 7001,
+"jobs": 180417,
+"new_alerts": 1,
+"ok": 3802,
+"ran_at": "2026-12-22 06:44 ET",
+"throttled": 921,
 "top_boards": 406,
-"top_ok": 383,
-"tracked_intern_postings": 34239
+"top_ok": 366,
+"tracked_intern_postings": 34240
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11722,6 +11722,7 @@
 "roche|computational science": 1796088915,
 "roche|computer development engineering focus pharma science technical": 1797130887,
 "roche|control processes quality technology": 1797008355,
+"roche|customer digital excellence": 1797939898,
 "roche|data enterprise management master": 1797586313,
 "roche|data optimization science strategies workforce": 1797243884,
 "roche|data science": 1797850923,
@@ -13535,5 +13536,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1868
+"sweep_n": 1869
 }
