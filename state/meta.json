@@ -5927,7 +5927,7 @@
 "ashby:context": 56,
 "ashby:corvus-robotics": 18,
 "ashby:cursor": 327,
-"ashby:dittoai": 21,
+"ashby:dittoai": 22,
 "ashby:lendable": 62,
 "ashby:limble": 77,
 "ashby:oligo": 27,
@@ -5936,7 +5936,7 @@
 "breezy:opensea": 6,
 "greenhouse:60decibelsinc": 35,
 "greenhouse:abnormalsecurity": 72,
-"greenhouse:adelphirealworld": 1,
+"greenhouse:adelphirealworld": 2,
 "greenhouse:amca": 66,
 "greenhouse:apolloio": 83,
 "greenhouse:auctane": 79,
@@ -5948,7 +5948,7 @@
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 64,
-"greenhouse:omnicomhealth": 2,
+"greenhouse:omnicomhealth": 3,
 "greenhouse:qgenda": 57,
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 27,
@@ -6308,24 +6308,25 @@
 "fails_v": 2,
 "last_digest": 1797962428,
 "last_run": {
-"boards": 849,
-"duration_s": 188.8,
+"boards": 4902,
+"duration_s": 495.4,
 "errors": {
-"0": 49,
-"429": 287
+"0": 53,
+"404": 3,
+"429": 1086
 },
 "excluded_citizen_only": 0,
-"failed": 336,
+"failed": 1142,
 "immediate": 0,
-"interns": 2779,
-"jobs": 53964,
-"new_alerts": 2,
-"ok": 513,
-"ran_at": "2026-12-22 13:47 ET",
-"throttled": 336,
+"interns": 6890,
+"jobs": 177722,
+"new_alerts": 3,
+"ok": 3760,
+"ran_at": "2026-12-22 13:51 ET",
+"throttled": 1139,
 "top_boards": 395,
-"top_ok": 347,
-"tracked_intern_postings": 34465
+"top_ok": 343,
+"tracked_intern_postings": 34475
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6506,10 +6507,13 @@
 "aerovironment|ai analytics data generative": 1796693761,
 "aerovironment|analytics data genai": 1796739936,
 "aerovironment|assurance engineering quality software": 1796938595,
+"aerovironment|business dbt digital infrastructure technology": 1797965468,
 "aerovironment|electrical engineering": 1797377742,
 "aerovironment|engineering hypersonic rf software": 1797905583,
 "aerovironment|engineering mechanical": 1797267850,
 "aerovironment|engineering mechanical titan": 1796240011,
+"aerovironment|engineering space systems technologies": 1797965468,
+"aerovironment|engineering space technologies test": 1797965468,
 "aero|cloud engineer grad reliability site solutions": 1796693761,
 "aero|cloud engineer reliability site solutions undergrad": 1796250454,
 "aero|data engineer grad": 1796087868,
@@ -13642,5 +13646,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1897
+"sweep_n": 1898
 }
