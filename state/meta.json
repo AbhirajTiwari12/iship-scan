@@ -6306,26 +6306,26 @@
 "workday:wisk|wd108|Wisk_Careers": 6
 },
 "fails_v": 2,
-"last_digest": 1797951836,
+"last_digest": 1797957024,
 "last_run": {
-"boards": 4893,
-"duration_s": 543.2,
+"boards": 4696,
+"duration_s": 423.3,
 "errors": {
-"0": 27,
-"429": 1062
+"0": 25,
+"429": 864
 },
 "excluded_citizen_only": 0,
-"failed": 1089,
-"immediate": 0,
-"interns": 6930,
-"jobs": 179239,
-"new_alerts": 1,
-"ok": 3804,
-"ran_at": "2026-12-22 11:21 ET",
-"throttled": 1089,
+"failed": 889,
+"immediate": 2,
+"interns": 6916,
+"jobs": 180479,
+"new_alerts": 2,
+"ok": 3807,
+"ran_at": "2026-12-22 11:30 ET",
+"throttled": 889,
 "top_boards": 393,
-"top_ok": 366,
-"tracked_intern_postings": 34320
+"top_ok": 367,
+"tracked_intern_postings": 34326
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6782,7 +6782,7 @@
 "analog devices|design engineer verification": 1796918203,
 "analog devices|design engineering evaluation": 1797030741,
 "analog devices|design engineering rf": 1797527737,
-"analog devices|design engineering verification": 1797279457,
+"analog devices|design engineering verification": 1797957024,
 "analog devices|design jan june pcb": 1796693761,
 "analog devices|design pcb": 1796693761,
 "analog devices|development engineering process": 1796918203,
@@ -9535,6 +9535,7 @@
 "intuitive surgical|biological device medical reprocessing safety sterilization": 1797533334,
 "intuitive surgical|clinical development engineering": 1796170330,
 "intuitive surgical|computer engineer vision": 1796693761,
+"intuitive surgical|computer engineering software vision": 1797957024,
 "intuitive surgical|computer engineering vision": 1796693761,
 "intuitive surgical|embedded engineer software": 1796178661,
 "intuitive surgical|embedded engineering software": 1796170330,
@@ -13576,5 +13577,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1888
+"sweep_n": 1889
 }
