@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Software Engineering Intern",
-"company": "Amazon",
-"posted_at": "2026-12-08",
-"link": "https://www.amazon.jobs/en/jobs/10622155/software-engineering-intern",
-"detected_at": "2026-12-08 14:57 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "SWE",
-"location": "San Francisco, California, USA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 94,
-"source": "amazon",
-"id": "amzn:10622155",
-"_ts": 1796759827
-},
-{
-"role_title": "Finance Robotic Process Automation Intern",
-"company": "HP",
-"posted_at": "2026-12-08 14:57 ET (first seen)",
-"link": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Tlaquepaque-Jalisco-Mexico/Finance-Robotic-Process-Automation-Intern_UNI5132",
-"detected_at": "2026-12-08 14:57 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "Embedded/Firmware",
-"location": "Tlaquepaque, Jalisco, Mexico",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 76,
-"source": "workday",
-"id": "wd:hp:ExternalCareerSite:UNI5132",
-"_ts": 1796759827
-},
-{
 "role_title": "2027 Summer Intern, BS/MS, Machine Learning Engineer",
 "company": "Waymo",
 "posted_at": "2026-12-08 15:02 ET",
@@ -83636,5 +83598,24 @@
 "source": "workday",
 "id": "wd:rbc:RBCEARLYTALENT1:R-0000196005",
 "_ts": 1797969275
+},
+{
+"role_title": "Technical Marketing Engineer Intern, Physical AI - Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-22 14:58 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675",
+"detected_at": "2026-12-22 14:58 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "AI/ML",
+"location": "US, CA, Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 106,
+"source": "workday",
+"id": "wd:nvidia:NVIDIAExternalCareerSite:JR2031675",
+"_ts": 1797969518
 }
 ]

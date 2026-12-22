@@ -5923,13 +5923,13 @@
 "ashby:ai-bio": 17,
 "ashby:apiphany": 6,
 "ashby:bridger": 22,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 304,
-"ashby:context": 59,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
+"ashby:context": 60,
 "ashby:corvus-robotics": 18,
 "ashby:cursor": 327,
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
-"ashby:limble": 80,
+"ashby:limble": 81,
 "ashby:oligo": 27,
 "ashby:parabola-io": 58,
 "ashby:the-robotics-company": 80,
@@ -6304,25 +6304,25 @@
 "fails_v": 2,
 "last_digest": 1797968133,
 "last_run": {
-"boards": 854,
-"duration_s": 203.7,
+"boards": 4712,
+"duration_s": 454.3,
 "errors": {
-"0": 43,
-"404": 1,
-"429": 281
+"0": 50,
+"404": 3,
+"429": 816
 },
 "excluded_citizen_only": 0,
-"failed": 325,
+"failed": 869,
 "immediate": 1,
-"interns": 2832,
-"jobs": 54565,
+"interns": 7002,
+"jobs": 180987,
 "new_alerts": 1,
-"ok": 529,
-"ran_at": "2026-12-22 14:54 ET",
-"throttled": 324,
+"ok": 3843,
+"ran_at": "2026-12-22 14:58 ET",
+"throttled": 866,
 "top_boards": 398,
-"top_ok": 356,
-"tracked_intern_postings": 34539
+"top_ok": 355,
+"tracked_intern_postings": 34543
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11067,6 +11067,7 @@
 "nvidia|ai developer physical relations": 1797376479,
 "nvidia|ai digital factory twin": 1797471384,
 "nvidia|ai engineer inference software systems": 1796254462,
+"nvidia|ai engineer marketing physical technical": 1797969518,
 "nvidia|ai engineering inference software systems": 1796281910,
 "nvidia|ai fluids materials modeling surrogate thermals": 1797471384,
 "nvidia|ai local manager marketing mba product": 1796730681,
@@ -13664,5 +13665,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1902
+"sweep_n": 1903
 }
