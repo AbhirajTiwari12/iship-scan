@@ -6216,7 +6216,6 @@
 "lever:3pillarglobal": 53,
 "lever:gravie": 58,
 "lever:zushealth": 37,
-"oracle:eeho.fa.us2.oraclecloud.com|CX_45001": 1,
 "rippling:duku-ai": 55,
 "workable:coldquanta": 29,
 "workable:twgai": 72,
@@ -6309,25 +6308,24 @@
 "fails_v": 2,
 "last_digest": 1797957024,
 "last_run": {
-"boards": 846,
-"duration_s": 195.0,
+"boards": 4893,
+"duration_s": 516.0,
 "errors": {
-"0": 40,
-"429": 264,
-"502": 1
+"0": 21,
+"429": 1057
 },
 "excluded_citizen_only": 0,
-"failed": 305,
+"failed": 1078,
 "immediate": 1,
-"interns": 2836,
-"jobs": 54933,
-"new_alerts": 3,
-"ok": 541,
-"ran_at": "2026-12-22 11:41 ET",
-"throttled": 304,
+"interns": 6970,
+"jobs": 180199,
+"new_alerts": 2,
+"ok": 3815,
+"ran_at": "2026-12-22 11:51 ET",
+"throttled": 1078,
 "top_boards": 393,
-"top_ok": 369,
-"tracked_intern_postings": 34334
+"top_ok": 373,
+"tracked_intern_postings": 34341
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7445,6 +7443,7 @@
 "bosch home comfort|ai research": 1796254462,
 "bosch home comfort|engineering motorsport": 1796947619,
 "bosch|a i integration": 1796939200,
+"bosch|agentic ai engineer platform software": 1797958314,
 "bosch|agentic ai engineering platform software": 1797952633,
 "bosch|ai automation creative diablo tools": 1796058959,
 "bosch|ai automation design diablo digital tools": 1796060044,
@@ -12106,6 +12105,7 @@
 "sas|development software": 1797099998,
 "sas|management product": 1797099998,
 "savannah river national laboratory|aspire developer software undergraduate": 1797347343,
+"savannah river national laboratory|aspire engineer global security software undergraduate": 1797958314,
 "savannah river national laboratory|aspire engineer global security undergraduate": 1797622830,
 "savannah river national laboratory|aspire facility global mobile nuclear security undergraduate": 1797877387,
 "savvas|humanities": 1797049694,
@@ -13583,5 +13583,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1889
+"sweep_n": 1890
 }
