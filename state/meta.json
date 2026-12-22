@@ -6303,25 +6303,24 @@
 "fails_v": 2,
 "last_digest": 1797968133,
 "last_run": {
-"boards": 4707,
-"duration_s": 403.7,
+"boards": 855,
+"duration_s": 199.9,
 "errors": {
-"0": 28,
-"404": 3,
-"429": 865
+"0": 37,
+"429": 278
 },
 "excluded_citizen_only": 0,
-"failed": 896,
+"failed": 315,
 "immediate": 0,
-"interns": 7161,
-"jobs": 181110,
-"new_alerts": 2,
-"ok": 3811,
-"ran_at": "2026-12-22 15:28 ET",
-"throttled": 893,
+"interns": 2846,
+"jobs": 55055,
+"new_alerts": 1,
+"ok": 540,
+"ran_at": "2026-12-22 15:35 ET",
+"throttled": 315,
 "top_boards": 400,
-"top_ok": 371,
-"tracked_intern_postings": 34574
+"top_ok": 370,
+"tracked_intern_postings": 34576
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13654,6 +13653,7 @@
 "zoetis|animal behavior laboratory veterinarian": 1796740993,
 "zoetis|control quality": 1797289597,
 "zoetis|ehs environmental health safety": 1796841152,
+"zoetis|formulations pharmaceutical": 1797971703,
 "zoetis|global manufacturing technology": 1797014551,
 "zoetis|information security": 1796244098,
 "zoetis|managed services": 1796144102,

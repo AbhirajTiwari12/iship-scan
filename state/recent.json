@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Pharmacy Intern",
-"company": "Kroger",
-"posted_at": "2026-12-08 15:28 ET (first seen)",
-"link": "https://zapply.jobs/l/d/oracle-kroger-260843?s=gh-internships-2027",
-"detected_at": "2026-12-08 15:28 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "OH, United States",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 39,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-260843",
-"_ts": 1796761722
-},
-{
-"role_title": "Project Engineering Intern",
-"company": "Veolia Environnement SA",
-"posted_at": "2026-12-08 15:28 ET (first seen)",
-"link": "https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166051649?s=gh-internships-2027",
-"detected_at": "2026-12-08 15:28 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "Minnetonka, MN",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 28,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/sr-VeoliaEnvironnementSA-744000166051649",
-"_ts": 1796761722
-},
-{
 "role_title": "Internship- Design Engineer",
 "company": "ASML",
 "posted_at": "2026-12-08 15:35 ET (first seen)",
@@ -83541,5 +83503,24 @@
 "source": "workday",
 "id": "wd:roche:ROG-A2O-GENE:202612-133074",
 "_ts": 1797971296
+},
+{
+"role_title": "Pharmaceutical Formulations Intern",
+"company": "Zoetis",
+"posted_at": "2026-12-22 15:35 ET (first seen)",
+"link": "https://zoetis.wd5.myworkdayjobs.com/zoetis/job/Kalamazoo---Downtown-Portage-Street/Pharmaceutical-Formulations-Intern_JR00021716-2?utm_source=zapply",
+"detected_at": "2026-12-22 15:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Kalamazoo - Downtown Portage Street",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:is/job/Kalamazoo---Downtown-Portage-Street/Pharmaceutical-Formulations-Intern_JR00021716-2",
+"_ts": 1797971703
 }
 ]
