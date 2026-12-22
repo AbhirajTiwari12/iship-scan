@@ -6291,23 +6291,23 @@
 "last_digest": 1797899520,
 "last_run": {
 "boards": 867,
-"duration_s": 200.3,
+"duration_s": 201.5,
 "errors": {
-"0": 48,
-"429": 271
+"0": 52,
+"429": 261
 },
 "excluded_citizen_only": 0,
-"failed": 319,
+"failed": 313,
 "immediate": 1,
-"interns": 2859,
-"jobs": 55114,
+"interns": 2870,
+"jobs": 55309,
 "new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-21 20:18 ET",
-"throttled": 319,
+"ok": 554,
+"ran_at": "2026-12-21 20:21 ET",
+"throttled": 313,
 "top_boards": 406,
-"top_ok": 370,
-"tracked_intern_postings": 34051
+"top_ok": 366,
+"tracked_intern_postings": 34053
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10922,6 +10922,7 @@
 "nrel|biomass catalytic chemical conversion engineering graduate round undergraduate year": 1797380170,
 "nrel|centers data graduate ibrs power protection study system": 1796263393,
 "nrel|centers data graduate impact integration large on power systems": 1796263393,
+"nrel|chemical engineering post round undergraduate year": 1797902492,
 "nrel|chemist post round undergraduate year": 1797367427,
 "nrel|chiral hybrid round semiconductors undergraduate year": 1796342045,
 "nrel|cybersecurity graduate ml si student": 1796095288,

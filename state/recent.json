@@ -91312,5 +91312,24 @@
 "source": "feed:zapply-ml",
 "id": "fd:zapply-ml:https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
 "_ts": 1797902288
+},
+{
+"role_title": "Post-Undergraduate Intern (Year-Round) Chemical Engineering",
+"company": "NREL",
+"posted_at": "2026-12-21 20:21 ET (first seen)",
+"link": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemical-Engineering_R14707?utm_source=zapply",
+"detected_at": "2026-12-21 20:21 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Golden, CO",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 66,
+"source": "feed:zapply",
+"id": "fd:zapply:s.com/NLR/job/Golden-CO/Post-Undergraduate-Intern--Year-Round--Chemical-Engineering_R14707",
+"_ts": 1797902492
 }
 ]
