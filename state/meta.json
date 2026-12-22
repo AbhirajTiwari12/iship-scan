@@ -6308,24 +6308,24 @@
 "fails_v": 2,
 "last_digest": 1797957024,
 "last_run": {
-"boards": 4696,
-"duration_s": 423.3,
+"boards": 846,
+"duration_s": 253.3,
 "errors": {
-"0": 25,
-"429": 864
+"0": 242,
+"429": 104
 },
 "excluded_citizen_only": 0,
-"failed": 889,
-"immediate": 2,
-"interns": 6916,
-"jobs": 180479,
-"new_alerts": 2,
-"ok": 3807,
-"ran_at": "2026-12-22 11:30 ET",
-"throttled": 889,
+"failed": 346,
+"immediate": 1,
+"interns": 2036,
+"jobs": 51979,
+"new_alerts": 1,
+"ok": 500,
+"ran_at": "2026-12-22 11:37 ET",
+"throttled": 346,
 "top_boards": 393,
-"top_ok": 367,
-"tracked_intern_postings": 34326
+"top_ok": 370,
+"tracked_intern_postings": 34328
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8054,6 +8054,7 @@
 "constellation brands|engineering": 1797462424,
 "constellation energy|ai analyst": 1796631310,
 "continental properties|data governance": 1797608404,
+"continental|a activo automatizaci de en estudiante extrusi ingenier n procesos recetas": 1797957453,
 "continental|automatization engineering industrial": 1796740993,
 "continental|cross d digital functional projects r ref101511d solutions": 1797583767,
 "continental|culture development learning mandatory people ref101402t team": 1797416350,
