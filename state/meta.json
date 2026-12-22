@@ -5927,7 +5927,7 @@
 "ashby:context": 56,
 "ashby:corvus-robotics": 18,
 "ashby:cursor": 327,
-"ashby:dittoai": 19,
+"ashby:dittoai": 20,
 "ashby:lendable": 62,
 "ashby:limble": 77,
 "ashby:oligo": 27,
@@ -5947,6 +5947,7 @@
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 64,
+"greenhouse:omnicomhealth": 1,
 "greenhouse:qgenda": 57,
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 27,
@@ -6306,25 +6307,25 @@
 "fails_v": 2,
 "last_digest": 1797962428,
 "last_run": {
-"boards": 4705,
-"duration_s": 493.2,
+"boards": 4902,
+"duration_s": 567.7,
 "errors": {
-"0": 12,
-"404": 1,
-"429": 778
+"0": 21,
+"404": 2,
+"429": 1044
 },
-"excluded_citizen_only": 1,
-"failed": 791,
-"immediate": 1,
-"interns": 7223,
-"jobs": 184368,
-"new_alerts": 5,
-"ok": 3914,
-"ran_at": "2026-12-22 13:00 ET",
-"throttled": 790,
+"excluded_citizen_only": 0,
+"failed": 1067,
+"immediate": 0,
+"interns": 7126,
+"jobs": 180755,
+"new_alerts": 1,
+"ok": 3835,
+"ran_at": "2026-12-22 13:21 ET",
+"throttled": 1065,
 "top_boards": 395,
-"top_ok": 388,
-"tracked_intern_postings": 34395
+"top_ok": 380,
+"tracked_intern_postings": 34399
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8023,6 +8024,7 @@
 "collaborative robotics|design engineer mechanical validation": 1797380170,
 "collaborative robotics|engineer mechanical rising senior": 1797379043,
 "collaborative robotics|engineering freshmen juniors mechanical rising sophomores": 1797380170,
+"collaborative robotics|engineering integration robotics": 1797963716,
 "collaborative robotics|engineering test": 1797380765,
 "collaborative robotics|platform swe": 1797371650,
 "colliers|rotterdam valuations": 1797235841,
@@ -13597,5 +13599,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1895
+"sweep_n": 1896
 }
