@@ -6215,7 +6215,7 @@
 "lever:3pillarglobal": 53,
 "lever:gravie": 54,
 "lever:zushealth": 37,
-"rippling:duku-ai": 54,
+"rippling:duku-ai": 55,
 "workable:coldquanta": 24,
 "workable:twgai": 67,
 "workday:23andme|wd5|23": 8,
@@ -6256,7 +6256,6 @@
 "workday:marmon|wd501|Marmon_MSIP_Internships": 37,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
-"workday:morningstar|wd5|Morningstar": 16,
 "workday:mtb|wd5|Campus": 6,
 "workday:mymoose|wd1|careers": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
@@ -6290,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797908590,
 "last_run": {
-"boards": 4917,
-"duration_s": 594.3,
+"boards": 4720,
+"duration_s": 390.8,
 "errors": {
-"0": 21,
+"0": 45,
 "404": 1,
-"429": 1040
+"429": 858
 },
 "excluded_citizen_only": 0,
-"failed": 1062,
+"failed": 904,
 "immediate": 0,
-"interns": 7034,
-"jobs": 180587,
-"new_alerts": 0,
-"ok": 3855,
-"ran_at": "2026-12-22 03:40 ET",
-"throttled": 1061,
+"interns": 7011,
+"jobs": 180360,
+"new_alerts": 1,
+"ok": 3816,
+"ran_at": "2026-12-22 03:51 ET",
+"throttled": 903,
 "top_boards": 405,
-"top_ok": 386,
-"tracked_intern_postings": 34208
+"top_ok": 360,
+"tracked_intern_postings": 34215
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7203,6 +7202,7 @@
 "bass pro shops|golf management pga": 1796411618,
 "bass pro shops|merchandising shooting sports": 1797266831,
 "battelle|analyst data part time": 1797614773,
+"baxter|": 1797929466,
 "baxter|advanced d innovations market r surgery": 1797374294,
 "baxter|advanced d nmi r surgery": 1796801929,
 "baxter|analytical chemistry": 1796776423,
@@ -13531,5 +13531,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1856
+"sweep_n": 1857
 }

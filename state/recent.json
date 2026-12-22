@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Machine Learning & AI Intern – Drug Discovery (Basel, 6 months)",
-"company": "Roche",
-"posted_at": "2026-12-08 03:50 ET (first seen)",
-"link": "https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Machine-Learning---AI-Intern---Drug-Discovery--Basel--6-months-_202612-131127",
-"detected_at": "2026-12-08 03:50 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "AI/ML",
-"location": "Basel",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 48,
-"source": "workday",
-"id": "wd:roche:roche-ext:202612-131127",
-"_ts": 1796719852
-},
-{
 "role_title": "Systems Engineering Intern",
 "company": "HPE (University)",
 "posted_at": "2026-12-07",
@@ -86790,5 +86771,24 @@
 "source": "workday",
 "id": "wd:insulet:insuletcareers:REQ-2026-19859",
 "_ts": 1797928248
+},
+{
+"role_title": "Co-op",
+"company": "Baxter International",
+"posted_at": "2026-12-22 03:51 ET (first seen)",
+"link": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Co-op_JR-214871?utm_source=zapply",
+"detected_at": "2026-12-22 03:51 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Skaneateles, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://baxter.wd1.myworkdayjobs.com/baxter/job/Skaneateles-NY/Co-op_JR-214871",
+"_ts": 1797929466
 }
 ]
