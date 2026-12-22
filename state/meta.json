@@ -6216,8 +6216,8 @@
 "lever:gravie": 58,
 "lever:zushealth": 37,
 "rippling:duku-ai": 55,
-"workable:coldquanta": 24,
-"workable:twgai": 67,
+"workable:coldquanta": 25,
+"workable:twgai": 68,
 "workday:23andme|wd5|23": 8,
 "workday:ameriprise|wd5|Ameriprise": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -6287,27 +6287,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1797908590,
+"last_digest": 1797940958,
 "last_run": {
-"boards": 4724,
-"duration_s": 293.8,
+"boards": 4924,
+"duration_s": 415.9,
 "errors": {
-"0": 42,
-"404": 1,
-"429": 879
+"0": 41,
+"404": 2,
+"429": 1045
 },
 "excluded_citizen_only": 0,
-"failed": 922,
+"failed": 1088,
 "immediate": 0,
-"interns": 7001,
-"jobs": 180417,
-"new_alerts": 1,
-"ok": 3802,
-"ran_at": "2026-12-22 06:44 ET",
-"throttled": 921,
-"top_boards": 406,
+"interns": 6995,
+"jobs": 180682,
+"new_alerts": 0,
+"ok": 3836,
+"ran_at": "2026-12-22 07:02 ET",
+"throttled": 1086,
+"top_boards": 405,
 "top_ok": 366,
-"tracked_intern_postings": 34240
+"tracked_intern_postings": 34243
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13536,5 +13536,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1869
+"sweep_n": 1870
 }
