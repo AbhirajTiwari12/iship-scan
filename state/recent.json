@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Software Engineer Intern, Find Team",
-"company": "Smartsheet Job Ads",
-"posted_at": "2026-12-07 18:30 ET",
-"link": "https://go.vansh.nyc/1UE",
-"detected_at": "2026-12-07 22:16 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Bellevue, WA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "feed:vansh",
-"id": "fd:vansh:3abd5378-86e6-4f19-a152-f1b5e6e728ff",
-"_ts": 1796699800
-},
-{
 "role_title": "Internship – Production Data Analyst",
 "company": "ASML",
 "posted_at": "2026-12-07 22:19 ET (first seen)",
@@ -87455,5 +87436,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:43c4cc87-35f9-450e-8475-809343c44a05",
 "_ts": 1797909104
+},
+{
+"role_title": "Logic Design Intern, Summer 2027 (North Reading, MA)",
+"company": "Teradyne",
+"posted_at": "2026-12-21 10:12 ET",
+"link": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Logic-Design-Intern%2C-Summer-2027-%28North-Reading%2C-MA%29-MA/1460298500/",
+"detected_at": "2026-12-21 22:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "North",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "feed:trakker-hardware",
+"id": "fd:trakker-hardware:18802732",
+"_ts": 1797909522
+},
+{
+"role_title": "Hardware Engineer Intern (Teradyne Costa Rica)",
+"company": "Teradyne",
+"posted_at": "2026-12-21 13:11 ET",
+"link": "https://jobs.teradyne.com/Teradyne/job/Alajuela-Hardware-Engineer-Intern-%28Teradyne-Costa-Rica%29/1456057600/",
+"detected_at": "2026-12-21 22:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "Alajuela",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "feed:trakker-hardware",
+"id": "fd:trakker-hardware:18803648",
+"_ts": 1797909522
 }
 ]

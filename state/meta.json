@@ -6291,23 +6291,23 @@
 "last_digest": 1797908590,
 "last_run": {
 "boards": 866,
-"duration_s": 201.7,
+"duration_s": 207.1,
 "errors": {
-"0": 47,
-"429": 263
+"0": 73,
+"429": 250
 },
 "excluded_citizen_only": 0,
-"failed": 310,
-"immediate": 1,
-"interns": 2839,
-"jobs": 54922,
-"new_alerts": 1,
-"ok": 556,
-"ran_at": "2026-12-21 22:11 ET",
-"throttled": 310,
+"failed": 323,
+"immediate": 2,
+"interns": 2743,
+"jobs": 54228,
+"new_alerts": 2,
+"ok": 543,
+"ran_at": "2026-12-21 22:18 ET",
+"throttled": 323,
 "top_boards": 405,
-"top_ok": 378,
-"tracked_intern_postings": 34122
+"top_ok": 373,
+"tracked_intern_postings": 34138
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12687,7 +12687,9 @@
 "teradyne|agoura analog ca circuit design engineering hills mixed signal teradyne": 1796442129,
 "teradyne|agoura analog ca circuit design hills teradyne": 1796442129,
 "teradyne|agoura ca engineering hardware hills teradyne verification": 1797557544,
+"teradyne|costa engineer hardware rica teradyne": 1797909522,
 "teradyne|design digital engineering ma north reading teradyne": 1797076375,
+"teradyne|design logic ma north reading": 1797909522,
 "teradyne|engineering hardware ma north reading teradyne": 1797350420,
 "teradyne|engineering hardware ma north reading teradyne verification": 1797474224,
 "teradyne|engineering ma north reading software teradyne": 1796867566,
