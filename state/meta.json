@@ -5952,7 +5952,7 @@
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 27,
 "greenhouse:udemy": 313,
-"greenhouse:unlimitedtechnology": 3,
+"greenhouse:unlimitedtechnology": 4,
 "greenhouse:xai": 332,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6298,24 +6298,25 @@
 "fails_v": 2,
 "last_digest": 1797978619,
 "last_run": {
-"boards": 863,
-"duration_s": 194.6,
+"boards": 4909,
+"duration_s": 520.1,
 "errors": {
-"0": 270,
-"429": 99
+"0": 37,
+"404": 1,
+"429": 1071
 },
 "excluded_citizen_only": 0,
-"failed": 369,
-"immediate": 1,
-"interns": 2015,
-"jobs": 51628,
+"failed": 1109,
+"immediate": 0,
+"interns": 7174,
+"jobs": 179745,
 "new_alerts": 1,
-"ok": 494,
-"ran_at": "2026-12-22 17:37 ET",
-"throttled": 369,
+"ok": 3800,
+"ran_at": "2026-12-22 17:43 ET",
+"throttled": 1108,
 "top_boards": 401,
-"top_ok": 370,
-"tracked_intern_postings": 34714
+"top_ok": 363,
+"tracked_intern_postings": 34718
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10447,6 +10448,7 @@
 "meta|foundation models multimodal research scientist sensor": 1797550615,
 "meta|foundational model phd physical research scientist": 1797388766,
 "meta|foundational model physical research scientist": 1797363508,
+"meta|input interaction machine perception phd research": 1797979429,
 "meta|input interaction machine perception research": 1797379563,
 "meta|input interaction machine perception research scientist": 1797033945,
 "meta|labs meta phd reality research robotics scientist": 1797464857,
@@ -13708,5 +13710,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1913
+"sweep_n": 1914
 }
