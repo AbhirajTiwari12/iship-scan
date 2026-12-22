@@ -6231,7 +6231,6 @@
 "workday:conocophillips|wd1|External": 6,
 "workday:cvshealth|wd1|CVS_Health_Careers": 6,
 "workday:cw|wd1|external": 6,
-"workday:disney|wd5|disneycareer": 6,
 "workday:domo|wd12|DomoCareers": 6,
 "workday:draftkings|wd1|Campus_Career_Portal": 6,
 "workday:draftkings|wd1|Employee_Referral_Portal": 6,
@@ -6300,23 +6299,23 @@
 "last_digest": 1797978619,
 "last_run": {
 "boards": 863,
-"duration_s": 202.7,
+"duration_s": 208.9,
 "errors": {
-"0": 242,
-"429": 118
+"0": 243,
+"429": 122
 },
 "excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 0,
-"interns": 2069,
-"jobs": 52068,
-"new_alerts": 0,
-"ok": 503,
-"ran_at": "2026-12-22 17:30 ET",
-"throttled": 360,
+"failed": 365,
+"immediate": 1,
+"interns": 2045,
+"jobs": 51815,
+"new_alerts": 1,
+"ok": 498,
+"ran_at": "2026-12-22 17:33 ET",
+"throttled": 365,
 "top_boards": 401,
-"top_ok": 370,
-"tracked_intern_postings": 34712
+"top_ok": 378,
+"tracked_intern_postings": 34713
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11113,6 +11112,7 @@
 "nvidia|deep engineer learning software": 1796198855,
 "nvidia|design engineer mixed rdss signal": 1797385980,
 "nvidia|design physical vlsi": 1796098761,
+"nvidia|dgx engineering marketing technical": 1797978826,
 "nvidia|engineer infrastructure software test": 1796058959,
 "nvidia|engineer integrity power rdss signal": 1796341487,
 "nvidia|engineer marketing technical": 1797478441,

@@ -1,43 +1,5 @@
 [
 {
-"role_title": "IT Helpdesk Intern",
-"company": "Monolithic Power Systems",
-"posted_at": "2026-12-08 17:31 ET (first seen)",
-"link": "https://monolithicpower.wd12.myworkdayjobs.com/MPS_Careers/job/San-Jose-CA/IT-Helpdesk-Intern_R-2181",
-"detected_at": "2026-12-08 17:31 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "SWE",
-"location": "San Jose, CA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:monolithicpower:MPS_Careers:R-2181",
-"_ts": 1796769114
-},
-{
-"role_title": "Data Engineer Intern",
-"company": "Leidos",
-"posted_at": "2026-12-08",
-"link": "https://leidos.wd5.myworkdayjobs.com/external/job/Fort-Belvoir-VA/Data-Engineer-Intern_R-00198704",
-"detected_at": "2026-12-08 17:31 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "SWE",
-"location": "Fort Belvoir, VA",
-"dc_area": "VA/MD",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 82,
-"source": "feed:applyguy",
-"id": "fd:applyguy:c94e2a5e-576d-45cb-abb3-bcd61e68c301",
-"_ts": 1796769114
-},
-{
 "role_title": "Cyber Security Intern – Identity & Access Management (IAM)",
 "company": "Honeywell",
 "posted_at": "2026-12-08",
@@ -83332,5 +83294,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:f764b708-b355-41e7-8977-17a34ba5ab83",
 "_ts": 1797978039
+},
+{
+"role_title": "Technical Marketing Engineering Intern, DGX - Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-22 17:33 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Technical-Marketing-Engineering-Intern--DGX---Summer-2027_JR2032252",
+"detected_at": "2026-12-22 17:33 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "SWE",
+"location": "US, CA, Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 106,
+"source": "workday",
+"id": "wd:nvidia:nvidiaexternalcareersite:JR2032252",
+"_ts": 1797978826
 }
 ]
