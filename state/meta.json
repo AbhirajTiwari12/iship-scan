@@ -6213,7 +6213,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 53,
-"lever:gravie": 57,
+"lever:gravie": 58,
 "lever:zushealth": 37,
 "rippling:duku-ai": 55,
 "workable:coldquanta": 24,
@@ -6289,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797908590,
 "last_run": {
-"boards": 4915,
-"duration_s": 540.5,
+"boards": 4718,
+"duration_s": 351.8,
 "errors": {
-"0": 23,
+"0": 18,
 "404": 1,
-"429": 1041
+"429": 861
 },
 "excluded_citizen_only": 0,
-"failed": 1065,
-"immediate": 0,
+"failed": 880,
+"immediate": 1,
 "interns": 6965,
-"jobs": 180503,
+"jobs": 180828,
 "new_alerts": 1,
-"ok": 3850,
-"ran_at": "2026-12-22 05:37 ET",
-"throttled": 1064,
+"ok": 3838,
+"ran_at": "2026-12-22 05:46 ET",
+"throttled": 879,
 "top_boards": 405,
-"top_ok": 380,
-"tracked_intern_postings": 34226
+"top_ok": 385,
+"tracked_intern_postings": 34228
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10413,6 +10413,7 @@
 "micron technology|dram tse": 1797368227,
 "micron technology|engineer equipment vmec": 1797896533,
 "micron technology|engineer hbm verification": 1796076870,
+"micron technology|engineer industrial sic": 1797936406,
 "micron technology|engineer it software": 1796344843,
 "micron technology|engineer keg tse": 1797433777,
 "micron technology|engineer process vmec": 1797896533,
@@ -13534,5 +13535,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1864
+"sweep_n": 1865
 }

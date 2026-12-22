@@ -86733,5 +86733,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000168493609",
 "_ts": 1797935848
+},
+{
+"role_title": "Intern - Industrial Engineer (SIC)",
+"company": "Micron Technology",
+"posted_at": "2026-12-22 05:46 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Intern---Industrial-Engineer--SIC-_JR121173?utm_source=zapply",
+"detected_at": "2026-12-22 05:46 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Manassas, VA -  Fab 6",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 84,
+"source": "feed:zapply",
+"id": "fd:zapply:kdayjobs.com/external/job/Manassas-VA----Fab-6/Intern---Industrial-Engineer--SIC-_JR121173",
+"_ts": 1797936406
 }
 ]
