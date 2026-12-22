@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 16,
+"ashby:ai-bio": 17,
 "ashby:apiphany": 6,
 "ashby:bridger": 22,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 292,
@@ -5946,7 +5946,7 @@
 "greenhouse:hankooktireamericacorp": 76,
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 26,
-"greenhouse:lucidbots": 63,
+"greenhouse:lucidbots": 64,
 "greenhouse:qgenda": 57,
 "greenhouse:shein": 83,
 "greenhouse:speechmatics": 27,
@@ -6309,24 +6309,25 @@
 "fails_v": 2,
 "last_digest": 1797951836,
 "last_run": {
-"boards": 845,
-"duration_s": 195.8,
+"boards": 4898,
+"duration_s": 473.8,
 "errors": {
-"0": 60,
-"429": 266
+"0": 40,
+"404": 2,
+"429": 1034
 },
 "excluded_citizen_only": 0,
-"failed": 326,
-"immediate": 1,
-"interns": 2766,
-"jobs": 54230,
-"new_alerts": 1,
-"ok": 519,
-"ran_at": "2026-12-22 10:42 ET",
-"throttled": 326,
+"failed": 1076,
+"immediate": 0,
+"interns": 7008,
+"jobs": 179565,
+"new_alerts": 0,
+"ok": 3822,
+"ran_at": "2026-12-22 10:52 ET",
+"throttled": 1074,
 "top_boards": 393,
-"top_ok": 346,
-"tracked_intern_postings": 34307
+"top_ok": 354,
+"tracked_intern_postings": 34311
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13572,5 +13573,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1885
+"sweep_n": 1886
 }
