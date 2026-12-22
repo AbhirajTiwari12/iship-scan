@@ -6299,23 +6299,23 @@
 "last_digest": 1797978619,
 "last_run": {
 "boards": 863,
-"duration_s": 208.9,
+"duration_s": 194.6,
 "errors": {
-"0": 243,
-"429": 122
+"0": 270,
+"429": 99
 },
 "excluded_citizen_only": 0,
-"failed": 365,
+"failed": 369,
 "immediate": 1,
-"interns": 2045,
-"jobs": 51815,
+"interns": 2015,
+"jobs": 51628,
 "new_alerts": 1,
-"ok": 498,
-"ran_at": "2026-12-22 17:33 ET",
-"throttled": 365,
+"ok": 494,
+"ran_at": "2026-12-22 17:37 ET",
+"throttled": 369,
 "top_boards": 401,
-"top_ok": 378,
-"tracked_intern_postings": 34713
+"top_ok": 370,
+"tracked_intern_postings": 34714
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11112,7 +11112,7 @@
 "nvidia|deep engineer learning software": 1796198855,
 "nvidia|design engineer mixed rdss signal": 1797385980,
 "nvidia|design physical vlsi": 1796098761,
-"nvidia|dgx engineering marketing technical": 1797978826,
+"nvidia|dgx engineering marketing technical": 1797979039,
 "nvidia|engineer infrastructure software test": 1796058959,
 "nvidia|engineer integrity power rdss signal": 1796341487,
 "nvidia|engineer marketing technical": 1797478441,
