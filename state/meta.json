@@ -5925,7 +5925,7 @@
 "ashby:bridger": 22,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
 "ashby:context": 60,
-"ashby:corvus-robotics": 20,
+"ashby:corvus-robotics": 21,
 "ashby:cursor": 327,
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
@@ -5935,7 +5935,7 @@
 "ashby:the-robotics-company": 80,
 "breezy:opensea": 6,
 "greenhouse:60decibelsinc": 35,
-"greenhouse:abnormalsecurity": 74,
+"greenhouse:abnormalsecurity": 75,
 "greenhouse:adelphirealworld": 6,
 "greenhouse:amca": 66,
 "greenhouse:apolloio": 83,
@@ -5945,7 +5945,7 @@
 "greenhouse:defenseunicorns": 15,
 "greenhouse:drivewealth": 54,
 "greenhouse:hankooktireamericacorp": 76,
-"greenhouse:interwellhealth": 16,
+"greenhouse:interwellhealth": 17,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 64,
 "greenhouse:omnicomhealth": 6,
@@ -6303,24 +6303,25 @@
 "fails_v": 2,
 "last_digest": 1797968133,
 "last_run": {
-"boards": 855,
-"duration_s": 210.7,
+"boards": 4904,
+"duration_s": 472.3,
 "errors": {
-"0": 237,
-"429": 110
+"0": 26,
+"404": 3,
+"429": 1054
 },
 "excluded_citizen_only": 0,
-"failed": 347,
+"failed": 1083,
 "immediate": 0,
-"interns": 2285,
-"jobs": 52428,
-"new_alerts": 3,
-"ok": 508,
-"ran_at": "2026-12-22 15:45 ET",
-"throttled": 347,
+"interns": 7016,
+"jobs": 180209,
+"new_alerts": 2,
+"ok": 3821,
+"ran_at": "2026-12-22 15:48 ET",
+"throttled": 1080,
 "top_boards": 400,
-"top_ok": 372,
-"tracked_intern_postings": 34589
+"top_ok": 375,
+"tracked_intern_postings": 34605
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7873,7 +7874,7 @@
 "cibc|data reporting science": 1797278357,
 "cibc|engineer software": 1796081814,
 "cibc|engineering software": 1796320191,
-"cibc|loan operations": 1797968933,
+"cibc|loan operations": 1797972527,
 "cigna|accredo product": 1796740379,
 "cigna|analytics business": 1796823540,
 "cintas|compliance governance it risk security": 1796591814,
@@ -11013,6 +11014,7 @@
 "northwell health|change management": 1796831534,
 "northwell health|community health": 1796101462,
 "northwell health|corporate health pharmacy vivo": 1796835666,
+"northwell health|engineer software urology": 1797972527,
 "northwell health|executive healthcare island staten": 1796058348,
 "northwell health|pharmacy vivohealth": 1797437391,
 "northwestern energy|analyst geospatial": 1796586270,
@@ -13679,5 +13681,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1905
+"sweep_n": 1906
 }
