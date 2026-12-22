@@ -83826,5 +83826,43 @@
 "source": "workday",
 "id": "wd:trinitylifesciences:Trinity:JR100860",
 "_ts": 1797965981
+},
+{
+"role_title": "Summer 2027 Intern - Slack Research, Undergrad",
+"company": "Salesforce",
+"posted_at": "2026-12-22 14:06 ET (first seen)",
+"link": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Slack-Research--Undergrad_JR371631-1",
+"detected_at": "2026-12-22 14:06 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Other Eng",
+"location": "California - San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 79,
+"source": "workday",
+"id": "wd:salesforce:Futureforce_Internships:JR371631",
+"_ts": 1797966396
+},
+{
+"role_title": "Software Development Intern",
+"company": "New Western",
+"posted_at": "2026-12-19",
+"link": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0",
+"detected_at": "2026-12-22 14:06 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Irving, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:speedyapply",
+"id": "fd:speedyapply:https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0",
+"_ts": 1797966396
 }
 ]
