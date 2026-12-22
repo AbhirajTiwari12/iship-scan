@@ -5945,7 +5945,7 @@
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 24,
 "greenhouse:lucidbots": 60,
-"greenhouse:qgenda": 54,
+"greenhouse:qgenda": 55,
 "greenhouse:shein": 83,
 "greenhouse:speechmatics": 27,
 "greenhouse:udemy": 300,
@@ -6211,9 +6211,9 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 50,
+"lever:3pillarglobal": 51,
 "lever:gravie": 54,
-"lever:zushealth": 34,
+"lever:zushealth": 35,
 "rippling:duku-ai": 51,
 "workable:coldquanta": 24,
 "workable:twgai": 67,
@@ -6290,24 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1797892231,
 "last_run": {
-"boards": 867,
-"duration_s": 189.2,
+"boards": 4723,
+"duration_s": 342.6,
 "errors": {
-"0": 68,
-"429": 277
+"0": 45,
+"404": 3,
+"429": 862
 },
 "excluded_citizen_only": 0,
-"failed": 345,
+"failed": 910,
 "immediate": 0,
-"interns": 2758,
-"jobs": 54267,
-"new_alerts": 0,
-"ok": 522,
-"ran_at": "2026-12-21 19:09 ET",
-"throttled": 345,
+"interns": 7132,
+"jobs": 180833,
+"new_alerts": 2,
+"ok": 3813,
+"ran_at": "2026-12-21 19:13 ET",
+"throttled": 907,
 "top_boards": 406,
-"top_ok": 351,
-"tracked_intern_postings": 34007
+"top_ok": 363,
+"tracked_intern_postings": 34010
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7028,6 +7029,7 @@
 "atkinsrealis|engineering infrastructure water": 1797889712,
 "atkinsrealis|engineering its systems": 1796051673,
 "atkinsrealis|engineering resources water": 1797451998,
+"atkinsrealis|infrastructure water": 1797898385,
 "atlantic health system|ambulatory analyst": 1797554980,
 "atlantic health system|ambulatory operations": 1796252831,
 "atlantic health system|applications information laboratory technology": 1797605440,
@@ -11599,6 +11601,7 @@
 "robert bosch venture capital|ai computer data div embedded engineer extracurricular f m vision": 1796042899,
 "robert bosch venture capital|ai embedded system": 1796693761,
 "robert bosch venture capital|ai engineering native software": 1797864929,
+"robert bosch venture capital|ai foundation ml models": 1797898385,
 "robert bosch venture capital|ai research": 1796230471,
 "robert bosch venture capital|assistant digital engagement operations": 1797505124,
 "robert bosch venture capital|assistant engineering genai knowledge": 1797519026,
@@ -13473,5 +13476,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1820
+"sweep_n": 1821
 }

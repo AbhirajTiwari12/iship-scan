@@ -91084,5 +91084,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:7892f7af-6ba3-4020-966b-f205da662447",
 "_ts": 1797897703
+},
+{
+"role_title": "AI/ML: Foundation Models - Intern",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-21 19:13 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000168328399",
+"detected_at": "2026-12-21 19:13 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Sunnyvale, CA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000168328399",
+"_ts": 1797898385
+},
+{
+"role_title": "Water Infrastructure Intern - Summer 2027",
+"company": "AtkinsRéalis",
+"posted_at": "2026-12-21 19:13 ET (first seen)",
+"link": "https://slihrms.wd3.myworkdayjobs.com/careers/job/USMIEscanaba3500-Ludington-Street/Water-Infrastructure-Intern---Summer-2027_R-174187",
+"detected_at": "2026-12-21 19:13 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "US.MI.Escanaba.3500 Ludington Street",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:slihrms:careers:R-174187",
+"_ts": 1797898385
 }
 ]
