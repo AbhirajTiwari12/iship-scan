@@ -5925,17 +5925,17 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 292,
 "ashby:context": 56,
 "ashby:corvus-robotics": 18,
-"ashby:cursor": 314,
+"ashby:cursor": 315,
 "ashby:dittoai": 18,
 "ashby:lendable": 58,
 "ashby:limble": 77,
 "ashby:oligo": 23,
 "ashby:parabola-io": 54,
-"ashby:the-robotics-company": 79,
+"ashby:the-robotics-company": 80,
 "greenhouse:60decibelsinc": 30,
 "greenhouse:abnormalsecurity": 72,
 "greenhouse:amca": 62,
-"greenhouse:apolloio": 82,
+"greenhouse:apolloio": 83,
 "greenhouse:auctane": 75,
 "greenhouse:breezecash": 10,
 "greenhouse:cribl": 63,
@@ -6290,26 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1797899520,
 "last_run": {
-"boards": 4725,
-"duration_s": 294.2,
+"boards": 867,
+"duration_s": 209.3,
 "errors": {
-"0": 69,
-"403": 1,
-"404": 2,
-"429": 890
+"0": 45,
+"404": 1,
+"429": 270
 },
-"excluded_citizen_only": 3,
-"failed": 962,
+"excluded_citizen_only": 0,
+"failed": 316,
 "immediate": 0,
-"interns": 6992,
-"jobs": 178908,
-"new_alerts": 0,
-"ok": 3763,
-"ran_at": "2026-12-21 20:38 ET",
-"throttled": 959,
+"interns": 2892,
+"jobs": 55301,
+"new_alerts": 1,
+"ok": 551,
+"ran_at": "2026-12-21 21:03 ET",
+"throttled": 315,
 "top_boards": 406,
-"top_ok": 338,
-"tracked_intern_postings": 34061
+"top_ok": 363,
+"tracked_intern_postings": 34071
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9623,6 +9622,7 @@
 "jll|design jll workplace": 1797457152,
 "jll|development fl jacksonville project services": 1796859814,
 "jll|engineer mechanical new ny york": 1796861985,
+"jll|facility gws manager richmond va": 1797904998,
 "jll|facility louis mo reliability st": 1797014551,
 "jll|hvac technician": 1796238325,
 "jll|jersey new nj pds": 1796849058,
@@ -13489,5 +13489,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1827
+"sweep_n": 1828
 }
