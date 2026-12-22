@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 15,
+"ashby:ai-bio": 16,
 "ashby:apiphany": 6,
 "ashby:bridger": 22,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 292,
@@ -5946,7 +5946,7 @@
 "greenhouse:hankooktireamericacorp": 76,
 "greenhouse:interwellhealth": 14,
 "greenhouse:layerzerolabs": 26,
-"greenhouse:lucidbots": 62,
+"greenhouse:lucidbots": 63,
 "greenhouse:qgenda": 57,
 "greenhouse:shein": 83,
 "greenhouse:speechmatics": 27,
@@ -6309,25 +6309,24 @@
 "fails_v": 2,
 "last_digest": 1797951836,
 "last_run": {
-"boards": 4898,
-"duration_s": 529.0,
+"boards": 845,
+"duration_s": 202.4,
 "errors": {
-"0": 51,
-"404": 2,
-"429": 1060
+"0": 53,
+"429": 281
 },
 "excluded_citizen_only": 0,
-"failed": 1113,
+"failed": 334,
 "immediate": 0,
-"interns": 6903,
-"jobs": 176907,
-"new_alerts": 0,
-"ok": 3785,
-"ran_at": "2026-12-22 10:24 ET",
-"throttled": 1111,
+"interns": 2729,
+"jobs": 54013,
+"new_alerts": 1,
+"ok": 511,
+"ran_at": "2026-12-22 10:38 ET",
+"throttled": 334,
 "top_boards": 393,
-"top_ok": 346,
-"tracked_intern_postings": 34304
+"top_ok": 344,
+"tracked_intern_postings": 34306
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11293,6 +11292,7 @@
 "pnc financial services|asset group management undergraduate": 1796798237,
 "pnc financial services|innovation product": 1796340908,
 "pnc financial services|innovation product undergraduate": 1796336590,
+"pnc financial services|technology undergraduate": 1797953915,
 "pnc|analytics data modeling undergraduate": 1796770521,
 "podium automation|engineer software": 1796313864,
 "podium|engineer software": 1796258097,
@@ -13571,5 +13571,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1884
+"sweep_n": 1885
 }
