@@ -5952,7 +5952,7 @@
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 27,
 "greenhouse:udemy": 313,
-"greenhouse:unlimitedtechnology": 1,
+"greenhouse:unlimitedtechnology": 2,
 "greenhouse:xai": 332,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6283,7 +6283,6 @@
 "workday:semtech|wd1|SemtechCareers": 6,
 "workday:smucker|wd5|US_External_Careers": 6,
 "workday:snc|wd1|snc_external_career_site": 6,
-"workday:spgi|wd5|SPGI_Careers": 6,
 "workday:ssctech|wd1|ssctechnologies": 6,
 "workday:thomsonreuters|wd5|External_Career_Site": 6,
 "workday:thoughtspot|wd5|careers": 3,
@@ -6301,24 +6300,25 @@
 "fails_v": 2,
 "last_digest": 1797973577,
 "last_run": {
-"boards": 863,
-"duration_s": 202.3,
+"boards": 4909,
+"duration_s": 360.0,
 "errors": {
-"0": 45,
-"429": 281
+"0": 27,
+"404": 1,
+"429": 1019
 },
 "excluded_citizen_only": 0,
-"failed": 326,
-"immediate": 1,
-"interns": 2855,
-"jobs": 54738,
+"failed": 1047,
+"immediate": 0,
+"interns": 7091,
+"jobs": 181268,
 "new_alerts": 1,
-"ok": 537,
-"ran_at": "2026-12-22 17:04 ET",
-"throttled": 326,
+"ok": 3862,
+"ran_at": "2026-12-22 17:14 ET",
+"throttled": 1046,
 "top_boards": 401,
-"top_ok": 367,
-"tracked_intern_postings": 34695
+"top_ok": 372,
+"tracked_intern_postings": 34703
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6576,7 +6576,7 @@
 "akuna capital|quantitative research": 1797066568,
 "albany|automation controls": 1797529266,
 "albertsons|graduate pharmacy": 1796770717,
-"albertsons|pharmacy student": 1797616777,
+"albertsons|pharmacy student": 1797977676,
 "alcami|calibration": 1796693761,
 "alcon|optics science vision": 1797068445,
 "alex lee|analytics data": 1797049694,
@@ -13708,5 +13708,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1911
+"sweep_n": 1912
 }
