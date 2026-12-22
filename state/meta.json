@@ -5925,7 +5925,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 292,
 "ashby:context": 56,
 "ashby:corvus-robotics": 18,
-"ashby:cursor": 315,
+"ashby:cursor": 316,
 "ashby:dittoai": 18,
 "ashby:lendable": 58,
 "ashby:limble": 77,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1797899520,
 "last_run": {
-"boards": 867,
-"duration_s": 209.3,
+"boards": 4720,
+"duration_s": 354.7,
 "errors": {
-"0": 45,
+"0": 32,
 "404": 1,
-"429": 270
+"429": 864
 },
 "excluded_citizen_only": 0,
-"failed": 316,
-"immediate": 0,
-"interns": 2892,
-"jobs": 55301,
-"new_alerts": 1,
-"ok": 551,
-"ran_at": "2026-12-21 21:03 ET",
-"throttled": 315,
+"failed": 897,
+"immediate": 1,
+"interns": 7132,
+"jobs": 176759,
+"new_alerts": 2,
+"ok": 3823,
+"ran_at": "2026-12-21 21:07 ET",
+"throttled": 896,
 "top_boards": 406,
-"top_ok": 363,
-"tracked_intern_postings": 34071
+"top_ok": 372,
+"tracked_intern_postings": 34073
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6543,6 +6543,7 @@
 "airbus|ehs": 1797555328,
 "airbus|engineering mechanical": 1796339848,
 "airbus|mair2027 methods stress": 1796048238,
+"airbus|qualified": 1797905225,
 "aircapture|management program technical": 1797883832,
 "aires|application it support": 1796202102,
 "airgas|process weld": 1796058959,
@@ -13042,6 +13043,7 @@
 "usfoods|application developer hybrid onsite": 1796429548,
 "utah retirement systems|actuarial": 1796586270,
 "uta|analytics data reporting": 1797451399,
+"uthealth houston|fort health hood mental therapist": 1797905225,
 "valeo|chemistry round year": 1796147598,
 "valeo|engineering production systems trainee valeo": 1796416736,
 "valley national bank|ai data science": 1797785001,
@@ -13489,5 +13491,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1828
+"sweep_n": 1829
 }

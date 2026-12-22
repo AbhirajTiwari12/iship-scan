@@ -87531,5 +87531,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:ers/job/Richmond-VA/Facility-Manager--GWS--Summer-2027-Internship---Richmond--VA_REQ556406",
 "_ts": 1797904998
+},
+{
+"role_title": "Qualified intern",
+"company": "Airbus",
+"posted_at": "2026-12-21 21:07 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin-Area/Qualified-intern_JR10467390",
+"detected_at": "2026-12-21 21:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tianjin Area",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10467390",
+"_ts": 1797905225
+},
+{
+"role_title": "Mental Health Therapist Intern (Fort Hood)",
+"company": "UTHealth Houston",
+"posted_at": "2026-12-22",
+"link": "https://fa-eomf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/8764",
+"detected_at": "2026-12-21 21:07 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "San Antonio, TX, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "oracle",
+"id": "or:fa-eomf-saasfaprod1:CX_1002:8764",
+"_ts": 1797905225
 }
 ]
