@@ -5925,7 +5925,7 @@
 "ashby:bridger": 22,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
 "ashby:context": 60,
-"ashby:corvus-robotics": 19,
+"ashby:corvus-robotics": 20,
 "ashby:cursor": 327,
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
@@ -5935,7 +5935,7 @@
 "ashby:the-robotics-company": 80,
 "breezy:opensea": 6,
 "greenhouse:60decibelsinc": 35,
-"greenhouse:abnormalsecurity": 73,
+"greenhouse:abnormalsecurity": 74,
 "greenhouse:adelphirealworld": 6,
 "greenhouse:amca": 66,
 "greenhouse:apolloio": 83,
@@ -5945,7 +5945,7 @@
 "greenhouse:defenseunicorns": 15,
 "greenhouse:drivewealth": 54,
 "greenhouse:hankooktireamericacorp": 76,
-"greenhouse:interwellhealth": 15,
+"greenhouse:interwellhealth": 16,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 64,
 "greenhouse:omnicomhealth": 6,
@@ -6303,25 +6303,25 @@
 "fails_v": 2,
 "last_digest": 1797968133,
 "last_run": {
-"boards": 4904,
-"duration_s": 512.9,
+"boards": 4707,
+"duration_s": 403.7,
 "errors": {
-"0": 44,
+"0": 28,
 "404": 3,
-"429": 1093
+"429": 865
 },
 "excluded_citizen_only": 0,
-"failed": 1140,
-"immediate": 1,
-"interns": 6954,
-"jobs": 179151,
-"new_alerts": 1,
-"ok": 3764,
-"ran_at": "2026-12-22 15:19 ET",
-"throttled": 1137,
+"failed": 896,
+"immediate": 0,
+"interns": 7161,
+"jobs": 181110,
+"new_alerts": 2,
+"ok": 3811,
+"ran_at": "2026-12-22 15:28 ET",
+"throttled": 893,
 "top_boards": 400,
-"top_ok": 352,
-"tracked_intern_postings": 34571
+"top_ok": 371,
+"tracked_intern_postings": 34574
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8907,8 +8907,10 @@
 "genentech|chemistry discovery intern2025": 1797373923,
 "genentech|chemistry molecule process synthetic": 1797365299,
 "genentech|computer development engineering focus pharma science technical": 1797010042,
+"genentech|control quality": 1797971296,
 "genentech|development device pharma technical": 1797872265,
 "genentech|development dry lab laboratory or pharma technical wet": 1797547916,
+"genentech|development engineering focus manufacturing pharma program technical": 1797971296,
 "genentech|development engineering focus manufacturing pharma technical": 1797547916,
 "genentech|development microbiology pharma pmv purification technical virology": 1796846200,
 "genentech|development pharma pilot plant technical": 1797544977,
@@ -13673,5 +13675,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1904
+"sweep_n": 1905
 }
