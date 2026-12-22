@@ -6301,25 +6301,24 @@
 "fails_v": 2,
 "last_digest": 1797973577,
 "last_run": {
-"boards": 4708,
-"duration_s": 357.1,
+"boards": 863,
+"duration_s": 202.3,
 "errors": {
-"0": 55,
-"404": 2,
-"429": 887
+"0": 45,
+"429": 281
 },
 "excluded_citizen_only": 0,
-"failed": 944,
-"immediate": 0,
-"interns": 7055,
-"jobs": 179689,
-"new_alerts": 4,
-"ok": 3764,
-"ran_at": "2026-12-22 16:54 ET",
-"throttled": 942,
-"top_boards": 400,
-"top_ok": 344,
-"tracked_intern_postings": 34691
+"failed": 326,
+"immediate": 1,
+"interns": 2855,
+"jobs": 54738,
+"new_alerts": 1,
+"ok": 537,
+"ran_at": "2026-12-22 17:04 ET",
+"throttled": 326,
+"top_boards": 401,
+"top_ok": 367,
+"tracked_intern_postings": 34695
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13500,6 +13499,7 @@
 "western digital|engineer hdd test": 1796772828,
 "western digital|engineer processing signal": 1797617583,
 "western digital|engineering firmware": 1797402265,
+"western digital|information technology": 1797977061,
 "western digital|technical undergraduate": 1796728716,
 "western governors university|product software": 1797033945,
 "western governors university|technical": 1797217009,
