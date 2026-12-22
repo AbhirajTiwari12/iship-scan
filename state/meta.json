@@ -6290,24 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1797908590,
 "last_run": {
-"boards": 4715,
-"duration_s": 307.5,
+"boards": 866,
+"duration_s": 201.7,
 "errors": {
-"0": 32,
-"429": 871
+"0": 47,
+"429": 263
 },
 "excluded_citizen_only": 0,
-"failed": 903,
-"immediate": 0,
-"interns": 7006,
-"jobs": 180151,
-"new_alerts": 0,
-"ok": 3812,
-"ran_at": "2026-12-21 22:03 ET",
-"throttled": 903,
+"failed": 310,
+"immediate": 1,
+"interns": 2839,
+"jobs": 54922,
+"new_alerts": 1,
+"ok": 556,
+"ran_at": "2026-12-21 22:11 ET",
+"throttled": 310,
 "top_boards": 405,
-"top_ok": 371,
-"tracked_intern_postings": 34117
+"top_ok": 378,
+"tracked_intern_postings": 34122
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12730,6 +12730,7 @@
 "tesla|engineer infrastructure module software terafab": 1797563292,
 "tesla|engineer infrastructure si software": 1797366871,
 "tesla|engineer integration software": 1797636935,
+"tesla|engineer integration software tools": 1797909104,
 "tesla|engineer linux software systems update": 1797636935,
 "tesla|engineer robotaxi software": 1796351771,
 "tesla|engineering manufacturing software test": 1796169894,
