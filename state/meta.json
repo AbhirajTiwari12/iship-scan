@@ -5922,7 +5922,7 @@
 "fails": {
 "ashby:ai-bio": 17,
 "ashby:apiphany": 10,
-"ashby:bridger": 22,
+"ashby:bridger": 23,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
 "ashby:context": 60,
 "ashby:corvus-robotics": 22,
@@ -5931,7 +5931,7 @@
 "ashby:lendable": 62,
 "ashby:limble": 81,
 "ashby:oligo": 27,
-"ashby:parabola-io": 58,
+"ashby:parabola-io": 59,
 "ashby:the-robotics-company": 84,
 "greenhouse:60decibelsinc": 38,
 "greenhouse:abnormalsecurity": 76,
@@ -5945,14 +5945,14 @@
 "greenhouse:drivewealth": 54,
 "greenhouse:hankooktireamericacorp": 76,
 "greenhouse:interwellhealth": 18,
-"greenhouse:layerzerolabs": 26,
+"greenhouse:layerzerolabs": 27,
 "greenhouse:lucidbots": 64,
-"greenhouse:omnicomhealth": 10,
+"greenhouse:omnicomhealth": 11,
 "greenhouse:qgenda": 61,
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 31,
 "greenhouse:udemy": 326,
-"greenhouse:unlimitedtechnology": 6,
+"greenhouse:unlimitedtechnology": 7,
 "greenhouse:xai": 332,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6218,7 +6218,7 @@
 "lever:3pillarglobal": 57,
 "lever:gravie": 58,
 "lever:zushealth": 41,
-"rippling:duku-ai": 59,
+"rippling:duku-ai": 60,
 "workable:coldquanta": 29,
 "workable:twgai": 72,
 "workday:23andme|wd5|23": 8,
@@ -6289,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1797994908,
 "last_run": {
-"boards": 4918,
-"duration_s": 528.6,
+"boards": 4920,
+"duration_s": 525.0,
 "errors": {
-"0": 37,
-"404": 2,
-"429": 1059
+"0": 45,
+"404": 4,
+"429": 1101
 },
 "excluded_citizen_only": 0,
-"failed": 1098,
+"failed": 1150,
 "immediate": 0,
-"interns": 6974,
-"jobs": 179336,
+"interns": 6993,
+"jobs": 178804,
 "new_alerts": 0,
-"ok": 3820,
-"ran_at": "2026-12-23 03:49 ET",
-"throttled": 1096,
+"ok": 3770,
+"ran_at": "2026-12-23 04:18 ET",
+"throttled": 1146,
 "top_boards": 405,
-"top_ok": 367,
-"tracked_intern_postings": 34908
+"top_ok": 358,
+"tracked_intern_postings": 34910
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13747,5 +13747,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1956
+"sweep_n": 1958
 }
