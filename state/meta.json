@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 20,
+"ashby:ai-bio": 21,
 "ashby:apiphany": 10,
 "ashby:bridger": 26,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
@@ -5946,7 +5946,7 @@
 "greenhouse:hankooktireamericacorp": 80,
 "greenhouse:interwellhealth": 18,
 "greenhouse:layerzerolabs": 29,
-"greenhouse:lucidbots": 65,
+"greenhouse:lucidbots": 66,
 "greenhouse:omnicomhealth": 11,
 "greenhouse:qgenda": 61,
 "greenhouse:shein": 87,
@@ -6288,25 +6288,25 @@
 "fails_v": 2,
 "last_digest": 1798038087,
 "last_run": {
-"boards": 4919,
-"duration_s": 547.8,
+"boards": 4722,
+"duration_s": 348.8,
 "errors": {
-"0": 55,
-"404": 1,
-"429": 1072
+"0": 42,
+"404": 2,
+"429": 868
 },
 "excluded_citizen_only": 0,
-"failed": 1128,
+"failed": 912,
 "immediate": 0,
-"interns": 6981,
-"jobs": 178269,
-"new_alerts": 1,
-"ok": 3791,
-"ran_at": "2026-12-23 10:36 ET",
-"throttled": 1127,
+"interns": 6966,
+"jobs": 179972,
+"new_alerts": 3,
+"ok": 3810,
+"ran_at": "2026-12-23 10:46 ET",
+"throttled": 910,
 "top_boards": 405,
-"top_ok": 353,
-"tracked_intern_postings": 35026
+"top_ok": 362,
+"tracked_intern_postings": 35029
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11574,6 +11574,7 @@
 "quality technology services|devops engineering software": 1796305108,
 "quantum space|engineering": 1797570230,
 "quantum space|engineering mechanical": 1797439727,
+"qube research and technologies|quantitative research": 1798040769,
 "quera computing|ai applied engineer": 1798031850,
 "quest analytics|data engineer": 1797262665,
 "quest diagnostics|student": 1797968547,
@@ -12899,6 +12900,7 @@
 "tarrant regional water district|assistant conservation student t017": 1796463656,
 "tarrant regional water district|assistant cyber security student": 1797148217,
 "tarte cosmetics|design digital": 1797621647,
+"tarte cosmetics|events": 1798040769,
 "tc energy|gas operations": 1796148187,
 "td synnex|ai pioneer": 1797969977,
 "td synnex|ai pioneer program": 1797974320,
@@ -13379,7 +13381,7 @@
 "veolia|coordinator part process time": 1796762877,
 "veolia|customer fulfillment": 1796321285,
 "veolia|d r": 1796421610,
-"veolia|engineer manufacturing software": 1796693761,
+"veolia|engineer manufacturing software": 1798040769,
 "veolia|engineer mechanical": 1796065580,
 "veolia|engineering": 1796929284,
 "veolia|engineering field": 1797271449,
@@ -13775,5 +13777,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1984
+"sweep_n": 1985
 }
