@@ -81185,5 +81185,24 @@
 "source": "workday",
 "id": "wd:philips:jobs-and-careers:596248",
 "_ts": 1798055869
+},
+{
+"role_title": "Hardware Test Engineer Intern",
+"company": "Booz Allen Hamilton",
+"posted_at": "2026-12-23 15:00 ET (first seen)",
+"link": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869?utm_source=zapply",
+"detected_at": "2026-12-23 15:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Hardware/Chips",
+"location": "Rome, NY",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:ps://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869",
+"_ts": 1798056052
 }
 ]
