@@ -81014,5 +81014,43 @@
 "source": "workday",
 "id": "wd:asml:asmlext1:J-00357869",
 "_ts": 1798039584
+},
+{
+"role_title": "Information Technology/Data Analytics Co-op Intern",
+"company": "Honda",
+"posted_at": "2026-12-23 10:00 ET",
+"link": "https://careers.honda.com/us/en/job/13758",
+"detected_at": "2026-12-23 10:33 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Alpharetta, GA | Marysville, OH | Alabama",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "feed:simplify",
+"id": "fd:simplify:31e30d79-8c4b-404d-8446-479d9c7ef258",
+"_ts": 1798040004
+},
+{
+"role_title": "Data Engineer Intern",
+"company": "United Educators",
+"posted_at": "2026-12-23 08:44 ET",
+"link": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007",
+"detected_at": "2026-12-23 10:33 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Bethesda, MD",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 52,
+"source": "feed:simplify",
+"id": "fd:simplify:ed86cfbf-d3f7-485a-bdf2-6e86427d28d3",
+"_ts": 1798040004
 }
 ]

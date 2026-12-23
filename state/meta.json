@@ -6289,23 +6289,23 @@
 "last_digest": 1798038087,
 "last_run": {
 "boards": 869,
-"duration_s": 203.4,
+"duration_s": 193.9,
 "errors": {
-"0": 61,
-"429": 281
+"0": 65,
+"429": 272
 },
-"excluded_citizen_only": 1,
-"failed": 342,
-"immediate": 0,
-"interns": 2928,
-"jobs": 54416,
-"new_alerts": 0,
-"ok": 527,
-"ran_at": "2026-12-23 10:29 ET",
-"throttled": 342,
+"excluded_citizen_only": 0,
+"failed": 337,
+"immediate": 1,
+"interns": 2954,
+"jobs": 54723,
+"new_alerts": 2,
+"ok": 532,
+"ran_at": "2026-12-23 10:33 ET",
+"throttled": 337,
 "top_boards": 405,
-"top_ok": 351,
-"tracked_intern_postings": 35017
+"top_ok": 348,
+"tracked_intern_postings": 35022
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9282,6 +9282,7 @@
 "home depot|analytics data science": 1797685926,
 "home depot|engineering software": 1796924689,
 "homeoffice na urbn|anthropologie display visual": 1796415094,
+"honda|analytics data information technology": 1798040004,
 "honeywell aerospace|analysis bachelors eng mech stress": 1797628506,
 "honeywell aerospace|az engineering high persons school": 1796394206,
 "honeywell aerospace|engineering high persons school wa": 1797022211,
@@ -13243,6 +13244,7 @@
 "unilever|27 account category customer development management": 1796273662,
 "unilever|27 customer development": 1796273662,
 "unisys|engineer software": 1797332777,
+"united educators|data engineer": 1798040004,
 "united educators|data scientist": 1796917916,
 "united educators|management product": 1796166684,
 "united imaging|ai engineer": 1797182288,
