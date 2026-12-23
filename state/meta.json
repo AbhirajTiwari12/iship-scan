@@ -6289,24 +6289,24 @@
 "fails_v": 2,
 "last_digest": 1798059607,
 "last_run": {
-"boards": 872,
-"duration_s": 190.8,
+"boards": 4719,
+"duration_s": 380.8,
 "errors": {
-"0": 52,
-"429": 292
+"0": 34,
+"429": 889
 },
 "excluded_citizen_only": 0,
-"failed": 344,
+"failed": 923,
 "immediate": 0,
-"interns": 3115,
-"jobs": 54790,
-"new_alerts": 0,
-"ok": 528,
-"ran_at": "2026-12-23 17:04 ET",
-"throttled": 344,
+"interns": 7358,
+"jobs": 180835,
+"new_alerts": 2,
+"ok": 3796,
+"ran_at": "2026-12-23 17:07 ET",
+"throttled": 923,
 "top_boards": 405,
-"top_ok": 357,
-"tracked_intern_postings": 35452
+"top_ok": 368,
+"tracked_intern_postings": 35454
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7085,6 +7085,7 @@
 "atlantic health system|camp clover hospice": 1797548467,
 "atlantic health system|consumer insights transformation": 1796328203,
 "atlantic health system|coordinator digital project transformation": 1796316126,
+"atlantic health system|donor engagement": 1798063667,
 "atlantic health system|education excellence service": 1796330466,
 "atlantic health system|information support tech technology": 1796932740,
 "atlantic health system|laboratory medical scientist": 1796936077,
@@ -12484,6 +12485,7 @@
 "sharkninja|ai analytics applied": 1796140724,
 "sharkninja|ai hr operations": 1796152669,
 "sharkninja|august development may ninja product to": 1797863288,
+"sharkninja|august electrical engineering may to": 1798063667,
 "sharkninja|development january june ninja product to": 1796742324,
 "sharkninja|development january june product shark to": 1796737092,
 "sharkninja|development product": 1796745706,
@@ -13932,5 +13934,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2010
+"sweep_n": 2011
 }
