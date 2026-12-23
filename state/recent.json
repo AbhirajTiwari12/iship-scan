@@ -82325,5 +82325,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:e2813b69-1675-4ff4-b2d0-936fc8f99612",
 "_ts": 1797984632
+},
+{
+"role_title": "Internship 2027",
+"company": "Cowboy Space",
+"posted_at": "2026-12-22 19:20 ET (first seen)",
+"link": "https://jobs.ashbyhq.com/cowboyspace/785956e4-2d57-4b5a-9621-c2e54e99ccc0?utm_source=zapply",
+"detected_at": "2026-12-22 19:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "San Carlos, CA or Kent, WA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://jobs.ashbyhq.com/cowboyspace/785956e4-2d57-4b5a-9621-c2e54e99ccc0",
+"_ts": 1797985225
 }
 ]
