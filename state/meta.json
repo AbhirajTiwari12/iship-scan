@@ -5940,9 +5940,9 @@
 "greenhouse:apolloio": 87,
 "greenhouse:auctane": 83,
 "greenhouse:breezecash": 18,
-"greenhouse:coursera": 17,
+"greenhouse:coursera": 19,
 "greenhouse:cribl": 71,
-"greenhouse:defenseunicorns": 19,
+"greenhouse:defenseunicorns": 20,
 "greenhouse:drivewealth": 58,
 "greenhouse:hankooktireamericacorp": 80,
 "greenhouse:interwellhealth": 22,
@@ -6287,27 +6287,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798054221,
+"last_digest": 1798059607,
 "last_run": {
-"boards": 871,
-"duration_s": 188.7,
+"boards": 4916,
+"duration_s": 441.0,
 "errors": {
-"0": 58,
+"0": 52,
 "404": 1,
-"429": 288
+"429": 1025
 },
 "excluded_citizen_only": 0,
-"failed": 347,
+"failed": 1078,
 "immediate": 1,
-"interns": 3125,
-"jobs": 54606,
-"new_alerts": 1,
-"ok": 524,
-"ran_at": "2026-12-23 15:50 ET",
-"throttled": 346,
-"top_boards": 406,
-"top_ok": 349,
-"tracked_intern_postings": 35403
+"interns": 7330,
+"jobs": 180136,
+"new_alerts": 2,
+"ok": 3838,
+"ran_at": "2026-12-23 16:00 ET",
+"throttled": 1077,
+"top_boards": 404,
+"top_ok": 351,
+"tracked_intern_postings": 35408
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6413,6 +6413,7 @@
 "acumatica|d developer stagiaire veloppeur": 1797347343,
 "adobe|acquisition adobe ai com growth manager product": 1796153155,
 "adobe|ai engineer gtm": 1798057848,
+"adobe|ai gtm management product": 1798059607,
 "adobe|design engineer": 1796960529,
 "adobe|design experience": 1796090737,
 "adobe|design manager program": 1796954887,
@@ -7994,7 +7995,7 @@
 "clarityinnovates|engineer re vr": 1797454410,
 "clark construction|associate": 1798057848,
 "clark construction|associate safety": 1798057848,
-"clark construction|associate wastewater water": 1798057848,
+"clark construction|associate wastewater water": 1798059607,
 "clean harbors|chemical engineer": 1796395999,
 "clean harbors|chemist receiving": 1796926411,
 "clear lakes dental franchise|engineer not on site software": 1797525653,
@@ -13920,5 +13921,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2005
+"sweep_n": 2006
 }
