@@ -5942,7 +5942,7 @@
 "greenhouse:breezecash": 18,
 "greenhouse:coursera": 19,
 "greenhouse:cribl": 71,
-"greenhouse:defenseunicorns": 20,
+"greenhouse:defenseunicorns": 21,
 "greenhouse:drivewealth": 58,
 "greenhouse:hankooktireamericacorp": 80,
 "greenhouse:interwellhealth": 22,
@@ -6289,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1798059607,
 "last_run": {
-"boards": 4916,
-"duration_s": 441.0,
+"boards": 4719,
+"duration_s": 370.2,
 "errors": {
-"0": 52,
+"0": 34,
 "404": 1,
-"429": 1025
+"429": 827
 },
 "excluded_citizen_only": 0,
-"failed": 1078,
-"immediate": 1,
-"interns": 7330,
-"jobs": 180136,
-"new_alerts": 2,
-"ok": 3838,
-"ran_at": "2026-12-23 16:00 ET",
-"throttled": 1077,
+"failed": 862,
+"immediate": 0,
+"interns": 7301,
+"jobs": 181591,
+"new_alerts": 4,
+"ok": 3857,
+"ran_at": "2026-12-23 16:07 ET",
+"throttled": 861,
 "top_boards": 404,
-"top_ok": 351,
-"tracked_intern_postings": 35408
+"top_ok": 374,
+"tracked_intern_postings": 35412
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8018,6 +8018,7 @@
 "cleveland metroparks|desk help it": 1797529266,
 "cleveland metroparks|information on rotational site technology": 1797529266,
 "cleveland metroparks|information security technology": 1797529266,
+"clio|developer software": 1798060075,
 "clorox|analytics data": 1797465866,
 "clorox|analytics data days part time": 1797614773,
 "clovernook center for blind and visually impaired|design makerspace": 1796867566,
@@ -8608,6 +8609,7 @@
 "evolve technology|27 demand generation": 1797371650,
 "evolve technology|27 electrical engineering": 1798054977,
 "evolve technology|27 end engineering front software": 1797628506,
+"evolve technology|electrical engineer": 1798060075,
 "evolve technology|end engineer front software": 1797635397,
 "ewing marion kauffman foundation|1million cups fasttrac": 1797345546,
 "ewing marion kauffman foundation|ai analyst data": 1797345546,
@@ -8967,6 +8969,7 @@
 "genentech|biochemical cellular pharmacology": 1797633729,
 "genentech|biological chemistry": 1797373923,
 "genentech|biology cbm computational immunology medicine": 1797289223,
+"genentech|biology cbm computational medicine neuroscience": 1798060075,
 "genentech|biology computational cvrm immunology interpretability mechanistic medicine": 1797458972,
 "genentech|biology computational cvrm immunology mechanistic medicine": 1797464075,
 "genentech|biology computational gred medicine": 1797974792,
@@ -12554,6 +12557,7 @@
 "signify|cooper lighting management product solutions": 1798045903,
 "signify|development engineer mechanics": 1796898366,
 "sila nanotechnologies|": 1796774975,
+"silna health|ai analyst deployment": 1798060075,
 "silna health|ai applied engineer": 1797352762,
 "sima ai|cad design methodologies vlsi": 1796342597,
 "simmons bank|investment round services year": 1796463656,
@@ -13921,5 +13925,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2006
+"sweep_n": 2007
 }
