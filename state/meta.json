@@ -5939,8 +5939,8 @@
 "greenhouse:amca": 66,
 "greenhouse:apolloio": 87,
 "greenhouse:auctane": 79,
-"greenhouse:breezecash": 17,
-"greenhouse:cribl": 70,
+"greenhouse:breezecash": 18,
+"greenhouse:cribl": 71,
 "greenhouse:defenseunicorns": 19,
 "greenhouse:drivewealth": 54,
 "greenhouse:hankooktireamericacorp": 76,
@@ -5951,7 +5951,7 @@
 "greenhouse:qgenda": 61,
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 31,
-"greenhouse:udemy": 321,
+"greenhouse:udemy": 322,
 "greenhouse:unlimitedtechnology": 6,
 "greenhouse:xai": 332,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6294,25 +6294,25 @@
 "fails_v": 2,
 "last_digest": 1797994908,
 "last_run": {
-"boards": 4918,
-"duration_s": 529.6,
+"boards": 4721,
+"duration_s": 356.8,
 "errors": {
-"0": 17,
+"0": 23,
 "404": 3,
-"429": 1077
+"429": 849
 },
 "excluded_citizen_only": 0,
-"failed": 1097,
+"failed": 875,
 "immediate": 0,
-"interns": 7085,
-"jobs": 180105,
-"new_alerts": 0,
-"ok": 3821,
-"ran_at": "2026-12-22 23:32 ET",
-"throttled": 1094,
+"interns": 7109,
+"jobs": 182075,
+"new_alerts": 1,
+"ok": 3846,
+"ran_at": "2026-12-22 23:41 ET",
+"throttled": 872,
 "top_boards": 403,
-"top_ok": 391,
-"tracked_intern_postings": 34850
+"top_ok": 380,
+"tracked_intern_postings": 34855
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13475,6 +13475,7 @@
 "walmart|3573 grad pharmacy pre wm": 1797511223,
 "walmart|4387 grad pharmacy pre wm": 1797352762,
 "walmart|apd automation corporate engineer": 1796920516,
+"walmart|corporate delivery engagement last loyalty mile rewards": 1798000890,
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1797896533,
 "walmart|grad pharmacy pre wm": 1797976487,
@@ -13745,5 +13746,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1938
+"sweep_n": 1939
 }
