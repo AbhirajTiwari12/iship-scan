@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern Integration & Start Up Engineer (University Student)",
-"company": "Applied Materials",
-"posted_at": "2026-12-09 06:01 ET (first seen)",
-"link": "https://amat.wd1.myworkdayjobs.com/External/job/TrevisoITA/Intern-Integration---Start-Up-Engineer--University-Student-_R2634014",
-"detected_at": "2026-12-09 06:01 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Other Eng",
-"location": "Treviso,ITA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 79,
-"source": "workday",
-"id": "wd:amat:External:R2634014",
-"_ts": 1796814087
-},
-{
 "role_title": "Software Engineering Fellow",
 "company": "Tools for Humanity",
 "posted_at": "2026-12-09 06:17 ET",
@@ -81337,5 +81318,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815",
 "_ts": 1798020173
+},
+{
+"role_title": "Product Engineer Intern",
+"company": "Nowadays",
+"posted_at": "2026-12-22 19:00 ET",
+"link": "https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true",
+"detected_at": "2026-12-23 06:06 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "SF",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:e679ba09-13c0-4f48-846f-6f96bfa4b872",
+"_ts": 1798023971
 }
 ]

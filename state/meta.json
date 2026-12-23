@@ -6216,7 +6216,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 57,
-"lever:gravie": 61,
+"lever:gravie": 62,
 "lever:zushealth": 41,
 "rippling:duku-ai": 60,
 "workable:coldquanta": 29,
@@ -6288,25 +6288,24 @@
 "fails_v": 2,
 "last_digest": 1797994908,
 "last_run": {
-"boards": 4916,
-"duration_s": 535.3,
+"boards": 872,
+"duration_s": 186.0,
 "errors": {
-"0": 44,
-"404": 1,
-"429": 1099
+"0": 55,
+"429": 291
 },
 "excluded_citizen_only": 0,
-"failed": 1144,
+"failed": 346,
 "immediate": 0,
-"interns": 7031,
-"jobs": 179148,
-"new_alerts": 0,
-"ok": 3772,
-"ran_at": "2026-12-23 05:44 ET",
-"throttled": 1143,
-"top_boards": 405,
-"top_ok": 360,
-"tracked_intern_postings": 34930
+"interns": 2940,
+"jobs": 54585,
+"new_alerts": 1,
+"ok": 526,
+"ran_at": "2026-12-23 06:06 ET",
+"throttled": 346,
+"top_boards": 406,
+"top_ok": 351,
+"tracked_intern_postings": 34934
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11063,6 +11062,7 @@
 "novartis|data development digital drug product schaftenau solutions stewardship tirol": 1797414702,
 "novelis|analytics consumption data": 1797401861,
 "nov|engineering gas industry oil": 1796144102,
+"nowadays|engineer product": 1798023971,
 "nrel|5g cyber graduate research security undergraduate": 1796100942,
 "nrel|agentic emt graduate modeling power round si simulations system year": 1797375458,
 "nrel|agrivoltaics graduate modeling": 1797275209,
@@ -13748,5 +13748,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1964
+"sweep_n": 1965
 }
