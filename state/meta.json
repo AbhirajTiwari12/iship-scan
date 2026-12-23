@@ -6288,24 +6288,24 @@
 "fails_v": 2,
 "last_digest": 1798032654,
 "last_run": {
-"boards": 871,
-"duration_s": 189.5,
+"boards": 4915,
+"duration_s": 548.2,
 "errors": {
-"0": 291,
-"429": 87
+"0": 36,
+"429": 1028
 },
 "excluded_citizen_only": 0,
-"failed": 378,
+"failed": 1064,
 "immediate": 0,
-"interns": 2003,
-"jobs": 51372,
-"new_alerts": 0,
-"ok": 493,
-"ran_at": "2026-12-23 08:30 ET",
-"throttled": 378,
+"interns": 7159,
+"jobs": 180278,
+"new_alerts": 1,
+"ok": 3851,
+"ran_at": "2026-12-23 08:37 ET",
+"throttled": 1064,
 "top_boards": 405,
-"top_ok": 365,
-"tracked_intern_postings": 34961
+"top_ok": 368,
+"tracked_intern_postings": 34970
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8526,6 +8526,7 @@
 "eulerity|deployed engineer forward": 1797624631,
 "eulerity|development engineer web": 1797018774,
 "eurofins|3 6 it month opportunity or": 1796137326,
+"eurofins|4 6 deployment digital it month to transformation": 1798033045,
 "eurofins|6 ai engineering month software": 1796733654,
 "eurofins|6 benefits compensation month": 1796633628,
 "eurofins|administration sample": 1797273621,
@@ -13755,5 +13756,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1975
+"sweep_n": 1976
 }
