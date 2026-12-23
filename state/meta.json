@@ -5926,7 +5926,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
 "ashby:context": 60,
 "ashby:corvus-robotics": 22,
-"ashby:cursor": 336,
+"ashby:cursor": 340,
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
 "ashby:limble": 81,
@@ -6296,25 +6296,25 @@
 "fails_v": 2,
 "last_digest": 1797985810,
 "last_run": {
-"boards": 4912,
-"duration_s": 511.9,
+"boards": 865,
+"duration_s": 197.5,
 "errors": {
-"0": 56,
+"0": 61,
 "404": 1,
-"429": 1102
+"429": 280
 },
 "excluded_citizen_only": 0,
-"failed": 1159,
+"failed": 342,
 "immediate": 0,
-"interns": 6934,
-"jobs": 177924,
-"new_alerts": 0,
-"ok": 3753,
-"ran_at": "2026-12-22 21:33 ET",
-"throttled": 1158,
+"interns": 2824,
+"jobs": 54264,
+"new_alerts": 1,
+"ok": 523,
+"ran_at": "2026-12-22 21:55 ET",
+"throttled": 341,
 "top_boards": 403,
-"top_ok": 343,
-"tracked_intern_postings": 34830
+"top_ok": 350,
+"tracked_intern_postings": 34834
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7367,6 +7367,7 @@
 "bloomberg industry|news": 1797552543,
 "bloomenergy|ai data edge model ms optimization phd science": 1796507293,
 "bloomenergy|engineering mlops ms phd software": 1796433791,
+"bloomenergy|engineering software system test": 1797994511,
 "blue cross and blue shield of kansas|cyber iam security": 1796053909,
 "blue cross and blue shield of kansas|cyber security": 1796053909,
 "blue cross and blue shield of north carolina|active advisor duty engagement february military only open skillbridge to": 1797809049,
@@ -13743,5 +13744,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1930
+"sweep_n": 1931
 }
