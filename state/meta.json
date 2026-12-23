@@ -5942,7 +5942,7 @@
 "greenhouse:breezecash": 18,
 "greenhouse:coursera": 19,
 "greenhouse:cribl": 71,
-"greenhouse:defenseunicorns": 21,
+"greenhouse:defenseunicorns": 22,
 "greenhouse:drivewealth": 58,
 "greenhouse:hankooktireamericacorp": 80,
 "greenhouse:interwellhealth": 22,
@@ -6289,24 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1798059607,
 "last_run": {
-"boards": 870,
-"duration_s": 210.8,
+"boards": 4916,
+"duration_s": 576.5,
 "errors": {
-"0": 288,
-"429": 72
+"0": 27,
+"404": 1,
+"429": 1052
 },
 "excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 1,
-"interns": 2017,
-"jobs": 52172,
-"new_alerts": 1,
-"ok": 510,
-"ran_at": "2026-12-23 16:24 ET",
-"throttled": 360,
+"failed": 1080,
+"immediate": 0,
+"interns": 7470,
+"jobs": 180083,
+"new_alerts": 5,
+"ok": 3836,
+"ran_at": "2026-12-23 16:27 ET",
+"throttled": 1079,
 "top_boards": 404,
-"top_ok": 380,
-"tracked_intern_postings": 35417
+"top_ok": 375,
+"tracked_intern_postings": 35428
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11262,7 +11263,10 @@
 "obsidian entertainment|animator character": 1796867566,
 "oceaneering|design engineering": 1796415094,
 "oceaneering|engineering software": 1796151086,
+"oceanx|ai data": 1798061273,
+"oceanx|applications data ocean": 1798061273,
 "oceanx|missions": 1798047595,
+"oceanx|science": 1798061273,
 "oclc careers|accessibility ux": 1796507293,
 "oclc careers|engineer security": 1796770521,
 "oclc careers|engineer software": 1796507293,
@@ -12280,6 +12284,7 @@
 "samsung research internship|ai research wireless": 1796258097,
 "samsung research internship|asr interpretability research speech": 1797453227,
 "samsung research internship|computational designer": 1796760619,
+"samsung research internship|engineer knox research security": 1798061273,
 "samsung research internship|engineer knox security software": 1796944086,
 "samsung research internship|isolation research speech voice": 1797457879,
 "samsung research internship|memory personalization": 1796693761,
@@ -13283,7 +13288,7 @@
 "tranetechnologies|sales services technical": 1796771436,
 "tranetechnologies|student technical trane": 1796401151,
 "tranetechnologies|technical trane": 1796401151,
-"travelers companies|bi business development insurance professional program underwriting updp": 1796160717,
+"travelers companies|bi business development insurance professional program underwriting updp": 1798061273,
 "travelers companies|bond bsi development professional program specialty underwriting updp": 1796925380,
 "travelers companies|business development insurance professional program underwriting updp": 1797294833,
 "travelers companies|claim cpdp development professional program": 1797367427,
@@ -13926,5 +13931,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2007
+"sweep_n": 2008
 }
