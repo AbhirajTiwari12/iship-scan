@@ -6289,23 +6289,23 @@
 "last_digest": 1798038087,
 "last_run": {
 "boards": 869,
-"duration_s": 213.9,
+"duration_s": 195.4,
 "errors": {
-"0": 46,
-"429": 269
+"0": 282,
+"429": 83
 },
-"excluded_citizen_only": 0,
-"failed": 315,
+"excluded_citizen_only": 1,
+"failed": 365,
 "immediate": 0,
-"interns": 2984,
-"jobs": 55214,
+"interns": 1970,
+"jobs": 51804,
 "new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-23 10:01 ET",
-"throttled": 315,
+"ok": 504,
+"ran_at": "2026-12-23 10:05 ET",
+"throttled": 365,
 "top_boards": 405,
 "top_ok": 373,
-"tracked_intern_postings": 35005
+"tracked_intern_postings": 35006
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7623,6 +7623,7 @@
 "caci|analyst intelligence": 1796824681,
 "caci|application developer": 1797370312,
 "caci|cleared engineer software": 1796055385,
+"caci|configuration control data management": 1798038306,
 "caci|cyber engineering": 1797610313,
 "caci|cyber security": 1797352116,
 "caci|development engineer software": 1797346623,
