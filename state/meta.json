@@ -6286,26 +6286,26 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798038087,
+"last_digest": 1798043408,
 "last_run": {
 "boards": 869,
-"duration_s": 195.3,
+"duration_s": 210.6,
 "errors": {
-"0": 236,
-"429": 105
+"0": 40,
+"429": 274
 },
-"excluded_citizen_only": 1,
-"failed": 341,
+"excluded_citizen_only": 0,
+"failed": 314,
 "immediate": 0,
-"interns": 2088,
-"jobs": 52817,
-"new_alerts": 0,
-"ok": 528,
-"ran_at": "2026-12-23 11:26 ET",
-"throttled": 341,
+"interns": 2967,
+"jobs": 55442,
+"new_alerts": 2,
+"ok": 555,
+"ran_at": "2026-12-23 11:30 ET",
+"throttled": 314,
 "top_boards": 405,
-"top_ok": 382,
-"tracked_intern_postings": 35052
+"top_ok": 371,
+"tracked_intern_postings": 35060
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9932,6 +9932,7 @@
 "kone|agreement ai automation business f kone m services solutions student": 1796029456,
 "kone|executive processing": 1797322344,
 "kone|operations service": 1796795147,
+"koniag cyber|cybersecurity": 1798043408,
 "kontoor brands|analytics data governance": 1797626208,
 "kontoor brands|analytics siop": 1797697773,
 "kontoor brands|data demand planning science": 1797538378,
@@ -10921,6 +10922,7 @@
 "nexus engineering|controls engineer instrumentation or": 1796652451,
 "nidec|electrical engineering": 1797345546,
 "nidec|engineer test": 1796319553,
+"nidec|engineering": 1798043408,
 "nielseniq|analyst career cs early niq program": 1796404098,
 "nielseniq|analytics customer insights success": 1796786430,
 "nightwing intelligence solutions|cyber engineer": 1796081814,

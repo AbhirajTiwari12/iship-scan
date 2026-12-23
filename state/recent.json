@@ -80634,5 +80634,43 @@
 "source": "greenhouse",
 "id": "gh:engelhart:8267059",
 "_ts": 1798042518
+},
+{
+"role_title": "Cybersecurity Intern",
+"company": "Koniag Cyber",
+"posted_at": "2026-12-22 16:02 ET",
+"link": "https://go.vansh.nyc/28b",
+"detected_at": "2026-12-23 11:30 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Minneapolis, MN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:vansh",
+"id": "fd:vansh:101d93cb-5cf5-45df-aad7-48d3a3e6494c",
+"_ts": 1798043408
+},
+{
+"role_title": "Engineering Co-Op",
+"company": "Nidec",
+"posted_at": "2026-12-23 11:30 ET (first seen)",
+"link": "https://nidec.wd1.myworkdayjobs.com/nidec/job/North-AmericaUSAMissouriSt-Louis---CCP-MO/Engineering-Co-Op_R0019002?utm_source=zapply",
+"detected_at": "2026-12-23 11:30 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "North America/USA/Missouri/St....",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:dayjobs.com/nidec/job/North-AmericaUSAMissouriSt-Louis---CCP-MO/Engineering-Co-Op_R0019002",
+"_ts": 1798043408
 }
 ]
