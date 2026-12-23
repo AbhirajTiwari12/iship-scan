@@ -5935,7 +5935,7 @@
 "ashby:the-robotics-company": 84,
 "greenhouse:60decibelsinc": 36,
 "greenhouse:abnormalsecurity": 76,
-"greenhouse:adelphirealworld": 7,
+"greenhouse:adelphirealworld": 8,
 "greenhouse:amca": 66,
 "greenhouse:apolloio": 87,
 "greenhouse:auctane": 79,
@@ -6243,7 +6243,6 @@
 "workday:gen|wd1|careers": 32,
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
-"workday:globalhr|wd5|rec_rtx_ext_gateway": 6,
 "workday:gtsgbu|wd3|Careers": 216,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
@@ -6294,24 +6293,25 @@
 "fails_v": 2,
 "last_digest": 1797994908,
 "last_run": {
-"boards": 872,
-"duration_s": 182.0,
+"boards": 4725,
+"duration_s": 349.9,
 "errors": {
-"0": 295,
-"429": 84
+"0": 39,
+"404": 1,
+"429": 863
 },
 "excluded_citizen_only": 0,
-"failed": 379,
+"failed": 903,
 "immediate": 0,
-"interns": 2000,
-"jobs": 51595,
-"new_alerts": 0,
-"ok": 493,
-"ran_at": "2026-12-23 00:07 ET",
-"throttled": 379,
+"interns": 7097,
+"jobs": 181284,
+"new_alerts": 1,
+"ok": 3822,
+"ran_at": "2026-12-23 00:10 ET",
+"throttled": 902,
 "top_boards": 402,
-"top_ok": 363,
-"tracked_intern_postings": 34861
+"top_ok": 371,
+"tracked_intern_postings": 34862
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12400,7 +12400,7 @@
 "signet jewelers|automation database dba operations": 1797697773,
 "signet jewelers|aws developer": 1796065580,
 "signet jewelers|commerce digital engineering software": 1796207605,
-"signet jewelers|developer": 1796065580,
+"signet jewelers|developer": 1798002636,
 "signet jewelers|information security": 1796065580,
 "signetjewelers|aws developer": 1796083678,
 "signetjewelers|developer": 1796083678,
@@ -13745,5 +13745,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1940
+"sweep_n": 1941
 }

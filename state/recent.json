@@ -81755,5 +81755,24 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC7224",
 "_ts": 1798002018
+},
+{
+"role_title": "Developer Intern",
+"company": "Signet Jewelers",
+"posted_at": "2026-12-23 00:10 ET (first seen)",
+"link": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731?utm_source=zapply",
+"detected_at": "2026-12-23 00:10 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "Support",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "feed:zapply",
+"id": "fd:zapply:ayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731",
+"_ts": 1798002636
 }
 ]
