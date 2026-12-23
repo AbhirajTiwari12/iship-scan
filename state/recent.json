@@ -81337,5 +81337,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:e679ba09-13c0-4f48-846f-6f96bfa4b872",
 "_ts": 1798023971
+},
+{
+"role_title": "#Discover I 2027-2028 Supply Officer Services - Intern",
+"company": "Airbus",
+"posted_at": "2026-12-23 06:18 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028-Supply-Officer-Services---Intern_JR10456570",
+"detected_at": "2026-12-23 06:18 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Getafe",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10456570",
+"_ts": 1798024733
 }
 ]

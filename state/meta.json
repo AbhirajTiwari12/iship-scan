@@ -5943,7 +5943,7 @@
 "greenhouse:cribl": 71,
 "greenhouse:defenseunicorns": 19,
 "greenhouse:drivewealth": 54,
-"greenhouse:hankooktireamericacorp": 76,
+"greenhouse:hankooktireamericacorp": 77,
 "greenhouse:interwellhealth": 18,
 "greenhouse:layerzerolabs": 29,
 "greenhouse:lucidbots": 64,
@@ -6289,23 +6289,23 @@
 "last_digest": 1797994908,
 "last_run": {
 "boards": 872,
-"duration_s": 186.0,
+"duration_s": 182.8,
 "errors": {
-"0": 55,
-"429": 291
+"0": 54,
+"429": 282
 },
 "excluded_citizen_only": 0,
-"failed": 346,
-"immediate": 0,
-"interns": 2940,
-"jobs": 54585,
+"failed": 336,
+"immediate": 1,
+"interns": 2955,
+"jobs": 54720,
 "new_alerts": 1,
-"ok": 526,
-"ran_at": "2026-12-23 06:06 ET",
-"throttled": 346,
+"ok": 536,
+"ran_at": "2026-12-23 06:18 ET",
+"throttled": 336,
 "top_boards": 406,
-"top_ok": 351,
-"tracked_intern_postings": 34934
+"top_ok": 364,
+"tracked_intern_postings": 34940
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6550,6 +6550,7 @@
 "airbus|discover engineering i procurement services": 1796213193,
 "airbus|discover i illescas improvement performance plant": 1796920516,
 "airbus|discover i installation systems": 1796036506,
+"airbus|discover i officer services supply": 1798024733,
 "airbus|discover i partnerships technology": 1797601290,
 "airbus|discover i production support": 1796213193,
 "airbus|discover illescas line maintenance new plant production support to": 1796049808,
@@ -13748,5 +13749,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1965
+"sweep_n": 1966
 }
