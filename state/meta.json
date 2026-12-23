@@ -6288,25 +6288,24 @@
 "fails_v": 2,
 "last_digest": 1798027222,
 "last_run": {
-"boards": 4726,
-"duration_s": 386.5,
+"boards": 872,
+"duration_s": 204.6,
 "errors": {
-"0": 32,
-"404": 2,
-"429": 892
+"0": 56,
+"429": 267
 },
-"excluded_citizen_only": 1,
-"failed": 926,
-"immediate": 0,
-"interns": 7216,
-"jobs": 180848,
-"new_alerts": 2,
-"ok": 3800,
-"ran_at": "2026-12-23 07:19 ET",
-"throttled": 924,
+"excluded_citizen_only": 0,
+"failed": 323,
+"immediate": 1,
+"interns": 2951,
+"jobs": 55219,
+"new_alerts": 1,
+"ok": 549,
+"ran_at": "2026-12-23 07:25 ET",
+"throttled": 323,
 "top_boards": 405,
-"top_ok": 380,
-"tracked_intern_postings": 34950
+"top_ok": 367,
+"tracked_intern_postings": 34954
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8788,6 +8787,7 @@
 "gdit|cloud services": 1796943156,
 "gdit|development gdit program software": 1796936967,
 "gdit|development software": 1796330995,
+"gdit|seasonal technical": 1798028756,
 "gdit|security technical": 1796336954,
 "ge aerospace|6 additive engineering manufacturing months production": 1796318833,
 "ge aerospace|advanced aerospace ge inspection lab manufacturing processing research signal ultrasonic": 1797444752,
