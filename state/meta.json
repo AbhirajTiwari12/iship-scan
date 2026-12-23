@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 18,
+"ashby:ai-bio": 19,
 "ashby:apiphany": 10,
 "ashby:bridger": 26,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
@@ -5946,7 +5946,7 @@
 "greenhouse:hankooktireamericacorp": 80,
 "greenhouse:interwellhealth": 18,
 "greenhouse:layerzerolabs": 29,
-"greenhouse:lucidbots": 64,
+"greenhouse:lucidbots": 65,
 "greenhouse:omnicomhealth": 11,
 "greenhouse:qgenda": 61,
 "greenhouse:shein": 87,
@@ -6288,25 +6288,25 @@
 "fails_v": 2,
 "last_digest": 1798038087,
 "last_run": {
-"boards": 4919,
-"duration_s": 439.0,
+"boards": 4722,
+"duration_s": 409.7,
 "errors": {
-"0": 37,
-"404": 1,
-"429": 1014
+"0": 66,
+"404": 2,
+"429": 883
 },
 "excluded_citizen_only": 0,
-"failed": 1052,
+"failed": 951,
 "immediate": 0,
-"interns": 7222,
-"jobs": 181821,
-"new_alerts": 1,
-"ok": 3867,
-"ran_at": "2026-12-23 10:08 ET",
-"throttled": 1051,
+"interns": 7106,
+"jobs": 179843,
+"new_alerts": 2,
+"ok": 3771,
+"ran_at": "2026-12-23 10:16 ET",
+"throttled": 949,
 "top_boards": 405,
-"top_ok": 369,
-"tracked_intern_postings": 35011
+"top_ok": 340,
+"tracked_intern_postings": 35013
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8879,7 +8879,7 @@
 "genentech|ai aibt biology clinical translation": 1796924123,
 "genentech|ai aibt biology generative reasoning scientific translation": 1797023887,
 "genentech|ai aibt biology systems translation": 1796304764,
-"genentech|ai aibt biology translation": 1797616414,
+"genentech|ai aibt biology translation": 1798038963,
 "genentech|ai aibt delta foundational research": 1797887329,
 "genentech|ai aidd discovery drug": 1796285946,
 "genentech|ai aidd discovery drug learning machine scientist": 1797262871,
@@ -8901,6 +8901,7 @@
 "genentech|analytical cell characterization development ophthalmology pharma rpe technical therapy": 1797539194,
 "genentech|analytical cell development pharma program technical therapy": 1797968933,
 "genentech|analytical cell development pharma technical therapy": 1797542400,
+"genentech|analytical chemistry mass research spectrometry": 1798038963,
 "genentech|analytical development digital pharmaceutical sciences technical": 1796846200,
 "genentech|analytical development dry lab pharma technical wet": 1797539194,
 "genentech|analytical development lab pharma technical wet": 1797523265,
@@ -13768,5 +13769,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1982
+"sweep_n": 1983
 }
