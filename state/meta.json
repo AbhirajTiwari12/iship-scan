@@ -6290,23 +6290,23 @@
 "last_digest": 1798048832,
 "last_run": {
 "boards": 869,
-"duration_s": 205.5,
+"duration_s": 201.5,
 "errors": {
-"0": 42,
-"429": 278
+"0": 256,
+"429": 117
 },
 "excluded_citizen_only": 0,
-"failed": 320,
+"failed": 373,
 "immediate": 1,
-"interns": 3147,
-"jobs": 55446,
+"interns": 1963,
+"jobs": 51721,
 "new_alerts": 1,
-"ok": 549,
-"ran_at": "2026-12-23 13:53 ET",
-"throttled": 320,
+"ok": 496,
+"ran_at": "2026-12-23 13:57 ET",
+"throttled": 373,
 "top_boards": 404,
-"top_ok": 371,
-"tracked_intern_postings": 35321
+"top_ok": 369,
+"tracked_intern_postings": 35322
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6457,7 +6457,7 @@
 "aerospace|analysis architectures communication engineering modeling undergraduate": 1796331405,
 "aerospace|architecture graduate performance tracking": 1797984632,
 "aerospace|architectures computer cyber data datacentric department division engineering information platforms science systems": 1796783606,
-"aerospace|awareness domain space undergraduate": 1798044702,
+"aerospace|awareness domain space undergraduate": 1798052220,
 "aerospace|cloud engineer grad reliability site solutions": 1796662982,
 "aerospace|cloud engineer reliability site solutions undergrad": 1796296711,
 "aerospace|communications network space systems undergrad": 1797038337,

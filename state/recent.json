@@ -1,43 +1,5 @@
 [
 {
-"role_title": "2026 Fall Recruiting Intern",
-"company": "Think Academy International Education",
-"posted_at": "2026-12-09 13:57 ET",
-"link": "https://job-boards.greenhouse.io/thinkacademyus/jobs/8230032003",
-"detected_at": "2026-12-09 13:55 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "San Jose, CA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 31,
-"source": "greenhouse",
-"id": "gh:thinkacademyus:8230032003",
-"_ts": 1796842548
-},
-{
-"role_title": "Engineering Intern/Co-Op (Process Engineering-Winter/Spring Term)",
-"company": "Standard Aero",
-"posted_at": "2026-12-09",
-"link": "https://cva.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3/job/10905",
-"detected_at": "2026-12-09 13:55 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "Dallas, TX, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "oracle",
-"id": "or:cva:CX_3:10905",
-"_ts": 1796842548
-},
-{
 "role_title": "University - Summer 27, Contracts Intern",
 "company": "Booz Allen Hamilton",
 "posted_at": "2026-12-09 14:01 ET (first seen)",
@@ -81546,5 +81508,24 @@
 "source": "workday",
 "id": "wd:ms:private:JR048302",
 "_ts": 1798052011
+},
+{
+"role_title": "2027 Space Domain Awareness Undergraduate Intern",
+"company": "The Aerospace Corporation",
+"posted_at": "2026-12-23 13:57 ET (first seen)",
+"link": "https://aero.wd5.myworkdayjobs.com/external/job/Colorado-Springs-CO/XMLNAME-2027-Space-Domain-Awareness-Undergraduate-Intern_R017183",
+"detected_at": "2026-12-23 13:57 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "workday",
+"id": "wd:aero:external:R017183",
+"_ts": 1798052220
 }
 ]
