@@ -80596,5 +80596,43 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:a77105bf-863a-425b-9934-bf6e11a94236",
 "_ts": 1798065712
+},
+{
+"role_title": "Undergraduate Cybersecurity Intern",
+"company": "Wavestone",
+"posted_at": "2026-12-23 13:25 ET",
+"link": "https://go.vansh.nyc/28y",
+"detected_at": "2026-12-23 17:45 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Pittsburgh, PA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:vansh",
+"id": "fd:vansh:745c8897-3eb7-4099-be2a-c832b3088997",
+"_ts": 1798065913
+},
+{
+"role_title": "Data Analyst Intern",
+"company": "Vallourec",
+"posted_at": "2026-12-23 17:38 ET",
+"link": "https://go.vansh.nyc/28A",
+"detected_at": "2026-12-23 17:45 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Houston, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:vansh",
+"id": "fd:vansh:bbe9791b-49ce-4fcd-8c74-41cdf0e2e19e",
+"_ts": 1798065913
 }
 ]

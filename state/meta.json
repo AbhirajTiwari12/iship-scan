@@ -6290,23 +6290,23 @@
 "last_digest": 1798065334,
 "last_run": {
 "boards": 872,
-"duration_s": 197.5,
+"duration_s": 203.2,
 "errors": {
-"0": 38,
-"429": 283
+"0": 51,
+"429": 279
 },
 "excluded_citizen_only": 0,
-"failed": 321,
+"failed": 330,
 "immediate": 0,
-"interns": 3187,
-"jobs": 55471,
-"new_alerts": 1,
-"ok": 551,
-"ran_at": "2026-12-23 17:41 ET",
-"throttled": 321,
+"interns": 3159,
+"jobs": 55310,
+"new_alerts": 2,
+"ok": 542,
+"ran_at": "2026-12-23 17:45 ET",
+"throttled": 330,
 "top_boards": 405,
-"top_ok": 368,
-"tracked_intern_postings": 35460
+"top_ok": 359,
+"tracked_intern_postings": 35463
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13481,6 +13481,7 @@
 "valley national bank|design service": 1797785001,
 "valley national bank|it management risk": 1797785001,
 "valley national bank|pricing product": 1797785001,
+"vallourec|analyst data": 1798065913,
 "vallourec|intelligence market product technical": 1798050263,
 "valmont|engineering structural": 1796738812,
 "valstad|3d applications engineering manufacturing software": 1796264549,
@@ -13688,6 +13689,7 @@
 "wavestone|artificial consulting cybersecurity intelligence luxembourg wavestone": 1796899932,
 "wavestone|business consulting graduate level": 1798049234,
 "wavestone|cybersecurity level undergraduate": 1798051035,
+"wavestone|cybersecurity undergraduate": 1798065913,
 "wavestone|graduate level technology transformation": 1798052829,
 "wawa|engineering operations": 1796402224,
 "waymo|": 1796774741,
