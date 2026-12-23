@@ -6254,7 +6254,7 @@
 "workday:lendingclub|wd1|external": 37,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 39,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 40,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:mtb|wd5|Campus": 6,
@@ -6288,24 +6288,25 @@
 "fails_v": 2,
 "last_digest": 1798032654,
 "last_run": {
-"boards": 4915,
-"duration_s": 548.2,
+"boards": 4720,
+"duration_s": 373.2,
 "errors": {
-"0": 36,
-"429": 1028
+"0": 33,
+"403": 1,
+"429": 879
 },
 "excluded_citizen_only": 0,
-"failed": 1064,
+"failed": 913,
 "immediate": 0,
-"interns": 7159,
-"jobs": 180278,
-"new_alerts": 1,
-"ok": 3851,
-"ran_at": "2026-12-23 08:37 ET",
-"throttled": 1064,
+"interns": 6993,
+"jobs": 180195,
+"new_alerts": 3,
+"ok": 3807,
+"ran_at": "2026-12-23 08:46 ET",
+"throttled": 912,
 "top_boards": 405,
-"top_ok": 368,
-"tracked_intern_postings": 34970
+"top_ok": 371,
+"tracked_intern_postings": 34973
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8526,7 +8527,7 @@
 "eulerity|deployed engineer forward": 1797624631,
 "eulerity|development engineer web": 1797018774,
 "eurofins|3 6 it month opportunity or": 1796137326,
-"eurofins|4 6 deployment digital it month to transformation": 1798033045,
+"eurofins|4 6 deployment digital it month to transformation": 1798033611,
 "eurofins|6 ai engineering month software": 1796733654,
 "eurofins|6 benefits compensation month": 1796633628,
 "eurofins|administration sample": 1797273621,
@@ -9728,7 +9729,7 @@
 "jll|26 27 boston leasing ma": 1796400464,
 "jll|advisory houston tx valuations": 1796421610,
 "jll|analytics atlanta data ga": 1796408163,
-"jll|birmingham building july start surveying": 1796126893,
+"jll|birmingham building july start surveying": 1798033611,
 "jll|boston ma pds": 1796693761,
 "jll|charlotte hsse nc": 1797967713,
 "jll|chicago il pds": 1797623743,
@@ -10325,7 +10326,7 @@
 "marriott|kitchen": 1796643876,
 "marriott|progressive university": 1796153599,
 "marriott|rooms": 1797909734,
-"marriott|university": 1797894886,
+"marriott|university": 1798033611,
 "marshberry|analyst data": 1796085251,
 "mars|category development strategic": 1796407709,
 "mars|development mars research snacking": 1796761192,
@@ -13756,5 +13757,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1976
+"sweep_n": 1977
 }
