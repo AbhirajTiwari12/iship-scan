@@ -81565,5 +81565,43 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC7298",
 "_ts": 1798005441
+},
+{
+"role_title": "Researcher Intern",
+"company": "Tencent",
+"posted_at": "2026-12-23 02:01 ET (first seen)",
+"link": "https://tencent.wd1.myworkdayjobs.com/OA_Huoshui_Platform/job/US-California-Palo-Alto/Researcher-Intern_R108545",
+"detected_at": "2026-12-23 02:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "US-California-Palo Alto",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:tencent:OA_Huoshui_Platform:R108545",
+"_ts": 1798009299
+},
+{
+"role_title": "Area Leader Trainee Intern",
+"company": "7-Eleven",
+"posted_at": "2026-12-23 02:01 ET (first seen)",
+"link": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/Las-Vegas-NV/Area-Leader-Trainee-Intern-Field_R26_6574",
+"detected_at": "2026-12-23 02:01 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:my7elevenhr:Careers:Las Vegas, NV",
+"_ts": 1798009299
 }
 ]
