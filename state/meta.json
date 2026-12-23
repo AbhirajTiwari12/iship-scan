@@ -6289,25 +6289,24 @@
 "fails_v": 2,
 "last_digest": 1798059607,
 "last_run": {
-"boards": 4719,
-"duration_s": 370.2,
+"boards": 870,
+"duration_s": 204.6,
 "errors": {
-"0": 34,
-"404": 1,
-"429": 827
+"0": 270,
+"429": 89
 },
-"excluded_citizen_only": 0,
-"failed": 862,
+"excluded_citizen_only": 1,
+"failed": 359,
 "immediate": 0,
-"interns": 7301,
-"jobs": 181591,
-"new_alerts": 4,
-"ok": 3857,
-"ran_at": "2026-12-23 16:07 ET",
-"throttled": 861,
+"interns": 2065,
+"jobs": 52231,
+"new_alerts": 0,
+"ok": 511,
+"ran_at": "2026-12-23 16:17 ET",
+"throttled": 359,
 "top_boards": 404,
-"top_ok": 374,
-"tracked_intern_postings": 35412
+"top_ok": 378,
+"tracked_intern_postings": 35415
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7649,6 +7648,7 @@
 "caci|analyst intelligence": 1796824681,
 "caci|application developer": 1797370312,
 "caci|cleared engineer software": 1796055385,
+"caci|coating engineering optical": 1798060661,
 "caci|configuration control data management": 1798038306,
 "caci|cyber engineering": 1797610313,
 "caci|cyber security": 1797352116,
