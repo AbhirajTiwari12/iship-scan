@@ -81736,5 +81736,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:27-Corporate-Intern--Platform-Stability---Defect-Prevention---Last-Mile-Delivery_R-2706199",
 "_ts": 1798000890
+},
+{
+"role_title": "10580: Driver Apprentice-Road",
+"company": "FedEx Freight",
+"posted_at": "2026-12-23 00:00 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFEPHPhiladelphia-PA/XMLNAME-10580--Driver-Apprentice-Road_RC7224",
+"detected_at": "2026-12-23 00:00 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFEPH/Philadelphia PA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC7224",
+"_ts": 1798002018
 }
 ]
