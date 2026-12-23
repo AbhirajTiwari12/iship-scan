@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern to Perm, Associate Software Engineering",
-"company": "Avanade",
-"posted_at": "2026-12-09 09:14 ET (first seen)",
-"link": "https://accenture.wd103.myworkdayjobs.com/AvanadeCareers/job/Napoli/Intern-to-Perm--Associate-Software-Engineering_R00380689",
-"detected_at": "2026-12-09 09:14 ET",
-"priority": "DIGEST",
-"group": 2,
-"tier": "C-",
-"category": "SWE",
-"location": "Napoli",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 60,
-"source": "workday",
-"id": "wd:accenture:AvanadeCareers:R00380689",
-"_ts": 1796825649
-},
-{
 "role_title": "Post-Investments Technology - Summer 2027 Intern",
 "company": "iCapital Network",
 "posted_at": "2026-12-09 09:20 ET",
@@ -81242,5 +81223,24 @@
 "source": "workday",
 "id": "wd:ms:private:JR047500",
 "_ts": 1798035196
+},
+{
+"role_title": "2027 Summer Intern: Research Pathology; Histopathology",
+"company": "Genentech",
+"posted_at": "2026-12-23 09:17 ET (first seen)",
+"link": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern--Research-Pathology--Histopathology_202612-133040",
+"detected_at": "2026-12-23 09:17 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "South San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:roche:ROG-A2O-GENE:202612-133040",
+"_ts": 1798035434
 }
 ]

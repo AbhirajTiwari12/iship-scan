@@ -5930,7 +5930,7 @@
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
 "ashby:limble": 81,
-"ashby:oligo": 28,
+"ashby:oligo": 29,
 "ashby:parabola-io": 62,
 "ashby:the-robotics-company": 84,
 "greenhouse:60decibelsinc": 38,
@@ -5953,7 +5953,7 @@
 "greenhouse:speechmatics": 31,
 "greenhouse:udemy": 326,
 "greenhouse:unlimitedtechnology": 10,
-"greenhouse:xai": 335,
+"greenhouse:xai": 336,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6288,25 +6288,25 @@
 "fails_v": 2,
 "last_digest": 1798032654,
 "last_run": {
-"boards": 871,
-"duration_s": 210.3,
+"boards": 4720,
+"duration_s": 433.2,
 "errors": {
-"0": 41,
-"404": 1,
-"429": 276
+"0": 20,
+"404": 2,
+"429": 891
 },
 "excluded_citizen_only": 0,
-"failed": 318,
-"immediate": 1,
-"interns": 2943,
-"jobs": 55329,
+"failed": 913,
+"immediate": 0,
+"interns": 7123,
+"jobs": 180812,
 "new_alerts": 1,
-"ok": 553,
-"ran_at": "2026-12-23 09:13 ET",
-"throttled": 317,
+"ok": 3807,
+"ran_at": "2026-12-23 09:17 ET",
+"throttled": 911,
 "top_boards": 406,
-"top_ok": 373,
-"tracked_intern_postings": 34990
+"top_ok": 386,
+"tracked_intern_postings": 34991
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8943,6 +8943,7 @@
 "genentech|enabling science": 1797618180,
 "genentech|functional genomics": 1797887329,
 "genentech|hillsboro operations technical": 1797449647,
+"genentech|histopathology pathology research": 1798035434,
 "genentech|imaging translational": 1797441465,
 "genentech|medicine omni translational": 1797633729,
 "genentech|medicine ophthalmology translational": 1797453646,
@@ -13762,5 +13763,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1978
+"sweep_n": 1979
 }
