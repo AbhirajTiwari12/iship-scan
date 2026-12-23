@@ -81052,5 +81052,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:ed86cfbf-d3f7-485a-bdf2-6e86427d28d3",
 "_ts": 1798040004
+},
+{
+"role_title": "NA Power & Gas Research Internship",
+"company": "Engelhart",
+"posted_at": "2026-12-23 10:33 ET",
+"link": "https://job-boards.greenhouse.io/engelhart/jobs/8511545",
+"detected_at": "2026-12-23 10:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Houston, Texas",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "greenhouse",
+"id": "gh:engelhart:8511545",
+"_ts": 1798040203
 }
 ]
