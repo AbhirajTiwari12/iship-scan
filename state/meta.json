@@ -6298,23 +6298,23 @@
 "last_digest": 1797985810,
 "last_run": {
 "boards": 864,
-"duration_s": 213.4,
+"duration_s": 194.7,
 "errors": {
-"0": 48,
-"429": 253
+"0": 53,
+"429": 266
 },
 "excluded_citizen_only": 0,
-"failed": 301,
+"failed": 319,
 "immediate": 0,
-"interns": 2952,
-"jobs": 55508,
-"new_alerts": 0,
-"ok": 563,
-"ran_at": "2026-12-22 19:30 ET",
-"throttled": 301,
+"interns": 2962,
+"jobs": 55029,
+"new_alerts": 1,
+"ok": 545,
+"ran_at": "2026-12-22 19:37 ET",
+"throttled": 319,
 "top_boards": 402,
-"top_ok": 372,
-"tracked_intern_postings": 34791
+"top_ok": 359,
+"tracked_intern_postings": 34795
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11232,6 +11232,7 @@
 "pacific northwest national laboratory|computing phd quantum": 1797465866,
 "pacific northwest national laboratory|deployment detection nsip physical systems undergraduate": 1797377742,
 "pae|dod engineering skillbridge software": 1796165016,
+"pae|engineer software": 1797986221,
 "pae|programmer software": 1796924123,
 "palantir|deployed engineer forward government software": 1796281910,
 "palantir|engineer infrastructure production software": 1796281910,
