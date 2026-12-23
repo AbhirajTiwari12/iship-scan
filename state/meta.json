@@ -6288,24 +6288,24 @@
 "fails_v": 2,
 "last_digest": 1798038087,
 "last_run": {
-"boards": 4716,
-"duration_s": 687.9,
+"boards": 869,
+"duration_s": 195.3,
 "errors": {
-"0": 888,
-"429": 415
+"0": 236,
+"429": 105
 },
-"excluded_citizen_only": 0,
-"failed": 1303,
+"excluded_citizen_only": 1,
+"failed": 341,
 "immediate": 0,
-"interns": 6749,
-"jobs": 162465,
-"new_alerts": 1,
-"ok": 3413,
-"ran_at": "2026-12-23 11:15 ET",
-"throttled": 1303,
+"interns": 2088,
+"jobs": 52817,
+"new_alerts": 0,
+"ok": 528,
+"ran_at": "2026-12-23 11:26 ET",
+"throttled": 341,
 "top_boards": 405,
-"top_ok": 391,
-"tracked_intern_postings": 35051
+"top_ok": 382,
+"tracked_intern_postings": 35052
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7440,6 +7440,7 @@
 "booz allen|developer games mclean software university va": 1797270204,
 "booz allen|developer software": 1796859104,
 "booz allen|engineer games mclean systems university va": 1796963104,
+"booz allen|engineer hardware test": 1798043209,
 "booz allen|engineer software": 1797871009,
 "booz allen|engineer systems": 1796832070,
 "booz allen|quantum research university": 1796837756,
