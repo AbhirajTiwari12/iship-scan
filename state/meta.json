@@ -6287,26 +6287,26 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798059607,
+"last_digest": 1798065334,
 "last_run": {
-"boards": 4917,
-"duration_s": 493.2,
+"boards": 4719,
+"duration_s": 372.4,
 "errors": {
-"0": 45,
-"429": 1095
+"0": 42,
+"429": 876
 },
 "excluded_citizen_only": 0,
-"failed": 1140,
-"immediate": 0,
-"interns": 7319,
-"jobs": 179415,
+"failed": 918,
+"immediate": 1,
+"interns": 7326,
+"jobs": 180549,
 "new_alerts": 2,
-"ok": 3777,
-"ran_at": "2026-12-23 17:27 ET",
-"throttled": 1140,
+"ok": 3801,
+"ran_at": "2026-12-23 17:35 ET",
+"throttled": 918,
 "top_boards": 405,
-"top_ok": 358,
-"tracked_intern_postings": 35456
+"top_ok": 362,
+"tracked_intern_postings": 35459
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8609,6 +8609,7 @@
 "eversource|artificial intelligence it security": 1796305108,
 "evolv technologies|27 end engineering front software": 1797633526,
 "evolv technologies|end engineering front software": 1797634357,
+"evolve technology|27 ai edge engineer ml model optimization": 1798065334,
 "evolve technology|27 demand generation": 1797371650,
 "evolve technology|27 electrical engineering": 1798054977,
 "evolve technology|27 end engineering front software": 1797628506,
@@ -10621,6 +10622,7 @@
 "micron technology|design engineer": 1796940855,
 "micron technology|design engineer hbm layout": 1796076870,
 "micron technology|design engineer verification": 1797318584,
+"micron technology|development dram emerging engineer memory test": 1798065334,
 "micron technology|development dram ip layout": 1797318584,
 "micron technology|dram engineer layout": 1797318584,
 "micron technology|dram engineer product": 1796940855,
@@ -13935,5 +13937,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2012
+"sweep_n": 2013
 }

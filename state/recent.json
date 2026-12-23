@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Decarbonization Analyst Intern – Scope 3 Category 11 & SBTi",
-"company": "GE Vernova",
-"posted_at": "2026-12-09 17:28 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061206?s=gh-internships-2027",
-"detected_at": "2026-12-09 17:28 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "General",
-"location": "Washington, DC",
-"dc_area": "DC",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 81,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-gevernova-vernova-externalsite-R5061206",
-"_ts": 1796855323
-},
-{
 "role_title": "2027 Fall Intern - Pharma Technical Development - Cell and Gene Therapy",
 "company": "Genentech",
 "posted_at": "2026-12-09 17:38 ET (first seen)",
@@ -80596,5 +80577,43 @@
 "source": "oracle",
 "id": "or:emit:CX_2001:101862",
 "_ts": 1798064821
+},
+{
+"role_title": "Intern - DRAM and Emerging Memory Test Development Engineer",
+"company": "Micron Technology",
+"posted_at": "2026-12-23 17:35 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/external/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333?utm_source=zapply",
+"detected_at": "2026-12-23 17:35 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Boise, ID - Main Site",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "feed:zapply",
+"id": "fd:zapply:/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333",
+"_ts": 1798065334
+},
+{
+"role_title": "ML Engineer Intern, Edge AI & Model Optimization (Summer 27)",
+"company": "Evolve Technology",
+"posted_at": "2026-12-23",
+"link": "https://apply.workable.com/j/46D1F60503",
+"detected_at": "2026-12-23 17:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Waltham, Massachusetts, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workable",
+"id": "wk:evolv-technology:46D1F60503",
+"_ts": 1798065334
 }
 ]
