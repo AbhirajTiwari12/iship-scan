@@ -5923,13 +5923,13 @@
 "ashby:ai-bio": 21,
 "ashby:apiphany": 10,
 "ashby:bridger": 26,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 313,
-"ashby:context": 62,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 314,
+"ashby:context": 63,
 "ashby:corvus-robotics": 22,
 "ashby:cursor": 341,
 "ashby:dittoai": 27,
 "ashby:lendable": 66,
-"ashby:limble": 83,
+"ashby:limble": 84,
 "ashby:oligo": 31,
 "ashby:parabola-io": 62,
 "ashby:the-robotics-company": 84,
@@ -6289,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1798054221,
 "last_run": {
-"boards": 870,
-"duration_s": 196.8,
+"boards": 4924,
+"duration_s": 531.3,
 "errors": {
-"0": 53,
-"404": 1,
-"429": 280
+"0": 40,
+"404": 3,
+"429": 1079
 },
 "excluded_citizen_only": 0,
-"failed": 334,
-"immediate": 1,
-"interns": 3114,
-"jobs": 54970,
-"new_alerts": 1,
-"ok": 536,
-"ran_at": "2026-12-23 14:30 ET",
-"throttled": 333,
+"failed": 1122,
+"immediate": 0,
+"interns": 7236,
+"jobs": 179919,
+"new_alerts": 2,
+"ok": 3802,
+"ran_at": "2026-12-23 14:33 ET",
+"throttled": 1119,
 "top_boards": 404,
-"top_ok": 360,
-"tracked_intern_postings": 35330
+"top_ok": 368,
+"tracked_intern_postings": 35335
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7847,7 +7847,7 @@
 "cfs energy|commercialization fusion technology": 1798048080,
 "cgi|developer program software": 1797049694,
 "chanel|january merchandising start visual": 1796053909,
-"chanel|merchandising visual": 1796831534,
+"chanel|merchandising visual": 1798054423,
 "chanel|vm": 1796028939,
 "chaos industries|engineer hardware systems": 1796898152,
 "chaosindustries|engineer hardware systems": 1796867566,
@@ -9773,6 +9773,7 @@
 "jbt marel|samen sterk": 1797238676,
 "jbtm|controls engineering software": 1796767804,
 "jcc greater boston|advocate camp children counselor disabilities jcc sports w": 1796859488,
+"jcc greater boston|advocate camp children counselor disabilities kaleidoscope w": 1798054423,
 "jci|compressor design engineer": 1797400163,
 "jci|engineering software": 1796923526,
 "jea|information security": 1797529266,
@@ -13895,5 +13896,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1999
+"sweep_n": 2000
 }
