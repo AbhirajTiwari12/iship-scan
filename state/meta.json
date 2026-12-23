@@ -5926,7 +5926,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
 "ashby:context": 60,
 "ashby:corvus-robotics": 22,
-"ashby:cursor": 330,
+"ashby:cursor": 333,
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
 "ashby:limble": 81,
@@ -6257,7 +6257,7 @@
 "workday:itw|wd5|external": 6,
 "workday:kansashealthsystem|wd1|careers": 3,
 "workday:kbr|wd5|KBR_Careers": 6,
-"workday:lendingclub|wd1|external": 36,
+"workday:lendingclub|wd1|external": 37,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 38,
@@ -6297,24 +6297,24 @@
 "last_digest": 1797985810,
 "last_run": {
 "boards": 865,
-"duration_s": 199.0,
+"duration_s": 204.1,
 "errors": {
-"0": 37,
+"0": 42,
 "404": 1,
-"429": 285
+"429": 276
 },
-"excluded_citizen_only": 0,
-"failed": 323,
-"immediate": 0,
-"interns": 2932,
-"jobs": 55084,
-"new_alerts": 0,
-"ok": 542,
-"ran_at": "2026-12-22 21:09 ET",
-"throttled": 322,
+"excluded_citizen_only": 1,
+"failed": 319,
+"immediate": 1,
+"interns": 2930,
+"jobs": 55064,
+"new_alerts": 1,
+"ok": 546,
+"ran_at": "2026-12-22 21:23 ET",
+"throttled": 318,
 "top_boards": 403,
-"top_ok": 358,
-"tracked_intern_postings": 34818
+"top_ok": 371,
+"tracked_intern_postings": 34825
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10177,7 +10177,7 @@
 "lockheed martin|engineer simulation software": 1796923927,
 "lockheed martin|engineer software": 1796784083,
 "lockheed martin|engineer systems": 1796122194,
-"lockheed martin|engineering": 1796168322,
+"lockheed martin|engineering": 1797992627,
 "lockheed martin|engineering flight test": 1797361687,
 "lockheed martin|engineering hardware": 1796715815,
 "lockheed martin|engineering manufacturing": 1796784083,
@@ -12891,6 +12891,7 @@
 "teradyne|agoura analog asic ca design hills mixed signal teradyne": 1797557544,
 "teradyne|agoura analog ca circuit design engineering hills mixed signal teradyne": 1796442129,
 "teradyne|agoura analog ca circuit design hills teradyne": 1796442129,
+"teradyne|agoura ca engineering hardware hills teradyne": 1797992627,
 "teradyne|agoura ca engineering hardware hills teradyne verification": 1797557544,
 "teradyne|costa engineer hardware rica teradyne": 1797909522,
 "teradyne|design digital engineering ma north reading teradyne": 1797076375,
@@ -13742,5 +13743,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1928
+"sweep_n": 1929
 }
