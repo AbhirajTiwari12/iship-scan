@@ -5927,7 +5927,7 @@
 "ashby:context": 60,
 "ashby:corvus-robotics": 22,
 "ashby:cursor": 341,
-"ashby:dittoai": 24,
+"ashby:dittoai": 25,
 "ashby:lendable": 66,
 "ashby:limble": 81,
 "ashby:oligo": 31,
@@ -6288,24 +6288,25 @@
 "fails_v": 2,
 "last_digest": 1798048832,
 "last_run": {
-"boards": 870,
-"duration_s": 199.7,
+"boards": 4723,
+"duration_s": 397.3,
 "errors": {
-"0": 47,
-"429": 282
+"0": 43,
+"404": 1,
+"429": 892
 },
 "excluded_citizen_only": 0,
-"failed": 329,
+"failed": 936,
 "immediate": 0,
-"interns": 3002,
-"jobs": 55021,
-"new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-23 13:13 ET",
-"throttled": 329,
+"interns": 7153,
+"jobs": 180107,
+"new_alerts": 2,
+"ok": 3787,
+"ran_at": "2026-12-23 13:17 ET",
+"throttled": 935,
 "top_boards": 405,
-"top_ok": 361,
-"tracked_intern_postings": 35145
+"top_ok": 367,
+"tracked_intern_postings": 35150
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10934,6 +10935,7 @@
 "nexteer|cybersecurity engineer functional safety systems": 1796867566,
 "nexthink|current experience freshgrads only or reception students workplace": 1796821773,
 "nexus engineering|controls engineer instrumentation or": 1796652451,
+"nha|analytics data": 1798049863,
 "nidec|electrical engineering": 1797345546,
 "nidec|engineer test": 1796319553,
 "nidec|engineering": 1798043408,
@@ -12189,6 +12191,7 @@
 "samsung research internship|6g ai algorithm communication design wireless": 1796165748,
 "samsung research internship|acceleration incubation tech": 1797451786,
 "samsung research internship|agent ai engineer ml research security": 1796780545,
+"samsung research internship|agentic browser engineer research": 1798049863,
 "samsung research internship|ai connectivity incubation research wireless": 1796849058,
 "samsung research internship|ai research wireless": 1796258097,
 "samsung research internship|asr interpretability research speech": 1797453227,
@@ -13820,5 +13823,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1994
+"sweep_n": 1995
 }
