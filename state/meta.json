@@ -6288,24 +6288,24 @@
 "fails_v": 2,
 "last_digest": 1798043408,
 "last_run": {
-"boards": 4913,
-"duration_s": 665.7,
+"boards": 4716,
+"duration_s": 399.6,
 "errors": {
-"0": 1090,
-"429": 380
+"0": 49,
+"429": 861
 },
 "excluded_citizen_only": 0,
-"failed": 1470,
-"immediate": 0,
-"interns": 6756,
-"jobs": 165112,
-"new_alerts": 0,
-"ok": 3443,
-"ran_at": "2026-12-23 11:40 ET",
-"throttled": 1470,
+"failed": 910,
+"immediate": 3,
+"interns": 7086,
+"jobs": 180343,
+"new_alerts": 7,
+"ok": 3806,
+"ran_at": "2026-12-23 11:51 ET",
+"throttled": 910,
 "top_boards": 405,
-"top_ok": 377,
-"tracked_intern_postings": 35065
+"top_ok": 357,
+"tracked_intern_postings": 35084
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6456,6 +6456,7 @@
 "aerospace|analysis architectures communication engineering modeling undergraduate": 1796331405,
 "aerospace|architecture graduate performance tracking": 1797984632,
 "aerospace|architectures computer cyber data datacentric department division engineering information platforms science systems": 1796783606,
+"aerospace|awareness domain space undergraduate": 1798044702,
 "aerospace|cloud engineer grad reliability site solutions": 1796662982,
 "aerospace|cloud engineer reliability site solutions undergrad": 1796296711,
 "aerospace|communications network space systems undergrad": 1797038337,
@@ -8060,6 +8061,7 @@
 "colpipe|cyber": 1796963518,
 "commence|analyst data health": 1796202102,
 "commerce bank|data science": 1796243530,
+"commonwealth fusion systems|commercialization fusion technology": 1798044702,
 "commonwealth of massachusetts|ai data engineer gis": 1797295031,
 "commonwealth of massachusetts|ai engineering": 1797295031,
 "commonwealth of massachusetts|analyst application business developer it": 1797295031,
@@ -8257,6 +8259,7 @@
 "cvshealth|analytics consulting corporate services undergraduate": 1796202102,
 "cybernetic labs|engineer software": 1796076870,
 "cybertrust|analyst cybertrust soc": 1796202102,
+"cylndr studios|cylndr developer jr studios": 1798044702,
 "cylndr studios|developer junior": 1797982331,
 "daikin applied|introduction new technology": 1796145976,
 "daimler truck|analyst business technical": 1797027276,
@@ -12910,7 +12913,10 @@
 "tarte cosmetics|design digital": 1797621647,
 "tarte cosmetics|development product": 1798041895,
 "tarte cosmetics|events": 1798040769,
+"tarte cosmetics|merchandising visual": 1798044702,
 "tarte cosmetics|packaging": 1798041895,
+"tarte cosmetics|quality": 1798044702,
+"tarte cosmetics|regulatory": 1798044702,
 "tc energy|gas operations": 1796148187,
 "td synnex|ai pioneer": 1797969977,
 "td synnex|ai pioneer program": 1797974320,
@@ -13454,6 +13460,7 @@
 "viavi solutions|engineer software": 1796772828,
 "viavi solutions|engineering level ms": 1797278357,
 "viavi solutions|engineering mechanical": 1797673149,
+"viavi solutions|engineering software": 1798044702,
 "viavisolutions|engineer full software time": 1796755377,
 "viavisolutions|engineering level ms": 1797350420,
 "viavi|engineer full software time": 1796772301,
@@ -13787,5 +13794,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1988
+"sweep_n": 1989
 }
