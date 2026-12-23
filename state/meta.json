@@ -5951,7 +5951,7 @@
 "greenhouse:omnicomhealth": 11,
 "greenhouse:qgenda": 61,
 "greenhouse:shein": 91,
-"greenhouse:speechmatics": 31,
+"greenhouse:speechmatics": 32,
 "greenhouse:udemy": 326,
 "greenhouse:unlimitedtechnology": 10,
 "greenhouse:xai": 344,
@@ -6290,23 +6290,23 @@
 "last_digest": 1798065334,
 "last_run": {
 "boards": 869,
-"duration_s": 188.2,
+"duration_s": 203.8,
 "errors": {
-"0": 51,
-"429": 291
+"0": 57,
+"429": 273
 },
 "excluded_citizen_only": 0,
-"failed": 342,
+"failed": 330,
 "immediate": 0,
-"interns": 3172,
-"jobs": 54686,
-"new_alerts": 0,
-"ok": 527,
-"ran_at": "2026-12-23 18:02 ET",
-"throttled": 342,
+"interns": 3190,
+"jobs": 55101,
+"new_alerts": 1,
+"ok": 539,
+"ran_at": "2026-12-23 18:15 ET",
+"throttled": 330,
 "top_boards": 404,
-"top_ok": 357,
-"tracked_intern_postings": 35468
+"top_ok": 355,
+"tracked_intern_postings": 35472
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8609,6 +8609,7 @@
 "eversource|artificial intelligence it security": 1796305108,
 "evolv technologies|27 ai edge engineer ml model optimization": 1798065712,
 "evolv technologies|27 end engineering front software": 1797633526,
+"evolv technologies|ai edge engineer ml model optimization": 1798067757,
 "evolv technologies|end engineering front software": 1797634357,
 "evolve technology|27 ai edge engineer ml model optimization": 1798065334,
 "evolve technology|27 demand generation": 1797371650,
@@ -13940,5 +13941,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2014
+"sweep_n": 2015
 }

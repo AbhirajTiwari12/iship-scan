@@ -80520,5 +80520,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:bbe9791b-49ce-4fcd-8c74-41cdf0e2e19e",
 "_ts": 1798065913
+},
+{
+"role_title": "ML Engineer Intern, Edge AI & Model Optimization",
+"company": "Evolv Technologies",
+"posted_at": "2026-12-22 19:00 ET",
+"link": "https://go.vansh.nyc/28B",
+"detected_at": "2026-12-23 18:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Waltham, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:762d27ec-7433-4fe3-966a-e14b6a829767",
+"_ts": 1798067757
 }
 ]
