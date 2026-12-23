@@ -5939,8 +5939,8 @@
 "greenhouse:amca": 66,
 "greenhouse:apolloio": 87,
 "greenhouse:auctane": 79,
-"greenhouse:breezecash": 15,
-"greenhouse:cribl": 68,
+"greenhouse:breezecash": 16,
+"greenhouse:cribl": 69,
 "greenhouse:defenseunicorns": 19,
 "greenhouse:drivewealth": 54,
 "greenhouse:hankooktireamericacorp": 76,
@@ -5951,7 +5951,7 @@
 "greenhouse:qgenda": 61,
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 31,
-"greenhouse:udemy": 315,
+"greenhouse:udemy": 316,
 "greenhouse:unlimitedtechnology": 6,
 "greenhouse:xai": 332,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6294,25 +6294,25 @@
 "fails_v": 2,
 "last_digest": 1797994908,
 "last_run": {
-"boards": 869,
-"duration_s": 196.9,
+"boards": 4721,
+"duration_s": 434.3,
 "errors": {
-"0": 45,
-"404": 1,
-"429": 287
+"0": 24,
+"404": 3,
+"429": 842
 },
-"excluded_citizen_only": 0,
-"failed": 333,
+"excluded_citizen_only": 1,
+"failed": 869,
 "immediate": 0,
-"interns": 2834,
-"jobs": 54769,
+"interns": 7169,
+"jobs": 182207,
 "new_alerts": 0,
-"ok": 536,
-"ran_at": "2026-12-22 23:07 ET",
-"throttled": 332,
+"ok": 3852,
+"ran_at": "2026-12-22 23:11 ET",
+"throttled": 866,
 "top_boards": 403,
-"top_ok": 364,
-"tracked_intern_postings": 34843
+"top_ok": 384,
+"tracked_intern_postings": 34844
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8984,6 +8984,7 @@
 "general dynamics information technology|development gdit program software": 1796937168,
 "general dynamics information technology|development software": 1796312451,
 "general dynamics information technology|enterprise gdit it program": 1796161077,
+"general dynamics information technology|seasonal technical": 1797999091,
 "general dynamics information technology|security technical": 1796447571,
 "general dynamics information technology|technical": 1797366871,
 "general dynamics mission systems|analytics data engineering": 1796267502,
@@ -13744,5 +13745,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1936
+"sweep_n": 1937
 }
