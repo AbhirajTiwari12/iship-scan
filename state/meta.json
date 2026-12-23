@@ -6290,23 +6290,23 @@
 "last_digest": 1798059607,
 "last_run": {
 "boards": 870,
-"duration_s": 204.6,
+"duration_s": 210.8,
 "errors": {
-"0": 270,
-"429": 89
+"0": 288,
+"429": 72
 },
-"excluded_citizen_only": 1,
-"failed": 359,
-"immediate": 0,
-"interns": 2065,
-"jobs": 52231,
-"new_alerts": 0,
-"ok": 511,
-"ran_at": "2026-12-23 16:17 ET",
-"throttled": 359,
+"excluded_citizen_only": 0,
+"failed": 360,
+"immediate": 1,
+"interns": 2017,
+"jobs": 52172,
+"new_alerts": 1,
+"ok": 510,
+"ran_at": "2026-12-23 16:24 ET",
+"throttled": 360,
 "top_boards": 404,
-"top_ok": 378,
-"tracked_intern_postings": 35415
+"top_ok": 380,
+"tracked_intern_postings": 35417
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6979,6 +6979,7 @@
 "asml|computing engineer high performance": 1796926177,
 "asml|connectivity design development electrical electronics engineering": 1796398971,
 "asml|contamination control engineer production": 1797550615,
+"asml|coordinator lifecycle management product project": 1798061058,
 "asml|cs duv engineer field service": 1797222686,
 "asml|cs euv sustaining": 1797282713,
 "asml|cs uir": 1796771901,
