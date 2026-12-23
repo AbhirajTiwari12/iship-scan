@@ -6289,24 +6289,24 @@
 "fails_v": 2,
 "last_digest": 1798059607,
 "last_run": {
-"boards": 4719,
-"duration_s": 380.8,
+"boards": 4917,
+"duration_s": 493.2,
 "errors": {
-"0": 34,
-"429": 889
+"0": 45,
+"429": 1095
 },
 "excluded_citizen_only": 0,
-"failed": 923,
+"failed": 1140,
 "immediate": 0,
-"interns": 7358,
-"jobs": 180835,
+"interns": 7319,
+"jobs": 179415,
 "new_alerts": 2,
-"ok": 3796,
-"ran_at": "2026-12-23 17:07 ET",
-"throttled": 923,
+"ok": 3777,
+"ran_at": "2026-12-23 17:27 ET",
+"throttled": 1140,
 "top_boards": 405,
-"top_ok": 368,
-"tracked_intern_postings": 35454
+"top_ok": 358,
+"tracked_intern_postings": 35456
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8998,6 +8998,7 @@
 "genentech|development dry lab laboratory or pharma technical wet": 1797547916,
 "genentech|development engineering focus manufacturing pharma program technical": 1797971296,
 "genentech|development engineering focus manufacturing pharma technical": 1797547916,
+"genentech|development microbiology pharma pmv program purification technical virology": 1798064821,
 "genentech|development microbiology pharma pmv purification technical virology": 1796846200,
 "genentech|development pharma pilot plant technical": 1797544977,
 "genentech|development pharmacodynamics pharmacokinetics sciences tpkpd translational": 1797289223,
@@ -13812,7 +13813,7 @@
 "wsp|electrical engineering substation": 1796932740,
 "wsp|engineering geotechnical": 1796660044,
 "wsp|engineering line transmission": 1797521482,
-"wsp|engineering mechanical": 1797887329,
+"wsp|engineering mechanical": 1798064821,
 "wsp|engineering resources water": 1797373398,
 "wsp|engineering structural": 1797373398,
 "wsp|engineering substation": 1797519692,
@@ -13934,5 +13935,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2011
+"sweep_n": 2012
 }
