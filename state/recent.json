@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Construction Intern – AECOM Hunt",
-"company": "AECOM",
-"posted_at": "2026-12-09 08:13 ET",
-"link": "https://jobs.smartrecruiters.com/AECOM2/744000166223546",
-"detected_at": "2026-12-09 08:14 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "General",
-"location": "Frisco, TX, US",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 71,
-"source": "smartrecruiters",
-"id": "sr:AECOM2:744000166223546",
-"_ts": 1796822075
-},
-{
 "role_title": "Software Developer Intern",
 "company": "Leidos",
 "posted_at": "2026-12-07",
@@ -81185,5 +81166,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:bs.com/external_career_site/job/USA-VA-Falls-Church/Technical-Intern--Seasonal-_RQ230257-3",
 "_ts": 1798028756
+},
+{
+"role_title": "Applied AI Engineer-Intern",
+"company": "QuEra Computing",
+"posted_at": "2026-12-23 08:17 ET",
+"link": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5519208008",
+"detected_at": "2026-12-23 08:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Boston, MA, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "greenhouse",
+"id": "gh:queracomputinginc:5519208008",
+"_ts": 1798031850
 }
 ]

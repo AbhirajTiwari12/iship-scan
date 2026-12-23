@@ -6254,7 +6254,7 @@
 "workday:lendingclub|wd1|external": 37,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 38,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 39,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:mtb|wd5|Campus": 6,
@@ -6288,24 +6288,25 @@
 "fails_v": 2,
 "last_digest": 1798027222,
 "last_run": {
-"boards": 871,
-"duration_s": 190.2,
+"boards": 4720,
+"duration_s": 410.1,
 "errors": {
-"0": 58,
-"429": 287
+"0": 40,
+"403": 1,
+"429": 863
 },
 "excluded_citizen_only": 0,
-"failed": 345,
+"failed": 904,
 "immediate": 0,
-"interns": 2928,
-"jobs": 54429,
-"new_alerts": 0,
-"ok": 526,
-"ran_at": "2026-12-23 08:14 ET",
-"throttled": 345,
+"interns": 7027,
+"jobs": 180223,
+"new_alerts": 1,
+"ok": 3816,
+"ran_at": "2026-12-23 08:17 ET",
+"throttled": 903,
 "top_boards": 405,
-"top_ok": 355,
-"tracked_intern_postings": 34960
+"top_ok": 364,
+"tracked_intern_postings": 34961
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11561,6 +11562,7 @@
 "quality technology services|devops engineering software": 1796305108,
 "quantum space|engineering": 1797570230,
 "quantum space|engineering mechanical": 1797439727,
+"quera computing|ai applied engineer": 1798031850,
 "quest analytics|data engineer": 1797262665,
 "quest diagnostics|student": 1797968547,
 "quickenloans|application developer marketing": 1797581440,
@@ -13754,5 +13756,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1974
+"sweep_n": 1975
 }
