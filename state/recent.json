@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Technical Analyst Intern",
-"company": "Workday",
-"posted_at": "2026-12-09 02:10 ET (first seen)",
-"link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Technical-Analyst-Intern_JR-0111918",
-"detected_at": "2026-12-09 02:10 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "SWE",
-"location": "USA, CA, Pleasanton",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:workday:Workday_Early_Career:JR-0111918",
-"_ts": 1796800237
-},
-{
-"role_title": "Functional Analyst Intern",
-"company": "Workday",
-"posted_at": "2026-12-09 02:10 ET (first seen)",
-"link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/Functional-Analyst-Intern_JR-0111919",
-"detected_at": "2026-12-09 02:10 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "General",
-"location": "USA, CA, Pleasanton",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 82,
-"source": "workday",
-"id": "wd:workday:Workday_Early_Career:JR-0111919",
-"_ts": 1796800237
-},
-{
 "role_title": "Test Integration Engineer Intern",
 "company": "Acquired Data Solutions",
 "posted_at": "2026-12-09 02:22 ET",
@@ -81603,5 +81565,24 @@
 "source": "workday",
 "id": "wd:my7elevenhr:Careers:Las Vegas, NV",
 "_ts": 1798009299
+},
+{
+"role_title": "Internship Boskalis Academy",
+"company": "Boskalis",
+"posted_at": "2026-12-23 02:23 ET",
+"link": "https://jobs.smartrecruiters.com/Boskalis/744000168686229",
+"detected_at": "2026-12-23 02:21 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Papendrecht, ZH, NL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:Boskalis:744000168686229",
+"_ts": 1798010468
 }
 ]

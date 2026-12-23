@@ -5938,7 +5938,7 @@
 "greenhouse:adelphirealworld": 11,
 "greenhouse:amca": 70,
 "greenhouse:apolloio": 87,
-"greenhouse:auctane": 80,
+"greenhouse:auctane": 81,
 "greenhouse:breezecash": 18,
 "greenhouse:cribl": 71,
 "greenhouse:defenseunicorns": 19,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1797994908,
 "last_run": {
-"boards": 4729,
-"duration_s": 389.7,
+"boards": 4926,
+"duration_s": 675.9,
 "errors": {
-"0": 32,
+"0": 50,
 "404": 1,
-"429": 865
+"429": 1135
 },
-"excluded_citizen_only": 0,
-"failed": 898,
-"immediate": 1,
-"interns": 6989,
-"jobs": 180955,
-"new_alerts": 2,
-"ok": 3831,
-"ran_at": "2026-12-23 02:01 ET",
-"throttled": 897,
+"excluded_citizen_only": 1,
+"failed": 1186,
+"immediate": 0,
+"interns": 6938,
+"jobs": 173657,
+"new_alerts": 1,
+"ok": 3740,
+"ran_at": "2026-12-23 02:21 ET",
+"throttled": 1185,
 "top_boards": 404,
-"top_ok": 385,
-"tracked_intern_postings": 34877
+"top_ok": 372,
+"tracked_intern_postings": 34881
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7475,6 +7475,7 @@
 "bose|audio learning machine research": 1797000433,
 "bose|copywriter": 1796305108,
 "bose|data genai nlp science": 1796202818,
+"boskalis|academy boskalis": 1798010468,
 "boston dynamics|actuation engineer mechanical": 1796927184,
 "boston dynamics|ai atlas logistics ml robotics software team": 1797610104,
 "boston dynamics|ai logistics ml robotics software stretch team": 1797610714,
@@ -11016,6 +11017,7 @@
 "northrop grumman|ca engineer hills mechanical woodland": 1797414104,
 "northrop grumman|chantilly engineer software va": 1797000433,
 "northrop grumman|charlottesville engineer environmental health safety va": 1796143742,
+"northrop grumman|charlottesville engineering systems va": 1798010468,
 "northrop grumman|computer systems": 1796049988,
 "northrop grumman|control dulles guidance navigation va": 1796775881,
 "northrop grumman|critical development skills": 1796059864,
@@ -13745,5 +13747,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1949
+"sweep_n": 1950
 }
