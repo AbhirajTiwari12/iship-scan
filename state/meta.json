@@ -6289,24 +6289,24 @@
 "fails_v": 2,
 "last_digest": 1798065334,
 "last_run": {
-"boards": 4719,
-"duration_s": 372.4,
+"boards": 872,
+"duration_s": 197.5,
 "errors": {
-"0": 42,
-"429": 876
+"0": 38,
+"429": 283
 },
 "excluded_citizen_only": 0,
-"failed": 918,
-"immediate": 1,
-"interns": 7326,
-"jobs": 180549,
-"new_alerts": 2,
-"ok": 3801,
-"ran_at": "2026-12-23 17:35 ET",
-"throttled": 918,
+"failed": 321,
+"immediate": 0,
+"interns": 3187,
+"jobs": 55471,
+"new_alerts": 1,
+"ok": 551,
+"ran_at": "2026-12-23 17:41 ET",
+"throttled": 321,
 "top_boards": 405,
-"top_ok": 362,
-"tracked_intern_postings": 35459
+"top_ok": 368,
+"tracked_intern_postings": 35460
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8607,6 +8607,7 @@
 "eversource energy|gis ma western": 1796764459,
 "eversource energy|interns planning system transmission": 1796830711,
 "eversource|artificial intelligence it security": 1796305108,
+"evolv technologies|27 ai edge engineer ml model optimization": 1798065712,
 "evolv technologies|27 end engineering front software": 1797633526,
 "evolv technologies|end engineering front software": 1797634357,
 "evolve technology|27 ai edge engineer ml model optimization": 1798065334,
