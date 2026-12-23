@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern",
-"company": "Morgan Stanley",
-"posted_at": "2026-12-09 15:49 ET (first seen)",
-"link": "https://ms.wd5.myworkdayjobs.com/private/job/Greenville-South-Carolina-United-States-of-America/Intern_JR047561",
-"detected_at": "2026-12-09 15:49 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "General",
-"location": "Greenville, South Carolina, United States of America",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 87,
-"source": "workday",
-"id": "wd:ms:private:JR047561",
-"_ts": 1796849368
-},
-{
 "role_title": "Contract Operations Summer Intern",
 "company": "AstraZeneca",
 "posted_at": "2026-12-09 15:53 ET (first seen)",
@@ -80900,5 +80881,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:s.com/delta_dental_of_michigan/job/Okemos-MI/Internship---Application-Development_JR101586",
 "_ts": 1798058827
+},
+{
+"role_title": "Linear Photonics Software Engineering Intern",
+"company": "MACOM",
+"posted_at": "2026-12-21 18:18 ET",
+"link": "https://go.vansh.nyc/28r",
+"detected_at": "2026-12-23 15:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "SWE",
+"location": "Hamilton Township, NJ",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "feed:vansh",
+"id": "fd:vansh:d30bfba5-e89e-43a2-b22b-f66395dea295",
+"_ts": 1798059045
 }
 ]
