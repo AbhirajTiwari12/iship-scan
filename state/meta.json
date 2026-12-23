@@ -6289,25 +6289,24 @@
 "fails_v": 2,
 "last_digest": 1798059607,
 "last_run": {
-"boards": 4719,
-"duration_s": 354.9,
+"boards": 870,
+"duration_s": 206.4,
 "errors": {
-"0": 36,
-"404": 1,
-"429": 877
+"0": 50,
+"429": 287
 },
 "excluded_citizen_only": 0,
-"failed": 914,
-"immediate": 0,
-"interns": 7328,
-"jobs": 181041,
+"failed": 337,
+"immediate": 1,
+"interns": 3163,
+"jobs": 54862,
 "new_alerts": 1,
-"ok": 3805,
-"ran_at": "2026-12-23 16:37 ET",
-"throttled": 913,
+"ok": 533,
+"ran_at": "2026-12-23 16:50 ET",
+"throttled": 337,
 "top_boards": 404,
-"top_ok": 366,
-"tracked_intern_postings": 35434
+"top_ok": 362,
+"tracked_intern_postings": 35446
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6431,6 +6430,7 @@
 "aecom|civil engineering": 1797020741,
 "aecom|civil engineering ii": 1796315922,
 "aecom|civil engineering remediation": 1796238325,
+"aecom|civil engineering transportation": 1798062616,
 "aecom|consulting services": 1796228343,
 "aecom|dam engineer safety structural": 1796919368,
 "aecom|dam engineering safety": 1796930869,
