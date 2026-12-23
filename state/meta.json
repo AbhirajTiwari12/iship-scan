@@ -6294,24 +6294,24 @@
 "fails_v": 2,
 "last_digest": 1797994908,
 "last_run": {
-"boards": 4711,
-"duration_s": 301.9,
+"boards": 866,
+"duration_s": 206.1,
 "errors": {
-"0": 42,
-"429": 890
+"0": 51,
+"429": 287
 },
 "excluded_citizen_only": 0,
-"failed": 932,
-"immediate": 1,
-"interns": 6984,
-"jobs": 179813,
+"failed": 338,
+"immediate": 0,
+"interns": 2879,
+"jobs": 54459,
 "new_alerts": 1,
-"ok": 3779,
-"ran_at": "2026-12-22 22:11 ET",
-"throttled": 932,
+"ok": 528,
+"ran_at": "2026-12-22 22:38 ET",
+"throttled": 338,
 "top_boards": 402,
-"top_ok": 356,
-"tracked_intern_postings": 34840
+"top_ok": 358,
+"tracked_intern_postings": 34843
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6504,6 +6504,7 @@
 "aerovironment|engineering learning machine": 1797974320,
 "aerovironment|engineering mechanical": 1797267850,
 "aerovironment|engineering mechanical titan": 1796240011,
+"aerovironment|engineering product test": 1797997093,
 "aerovironment|engineering robotics software underwater": 1797972314,
 "aerovironment|engineering software": 1797974320,
 "aerovironment|engineering space systems technologies": 1797965468,
@@ -13742,5 +13743,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1933
+"sweep_n": 1934
 }
