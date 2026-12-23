@@ -5947,7 +5947,7 @@
 "greenhouse:interwellhealth": 18,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 64,
-"greenhouse:omnicomhealth": 8,
+"greenhouse:omnicomhealth": 10,
 "greenhouse:qgenda": 61,
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 31,
@@ -6218,7 +6218,7 @@
 "lever:3pillarglobal": 57,
 "lever:gravie": 58,
 "lever:zushealth": 41,
-"rippling:duku-ai": 57,
+"rippling:duku-ai": 59,
 "workable:coldquanta": 29,
 "workable:twgai": 72,
 "workday:23andme|wd5|23": 8,
@@ -6290,24 +6290,24 @@
 "last_digest": 1797994908,
 "last_run": {
 "boards": 4918,
-"duration_s": 518.9,
+"duration_s": 528.6,
 "errors": {
-"0": 36,
+"0": 37,
 "404": 2,
-"429": 1057
+"429": 1059
 },
 "excluded_citizen_only": 0,
-"failed": 1095,
+"failed": 1098,
 "immediate": 0,
-"interns": 7070,
-"jobs": 180503,
+"interns": 6974,
+"jobs": 179336,
 "new_alerts": 0,
-"ok": 3823,
-"ran_at": "2026-12-23 03:20 ET",
-"throttled": 1093,
+"ok": 3820,
+"ran_at": "2026-12-23 03:49 ET",
+"throttled": 1096,
 "top_boards": 405,
 "top_ok": 367,
-"tracked_intern_postings": 34898
+"tracked_intern_postings": 34908
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13747,5 +13747,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1954
+"sweep_n": 1956
 }
