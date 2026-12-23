@@ -5922,7 +5922,7 @@
 "fails": {
 "ashby:ai-bio": 17,
 "ashby:apiphany": 10,
-"ashby:bridger": 25,
+"ashby:bridger": 26,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
 "ashby:context": 60,
 "ashby:corvus-robotics": 22,
@@ -5931,7 +5931,7 @@
 "ashby:lendable": 62,
 "ashby:limble": 81,
 "ashby:oligo": 27,
-"ashby:parabola-io": 61,
+"ashby:parabola-io": 62,
 "ashby:the-robotics-company": 84,
 "greenhouse:60decibelsinc": 38,
 "greenhouse:abnormalsecurity": 76,
@@ -5945,14 +5945,14 @@
 "greenhouse:drivewealth": 54,
 "greenhouse:hankooktireamericacorp": 76,
 "greenhouse:interwellhealth": 18,
-"greenhouse:layerzerolabs": 28,
+"greenhouse:layerzerolabs": 29,
 "greenhouse:lucidbots": 64,
 "greenhouse:omnicomhealth": 11,
 "greenhouse:qgenda": 61,
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 31,
 "greenhouse:udemy": 326,
-"greenhouse:unlimitedtechnology": 9,
+"greenhouse:unlimitedtechnology": 10,
 "greenhouse:xai": 332,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6234,7 +6234,6 @@
 "workday:draftkings|wd1|Employee_Referral_Portal": 6,
 "workday:ecolab|wd1|ecolab_external": 6,
 "workday:fanniemae|wd1|FannieMaeCareers": 6,
-"workday:fticonsulting|wd108|FTIConsultingCareersPrivate": 6,
 "workday:gapinc|wd1|GAPINC": 6,
 "workday:geico|wd1|External": 6,
 "workday:gensler|wd1|genslercareers": 6,
@@ -6289,24 +6288,24 @@
 "fails_v": 2,
 "last_digest": 1797994908,
 "last_run": {
-"boards": 869,
-"duration_s": 185.8,
+"boards": 872,
+"duration_s": 201.3,
 "errors": {
 "0": 42,
-"429": 286
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 328,
+"failed": 311,
 "immediate": 0,
-"interns": 2920,
-"jobs": 55028,
-"new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-23 04:53 ET",
-"throttled": 328,
+"interns": 3065,
+"jobs": 55642,
+"new_alerts": 2,
+"ok": 561,
+"ran_at": "2026-12-23 05:02 ET",
+"throttled": 311,
 "top_boards": 405,
-"top_ok": 368,
-"tracked_intern_postings": 34916
+"top_ok": 373,
+"tracked_intern_postings": 34924
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6491,6 +6490,7 @@
 "aerovironment|ai analytics data generative": 1796693761,
 "aerovironment|analytics data genai": 1796739936,
 "aerovironment|assurance engineering quality software": 1796938595,
+"aerovironment|autonomy engineering gnc": 1798020173,
 "aerovironment|autonomy engineering robotics": 1797974320,
 "aerovironment|business dbt digital infrastructure technology": 1797965468,
 "aerovironment|electrical engineering": 1797377742,
@@ -6499,6 +6499,7 @@
 "aerovironment|engineering learning machine": 1797974320,
 "aerovironment|engineering mechanical": 1797267850,
 "aerovironment|engineering mechanical titan": 1796240011,
+"aerovironment|engineering product": 1798020173,
 "aerovironment|engineering product test": 1797997093,
 "aerovironment|engineering robotics software underwater": 1797972314,
 "aerovironment|engineering software": 1797974320,
@@ -13746,5 +13747,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1960
+"sweep_n": 1961
 }

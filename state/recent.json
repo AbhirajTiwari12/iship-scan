@@ -81375,5 +81375,43 @@
 "source": "workday",
 "id": "wd:tencent:Tencent_Careers:R108545",
 "_ts": 1798013823
+},
+{
+"role_title": "GNC / Autonomy Engineering Intern",
+"company": "AeroVironment",
+"posted_at": "2026-12-22",
+"link": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/GNC---Autonomy-Engineering-Intern_9222?utm_source=zapply",
+"detected_at": "2026-12-23 05:02 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Simi Valley, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:/avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/GNC---Autonomy-Engineering-Intern_9222",
+"_ts": 1798020173
+},
+{
+"role_title": "Product Engineering Intern",
+"company": "AeroVironment",
+"posted_at": "2026-12-22",
+"link": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815?utm_source=zapply",
+"detected_at": "2026-12-23 05:02 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Simi Valley, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:https://avav.wd1.myworkdayjobs.com/AVAV/job/Simi-Valley-CA/Product-Engineering-Intern_8815",
+"_ts": 1798020173
 }
 ]
