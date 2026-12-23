@@ -81204,5 +81204,43 @@
 "source": "workday",
 "id": "wd:ag:Airbus:JR10456570",
 "_ts": 1798024733
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Capstone Research Corporation",
+"posted_at": "2026-12-22 02:00 ET",
+"link": "https://go.vansh.nyc/283",
+"detected_at": "2026-12-23 07:19 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Colorado Springs, CO",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:04c2f1ba-1d5b-43fa-92df-64f05e6c54bd",
+"_ts": 1798028366
+},
+{
+"role_title": "Software Engineering Intern, Agentic AI Platform",
+"company": "Robert Bosch LLC",
+"posted_at": "2026-12-22 09:01 ET",
+"link": "https://go.vansh.nyc/284",
+"detected_at": "2026-12-23 07:19 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:843d8a83-a9bd-4983-98e7-de9d0bc2125e",
+"_ts": 1798028366
 }
 ]

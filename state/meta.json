@@ -6219,8 +6219,8 @@
 "lever:gravie": 62,
 "lever:zushealth": 41,
 "rippling:duku-ai": 60,
-"workable:coldquanta": 30,
-"workable:twgai": 73,
+"workable:coldquanta": 31,
+"workable:twgai": 74,
 "workday:23andme|wd5|23": 8,
 "workday:ameriprise|wd5|Ameriprise": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -6288,24 +6288,25 @@
 "fails_v": 2,
 "last_digest": 1798027222,
 "last_run": {
-"boards": 872,
-"duration_s": 204.0,
+"boards": 4726,
+"duration_s": 386.5,
 "errors": {
-"0": 253,
-"429": 120
+"0": 32,
+"404": 2,
+"429": 892
 },
-"excluded_citizen_only": 0,
-"failed": 373,
+"excluded_citizen_only": 1,
+"failed": 926,
 "immediate": 0,
-"interns": 2042,
-"jobs": 51758,
-"new_alerts": 0,
-"ok": 499,
-"ran_at": "2026-12-23 07:15 ET",
-"throttled": 373,
+"interns": 7216,
+"jobs": 180848,
+"new_alerts": 2,
+"ok": 3800,
+"ran_at": "2026-12-23 07:19 ET",
+"throttled": 924,
 "top_boards": 405,
-"top_ok": 374,
-"tracked_intern_postings": 34946
+"top_ok": 380,
+"tracked_intern_postings": 34950
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7668,6 +7669,7 @@
 "capital one|associate grads manager program senior students": 1796058348,
 "capital one|current data master s science": 1796047518,
 "capital one|current data phd science": 1796047878,
+"capstone research|engineer software": 1798028366,
 "captech consulting|associate consultant data dec engineering graduating": 1797886539,
 "captech consulting|associate consultant dec experience graduating user": 1797887997,
 "captiveaire systems|sales technical": 1796861099,
@@ -10623,6 +10625,7 @@
 "mission critical|quality": 1796233808,
 "mistral ai|applied scientist": 1797272623,
 "mit lincoln laboratory|09 97 applied group program research space systems": 1797643108,
+"mit lincoln laboratory|11 80 ai applied engineer group student": 1798028366,
 "mitre|analytics data economic research": 1796075264,
 "mitre|cyber engineer operations": 1796022707,
 "mitre|electronics embedded prototype security": 1796064866,
@@ -11835,6 +11838,7 @@
 "robert bosch venture capital|marketing training": 1796380570,
 "robert bosch venture capital|painter": 1796046505,
 "robert bosch venture capital|sales technical": 1796121641,
+"robert bosch|agentic ai engineering platform software": 1798028366,
 "robinhood|affairs external": 1796112416,
 "robinhood|affairs government": 1796112416,
 "robinhood|android engineering software": 1797325160,
@@ -13749,5 +13753,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1970
+"sweep_n": 1971
 }
