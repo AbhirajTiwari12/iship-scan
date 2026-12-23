@@ -81033,5 +81033,24 @@
 "source": "workday",
 "id": "wd:gehc:GEHC_ExternalSite:R4050838",
 "_ts": 1798037883
+},
+{
+"role_title": "Hydrodynamics Engineering Intern",
+"company": "REGENT",
+"posted_at": "2026-12-23 09:52 ET",
+"link": "https://jobs.ashbyhq.com/REGENT/0c5d1546-fe85-400b-9b6e-834f96f89130",
+"detected_at": "2026-12-23 10:08 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "North Kingstown, Rhode Island, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "ashby",
+"id": "ab:regent:0c5d1546-fe85-400b-9b6e-834f96f89130",
+"_ts": 1798038504
 }
 ]
