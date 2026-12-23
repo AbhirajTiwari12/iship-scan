@@ -6288,23 +6288,23 @@
 "fails_v": 2,
 "last_digest": 1798038087,
 "last_run": {
-"boards": 4913,
-"duration_s": 387.1,
+"boards": 869,
+"duration_s": 198.7,
 "errors": {
-"0": 50,
-"429": 1039
+"0": 38,
+"429": 288
 },
 "excluded_citizen_only": 0,
-"failed": 1089,
+"failed": 326,
 "immediate": 0,
-"interns": 7087,
-"jobs": 180663,
-"new_alerts": 6,
-"ok": 3824,
-"ran_at": "2026-12-23 11:04 ET",
-"throttled": 1089,
+"interns": 3000,
+"jobs": 55169,
+"new_alerts": 0,
+"ok": 543,
+"ran_at": "2026-12-23 11:11 ET",
+"throttled": 326,
 "top_boards": 405,
-"top_ok": 351,
+"top_ok": 363,
 "tracked_intern_postings": 35050
 },
 "sigs": {
