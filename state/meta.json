@@ -6289,23 +6289,23 @@
 "last_digest": 1798038087,
 "last_run": {
 "boards": 869,
-"duration_s": 209.5,
+"duration_s": 203.4,
 "errors": {
-"0": 70,
-"429": 295
+"0": 61,
+"429": 281
 },
-"excluded_citizen_only": 0,
-"failed": 365,
-"immediate": 1,
-"interns": 2823,
-"jobs": 53823,
-"new_alerts": 1,
-"ok": 504,
-"ran_at": "2026-12-23 10:26 ET",
-"throttled": 365,
+"excluded_citizen_only": 1,
+"failed": 342,
+"immediate": 0,
+"interns": 2928,
+"jobs": 54416,
+"new_alerts": 0,
+"ok": 527,
+"ran_at": "2026-12-23 10:29 ET",
+"throttled": 342,
 "top_boards": 405,
-"top_ok": 339,
-"tracked_intern_postings": 35015
+"top_ok": 351,
+"tracked_intern_postings": 35017
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6436,6 +6436,7 @@
 "aecom|engineering": 1797541201,
 "aecom|engineering environment": 1797442408,
 "aecom|engineering environment sustainability": 1796906253,
+"aecom|engineering fire protection": 1798039798,
 "aecom|engineering highway": 1796222439,
 "aecom|engineering ii": 1797009331,
 "aecom|engineering mechanical": 1796241567,
