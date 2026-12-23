@@ -6286,27 +6286,26 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798032654,
+"last_digest": 1798038087,
 "last_run": {
-"boards": 871,
-"duration_s": 199.8,
+"boards": 869,
+"duration_s": 213.9,
 "errors": {
-"0": 50,
-"404": 1,
-"429": 262
+"0": 46,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 313,
-"immediate": 1,
-"interns": 2960,
-"jobs": 55529,
-"new_alerts": 1,
-"ok": 558,
-"ran_at": "2026-12-23 09:58 ET",
-"throttled": 312,
-"top_boards": 406,
-"top_ok": 369,
-"tracked_intern_postings": 35004
+"failed": 315,
+"immediate": 0,
+"interns": 2984,
+"jobs": 55214,
+"new_alerts": 0,
+"ok": 554,
+"ran_at": "2026-12-23 10:01 ET",
+"throttled": 315,
+"top_boards": 405,
+"top_ok": 373,
+"tracked_intern_postings": 35005
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
