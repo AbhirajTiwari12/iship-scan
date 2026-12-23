@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Controls Technician Intern",
-"company": "Tranetechnologies",
-"posted_at": "2026-12-09 11:31 ET (first seen)",
-"link": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Mobile-Alabama/Controls-Technician-Intern_JR-19850-1",
-"detected_at": "2026-12-09 11:31 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Embedded/Firmware",
-"location": "Mobile, Alabama",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "workday",
-"id": "wd:tranetechnologies:trane_technologies_careers:JR-19850",
-"_ts": 1796833904
-},
-{
-"role_title": "Continuous Improvement Intern Summer 2027",
-"company": "Howmet Aerospace",
-"posted_at": "2026-12-09",
-"link": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120853",
-"detected_at": "2026-12-09 11:31 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Rochester, NY, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "oracle",
-"id": "or:fa-exty-saasfaprod1:CX_1:120853",
-"_ts": 1796833904
-},
-{
 "role_title": "Operations Research & Simulation Intern",
 "company": "KLA",
 "posted_at": "2026-12-09 11:37 ET (first seen)",
@@ -80672,5 +80634,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:dayjobs.com/nidec/job/North-AmericaUSAMissouriSt-Louis---CCP-MO/Engineering-Co-Op_R0019002",
 "_ts": 1798043408
+},
+{
+"role_title": "Summer 2027 Device / Packaging Lab Intern",
+"company": "AstraZeneca",
+"posted_at": "2026-12-23 11:33 ET (first seen)",
+"link": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Durham---NC/Summer-2027-Device---Packaging-Lab-Intern_R-267255",
+"detected_at": "2026-12-23 11:33 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "US - Durham - NC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:astrazeneca:Careers:R-267255",
+"_ts": 1798043623
 }
 ]

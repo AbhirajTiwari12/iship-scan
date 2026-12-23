@@ -6289,23 +6289,23 @@
 "last_digest": 1798043408,
 "last_run": {
 "boards": 869,
-"duration_s": 210.6,
+"duration_s": 201.3,
 "errors": {
-"0": 40,
-"429": 274
+"0": 42,
+"429": 265
 },
 "excluded_citizen_only": 0,
-"failed": 314,
+"failed": 307,
 "immediate": 0,
-"interns": 2967,
-"jobs": 55442,
-"new_alerts": 2,
-"ok": 555,
-"ran_at": "2026-12-23 11:30 ET",
-"throttled": 314,
+"interns": 3044,
+"jobs": 55672,
+"new_alerts": 1,
+"ok": 562,
+"ran_at": "2026-12-23 11:33 ET",
+"throttled": 307,
 "top_boards": 405,
-"top_ok": 371,
-"tracked_intern_postings": 35060
+"top_ok": 369,
+"tracked_intern_postings": 35061
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7039,6 +7039,7 @@
 "astrazeneca|coppell internships tx undergraduate": 1796405901,
 "astrazeneca|customer engagement": 1797007659,
 "astrazeneca|de internships newark": 1796407709,
+"astrazeneca|device lab packaging": 1798043623,
 "astrazeneca|discovery doctoral level oncology targeted": 1796831328,
 "astrazeneca|discovery oncology targeted undergraduate": 1796759442,
 "astrazeneca|economics evidence health level outcomes phd real research world": 1797619692,
