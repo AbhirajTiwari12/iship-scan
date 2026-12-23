@@ -6288,24 +6288,24 @@
 "fails_v": 2,
 "last_digest": 1798038087,
 "last_run": {
-"boards": 869,
-"duration_s": 198.7,
+"boards": 4716,
+"duration_s": 687.9,
 "errors": {
-"0": 38,
-"429": 288
+"0": 888,
+"429": 415
 },
 "excluded_citizen_only": 0,
-"failed": 326,
+"failed": 1303,
 "immediate": 0,
-"interns": 3000,
-"jobs": 55169,
-"new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-23 11:11 ET",
-"throttled": 326,
+"interns": 6749,
+"jobs": 162465,
+"new_alerts": 1,
+"ok": 3413,
+"ran_at": "2026-12-23 11:15 ET",
+"throttled": 1303,
 "top_boards": 405,
-"top_ok": 363,
-"tracked_intern_postings": 35050
+"top_ok": 391,
+"tracked_intern_postings": 35051
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8475,6 +8475,7 @@
 "energy authority|analytics energy market": 1796202102,
 "enfos|engineer software": 1796152669,
 "engelhart|gas na power research": 1798040203,
+"engelhart|quantitative research": 1798042518,
 "engineering systems|visualization": 1797697773,
 "ensign bickford industries|analytics data": 1797074090,
 "ensign bickford industries|rewards total": 1797266831,
@@ -13782,5 +13783,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1986
+"sweep_n": 1987
 }
