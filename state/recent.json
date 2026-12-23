@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Driver Apprentice-City",
-"company": "FedEx Freight",
-"posted_at": "2026-12-09 00:12 ET (first seen)",
-"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFHSGHarrisburg/Driver-Apprentice-City_RC6881",
-"detected_at": "2026-12-09 00:12 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Embedded/Firmware",
-"location": "FXF-US/USA/FXFHSG/Harrisburg",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "workday",
-"id": "wd:freight:FXF_External_Career_Site:RC6881",
-"_ts": 1796793121
-},
-{
 "role_title": "Data, Modeling, and Analytics Undergraduate Intern",
 "company": "PNC Financial Services",
 "posted_at": "2026-12-08",
@@ -81774,5 +81755,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:ayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731",
 "_ts": 1798002636
+},
+{
+"role_title": "IT Intern",
+"company": "Medical Mutual of Ohio",
+"posted_at": "2026-12-21 19:00 ET",
+"link": "https://go.vansh.nyc/27Z",
+"detected_at": "2026-12-23 00:19 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Cleveland, OH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:7d8824aa-c173-4f50-ac88-47355bfd5cc5",
+"_ts": 1798003193
+},
+{
+"role_title": "Information Security Intern",
+"company": "Kontoor Brands",
+"posted_at": "2026-12-22 19:00 ET",
+"link": "https://go.vansh.nyc/280",
+"detected_at": "2026-12-23 00:19 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Greensboro, NC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:aa19d8e5-0abb-42d1-9a31-4dc66bb72265",
+"_ts": 1798003193
 }
 ]
