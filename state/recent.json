@@ -81223,5 +81223,24 @@
 "source": "oracle",
 "id": "or:hdhl:CX_1:1009457",
 "_ts": 1798034775
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-23 09:13 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Miami-Florida-United-States-of-America/Intern_JR047500",
+"detected_at": "2026-12-23 09:13 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Miami, Florida, United States of America | Palm Harbor, Florida, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR047500",
+"_ts": 1798035196
 }
 ]
