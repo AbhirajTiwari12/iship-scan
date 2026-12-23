@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Co-op, Test Technician",
-"company": "Magna International",
-"posted_at": "2026-12-09 09:44 ET (first seen)",
-"link": "https://magna.wd3.myworkdayjobs.com/Magna/job/Newmarket-Ontario-CA/Co-op--Test-Technician_R00272904",
-"detected_at": "2026-12-09 09:44 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Other Eng",
-"location": "Newmarket, Ontario, CA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 77,
-"source": "workday",
-"id": "wd:magna:Magna:R00272904",
-"_ts": 1796827448
-},
-{
 "role_title": "Supplier Development Intern",
 "company": "Boston Dynamics",
 "posted_at": "2026-12-09 09:51 ET (first seen)",
@@ -81166,5 +81147,24 @@
 "source": "greenhouse",
 "id": "gh:detroitlions:4765447005",
 "_ts": 1798036667
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "SPS Commerce",
+"posted_at": "2026-12-23 09:47 ET (first seen)",
+"link": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1",
+"detected_at": "2026-12-23 09:47 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "US MN Minneapolis Office",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:spscommerce:SPS:R-001689",
+"_ts": 1798037234
 }
 ]

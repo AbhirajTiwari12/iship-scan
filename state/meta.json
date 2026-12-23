@@ -5930,7 +5930,7 @@
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
 "ashby:limble": 81,
-"ashby:oligo": 30,
+"ashby:oligo": 31,
 "ashby:parabola-io": 62,
 "ashby:the-robotics-company": 84,
 "greenhouse:60decibelsinc": 38,
@@ -5953,7 +5953,7 @@
 "greenhouse:speechmatics": 31,
 "greenhouse:udemy": 326,
 "greenhouse:unlimitedtechnology": 10,
-"greenhouse:xai": 341,
+"greenhouse:xai": 342,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6288,25 +6288,25 @@
 "fails_v": 2,
 "last_digest": 1798032654,
 "last_run": {
-"boards": 4917,
-"duration_s": 547.2,
+"boards": 4720,
+"duration_s": 449.8,
 "errors": {
-"0": 25,
+"0": 35,
 "404": 2,
-"429": 1093
+"429": 859
 },
 "excluded_citizen_only": 0,
-"failed": 1120,
+"failed": 896,
 "immediate": 0,
-"interns": 6973,
-"jobs": 178748,
+"interns": 7058,
+"jobs": 180813,
 "new_alerts": 1,
-"ok": 3797,
-"ran_at": "2026-12-23 09:37 ET",
-"throttled": 1118,
+"ok": 3824,
+"ran_at": "2026-12-23 09:47 ET",
+"throttled": 894,
 "top_boards": 406,
-"top_ok": 379,
-"tracked_intern_postings": 34999
+"top_ok": 368,
+"tracked_intern_postings": 35001
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12593,7 +12593,7 @@
 "spotify|city new personalization phd research scientist york": 1796406309,
 "spotify|content platform research scientist": 1796429146,
 "spotify|personalization research scientist": 1796429146,
-"sps commerce|engineer software": 1797541418,
+"sps commerce|engineer software": 1798037234,
 "spscommerce|engineer software": 1797574508,
 "spx technologies|it": 1797614773,
 "srs distribution|data science": 1796415094,
@@ -13764,5 +13764,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1980
+"sweep_n": 1981
 }
