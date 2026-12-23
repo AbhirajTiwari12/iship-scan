@@ -5930,7 +5930,7 @@
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
 "ashby:limble": 81,
-"ashby:oligo": 29,
+"ashby:oligo": 30,
 "ashby:parabola-io": 62,
 "ashby:the-robotics-company": 84,
 "greenhouse:60decibelsinc": 38,
@@ -5953,7 +5953,7 @@
 "greenhouse:speechmatics": 31,
 "greenhouse:udemy": 326,
 "greenhouse:unlimitedtechnology": 10,
-"greenhouse:xai": 336,
+"greenhouse:xai": 341,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6288,25 +6288,25 @@
 "fails_v": 2,
 "last_digest": 1798032654,
 "last_run": {
-"boards": 4720,
-"duration_s": 433.2,
+"boards": 4917,
+"duration_s": 547.2,
 "errors": {
-"0": 20,
+"0": 25,
 "404": 2,
-"429": 891
+"429": 1093
 },
 "excluded_citizen_only": 0,
-"failed": 913,
+"failed": 1120,
 "immediate": 0,
-"interns": 7123,
-"jobs": 180812,
+"interns": 6973,
+"jobs": 178748,
 "new_alerts": 1,
-"ok": 3807,
-"ran_at": "2026-12-23 09:17 ET",
-"throttled": 911,
+"ok": 3797,
+"ran_at": "2026-12-23 09:37 ET",
+"throttled": 1118,
 "top_boards": 406,
-"top_ok": 386,
-"tracked_intern_postings": 34991
+"top_ok": 379,
+"tracked_intern_postings": 34999
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8302,6 +8302,7 @@
 "densityai|technical": 1797628506,
 "denver|control mosquito quality water": 1797267850,
 "denver|fleet mechanic": 1796439111,
+"detroit lions|equipment": 1798036667,
 "deutsche bank|bangalore bits": 1796210448,
 "deutsche bank|bank corporate coverage local tianjin": 1797495945,
 "deutsche bank|bits pune": 1796210448,
@@ -13763,5 +13764,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1979
+"sweep_n": 1980
 }
