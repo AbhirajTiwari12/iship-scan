@@ -5927,7 +5927,7 @@
 "ashby:context": 60,
 "ashby:corvus-robotics": 22,
 "ashby:cursor": 341,
-"ashby:dittoai": 23,
+"ashby:dittoai": 24,
 "ashby:lendable": 66,
 "ashby:limble": 81,
 "ashby:oligo": 31,
@@ -6288,24 +6288,25 @@
 "fails_v": 2,
 "last_digest": 1798048832,
 "last_run": {
-"boards": 870,
-"duration_s": 192.5,
+"boards": 4920,
+"duration_s": 393.9,
 "errors": {
-"0": 57,
-"429": 284
+"0": 52,
+"404": 1,
+"429": 1012
 },
 "excluded_citizen_only": 0,
-"failed": 341,
+"failed": 1065,
 "immediate": 0,
-"interns": 2984,
-"jobs": 54629,
-"new_alerts": 0,
-"ok": 529,
-"ran_at": "2026-12-23 13:00 ET",
-"throttled": 341,
+"interns": 7184,
+"jobs": 181107,
+"new_alerts": 7,
+"ok": 3855,
+"ran_at": "2026-12-23 13:07 ET",
+"throttled": 1064,
 "top_boards": 405,
-"top_ok": 356,
-"tracked_intern_postings": 35134
+"top_ok": 353,
+"tracked_intern_postings": 35143
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8077,6 +8078,7 @@
 "community health systems|5a cardiac prn student tele": 1797537505,
 "community health systems|advanced cardiac prn student therapy": 1796329843,
 "community health systems|i pharmacy": 1796402224,
+"community health systems|pharmacy prn": 1798049234,
 "computershare|operations securities service specialist": 1796422137,
 "conagra brands|chicago d r": 1797379361,
 "conagra brands|d r": 1797379361,
@@ -8184,6 +8186,7 @@
 "crane|1 engineering part time": 1796159412,
 "crane|2 engineering part time": 1796159412,
 "crane|analytics data it programs": 1796149432,
+"crane|designer mechanical": 1798049234,
 "crane|electrical electronics engineer power": 1796243530,
 "crane|electrical electronics engineering power": 1796416736,
 "crane|electrical engineer test": 1797426127,
@@ -11250,8 +11253,12 @@
 "oshkosh|product safety training": 1796137146,
 "osttra|design index": 1796305108,
 "otto engineering|communications embedded software": 1796207605,
+"overview energy|electrical engineering": 1798049234,
+"overview energy|embedded systems": 1798049234,
 "overview energy|engineering mechanical": 1798048080,
 "overview energy|gnc": 1798048080,
+"overview energy|optics": 1798049234,
+"overview energy|space systems": 1798049234,
 "paccar technical center|diagnostics engineer software vehicle": 1797167459,
 "paccar|1 advanced automated controls diagnostics vehicle": 1796081814,
 "paccar|advanced automated controls diagnostics vehicle": 1796081814,
@@ -13567,6 +13574,7 @@
 "wavestone|3 6 consultant cybersecurity from months to": 1796044785,
 "wavestone|6 consultant cybersecurity months": 1797503404,
 "wavestone|artificial consulting cybersecurity intelligence luxembourg wavestone": 1796899932,
+"wavestone|business consulting graduate level": 1798049234,
 "wawa|engineering operations": 1796402224,
 "waymo|": 1796774741,
 "waymo|bs engineer infrastructure simulation software": 1796845294,
@@ -13813,5 +13821,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1993
+"sweep_n": 1994
 }
