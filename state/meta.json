@@ -5926,7 +5926,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 305,
 "ashby:context": 60,
 "ashby:corvus-robotics": 22,
-"ashby:cursor": 340,
+"ashby:cursor": 341,
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
 "ashby:limble": 81,
@@ -6227,7 +6227,6 @@
 "workday:bakerhughes|wd5|BakerHughes": 6,
 "workday:boarshead|wd1|BHC": 7,
 "workday:boeing|wd1|EXTERNAL_CAREERS": 7,
-"workday:capitalone|wd12|Capital_One": 6,
 "workday:conocophillips|wd1|External": 6,
 "workday:cvshealth|wd1|CVS_Health_Careers": 6,
 "workday:cw|wd1|external": 6,
@@ -6236,7 +6235,6 @@
 "workday:draftkings|wd1|Employee_Referral_Portal": 6,
 "workday:ecolab|wd1|ecolab_external": 6,
 "workday:expedia|wd108|search": 6,
-"workday:factset|wd108|FactSetCareers": 6,
 "workday:fanniemae|wd1|FannieMaeCareers": 6,
 "workday:fticonsulting|wd108|FTIConsultingCareersPrivate": 6,
 "workday:gapinc|wd1|GAPINC": 6,
@@ -6294,26 +6292,25 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1797985810,
+"last_digest": 1797994908,
 "last_run": {
-"boards": 865,
-"duration_s": 197.5,
+"boards": 4908,
+"duration_s": 390.4,
 "errors": {
-"0": 61,
-"404": 1,
-"429": 280
+"0": 50,
+"429": 1048
 },
 "excluded_citizen_only": 0,
-"failed": 342,
+"failed": 1098,
 "immediate": 0,
-"interns": 2824,
-"jobs": 54264,
-"new_alerts": 1,
-"ok": 523,
-"ran_at": "2026-12-22 21:55 ET",
-"throttled": 341,
-"top_boards": 403,
-"top_ok": 350,
+"interns": 6991,
+"jobs": 180573,
+"new_alerts": 0,
+"ok": 3810,
+"ran_at": "2026-12-22 22:01 ET",
+"throttled": 1098,
+"top_boards": 402,
+"top_ok": 348,
 "tracked_intern_postings": 34834
 },
 "sigs": {
@@ -13744,5 +13741,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1931
+"sweep_n": 1932
 }
