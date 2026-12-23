@@ -5942,7 +5942,7 @@
 "greenhouse:breezecash": 18,
 "greenhouse:coursera": 19,
 "greenhouse:cribl": 71,
-"greenhouse:defenseunicorns": 22,
+"greenhouse:defenseunicorns": 23,
 "greenhouse:drivewealth": 58,
 "greenhouse:hankooktireamericacorp": 80,
 "greenhouse:interwellhealth": 22,
@@ -6289,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1798059607,
 "last_run": {
-"boards": 4916,
-"duration_s": 576.5,
+"boards": 4719,
+"duration_s": 354.9,
 "errors": {
-"0": 27,
+"0": 36,
 "404": 1,
-"429": 1052
+"429": 877
 },
 "excluded_citizen_only": 0,
-"failed": 1080,
+"failed": 914,
 "immediate": 0,
-"interns": 7470,
-"jobs": 180083,
-"new_alerts": 5,
-"ok": 3836,
-"ran_at": "2026-12-23 16:27 ET",
-"throttled": 1079,
+"interns": 7328,
+"jobs": 181041,
+"new_alerts": 1,
+"ok": 3805,
+"ran_at": "2026-12-23 16:37 ET",
+"throttled": 913,
 "top_boards": 404,
-"top_ok": 375,
-"tracked_intern_postings": 35428
+"top_ok": 366,
+"tracked_intern_postings": 35434
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10579,7 +10579,7 @@
 "mevion medical systems|4674 information technology": 1797529266,
 "meyers+associates|architecture": 1797529266,
 "michael baker|a fp": 1796157647,
-"michael baker|aviation": 1796456186,
+"michael baker|aviation": 1798061869,
 "michael baker|baker michael part program support time way": 1797375109,
 "michael baker|bridge engineering": 1796405901,
 "michael baker|civil engineering wastewater water": 1797524582,
@@ -13931,5 +13931,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2008
+"sweep_n": 2009
 }
