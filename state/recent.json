@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Gibson Electric Co., Inc. - Intern",
-"company": "EMCOR Group",
-"posted_at": "2026-12-09",
-"link": "https://careers-emcorgroup.icims.com/jobs/59043/gibson-electric-co.%2c-inc.-job-template---intern/job",
-"detected_at": "2026-12-09 16:52 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "US, IL-Downers Grove",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "icims",
-"id": "ic:careers-emcorgroup:59043",
-"_ts": 1796853128
-},
-{
 "role_title": "AI & Business Process Improvement Intern",
 "company": "Magna",
 "posted_at": "2026-12-09 16:57 ET (first seen)",
@@ -80805,5 +80786,24 @@
 "source": "smartrecruiters",
 "id": "sr:AECOM2:744000168814919",
 "_ts": 1798062616
+},
+{
+"role_title": "Data Engineer Intern",
+"company": "Weave",
+"posted_at": "2026-12-23 16:37 ET",
+"link": "https://jobs.ashbyhq.com/weave/913a3ccc-03cb-4431-b069-0a351b5eabb8",
+"detected_at": "2026-12-23 16:57 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Weave - Headquarters (Lehi, UT)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "ashby",
+"id": "ab:weave:913a3ccc-03cb-4431-b069-0a351b5eabb8",
+"_ts": 1798063025
 }
 ]

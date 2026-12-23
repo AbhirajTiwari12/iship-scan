@@ -5942,7 +5942,7 @@
 "greenhouse:breezecash": 18,
 "greenhouse:coursera": 19,
 "greenhouse:cribl": 71,
-"greenhouse:defenseunicorns": 23,
+"greenhouse:defenseunicorns": 24,
 "greenhouse:drivewealth": 58,
 "greenhouse:hankooktireamericacorp": 80,
 "greenhouse:interwellhealth": 22,
@@ -6289,24 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1798059607,
 "last_run": {
-"boards": 870,
-"duration_s": 206.4,
+"boards": 4916,
+"duration_s": 425.4,
 "errors": {
-"0": 50,
-"429": 287
+"0": 45,
+"404": 1,
+"429": 1053
 },
 "excluded_citizen_only": 0,
-"failed": 337,
-"immediate": 1,
-"interns": 3163,
-"jobs": 54862,
+"failed": 1099,
+"immediate": 0,
+"interns": 7316,
+"jobs": 179601,
 "new_alerts": 1,
-"ok": 533,
-"ran_at": "2026-12-23 16:50 ET",
-"throttled": 337,
+"ok": 3817,
+"ran_at": "2026-12-23 16:57 ET",
+"throttled": 1098,
 "top_boards": 404,
-"top_ok": 362,
-"tracked_intern_postings": 35446
+"top_ok": 357,
+"tracked_intern_postings": 35451
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13702,6 +13703,7 @@
 "wayve|ai spatial": 1796134912,
 "wayve|forge": 1796219640,
 "wayve|mega": 1796135092,
+"weave|data engineer": 1798063025,
 "weekday ai|ai expert fellow oncology": 1796980666,
 "weg electric|management product": 1797543194,
 "weiss asset management|fundamental": 1797629706,
@@ -13931,5 +13933,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2009
+"sweep_n": 2010
 }
