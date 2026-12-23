@@ -6288,25 +6288,24 @@
 "fails_v": 2,
 "last_digest": 1798038087,
 "last_run": {
-"boards": 4722,
-"duration_s": 348.8,
+"boards": 4913,
+"duration_s": 387.1,
 "errors": {
-"0": 42,
-"404": 2,
-"429": 868
+"0": 50,
+"429": 1039
 },
 "excluded_citizen_only": 0,
-"failed": 912,
+"failed": 1089,
 "immediate": 0,
-"interns": 6966,
-"jobs": 179972,
-"new_alerts": 3,
-"ok": 3810,
-"ran_at": "2026-12-23 10:46 ET",
-"throttled": 910,
+"interns": 7087,
+"jobs": 180663,
+"new_alerts": 6,
+"ok": 3824,
+"ran_at": "2026-12-23 11:04 ET",
+"throttled": 1089,
 "top_boards": 405,
-"top_ok": 362,
-"tracked_intern_postings": 35029
+"top_ok": 351,
+"tracked_intern_postings": 35050
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9530,6 +9529,7 @@
 "ing|fec i": 1797602106,
 "ing|intelligence market": 1797519026,
 "ing|monitoring screening transaction": 1797519026,
+"innio|management product": 1798041895,
 "innovaccer analytics|4848 design product": 1796415094,
 "innovaccer|4848 design product": 1796220357,
 "innovative defense technologies|0363 engineer jobid software tactical": 1796763473,
@@ -11189,6 +11189,7 @@
 "olsson|environmental sciences student": 1796234959,
 "olsson|geotechnical student": 1797361185,
 "omnicom|": 1796331585,
+"onedigital|benefits": 1798041895,
 "onemain financial|technology": 1796437931,
 "onsemi|automation design mask": 1797362463,
 "onsemi|campaigns support": 1797279652,
@@ -12899,8 +12900,12 @@
 "target|engineering june minneapolis mn software starting": 1797461466,
 "tarrant regional water district|assistant conservation student t017": 1796463656,
 "tarrant regional water district|assistant cyber security student": 1797148217,
+"tarte cosmetics|accounts key": 1798041895,
+"tarte cosmetics|amazon kam qvc tiktok": 1798041895,
 "tarte cosmetics|design digital": 1797621647,
+"tarte cosmetics|development product": 1798041895,
 "tarte cosmetics|events": 1798040769,
+"tarte cosmetics|packaging": 1798041895,
 "tc energy|gas operations": 1796148187,
 "td synnex|ai pioneer": 1797969977,
 "td synnex|ai pioneer program": 1797974320,
@@ -13777,5 +13782,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1985
+"sweep_n": 1986
 }
