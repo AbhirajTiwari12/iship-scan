@@ -5923,13 +5923,13 @@
 "ashby:ai-bio": 21,
 "ashby:apiphany": 10,
 "ashby:bridger": 26,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 306,
-"ashby:context": 60,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 308,
+"ashby:context": 61,
 "ashby:corvus-robotics": 22,
 "ashby:cursor": 341,
 "ashby:dittoai": 27,
 "ashby:lendable": 66,
-"ashby:limble": 81,
+"ashby:limble": 82,
 "ashby:oligo": 31,
 "ashby:parabola-io": 62,
 "ashby:the-robotics-company": 84,
@@ -6289,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1798048832,
 "last_run": {
-"boards": 870,
-"duration_s": 200.8,
+"boards": 4924,
+"duration_s": 416.2,
 "errors": {
-"0": 47,
-"404": 1,
-"429": 282
+"0": 31,
+"404": 3,
+"429": 1035
 },
 "excluded_citizen_only": 0,
-"failed": 330,
+"failed": 1069,
 "immediate": 0,
-"interns": 3116,
-"jobs": 55067,
-"new_alerts": 1,
-"ok": 540,
-"ran_at": "2026-12-23 14:00 ET",
-"throttled": 329,
+"interns": 7226,
+"jobs": 181098,
+"new_alerts": 2,
+"ok": 3855,
+"ran_at": "2026-12-23 14:07 ET",
+"throttled": 1066,
 "top_boards": 404,
-"top_ok": 364,
-"tracked_intern_postings": 35323
+"top_ok": 378,
+"tracked_intern_postings": 35326
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13641,9 +13641,11 @@
 "watts water|gps student worker": 1796147598,
 "wavestone|3 6 consultant cybersecurity from months to": 1796044785,
 "wavestone|6 consultant cybersecurity months": 1797503404,
+"wavestone|ai data level undergraduate": 1798052829,
 "wavestone|artificial consulting cybersecurity intelligence luxembourg wavestone": 1796899932,
 "wavestone|business consulting graduate level": 1798049234,
 "wavestone|cybersecurity level undergraduate": 1798051035,
+"wavestone|graduate level technology transformation": 1798052829,
 "wawa|engineering operations": 1796402224,
 "waymo|": 1796774741,
 "waymo|bs engineer infrastructure simulation software": 1796845294,
@@ -13892,5 +13894,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1997
+"sweep_n": 1998
 }
