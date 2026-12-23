@@ -5930,7 +5930,7 @@
 "ashby:dittoai": 23,
 "ashby:lendable": 62,
 "ashby:limble": 81,
-"ashby:oligo": 27,
+"ashby:oligo": 28,
 "ashby:parabola-io": 62,
 "ashby:the-robotics-company": 84,
 "greenhouse:60decibelsinc": 38,
@@ -5953,7 +5953,7 @@
 "greenhouse:speechmatics": 31,
 "greenhouse:udemy": 326,
 "greenhouse:unlimitedtechnology": 10,
-"greenhouse:xai": 332,
+"greenhouse:xai": 334,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6288,25 +6288,25 @@
 "fails_v": 2,
 "last_digest": 1798032654,
 "last_run": {
-"boards": 4720,
-"duration_s": 373.2,
+"boards": 4917,
+"duration_s": 416.4,
 "errors": {
-"0": 33,
-"403": 1,
-"429": 879
+"0": 36,
+"404": 2,
+"429": 1029
 },
 "excluded_citizen_only": 0,
-"failed": 913,
+"failed": 1067,
 "immediate": 0,
-"interns": 6993,
-"jobs": 180195,
-"new_alerts": 3,
-"ok": 3807,
-"ran_at": "2026-12-23 08:46 ET",
-"throttled": 912,
-"top_boards": 405,
+"interns": 7104,
+"jobs": 181391,
+"new_alerts": 5,
+"ok": 3850,
+"ran_at": "2026-12-23 09:06 ET",
+"throttled": 1065,
+"top_boards": 406,
 "top_ok": 371,
-"tracked_intern_postings": 34973
+"tracked_intern_postings": 34987
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11612,7 +11612,9 @@
 "ralliant|engineering software": 1796397793,
 "ramboll|air quality": 1796734782,
 "ramboll|analyst aug feb placement wind": 1797325384,
+"ramboll|copy environment health": 1798034775,
 "ramboll|engineering environmental science": 1796228343,
+"ramboll|environment health": 1798034775,
 "ramboll|site solutions": 1797010042,
 "rambus|engineering system validation": 1796064866,
 "rave aerospace|account management support": 1796877262,
@@ -12349,6 +12351,8 @@
 "sharkninja|development product": 1796745706,
 "sharkninja|january june shark social studio to": 1797289223,
 "shaw industries|chemistry": 1796319553,
+"shell|automation": 1798034775,
+"shell|digital": 1798034775,
 "shell|digital technology": 1797595589,
 "shell|engineering operators power student": 1796852574,
 "shell|meteorology": 1796811255,
@@ -12615,6 +12619,7 @@
 "stantec|civil engineering transportation": 1796228343,
 "stantec|civil engineering water": 1796327039,
 "stantec|electrical engineering water": 1796329843,
+"stantec|energy engineering line resources transmission": 1798034775,
 "stantec|engineering mining structural": 1797361185,
 "stantec|engineering structural": 1796743563,
 "stantec|environmental": 1796336590,
@@ -13757,5 +13762,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1977
+"sweep_n": 1978
 }
