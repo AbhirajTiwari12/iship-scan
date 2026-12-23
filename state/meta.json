@@ -5947,7 +5947,7 @@
 "greenhouse:interwellhealth": 18,
 "greenhouse:layerzerolabs": 26,
 "greenhouse:lucidbots": 64,
-"greenhouse:omnicomhealth": 6,
+"greenhouse:omnicomhealth": 7,
 "greenhouse:qgenda": 61,
 "greenhouse:shein": 87,
 "greenhouse:speechmatics": 31,
@@ -6218,7 +6218,7 @@
 "lever:3pillarglobal": 57,
 "lever:gravie": 58,
 "lever:zushealth": 41,
-"rippling:duku-ai": 55,
+"rippling:duku-ai": 56,
 "workable:coldquanta": 29,
 "workable:twgai": 72,
 "workday:23andme|wd5|23": 8,
@@ -6270,7 +6270,6 @@
 "workday:redfin|wd1|redfin_careers": 17,
 "workday:regions|wd5|regions_careers": 6,
 "workday:sabre|wd1|SabreJobs": 6,
-"workday:salesforce|wd12|Salesforce_Research": 6,
 "workday:semtech|wd1|SemtechCareers": 6,
 "workday:smucker|wd5|US_External_Careers": 6,
 "workday:snc|wd1|snc_external_career_site": 6,
@@ -6290,25 +6289,24 @@
 "fails_v": 2,
 "last_digest": 1797994908,
 "last_run": {
-"boards": 4926,
-"duration_s": 507.5,
+"boards": 873,
+"duration_s": 206.1,
 "errors": {
-"0": 61,
-"404": 1,
-"429": 1091
+"0": 288,
+"429": 84
 },
 "excluded_citizen_only": 0,
-"failed": 1153,
-"immediate": 0,
-"interns": 6847,
-"jobs": 178631,
-"new_alerts": 0,
-"ok": 3773,
-"ran_at": "2026-12-23 02:51 ET",
-"throttled": 1152,
-"top_boards": 404,
-"top_ok": 353,
-"tracked_intern_postings": 34885
+"failed": 372,
+"immediate": 2,
+"interns": 2032,
+"jobs": 51751,
+"new_alerts": 2,
+"ok": 501,
+"ran_at": "2026-12-23 03:17 ET",
+"throttled": 372,
+"top_boards": 405,
+"top_ok": 370,
+"tracked_intern_postings": 34898
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12884,10 +12882,11 @@
 "teleflex|engineering software": 1797697773,
 "telus|administration benefit defined pension": 1797672264,
 "tempur sealy|analytics market": 1796305108,
+"tencent|ai content creator growth": 1798013823,
 "tencent|algorithm large model researcher": 1796428388,
 "tencent|data science": 1796165568,
 "tencent|engineer game": 1796559974,
-"tencent|researcher": 1798009299,
+"tencent|researcher": 1798013823,
 "tensordyne|embedded software system": 1796169894,
 "tenstorrent|administrator it systems": 1796151949,
 "tepa companies|analyst data environmental": 1797626837,
@@ -13747,5 +13746,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1952
+"sweep_n": 1953
 }
