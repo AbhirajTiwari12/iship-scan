@@ -5923,13 +5923,13 @@
 "ashby:ai-bio": 21,
 "ashby:apiphany": 10,
 "ashby:bridger": 26,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 308,
-"ashby:context": 61,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 313,
+"ashby:context": 62,
 "ashby:corvus-robotics": 22,
 "ashby:cursor": 341,
 "ashby:dittoai": 27,
 "ashby:lendable": 66,
-"ashby:limble": 82,
+"ashby:limble": 83,
 "ashby:oligo": 31,
 "ashby:parabola-io": 62,
 "ashby:the-robotics-company": 84,
@@ -6287,27 +6287,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798048832,
+"last_digest": 1798054221,
 "last_run": {
-"boards": 4924,
-"duration_s": 416.2,
+"boards": 870,
+"duration_s": 196.8,
 "errors": {
-"0": 31,
-"404": 3,
-"429": 1035
+"0": 53,
+"404": 1,
+"429": 280
 },
 "excluded_citizen_only": 0,
-"failed": 1069,
-"immediate": 0,
-"interns": 7226,
-"jobs": 181098,
-"new_alerts": 2,
-"ok": 3855,
-"ran_at": "2026-12-23 14:07 ET",
-"throttled": 1066,
+"failed": 334,
+"immediate": 1,
+"interns": 3114,
+"jobs": 54970,
+"new_alerts": 1,
+"ok": 536,
+"ran_at": "2026-12-23 14:30 ET",
+"throttled": 333,
 "top_boards": 404,
-"top_ok": 378,
-"tracked_intern_postings": 35326
+"top_ok": 360,
+"tracked_intern_postings": 35330
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8250,6 +8250,7 @@
 "crowe|improvement performance": 1796067589,
 "crowe|learning machine": 1797258626,
 "crowe|risk technology": 1797281004,
+"crusoe|a fp": 1798054221,
 "crusoe|design digital": 1796343327,
 "cryptic vector|cyber engineering": 1796421610,
 "crystal dynamics|production": 1797627942,
@@ -13894,5 +13895,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1998
+"sweep_n": 1999
 }
