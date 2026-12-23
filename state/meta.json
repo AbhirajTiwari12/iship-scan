@@ -6288,25 +6288,24 @@
 "fails_v": 2,
 "last_digest": 1798038087,
 "last_run": {
-"boards": 4722,
-"duration_s": 409.7,
+"boards": 869,
+"duration_s": 203.6,
 "errors": {
-"0": 66,
-"404": 2,
-"429": 883
+"0": 69,
+"429": 286
 },
 "excluded_citizen_only": 0,
-"failed": 951,
+"failed": 355,
 "immediate": 0,
-"interns": 7106,
-"jobs": 179843,
-"new_alerts": 2,
-"ok": 3771,
-"ran_at": "2026-12-23 10:16 ET",
-"throttled": 949,
+"interns": 2849,
+"jobs": 54055,
+"new_alerts": 1,
+"ok": 514,
+"ran_at": "2026-12-23 10:22 ET",
+"throttled": 355,
 "top_boards": 405,
-"top_ok": 340,
-"tracked_intern_postings": 35013
+"top_ok": 346,
+"tracked_intern_postings": 35014
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9941,6 +9940,7 @@
 "kroger|chain network planning supply": 1797454006,
 "kroger|cincinnati pharmacy": 1796763473,
 "kroger|dayton pharmacy": 1796763473,
+"kroger|division greater knoxville locations nashville pharmacy student": 1798039376,
 "kroger|engineering facility king soopers": 1796927601,
 "kroger|enterprise sourcing": 1796921632,
 "kroger|grad pharmacist": 1797893154,

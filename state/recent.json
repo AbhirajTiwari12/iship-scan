@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Product Safety Engineer Intern",
-"company": "Oshkosh",
-"posted_at": "2026-12-09 10:20 ET (first seen)",
-"link": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/US-MD-Hagerstown-Fountainhead/Product-Safety-Engineer-Intern_R49546",
-"detected_at": "2026-12-09 10:20 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "Other Eng",
-"location": "US-MD-Hagerstown-Fountainhead",
-"dc_area": "",
-"eligibility": "US_PERSON_OK (U.S. Person)",
-"level": "",
-"score": 74,
-"source": "workday",
-"id": "wd:oshkoshcorporation:Oshkosh:R49546",
-"_ts": 1796829630
-},
-{
 "role_title": "Platform Mechanical Engineer Intern",
 "company": "Boston Dynamics",
 "posted_at": "2026-12-09 10:23 ET (first seen)",
@@ -81052,5 +81033,24 @@
 "source": "workday",
 "id": "wd:roche:ROG-A2O-GENE:202612-133068",
 "_ts": 1798038963
+},
+{
+"role_title": "Pharmacy Student Intern - Nashville Division (Greater Knoxville Locations)",
+"company": "Kroger",
+"posted_at": "2026-12-23 10:22 ET (first seen)",
+"link": "https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/227764?utm_source=zapply",
+"detected_at": "2026-12-23 10:22 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Knoxville, TN, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:https://eluq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/227764",
+"_ts": 1798039376
 }
 ]
