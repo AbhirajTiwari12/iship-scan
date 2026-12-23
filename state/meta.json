@@ -6294,24 +6294,24 @@
 "fails_v": 2,
 "last_digest": 1797994908,
 "last_run": {
-"boards": 866,
-"duration_s": 198.5,
+"boards": 4711,
+"duration_s": 301.9,
 "errors": {
-"0": 248,
-"429": 112
+"0": 42,
+"429": 890
 },
 "excluded_citizen_only": 0,
-"failed": 360,
-"immediate": 0,
-"interns": 2016,
-"jobs": 52214,
-"new_alerts": 0,
-"ok": 506,
-"ran_at": "2026-12-22 22:08 ET",
-"throttled": 360,
+"failed": 932,
+"immediate": 1,
+"interns": 6984,
+"jobs": 179813,
+"new_alerts": 1,
+"ok": 3779,
+"ran_at": "2026-12-22 22:11 ET",
+"throttled": 932,
 "top_boards": 402,
-"top_ok": 376,
-"tracked_intern_postings": 34834
+"top_ok": 356,
+"tracked_intern_postings": 34840
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12378,6 +12378,7 @@
 "siemens digital industries software|engineering program software strategic student": 1797815931,
 "siemens|assurance ebs quality software": 1797163981,
 "siemens|development graduate ops research software sw": 1797349039,
+"sierra nevada|ai": 1797995519,
 "sierra nevada|electrical engineering": 1796079268,
 "sierra space|ai analytics infrastructure it": 1796319013,
 "sierra space|cybersecurity": 1796319013,
@@ -13741,5 +13742,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1932
+"sweep_n": 1933
 }
