@@ -5951,7 +5951,7 @@
 "greenhouse:omnicomhealth": 11,
 "greenhouse:qgenda": 61,
 "greenhouse:shein": 91,
-"greenhouse:speechmatics": 33,
+"greenhouse:speechmatics": 34,
 "greenhouse:udemy": 326,
 "greenhouse:unlimitedtechnology": 10,
 "greenhouse:xai": 344,
@@ -6289,25 +6289,24 @@
 "fails_v": 2,
 "last_digest": 1798065334,
 "last_run": {
-"boards": 4916,
-"duration_s": 499.0,
+"boards": 869,
+"duration_s": 181.3,
 "errors": {
-"0": 65,
-"404": 1,
-"429": 1113
+"0": 56,
+"429": 294
 },
 "excluded_citizen_only": 0,
-"failed": 1179,
+"failed": 350,
 "immediate": 0,
-"interns": 7186,
-"jobs": 178199,
-"new_alerts": 0,
-"ok": 3737,
-"ran_at": "2026-12-23 18:25 ET",
-"throttled": 1178,
+"interns": 3071,
+"jobs": 54407,
+"new_alerts": 2,
+"ok": 519,
+"ran_at": "2026-12-23 18:40 ET",
+"throttled": 350,
 "top_boards": 404,
-"top_ok": 338,
-"tracked_intern_postings": 35472
+"top_ok": 355,
+"tracked_intern_postings": 35481
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8616,6 +8615,7 @@
 "evolve technology|27 demand generation": 1797371650,
 "evolve technology|27 electrical engineering": 1798054977,
 "evolve technology|27 end engineering front software": 1797628506,
+"evolve technology|ai edge engineer learning machine model optimization": 1798069204,
 "evolve technology|electrical engineer": 1798060075,
 "evolve technology|end engineer front software": 1797635397,
 "ewing marion kauffman foundation|1million cups fasttrac": 1797345546,
@@ -9945,6 +9945,7 @@
 "kion|engineering mechanical": 1796049988,
 "kion|quality": 1797320257,
 "kion|service": 1796801929,
+"kipp dc|analyst data": 1798069204,
 "kira learning|ai engineer research": 1797624399,
 "kira|27 ai engineering research": 1797619347,
 "kla|agentic ai engineering evaluation ml model scalability": 1796657215,
@@ -13942,5 +13943,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2016
+"sweep_n": 2017
 }
