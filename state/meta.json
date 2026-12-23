@@ -5932,12 +5932,12 @@
 "ashby:limble": 81,
 "ashby:oligo": 27,
 "ashby:parabola-io": 58,
-"ashby:the-robotics-company": 82,
+"ashby:the-robotics-company": 83,
 "greenhouse:60decibelsinc": 35,
 "greenhouse:abnormalsecurity": 76,
 "greenhouse:adelphirealworld": 6,
 "greenhouse:amca": 66,
-"greenhouse:apolloio": 85,
+"greenhouse:apolloio": 86,
 "greenhouse:auctane": 79,
 "greenhouse:breezecash": 14,
 "greenhouse:cribl": 67,
@@ -6296,24 +6296,25 @@
 "fails_v": 2,
 "last_digest": 1797985810,
 "last_run": {
-"boards": 865,
-"duration_s": 208.5,
+"boards": 4914,
+"duration_s": 493.2,
 "errors": {
-"0": 51,
-"429": 284
+"0": 43,
+"404": 2,
+"429": 1053
 },
-"excluded_citizen_only": 0,
-"failed": 335,
+"excluded_citizen_only": 2,
+"failed": 1098,
 "immediate": 0,
-"interns": 2893,
-"jobs": 54607,
-"new_alerts": 1,
-"ok": 530,
-"ran_at": "2026-12-22 20:22 ET",
-"throttled": 335,
+"interns": 7146,
+"jobs": 179228,
+"new_alerts": 0,
+"ok": 3816,
+"ran_at": "2026-12-22 20:36 ET",
+"throttled": 1096,
 "top_boards": 403,
-"top_ok": 356,
-"tracked_intern_postings": 34802
+"top_ok": 361,
+"tracked_intern_postings": 34807
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10162,6 +10163,7 @@
 "lockheed martin|engineer integration systems test": 1796168322,
 "lockheed martin|engineer integration systems vehicle": 1796784083,
 "lockheed martin|engineer math physics software": 1796872604,
+"lockheed martin|engineer mechanical": 1797989763,
 "lockheed martin|engineer modeling simulation systems": 1796168322,
 "lockheed martin|engineer n5 reliability": 1797440087,
 "lockheed martin|engineer radar systems": 1796122194,
@@ -10177,6 +10179,7 @@
 "lockheed martin|engineering hardware": 1796715815,
 "lockheed martin|engineering manufacturing": 1796784083,
 "lockheed martin|engineering mechanical": 1796168322,
+"lockheed martin|engineering ndt": 1797989763,
 "lockheed martin|engineering project": 1796936077,
 "lockheed martin|engineering software": 1796924689,
 "lockheed martin|engineering systems": 1796122194,
@@ -13734,5 +13737,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1925
+"sweep_n": 1926
 }
