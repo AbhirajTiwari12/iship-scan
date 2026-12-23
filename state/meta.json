@@ -5932,12 +5932,12 @@
 "ashby:limble": 81,
 "ashby:oligo": 27,
 "ashby:parabola-io": 58,
-"ashby:the-robotics-company": 81,
+"ashby:the-robotics-company": 82,
 "greenhouse:60decibelsinc": 35,
 "greenhouse:abnormalsecurity": 76,
 "greenhouse:adelphirealworld": 6,
 "greenhouse:amca": 66,
-"greenhouse:apolloio": 84,
+"greenhouse:apolloio": 85,
 "greenhouse:auctane": 79,
 "greenhouse:breezecash": 14,
 "greenhouse:cribl": 67,
@@ -6251,7 +6251,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
-"workday:huntelec|wd501|HuntElectric_Careers": 8,
+"workday:huntelec|wd501|HuntElectric_Careers": 9,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6297,23 +6297,23 @@
 "last_digest": 1797985810,
 "last_run": {
 "boards": 865,
-"duration_s": 189.6,
+"duration_s": 208.5,
 "errors": {
-"0": 50,
-"429": 273
+"0": 51,
+"429": 284
 },
 "excluded_citizen_only": 0,
-"failed": 323,
+"failed": 335,
 "immediate": 0,
-"interns": 2929,
-"jobs": 54981,
-"new_alerts": 0,
-"ok": 542,
-"ran_at": "2026-12-22 20:13 ET",
-"throttled": 323,
+"interns": 2893,
+"jobs": 54607,
+"new_alerts": 1,
+"ok": 530,
+"ran_at": "2026-12-22 20:22 ET",
+"throttled": 335,
 "top_boards": 403,
-"top_ok": 369,
-"tracked_intern_postings": 34800
+"top_ok": 356,
+"tracked_intern_postings": 34802
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7378,7 +7378,7 @@
 "bluecross blueshield of south carolina|all majors student": 1796049988,
 "blueskyinnovators|cci clearance cybersecurity devsecops eligible secret": 1797217009,
 "bmo|analyst global markets new technical york": 1796083318,
-"bmo|analyst global markets new york": 1796083318,
+"bmo|analyst global markets new york": 1797988955,
 "bmo|banking ignite program s u": 1796412436,
 "bmw|3d additive design": 1796693761,
 "bmw|ai data engineer it software": 1796693761,
@@ -13734,5 +13734,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1924
+"sweep_n": 1925
 }
