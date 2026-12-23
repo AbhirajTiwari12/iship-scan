@@ -6216,7 +6216,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 57,
-"lever:gravie": 59,
+"lever:gravie": 61,
 "lever:zushealth": 41,
 "rippling:duku-ai": 60,
 "workable:coldquanta": 29,
@@ -6289,24 +6289,24 @@
 "last_digest": 1797994908,
 "last_run": {
 "boards": 4916,
-"duration_s": 522.1,
+"duration_s": 535.3,
 "errors": {
-"0": 32,
+"0": 44,
 "404": 1,
-"429": 1092
+"429": 1099
 },
 "excluded_citizen_only": 0,
-"failed": 1125,
+"failed": 1144,
 "immediate": 0,
-"interns": 7011,
-"jobs": 179363,
+"interns": 7031,
+"jobs": 179148,
 "new_alerts": 0,
-"ok": 3791,
-"ran_at": "2026-12-23 05:16 ET",
-"throttled": 1124,
+"ok": 3772,
+"ran_at": "2026-12-23 05:44 ET",
+"throttled": 1143,
 "top_boards": 405,
-"top_ok": 372,
-"tracked_intern_postings": 34928
+"top_ok": 360,
+"tracked_intern_postings": 34930
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13748,5 +13748,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 1962
+"sweep_n": 1964
 }
