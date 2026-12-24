@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Driver Apprentice-City",
-"company": "FedEx Freight",
-"posted_at": "2026-12-10 02:59 ET (first seen)",
-"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFSACSacramento/Driver-Apprentice-City_RC6855",
-"detected_at": "2026-12-10 02:59 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Embedded/Firmware",
-"location": "FXF-US/USA/FXFSAC/Sacramento | FXF-US/USA/FXFRNO/Reno",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "workday",
-"id": "wd:freight:FXF_External_Career_Site:RC6855",
-"_ts": 1796889556
-},
-{
-"role_title": "Driver Apprentice-Road",
-"company": "FedEx Freight",
-"posted_at": "2026-12-10 02:59 ET (first seen)",
-"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFSPOSpokane/Driver-Apprentice-Road_RC6821",
-"detected_at": "2026-12-10 02:59 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Embedded/Firmware",
-"location": "FXF-US/USA/FXFSPO/Spokane | FXF-US/USA/FXFPFI/POST FALLS",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "workday",
-"id": "wd:freight:FXF_External_Career_Site:RC6821",
-"_ts": 1796889556
-},
-{
 "role_title": "Hardware Electronics Engineering Intern",
 "company": "Northrop Grumman",
 "posted_at": "2026-12-09 19:00 ET",
@@ -78069,5 +78031,24 @@
 "source": "oracle",
 "id": "or:fa-etyr-saasfaprod1:CX_2:4548",
 "_ts": 1798093539
+},
+{
+"role_title": "HVAC Mechanical Service Apprentice Tech (union)",
+"company": "Johnson Controls",
+"posted_at": "2026-12-24 02:59 ET (first seen)",
+"link": "https://jci.wd5.myworkdayjobs.com/JCI/job/Saginaw-Michigan-United-States-of-America/HVAC-Mechanical-Service-Apprentice-Tech--union-_WD30288811",
+"detected_at": "2026-12-24 02:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Saginaw-Michigan-United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:jci:JCI:WD30288811",
+"_ts": 1798099176
 }
 ]

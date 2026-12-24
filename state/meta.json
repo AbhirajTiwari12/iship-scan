@@ -5938,7 +5938,7 @@
 "greenhouse:adelphirealworld": 14,
 "greenhouse:amca": 74,
 "greenhouse:apolloio": 91,
-"greenhouse:auctane": 86,
+"greenhouse:auctane": 87,
 "greenhouse:breezecash": 23,
 "greenhouse:coursera": 19,
 "greenhouse:cribl": 76,
@@ -6292,23 +6292,23 @@
 "last_digest": 1798081216,
 "last_run": {
 "boards": 868,
-"duration_s": 199.1,
+"duration_s": 193.9,
 "errors": {
-"0": 54,
-"429": 281
+"0": 233,
+"429": 106
 },
 "excluded_citizen_only": 0,
-"failed": 335,
-"immediate": 0,
-"interns": 3132,
-"jobs": 55052,
-"new_alerts": 0,
-"ok": 533,
-"ran_at": "2026-12-24 02:50 ET",
-"throttled": 335,
+"failed": 339,
+"immediate": 1,
+"interns": 2076,
+"jobs": 52833,
+"new_alerts": 1,
+"ok": 529,
+"ran_at": "2026-12-24 02:59 ET",
+"throttled": 339,
 "top_boards": 403,
-"top_ok": 352,
-"tracked_intern_postings": 35630
+"top_ok": 387,
+"tracked_intern_postings": 35632
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9885,6 +9885,7 @@
 "johnson and johnson|jjt": 1796900684,
 "johnson controls|air chiller cooled engineering": 1797276217,
 "johnson controls|air engineering handling management product": 1797381192,
+"johnson controls|apprentice hvac mechanical service tech union": 1798099176,
 "johnson controls|apprentice security service": 1796318833,
 "johnson controls|best sales security systems": 1797611353,
 "johnson controls|compressor design engineer": 1797305771,
@@ -13985,5 +13986,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2050
+"sweep_n": 2051
 }
