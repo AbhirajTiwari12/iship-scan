@@ -77803,5 +77803,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:91d8e1a3-efb7-4784-b487-e2a495a99284",
 "_ts": 1798113715
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Gh",
+"posted_at": "2026-12-24",
+"link": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1",
+"detected_at": "2026-12-24 07:32 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Palo Alto, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:da762c7c-8f97-4ebb-8996-b80d7eff60e7",
+"_ts": 1798115534
+},
+{
+"role_title": "Software AI Intern",
+"company": "Gh",
+"posted_at": "2026-12-24",
+"link": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1",
+"detected_at": "2026-12-24 07:32 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Palo Alto, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:c36fa2f5-2833-4878-b34e-008e8dd01019",
+"_ts": 1798115534
 }
 ]

@@ -6222,8 +6222,8 @@
 "lever:zushealth": 45,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 64,
-"workable:coldquanta": 33,
-"workable:twgai": 77,
+"workable:coldquanta": 34,
+"workable:twgai": 79,
 "workday:23andme|wd5|23": 8,
 "workday:ameriprise|wd5|Ameriprise": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -6290,24 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798113715,
 "last_run": {
-"boards": 870,
-"duration_s": 188.4,
+"boards": 4923,
+"duration_s": 536.1,
 "errors": {
-"0": 59,
-"429": 270
+"0": 51,
+"404": 1,
+"429": 1104
 },
 "excluded_citizen_only": 0,
-"failed": 329,
+"failed": 1156,
 "immediate": 0,
-"interns": 3144,
-"jobs": 55163,
-"new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-24 07:09 ET",
-"throttled": 329,
+"interns": 7322,
+"jobs": 179281,
+"new_alerts": 2,
+"ok": 3767,
+"ran_at": "2026-12-24 07:32 ET",
+"throttled": 1155,
 "top_boards": 403,
-"top_ok": 360,
-"tracked_intern_postings": 35677
+"top_ok": 355,
+"tracked_intern_postings": 35679
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9167,6 +9168,8 @@
 "geosyntec consultants|resources water": 1796161077,
 "gevernova|engineer ge gridos software test vernova": 1796960529,
 "gevernova|leadership management product program": 1797352762,
+"gh|ai software": 1798115534,
+"gh|engineer software": 1798115534,
 "globalfoundries|advanced aug engineering manufacturing mar": 1796974897,
 "globalfoundries|advanced capability engineering fab manufacturing readiness": 1796318496,
 "globalfoundries|advanced dec engineering jul manufacturing": 1797410764,
@@ -13993,5 +13996,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2068
+"sweep_n": 2070
 }
