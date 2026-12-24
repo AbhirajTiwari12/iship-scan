@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Engineering Intern - Environment & Sustainability",
-"company": "AECOM",
-"posted_at": "2026-12-10 07:33 ET",
-"link": "https://jobs.smartrecruiters.com/AECOM2/744000166437289",
-"detected_at": "2026-12-10 07:37 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "Other Eng",
-"location": "Mississauga, ON, CA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 68,
-"source": "smartrecruiters",
-"id": "sr:AECOM2:744000166437289",
-"_ts": 1796906253
-},
-{
 "role_title": "Electrical Engineering Intern (Part Time, Spring 2027)",
 "company": "Legrand",
 "posted_at": "2026-12-10",
@@ -77841,5 +77822,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:c36fa2f5-2833-4878-b34e-008e8dd01019",
 "_ts": 1798115534
+},
+{
+"role_title": "Research Internship - Robotics and Control",
+"company": "Microsoft",
+"posted_at": "2026-12-24",
+"link": "https://apply.careers.microsoft.com/careers/job/1970393557158988",
+"detected_at": "2026-12-24 07:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "Embedded/Firmware",
+"location": "Cambridge",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "feed:quant-scraper-bigtech",
+"id": "fd:quant-scraper-bigtech:https://apply.careers.microsoft.com/careers/job/1970393557158988",
+"_ts": 1798116090
 }
 ]

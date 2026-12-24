@@ -6222,8 +6222,8 @@
 "lever:zushealth": 45,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 64,
-"workable:coldquanta": 34,
-"workable:twgai": 79,
+"workable:coldquanta": 35,
+"workable:twgai": 80,
 "workday:23andme|wd5|23": 8,
 "workday:ameriprise|wd5|Ameriprise": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798113715,
 "last_run": {
-"boards": 4923,
-"duration_s": 536.1,
+"boards": 4724,
+"duration_s": 403.7,
 "errors": {
-"0": 51,
-"404": 1,
-"429": 1104
+"0": 49,
+"404": 2,
+"429": 902
 },
 "excluded_citizen_only": 0,
-"failed": 1156,
-"immediate": 0,
-"interns": 7322,
-"jobs": 179281,
-"new_alerts": 2,
-"ok": 3767,
-"ran_at": "2026-12-24 07:32 ET",
-"throttled": 1155,
+"failed": 953,
+"immediate": 1,
+"interns": 7304,
+"jobs": 180211,
+"new_alerts": 1,
+"ok": 3771,
+"ran_at": "2026-12-24 07:41 ET",
+"throttled": 951,
 "top_boards": 403,
-"top_ok": 355,
-"tracked_intern_postings": 35679
+"top_ok": 359,
+"tracked_intern_postings": 35682
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10721,6 +10721,7 @@
 "microsoft|av producer": 1796706021,
 "microsoft|backend cloud distributed engineer opportunities redmond software students university": 1796112596,
 "microsoft|compiler inference llm optimization research runtime": 1796937563,
+"microsoft|control research robotics": 1798116090,
 "microsoft|coreai engineer opportunities redmond software students university wa": 1796630792,
 "microsoft|coreai engineer software": 1796640481,
 "microsoft|correction error quantum research": 1796864546,
@@ -13996,5 +13997,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2070
+"sweep_n": 2071
 }
