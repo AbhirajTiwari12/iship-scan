@@ -79551,5 +79551,43 @@
 "source": "workday",
 "id": "wd:micron:External:JR117333",
 "_ts": 1798075000
+},
+{
+"role_title": "Software Engineer Project Intern, AI Agent Security",
+"company": "ByteDance",
+"posted_at": "2026-12-23 20:08 ET",
+"link": "https://go.vansh.nyc/28L",
+"detected_at": "2026-12-23 20:23 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "feed:vansh",
+"id": "fd:vansh:f2e4a42b-4782-4e63-b28b-89c42b10b4a3",
+"_ts": 1798075418
+},
+{
+"role_title": "PDS/FM Summer 2027 Internship - Charlotte, NC",
+"company": "JLL",
+"posted_at": "2026-12-23 20:23 ET (first seen)",
+"link": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Charlotte-NC/PDS-FM-Summer-2027-Internship---Charlotte--NC_REQ556635?utm_source=zapply",
+"detected_at": "2026-12-23 20:23 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Charlotte, NC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:bs.com/jllcareers/job/Charlotte-NC/PDS-FM-Summer-2027-Internship---Charlotte--NC_REQ556635",
+"_ts": 1798075418
 }
 ]

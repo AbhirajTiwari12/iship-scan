@@ -5932,12 +5932,12 @@
 "ashby:limble": 85,
 "ashby:oligo": 31,
 "ashby:parabola-io": 62,
-"ashby:the-robotics-company": 85,
+"ashby:the-robotics-company": 86,
 "greenhouse:60decibelsinc": 38,
 "greenhouse:abnormalsecurity": 80,
 "greenhouse:adelphirealworld": 11,
 "greenhouse:amca": 70,
-"greenhouse:apolloio": 88,
+"greenhouse:apolloio": 89,
 "greenhouse:auctane": 83,
 "greenhouse:breezecash": 18,
 "greenhouse:coursera": 19,
@@ -6217,7 +6217,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 61,
-"lever:bumbleinc": 1,
+"lever:bumbleinc": 3,
 "lever:gravie": 62,
 "lever:zushealth": 45,
 "rippling:duku-ai": 60,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798072493,
 "last_run": {
-"boards": 872,
-"duration_s": 204.6,
+"boards": 4921,
+"duration_s": 496.5,
 "errors": {
-"0": 295,
-"404": 1,
-"429": 82
+"0": 36,
+"404": 3,
+"429": 1083
 },
-"excluded_citizen_only": 1,
-"failed": 378,
-"immediate": 2,
-"interns": 1955,
-"jobs": 51497,
+"excluded_citizen_only": 0,
+"failed": 1122,
+"immediate": 1,
+"interns": 7282,
+"jobs": 179275,
 "new_alerts": 2,
-"ok": 494,
-"ran_at": "2026-12-23 20:16 ET",
-"throttled": 377,
+"ok": 3799,
+"ran_at": "2026-12-23 20:23 ET",
+"throttled": 1119,
 "top_boards": 405,
-"top_ok": 365,
-"tracked_intern_postings": 35527
+"top_ok": 371,
+"tracked_intern_postings": 35529
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7643,6 +7643,7 @@
 "bxp|data it services": 1796415094,
 "by light professional it services|ai": 1796166684,
 "by light|ai": 1797049694,
+"bytedance|agent ai engineer project security software": 1798075418,
 "bytedance|cis engineer software": 1796095288,
 "bytedance|distributed engineer infrastructure software storage": 1796695995,
 "bytedance|engineer graduate software": 1796123222,
@@ -9824,6 +9825,7 @@
 "jll|analytics atlanta data ga": 1796408163,
 "jll|birmingham building july start surveying": 1798033611,
 "jll|boston ma pds": 1796693761,
+"jll|charlotte fm nc pds": 1798075418,
 "jll|charlotte hsse nc": 1797967713,
 "jll|chicago il pds": 1797623743,
 "jll|ct hartford pds": 1796849058,
@@ -13957,5 +13959,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2023
+"sweep_n": 2024
 }
