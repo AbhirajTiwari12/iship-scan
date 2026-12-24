@@ -5952,7 +5952,7 @@
 "greenhouse:omnicomhealth": 15,
 "greenhouse:qgenda": 65,
 "greenhouse:shein": 94,
-"greenhouse:speechmatics": 38,
+"greenhouse:speechmatics": 39,
 "greenhouse:udemy": 339,
 "greenhouse:unlimitedtechnology": 14,
 "greenhouse:xai": 356,
@@ -6291,26 +6291,25 @@
 "fails_v": 2,
 "last_digest": 1798151559,
 "last_run": {
-"boards": 4914,
-"duration_s": 542.5,
+"boards": 4718,
+"duration_s": 287.6,
 "errors": {
-"0": 16,
+"0": 38,
 "404": 1,
-"429": 1036,
-"503": 1
+"429": 899
 },
 "excluded_citizen_only": 0,
-"failed": 1054,
+"failed": 938,
 "immediate": 0,
-"interns": 7541,
-"jobs": 180536,
+"interns": 7347,
+"jobs": 180134,
 "new_alerts": 1,
-"ok": 3860,
-"ran_at": "2026-12-24 18:42 ET",
-"throttled": 1053,
+"ok": 3780,
+"ran_at": "2026-12-24 18:52 ET",
+"throttled": 937,
 "top_boards": 403,
-"top_ok": 390,
-"tracked_intern_postings": 35930
+"top_ok": 361,
+"tracked_intern_postings": 35931
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8666,6 +8665,7 @@
 "evolv technologies|27 ai edge engineer ml model optimization": 1798065712,
 "evolv technologies|27 end engineering front software": 1797633526,
 "evolv technologies|ai edge engineer ml model optimization": 1798067757,
+"evolv technologies|applied cv fusion scientist sensor": 1798156333,
 "evolv technologies|end engineering front software": 1797634357,
 "evolve technology|27 ai edge engineer ml model optimization": 1798065334,
 "evolve technology|27 applied cv fusion scientist sensor": 1798122352,
@@ -14093,5 +14093,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2116
+"sweep_n": 2117
 }
