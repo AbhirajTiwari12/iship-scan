@@ -79513,5 +79513,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:orate-Intern-Sam-s-Club-International-Academy-Management-Trainee---Merchandising_R-2745834",
 "_ts": 1798074802
+},
+{
+"role_title": "Intern - AI Hardware and Memory Systems",
+"company": "Micron Technology",
+"posted_at": "2026-12-23 20:16 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017",
+"detected_at": "2026-12-23 20:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "Folsom, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:micron:External:JR111017",
+"_ts": 1798075000
+},
+{
+"role_title": "Intern - DRAM and Emerging Memory Test Development Engineer",
+"company": "Micron Technology",
+"posted_at": "2026-12-23 20:16 ET (first seen)",
+"link": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---DRAM-and-Emerging-Memory-Test-Development-Engineer_JR117333",
+"detected_at": "2026-12-23 20:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Boise, ID - Main Site",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:micron:External:JR117333",
+"_ts": 1798075000
 }
 ]
