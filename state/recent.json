@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Performance Marketing & Analytics Internship Program (Undergraduate - Spring 2027 Graduates)",
-"company": "QuinStreet",
-"posted_at": "2026-12-09 21:11 ET (first seen)",
-"link": "https://zapply.jobs/l/d/greenhouse-quinstreet-8471771?s=gh-internships-2027",
-"detected_at": "2026-12-09 21:11 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "United States",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/greenhouse-quinstreet-8471771",
-"_ts": 1796868671
-},
-{
 "role_title": "University, 2027 Summer Games Software Developer Intern - McLean, VA",
 "company": "Bah",
 "posted_at": "2026-12-10",
@@ -78183,5 +78164,24 @@
 "source": "workday",
 "id": "wd:cigna:cignacareers:26015512",
 "_ts": 1798077637
+},
+{
+"role_title": "Intern",
+"company": "Wabtec",
+"posted_at": "2026-12-23 21:23 ET",
+"link": "https://jobs.smartrecruiters.com/Wabtec/3743990017617316",
+"detected_at": "2026-12-23 21:20 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Shanghai, SD, CN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:Wabtec:3743990017617316",
+"_ts": 1798078858
 }
 ]

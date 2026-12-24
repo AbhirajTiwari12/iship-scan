@@ -5926,7 +5926,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 319,
 "ashby:context": 64,
 "ashby:corvus-robotics": 26,
-"ashby:cursor": 342,
+"ashby:cursor": 347,
 "ashby:dittoai": 27,
 "ashby:lendable": 66,
 "ashby:limble": 85,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798072493,
 "last_run": {
-"boards": 4720,
-"duration_s": 436.2,
+"boards": 4918,
+"duration_s": 511.9,
 "errors": {
-"0": 16,
+"0": 34,
 "404": 1,
-"429": 836
+"429": 1069
 },
 "excluded_citizen_only": 0,
-"failed": 853,
+"failed": 1104,
 "immediate": 0,
-"interns": 7544,
-"jobs": 182597,
+"interns": 7390,
+"jobs": 179838,
 "new_alerts": 1,
-"ok": 3867,
-"ran_at": "2026-12-23 21:00 ET",
-"throttled": 852,
+"ok": 3814,
+"ran_at": "2026-12-23 21:20 ET",
+"throttled": 1103,
 "top_boards": 404,
-"top_ok": 390,
-"tracked_intern_postings": 35534
+"top_ok": 370,
+"tracked_intern_postings": 35539
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13672,6 +13672,7 @@
 "w r berkley|underwriting": 1797285886,
 "w w grainger|applied learning machine": 1796166684,
 "w w grainger|data science": 1796166684,
+"wabtec|": 1798078858,
 "wabtec|3d drafting modeling": 1796229884,
 "wabtec|welding": 1796053358,
 "wade trim|3217 planner": 1796859488,
@@ -13961,5 +13962,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2027
+"sweep_n": 2028
 }
