@@ -5943,7 +5943,7 @@
 "greenhouse:breezecash": 23,
 "greenhouse:coursera": 32,
 "greenhouse:cribl": 76,
-"greenhouse:defenseunicorns": 25,
+"greenhouse:defenseunicorns": 26,
 "greenhouse:drivewealth": 62,
 "greenhouse:hankooktireamericacorp": 84,
 "greenhouse:interwellhealth": 26,
@@ -6291,25 +6291,25 @@
 "fails_v": 2,
 "last_digest": 1798146175,
 "last_run": {
-"boards": 4914,
-"duration_s": 513.6,
+"boards": 4717,
+"duration_s": 374.2,
 "errors": {
-"0": 56,
+"0": 32,
 "404": 1,
-"429": 1066
+"429": 843
 },
 "excluded_citizen_only": 0,
-"failed": 1123,
-"immediate": 0,
-"interns": 7343,
-"jobs": 179407,
-"new_alerts": 0,
-"ok": 3791,
-"ran_at": "2026-12-24 16:16 ET",
-"throttled": 1122,
+"failed": 876,
+"immediate": 1,
+"interns": 7441,
+"jobs": 181880,
+"new_alerts": 1,
+"ok": 3841,
+"ran_at": "2026-12-24 16:25 ET",
+"throttled": 875,
 "top_boards": 403,
-"top_ok": 345,
-"tracked_intern_postings": 35914
+"top_ok": 374,
+"tracked_intern_postings": 35915
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12193,6 +12193,7 @@
 "rocket lab|flight software": 1797008747,
 "rocket mortgage|application developer marketing": 1797551430,
 "rocket mortgage|assistant executive": 1797038127,
+"rocket mortgage|audio integration visual": 1798147531,
 "rocket mortgage|automation marketing specialist": 1796767085,
 "rocket mortgage|desk pricing": 1796411618,
 "rocket mortgage|engagement giving volunteer": 1796341487,
@@ -14089,5 +14090,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2106
+"sweep_n": 2107
 }
