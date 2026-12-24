@@ -5943,7 +5943,7 @@
 "greenhouse:breezecash": 23,
 "greenhouse:coursera": 32,
 "greenhouse:cribl": 76,
-"greenhouse:defenseunicorns": 27,
+"greenhouse:defenseunicorns": 28,
 "greenhouse:drivewealth": 62,
 "greenhouse:hankooktireamericacorp": 84,
 "greenhouse:interwellhealth": 26,
@@ -6291,25 +6291,25 @@
 "fails_v": 2,
 "last_digest": 1798146175,
 "last_run": {
-"boards": 4914,
-"duration_s": 551.2,
+"boards": 4717,
+"duration_s": 413.4,
 "errors": {
-"0": 31,
+"0": 26,
 "404": 1,
-"429": 1051
+"429": 828
 },
 "excluded_citizen_only": 0,
-"failed": 1083,
+"failed": 855,
 "immediate": 0,
-"interns": 7458,
-"jobs": 180709,
-"new_alerts": 0,
-"ok": 3831,
-"ran_at": "2026-12-24 16:44 ET",
-"throttled": 1082,
+"interns": 7490,
+"jobs": 182003,
+"new_alerts": 2,
+"ok": 3862,
+"ran_at": "2026-12-24 16:54 ET",
+"throttled": 854,
 "top_boards": 403,
-"top_ok": 373,
-"tracked_intern_postings": 35915
+"top_ok": 379,
+"tracked_intern_postings": 35917
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8714,6 +8714,7 @@
 "faithtechnologies|ai engineer": 1798050263,
 "faithtechnologies|cybersecurity": 1798136142,
 "faithtechnologies|data engineering internships": 1798050263,
+"fannie mae|cybersecurity enterprise program": 1798149266,
 "farm credit bank of texas|ai cloud data engineer ml platform": 1797318053,
 "federal home loan bank of indianapolis|analytics engineer": 1796141278,
 "federal reserve system|c generalist p": 1796146428,
@@ -12507,6 +12508,7 @@
 "sargent and lundy|engineering mechanical nuclear": 1796047092,
 "sartorius|bioprocessing ma marlborough research scale small": 1796926411,
 "sartorius|cell ma marlborough preservation research": 1796926411,
+"sartorius|downstream ma marlborough processing research": 1798149266,
 "sasaki associates|architecture bos den landscape ny": 1797454410,
 "sasaki associates|architecture boston": 1797454410,
 "sasaki associates|boston design ny or urban": 1797454410,
@@ -14090,5 +14092,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2108
+"sweep_n": 2109
 }
