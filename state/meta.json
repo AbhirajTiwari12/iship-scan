@@ -5939,9 +5939,9 @@
 "greenhouse:amca": 70,
 "greenhouse:apolloio": 91,
 "greenhouse:auctane": 83,
-"greenhouse:breezecash": 18,
+"greenhouse:breezecash": 19,
 "greenhouse:coursera": 19,
-"greenhouse:cribl": 71,
+"greenhouse:cribl": 72,
 "greenhouse:defenseunicorns": 24,
 "greenhouse:drivewealth": 58,
 "greenhouse:hankooktireamericacorp": 80,
@@ -5952,7 +5952,7 @@
 "greenhouse:qgenda": 65,
 "greenhouse:shein": 91,
 "greenhouse:speechmatics": 35,
-"greenhouse:udemy": 326,
+"greenhouse:udemy": 327,
 "greenhouse:unlimitedtechnology": 10,
 "greenhouse:xai": 344,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6291,24 +6291,25 @@
 "fails_v": 2,
 "last_digest": 1798081216,
 "last_run": {
-"boards": 869,
-"duration_s": 186.9,
+"boards": 4724,
+"duration_s": 397.2,
 "errors": {
-"0": 57,
-"429": 286
+"0": 41,
+"404": 3,
+"429": 895
 },
 "excluded_citizen_only": 0,
-"failed": 343,
+"failed": 939,
 "immediate": 0,
-"interns": 3130,
-"jobs": 54628,
-"new_alerts": 0,
-"ok": 526,
-"ran_at": "2026-12-23 22:56 ET",
-"throttled": 343,
-"top_boards": 403,
-"top_ok": 351,
-"tracked_intern_postings": 35570
+"interns": 7293,
+"jobs": 180312,
+"new_alerts": 1,
+"ok": 3785,
+"ran_at": "2026-12-23 23:00 ET",
+"throttled": 936,
+"top_boards": 404,
+"top_ok": 364,
+"tracked_intern_postings": 35571
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11962,7 +11963,7 @@
 "robert bosch venture capital|ai engineering native software": 1797864929,
 "robert bosch venture capital|ai foundation ml models": 1797898385,
 "robert bosch venture capital|ai research": 1796230471,
-"robert bosch venture capital|assistant digital engagement operations": 1797505124,
+"robert bosch venture capital|assistant digital engagement operations": 1798084827,
 "robert bosch venture capital|assistant engineering genai knowledge": 1797519026,
 "robert bosch venture capital|assistant hrbp": 1796696603,
 "robert bosch venture capital|at belgium bosch brussels opportunities": 1797243884,
@@ -13970,5 +13971,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2034
+"sweep_n": 2035
 }

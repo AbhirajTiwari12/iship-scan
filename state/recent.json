@@ -78088,5 +78088,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:6e218e60-e2d7-42ba-ad2d-90891778660c",
 "_ts": 1798079737
+},
+{
+"role_title": "[Internship] Digital Engagement & Operations Assistant Intern",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-23 23:04 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000168853259",
+"detected_at": "2026-12-23 23:00 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Thành phố Hồ Chí Minh, VN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000168853259",
+"_ts": 1798084827
 }
 ]
