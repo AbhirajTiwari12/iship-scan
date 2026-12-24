@@ -5949,7 +5949,7 @@
 "greenhouse:layerzerolabs": 29,
 "greenhouse:lucidbots": 66,
 "greenhouse:omnicomhealth": 11,
-"greenhouse:qgenda": 63,
+"greenhouse:qgenda": 64,
 "greenhouse:shein": 91,
 "greenhouse:speechmatics": 35,
 "greenhouse:udemy": 326,
@@ -6216,9 +6216,9 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 59,
+"lever:3pillarglobal": 60,
 "lever:gravie": 62,
-"lever:zushealth": 43,
+"lever:zushealth": 44,
 "rippling:duku-ai": 60,
 "workable:coldquanta": 33,
 "workable:twgai": 76,
@@ -6287,27 +6287,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798065334,
+"last_digest": 1798072493,
 "last_run": {
-"boards": 4921,
-"duration_s": 539.2,
+"boards": 4724,
+"duration_s": 366.6,
 "errors": {
-"0": 36,
+"0": 21,
 "404": 3,
-"429": 1096
+"429": 813
 },
 "excluded_citizen_only": 0,
-"failed": 1135,
-"immediate": 0,
-"interns": 7244,
-"jobs": 179441,
+"failed": 837,
+"immediate": 1,
+"interns": 7501,
+"jobs": 183068,
 "new_alerts": 2,
-"ok": 3786,
-"ran_at": "2026-12-23 19:25 ET",
-"throttled": 1132,
+"ok": 3887,
+"ran_at": "2026-12-23 19:34 ET",
+"throttled": 834,
 "top_boards": 405,
-"top_ok": 367,
-"tracked_intern_postings": 35505
+"top_ok": 388,
+"tracked_intern_postings": 35511
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8488,6 +8488,7 @@
 "elevance health|business carelonrx data services": 1796862724,
 "elevance health|engineering graduate": 1796421610,
 "elevance health|engineering undergraduate": 1796421610,
+"elevance health|pharmacy": 1798072493,
 "eli lilly and|ai data discovery phd science": 1796202102,
 "eli lilly and|analytics customer data engineering insights": 1796216814,
 "eli lilly and|technology": 1796216814,
@@ -9690,6 +9691,7 @@
 "intuitive surgical|ai engineer global operations solutions": 1796178661,
 "intuitive surgical|ai engineer ml": 1796065389,
 "intuitive surgical|ai engineering global operations solutions": 1796170330,
+"intuitive surgical|ai research": 1798072493,
 "intuitive surgical|analytics data engineering science": 1796171972,
 "intuitive surgical|analytics data product science": 1796158331,
 "intuitive surgical|biological device medical reprocessing safety sterilization": 1797533334,
@@ -13951,5 +13953,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2020
+"sweep_n": 2021
 }
