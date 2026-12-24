@@ -6217,7 +6217,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 61,
-"lever:bumbleinc": 14,
+"lever:bumbleinc": 16,
 "lever:gravie": 66,
 "lever:zushealth": 45,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
@@ -6291,24 +6291,24 @@
 "last_digest": 1798124590,
 "last_run": {
 "boards": 868,
-"duration_s": 210.7,
+"duration_s": 198.3,
 "errors": {
-"0": 50,
+"0": 47,
 "404": 1,
-"429": 281
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 332,
+"failed": 320,
 "immediate": 0,
-"interns": 3150,
-"jobs": 54796,
-"new_alerts": 2,
-"ok": 536,
-"ran_at": "2026-12-24 10:39 ET",
-"throttled": 331,
+"interns": 3222,
+"jobs": 55304,
+"new_alerts": 1,
+"ok": 548,
+"ran_at": "2026-12-24 10:46 ET",
+"throttled": 319,
 "top_boards": 404,
 "top_ok": 363,
-"tracked_intern_postings": 35721
+"tracked_intern_postings": 35723
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13730,6 +13730,7 @@
 "walmart|corporate delivery engagement last loyalty mile rewards": 1798000890,
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1797896533,
+"walmart|grad optometrist pre wm": 1798127174,
 "walmart|grad pharmacy pre wm": 1797976487,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
