@@ -78012,5 +78012,24 @@
 "source": "workday",
 "id": "wd:jci:JCI:WD30288811",
 "_ts": 1798099176
+},
+{
+"role_title": "Intern, Spatial AI",
+"company": "Wayve",
+"posted_at": "2026-12-24 04:04 ET",
+"link": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
+"detected_at": "2026-12-24 04:09 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "AI/ML",
+"location": "Office - Sunnyvale USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 96,
+"source": "feed:zshah",
+"id": "fd:zshah:ashby:wayve:4647155f-9251-4dd8-90e7-66acf43da25d",
+"_ts": 1798103380
 }
 ]
