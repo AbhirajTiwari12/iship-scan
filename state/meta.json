@@ -5949,7 +5949,7 @@
 "greenhouse:layerzerolabs": 29,
 "greenhouse:lucidbots": 66,
 "greenhouse:omnicomhealth": 11,
-"greenhouse:qgenda": 64,
+"greenhouse:qgenda": 65,
 "greenhouse:shein": 91,
 "greenhouse:speechmatics": 35,
 "greenhouse:udemy": 326,
@@ -6216,9 +6216,9 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 60,
+"lever:3pillarglobal": 61,
 "lever:gravie": 62,
-"lever:zushealth": 44,
+"lever:zushealth": 45,
 "rippling:duku-ai": 60,
 "workable:coldquanta": 33,
 "workable:twgai": 76,
@@ -6289,25 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1798072493,
 "last_run": {
-"boards": 4724,
-"duration_s": 366.6,
+"boards": 4921,
+"duration_s": 521.9,
 "errors": {
-"0": 21,
+"0": 31,
 "404": 3,
-"429": 813
+"429": 1033
 },
 "excluded_citizen_only": 0,
-"failed": 837,
+"failed": 1067,
 "immediate": 1,
-"interns": 7501,
-"jobs": 183068,
-"new_alerts": 2,
-"ok": 3887,
-"ran_at": "2026-12-23 19:34 ET",
-"throttled": 834,
+"interns": 7446,
+"jobs": 181759,
+"new_alerts": 1,
+"ok": 3854,
+"ran_at": "2026-12-23 19:54 ET",
+"throttled": 1064,
 "top_boards": 405,
-"top_ok": 388,
-"tracked_intern_postings": 35511
+"top_ok": 375,
+"tracked_intern_postings": 35517
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8912,7 +8912,7 @@
 "ge vernova|engineer field": 1797338095,
 "ge vernova|engineer ge gridos software test vernova": 1796952677,
 "ge vernova|engineer ge manufacturing vernova": 1797462810,
-"ge vernova|engineering field gas ge power vernova": 1798050640,
+"ge vernova|engineering field gas ge power vernova": 1798073663,
 "ge vernova|engineering ge grid vernova": 1796911640,
 "ge vernova|engineering ge lean manufacturing vernova": 1797961289,
 "ge vernova|engineering ge service steam vernova": 1797456933,
@@ -13953,5 +13953,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2021
+"sweep_n": 2022
 }
