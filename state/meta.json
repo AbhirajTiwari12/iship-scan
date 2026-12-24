@@ -5928,7 +5928,7 @@
 "ashby:corvus-robotics": 26,
 "ashby:cursor": 354,
 "ashby:dittoai": 27,
-"ashby:lendable": 69,
+"ashby:lendable": 70,
 "ashby:limble": 85,
 "ashby:oligo": 35,
 "ashby:parabola-io": 66,
@@ -5943,7 +5943,7 @@
 "greenhouse:coursera": 19,
 "greenhouse:cribl": 76,
 "greenhouse:defenseunicorns": 24,
-"greenhouse:drivewealth": 61,
+"greenhouse:drivewealth": 62,
 "greenhouse:hankooktireamericacorp": 84,
 "greenhouse:interwellhealth": 22,
 "greenhouse:layerzerolabs": 30,
@@ -6220,7 +6220,7 @@
 "lever:bumbleinc": 18,
 "lever:gravie": 66,
 "lever:zushealth": 45,
-"oracle:jpmc.fa.oraclecloud.com|CX_1001": 13,
+"oracle:jpmc.fa.oraclecloud.com|CX_1001": 18,
 "rippling:duku-ai": 64,
 "workable:coldquanta": 35,
 "workable:twgai": 80,
@@ -6243,7 +6243,7 @@
 "workday:gen|wd1|careers": 32,
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
-"workday:gtsgbu|wd3|Careers": 232,
+"workday:gtsgbu|wd3|Careers": 235,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
@@ -6290,27 +6290,27 @@
 "fails_v": 2,
 "last_digest": 1798129865,
 "last_run": {
-"boards": 4728,
-"duration_s": 405.2,
+"boards": 4925,
+"duration_s": 639.3,
 "errors": {
 "0": 28,
 "302": 1,
 "403": 1,
-"404": 3,
-"429": 894
+"404": 2,
+"429": 1112
 },
 "excluded_citizen_only": 0,
-"failed": 927,
+"failed": 1144,
 "immediate": 0,
-"interns": 7411,
-"jobs": 181082,
-"new_alerts": 2,
-"ok": 3801,
-"ran_at": "2026-12-24 12:29 ET",
-"throttled": 922,
+"interns": 7304,
+"jobs": 179169,
+"new_alerts": 0,
+"ok": 3781,
+"ran_at": "2026-12-24 12:49 ET",
+"throttled": 1140,
 "top_boards": 403,
-"top_ok": 382,
-"tracked_intern_postings": 35749
+"top_ok": 381,
+"tracked_intern_postings": 35753
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14018,5 +14018,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2091
+"sweep_n": 2092
 }
