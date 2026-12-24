@@ -6220,6 +6220,7 @@
 "lever:bumbleinc": 6,
 "lever:gravie": 62,
 "lever:zushealth": 45,
+"oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 60,
 "workable:coldquanta": 33,
 "workable:twgai": 76,
@@ -6290,24 +6291,25 @@
 "fails_v": 2,
 "last_digest": 1798081216,
 "last_run": {
-"boards": 4715,
-"duration_s": 331.7,
+"boards": 870,
+"duration_s": 202.1,
 "errors": {
-"0": 38,
-"429": 895
+"0": 70,
+"302": 1,
+"429": 285
 },
 "excluded_citizen_only": 0,
-"failed": 933,
+"failed": 356,
 "immediate": 0,
-"interns": 7274,
-"jobs": 180198,
+"interns": 3082,
+"jobs": 54320,
 "new_alerts": 0,
-"ok": 3782,
-"ran_at": "2026-12-23 22:00 ET",
-"throttled": 933,
+"ok": 514,
+"ran_at": "2026-12-23 22:26 ET",
+"throttled": 355,
 "top_boards": 403,
-"top_ok": 360,
-"tracked_intern_postings": 35564
+"top_ok": 340,
+"tracked_intern_postings": 35568
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13969,5 +13971,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2031
+"sweep_n": 2032
 }
