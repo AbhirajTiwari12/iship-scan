@@ -5922,7 +5922,7 @@
 "fails": {
 "ashby:ai-bio": 21,
 "ashby:apiphany": 14,
-"ashby:bridger": 29,
+"ashby:bridger": 30,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 319,
 "ashby:context": 64,
 "ashby:corvus-robotics": 26,
@@ -5931,7 +5931,7 @@
 "ashby:lendable": 66,
 "ashby:limble": 85,
 "ashby:oligo": 31,
-"ashby:parabola-io": 65,
+"ashby:parabola-io": 66,
 "ashby:the-robotics-company": 88,
 "greenhouse:60decibelsinc": 42,
 "greenhouse:abnormalsecurity": 80,
@@ -5953,7 +5953,7 @@
 "greenhouse:shein": 91,
 "greenhouse:speechmatics": 35,
 "greenhouse:udemy": 339,
-"greenhouse:unlimitedtechnology": 13,
+"greenhouse:unlimitedtechnology": 14,
 "greenhouse:xai": 344,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6218,7 +6218,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 61,
 "lever:bumbleinc": 6,
-"lever:gravie": 62,
+"lever:gravie": 63,
 "lever:zushealth": 45,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 64,
@@ -6290,25 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1798081216,
 "last_run": {
-"boards": 4919,
-"duration_s": 493.9,
+"boards": 870,
+"duration_s": 211.3,
 "errors": {
-"0": 41,
-"404": 3,
-"429": 943
+"0": 45,
+"429": 276
 },
 "excluded_citizen_only": 0,
-"failed": 987,
+"failed": 321,
 "immediate": 0,
-"interns": 7446,
-"jobs": 182276,
-"new_alerts": 2,
-"ok": 3932,
-"ran_at": "2026-12-24 04:39 ET",
-"throttled": 984,
+"interns": 3225,
+"jobs": 55390,
+"new_alerts": 1,
+"ok": 549,
+"ran_at": "2026-12-24 05:12 ET",
+"throttled": 321,
 "top_boards": 403,
-"top_ok": 359,
-"tracked_intern_postings": 35654
+"top_ok": 366,
+"tracked_intern_postings": 35657
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6507,6 +6506,7 @@
 "aerovironment|engineering learning machine": 1797974320,
 "aerovironment|engineering manufacturing": 1798051575,
 "aerovironment|engineering mechanical": 1797267850,
+"aerovironment|engineering mechanical space technologies": 1798107166,
 "aerovironment|engineering mechanical titan": 1796240011,
 "aerovironment|engineering product": 1798020173,
 "aerovironment|engineering product test": 1797997093,
@@ -13989,5 +13989,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2058
+"sweep_n": 2060
 }

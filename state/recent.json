@@ -1,43 +1,5 @@
 [
 {
-"role_title": "#DISCOVER I 2027/2028 Quality Team (Cádiz)- Support to transformation project Internship",
-"company": "Airbus",
-"posted_at": "2026-12-10 05:04 ET (first seen)",
-"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Cadiz-Area/XMLNAME--DISCOVER-I-2027-2028-Quality-Team--Cdiz---Support-to-transformation-project-Internship_JR10455676",
-"detected_at": "2026-12-10 05:04 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "Other Eng",
-"location": "Cadiz Area",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 68,
-"source": "workday",
-"id": "wd:ag:Airbus:JR10455676",
-"_ts": 1796897042
-},
-{
-"role_title": "Internship Mechatronics",
-"company": "Philips",
-"posted_at": "2026-12-10 05:12 ET (first seen)",
-"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Best/Internship-Mechatronics_596526",
-"detected_at": "2026-12-10 05:12 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "General",
-"location": "Best",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 77,
-"source": "workday",
-"id": "wd:philips:jobs-and-careers:596526",
-"_ts": 1796897543
-},
-{
 "role_title": "Quantum Information Research Intern",
 "company": "Nokia",
 "posted_at": "2026-12-10",
@@ -78088,5 +78050,24 @@
 "source": "workday",
 "id": "wd:richemont:richemont:JR131800",
 "_ts": 1798105153
+},
+{
+"role_title": "Mechanical Engineering Intern - Space Technologies",
+"company": "AeroVironment",
+"posted_at": "2026-12-22",
+"link": "https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Mechanical-Engineering-Intern---Space-Technologies_9247?utm_source=zapply",
+"detected_at": "2026-12-24 05:12 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Albuquerque, NM",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 28,
+"source": "feed:zapply",
+"id": "fd:zapply:ayjobs.com/AVAV/job/Albuquerque-NM/Mechanical-Engineering-Intern---Space-Technologies_9247",
+"_ts": 1798107166
 }
 ]
