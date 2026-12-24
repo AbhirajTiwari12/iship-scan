@@ -5923,14 +5923,14 @@
 "ashby:ai-bio": 25,
 "ashby:apiphany": 14,
 "ashby:bridger": 30,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 327,
-"ashby:context": 67,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 331,
+"ashby:context": 68,
 "ashby:corvus-robotics": 26,
 "ashby:cursor": 354,
 "ashby:dittoai": 31,
-"ashby:icon": 4,
+"ashby:icon": 5,
 "ashby:lendable": 70,
-"ashby:limble": 88,
+"ashby:limble": 89,
 "ashby:oligo": 35,
 "ashby:parabola-io": 66,
 "ashby:the-robotics-company": 88,
@@ -6291,25 +6291,25 @@
 "fails_v": 2,
 "last_digest": 1798140858,
 "last_run": {
-"boards": 869,
-"duration_s": 191.4,
+"boards": 4923,
+"duration_s": 530.2,
 "errors": {
-"0": 47,
-"404": 1,
-"429": 286
+"0": 46,
+"404": 4,
+"429": 1081
 },
 "excluded_citizen_only": 0,
-"failed": 334,
-"immediate": 0,
-"interns": 3199,
-"jobs": 54943,
-"new_alerts": 0,
-"ok": 535,
-"ran_at": "2026-12-24 14:34 ET",
-"throttled": 333,
+"failed": 1131,
+"immediate": 1,
+"interns": 7321,
+"jobs": 179467,
+"new_alerts": 1,
+"ok": 3792,
+"ran_at": "2026-12-24 14:47 ET",
+"throttled": 1127,
 "top_boards": 403,
-"top_ok": 357,
-"tracked_intern_postings": 35868
+"top_ok": 360,
+"tracked_intern_postings": 35870
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9488,6 +9488,7 @@
 "hpe university|engineering systems": 1796720373,
 "hpe|associate computing hpe labs quantum research": 1797481914,
 "hpe|cloud developer": 1796958635,
+"hpe|solutions technology": 1798141659,
 "hp|agentic ai focus insight marketing portfolio product strategy": 1796331405,
 "hp|analysis engineering fluidics group modeling thermal": 1796436162,
 "hp|automation finance process robotic": 1796759827,
@@ -14078,5 +14079,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2099
+"sweep_n": 2100
 }
