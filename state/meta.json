@@ -5933,9 +5933,9 @@
 "ashby:oligo": 31,
 "ashby:parabola-io": 62,
 "ashby:the-robotics-company": 88,
-"greenhouse:60decibelsinc": 39,
+"greenhouse:60decibelsinc": 41,
 "greenhouse:abnormalsecurity": 80,
-"greenhouse:adelphirealworld": 11,
+"greenhouse:adelphirealworld": 13,
 "greenhouse:amca": 70,
 "greenhouse:apolloio": 91,
 "greenhouse:auctane": 83,
@@ -6292,24 +6292,24 @@
 "last_digest": 1798081216,
 "last_run": {
 "boards": 4924,
-"duration_s": 509.3,
+"duration_s": 448.3,
 "errors": {
-"0": 44,
-"404": 1,
-"429": 1086
+"0": 41,
+"404": 2,
+"429": 1088
 },
 "excluded_citizen_only": 0,
 "failed": 1131,
 "immediate": 0,
-"interns": 7362,
-"jobs": 179572,
-"new_alerts": 0,
+"interns": 7253,
+"jobs": 178916,
+"new_alerts": 1,
 "ok": 3793,
-"ran_at": "2026-12-24 00:18 ET",
-"throttled": 1130,
+"ran_at": "2026-12-24 00:45 ET",
+"throttled": 1129,
 "top_boards": 403,
 "top_ok": 364,
-"tracked_intern_postings": 35610
+"tracked_intern_postings": 35624
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13515,6 +13515,7 @@
 "utah retirement systems|actuarial": 1796586270,
 "uta|analytics data reporting": 1797451399,
 "uthealth houston|fort health hood mental therapist": 1797905225,
+"uw health|professional radiologic student": 1798091126,
 "valeo|chemistry round year": 1796147598,
 "valeo|engineering production systems trainee valeo": 1796416736,
 "valley national bank|ai data science": 1797785001,
@@ -13985,5 +13986,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2040
+"sweep_n": 2042
 }

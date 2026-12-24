@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Consulting Analyst Intern (LCS)",
-"company": "Rockwell Automation",
-"posted_at": "2026-12-10 00:35 ET (first seen)",
-"link": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Colorado-United-States/Consulting-Analyst-Intern--LCS-_R26-5073-1",
-"detected_at": "2026-12-10 00:35 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "General",
-"location": "2 Locations",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 77,
-"source": "workday",
-"id": "wd:rockwellautomation:External_Rockwell_Automation:R26-5073",
-"_ts": 1796880922
-},
-{
-"role_title": "PDS Summer 2027 Internship - Lincoln, NE",
-"company": "JLL",
-"posted_at": "2026-12-10 00:35 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549760?s=gh-internships-2027",
-"detected_at": "2026-12-10 00:35 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "New York, NY",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 39,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-jll-jllcareers-REQ549760",
-"_ts": 1796880922
-},
-{
 "role_title": "Industrial Engineering Intern II, Summer 2027 - Austin, TX",
 "company": "BAE Systems",
 "posted_at": "2026-12-08",
@@ -78183,5 +78145,24 @@
 "source": "oracle",
 "id": "or:fa-espx-saasfaprod1:CX_1:2444486",
 "_ts": 1798088877
+},
+{
+"role_title": "Professional Student Radiologic Intern",
+"company": "UW Health",
+"posted_at": "2026-12-24",
+"link": "https://eimy.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/54646",
+"detected_at": "2026-12-24 00:45 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Rockford, IL, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "oracle",
+"id": "or:eimy:CX_1:54646",
+"_ts": 1798091126
 }
 ]
