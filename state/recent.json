@@ -1,24 +1,5 @@
 [
 {
-"role_title": "2027 Internship- Hardware Engineer (FPGA)",
-"company": "Virtu Financial",
-"posted_at": "2026-12-10 11:21 ET",
-"link": "https://job-boards.greenhouse.io/virturecruitinghidden/jobs/8869070002",
-"detected_at": "2026-12-10 11:25 ET",
-"priority": "IMMEDIATE",
-"group": 0,
-"tier": "B+",
-"category": "Hardware/Chips",
-"location": "Austin",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 98,
-"source": "greenhouse",
-"id": "gh:virturecruitinghidden:8869070002",
-"_ts": 1796919930
-},
-{
 "role_title": "2027 Summer Internship (US) - Product Management, Advanced Data Capture",
 "company": "Zebra Technologies",
 "posted_at": "2026-12-10 11:32 ET (first seen)",
@@ -77081,5 +77062,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:8a941886-758f-4606-838c-624e65db1f94",
 "_ts": 1798128125
+},
+{
+"role_title": "Building Envelope Internship",
+"company": "SOCOTEC Global",
+"posted_at": "2026-12-24 11:34 ET",
+"link": "https://jobs.smartrecruiters.com/Socotec/744000168908136",
+"detected_at": "2026-12-24 11:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Boston, MA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:Socotec:744000168908136",
+"_ts": 1798129865
+},
+{
+"role_title": "Life Safety – Fire & Life Safety Engineering Intern",
+"company": "SOCOTEC Global",
+"posted_at": "2026-12-24 11:35 ET",
+"link": "https://jobs.smartrecruiters.com/Socotec/744000168909285",
+"detected_at": "2026-12-24 11:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Coral Gables, FL, US | Worcester, MA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:Socotec:744000168909285",
+"_ts": 1798129865
 }
 ]

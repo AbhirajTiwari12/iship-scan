@@ -1,20 +1,28 @@
-# Internship digest — Thu Dec 24, 10:03 AM ET
+# Internship digest — Thu Dec 24, 11:31 AM ET
 
-**4 new** since the last digest · 39 more from the past 12h still worth applying to.
+**8 new** since the last digest · 41 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 2 new
+## Group 3 · Smaller / lesser-known companies — 6 new
 
-- **Evolve Technology** — [Applied Scientist Intern, CV & Sensor Fusion (Summer 27)](https://apply.workable.com/j/D87892FB3B)  
-  Waltham, Massachusetts, United States · posted 2026-12-24 · AI/ML
-- **Guardant Health** — [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1)  
-  Palo Alto, CA · posted 2026-12-23 19:00 ET · AI/ML · ❔ eligibility unverified
+- **Summit Credit Union** — [Software/Application Engineer Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6)  
+  Cottage Grove, WI · posted 2026-12-24 10:21 ET · SWE
+- **Zions Bancorporation** — [Software Engineer Intern](https://go.vansh.nyc/28N)  
+  Midvale, UT · posted 2026-12-23 16:27 ET · SWE
+- **Evolve Technology** — [Applied Scientist Intern - CV & Sensor Fusion](https://apply.workable.com/evolv-technology/j/D87892FB3B/apply)  
+  Waltham, MA · posted 2026-12-24 10:31 ET · AI/ML · ❔ eligibility unverified
+- **SOCOTEC Global** — [Building Envelope Internship](https://jobs.smartrecruiters.com/Socotec/744000168908136)  
+  Boston, MA, US · posted 2026-12-24 11:34 ET · General
+- **Summit Credit Union** — [Data Analyst Intern](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351)  
+  Cottage Grove, WI · posted 2026-12-24 10:21 ET · General
+- **SOCOTEC Global** — [Life Safety – Fire & Life Safety Engineering Intern](https://jobs.smartrecruiters.com/Socotec/744000168909285)  
+  Coral Gables, FL, US | Worcester, MA, US · posted 2026-12-24 11:35 ET · Other Eng
 
 ## Group 4 · Big-name non-tech companies with software teams — 2 new
 
-- **Genentech** — [2027 Summer Intern - Functional Genomics (Automation)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071)  
-  South San Francisco · posted 2026-12-24 09:05 ET (first seen) · G4 · SWE
-- **Genentech** — [2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development Sciences](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-133190)  
-  South San Francisco · posted 2026-12-24 09:54 ET (first seen) · G4 · General
+- **Marriott International** — [University Intern-CALA](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26166641)  
+  Puerto Vallarta, JAL, Mexico | Punta Mita, NAY, Mexico · posted 2026-12-24 · G4 · General
+- **Walmart** — [(USA) Optometrist Pre-Grad Intern - Wm](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-NY-CHEEKTOWAGA-02586-WM-SUPERCENTER/XMLNAME--USA--Optometrist-Pre-Grad-Intern---Wm_R-2746298-1)  
+  (USA) NY CHEEKTOWAGA 02586 WM SUPERCENTER · posted 2026-12-24 10:46 ET (first seen) · G4 · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -39,8 +47,6 @@
   Columbus, IN, United States · posted 2026-12-24 · C+ · EE/ECE
 - **Cummins** — [Electronic Systems Co-op](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383)  
   Columbus, IN · posted 2026-12-24 06:17 ET · C+ · EE/ECE · ❔ eligibility unverified
-- **DXC Technology** — [Technical Intern](https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/CHN---WUHAN/Technical-Intern_51597078)  
-  CHN - WUHAN · posted 2026-12-23 23:28 ET (first seen) · C · SWE
 - **Cummins** — [Product Functional Test - Summer Internship Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444423)  
   Columbus, IN, United States · posted 2026-12-24 · C+ · General
 - **Cummins** — [Manufacturing Summer Internship Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444507)  
@@ -73,12 +79,14 @@
 
 ### Group 3 · Smaller / lesser-known companies
 
+- **Evolve Technology** — [Applied Scientist Intern, CV & Sensor Fusion (Summer 27)](https://apply.workable.com/j/D87892FB3B)  
+  Waltham, Massachusetts, United States · posted 2026-12-24 · AI/ML
 - **Robert Bosch Venture Capital** — [Digital Projects & Analytics Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168893289)  
   Beograd, RS · posted 2026-12-24 07:53 ET · SWE
 - **M&G** — [Technology Internship (Stirling)](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/Stirling/Technology-Internship--Stirling-_R20892)  
   Stirling · posted 2026-12-24 04:39 ET (first seen) · SWE
-- **Robert Bosch Venture Capital** — [[Internship] Digital Engagement & Operations Assistant Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168853259)  
-  Thành phố Hồ Chí Minh, VN · posted 2026-12-23 23:04 ET · SWE
+- **Guardant Health** — [AI/Data Science Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1)  
+  Palo Alto, CA · posted 2026-12-23 19:00 ET · AI/ML · ❔ eligibility unverified
 - **Guardant Health** — [Machine Learning Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Redwood-City-CA/Clinical-Education-Intern_R-101672-1)  
   Palo Alto, CA · posted 2026-12-23 19:00 ET · AI/ML · ❔ eligibility unverified
 - **Guardant Health** — [Web Applications Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1)  
@@ -105,4 +113,11 @@
   Šimanovci, Vojvodina, RS · posted 2026-12-24 04:22 ET · Other Eng
 - **AeroVironment** — [Mechanical Engineering Intern - Space Technologies](https://avav.wd1.myworkdayjobs.com/AVAV/job/Albuquerque-NM/Mechanical-Engineering-Intern---Space-Technologies_9247?utm_source=zapply)  
   Albuquerque, NM · posted 2026-12-22 · Other Eng · ❔ eligibility unverified
+
+### Group 4 · Big-name non-tech companies with software teams
+
+- **Genentech** — [2027 Summer Intern - Functional Genomics (Automation)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071)  
+  South San Francisco · posted 2026-12-24 09:05 ET (first seen) · G4 · SWE
+- **Genentech** — [2027 Summer Intern - Translational Pharmacokinetics & Pharmacodynamics (tPKPD) - Development Sciences](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Translational-Pharmacokinetics---Pharmacodynamics--tPKPD----Development-Sciences_202612-133190)  
+  South San Francisco · posted 2026-12-24 09:54 ET (first seen) · G4 · General
 

@@ -6288,26 +6288,26 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798124590,
+"last_digest": 1798129865,
 "last_run": {
-"boards": 4911,
-"duration_s": 538.5,
+"boards": 4714,
+"duration_s": 432.0,
 "errors": {
-"0": 31,
-"429": 1106
+"0": 41,
+"429": 848
 },
-"excluded_citizen_only": 0,
-"failed": 1137,
+"excluded_citizen_only": 1,
+"failed": 889,
 "immediate": 0,
-"interns": 7258,
-"jobs": 179039,
-"new_alerts": 0,
-"ok": 3774,
-"ran_at": "2026-12-24 11:21 ET",
-"throttled": 1137,
+"interns": 7366,
+"jobs": 180639,
+"new_alerts": 2,
+"ok": 3825,
+"ran_at": "2026-12-24 11:31 ET",
+"throttled": 889,
 "top_boards": 403,
-"top_ok": 367,
-"tracked_intern_postings": 35733
+"top_ok": 359,
+"tracked_intern_postings": 35741
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12739,7 +12739,9 @@
 "snorkel ai|research rl": 1796169894,
 "societe generale de surveillance sgs|helpdesk it": 1797491107,
 "societe generale de surveillance sgs|national student uae": 1797921743,
-"socotec|construction engineering materials technician": 1797618180,
+"socotec|building envelope": 1798129865,
+"socotec|construction engineering materials technician": 1798129865,
+"socotec|engineering fire life safety": 1798129865,
 "solar turbines|ehs": 1797266831,
 "solar turbines|engineering": 1796411618,
 "solenis|": 1797267850,
@@ -14008,5 +14010,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2086
+"sweep_n": 2087
 }
