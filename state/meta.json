@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 24,
+"ashby:ai-bio": 25,
 "ashby:apiphany": 14,
 "ashby:bridger": 30,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 319,
@@ -5947,7 +5947,7 @@
 "greenhouse:hankooktireamericacorp": 84,
 "greenhouse:interwellhealth": 22,
 "greenhouse:layerzerolabs": 30,
-"greenhouse:lucidbots": 68,
+"greenhouse:lucidbots": 69,
 "greenhouse:omnicomhealth": 15,
 "greenhouse:qgenda": 65,
 "greenhouse:shein": 91,
@@ -6217,7 +6217,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 61,
-"lever:bumbleinc": 16,
+"lever:bumbleinc": 18,
 "lever:gravie": 66,
 "lever:zushealth": 45,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798124590,
 "last_run": {
-"boards": 868,
-"duration_s": 198.3,
+"boards": 4918,
+"duration_s": 525.8,
 "errors": {
-"0": 47,
-"404": 1,
-"429": 272
+"0": 36,
+"404": 3,
+"429": 1053
 },
 "excluded_citizen_only": 0,
-"failed": 320,
+"failed": 1092,
 "immediate": 0,
-"interns": 3222,
-"jobs": 55304,
+"interns": 7364,
+"jobs": 180334,
 "new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-24 10:46 ET",
-"throttled": 319,
+"ok": 3826,
+"ran_at": "2026-12-24 10:52 ET",
+"throttled": 1089,
 "top_boards": 404,
-"top_ok": 363,
-"tracked_intern_postings": 35723
+"top_ok": 368,
+"tracked_intern_postings": 35728
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10459,7 +10459,7 @@
 "marriott|bvlgari hotel kitchen milano": 1796414405,
 "marriott|bvlgari hotel milano revenue": 1797371257,
 "marriott|cala finanzas n recepci university y": 1796911847,
-"marriott|cala university": 1796924123,
+"marriott|cala university": 1798127579,
 "marriott|concierge excelsior gallia hotel": 1797263227,
 "marriott|desk front university": 1797449430,
 "marriott|guest management services": 1796699998,
@@ -14008,5 +14008,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2083
+"sweep_n": 2084
 }
