@@ -6290,24 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1798129865,
 "last_run": {
-"boards": 4714,
-"duration_s": 432.0,
+"boards": 867,
+"duration_s": 189.6,
 "errors": {
-"0": 41,
-"429": 848
+"0": 49,
+"429": 272
 },
-"excluded_citizen_only": 1,
-"failed": 889,
-"immediate": 0,
-"interns": 7366,
-"jobs": 180639,
-"new_alerts": 2,
-"ok": 3825,
-"ran_at": "2026-12-24 11:31 ET",
-"throttled": 889,
+"excluded_citizen_only": 0,
+"failed": 321,
+"immediate": 1,
+"interns": 3183,
+"jobs": 55164,
+"new_alerts": 1,
+"ok": 546,
+"ran_at": "2026-12-24 11:47 ET",
+"throttled": 321,
 "top_boards": 403,
-"top_ok": 359,
-"tracked_intern_postings": 35741
+"top_ok": 365,
+"tracked_intern_postings": 35744
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8295,6 +8295,7 @@
 "cummins|functional positions product test": 1798088877,
 "cummins|information positions systems technical": 1798088877,
 "cummins|information positions technology": 1798092482,
+"cummins|information technology": 1798130865,
 "cummins|manufacturing positions": 1798088877,
 "cummins|materials positions science": 1798088877,
 "cummins|positions product systems validation": 1798088877,
