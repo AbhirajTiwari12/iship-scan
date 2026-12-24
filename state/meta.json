@@ -5952,7 +5952,7 @@
 "greenhouse:omnicomhealth": 15,
 "greenhouse:qgenda": 65,
 "greenhouse:shein": 94,
-"greenhouse:speechmatics": 36,
+"greenhouse:speechmatics": 37,
 "greenhouse:udemy": 339,
 "greenhouse:unlimitedtechnology": 14,
 "greenhouse:xai": 356,
@@ -6291,24 +6291,26 @@
 "fails_v": 2,
 "last_digest": 1798151559,
 "last_run": {
-"boards": 868,
-"duration_s": 202.0,
+"boards": 4718,
+"duration_s": 360.8,
 "errors": {
-"0": 35,
-"429": 279
+"0": 19,
+"404": 1,
+"429": 840,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 314,
+"failed": 861,
 "immediate": 0,
-"interns": 3241,
-"jobs": 55666,
-"new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-24 18:19 ET",
-"throttled": 314,
+"interns": 7460,
+"jobs": 181994,
+"new_alerts": 1,
+"ok": 3857,
+"ran_at": "2026-12-24 18:23 ET",
+"throttled": 860,
 "top_boards": 403,
-"top_ok": 369,
-"tracked_intern_postings": 35928
+"top_ok": 385,
+"tracked_intern_postings": 35929
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13033,7 +13035,7 @@
 "state street|liquidity product team": 1796254462,
 "statestreet|engineer full jan june software time": 1796154138,
 "stbancorp|management product systems": 1796061722,
-"stcu|community engagement": 1796847987,
+"stcu|community engagement": 1798154609,
 "stearns county|department information technology": 1797529266,
 "steel dynamics|electrical engineering": 1797439192,
 "steel dynamics|engineering mechanical": 1797439192,
@@ -14091,5 +14093,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2114
+"sweep_n": 2115
 }
