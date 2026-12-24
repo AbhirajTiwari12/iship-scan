@@ -6290,25 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1798113715,
 "last_run": {
-"boards": 4724,
-"duration_s": 403.7,
+"boards": 4913,
+"duration_s": 484.8,
 "errors": {
-"0": 49,
-"404": 2,
-"429": 902
+"0": 52,
+"429": 1070
 },
 "excluded_citizen_only": 0,
-"failed": 953,
-"immediate": 1,
-"interns": 7304,
-"jobs": 180211,
+"failed": 1122,
+"immediate": 0,
+"interns": 7276,
+"jobs": 178035,
 "new_alerts": 1,
-"ok": 3771,
-"ran_at": "2026-12-24 07:41 ET",
-"throttled": 951,
+"ok": 3791,
+"ran_at": "2026-12-24 08:01 ET",
+"throttled": 1122,
 "top_boards": 403,
-"top_ok": 359,
-"tracked_intern_postings": 35682
+"top_ok": 350,
+"tracked_intern_postings": 35683
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11987,6 +11986,7 @@
 "robert bosch venture capital|ai engineering native software": 1797864929,
 "robert bosch venture capital|ai foundation ml models": 1797898385,
 "robert bosch venture capital|ai research": 1796230471,
+"robert bosch venture capital|analytics digital projects": 1798117296,
 "robert bosch venture capital|assistant digital engagement operations": 1798084827,
 "robert bosch venture capital|assistant engineering genai knowledge": 1797519026,
 "robert bosch venture capital|assistant hrbp": 1796696603,
@@ -13997,5 +13997,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2071
+"sweep_n": 2072
 }
