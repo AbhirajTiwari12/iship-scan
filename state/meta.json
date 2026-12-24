@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 22,
+"ashby:ai-bio": 23,
 "ashby:apiphany": 14,
 "ashby:bridger": 30,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 319,
@@ -6217,7 +6217,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 61,
-"lever:bumbleinc": 11,
+"lever:bumbleinc": 12,
 "lever:gravie": 66,
 "lever:zushealth": 45,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
@@ -6290,24 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1798124590,
 "last_run": {
-"boards": 868,
-"duration_s": 191.3,
+"boards": 4918,
+"duration_s": 517.8,
 "errors": {
-"0": 63,
-"404": 1,
-"429": 272
+"0": 41,
+"404": 2,
+"429": 1108
 },
 "excluded_citizen_only": 0,
-"failed": 336,
+"failed": 1151,
 "immediate": 0,
-"interns": 3165,
-"jobs": 54968,
-"new_alerts": 1,
-"ok": 532,
-"ran_at": "2026-12-24 10:21 ET",
-"throttled": 335,
+"interns": 7258,
+"jobs": 179114,
+"new_alerts": 0,
+"ok": 3767,
+"ran_at": "2026-12-24 10:24 ET",
+"throttled": 1149,
 "top_boards": 404,
-"top_ok": 355,
+"top_ok": 364,
 "tracked_intern_postings": 35719
 },
 "sigs": {
@@ -14005,5 +14005,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2081
+"sweep_n": 2082
 }
