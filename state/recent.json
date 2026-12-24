@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Summer 2027 Enterprise Sourcing Intern",
-"company": "Kroger",
-"posted_at": "2026-12-10 11:53 ET (first seen)",
-"link": "https://zapply.jobs/l/d/oracle-kroger-261453?s=gh-internships-2027",
-"detected_at": "2026-12-10 11:53 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Cincinnati, OH, United States",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 39,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/oracle-kroger-261453",
-"_ts": 1796921632
-},
-{
 "role_title": "Software Programmer Intern",
 "company": "Amentum",
 "posted_at": "2026-12-10 12:03 ET (first seen)",
@@ -76891,5 +76872,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:c680f089-4450-4175-9921-a96ab6c7cb81",
 "_ts": 1798130865
+},
+{
+"role_title": "Post Undergraduate (Year-Round) Intern – Photocatalysis",
+"company": "NREL",
+"posted_at": "2026-12-24 12:00 ET (first seen)",
+"link": "https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate--Year-Round--Intern---Photocatalysis_R14734?utm_source=zapply",
+"detected_at": "2026-12-24 12:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Golden, CO",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "feed:zapply",
+"id": "fd:zapply:yjobs.com/NLR/job/Golden-CO/Post-Undergraduate--Year-Round--Intern---Photocatalysis_R14734",
+"_ts": 1798131608
 }
 ]
