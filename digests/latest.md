@@ -1,28 +1,21 @@
-# Internship digest — Thu Dec 24, 04:02 PM ET
+# Internship digest — Thu Dec 24, 05:32 PM ET
 
-**5 new** since the last digest · 96 more from the past 12h still worth applying to.
+**3 new** since the last digest · 95 more from the past 12h still worth applying to.
 
 ## Group 1 · Prestigious / high-signal (B to C) — 1 new
 
-- **HPE** — [Technology Solutions Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137?utm_source=zapply)  
-  Sunnyvale, California, United... · posted 2026-12-24 14:47 ET (first seen) · B- · SWE · ❔ eligibility unverified
-
-## Group 2 · C- tier (consulting, defense subs, IT services) — 2 new
-
-- **Parsons** — [Co-op Trainee (Electrical Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/search/job/SA---Abha/Co-op-Trainee--Electrical-Engineering---Saudi-National-_R189942)  
-  location n/a · posted 2026-12-24 15:43 ET (first seen) · C- · EE/ECE
-- **Parsons** — [Co-op Trainee (Civil Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/search/job/SA---Makkah/Co-op-Trainee--Civil-Engineering---Saudi-National-_R189909)  
-  location n/a · posted 2026-12-24 15:43 ET (first seen) · C- · Other Eng
+- **Rocket Mortgage** — [Audio Visual Integration Intern - Summer 2027](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Audio-Visual-Integration-Intern---Summer-2027_R-085543)  
+  Detroit, MI · posted 2026-12-24 16:25 ET (first seen) · C+ · General
 
 ## Group 3 · Smaller / lesser-known companies — 1 new
 
-- **Public Service Enterprise Group** — [IT Intern - EAPS Integration](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors)  
-  Newark, NJ · posted 2026-12-24 14:45 ET · SWE · ✅ US Person (PR ok)
+- **Sartorius** — [Research Intern (Downstream Processing) - Marlborough, MA](https://sartorius.wd3.myworkdayjobs.com/sartoriuscareers/job/Marlborough-MA-United-States-of-America/Research-Intern--Downstream-Processing----Onsite-Marlborough--MA_R40595)  
+  Marlborough, MA, United States of America · posted 2026-12-24 16:54 ET (first seen) · AI/ML
 
 ## Group 4 · Big-name non-tech companies with software teams — 1 new
 
-- **Kaiser Permanente** — [Data Analytics Intern](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655)  
-  Tustin, CA · posted 2026-12-24 14:57 ET · G4 · SWE
+- **Fannie Mae** — [Cybersecurity Program Intern, Enterprise](https://go.vansh.nyc/297)  
+  Reston, VA · posted 2026-12-23 19:00 ET · G4 · General · 📍DC · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -33,6 +26,8 @@
   Cambridge · posted 2026-12-24 · B · Embedded/Firmware
 - **Hewlett Packard Enterprise** — [Technology Solutions Intern](https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137)  
   Sunnyvale, California, United States of America · posted 2026-12-24 13:12 ET (first seen) · B- · SWE
+- **HPE** — [Technology Solutions Intern](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Technology-Solutions-Intern_1214137?utm_source=zapply)  
+  Sunnyvale, California, United... · posted 2026-12-24 14:47 ET (first seen) · B- · SWE · ❔ eligibility unverified
 - **Samsung** — [2027 Summer Intern, Security Research Engineer (KNOX)](https://www.dreamworkhq.com/job/df226b1d-5d74-4dd1-945a-00518c77a605?utm_source=github&utm_campaign=gh-tech-internships)  
   665 Clyde Avenue, Mountain View, CA, USA · posted 2026-12-23 18:45 ET · C+ · AI/ML
 - **Cummins** — [Information Technology Intern](https://go.vansh.nyc/28R)  
@@ -45,18 +40,15 @@
   Detroit, MI · posted 2026-12-24 14:14 ET (first seen) · C+ · General · ❔ eligibility unverified
 - **NREL** — [Post Undergraduate (Year-Round) Intern – Photocatalysis](https://nrel.wd5.myworkdayjobs.com/NLR/job/Golden-CO/Post-Undergraduate--Year-Round--Intern---Photocatalysis_R14734?utm_source=zapply)  
   Golden, CO · posted 2026-12-24 12:00 ET (first seen) · C · General · ❔ eligibility unverified
-- **GE Vernova** — [Field Engineer Intern](https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Other/Field-Engineer-Intern_26-2866-2)  
-  Other · posted 2026-12-24 05:26 ET (first seen) · C · Other Eng
-
-### Group 0 · Reach (A+ to B+)
-
-- **Wayve** — [Intern, Spatial AI](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d)  
-  Office - Sunnyvale USA · posted 2026-12-24 04:04 ET · B+ · AI/ML · ❔ eligibility unverified
 
 ### Group 2 · C- tier (consulting, defense subs, IT services)
 
 - **West Monroe** — [Cybersecurity & Cloud and Infrastructure Consulting Intern](https://go.vansh.nyc/28T)  
   New York, NY · posted 2026-12-23 11:54 ET · C- · SWE
+- **Parsons** — [Co-op Trainee (Electrical Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/search/job/SA---Abha/Co-op-Trainee--Electrical-Engineering---Saudi-National-_R189942)  
+  location n/a · posted 2026-12-24 15:43 ET (first seen) · C- · EE/ECE
+- **Parsons** — [Co-op Trainee (Civil Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/search/job/SA---Makkah/Co-op-Trainee--Civil-Engineering---Saudi-National-_R189909)  
+  location n/a · posted 2026-12-24 15:43 ET (first seen) · C- · Other Eng
 
 ### Group 3 · Smaller / lesser-known companies
 
@@ -70,6 +62,8 @@
   Shepherdstown, West Virginia, 25443, United States · posted 2026-12-23 21:40 ET · General · 📍VA/MD
 - **Contemporary American Theater Festival** — [Electrics Intern](https://www.dreamworkhq.com/job/1b125a3b-b612-4341-91bf-96046c040f57?utm_source=github&utm_campaign=gh-tech-internships)  
   Shepherdstown, West Virginia, 25443, United States · posted 2026-12-23 21:39 ET · General · 📍VA/MD
+- **Public Service Enterprise Group** — [IT Intern - EAPS Integration](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors)  
+  Newark, NJ · posted 2026-12-24 14:45 ET · SWE · ✅ US Person (PR ok)
 - **Wavestone1** — [Internship Summer 2027 - Undergraduate Level (Data & AI)](https://www.dreamworkhq.com/job/c4e61b4d-8b76-43dc-9fd3-a289df29db2c?utm_source=github&utm_campaign=gh-tech-internships)  
   Pittsburgh, PA, United States · posted 2026-12-24 01:15 ET · AI/ML
 - **Neurocrine** — [Omnichannel Analytics Intern](https://www.dreamworkhq.com/job/61428114-b037-45dd-b56d-4d2e06bc504a?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -104,8 +98,6 @@
   Waltham, Massachusetts, United States · posted 2026-12-24 · AI/ML
 - **Robert Bosch Venture Capital** — [Digital Projects & Analytics Intern](https://jobs.smartrecruiters.com/BoschGroup/744000168893289)  
   Beograd, RS · posted 2026-12-24 07:53 ET · SWE
-- **M&G** — [Technology Internship (Stirling)](https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/Stirling/Technology-Internship--Stirling-_R20892)  
-  Stirling · posted 2026-12-24 04:39 ET (first seen) · SWE
 - **Anyware Robotics** — [Robotics Infrastructure Software Intern](https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-ddb8e3fc-ed64-45c5-8a48-41c1a5125177)  
   Fremont, CA · posted 2026-12-24 · SWE · ❔ eligibility unverified
 - **ZOLL** — [Software Engineering Intern](https://zoll.wd5.myworkdayjobs.com/en-US/zollmedicalcorp/job/Chelmsford-MA/Software-Engineering-Intern_R20923)  
@@ -143,6 +135,8 @@
 
 ### Group 4 · Big-name non-tech companies with software teams
 
+- **Kaiser Permanente** — [Data Analytics Intern](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655)  
+  Tustin, CA · posted 2026-12-24 14:57 ET · G4 · SWE
 - **Takeda** — [2027 Summer Internship Program: Automation Intern](https://www.dreamworkhq.com/job/6e987ec4-cd32-4ce3-b303-67d7f40753ae?utm_source=github&utm_campaign=gh-tech-internships)  
   USA - MA - Lexington - BIO OPS · posted 2026-12-23 21:52 ET · G4 · SWE
 - **Genentech** — [2027 Summer Intern - Functional Genomics (Automation)](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Functional-Genomics--Automation-_202612-133071)  
