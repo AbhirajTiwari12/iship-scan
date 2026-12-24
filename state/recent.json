@@ -77841,5 +77841,24 @@
 "source": "workday",
 "id": "wd:gevernova:vernova_externalsite:26-2866",
 "_ts": 1798107979
+},
+{
+"role_title": "Intern",
+"company": "Maersk",
+"posted_at": "2026-12-24 05:47 ET (first seen)",
+"link": "https://maersk.wd3.myworkdayjobs.com/Maersk_Manual/job/MY---Port-Klang/Intern_R208083",
+"detected_at": "2026-12-24 05:47 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "MY - Port Klang",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:maersk:Maersk_Manual:R208083",
+"_ts": 1798109245
 }
 ]

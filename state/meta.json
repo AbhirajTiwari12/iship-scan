@@ -6218,7 +6218,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 61,
 "lever:bumbleinc": 6,
-"lever:gravie": 65,
+"lever:gravie": 66,
 "lever:zushealth": 45,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 64,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798081216,
 "last_run": {
-"boards": 4914,
-"duration_s": 649.7,
+"boards": 4717,
+"duration_s": 315.6,
 "errors": {
-"0": 26,
+"0": 41,
 "404": 1,
-"429": 1093
+"429": 872
 },
 "excluded_citizen_only": 0,
-"failed": 1120,
+"failed": 914,
 "immediate": 0,
-"interns": 7417,
-"jobs": 179192,
-"new_alerts": 0,
-"ok": 3794,
-"ran_at": "2026-12-24 05:36 ET",
-"throttled": 1119,
+"interns": 7415,
+"jobs": 180474,
+"new_alerts": 1,
+"ok": 3803,
+"ran_at": "2026-12-24 05:47 ET",
+"throttled": 913,
 "top_boards": 403,
-"top_ok": 375,
-"tracked_intern_postings": 35662
+"top_ok": 359,
+"tracked_intern_postings": 35663
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10382,6 +10382,7 @@
 "m3 insurance|cybersecurity m3": 1797217009,
 "macom|engineering linear photonics software": 1798059045,
 "madison realty|analytics business": 1796745706,
+"maersk|": 1798109245,
 "maersk|analytics insights": 1796693761,
 "magna|": 1797231851,
 "magna|ai business improvement process": 1796853458,
@@ -13990,5 +13991,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2062
+"sweep_n": 2063
 }
