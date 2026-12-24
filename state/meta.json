@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 23,
+"ashby:ai-bio": 24,
 "ashby:apiphany": 14,
 "ashby:bridger": 30,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 319,
@@ -5947,7 +5947,7 @@
 "greenhouse:hankooktireamericacorp": 84,
 "greenhouse:interwellhealth": 22,
 "greenhouse:layerzerolabs": 30,
-"greenhouse:lucidbots": 67,
+"greenhouse:lucidbots": 68,
 "greenhouse:omnicomhealth": 15,
 "greenhouse:qgenda": 65,
 "greenhouse:shein": 91,
@@ -6217,7 +6217,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 61,
-"lever:bumbleinc": 12,
+"lever:bumbleinc": 14,
 "lever:gravie": 66,
 "lever:zushealth": 45,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798124590,
 "last_run": {
-"boards": 4918,
-"duration_s": 517.8,
+"boards": 868,
+"duration_s": 210.7,
 "errors": {
-"0": 41,
-"404": 2,
-"429": 1108
+"0": 50,
+"404": 1,
+"429": 281
 },
 "excluded_citizen_only": 0,
-"failed": 1151,
+"failed": 332,
 "immediate": 0,
-"interns": 7258,
-"jobs": 179114,
-"new_alerts": 0,
-"ok": 3767,
-"ran_at": "2026-12-24 10:24 ET",
-"throttled": 1149,
+"interns": 3150,
+"jobs": 54796,
+"new_alerts": 2,
+"ok": 536,
+"ran_at": "2026-12-24 10:39 ET",
+"throttled": 331,
 "top_boards": 404,
-"top_ok": 364,
-"tracked_intern_postings": 35719
+"top_ok": 363,
+"tracked_intern_postings": 35721
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12983,6 +12983,8 @@
 "stv|engineering rail transit": 1797345546,
 "success academy charter school|athletics operations": 1797614773,
 "success today staffing|information technology unpaid": 1797049694,
+"summit credit union|analyst data": 1798126754,
+"summit credit union|application engineer software": 1798126754,
 "sunday robotics|engineer robotics systems": 1796351771,
 "sunday robotics|engineering robotics systems": 1796346105,
 "sunday|engineering robotics systems": 1796507293,
@@ -14005,5 +14007,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2082
+"sweep_n": 2083
 }
