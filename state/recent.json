@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Power Systems Intern",
-"company": "GE Vernova",
-"posted_at": "2026-12-10 06:13 ET (first seen)",
-"link": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Hyderabad/Power-Systems-Intern_R5049954-1",
-"detected_at": "2026-12-10 06:13 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "EE/ECE",
-"location": "2 Locations",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 74,
-"source": "workday",
-"id": "wd:gevernova:vernova_externalsite:R5049954",
-"_ts": 1796901226
-},
-{
 "role_title": "Antipiracy Technical Intern, Spring 2027",
 "company": "The Walt Disney Company",
 "posted_at": "2026-12-10 06:51 ET (first seen)",
@@ -77822,5 +77803,24 @@
 "source": "workday",
 "id": "wd:maersk:Maersk_Manual:R208083",
 "_ts": 1798109245
+},
+{
+"role_title": "Electronic Systems Co-op",
+"company": "Cummins",
+"posted_at": "2026-12-24 06:17 ET",
+"link": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383",
+"detected_at": "2026-12-24 06:33 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "EE/ECE",
+"location": "Columbus, IN",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 80,
+"source": "feed:simplify",
+"id": "fd:simplify:343283d1-a695-442e-a975-9cfbf0c12604",
+"_ts": 1798112035
 }
 ]

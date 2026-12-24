@@ -5944,7 +5944,7 @@
 "greenhouse:cribl": 76,
 "greenhouse:defenseunicorns": 24,
 "greenhouse:drivewealth": 58,
-"greenhouse:hankooktireamericacorp": 81,
+"greenhouse:hankooktireamericacorp": 83,
 "greenhouse:interwellhealth": 22,
 "greenhouse:layerzerolabs": 30,
 "greenhouse:lucidbots": 66,
@@ -6290,24 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798081216,
 "last_run": {
-"boards": 870,
-"duration_s": 202.3,
+"boards": 4919,
+"duration_s": 507.5,
 "errors": {
 "0": 59,
-"429": 289
+"404": 1,
+"429": 1089
 },
 "excluded_citizen_only": 0,
-"failed": 348,
-"immediate": 0,
-"interns": 3180,
-"jobs": 54595,
-"new_alerts": 0,
-"ok": 522,
-"ran_at": "2026-12-24 06:11 ET",
-"throttled": 348,
+"failed": 1149,
+"immediate": 1,
+"interns": 7290,
+"jobs": 179780,
+"new_alerts": 1,
+"ok": 3770,
+"ran_at": "2026-12-24 06:33 ET",
+"throttled": 1148,
 "top_boards": 404,
-"top_ok": 351,
-"tracked_intern_postings": 35669
+"top_ok": 346,
+"tracked_intern_postings": 35674
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8287,6 +8288,7 @@
 "cummins|chemical positions systems": 1798088877,
 "cummins|design positions product systems": 1798088877,
 "cummins|electronic positions systems": 1798088877,
+"cummins|electronic systems": 1798112035,
 "cummins|engineering fluid positions sciences thermal": 1798088877,
 "cummins|engineering materials positions science": 1798088877,
 "cummins|engineering positions product": 1798088877,
@@ -13990,5 +13992,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2064
+"sweep_n": 2066
 }
