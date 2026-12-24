@@ -6257,7 +6257,7 @@
 "workday:lendingclub|wd1|external": 37,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 41,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 42,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:mtb|wd5|Campus": 6,
@@ -6288,26 +6288,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798113715,
+"last_digest": 1798119462,
 "last_run": {
-"boards": 4913,
-"duration_s": 515.5,
+"boards": 4718,
+"duration_s": 359.2,
 "errors": {
-"0": 43,
-"429": 1109
+"0": 51,
+"403": 1,
+"429": 857
 },
 "excluded_citizen_only": 0,
-"failed": 1152,
+"failed": 909,
 "immediate": 0,
-"interns": 7322,
-"jobs": 178640,
-"new_alerts": 0,
-"ok": 3761,
-"ran_at": "2026-12-24 08:28 ET",
-"throttled": 1152,
+"interns": 7249,
+"jobs": 180303,
+"new_alerts": 1,
+"ok": 3809,
+"ran_at": "2026-12-24 08:37 ET",
+"throttled": 908,
 "top_boards": 403,
-"top_ok": 356,
-"tracked_intern_postings": 35685
+"top_ok": 348,
+"tracked_intern_postings": 35689
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9249,6 +9250,7 @@
 "guardant health|analytics performance": 1798113715,
 "guardant health|applications web": 1798117801,
 "guardant health|engineer software": 1798117801,
+"guardant health|learning machine": 1798119462,
 "guardian credit union external|business intelligence": 1797697773,
 "guardian life|career early graduates guardian program": 1796238145,
 "guardify|engineer software": 1797293276,
@@ -13999,5 +14001,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2074
+"sweep_n": 2075
 }
