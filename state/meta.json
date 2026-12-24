@@ -5926,7 +5926,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 319,
 "ashby:context": 64,
 "ashby:corvus-robotics": 26,
-"ashby:cursor": 341,
+"ashby:cursor": 342,
 "ashby:dittoai": 27,
 "ashby:lendable": 66,
 "ashby:limble": 85,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798072493,
 "last_run": {
-"boards": 4920,
-"duration_s": 502.6,
+"boards": 4720,
+"duration_s": 436.2,
 "errors": {
-"0": 45,
-"404": 2,
-"429": 1084
+"0": 16,
+"404": 1,
+"429": 836
 },
 "excluded_citizen_only": 0,
-"failed": 1131,
+"failed": 853,
 "immediate": 0,
-"interns": 7183,
-"jobs": 178683,
-"new_alerts": 0,
-"ok": 3789,
-"ran_at": "2026-12-23 20:51 ET",
-"throttled": 1129,
+"interns": 7544,
+"jobs": 182597,
+"new_alerts": 1,
+"ok": 3867,
+"ran_at": "2026-12-23 21:00 ET",
+"throttled": 852,
 "top_boards": 404,
-"top_ok": 363,
-"tracked_intern_postings": 35533
+"top_ok": 390,
+"tracked_intern_postings": 35534
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7918,7 +7918,7 @@
 "cibc|loan operations": 1797974792,
 "cigna|accredo product": 1796740379,
 "cigna|analytics business": 1796823540,
-"cigna|development leadership oldp operations program": 1798074802,
+"cigna|development leadership oldp operations program": 1798077637,
 "cincinnati financial|data science": 1798070478,
 "cintas|compliance governance it risk security": 1796591814,
 "circle k|management vendor": 1796122863,
@@ -13961,5 +13961,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2026
+"sweep_n": 2027
 }
