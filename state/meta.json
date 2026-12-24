@@ -5923,14 +5923,14 @@
 "ashby:ai-bio": 25,
 "ashby:apiphany": 14,
 "ashby:bridger": 30,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 331,
-"ashby:context": 68,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 332,
+"ashby:context": 69,
 "ashby:corvus-robotics": 26,
 "ashby:cursor": 354,
 "ashby:dittoai": 31,
-"ashby:icon": 5,
+"ashby:icon": 6,
 "ashby:lendable": 70,
-"ashby:limble": 89,
+"ashby:limble": 90,
 "ashby:oligo": 35,
 "ashby:parabola-io": 66,
 "ashby:the-robotics-company": 88,
@@ -5941,7 +5941,7 @@
 "greenhouse:apolloio": 91,
 "greenhouse:auctane": 87,
 "greenhouse:breezecash": 23,
-"greenhouse:coursera": 19,
+"greenhouse:coursera": 20,
 "greenhouse:cribl": 76,
 "greenhouse:defenseunicorns": 24,
 "greenhouse:drivewealth": 62,
@@ -6291,25 +6291,25 @@
 "fails_v": 2,
 "last_digest": 1798140858,
 "last_run": {
-"boards": 4923,
-"duration_s": 530.2,
+"boards": 870,
+"duration_s": 189.4,
 "errors": {
-"0": 46,
-"404": 4,
-"429": 1081
+"0": 60,
+"404": 1,
+"429": 283
 },
 "excluded_citizen_only": 0,
-"failed": 1131,
-"immediate": 1,
-"interns": 7321,
-"jobs": 179467,
+"failed": 344,
+"immediate": 0,
+"interns": 3167,
+"jobs": 54761,
 "new_alerts": 1,
-"ok": 3792,
-"ran_at": "2026-12-24 14:47 ET",
-"throttled": 1127,
-"top_boards": 403,
-"top_ok": 360,
-"tracked_intern_postings": 35870
+"ok": 526,
+"ran_at": "2026-12-24 15:03 ET",
+"throttled": 343,
+"top_boards": 405,
+"top_ok": 355,
+"tracked_intern_postings": 35883
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11747,6 +11747,7 @@
 "pseg|design gas group planning technical": 1797400163,
 "ptc|alliances strategic technology": 1797267850,
 "ptc|engineering onshape security": 1797462227,
+"public service enterprise|eaps integration it": 1798142634,
 "publicis groupe|engineering software": 1796195790,
 "pultegroup|acquisition land las vegas": 1797344365,
 "pultegroup|agency insurance pulte": 1797344365,
@@ -14079,5 +14080,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2100
+"sweep_n": 2101
 }
