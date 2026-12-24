@@ -5949,7 +5949,7 @@
 "greenhouse:layerzerolabs": 29,
 "greenhouse:lucidbots": 66,
 "greenhouse:omnicomhealth": 11,
-"greenhouse:qgenda": 61,
+"greenhouse:qgenda": 63,
 "greenhouse:shein": 91,
 "greenhouse:speechmatics": 35,
 "greenhouse:udemy": 326,
@@ -6216,9 +6216,9 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 57,
+"lever:3pillarglobal": 59,
 "lever:gravie": 62,
-"lever:zushealth": 41,
+"lever:zushealth": 43,
 "rippling:duku-ai": 60,
 "workable:coldquanta": 33,
 "workable:twgai": 76,
@@ -6289,24 +6289,25 @@
 "fails_v": 2,
 "last_digest": 1798065334,
 "last_run": {
-"boards": 872,
-"duration_s": 211.1,
+"boards": 4921,
+"duration_s": 539.2,
 "errors": {
-"0": 54,
-"429": 284
+"0": 36,
+"404": 3,
+"429": 1096
 },
 "excluded_citizen_only": 0,
-"failed": 338,
-"immediate": 1,
-"interns": 3088,
-"jobs": 54929,
-"new_alerts": 4,
-"ok": 534,
-"ran_at": "2026-12-23 19:01 ET",
-"throttled": 338,
+"failed": 1135,
+"immediate": 0,
+"interns": 7244,
+"jobs": 179441,
+"new_alerts": 2,
+"ok": 3786,
+"ran_at": "2026-12-23 19:25 ET",
+"throttled": 1132,
 "top_boards": 405,
-"top_ok": 357,
-"tracked_intern_postings": 35497
+"top_ok": 367,
+"tracked_intern_postings": 35505
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8024,6 +8025,7 @@
 "cleveland metroparks|information on rotational site technology": 1797529266,
 "cleveland metroparks|information security technology": 1797529266,
 "clio|developer software": 1798060075,
+"clo virtual fashion|d on r site": 1798071934,
 "clorox|analytics data": 1797465866,
 "clorox|analytics data days part time": 1797614773,
 "clovernook center for blind and visually impaired|design makerspace": 1796867566,
@@ -9222,6 +9224,7 @@
 "guardify|engineer software": 1797293276,
 "guardify|engineering software": 1797317654,
 "guidehouse|agencies campus civilian federal": 1796960313,
+"guidehouse|campus energy providers": 1798071934,
 "guidewell mutual|actuarial part time": 1797875177,
 "guidewell mutual|ai fellow solutions": 1796693761,
 "gusto|engineer software": 1796062643,
@@ -13948,5 +13951,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2018
+"sweep_n": 2020
 }
