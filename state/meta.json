@@ -5944,7 +5944,7 @@
 "greenhouse:cribl": 76,
 "greenhouse:defenseunicorns": 24,
 "greenhouse:drivewealth": 58,
-"greenhouse:hankooktireamericacorp": 83,
+"greenhouse:hankooktireamericacorp": 84,
 "greenhouse:interwellhealth": 22,
 "greenhouse:layerzerolabs": 30,
 "greenhouse:lucidbots": 66,
@@ -6223,7 +6223,7 @@
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 64,
 "workable:coldquanta": 33,
-"workable:twgai": 76,
+"workable:twgai": 77,
 "workday:23andme|wd5|23": 8,
 "workday:ameriprise|wd5|Ameriprise": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -6288,27 +6288,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798081216,
+"last_digest": 1798113715,
 "last_run": {
-"boards": 4919,
-"duration_s": 507.5,
+"boards": 4923,
+"duration_s": 454.1,
 "errors": {
-"0": 59,
+"0": 55,
 "404": 1,
-"429": 1089
+"429": 1064
 },
 "excluded_citizen_only": 0,
-"failed": 1149,
-"immediate": 1,
-"interns": 7290,
-"jobs": 179780,
-"new_alerts": 1,
-"ok": 3770,
-"ran_at": "2026-12-24 06:33 ET",
-"throttled": 1148,
-"top_boards": 404,
-"top_ok": 346,
-"tracked_intern_postings": 35674
+"failed": 1120,
+"immediate": 0,
+"interns": 7282,
+"jobs": 179664,
+"new_alerts": 2,
+"ok": 3803,
+"ran_at": "2026-12-24 07:01 ET",
+"throttled": 1119,
+"top_boards": 403,
+"top_ok": 352,
+"tracked_intern_postings": 35677
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9244,6 +9244,8 @@
 "grow financial federal credit union|analyst systems": 1796693761,
 "grvty|ai scientist": 1796668891,
 "gsk|apprentice associate control laboratory merion program quality upper": 1796738622,
+"guardant health|ai software": 1798113715,
+"guardant health|analytics performance": 1798113715,
 "guardian credit union external|business intelligence": 1797697773,
 "guardian life|career early graduates guardian program": 1796238145,
 "guardify|engineer software": 1797293276,
@@ -13992,5 +13994,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2066
+"sweep_n": 2068
 }
