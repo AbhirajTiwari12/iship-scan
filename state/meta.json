@@ -5922,7 +5922,7 @@
 "fails": {
 "ashby:ai-bio": 21,
 "ashby:apiphany": 14,
-"ashby:bridger": 28,
+"ashby:bridger": 29,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 319,
 "ashby:context": 64,
 "ashby:corvus-robotics": 26,
@@ -5931,7 +5931,7 @@
 "ashby:lendable": 66,
 "ashby:limble": 85,
 "ashby:oligo": 31,
-"ashby:parabola-io": 64,
+"ashby:parabola-io": 65,
 "ashby:the-robotics-company": 88,
 "greenhouse:60decibelsinc": 42,
 "greenhouse:abnormalsecurity": 80,
@@ -5953,7 +5953,7 @@
 "greenhouse:shein": 91,
 "greenhouse:speechmatics": 35,
 "greenhouse:udemy": 339,
-"greenhouse:unlimitedtechnology": 12,
+"greenhouse:unlimitedtechnology": 13,
 "greenhouse:xai": 344,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798081216,
 "last_run": {
-"boards": 4723,
-"duration_s": 401.1,
+"boards": 4919,
+"duration_s": 493.9,
 "errors": {
-"0": 40,
+"0": 41,
 "404": 3,
-"429": 866
+"429": 943
 },
 "excluded_citizen_only": 0,
-"failed": 909,
+"failed": 987,
 "immediate": 0,
-"interns": 7394,
-"jobs": 181150,
-"new_alerts": 1,
-"ok": 3814,
-"ran_at": "2026-12-24 04:19 ET",
-"throttled": 906,
+"interns": 7446,
+"jobs": 182276,
+"new_alerts": 2,
+"ok": 3932,
+"ran_at": "2026-12-24 04:39 ET",
+"throttled": 984,
 "top_boards": 403,
-"top_ok": 363,
-"tracked_intern_postings": 35646
+"top_ok": 359,
+"tracked_intern_postings": 35654
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10366,6 +10366,7 @@
 "lux aeterna|electrical engineer": 1797564902,
 "lux aeterna|engineer ground operations software": 1797564902,
 "lux aeterna|engineering ground operations software": 1796424156,
+"m and g|stirling technology": 1798105153,
 "m and t bank|analytics corporate mortgage program servicing": 1797349039,
 "m and t bank|analytics mortgage servicing": 1797381990,
 "m and t bank|banking business corporate program": 1796738622,
@@ -11895,6 +11896,7 @@
 "rga reinsurance|underwriting": 1796063363,
 "rheem|end it services user": 1797453227,
 "ribbon|applications cloud engineering saas software": 1797350638,
+"richemont|01 client experience global": 1798105153,
 "richemont|02 collection product": 1796122194,
 "richemont|100 development people": 1797579271,
 "richemont|100 dtc": 1797083426,
@@ -13987,5 +13989,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2057
+"sweep_n": 2058
 }

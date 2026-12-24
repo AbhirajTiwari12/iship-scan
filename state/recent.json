@@ -78050,5 +78050,43 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000168869530",
 "_ts": 1798103984
+},
+{
+"role_title": "Technology Internship (Stirling)",
+"company": "M&G",
+"posted_at": "2026-12-24 04:39 ET (first seen)",
+"link": "https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/Stirling/Technology-Internship--Stirling-_R20892",
+"detected_at": "2026-12-24 04:39 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Stirling",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:mgpru:mandgprudential:R20892",
+"_ts": 1798105153
+},
+{
+"role_title": "Internship 01/2027 - Global Client Experience",
+"company": "Richemont",
+"posted_at": "2026-12-24 04:39 ET (first seen)",
+"link": "https://richemont.wd3.myworkdayjobs.com/richemont/job/BRUSSELS/Stage---Client-Experience_JR131800",
+"detected_at": "2026-12-24 04:39 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "BRUSSELS",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:richemont:richemont:JR131800",
+"_ts": 1798105153
 }
 ]
