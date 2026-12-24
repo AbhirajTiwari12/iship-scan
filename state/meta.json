@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 21,
+"ashby:ai-bio": 22,
 "ashby:apiphany": 14,
 "ashby:bridger": 30,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 319,
@@ -5947,7 +5947,7 @@
 "greenhouse:hankooktireamericacorp": 84,
 "greenhouse:interwellhealth": 22,
 "greenhouse:layerzerolabs": 30,
-"greenhouse:lucidbots": 66,
+"greenhouse:lucidbots": 67,
 "greenhouse:omnicomhealth": 15,
 "greenhouse:qgenda": 65,
 "greenhouse:shein": 91,
@@ -6217,7 +6217,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 61,
-"lever:bumbleinc": 6,
+"lever:bumbleinc": 7,
 "lever:gravie": 66,
 "lever:zushealth": 45,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
@@ -6288,27 +6288,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798119462,
+"last_digest": 1798124590,
 "last_run": {
-"boards": 4915,
-"duration_s": 512.3,
+"boards": 4721,
+"duration_s": 474.6,
 "errors": {
-"0": 26,
-"404": 2,
-"429": 1067
+"0": 45,
+"404": 3,
+"429": 860
 },
 "excluded_citizen_only": 0,
-"failed": 1095,
+"failed": 908,
 "immediate": 0,
-"interns": 7326,
-"jobs": 180030,
-"new_alerts": 1,
-"ok": 3820,
-"ran_at": "2026-12-24 09:54 ET",
-"throttled": 1093,
+"interns": 7390,
+"jobs": 180999,
+"new_alerts": 0,
+"ok": 3813,
+"ran_at": "2026-12-24 10:03 ET",
+"throttled": 905,
 "top_boards": 404,
-"top_ok": 377,
-"tracked_intern_postings": 35706
+"top_ok": 358,
+"tracked_intern_postings": 35710
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14004,5 +14004,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2080
+"sweep_n": 2081
 }
