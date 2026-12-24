@@ -5923,14 +5923,14 @@
 "ashby:ai-bio": 25,
 "ashby:apiphany": 14,
 "ashby:bridger": 30,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 319,
-"ashby:context": 64,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 323,
+"ashby:context": 65,
 "ashby:corvus-robotics": 26,
 "ashby:cursor": 354,
 "ashby:dittoai": 31,
-"ashby:icon": 1,
+"ashby:icon": 2,
 "ashby:lendable": 70,
-"ashby:limble": 85,
+"ashby:limble": 86,
 "ashby:oligo": 35,
 "ashby:parabola-io": 66,
 "ashby:the-robotics-company": 88,
@@ -6291,25 +6291,25 @@
 "fails_v": 2,
 "last_digest": 1798135216,
 "last_run": {
-"boards": 4918,
-"duration_s": 527.0,
+"boards": 869,
+"duration_s": 204.5,
 "errors": {
-"0": 61,
-"404": 2,
-"429": 1103
+"0": 56,
+"404": 1,
+"429": 266
 },
 "excluded_citizen_only": 0,
-"failed": 1166,
-"immediate": 0,
-"interns": 7368,
-"jobs": 179525,
-"new_alerts": 0,
-"ok": 3752,
-"ran_at": "2026-12-24 13:52 ET",
-"throttled": 1164,
+"failed": 323,
+"immediate": 1,
+"interns": 3261,
+"jobs": 55232,
+"new_alerts": 2,
+"ok": 546,
+"ran_at": "2026-12-24 14:14 ET",
+"throttled": 322,
 "top_boards": 403,
-"top_ok": 342,
-"tracked_intern_postings": 35863
+"top_ok": 359,
+"tracked_intern_postings": 35868
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12168,6 +12168,7 @@
 "roche|ptr": 1797305979,
 "rocket companies|application developer marketing": 1797548467,
 "rocket companies|assistant executive": 1797025379,
+"rocket companies|audio integration visual": 1798139649,
 "rocket companies|automation marketing specialist": 1796758708,
 "rocket companies|desk pricing": 1796409284,
 "rocket companies|engagement giving volunteer": 1796339652,
@@ -13851,6 +13852,7 @@
 "weld county|pretrial services student unc": 1796738812,
 "west bend insurance|engineer it software": 1796132203,
 "west bend|engineer it software": 1796142116,
+"west monroe|cloud consulting cybersecurity infrastructure": 1798139649,
 "western alliance|az cre phoenix residential": 1797266831,
 "western alliance|business columbus escrow oh services technology": 1796142476,
 "western alliance|cre houston residential tx": 1796241747,
@@ -14076,5 +14078,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2096
+"sweep_n": 2097
 }
