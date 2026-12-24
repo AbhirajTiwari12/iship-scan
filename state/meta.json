@@ -5930,7 +5930,7 @@
 "ashby:dittoai": 27,
 "ashby:lendable": 66,
 "ashby:limble": 85,
-"ashby:oligo": 32,
+"ashby:oligo": 33,
 "ashby:parabola-io": 66,
 "ashby:the-robotics-company": 88,
 "greenhouse:60decibelsinc": 42,
@@ -5954,7 +5954,7 @@
 "greenhouse:speechmatics": 35,
 "greenhouse:udemy": 339,
 "greenhouse:unlimitedtechnology": 14,
-"greenhouse:xai": 345,
+"greenhouse:xai": 350,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6290,25 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798119462,
 "last_run": {
-"boards": 4718,
-"duration_s": 411.1,
+"boards": 4915,
+"duration_s": 506.7,
 "errors": {
-"0": 21,
+"0": 24,
 "404": 2,
-"429": 870
+"429": 1059
 },
 "excluded_citizen_only": 0,
-"failed": 893,
+"failed": 1085,
 "immediate": 0,
-"interns": 7382,
-"jobs": 180917,
-"new_alerts": 2,
-"ok": 3825,
-"ran_at": "2026-12-24 09:05 ET",
-"throttled": 891,
+"interns": 7412,
+"jobs": 180791,
+"new_alerts": 1,
+"ok": 3830,
+"ran_at": "2026-12-24 09:25 ET",
+"throttled": 1083,
 "top_boards": 404,
-"top_ok": 383,
-"tracked_intern_postings": 35694
+"top_ok": 380,
+"tracked_intern_postings": 35697
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8639,6 +8639,7 @@
 "evolv technologies|ai edge engineer ml model optimization": 1798067757,
 "evolv technologies|end engineering front software": 1797634357,
 "evolve technology|27 ai edge engineer ml model optimization": 1798065334,
+"evolve technology|27 applied cv fusion scientist sensor": 1798122352,
 "evolve technology|27 demand generation": 1797371650,
 "evolve technology|27 electrical engineering": 1798054977,
 "evolve technology|27 end engineering front software": 1797628506,
@@ -14003,5 +14004,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2077
+"sweep_n": 2078
 }
