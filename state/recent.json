@@ -78088,5 +78088,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000168853259",
 "_ts": 1798084827
+},
+{
+"role_title": "Technical Intern",
+"company": "DXC Technology",
+"posted_at": "2026-12-23 23:28 ET (first seen)",
+"link": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/CHN---WUHAN/Technical-Intern_51597078",
+"detected_at": "2026-12-23 23:28 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "CHN - WUHAN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:dxctechnology:dxcjobs:51597078",
+"_ts": 1798086506
 }
 ]
