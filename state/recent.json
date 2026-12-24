@@ -1,24 +1,5 @@
 [
 {
-"role_title": "AI Engineering Intern - Full-time Internship (Jan - June 2027)",
-"company": "State Street",
-"posted_at": "2026-12-09 20:10 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-statestreet-global-R-801273?s=gh-internships-2027",
-"detected_at": "2026-12-09 20:10 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "AI/ML",
-"location": "Cambridge, Massachusetts",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 82,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-statestreet-global-R-801273",
-"_ts": 1796865055
-},
-{
 "role_title": "Intern - Design Assurance (Summer 2027)",
 "company": "Plexus",
 "posted_at": "2026-12-09 20:36 ET (first seen)",
@@ -79494,5 +79475,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:chnical-Development-Program---Purification--Microbiology--and-Virology--PMV-_202612-133079",
 "_ts": 1798074204
+},
+{
+"role_title": "Operations Leadership Development Program (OLDP) Summer Intern",
+"company": "Cigna",
+"posted_at": "2026-12-23 20:13 ET (first seen)",
+"link": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Bloomfield-CT/Operations-Leadership-Development-Program--OLDP--Summer-Intern_26015512?utm_source=zapply",
+"detected_at": "2026-12-23 20:13 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Bloomfield, CT",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:/job/Bloomfield-CT/Operations-Leadership-Development-Program--OLDP--Summer-Intern_26015512",
+"_ts": 1798074802
+},
+{
+"role_title": "Corporate Intern/Sam's Club International Academy Management Trainee - Merchandising",
+"company": "Walmart",
+"posted_at": "2026-12-23 20:13 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Corporate-Intern-Sam-s-Club-International-Academy-Management-Trainee---Merchandising_R-2745834?utm_source=zapply",
+"detected_at": "2026-12-23 20:13 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Bentonville, AR",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:orate-Intern-Sam-s-Club-International-Academy-Management-Trainee---Merchandising_R-2745834",
+"_ts": 1798074802
 }
 ]
