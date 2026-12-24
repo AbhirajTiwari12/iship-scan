@@ -6218,7 +6218,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 61,
 "lever:bumbleinc": 6,
-"lever:gravie": 63,
+"lever:gravie": 64,
 "lever:zushealth": 45,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 6,
 "rippling:duku-ai": 64,
@@ -6291,23 +6291,23 @@
 "last_digest": 1798081216,
 "last_run": {
 "boards": 870,
-"duration_s": 211.3,
+"duration_s": 203.1,
 "errors": {
-"0": 45,
-"429": 276
+"0": 29,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 321,
-"immediate": 0,
-"interns": 3225,
-"jobs": 55390,
+"failed": 301,
+"immediate": 1,
+"interns": 3285,
+"jobs": 56189,
 "new_alerts": 1,
-"ok": 549,
-"ran_at": "2026-12-24 05:12 ET",
-"throttled": 321,
+"ok": 569,
+"ran_at": "2026-12-24 05:26 ET",
+"throttled": 301,
 "top_boards": 403,
-"top_ok": 366,
-"tracked_intern_postings": 35657
+"top_ok": 379,
+"tracked_intern_postings": 35659
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8929,7 +8929,7 @@
 "ge vernova|conversion jan may power solutions storage": 1797634769,
 "ge vernova|culture inclusion jan may to": 1796937168,
 "ge vernova|development digital program technology": 1796992963,
-"ge vernova|engineer field": 1797338095,
+"ge vernova|engineer field": 1798107979,
 "ge vernova|engineer ge gridos software test vernova": 1796952677,
 "ge vernova|engineer ge manufacturing vernova": 1797462810,
 "ge vernova|engineering field gas ge power vernova": 1798073663,
@@ -13989,5 +13989,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2060
+"sweep_n": 2061
 }
