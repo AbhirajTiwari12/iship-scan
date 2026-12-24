@@ -5921,7 +5921,7 @@
 },
 "fails": {
 "ashby:ai-bio": 21,
-"ashby:apiphany": 11,
+"ashby:apiphany": 12,
 "ashby:bridger": 26,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 319,
 "ashby:context": 64,
@@ -5936,7 +5936,7 @@
 "greenhouse:60decibelsinc": 42,
 "greenhouse:abnormalsecurity": 80,
 "greenhouse:adelphirealworld": 14,
-"greenhouse:amca": 71,
+"greenhouse:amca": 72,
 "greenhouse:apolloio": 91,
 "greenhouse:auctane": 83,
 "greenhouse:breezecash": 23,
@@ -6291,24 +6291,25 @@
 "fails_v": 2,
 "last_digest": 1798081216,
 "last_run": {
-"boards": 876,
-"duration_s": 190.9,
+"boards": 4732,
+"duration_s": 346.9,
 "errors": {
-"0": 52,
-"429": 281
+"0": 35,
+"404": 2,
+"429": 897
 },
 "excluded_citizen_only": 0,
-"failed": 333,
+"failed": 934,
 "immediate": 0,
-"interns": 3179,
-"jobs": 55097,
-"new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-24 01:22 ET",
-"throttled": 333,
+"interns": 7282,
+"jobs": 180443,
+"new_alerts": 1,
+"ok": 3798,
+"ran_at": "2026-12-24 01:25 ET",
+"throttled": 932,
 "top_boards": 403,
-"top_ok": 364,
-"tracked_intern_postings": 35627
+"top_ok": 371,
+"tracked_intern_postings": 35629
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7962,7 +7963,7 @@
 "city of greeley|ai development testing": 1797263227,
 "city of new york|aide analyst business college qa": 1797063803,
 "city of new york|design engineer": 1796305108,
-"city of oklahoma city|city part round time year": 1797834202,
+"city of oklahoma city|city part round time year": 1798093539,
 "city of olathe|aquatics recreation": 1797267850,
 "city of olathe|camps parties recreation": 1797267850,
 "city of olathe|human reasources": 1797267850,
@@ -13985,5 +13986,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2044
+"sweep_n": 2045
 }
