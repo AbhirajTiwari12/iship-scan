@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern - Design Assurance (Summer 2027)",
-"company": "Plexus",
-"posted_at": "2026-12-09 20:36 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-plexus-plexus-careers-R044366?s=gh-internships-2027",
-"detected_at": "2026-12-09 20:36 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "General",
-"location": "Raleigh, NC",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 69,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-plexus-plexus-careers-R044366",
-"_ts": 1796866562
-},
-{
 "role_title": "Activision 2027 Summer Internships - Physical Health & Safety Data Analytics",
 "company": "Activision Blizzard",
 "posted_at": "2026-12-09 02:15 ET",
@@ -79589,5 +79570,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:bs.com/jllcareers/job/Charlotte-NC/PDS-FM-Summer-2027-Internship---Charlotte--NC_REQ556635",
 "_ts": 1798075418
+},
+{
+"role_title": "AI Research Intern",
+"company": "Intuitive",
+"posted_at": "2026-12-23 20:45 ET (first seen)",
+"link": "https://jobs.smartrecruiters.com/Intuitive/744000168821019?utm_source=zapply",
+"detected_at": "2026-12-23 20:45 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "AI/ML",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "feed:zapply",
+"id": "fd:zapply:https://jobs.smartrecruiters.com/Intuitive/744000168821019",
+"_ts": 1798076721
 }
 ]
