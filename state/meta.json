@@ -6290,25 +6290,24 @@
 "fails_v": 2,
 "last_digest": 1798135216,
 "last_run": {
-"boards": 4721,
-"duration_s": 510.5,
+"boards": 868,
+"duration_s": 200.1,
 "errors": {
-"0": 28,
-"404": 1,
-"429": 829
+"0": 29,
+"429": 266
 },
 "excluded_citizen_only": 0,
-"failed": 858,
-"immediate": 0,
-"interns": 7327,
-"jobs": 182448,
-"new_alerts": 0,
-"ok": 3863,
-"ran_at": "2026-12-24 13:00 ET",
-"throttled": 857,
+"failed": 295,
+"immediate": 1,
+"interns": 3279,
+"jobs": 56178,
+"new_alerts": 1,
+"ok": 573,
+"ran_at": "2026-12-24 13:12 ET",
+"throttled": 295,
 "top_boards": 403,
-"top_ok": 377,
-"tracked_intern_postings": 35753
+"top_ok": 378,
+"tracked_intern_postings": 35754
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9338,6 +9337,7 @@
 "hewlett packard enterprise|cloud engagement security": 1796348472,
 "hewlett packard enterprise|college english speaker support technical": 1797336494,
 "hewlett packard enterprise|engineering systems": 1796693761,
+"hewlett packard enterprise|solutions technology": 1798135937,
 "hewlett packard hp|agentic ai focus insight marketing portfolio product strategy": 1796331585,
 "hewlett packard hp|analysis engineering fluidics group modeling thermal": 1796437271,
 "hewlett packard hp|college technical": 1796402224,
