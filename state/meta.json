@@ -6257,7 +6257,7 @@
 "workday:lendingclub|wd1|external": 37,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 40,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 41,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:mtb|wd5|Campus": 6,
@@ -6290,24 +6290,25 @@
 "fails_v": 2,
 "last_digest": 1798113715,
 "last_run": {
-"boards": 4913,
-"duration_s": 484.8,
+"boards": 4718,
+"duration_s": 380.2,
 "errors": {
-"0": 52,
-"429": 1070
+"0": 36,
+"403": 1,
+"429": 906
 },
 "excluded_citizen_only": 0,
-"failed": 1122,
+"failed": 943,
 "immediate": 0,
-"interns": 7276,
-"jobs": 178035,
-"new_alerts": 1,
-"ok": 3791,
-"ran_at": "2026-12-24 08:01 ET",
-"throttled": 1122,
+"interns": 7327,
+"jobs": 179994,
+"new_alerts": 2,
+"ok": 3775,
+"ran_at": "2026-12-24 08:10 ET",
+"throttled": 942,
 "top_boards": 403,
-"top_ok": 350,
-"tracked_intern_postings": 35683
+"top_ok": 362,
+"tracked_intern_postings": 35685
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9247,6 +9248,8 @@
 "gsk|apprentice associate control laboratory merion program quality upper": 1796738622,
 "guardant health|ai software": 1798113715,
 "guardant health|analytics performance": 1798113715,
+"guardant health|applications web": 1798117801,
+"guardant health|engineer software": 1798117801,
 "guardian credit union external|business intelligence": 1797697773,
 "guardian life|career early graduates guardian program": 1796238145,
 "guardify|engineer software": 1797293276,
@@ -13997,5 +14000,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2072
+"sweep_n": 2073
 }
