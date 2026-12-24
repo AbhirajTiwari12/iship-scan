@@ -5932,12 +5932,12 @@
 "ashby:limble": 85,
 "ashby:oligo": 31,
 "ashby:parabola-io": 62,
-"ashby:the-robotics-company": 84,
+"ashby:the-robotics-company": 85,
 "greenhouse:60decibelsinc": 38,
 "greenhouse:abnormalsecurity": 80,
 "greenhouse:adelphirealworld": 11,
 "greenhouse:amca": 70,
-"greenhouse:apolloio": 87,
+"greenhouse:apolloio": 88,
 "greenhouse:auctane": 83,
 "greenhouse:breezecash": 18,
 "greenhouse:coursera": 19,
@@ -6246,7 +6246,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
-"workday:huntelec|wd501|HuntElectric_Careers": 10,
+"workday:huntelec|wd501|HuntElectric_Careers": 11,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6289,25 +6289,26 @@
 "fails_v": 2,
 "last_digest": 1798072493,
 "last_run": {
-"boards": 4921,
-"duration_s": 521.9,
+"boards": 4726,
+"duration_s": 397.9,
 "errors": {
-"0": 31,
-"404": 3,
-"429": 1033
+"0": 37,
+"403": 1,
+"404": 2,
+"429": 861
 },
 "excluded_citizen_only": 0,
-"failed": 1067,
-"immediate": 1,
-"interns": 7446,
-"jobs": 181759,
+"failed": 901,
+"immediate": 0,
+"interns": 7265,
+"jobs": 181053,
 "new_alerts": 1,
-"ok": 3854,
-"ran_at": "2026-12-23 19:54 ET",
-"throttled": 1064,
+"ok": 3825,
+"ran_at": "2026-12-23 20:03 ET",
+"throttled": 898,
 "top_boards": 405,
-"top_ok": 375,
-"tracked_intern_postings": 35517
+"top_ok": 372,
+"tracked_intern_postings": 35521
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9009,6 +9010,7 @@
 "genentech|development engineering focus manufacturing pharma technical": 1797547916,
 "genentech|development microbiology pharma pmv program purification technical virology": 1798064821,
 "genentech|development microbiology pharma pmv purification technical virology": 1796846200,
+"genentech|development microbiology pharma program purification technical": 1798074204,
 "genentech|development pharma pilot plant technical": 1797544977,
 "genentech|development pharmacodynamics pharmacokinetics sciences tpkpd translational": 1797289223,
 "genentech|development pharmacodynamics pharmacokinetics sciences translational": 1797291452,
@@ -13953,5 +13955,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2022
+"sweep_n": 2023
 }
