@@ -5933,9 +5933,9 @@
 "ashby:oligo": 31,
 "ashby:parabola-io": 62,
 "ashby:the-robotics-company": 88,
-"greenhouse:60decibelsinc": 41,
+"greenhouse:60decibelsinc": 42,
 "greenhouse:abnormalsecurity": 80,
-"greenhouse:adelphirealworld": 13,
+"greenhouse:adelphirealworld": 14,
 "greenhouse:amca": 70,
 "greenhouse:apolloio": 91,
 "greenhouse:auctane": 83,
@@ -6291,24 +6291,24 @@
 "fails_v": 2,
 "last_digest": 1798081216,
 "last_run": {
-"boards": 874,
-"duration_s": 180.8,
+"boards": 876,
+"duration_s": 186.8,
 "errors": {
-"0": 66,
-"429": 281
+"0": 52,
+"429": 295
 },
 "excluded_citizen_only": 0,
 "failed": 347,
-"immediate": 0,
-"interns": 3140,
-"jobs": 54639,
-"new_alerts": 0,
-"ok": 527,
-"ran_at": "2026-12-24 00:52 ET",
+"immediate": 1,
+"interns": 3150,
+"jobs": 54708,
+"new_alerts": 1,
+"ok": 529,
+"ran_at": "2026-12-24 01:08 ET",
 "throttled": 347,
 "top_boards": 403,
-"top_ok": 347,
-"tracked_intern_postings": 35624
+"top_ok": 358,
+"tracked_intern_postings": 35626
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8293,7 +8293,7 @@
 "cummins|engineering positions service": 1798088877,
 "cummins|functional positions product test": 1798088877,
 "cummins|information positions systems technical": 1798088877,
-"cummins|information positions technology": 1798088877,
+"cummins|information positions technology": 1798092482,
 "cummins|manufacturing positions": 1798088877,
 "cummins|materials positions science": 1798088877,
 "cummins|positions product systems validation": 1798088877,
@@ -13985,5 +13985,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2042
+"sweep_n": 2043
 }
