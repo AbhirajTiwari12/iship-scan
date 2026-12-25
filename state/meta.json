@@ -5928,7 +5928,7 @@
 "ashby:context": 69,
 "ashby:corvus-robotics": 30,
 "ashby:cursor": 368,
-"ashby:dittoai": 34,
+"ashby:dittoai": 35,
 "ashby:icon": 10,
 "ashby:lendable": 74,
 "ashby:limble": 90,
@@ -6293,25 +6293,25 @@
 "fails_v": 2,
 "last_digest": 1798221772,
 "last_run": {
-"boards": 4915,
-"duration_s": 557.1,
+"boards": 4718,
+"duration_s": 373.9,
 "errors": {
-"0": 36,
+"0": 34,
 "404": 1,
-"429": 1057
+"429": 858
 },
 "excluded_citizen_only": 0,
-"failed": 1094,
+"failed": 893,
 "immediate": 0,
-"interns": 7314,
-"jobs": 180164,
-"new_alerts": 0,
-"ok": 3821,
-"ran_at": "2026-12-25 13:35 ET",
-"throttled": 1093,
+"interns": 7385,
+"jobs": 181284,
+"new_alerts": 1,
+"ok": 3825,
+"ran_at": "2026-12-25 13:44 ET",
+"throttled": 892,
 "top_boards": 403,
-"top_ok": 368,
-"tracked_intern_postings": 36212
+"top_ok": 374,
+"tracked_intern_postings": 36219
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13792,6 +13792,7 @@
 "velco|gis": 1797535701,
 "venerable|actuarial": 1796233808,
 "venerable|it": 1797124361,
+"ventrilo ai|engineer software": 1798224278,
 "veolia environnement|": 1796693761,
 "veolia environnement|apprentice field representative service": 1796078533,
 "veolia environnement|assemblies engineering": 1796354251,
@@ -14234,5 +14235,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2194
+"sweep_n": 2195
 }
