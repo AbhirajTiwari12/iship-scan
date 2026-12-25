@@ -6220,7 +6220,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 65,
 "lever:bumbleinc": 18,
-"lever:gravie": 68,
+"lever:gravie": 69,
 "lever:zushealth": 49,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 18,
 "rippling:duku-ai": 68,
@@ -6292,25 +6292,25 @@
 "fails_v": 2,
 "last_digest": 1798167615,
 "last_run": {
-"boards": 4912,
-"duration_s": 530.5,
+"boards": 4715,
+"duration_s": 415.6,
 "errors": {
-"0": 43,
+"0": 50,
 "404": 1,
-"429": 1070
+"429": 871
 },
 "excluded_citizen_only": 0,
-"failed": 1114,
+"failed": 922,
 "immediate": 0,
-"interns": 7293,
-"jobs": 179875,
-"new_alerts": 0,
-"ok": 3798,
-"ran_at": "2026-12-25 05:29 ET",
-"throttled": 1113,
+"interns": 7254,
+"jobs": 180159,
+"new_alerts": 1,
+"ok": 3793,
+"ran_at": "2026-12-25 05:38 ET",
+"throttled": 921,
 "top_boards": 403,
-"top_ok": 356,
-"tracked_intern_postings": 35987
+"top_ok": 349,
+"tracked_intern_postings": 35988
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9698,6 +9698,7 @@
 "instacart|engineer learning machine phd": 1797370312,
 "institute for building technology and safety|ai contact customer testing": 1797457485,
 "institute of electrical and electronics engineers|management product": 1797614773,
+"institute of nuclear power operations|analyst application programmer services": 1798195103,
 "insulet|analytics august hybrid june product": 1797881864,
 "insulet|analytics product": 1797885646,
 "insulet|august hybrid june management product": 1796182490,
@@ -14107,5 +14108,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2160
+"sweep_n": 2161
 }
