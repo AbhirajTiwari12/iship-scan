@@ -1,11 +1,8 @@
-# Internship digest — Fri Dec 25, 08:36 AM ET
+# Internship digest — Fri Dec 25, 10:00 AM ET
 
-**1 new** since the last digest · 14 more from the past 12h still worth applying to.
+**0 new** since the last digest · 14 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 1 new
-
-- **Jabil** — [Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Ranjangaon/Intern_J2476481)  
-  Ranjangaon · posted 2026-12-25 07:37 ET (first seen) · C · General
+_No new postings since the last digest._
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -18,6 +15,8 @@
   Columbus, IN, United States · posted 2026-12-25 · C+ · General
 - **Cummins** — [General Management Summer Internship Positions](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444388)  
   Columbus, IN, United States · posted 2026-12-25 · C+ · General
+- **Jabil** — [Intern](https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Ranjangaon/Intern_J2476481)  
+  Ranjangaon · posted 2026-12-25 07:37 ET (first seen) · C · General
 - **Airbus** — [ACOLS21 Intern](https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin---FAL-TJ-BC/ACOLS21-Intern_JR10468598)  
   Tianjin - FAL TJ BC · posted 2026-12-25 00:43 ET (first seen) · C · General · ❔ eligibility unverified
 
@@ -31,8 +30,6 @@
   Fond du Lac, WI · posted 2026-12-24 22:02 ET · SWE
 - **Airborne Maintenance and Engineering Services** — [Software Engineer Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1)  
   Wilmington, OH · posted 2026-12-24 21:30 ET · SWE
-- **American Trim** — [Artificial Intelligence Co-op](https://recruiting.ultipro.com/AME1019ATRIM/JobBoard/aaa852d2-904e-4404-82b8-ad599bf423dc/OpportunityDetail?opportunityId=b48e4d78-bcff-468a-9403-6468abeb768d)  
-  Sidney, OH · posted 2026-12-24 21:04 ET · AI/ML
 - **Stanford University** — [Research in Energy of Computing in AI & Scientific Applications Intern](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/Stanford/job/202053)  
   Menlo Park, CA · posted 2026-12-25 06:16 ET · AI/ML · ❔ eligibility unverified
 - **Sargentlundy** — [Software Engineer Intern (Summer 2027)](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889)  
