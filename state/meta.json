@@ -6291,25 +6291,24 @@
 "fails_v": 2,
 "last_digest": 1798151559,
 "last_run": {
-"boards": 4718,
-"duration_s": 287.6,
+"boards": 871,
+"duration_s": 194.7,
 "errors": {
-"0": 38,
-"404": 1,
-"429": 899
+"0": 52,
+"429": 289
 },
 "excluded_citizen_only": 0,
-"failed": 938,
+"failed": 341,
 "immediate": 0,
-"interns": 7347,
-"jobs": 180134,
+"interns": 3183,
+"jobs": 54807,
 "new_alerts": 1,
-"ok": 3780,
-"ran_at": "2026-12-24 18:52 ET",
-"throttled": 937,
-"top_boards": 403,
-"top_ok": 361,
-"tracked_intern_postings": 35931
+"ok": 530,
+"ran_at": "2026-12-24 19:03 ET",
+"throttled": 341,
+"top_boards": 404,
+"top_ok": 355,
+"tracked_intern_postings": 35934
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8383,6 +8382,7 @@
 "daycos|engineer software": 1796126893,
 "dayton freight lines|management": 1797262871,
 "deckers brands|ecommerce hoka na": 1796175612,
+"dedicated computing|bom change component engineering lifecycle": 1798157018,
 "defenseunicorns|engineer platform skillbridge": 1797964686,
 "dell technologies|engineering oem sales solutions undergraduate": 1796665147,
 "dell technologies|graduate isg management product": 1797031296,
