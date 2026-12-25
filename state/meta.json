@@ -5926,7 +5926,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 332,
 "ashby:context": 69,
 "ashby:corvus-robotics": 30,
-"ashby:cursor": 357,
+"ashby:cursor": 363,
 "ashby:dittoai": 31,
 "ashby:icon": 6,
 "ashby:lendable": 70,
@@ -6291,25 +6291,25 @@
 "fails_v": 2,
 "last_digest": 1798158719,
 "last_run": {
-"boards": 871,
-"duration_s": 198.9,
+"boards": 4917,
+"duration_s": 527.9,
 "errors": {
-"0": 48,
+"0": 34,
 "404": 1,
-"429": 290
+"429": 1055
 },
 "excluded_citizen_only": 0,
-"failed": 339,
+"failed": 1090,
 "immediate": 0,
-"interns": 3044,
-"jobs": 54695,
-"new_alerts": 0,
-"ok": 532,
-"ran_at": "2026-12-24 21:11 ET",
-"throttled": 338,
+"interns": 7275,
+"jobs": 180528,
+"new_alerts": 1,
+"ok": 3827,
+"ran_at": "2026-12-24 21:33 ET",
+"throttled": 1089,
 "top_boards": 404,
-"top_ok": 360,
-"tracked_intern_postings": 35944
+"top_ok": 369,
+"tracked_intern_postings": 35948
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6718,6 +6718,7 @@
 "american housing|engineering software": 1796760619,
 "american institutes for research|analytics fellow financing institute medicaid policy": 1796252147,
 "american institutes for research|apprenticeship assistance based consultant learning technical work": 1797006133,
+"american trim|artificial intelligence": 1798165992,
 "american university|assistant data oma program student": 1796832070,
 "americo were in this for life|cybersecurity": 1796586270,
 "amerisourcebergen|development it software": 1797454815,
@@ -14097,5 +14098,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2126
+"sweep_n": 2128
 }
