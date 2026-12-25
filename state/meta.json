@@ -5928,7 +5928,7 @@
 "ashby:corvus-robotics": 30,
 "ashby:cursor": 368,
 "ashby:dittoai": 31,
-"ashby:icon": 6,
+"ashby:icon": 8,
 "ashby:lendable": 70,
 "ashby:limble": 90,
 "ashby:oligo": 35,
@@ -5939,7 +5939,7 @@
 "greenhouse:adelphirealworld": 18,
 "greenhouse:amca": 78,
 "greenhouse:apolloio": 95,
-"greenhouse:auctane": 87,
+"greenhouse:auctane": 89,
 "greenhouse:breezecash": 28,
 "greenhouse:coursera": 32,
 "greenhouse:cribl": 81,
@@ -6293,23 +6293,23 @@
 "last_digest": 1798167615,
 "last_run": {
 "boards": 869,
-"duration_s": 190.9,
+"duration_s": 191.2,
 "errors": {
-"0": 58,
-"429": 292
+"0": 59,
+"429": 297
 },
 "excluded_citizen_only": 0,
-"failed": 350,
+"failed": 356,
 "immediate": 0,
-"interns": 3030,
-"jobs": 54285,
-"new_alerts": 0,
-"ok": 519,
-"ran_at": "2026-12-25 02:01 ET",
-"throttled": 350,
+"interns": 2993,
+"jobs": 54019,
+"new_alerts": 1,
+"ok": 513,
+"ran_at": "2026-12-25 02:32 ET",
+"throttled": 356,
 "top_boards": 403,
-"top_ok": 347,
-"tracked_intern_postings": 35970
+"top_ok": 348,
+"tracked_intern_postings": 35973
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12518,6 +12518,7 @@
 "sargent and lundy|engineer grid line transmission": 1796048238,
 "sargent and lundy|engineer grid substation": 1796238853,
 "sargent and lundy|engineering mechanical nuclear": 1796047092,
+"sargentlundy|engineer software": 1798183924,
 "sartorius|bioprocessing ma marlborough research scale small": 1796926411,
 "sartorius|cell ma marlborough preservation research": 1796926411,
 "sartorius|downstream ma marlborough processing research": 1798149266,
@@ -14104,5 +14105,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2146
+"sweep_n": 2148
 }

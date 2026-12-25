@@ -1,43 +1,5 @@
 [
 {
-"role_title": "[Bosch HcP - Internship] Quality Intern - BQMS",
-"company": "Robert Bosch Venture Capital",
-"posted_at": "2026-12-11 02:09 ET",
-"link": "https://jobs.smartrecruiters.com/BoschGroup/744000166589389",
-"detected_at": "2026-12-11 02:15 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "An Phuoc Commune, Dong Nai, VN",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "smartrecruiters",
-"id": "sr:BoschGroup:744000166589389",
-"_ts": 1796973306
-},
-{
-"role_title": "[Bosch HcP - Internship] Quality Intern - Project",
-"company": "Robert Bosch Venture Capital",
-"posted_at": "2026-12-11 02:09 ET",
-"link": "https://jobs.smartrecruiters.com/BoschGroup/744000166589299",
-"detected_at": "2026-12-11 02:15 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "An Phuoc Commune, Dong Nai, VN",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "smartrecruiters",
-"id": "sr:BoschGroup:744000166589299",
-"_ts": 1796973306
-},
-{
 "role_title": "Internship (all genders) in Organic and Medicinal Chemistry/Technology",
 "company": "AbbVie",
 "posted_at": "2026-12-11 02:38 ET",
@@ -71628,5 +71590,24 @@
 "source": "workday",
 "id": "wd:ag:Airbus:JR10468598",
 "_ts": 1798177383
+},
+{
+"role_title": "Software Engineer Intern (Summer 2027)",
+"company": "Sargentlundy",
+"posted_at": "2026-12-22",
+"link": "https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Chicago-IL/Software-Engineer-Intern--Summer-2027-_JR-2026-25889",
+"detected_at": "2026-12-25 02:32 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Chicago, IL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:27e7b03d-d4aa-4696-976e-89217f0f9122",
+"_ts": 1798183924
 }
 ]
