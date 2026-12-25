@@ -5934,9 +5934,9 @@
 "ashby:oligo": 35,
 "ashby:parabola-io": 66,
 "ashby:the-robotics-company": 92,
-"greenhouse:60decibelsinc": 42,
+"greenhouse:60decibelsinc": 43,
 "greenhouse:abnormalsecurity": 84,
-"greenhouse:adelphirealworld": 14,
+"greenhouse:adelphirealworld": 15,
 "greenhouse:amca": 74,
 "greenhouse:apolloio": 95,
 "greenhouse:auctane": 87,
@@ -5945,7 +5945,7 @@
 "greenhouse:cribl": 81,
 "greenhouse:defenseunicorns": 28,
 "greenhouse:drivewealth": 62,
-"greenhouse:goldenpetbrands": 3,
+"greenhouse:goldenpetbrands": 4,
 "greenhouse:hankooktireamericacorp": 84,
 "greenhouse:interwellhealth": 26,
 "greenhouse:layerzerolabs": 30,
@@ -6292,24 +6292,25 @@
 "fails_v": 2,
 "last_digest": 1798167615,
 "last_run": {
-"boards": 875,
-"duration_s": 196.9,
+"boards": 4727,
+"duration_s": 318.7,
 "errors": {
-"0": 332,
-"429": 35
+"0": 26,
+"404": 3,
+"429": 882
 },
 "excluded_citizen_only": 0,
-"failed": 367,
-"immediate": 0,
-"interns": 2050,
-"jobs": 51938,
-"new_alerts": 0,
-"ok": 508,
-"ran_at": "2026-12-25 00:05 ET",
-"throttled": 367,
+"failed": 911,
+"immediate": 3,
+"interns": 7232,
+"jobs": 180966,
+"new_alerts": 3,
+"ok": 3816,
+"ran_at": "2026-12-25 00:09 ET",
+"throttled": 908,
 "top_boards": 403,
-"top_ok": 377,
-"tracked_intern_postings": 35956
+"top_ok": 383,
+"tracked_intern_postings": 35962
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8318,7 +8319,10 @@
 "cummins|engineering materials positions science": 1798088877,
 "cummins|engineering positions product": 1798088877,
 "cummins|engineering positions service": 1798088877,
+"cummins|environment health positions safety": 1798175385,
+"cummins|environmental positions": 1798175385,
 "cummins|functional positions product test": 1798088877,
+"cummins|general management positions": 1798175385,
 "cummins|information positions systems technical": 1798088877,
 "cummins|information positions technology": 1798092482,
 "cummins|information technology": 1798130865,
@@ -14100,5 +14104,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2138
+"sweep_n": 2139
 }
