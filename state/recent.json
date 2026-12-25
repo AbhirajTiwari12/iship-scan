@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Data Management Science Intern",
-"company": "BioMarin",
-"posted_at": "2026-12-10 21:52 ET",
-"link": "https://jobs.jobvite.com/biomarin/job/oFHcBfwT?nl=1&nl=1&fr=false",
-"detected_at": "2026-12-10 22:07 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "Remote in USA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "feed:simplify",
-"id": "fd:simplify:f6922c6c-c6de-4955-8617-ed66b1eea2a6",
-"_ts": 1796958437
-},
-{
 "role_title": "Cloud Developer Intern",
 "company": "Hpe",
 "posted_at": "2026-12-11",
@@ -73091,5 +73072,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:fccdc489-237c-452f-8e3a-9a578237801b",
 "_ts": 1798165992
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "Airborne Maintenance and Engineering Services",
+"posted_at": "2026-12-24 21:30 ET",
+"link": "https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/c35dcf2b-b56c-4963-8943-e67523bda2ea/OpportunityDetail?opportunityId=4cf06222-e1e3-47ba-baf2-95dceea2cef1",
+"detected_at": "2026-12-24 22:09 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Wilmington, OH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:a21ef6ca-cf2b-4e1e-839f-356225aecd9e",
+"_ts": 1798168193
 }
 ]

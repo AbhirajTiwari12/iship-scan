@@ -6292,23 +6292,23 @@
 "last_digest": 1798167615,
 "last_run": {
 "boards": 870,
-"duration_s": 209.5,
+"duration_s": 195.7,
 "errors": {
-"0": 43,
-"429": 287
+"0": 39,
+"429": 297
 },
 "excluded_citizen_only": 0,
-"failed": 330,
+"failed": 336,
 "immediate": 0,
-"interns": 3037,
-"jobs": 54905,
-"new_alerts": 0,
-"ok": 540,
-"ran_at": "2026-12-24 22:00 ET",
-"throttled": 330,
+"interns": 3045,
+"jobs": 54732,
+"new_alerts": 1,
+"ok": 534,
+"ran_at": "2026-12-24 22:09 ET",
+"throttled": 336,
 "top_boards": 403,
-"top_ok": 368,
-"tracked_intern_postings": 35948
+"top_ok": 366,
+"tracked_intern_postings": 35949
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6532,6 +6532,7 @@
 "air space intelligence|engineer software": 1797365090,
 "airbnb|data guest host phd science": 1797878649,
 "airbnb|data guest host science": 1797881864,
+"airborne maintenance and engineering services|engineer software": 1798168193,
 "airbus|": 1797319332,
 "airbus|1 a350 discover i line production s19 support": 1796042179,
 "airbus|27 airframe master": 1796048058,
@@ -14097,5 +14098,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2129
+"sweep_n": 2130
 }
