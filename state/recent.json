@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Quality Engineering Co-op Intern",
-"company": "Tranetechnologies",
-"posted_at": "2026-12-10 19:27 ET (first seen)",
-"link": "https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Pueblo-Colorado/Quality-Engineering-Co-op-Intern_JR-21442",
-"detected_at": "2026-12-10 19:27 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "Pueblo, Colorado",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "workday",
-"id": "wd:tranetechnologies:trane_technologies_careers:JR-21442",
-"_ts": 1796948879
-},
-{
 "role_title": "Data Analytics Associate Internship",
 "company": "General Dynamics Information Technology",
 "posted_at": "2026-12-09 19:00 ET",
@@ -73642,5 +73623,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:ab82734f-e201-47a0-b8a1-c4e341c27456",
 "_ts": 1798157018
+},
+{
+"role_title": "Flowline Intern",
+"company": "Airbus",
+"posted_at": "2026-12-24 19:28 ET (first seen)",
+"link": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin---FAL-TJ-WC/Flowline-Intern_JR10468577",
+"detected_at": "2026-12-24 19:28 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tianjin - FAL TJ WC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:ag:Airbus:JR10468577",
+"_ts": 1798158511
 }
 ]

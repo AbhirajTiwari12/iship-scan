@@ -5950,7 +5950,7 @@
 "greenhouse:layerzerolabs": 30,
 "greenhouse:lucidbots": 69,
 "greenhouse:omnicomhealth": 15,
-"greenhouse:qgenda": 66,
+"greenhouse:qgenda": 67,
 "greenhouse:shein": 94,
 "greenhouse:speechmatics": 39,
 "greenhouse:udemy": 339,
@@ -6217,10 +6217,10 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 62,
+"lever:3pillarglobal": 63,
 "lever:bumbleinc": 18,
 "lever:gravie": 66,
-"lever:zushealth": 46,
+"lever:zushealth": 47,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 18,
 "rippling:duku-ai": 64,
 "workable:coldquanta": 35,
@@ -6292,23 +6292,23 @@
 "last_digest": 1798151559,
 "last_run": {
 "boards": 871,
-"duration_s": 194.9,
+"duration_s": 204.1,
 "errors": {
-"0": 55,
-"429": 289
+"0": 280,
+"429": 103
 },
 "excluded_citizen_only": 0,
-"failed": 344,
-"immediate": 0,
-"interns": 3080,
-"jobs": 54489,
-"new_alerts": 0,
-"ok": 527,
-"ran_at": "2026-12-24 19:17 ET",
-"throttled": 344,
+"failed": 383,
+"immediate": 1,
+"interns": 1982,
+"jobs": 51382,
+"new_alerts": 1,
+"ok": 488,
+"ran_at": "2026-12-24 19:28 ET",
+"throttled": 383,
 "top_boards": 404,
-"top_ok": 354,
-"tracked_intern_postings": 35934
+"top_ok": 363,
+"tracked_intern_postings": 35935
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6570,6 +6570,7 @@
 "airbus|dynamic f m systems": 1797594145,
 "airbus|ehs": 1797555328,
 "airbus|engineering mechanical": 1796339848,
+"airbus|flowline": 1798158511,
 "airbus|mair2027 methods stress": 1796048238,
 "airbus|qualified": 1797905225,
 "aircapture|management program technical": 1797883832,
@@ -14093,5 +14094,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2118
+"sweep_n": 2119
 }
