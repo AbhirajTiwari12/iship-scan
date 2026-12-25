@@ -6259,7 +6259,7 @@
 "workday:lendingclub|wd1|external": 37,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 42,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 43,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:mtb|wd5|Campus": 6,
@@ -6292,25 +6292,23 @@
 "fails_v": 2,
 "last_digest": 1798200158,
 "last_run": {
-"boards": 4922,
-"duration_s": 546.9,
+"boards": 4911,
+"duration_s": 583.0,
 "errors": {
-"0": 30,
-"404": 3,
-"429": 1064,
-"503": 1
+"0": 39,
+"429": 1102
 },
 "excluded_citizen_only": 0,
-"failed": 1098,
+"failed": 1141,
 "immediate": 0,
-"interns": 7302,
-"jobs": 180729,
+"interns": 7128,
+"jobs": 178604,
 "new_alerts": 0,
-"ok": 3824,
-"ran_at": "2026-12-25 07:51 ET",
-"throttled": 1095,
+"ok": 3770,
+"ran_at": "2026-12-25 08:19 ET",
+"throttled": 1141,
 "top_boards": 403,
-"top_ok": 380,
+"top_ok": 361,
 "tracked_intern_postings": 36004
 },
 "sigs": {
@@ -14113,5 +14111,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2170
+"sweep_n": 2172
 }
