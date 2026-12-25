@@ -5944,7 +5944,7 @@
 "greenhouse:breezecash": 28,
 "greenhouse:coursera": 46,
 "greenhouse:cribl": 81,
-"greenhouse:defenseunicorns": 28,
+"greenhouse:defenseunicorns": 30,
 "greenhouse:drivewealth": 66,
 "greenhouse:goldenpetbrands": 10,
 "greenhouse:hankooktireamericacorp": 88,
@@ -6293,24 +6293,25 @@
 "fails_v": 2,
 "last_digest": 1798232776,
 "last_run": {
-"boards": 869,
-"duration_s": 201.7,
+"boards": 4912,
+"duration_s": 527.2,
 "errors": {
-"0": 42,
-"429": 274
+"0": 28,
+"404": 1,
+"429": 1048
 },
 "excluded_citizen_only": 0,
-"failed": 316,
-"immediate": 2,
-"interns": 3327,
-"jobs": 55644,
-"new_alerts": 2,
-"ok": 553,
-"ran_at": "2026-12-25 16:06 ET",
-"throttled": 316,
+"failed": 1077,
+"immediate": 0,
+"interns": 7402,
+"jobs": 179806,
+"new_alerts": 0,
+"ok": 3835,
+"ran_at": "2026-12-25 16:28 ET",
+"throttled": 1076,
 "top_boards": 403,
-"top_ok": 364,
-"tracked_intern_postings": 36331
+"top_ok": 374,
+"tracked_intern_postings": 36337
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14293,5 +14294,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2204
+"sweep_n": 2206
 }
