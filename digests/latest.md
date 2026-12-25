@@ -1,21 +1,22 @@
-# Internship digest — Thu Dec 24, 05:32 PM ET
+# Internship digest — Thu Dec 24, 07:31 PM ET
 
-**3 new** since the last digest · 95 more from the past 12h still worth applying to.
+**5 new** since the last digest · 94 more from the past 12h still worth applying to.
 
 ## Group 1 · Prestigious / high-signal (B to C) — 1 new
 
-- **Rocket Mortgage** — [Audio Visual Integration Intern - Summer 2027](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Audio-Visual-Integration-Intern---Summer-2027_R-085543)  
-  Detroit, MI · posted 2026-12-24 16:25 ET (first seen) · C+ · General
+- **Airbus** — [Flowline Intern](https://ag.wd3.myworkdayjobs.com/Airbus/job/Tianjin---FAL-TJ-WC/Flowline-Intern_JR10468577)  
+  Tianjin - FAL TJ WC · posted 2026-12-24 19:28 ET (first seen) · C · General
 
-## Group 3 · Smaller / lesser-known companies — 1 new
+## Group 3 · Smaller / lesser-known companies — 4 new
 
-- **Sartorius** — [Research Intern (Downstream Processing) - Marlborough, MA](https://sartorius.wd3.myworkdayjobs.com/sartoriuscareers/job/Marlborough-MA-United-States-of-America/Research-Intern--Downstream-Processing----Onsite-Marlborough--MA_R40595)  
-  Marlborough, MA, United States of America · posted 2026-12-24 16:54 ET (first seen) · AI/ML
-
-## Group 4 · Big-name non-tech companies with software teams — 1 new
-
-- **Fannie Mae** — [Cybersecurity Program Intern, Enterprise](https://go.vansh.nyc/297)  
-  Reston, VA · posted 2026-12-23 19:00 ET · G4 · General · 📍DC · ❔ eligibility unverified
+- **Evolv Technologies** — [Applied Scientist Intern, CV & Sensor Fusion](https://go.vansh.nyc/298)  
+  Waltham, MA · posted 2026-12-24 18:38 ET · AI/ML · ❔ eligibility unverified
+- **STCU** — [Community Engagement Intern](https://jobs.smartrecruiters.com/STCU1/744000168922199)  
+  Liberty Lake, WA, US · posted 2026-12-24 18:35 ET · General
+- **STCU** — [Community Engagement Intern](https://jobs.smartrecruiters.com/STCU1/744000168922149)  
+  Liberty Lake, WA, US · posted 2026-12-24 18:25 ET · General
+- **Dedicated Computing** — [Component Engineering Intern - BOM Change and Lifecycle](https://ats.rippling.com/dedicated-computing-llc/jobs/12cf0792-f126-438b-b8a9-4366fe9104c9)  
+  Waukesha, WI · posted 2026-12-24 18:35 ET · Other Eng · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -32,8 +33,8 @@
   665 Clyde Avenue, Mountain View, CA, USA · posted 2026-12-23 18:45 ET · C+ · AI/ML
 - **Cummins** — [Information Technology Intern](https://go.vansh.nyc/28R)  
   Columbus, IN · posted 2026-12-23 19:00 ET · C+ · SWE · ❔ eligibility unverified
-- **Cummins** — [Electronic Systems Co-op](https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2444383)  
-  Columbus, IN · posted 2026-12-24 06:17 ET · C+ · EE/ECE · ❔ eligibility unverified
+- **Rocket Mortgage** — [Audio Visual Integration Intern - Summer 2027](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Audio-Visual-Integration-Intern---Summer-2027_R-085543)  
+  Detroit, MI · posted 2026-12-24 16:25 ET (first seen) · C+ · General
 - **VIAVI** — [Software Engineering Co-Op](https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457)  
   Bothell, WA · posted 2026-12-23 · C · SWE · ❔ eligibility unverified
 - **Rocket Companies** — [Audio Visual Integration Intern - Summer 2027](https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Audio-Visual-Integration-Intern---Summer-2027_R-085543?utm_source=zapply)  
@@ -62,6 +63,8 @@
   Shepherdstown, West Virginia, 25443, United States · posted 2026-12-23 21:40 ET · General · 📍VA/MD
 - **Contemporary American Theater Festival** — [Electrics Intern](https://www.dreamworkhq.com/job/1b125a3b-b612-4341-91bf-96046c040f57?utm_source=github&utm_campaign=gh-tech-internships)  
   Shepherdstown, West Virginia, 25443, United States · posted 2026-12-23 21:39 ET · General · 📍VA/MD
+- **Sartorius** — [Research Intern (Downstream Processing) - Marlborough, MA](https://sartorius.wd3.myworkdayjobs.com/sartoriuscareers/job/Marlborough-MA-United-States-of-America/Research-Intern--Downstream-Processing----Onsite-Marlborough--MA_R40595)  
+  Marlborough, MA, United States of America · posted 2026-12-24 16:54 ET (first seen) · AI/ML
 - **Public Service Enterprise Group** — [IT Intern - EAPS Integration](https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors)  
   Newark, NJ · posted 2026-12-24 14:45 ET · SWE · ✅ US Person (PR ok)
 - **Wavestone1** — [Internship Summer 2027 - Undergraduate Level (Data & AI)](https://www.dreamworkhq.com/job/c4e61b4d-8b76-43dc-9fd3-a289df29db2c?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -118,10 +121,6 @@
   Palo Alto, CA · posted 2026-12-24 · SWE · ❔ eligibility unverified
 - **Gh** — [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1)  
   Palo Alto, CA · posted 2026-12-24 · AI/ML · ❔ eligibility unverified
-- **Guardant Health** — [Performance Analytics Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2)  
-  Palo Alto, CA · posted 2026-12-23 19:00 ET · SWE · ❔ eligibility unverified
-- **Guardant Health** — [Software AI Intern](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1)  
-  Palo Alto, CA · posted 2026-12-23 19:00 ET · AI/ML · ❔ eligibility unverified
 - **Koniag Cyber Solutions** — [Cybersecurity Intern](https://www.dreamworkhq.com/job/67baf220-cd35-4295-8133-445fb81dc7b1?utm_source=github&utm_campaign=gh-tech-internships)  
   Grand Rapids, MI · posted 2026-12-23 21:53 ET · General
 - **Taleo Social Sourcing** — [Lighting Designer Co-op](https://www.dreamworkhq.com/job/2c5c51ff-d792-4863-bee7-2dacebb13990?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -132,9 +131,13 @@
   Indianapolis, IN · posted 2026-12-23 21:50 ET · General
 - **John Michael Kohler Arts Center** — [Arts/Industry – Foundry Intern](https://www.dreamworkhq.com/job/351222dd-f996-4ba6-846b-bb1143901cd2?utm_source=github&utm_campaign=gh-tech-internships)  
   Sheboygan, WI, US · posted 2026-12-23 21:50 ET · General
+- **Des Moines Performing Arts** — [Musical Theater Camp - Costume Internship (Summer 2027)](https://www.dreamworkhq.com/job/724dfda9-d0fa-408f-bce2-cf721ec6b5db?utm_source=github&utm_campaign=gh-tech-internships)  
+  Des Moines, Iowa, 50309, United States · posted 2026-12-23 21:48 ET · General
 
 ### Group 4 · Big-name non-tech companies with software teams
 
+- **Fannie Mae** — [Cybersecurity Program Intern, Enterprise](https://go.vansh.nyc/297)  
+  Reston, VA · posted 2026-12-23 19:00 ET · G4 · General · 📍DC · ❔ eligibility unverified
 - **Kaiser Permanente** — [Data Analytics Intern](https://kp.taleo.net/careersection/external/jobdetail.ftl?job=1468655)  
   Tustin, CA · posted 2026-12-24 14:57 ET · G4 · SWE
 - **Takeda** — [2027 Summer Internship Program: Automation Intern](https://www.dreamworkhq.com/job/6e987ec4-cd32-4ce3-b303-67d7f40753ae?utm_source=github&utm_campaign=gh-tech-internships)  
