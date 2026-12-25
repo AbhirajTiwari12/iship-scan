@@ -5931,7 +5931,7 @@
 "ashby:icon": 10,
 "ashby:lendable": 70,
 "ashby:limble": 90,
-"ashby:oligo": 35,
+"ashby:oligo": 36,
 "ashby:parabola-io": 70,
 "ashby:the-robotics-company": 92,
 "greenhouse:60decibelsinc": 46,
@@ -5956,7 +5956,7 @@
 "greenhouse:speechmatics": 39,
 "greenhouse:udemy": 353,
 "greenhouse:unlimitedtechnology": 18,
-"greenhouse:xai": 356,
+"greenhouse:xai": 361,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6259,13 +6259,13 @@
 "workday:lendingclub|wd1|external": 37,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 43,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 44,
 "workday:mgmresorts|wd5|MGMCareers": 6,
 "workday:montrose|wd1|meg": 6,
 "workday:mtb|wd5|Campus": 6,
 "workday:mymoose|wd1|careers": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
-"workday:ngc|wd1|northrop_grumman_restricted_site": 69,
+"workday:ngc|wd1|northrop_grumman_restricted_site": 70,
 "workday:northwesternmutual|wd5|corporate-careers": 6,
 "workday:oreillyauto|wd1|oreilly": 6,
 "workday:paloaltonetworks|wd5|hidden-private-pawn-temp-gateway-147258369": 3,
@@ -6292,24 +6292,25 @@
 "fails_v": 2,
 "last_digest": 1798205761,
 "last_run": {
-"boards": 4911,
-"duration_s": 502.6,
+"boards": 4913,
+"duration_s": 520.8,
 "errors": {
-"0": 46,
-"429": 1110
+"0": 30,
+"404": 2,
+"429": 1074
 },
 "excluded_citizen_only": 0,
-"failed": 1156,
+"failed": 1106,
 "immediate": 0,
-"interns": 7141,
-"jobs": 178895,
+"interns": 7169,
+"jobs": 177692,
 "new_alerts": 0,
-"ok": 3755,
-"ran_at": "2026-12-25 08:49 ET",
-"throttled": 1156,
-"top_boards": 403,
-"top_ok": 350,
-"tracked_intern_postings": 36004
+"ok": 3807,
+"ran_at": "2026-12-25 09:17 ET",
+"throttled": 1104,
+"top_boards": 404,
+"top_ok": 373,
+"tracked_intern_postings": 36005
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14111,5 +14112,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2174
+"sweep_n": 2176
 }
