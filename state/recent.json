@@ -73642,5 +73642,24 @@
 "source": "workday",
 "id": "wd:ag:Airbus:JR10468577",
 "_ts": 1798158511
+},
+{
+"role_title": "Robot Software Intern",
+"company": "Primordiant",
+"posted_at": "2026-12-22 19:00 ET",
+"link": "https://jobs.ashbyhq.com/primordiant/947178f1-64d1-461c-a494-92557c7e3538/application?embed=true",
+"detected_at": "2026-12-24 19:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Menlo Park, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:7a4de131-6ae0-49e4-bb16-cf31cbe7f652",
+"_ts": 1798158914
 }
 ]

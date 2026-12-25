@@ -6292,23 +6292,23 @@
 "last_digest": 1798158719,
 "last_run": {
 "boards": 871,
-"duration_s": 192.3,
+"duration_s": 196.9,
 "errors": {
-"0": 56,
-"429": 284
+"0": 58,
+"429": 286
 },
 "excluded_citizen_only": 0,
-"failed": 340,
+"failed": 344,
 "immediate": 0,
-"interns": 3111,
-"jobs": 54675,
-"new_alerts": 0,
-"ok": 531,
-"ran_at": "2026-12-24 19:31 ET",
-"throttled": 340,
+"interns": 3087,
+"jobs": 54709,
+"new_alerts": 1,
+"ok": 527,
+"ran_at": "2026-12-24 19:35 ET",
+"throttled": 344,
 "top_boards": 404,
-"top_ok": 358,
-"tracked_intern_postings": 35935
+"top_ok": 353,
+"tracked_intern_postings": 35936
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11727,6 +11727,7 @@
 "prime controls|engineering": 1796153155,
 "prime healthcare|pharmacy": 1796759442,
 "primient|environmental health safety": 1796154318,
+"primordiant|robot software": 1798158914,
 "prior labs|associate new visiting york": 1796275559,
 "prizepicks|data science": 1796247509,
 "proarch|consulting cybersecurity security": 1796586270,
