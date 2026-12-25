@@ -6291,24 +6291,24 @@
 "fails_v": 2,
 "last_digest": 1798167615,
 "last_run": {
-"boards": 870,
-"duration_s": 195.7,
+"boards": 4911,
+"duration_s": 562.0,
 "errors": {
-"0": 39,
-"429": 297
+"0": 21,
+"429": 1093
 },
 "excluded_citizen_only": 0,
-"failed": 336,
+"failed": 1114,
 "immediate": 0,
-"interns": 3045,
-"jobs": 54732,
+"interns": 7220,
+"jobs": 179564,
 "new_alerts": 1,
-"ok": 534,
-"ran_at": "2026-12-24 22:09 ET",
-"throttled": 336,
+"ok": 3797,
+"ran_at": "2026-12-24 22:33 ET",
+"throttled": 1114,
 "top_boards": 403,
-"top_ok": 366,
-"tracked_intern_postings": 35949
+"top_ok": 381,
+"tracked_intern_postings": 35956
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9272,6 +9272,7 @@
 "grand canyon education|content digital marketing nfws specialist student worker": 1796738812,
 "grand canyon education|it nfws services staff student support technology worker": 1796747585,
 "grand canyon university|adjunct college counseling faculty humanities online practicum school sciences social": 1797345546,
+"grande cheese|analytics sales": 1798169584,
 "granite construction|analytics data engineering people": 1796254462,
 "graybar|": 1797266831,
 "great american insurance|analyst asset it management": 1796331585,
@@ -14098,5 +14099,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2130
+"sweep_n": 2132
 }
