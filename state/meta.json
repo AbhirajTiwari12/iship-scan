@@ -5954,7 +5954,7 @@
 "greenhouse:omnicomhealth": 19,
 "greenhouse:qgenda": 69,
 "greenhouse:shein": 98,
-"greenhouse:speechmatics": 41,
+"greenhouse:speechmatics": 42,
 "greenhouse:udemy": 353,
 "greenhouse:unlimitedtechnology": 18,
 "greenhouse:xai": 368,
@@ -6293,25 +6293,24 @@
 "fails_v": 2,
 "last_digest": 1798238085,
 "last_run": {
-"boards": 4912,
-"duration_s": 549.4,
+"boards": 868,
+"duration_s": 191.0,
 "errors": {
-"0": 26,
-"404": 1,
-"429": 1081
+"0": 42,
+"429": 280
 },
 "excluded_citizen_only": 0,
-"failed": 1108,
-"immediate": 0,
-"interns": 7361,
-"jobs": 179898,
-"new_alerts": 0,
-"ok": 3804,
-"ran_at": "2026-12-25 18:27 ET",
-"throttled": 1107,
+"failed": 322,
+"immediate": 1,
+"interns": 3207,
+"jobs": 55226,
+"new_alerts": 1,
+"ok": 546,
+"ran_at": "2026-12-25 18:48 ET",
+"throttled": 322,
 "top_boards": 403,
-"top_ok": 375,
-"tracked_intern_postings": 36340
+"top_ok": 368,
+"tracked_intern_postings": 36343
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6735,7 +6734,7 @@
 "ametek|02891 engineering ri westerly": 1796445192,
 "ametek|03055 cnc milford nh student": 1797117771,
 "ametek|03055 milford nh omni student": 1797926256,
-"ametek|07645 coining engineering montvale nj": 1796020494,
+"ametek|07645 coining engineering montvale nj": 1798242522,
 "ametek|11717 edgewood manufacturing ny": 1797475575,
 "ametek|12498 engineering manufacturing ny woodstock": 1797623743,
 "ametek|12498 information ny technology woodstock": 1796020494,
@@ -14294,5 +14293,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2214
+"sweep_n": 2215
 }
