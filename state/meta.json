@@ -5924,14 +5924,14 @@
 "ashby:ai-bio": 29,
 "ashby:apiphany": 18,
 "ashby:bridger": 34,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 335,
-"ashby:context": 70,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 341,
+"ashby:context": 72,
 "ashby:corvus-robotics": 30,
 "ashby:cursor": 368,
 "ashby:dittoai": 35,
 "ashby:icon": 10,
 "ashby:lendable": 74,
-"ashby:limble": 91,
+"ashby:limble": 93,
 "ashby:oligo": 39,
 "ashby:parabola-io": 70,
 "ashby:the-robotics-company": 92,
@@ -6291,27 +6291,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798221772,
+"last_digest": 1798227171,
 "last_run": {
-"boards": 869,
-"duration_s": 184.3,
+"boards": 4920,
+"duration_s": 542.9,
 "errors": {
-"0": 52,
-"404": 1,
-"429": 277
+"0": 20,
+"404": 3,
+"429": 1017
 },
 "excluded_citizen_only": 0,
-"failed": 330,
+"failed": 1040,
 "immediate": 0,
-"interns": 3162,
-"jobs": 54959,
-"new_alerts": 0,
-"ok": 539,
-"ran_at": "2026-12-25 14:10 ET",
-"throttled": 329,
+"interns": 7485,
+"jobs": 182139,
+"new_alerts": 1,
+"ok": 3880,
+"ran_at": "2026-12-25 14:32 ET",
+"throttled": 1037,
 "top_boards": 403,
-"top_ok": 363,
-"tracked_intern_postings": 36220
+"top_ok": 396,
+"tracked_intern_postings": 36223
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13186,6 +13186,7 @@
 "success today staffing|information technology unpaid": 1797049694,
 "summit credit union|analyst data": 1798126754,
 "summit credit union|application engineer software": 1798126754,
+"summit credit union|information secruity": 1798227171,
 "sunday robotics|engineer robotics systems": 1796351771,
 "sunday robotics|engineering robotics systems": 1796346105,
 "sunday|engineering robotics systems": 1796507293,
@@ -14235,5 +14236,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2196
+"sweep_n": 2198
 }
