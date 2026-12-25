@@ -6292,24 +6292,24 @@
 "fails_v": 2,
 "last_digest": 1798216354,
 "last_run": {
-"boards": 4909,
-"duration_s": 535.8,
+"boards": 4712,
+"duration_s": 290.3,
 "errors": {
-"0": 31,
-"429": 1078
+"0": 33,
+"429": 882
 },
 "excluded_citizen_only": 0,
-"failed": 1109,
+"failed": 915,
 "immediate": 0,
-"interns": 7351,
-"jobs": 179815,
-"new_alerts": 0,
-"ok": 3800,
-"ran_at": "2026-12-25 11:39 ET",
-"throttled": 1109,
+"interns": 7190,
+"jobs": 180064,
+"new_alerts": 1,
+"ok": 3797,
+"ran_at": "2026-12-25 11:48 ET",
+"throttled": 915,
 "top_boards": 403,
-"top_ok": 373,
-"tracked_intern_postings": 36129
+"top_ok": 365,
+"tracked_intern_postings": 36132
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8132,7 +8132,7 @@
 "conagra brands|d r": 1797379361,
 "cone health|pharmacy student": 1796065046,
 "conec|engineering": 1797877387,
-"connectprep|analyst data": 1796324584,
+"connectprep|analyst data": 1798217306,
 "connelly partners|analytics data": 1797206660,
 "conning and|analyst data investment": 1796202102,
 "conning|analyst data investment": 1796052261,
@@ -14189,5 +14189,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2186
+"sweep_n": 2187
 }

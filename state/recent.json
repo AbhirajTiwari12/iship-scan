@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Information Security Analyst Intern",
-"company": "Universal Health Services",
-"posted_at": "2026-12-10 09:58 ET",
-"link": "https://go.vansh.nyc/1Yf",
-"detected_at": "2026-12-11 11:40 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Tredyffrin, PA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "feed:vansh",
-"id": "fd:vansh:90d5a843-34f1-46a2-a189-55a67e3d860a",
-"_ts": 1797007255
-},
-{
-"role_title": "Customer Engagement Intern",
-"company": "AstraZeneca",
-"posted_at": "2026-12-11 11:47 ET (first seen)",
-"link": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US---Wilmington---DE/Customer-Engagement-Intern_R-266417",
-"detected_at": "2026-12-11 11:47 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "US - Wilmington - DE",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 39,
-"source": "workday",
-"id": "wd:astrazeneca:Careers:R-266417",
-"_ts": 1797007659
-},
-{
 "role_title": "2027 Summer Intern - Quality Control Processes and Technology",
 "company": "Roche",
 "posted_at": "2026-12-11 11:59 ET (first seen)",
@@ -71077,5 +71039,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:f619c168-45fa-4d3a-9a8a-fe4bb7b94244",
 "_ts": 1798216542
+},
+{
+"role_title": "Data Analyst Internship",
+"company": "ConnectPrep",
+"posted_at": "2026-12-25",
+"link": "https://apply.workable.com/j/620BFD5091",
+"detected_at": "2026-12-25 11:48 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Washington, District of Columbia, United States (Remote)",
+"dc_area": "DC",
+"eligibility": "US_PERSON_OK (lawfully admitted)",
+"level": "",
+"score": 45,
+"source": "workable",
+"id": "wk:connectprep:620BFD5091",
+"_ts": 1798217306
 }
 ]
