@@ -5933,12 +5933,12 @@
 "ashby:limble": 90,
 "ashby:oligo": 35,
 "ashby:parabola-io": 66,
-"ashby:the-robotics-company": 89,
+"ashby:the-robotics-company": 90,
 "greenhouse:60decibelsinc": 42,
 "greenhouse:abnormalsecurity": 84,
 "greenhouse:adelphirealworld": 14,
 "greenhouse:amca": 74,
-"greenhouse:apolloio": 92,
+"greenhouse:apolloio": 93,
 "greenhouse:auctane": 87,
 "greenhouse:breezecash": 23,
 "greenhouse:coursera": 32,
@@ -6249,7 +6249,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
-"workday:huntelec|wd501|HuntElectric_Careers": 12,
+"workday:huntelec|wd501|HuntElectric_Careers": 13,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6292,23 +6292,23 @@
 "last_digest": 1798158719,
 "last_run": {
 "boards": 871,
-"duration_s": 195.1,
+"duration_s": 189.1,
 "errors": {
-"0": 50,
-"429": 282
+"0": 37,
+"429": 273
 },
 "excluded_citizen_only": 0,
-"failed": 332,
-"immediate": 0,
-"interns": 3065,
-"jobs": 55024,
-"new_alerts": 0,
-"ok": 539,
-"ran_at": "2026-12-24 20:16 ET",
-"throttled": 332,
+"failed": 310,
+"immediate": 1,
+"interns": 3177,
+"jobs": 55689,
+"new_alerts": 1,
+"ok": 561,
+"ran_at": "2026-12-24 20:29 ET",
+"throttled": 310,
 "top_boards": 404,
-"top_ok": 364,
-"tracked_intern_postings": 35938
+"top_ok": 371,
+"tracked_intern_postings": 35939
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6983,7 +6983,7 @@
 "asml|chandler cs duv euv": 1798046393,
 "asml|cleaning contamination control engineer optical process": 1797982553,
 "asml|coating engineer optical process": 1797981756,
-"asml|community engagement society": 1797892231,
+"asml|community engagement society": 1798162183,
 "asml|competency engineer g2m mechanical": 1796701459,
 "asml|competency engineer mechatronics test": 1796694924,
 "asml|computer data engineering science vision": 1797465866,
@@ -14096,5 +14096,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2122
+"sweep_n": 2123
 }
