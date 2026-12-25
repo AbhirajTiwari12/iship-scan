@@ -5945,7 +5945,7 @@
 "greenhouse:cribl": 81,
 "greenhouse:defenseunicorns": 28,
 "greenhouse:drivewealth": 62,
-"greenhouse:goldenpetbrands": 8,
+"greenhouse:goldenpetbrands": 9,
 "greenhouse:hankooktireamericacorp": 88,
 "greenhouse:interwellhealth": 26,
 "greenhouse:layerzerolabs": 34,
@@ -6224,8 +6224,8 @@
 "lever:zushealth": 49,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 18,
 "rippling:duku-ai": 68,
-"workable:coldquanta": 37,
-"workable:twgai": 82,
+"workable:coldquanta": 38,
+"workable:twgai": 83,
 "workday:23andme|wd5|23": 8,
 "workday:ameriprise|wd5|Ameriprise": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -6292,25 +6292,24 @@
 "fails_v": 2,
 "last_digest": 1798200158,
 "last_run": {
-"boards": 4922,
-"duration_s": 478.4,
+"boards": 870,
+"duration_s": 212.3,
 "errors": {
-"0": 53,
-"404": 3,
-"429": 1081
+"0": 295,
+"429": 38
 },
 "excluded_citizen_only": 0,
-"failed": 1137,
-"immediate": 0,
-"interns": 7143,
-"jobs": 178484,
-"new_alerts": 0,
-"ok": 3785,
-"ran_at": "2026-12-25 07:22 ET",
-"throttled": 1134,
+"failed": 333,
+"immediate": 1,
+"interns": 2146,
+"jobs": 53036,
+"new_alerts": 1,
+"ok": 537,
+"ran_at": "2026-12-25 07:37 ET",
+"throttled": 333,
 "top_boards": 403,
-"top_ok": 354,
-"tracked_intern_postings": 36001
+"top_ok": 391,
+"tracked_intern_postings": 36004
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9863,6 +9862,7 @@
 "jabil circuit|cirt cybersecurity incident response": 1796202102,
 "jabil circuit|electronics engineer power software": 1796507293,
 "jabil circuit|engineering product test verification": 1796202102,
+"jabil|": 1798202257,
 "jabil|advanced it planning": 1796331405,
 "jabil|automation engineer mdc": 1797453227,
 "jabil|business engagement it": 1797506337,
@@ -14111,5 +14111,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2168
+"sweep_n": 2169
 }

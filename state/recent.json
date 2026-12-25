@@ -70773,5 +70773,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:c8cc6bd8-f9fa-49ed-8329-99ba3685528f",
 "_ts": 1798198497
+},
+{
+"role_title": "Intern",
+"company": "Jabil",
+"posted_at": "2026-12-25 07:37 ET (first seen)",
+"link": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Ranjangaon/Intern_J2476481",
+"detected_at": "2026-12-25 07:37 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Ranjangaon",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:jabil:Jabil_Careers:J2476481",
+"_ts": 1798202257
 }
 ]
