@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:ai-bio": 26,
+"ashby:ai-bio": 27,
 "ashby:apiphany": 18,
 "ashby:bridger": 34,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 332,
@@ -6219,7 +6219,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 65,
-"lever:bumbleinc": 24,
+"lever:bumbleinc": 29,
 "lever:gravie": 70,
 "lever:zushealth": 49,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 18,
@@ -6293,24 +6293,24 @@
 "last_digest": 1798210846,
 "last_run": {
 "boards": 868,
-"duration_s": 186.3,
+"duration_s": 200.4,
 "errors": {
-"0": 30,
+"0": 35,
 "404": 1,
-"429": 259
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 290,
+"failed": 305,
 "immediate": 0,
-"interns": 3162,
-"jobs": 56249,
-"new_alerts": 0,
-"ok": 578,
-"ran_at": "2026-12-25 10:19 ET",
-"throttled": 289,
+"interns": 3156,
+"jobs": 55713,
+"new_alerts": 14,
+"ok": 563,
+"ran_at": "2026-12-25 10:39 ET",
+"throttled": 304,
 "top_boards": 404,
 "top_ok": 380,
-"tracked_intern_postings": 36008
+"tracked_intern_postings": 36028
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7579,6 +7579,8 @@
 "bp|information oman technology upstream": 1796587711,
 "bp|oman upstream wells": 1796587711,
 "brady|development software": 1796867566,
+"brady|embedded engineer firmware": 1798213150,
+"brady|engineer firmware": 1798213150,
 "brattle|associate": 1797287004,
 "braze|application security": 1797607648,
 "bread financial|cybersecurity": 1797279652,
@@ -9311,6 +9313,7 @@
 "haier|ai crowds insights lab synthetic": 1796415094,
 "haleon|6 chemistry jan modeling months preformulation product start": 1797040666,
 "haleon|pharmaceutical school sciences vcu": 1797887329,
+"halff|analytics data gis infrastructure management": 1798213150,
 "halifax health|it": 1797517295,
 "halma|it jr specialist support": 1797975960,
 "handshake|engineer experience fellow senior software staff": 1797350851,
@@ -9772,6 +9775,7 @@
 "intermountain healthcare|support system": 1796159412,
 "internships|development software": 1796770521,
 "intersystems|affairs government": 1797523265,
+"intuitive machines|flight software": 1798213150,
 "intuitive surgical|ai engineer global operations solutions": 1796178661,
 "intuitive surgical|ai engineer ml": 1796065389,
 "intuitive surgical|ai engineering global operations solutions": 1796170330,
@@ -10276,6 +10280,12 @@
 "lexington medical|engineering manufacturing": 1796924123,
 "lexington medical|engineering mechanical": 1796941036,
 "lexisnexis risk solutions|insurance management product": 1796050557,
+"lg energy solution vertech|analyst bess": 1798213150,
+"lg energy solution vertech|analyst product": 1798213150,
+"lg energy solution vertech|data quality": 1798213150,
+"lg energy solution vertech|data science": 1798213150,
+"lg energy solution vertech|fleet performance": 1798213150,
+"lg energy solution vertech|management product": 1798213150,
 "lgc|instrument production": 1796660044,
 "life time|ai engineer software": 1796439111,
 "life time|analyst digital product": 1796331585,
@@ -12364,6 +12374,7 @@
 "rtx|learning machine networking onsite research": 1797541418,
 "rtx|learning machine networking research": 1797536077,
 "rtx|manufacturing project specialist": 1796138530,
+"ruan|application development": 1798213150,
 "rubrik job board|engineering software": 1797626427,
 "rubrik job board|identity management product resilience": 1797648201,
 "rubrik|ai extern legal": 1797376065,
@@ -13411,6 +13422,9 @@
 "toshiba electronic components|engineer servo": 1797554210,
 "touro university|assistant graduate gst media": 1797264414,
 "towne family of companies|information security": 1796305108,
+"townebank|customer information multiple systems teams": 1798213150,
+"townebank|data": 1798213150,
+"townebank|enterprise stress testing": 1798213150,
 "toyota industries|design experience product": 1796586270,
 "toyota research institute|advanced automated development driving interpretability pre training": 1796344843,
 "toyota research institute|ai centered computer human interaction research": 1797001971,
@@ -14114,5 +14128,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2180
+"sweep_n": 2181
 }
