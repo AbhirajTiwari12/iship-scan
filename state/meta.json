@@ -5921,7 +5921,7 @@
 },
 "fails": {
 "ashby:ai-bio": 25,
-"ashby:apiphany": 16,
+"ashby:apiphany": 18,
 "ashby:bridger": 30,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 332,
 "ashby:context": 69,
@@ -5937,7 +5937,7 @@
 "greenhouse:60decibelsinc": 46,
 "greenhouse:abnormalsecurity": 84,
 "greenhouse:adelphirealworld": 18,
-"greenhouse:amca": 76,
+"greenhouse:amca": 78,
 "greenhouse:apolloio": 95,
 "greenhouse:auctane": 87,
 "greenhouse:breezecash": 28,
@@ -6292,24 +6292,23 @@
 "fails_v": 2,
 "last_digest": 1798167615,
 "last_run": {
-"boards": 4928,
-"duration_s": 484.0,
+"boards": 869,
+"duration_s": 190.9,
 "errors": {
-"0": 50,
-"404": 2,
-"429": 1069
+"0": 58,
+"429": 292
 },
 "excluded_citizen_only": 0,
-"failed": 1121,
+"failed": 350,
 "immediate": 0,
-"interns": 7146,
-"jobs": 179393,
+"interns": 3030,
+"jobs": 54285,
 "new_alerts": 0,
-"ok": 3807,
-"ran_at": "2026-12-25 01:26 ET",
-"throttled": 1119,
+"ok": 519,
+"ran_at": "2026-12-25 02:01 ET",
+"throttled": 350,
 "top_boards": 403,
-"top_ok": 358,
+"top_ok": 347,
 "tracked_intern_postings": 35970
 },
 "sigs": {
@@ -14105,5 +14104,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2144
+"sweep_n": 2146
 }
