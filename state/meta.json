@@ -5928,7 +5928,7 @@
 "ashby:corvus-robotics": 30,
 "ashby:cursor": 368,
 "ashby:dittoai": 31,
-"ashby:icon": 8,
+"ashby:icon": 9,
 "ashby:lendable": 70,
 "ashby:limble": 90,
 "ashby:oligo": 35,
@@ -5939,7 +5939,7 @@
 "greenhouse:adelphirealworld": 18,
 "greenhouse:amca": 78,
 "greenhouse:apolloio": 95,
-"greenhouse:auctane": 89,
+"greenhouse:auctane": 90,
 "greenhouse:breezecash": 28,
 "greenhouse:coursera": 32,
 "greenhouse:cribl": 81,
@@ -6293,23 +6293,23 @@
 "last_digest": 1798167615,
 "last_run": {
 "boards": 869,
-"duration_s": 191.2,
+"duration_s": 195.0,
 "errors": {
-"0": 59,
-"429": 297
+"0": 55,
+"429": 282
 },
 "excluded_citizen_only": 0,
-"failed": 356,
+"failed": 337,
 "immediate": 0,
-"interns": 2993,
-"jobs": 54019,
+"interns": 3039,
+"jobs": 54500,
 "new_alerts": 1,
-"ok": 513,
-"ran_at": "2026-12-25 02:32 ET",
-"throttled": 356,
+"ok": 532,
+"ran_at": "2026-12-25 02:50 ET",
+"throttled": 337,
 "top_boards": 403,
-"top_ok": 348,
-"tracked_intern_postings": 35973
+"top_ok": 355,
+"tracked_intern_postings": 35974
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11611,6 +11611,7 @@
 "philips|mechatronics": 1796897543,
 "philips|training": 1796695995,
 "phinia|environmental global security": 1796266751,
+"phlux technologies|engineer software": 1798185029,
 "phoenix contact|business intelligence": 1797958850,
 "phoenix contact|engineering facilities": 1797960062,
 "phoenix contact|marcom": 1797955232,
@@ -14105,5 +14106,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2148
+"sweep_n": 2149
 }

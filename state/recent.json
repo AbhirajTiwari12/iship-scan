@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Internship (all genders) in Organic and Medicinal Chemistry/Technology",
-"company": "AbbVie",
-"posted_at": "2026-12-11 02:38 ET",
-"link": "https://jobs.smartrecruiters.com/AbbVie/3743990017387176",
-"detected_at": "2026-12-11 02:38 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "SWE",
-"location": "Ludwigshafen, RP, DE",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 48,
-"source": "smartrecruiters",
-"id": "sr:AbbVie:3743990017387176",
-"_ts": 1796974710
-},
-{
-"role_title": "Advanced Manufacturing Engineering Intern (Mar-Aug 2027)",
-"company": "GlobalFoundries",
-"posted_at": "2026-12-11 02:41 ET (first seen)",
-"link": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Advanced-Manufacturing-Engineering-Intern--Mar-Aug-2027-_JR-2603848",
-"detected_at": "2026-12-11 02:41 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Other Eng",
-"location": "SGP - Woodlands",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 79,
-"source": "workday",
-"id": "wd:globalfoundries:External:JR-2603848",
-"_ts": 1796974897
-},
-{
 "role_title": "Driver Apprentice-Road",
 "company": "FedEx Freight",
 "posted_at": "2026-12-11 03:04 ET (first seen)",
@@ -71609,5 +71571,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:27e7b03d-d4aa-4696-976e-89217f0f9122",
 "_ts": 1798183924
+},
+{
+"role_title": "Software Engineer Intern/Co-op",
+"company": "Phlux Technologies",
+"posted_at": "2026-12-25",
+"link": "https://phluxtechnologies.applytojob.com/apply/Ip5FzaD1Lt",
+"detected_at": "2026-12-25 02:50 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Pittsburgh, PA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:applyguy",
+"id": "fd:applyguy:e9bbbb16-d796-40de-9c7e-9434ddbb8f17",
+"_ts": 1798185029
 }
 ]
