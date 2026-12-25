@@ -6242,7 +6242,7 @@
 "workday:gapinc|wd1|GAPINC": 6,
 "workday:geico|wd1|External": 6,
 "workday:gensler|wd1|genslercareers": 6,
-"workday:gen|wd1|careers": 32,
+"workday:gen|wd1|careers": 33,
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
 "workday:gtsgbu|wd3|Careers": 235,
@@ -6292,23 +6292,23 @@
 "fails_v": 2,
 "last_digest": 1798205761,
 "last_run": {
-"boards": 869,
-"duration_s": 188.3,
+"boards": 4911,
+"duration_s": 502.6,
 "errors": {
-"0": 63,
-"429": 286
+"0": 46,
+"429": 1110
 },
 "excluded_citizen_only": 0,
-"failed": 349,
+"failed": 1156,
 "immediate": 0,
-"interns": 2991,
-"jobs": 54200,
+"interns": 7141,
+"jobs": 178895,
 "new_alerts": 0,
-"ok": 520,
-"ran_at": "2026-12-25 08:36 ET",
-"throttled": 349,
+"ok": 3755,
+"ran_at": "2026-12-25 08:49 ET",
+"throttled": 1156,
 "top_boards": 403,
-"top_ok": 347,
+"top_ok": 350,
 "tracked_intern_postings": 36004
 },
 "sigs": {
@@ -14111,5 +14111,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2173
+"sweep_n": 2174
 }
