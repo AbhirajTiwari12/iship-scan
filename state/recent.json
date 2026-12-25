@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern - Manufacturing Engineering",
-"company": "Philips",
-"posted_at": "2026-12-11 15:43 ET (first seen)",
-"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Alajuela/Intern---Manufacturing-Engineering_596165",
-"detected_at": "2026-12-11 15:43 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "Other Eng",
-"location": "Alajuela",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 74,
-"source": "workday",
-"id": "wd:philips:jobs-and-careers:596165",
-"_ts": 1797021805
-},
-{
 "role_title": "Engineering Intern - Power Conversion and Storage Summer 2027",
 "company": "GE Vernova",
 "posted_at": "2026-12-11 15:50 ET (first seen)",
@@ -71039,5 +71020,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:697332ee-2c4f-4ef5-b343-59a634fa6710",
 "_ts": 1798231167
+},
+{
+"role_title": "Core Developer Intern",
+"company": "Chartway Federal Credit Union",
+"posted_at": "2026-12-24 01:00 ET",
+"link": "https://go.vansh.nyc/29X",
+"detected_at": "2026-12-25 15:45 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Virginia Beach, VA",
+"dc_area": "VA/MD",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 44,
+"source": "feed:vansh",
+"id": "fd:vansh:048ddc62-ea17-43c2-af45-fc0643093416",
+"_ts": 1798231542
 }
 ]
