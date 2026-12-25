@@ -1,8 +1,13 @@
-# Internship digest — Fri Dec 25, 04:06 PM ET
+# Internship digest — Fri Dec 25, 05:34 PM ET
 
-**45 new** since the last digest · 132 more from the past 12h still worth applying to.
+**0 new** since the last digest · 177 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 11 new
+_No new postings since the last digest._
+
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
 
 - **Astera Labs** — [Product Applications Engineer Intern (Custom Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005)  
   San Jose, CA · posted 2026-12-25 15:16 ET · B · Hardware/Chips
@@ -12,97 +17,6 @@
   Remote in USA · posted 2026-12-25 15:36 ET · B- · AI/ML
 - **Lam Research** — [Computational Software Engineer Intern](https://lamresearch.eightfold.ai/careers/job/1099557272232)  
   Waltham, MA · posted 2026-12-25 14:05 ET · B- · SWE
-- **Autodesk** — [Researcher Intern](https://autodesk.eightfold.ai/careers/job/1443154034919)  
-  NYC · posted 2026-12-25 14:38 ET · B- · General
-- **Stellantis** — [Planning Student Program Intern - Data Analytics](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300)  
-  Auburn Hills, MI | Remote in USA · posted 2026-12-25 14:22 ET · C+ · SWE · ❔ eligibility unverified
-- **Stellantis** — [Product Design Office – AI Design Intern - PDO](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206)  
-  Auburn Hills, MI · posted 2026-12-25 14:22 ET · C+ · AI/ML · ❔ eligibility unverified
-- **Stellantis** — [Brands Student Program Intern - Jeep](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227206500)  
-  Auburn Hills, MI | Remote in USA · posted 2026-12-25 14:22 ET · C+ · General · ❔ eligibility unverified
-- **Stellantis** — [Value Creation Program Student Intern - VCP](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001240872200)  
-  Auburn Hills, MI · posted 2026-12-25 14:22 ET · C+ · General · ❔ eligibility unverified
-- **Stellantis** — [North America Planning Student Program Intern - Feature Planning](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227188200)  
-  Auburn Hills, MI | Remote in USA · posted 2026-12-25 14:22 ET · C+ · General · ❔ eligibility unverified
-- **Autodesk** — [PhD Research Intern - AI Research](https://autodesk.eightfold.ai/careers/job/1443153850250)  
-  SF · posted 2026-12-25 14:38 ET · B- · AI/ML · PhD
-
-## Group 3 · Smaller / lesser-known companies — 34 new
-
-- **Areté Associates** — [Science & Software Development Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201093101124_368&requisitionId=9201093101124_368)  
-  Falls Church, VA · posted 2026-12-25 15:01 ET · SWE · 📍DC · ❔ eligibility unverified
-- **Chartway Federal Credit Union** — [Core Developer Intern](https://go.vansh.nyc/29X)  
-  Virginia Beach, VA · posted 2026-12-24 01:00 ET · SWE · 📍VA/MD · ❔ eligibility unverified
-- **Oceaneering** — [Software Engineer Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988)  
-  Hanover, MD · posted 2026-12-25 14:52 ET · SWE · 📍VA/MD · ❔ eligibility unverified
-- **New York Life Insurance Company** — [IBM i Developer Intern](https://newyorklife.eightfold.ai/careers/job/45406361)  
-  Tampa, FL · posted 2026-12-25 14:34 ET · SWE
-- **SMS group** — [Software Developer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201077083372_131&requisitionId=9201077083372_131)  
-  Pittsburgh, PA · posted 2026-12-25 15:04 ET · SWE · ❔ eligibility unverified
-- **Areté Associates** — [Scientific Computing Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079646533_1&requisitionId=9201079646533_1)  
-  Northridge, LA · posted 2026-12-25 15:01 ET · SWE · ❔ eligibility unverified
-- **Areté Associates** — [Physics and Scientific Computing Intern - Math](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201091522967_126&requisitionId=9201091522967_126)  
-  Northridge, LA · posted 2026-12-25 15:01 ET · SWE · ❔ eligibility unverified
-- **Randa Apparel & Accessories** — [IT Product/Project Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1)  
-  Rosemont, IL · posted 2026-12-25 14:59 ET · SWE · ❔ eligibility unverified
-- **Drive Medical** — [Software Engineer 1 Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101)  
-  Somerset, PA · posted 2026-12-25 14:55 ET · SWE · ❔ eligibility unverified
-- **Drive Medical** — [Firmware Intern 1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201600327972_17&requisitionId=9201600327972_17)  
-  Somerset, PA · posted 2026-12-25 14:55 ET · Embedded/Firmware · ❔ eligibility unverified
-- **Oceaneering** — [C++ Robotics Algorithm Developer Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713)  
-  Austin, TX · posted 2026-12-25 14:52 ET · SWE · ❔ eligibility unverified
-- **Oceaneering** — [C++ Software Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514)  
-  Austin, TX | Lafayette, LA · posted 2026-12-25 14:52 ET · SWE · ❔ eligibility unverified
-- **Tenet Healthcare** — [Data Engineer Intern](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291)  
-  Dallas, TX · posted 2026-12-25 14:50 ET · SWE · ❔ eligibility unverified
-- **First Solar** — [Data Science Intern - Device Characterization](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161)  
-  Perrysburg, OH · posted 2026-12-25 14:46 ET · AI/ML · ❔ eligibility unverified
-- **First Solar** — [Product Strategy & AI Intern](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166)  
-  Perrysburg, OH · posted 2026-12-25 14:46 ET · AI/ML · ❔ eligibility unverified
-- **First Solar** — [Software Engineer Intern](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352)  
-  Perrysburg, OH · posted 2026-12-25 14:46 ET · SWE · ❔ eligibility unverified
-- **Glenmede** — [Automation and AI Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=9201325110261_403&requisitionId=9201325110261_403)  
-  Philadelphia, PA · posted 2026-12-25 14:47 ET · AI/ML · ❔ eligibility unverified
-- **Mapei** — [Analytics Specialist Intern](https://fa-elhu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/4868)  
-  Deerfield Beach, FL · posted 2026-12-25 14:47 ET · SWE · ❔ eligibility unverified
-- **Hidden Level** — [Full Stack Software Engineer Intern - Summer 2027](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1)  
-  Syracuse, NY · posted 2026-12-25 14:42 ET · SWE · ❔ eligibility unverified
-- **Hidden Level** — [Embedded Software Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1)  
-  Syracuse, NY · posted 2026-12-25 14:42 ET · Embedded/Firmware · ❔ eligibility unverified
-- **Los Angeles Capital** — [Research Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201067495418_1&requisitionId=9201067495418_1)  
-  LA · posted 2026-12-25 14:42 ET · AI/ML · ❔ eligibility unverified
-- **Harmonic** — [Software Engineer Intern](https://egmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Harmonic/job/260188)  
-  San Jose, CA · posted 2026-12-25 14:37 ET · SWE · ❔ eligibility unverified
-- **Los Angeles Capital** — [Global Trading Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071660235_30&requisitionId=9201071660235_30)  
-  LA · posted 2026-12-25 14:42 ET · Quant · ❔ eligibility unverified
-- **Randa Apparel & Accessories** — [Data Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201471376072_1&requisitionId=9201471376072_1)  
-  Farmers Branch, TX · posted 2026-12-25 14:59 ET · General · ❔ eligibility unverified
-- **Northrop Grumman Federal Credit Union** — [Data Analyst Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8e7c0471-4b45-4132-9e60-463dce9b7d77&jobId=9201716734361_23&requisitionId=9201716734361_23)  
-  Gardena, CA · posted 2026-12-25 14:51 ET · General · ❔ eligibility unverified
-- **ITC Holdings** — [GIS Intern](https://edqo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/501223)  
-  Novi, MI · posted 2026-12-25 14:33 ET · General · ❔ eligibility unverified
-- **BetaNXT** — [Product Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105)  
-  NYC · posted 2026-12-25 14:32 ET · General · ❔ eligibility unverified
-- **Federal Signal** — [Integration Technician Intern](https://recruiting2.ultipro.com/FED1002FSC/JobBoard/d5675b81-d6f5-4226-9f8c-be296cda2308/OpportunityDetail?opportunityId=42216ce0-492f-404e-b4c8-f544ab838862)  
-  University Park, IL · posted 2026-12-25 14:55 ET · Other Eng
-- **SMS group** — [Systems Engineering Co-op Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201056207466_58&requisitionId=9201056207466_58)  
-  Pittsburgh, PA · posted 2026-12-25 15:04 ET · Other Eng · ❔ eligibility unverified
-- **SMS group** — [Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184)  
-  East Pittsburgh, PA · posted 2026-12-25 15:04 ET · Other Eng · ❔ eligibility unverified
-- **First Solar** — [Development Engineer Intern](https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026088)  
-  Perrysburg, OH · posted 2026-12-25 14:46 ET · Other Eng · ❔ eligibility unverified
-- **Los Angeles Capital** — [Business Systems Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4b4de8fd-ec2b-4b8c-b39d-cc22c7092625&jobId=9201071757717_5&requisitionId=9201071757717_5)  
-  LA · posted 2026-12-25 14:42 ET · Other Eng · ❔ eligibility unverified
-- **BetaNXT** — [Product Engineering Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99)  
-  Cary, NC · posted 2026-12-25 14:32 ET · Other Eng · ❔ eligibility unverified
-- **Zendar** — [PhD Research Intern - Learned End-to-End Driving and Actuation](https://zendar.breezy.hr/p/16cbc991ca25/apply)  
-  Berkeley, CA · posted 2026-12-25 14:13 ET · AI/ML · PhD · ❔ eligibility unverified
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 1 · Prestigious / high-signal (B to C)
-
 - **Motorola Solutions** — [Data Scientist (Summer 2027 Internship)](https://www.dreamworkhq.com/job/03fcddd8-c5e1-4d99-b3ac-2d2b0a341ac5?utm_source=github&utm_campaign=gh-tech-internships)  
   Schaumburg, IL · posted 2026-12-24 21:40 ET · B- · AI/ML
 - **Siemens** — [Research Intern - Machine Learning for Power Systems](https://siemens.avature.net/en_US/externaljobs/JobDetail/530521)  
@@ -135,6 +49,12 @@
   Mason, OH · posted 2026-12-25 10:36 ET · B- · SWE
 - **Parker Hannifin Corporation** — [Software Engineering Intern](https://www.dreamworkhq.com/job/2b7fd537-7f66-4410-8c05-4d02010977c8?utm_source=github&utm_campaign=gh-tech-internships)  
   USA FLUID SYSTEMS DIV - H · posted 2026-12-24 21:38 ET · C+ · SWE
+- **Autodesk** — [Researcher Intern](https://autodesk.eightfold.ai/careers/job/1443154034919)  
+  NYC · posted 2026-12-25 14:38 ET · B- · General
+- **Stellantis** — [Planning Student Program Intern - Data Analytics](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001227195300)  
+  Auburn Hills, MI | Remote in USA · posted 2026-12-25 14:22 ET · C+ · SWE · ❔ eligibility unverified
+- **Stellantis** — [Product Design Office – AI Design Intern - PDO](https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206)  
+  Auburn Hills, MI · posted 2026-12-25 14:22 ET · C+ · AI/ML · ❔ eligibility unverified
 - **Siemens** — [Cross-Domain Manufacturing Systems Engineering Intern - T&I](https://siemens.avature.net/en_US/externaljobs/JobDetail/519896)  
   Detroit, MI | Wilsonville, OR · posted 2026-12-25 10:42 ET · B- · Other Eng
 - **Kiewit** — [Machine Learning Intern - Kiewit Data Services (Summer 2027)](https://www.dreamworkhq.com/job/70f381d2-18b8-480b-9bb0-930575b8dab2?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -169,23 +89,11 @@
   Chicago, IL · posted 2026-12-25 10:42 ET · C · AI/ML · ❔ eligibility unverified
 - **IBM** — [AI Software Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214)  
   San Jose, CA | Durham, NC | NYC | Poughkeepsie, NY · posted 2026-12-25 10:42 ET · C · AI/ML · ❔ eligibility unverified
-- **IBM** — [Application Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128797)  
-  Buffalo, NY · posted 2026-12-25 10:42 ET · C · SWE · ❔ eligibility unverified
-- **IBM** — [Application Developer Intern - Oracle](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128815)  
-  Baton Rouge, LA · posted 2026-12-25 10:42 ET · C · SWE · ❔ eligibility unverified
-- **IBM** — [Back End Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876)  
-  Poughkeepsie, NY · posted 2026-12-25 10:41 ET · C · SWE · ❔ eligibility unverified
-- **IBM** — [AI Native Systems Research Scientist Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132423)  
-  Yorktown Heights, NY · posted 2026-12-25 10:42 ET · C · AI/ML · ❔ eligibility unverified
-- **IBM** — [Hardware Developer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=130094)  
-  Austin, TX · posted 2026-12-25 10:41 ET · C · Hardware/Chips · ❔ eligibility unverified
-- **IBM** — [Quantum Hardware EDA & Circuit Design Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=131901)  
-  Yorktown Heights, NY · posted 2026-12-25 10:41 ET · C · Hardware/Chips · ❔ eligibility unverified
-- **IBM** — [Data Engineer Intern - AI & Analytics](https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818)  
-  Baton Rouge, LA · posted 2026-12-25 10:42 ET · C · AI/ML · ❔ eligibility unverified
 
 ### Group 3 · Smaller / lesser-known companies
 
+- **Areté Associates** — [Science & Software Development Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201093101124_368&requisitionId=9201093101124_368)  
+  Falls Church, VA · posted 2026-12-25 15:01 ET · SWE · 📍DC · ❔ eligibility unverified
 - **Investment Company Institute** — [Software Development & CRM Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2)  
   Washington, DC · posted 2026-12-25 11:13 ET · SWE · 📍DC · ❔ eligibility unverified
 - **Tevora** — [Cybersecurity Internship Summer 2027 - Payments](https://www.dreamworkhq.com/job/11668b1b-fb4e-4da0-931b-d8310ca6278f?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -196,6 +104,10 @@
   Washington, DC · posted 2026-12-24 21:37 ET · General · 📍DC
 - **ConnectPrep** — [Data Analyst Internship](https://apply.workable.com/j/620BFD5091)  
   Washington, District of Columbia, United States (Remote) · posted 2026-12-25 · General · 📍DC · ✅ US Person (PR ok)
+- **Chartway Federal Credit Union** — [Core Developer Intern](https://go.vansh.nyc/29X)  
+  Virginia Beach, VA · posted 2026-12-24 01:00 ET · SWE · 📍VA/MD · ❔ eligibility unverified
+- **Oceaneering** — [Software Engineer Intern](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988)  
+  Hanover, MD · posted 2026-12-25 14:52 ET · SWE · 📍VA/MD · ❔ eligibility unverified
 - **Contemporary American Theater Festival** — [Props Intern](https://www.dreamworkhq.com/job/457fcda3-5e95-4a02-95de-f268ffafd9dc?utm_source=github&utm_campaign=gh-tech-internships)  
   Shepherdstown, West Virginia, United States · posted 2026-12-24 19:45 ET · General · 📍VA/MD
 - **TowneBank** — [Summer Intern - Data](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=dd6878a9-f472-4160-a42f-41af81a44be0)  
@@ -204,6 +116,8 @@
   Suffolk, VA · posted 2026-12-25 10:04 ET · General · 📍VA/MD
 - **TowneBank** — [Customer Information Systems Intern - Multiple Teams](https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b762d9ee-64f1-4308-a1fb-f4021fa149dc)  
   Suffolk, VA · posted 2026-12-25 10:04 ET · Other Eng · 📍VA/MD
+- **New York Life Insurance Company** — [IBM i Developer Intern](https://newyorklife.eightfold.ai/careers/job/45406361)  
+  Tampa, FL · posted 2026-12-25 14:34 ET · SWE
 - **Ventrilo.ai** — [Software Engineer Intern](https://ventrilo.rippling-ats.com/job/690576)  
   Palo Alto, CA · posted 2026-12-25 · SWE
 - **Nabors** — [Intern - AI Center of Excellence](https://www.dreamworkhq.com/job/25549b65-4783-48aa-8322-551b28fdda5a?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -248,24 +162,16 @@
   Greenville, SC · posted 2026-12-25 10:33 ET · SWE
 - **Institute of Nuclear Power Operations** — [Programmer Analyst Co-op - Application Services, Fall 2026](https://recruiting.ultipro.com/INS1016/JobBoard/8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2/OpportunityDetail?opportunityId=be65f145-245a-4ce6-bd36-41e502fe1fa9)  
   Atlanta, GA · posted 2026-12-25 05:15 ET · SWE
-- **YAZAKI** — [Intern, Electrical or Computer Engineer, Test System Development](https://www.dreamworkhq.com/job/bb2081cc-0e8d-4b9f-b463-86182dbed711?utm_source=github&utm_campaign=gh-tech-internships)  
-  Canton, MI, United States · posted 2026-12-24 19:47 ET · EE/ECE
-- **Great West Casualty Company** — [Systems Developer Intern - IT](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001229888106)  
-  Iowa | South Dakota | Minnesota | Nebraska | South Sioux City, NE · posted 2026-12-25 11:07 ET · SWE · ❔ eligibility unverified
-- **Hendrickson** — [Machine Learning Co-op](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227002106)  
-  Canton, OH · posted 2026-12-25 10:43 ET · AI/ML · ❔ eligibility unverified
-- **PennEngineering** — [AI & Data Intern](https://myjobs.adp.com/pennengineering/cx/job-details?reqId=5001237071406)  
-  Danboro, PA | United States · posted 2026-12-25 10:43 ET · AI/ML · ❔ eligibility unverified
-- **Hendrickson** — [Artificial Intelligence Engineering Intern Co-op](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001227495906)  
-  Woodridge, IL · posted 2026-12-25 10:43 ET · AI/ML · ❔ eligibility unverified
-- **Shape Corp** — [Digital Transformation Engineer Intern](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237300900)  
-  Grand Haven, MI · posted 2026-12-25 10:44 ET · SWE · ❔ eligibility unverified
-- **Hendrickson** — [Marketing Data Analytics Intern](https://myjobs.adp.com/hendrickson/cx/job-details?reqId=5001239970506)  
-  Canton, OH · posted 2026-12-25 10:43 ET · SWE · ❔ eligibility unverified
-- **Shape Corp** — [Computer Science Engineer Intern](https://myjobs.adp.com/shapecareers/cx/job-details?reqId=5001237302500)  
-  Grand Haven, MI · posted 2026-12-25 10:44 ET · SWE · ❔ eligibility unverified
-- **iA** — [Software Development Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936414429_1&requisitionId=9200936414429_1)  
-  Binghamton, NY · posted 2026-12-25 10:29 ET · SWE · ❔ eligibility unverified
+- **SMS group** — [Software Developer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201077083372_131&requisitionId=9201077083372_131)  
+  Pittsburgh, PA · posted 2026-12-25 15:04 ET · SWE · ❔ eligibility unverified
+- **Areté Associates** — [Scientific Computing Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079646533_1&requisitionId=9201079646533_1)  
+  Northridge, LA · posted 2026-12-25 15:01 ET · SWE · ❔ eligibility unverified
+- **Areté Associates** — [Physics and Scientific Computing Intern - Math](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201091522967_126&requisitionId=9201091522967_126)  
+  Northridge, LA · posted 2026-12-25 15:01 ET · SWE · ❔ eligibility unverified
+- **Randa Apparel & Accessories** — [IT Product/Project Management Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4583e43c-c0b5-42d9-ae01-059f09dd5450&jobId=9201470902827_1&requisitionId=9201470902827_1)  
+  Rosemont, IL · posted 2026-12-25 14:59 ET · SWE · ❔ eligibility unverified
+- **Drive Medical** — [Software Engineer 1 Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101)  
+  Somerset, PA · posted 2026-12-25 14:55 ET · SWE · ❔ eligibility unverified
 
 ### Group 4 · Big-name non-tech companies with software teams
 
