@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 1,
+"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 2,
 "ashby:ai-bio": 29,
 "ashby:apiphany": 18,
 "ashby:bridger": 34,
@@ -5930,7 +5930,7 @@
 "ashby:cursor": 368,
 "ashby:dittoai": 31,
 "ashby:icon": 10,
-"ashby:lendable": 71,
+"ashby:lendable": 72,
 "ashby:limble": 90,
 "ashby:oligo": 39,
 "ashby:parabola-io": 70,
@@ -5945,7 +5945,7 @@
 "greenhouse:coursera": 32,
 "greenhouse:cribl": 81,
 "greenhouse:defenseunicorns": 28,
-"greenhouse:drivewealth": 63,
+"greenhouse:drivewealth": 64,
 "greenhouse:goldenpetbrands": 10,
 "greenhouse:hankooktireamericacorp": 88,
 "greenhouse:interwellhealth": 26,
@@ -5953,7 +5953,7 @@
 "greenhouse:lucidbots": 72,
 "greenhouse:omnicomhealth": 19,
 "greenhouse:qgenda": 69,
-"greenhouse:shein": 95,
+"greenhouse:shein": 96,
 "greenhouse:speechmatics": 39,
 "greenhouse:udemy": 353,
 "greenhouse:unlimitedtechnology": 18,
@@ -6223,7 +6223,7 @@
 "lever:bumbleinc": 32,
 "lever:gravie": 70,
 "lever:zushealth": 49,
-"oracle:jpmc.fa.oraclecloud.com|CX_1001": 22,
+"oracle:jpmc.fa.oraclecloud.com|CX_1001": 23,
 "rippling:duku-ai": 68,
 "workable:coldquanta": 39,
 "workable:twgai": 84,
@@ -6246,7 +6246,7 @@
 "workday:gen|wd1|careers": 33,
 "workday:gilead|wd1|gileadcareers": 6,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
-"workday:gtsgbu|wd3|Careers": 237,
+"workday:gtsgbu|wd3|Careers": 238,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
@@ -6293,25 +6293,28 @@
 "fails_v": 2,
 "last_digest": 1798216354,
 "last_run": {
-"boards": 869,
-"duration_s": 188.9,
+"boards": 4726,
+"duration_s": 387.8,
 "errors": {
-"0": 64,
+"0": 38,
 "302": 1,
-"429": 287
+"403": 1,
+"404": 4,
+"429": 855,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 352,
+"failed": 900,
 "immediate": 0,
-"interns": 3075,
-"jobs": 54144,
-"new_alerts": 0,
-"ok": 517,
-"ran_at": "2026-12-25 12:15 ET",
-"throttled": 351,
+"interns": 7433,
+"jobs": 181214,
+"new_alerts": 1,
+"ok": 3826,
+"ran_at": "2026-12-25 12:18 ET",
+"throttled": 894,
 "top_boards": 403,
-"top_ok": 346,
-"tracked_intern_postings": 36133
+"top_ok": 371,
+"tracked_intern_postings": 36134
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9878,6 +9881,7 @@
 "invenergy|data engineer engineering operations": 1797235279,
 "invenergy|data engineering operations": 1797267850,
 "invenergy|development renewable": 1797267850,
+"invenergy|electrical engineering thermal": 1798219113,
 "invenergy|engineering renewable wind": 1797267850,
 "invenergy|technician wind": 1797345546,
 "invesco|career early engineering": 1797657961,
@@ -14192,5 +14196,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2188
+"sweep_n": 2189
 }
