@@ -5920,7 +5920,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 4,
+"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 5,
 "ashby:ai-bio": 29,
 "ashby:apiphany": 18,
 "ashby:bridger": 34,
@@ -5928,7 +5928,7 @@
 "ashby:context": 69,
 "ashby:corvus-robotics": 30,
 "ashby:cursor": 368,
-"ashby:dittoai": 31,
+"ashby:dittoai": 32,
 "ashby:icon": 10,
 "ashby:lendable": 74,
 "ashby:limble": 90,
@@ -6294,22 +6294,22 @@
 "last_digest": 1798221772,
 "last_run": {
 "boards": 868,
-"duration_s": 200.3,
+"duration_s": 198.0,
 "errors": {
-"0": 63,
-"429": 283
+"0": 43,
+"429": 284
 },
 "excluded_citizen_only": 0,
-"failed": 346,
+"failed": 327,
 "immediate": 0,
-"interns": 3061,
-"jobs": 54345,
+"interns": 3118,
+"jobs": 55067,
 "new_alerts": 0,
-"ok": 522,
-"ran_at": "2026-12-25 13:02 ET",
-"throttled": 346,
+"ok": 541,
+"ran_at": "2026-12-25 13:11 ET",
+"throttled": 327,
 "top_boards": 403,
-"top_ok": 349,
+"top_ok": 360,
 "tracked_intern_postings": 36137
 },
 "sigs": {
@@ -14192,5 +14192,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2191
+"sweep_n": 2192
 }
