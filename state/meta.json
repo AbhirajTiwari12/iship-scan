@@ -5931,7 +5931,7 @@
 "ashby:icon": 10,
 "ashby:lendable": 70,
 "ashby:limble": 90,
-"ashby:oligo": 36,
+"ashby:oligo": 38,
 "ashby:parabola-io": 70,
 "ashby:the-robotics-company": 92,
 "greenhouse:60decibelsinc": 46,
@@ -5956,7 +5956,7 @@
 "greenhouse:speechmatics": 39,
 "greenhouse:udemy": 353,
 "greenhouse:unlimitedtechnology": 18,
-"greenhouse:xai": 361,
+"greenhouse:xai": 367,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6293,23 +6293,23 @@
 "last_digest": 1798205761,
 "last_run": {
 "boards": 4913,
-"duration_s": 520.8,
+"duration_s": 505.9,
 "errors": {
-"0": 30,
+"0": 32,
 "404": 2,
-"429": 1074
+"429": 1077
 },
 "excluded_citizen_only": 0,
-"failed": 1106,
+"failed": 1111,
 "immediate": 0,
-"interns": 7169,
-"jobs": 177692,
+"interns": 7175,
+"jobs": 179828,
 "new_alerts": 0,
-"ok": 3807,
-"ran_at": "2026-12-25 09:17 ET",
-"throttled": 1104,
+"ok": 3802,
+"ran_at": "2026-12-25 09:46 ET",
+"throttled": 1109,
 "top_boards": 404,
-"top_ok": 373,
+"top_ok": 369,
 "tracked_intern_postings": 36005
 },
 "sigs": {
@@ -14112,5 +14112,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2176
+"sweep_n": 2178
 }
