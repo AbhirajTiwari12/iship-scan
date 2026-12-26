@@ -6232,7 +6232,6 @@
 "workday:advanceauto|wd5|advanceexternalcareers": 6,
 "workday:aep|wd1|AEPCareerSite": 6,
 "workday:allegromicro|wd5|allegrocareers": 6,
-"workday:alliance|wd3|nissanjobs": 6,
 "workday:amat|wd1|External": 6,
 "workday:ameriprise|wd5|Ameriprise": 6,
 "workday:amfam|wd1|AmFamGroupInternCareers": 6,
@@ -6289,7 +6288,6 @@
 "workday:fox|wd1|Domestic": 6,
 "workday:gapinc|wd1|GAPINC": 9,
 "workday:gdit|wd5|external_career_site": 15,
-"workday:gdit|wd5|gdit_empl_ref": 6,
 "workday:gehc|wd5|GEHC_ExternalSite": 6,
 "workday:geico|wd1|External": 6,
 "workday:genesys|wd1|Genesys": 6,
@@ -6401,24 +6399,24 @@
 "fails_v": 2,
 "last_digest": 1798324265,
 "last_run": {
-"boards": 4810,
-"duration_s": 488.3,
+"boards": 767,
+"duration_s": 201.3,
 "errors": {
-"0": 17,
-"429": 1001
+"0": 11,
+"429": 214
 },
 "excluded_citizen_only": 0,
-"failed": 1018,
-"immediate": 0,
-"interns": 7419,
-"jobs": 179325,
-"new_alerts": 0,
-"ok": 3792,
-"ran_at": "2026-12-26 17:40 ET",
-"throttled": 1018,
-"top_boards": 376,
-"top_ok": 356,
-"tracked_intern_postings": 36778
+"failed": 225,
+"immediate": 1,
+"interns": 3300,
+"jobs": 55221,
+"new_alerts": 1,
+"ok": 542,
+"ran_at": "2026-12-26 18:01 ET",
+"throttled": 225,
+"top_boards": 375,
+"top_ok": 353,
+"tracked_intern_postings": 36779
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6998,6 +6996,7 @@
 "applied materials|ca clara electrical engineer part phd santa time": 1796233808,
 "applied materials|ca clara engineering optics santa systems": 1796410239,
 "applied materials|customer d engineering f field m praktikum service": 1797412604,
+"applied materials|doctorate engineering film gloucester ma materials modeling thin": 1798326068,
 "applied materials|doctorate engineering film gloucester ma materials thin": 1797284695,
 "applied materials|engineer integration start student university up": 1796814087,
 "applied materials|engineer quantum technology": 1796180777,
@@ -14622,5 +14621,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2310
+"sweep_n": 2311
 }
