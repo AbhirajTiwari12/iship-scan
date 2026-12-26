@@ -5942,9 +5942,9 @@
 "greenhouse:amca": 78,
 "greenhouse:apolloio": 99,
 "greenhouse:auctane": 91,
-"greenhouse:breezecash": 29,
+"greenhouse:breezecash": 31,
 "greenhouse:coursera": 46,
-"greenhouse:cribl": 82,
+"greenhouse:cribl": 84,
 "greenhouse:defenseunicorns": 32,
 "greenhouse:drivewealth": 66,
 "greenhouse:goldenpetbrands": 10,
@@ -5956,7 +5956,7 @@
 "greenhouse:qgenda": 73,
 "greenhouse:shein": 98,
 "greenhouse:speechmatics": 43,
-"greenhouse:udemy": 359,
+"greenhouse:udemy": 366,
 "greenhouse:unlimitedtechnology": 18,
 "greenhouse:xai": 368,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6295,24 +6295,24 @@
 "last_digest": 1798254011,
 "last_run": {
 "boards": 873,
-"duration_s": 201.3,
+"duration_s": 193.9,
 "errors": {
-"0": 39,
+"0": 38,
 "404": 1,
-"429": 287,
-"503": 2
+"429": 273,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 329,
+"failed": 313,
 "immediate": 0,
-"interns": 3099,
-"jobs": 55036,
+"interns": 3157,
+"jobs": 55256,
 "new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-25 23:22 ET",
-"throttled": 328,
+"ok": 560,
+"ran_at": "2026-12-25 23:52 ET",
+"throttled": 312,
 "top_boards": 404,
-"top_ok": 363,
+"top_ok": 376,
 "tracked_intern_postings": 36356
 },
 "sigs": {
@@ -14297,5 +14297,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2234
+"sweep_n": 2236
 }
