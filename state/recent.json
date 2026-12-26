@@ -68417,5 +68417,24 @@
 "source": "workday",
 "id": "wd:amcor:amcor_external_career_site:REQ_99463",
 "_ts": 1798276667
+},
+{
+"role_title": "Aegon AM Full Time Internship – Real Assets (Aug. 2027 - Jan. 2028)",
+"company": "Aegon Asset Management",
+"posted_at": "2026-12-26 04:36 ET (first seen)",
+"link": "https://transamerica.wd5.myworkdayjobs.com/AEGONAM/job/Cedar-Rapids-Iowa/Aegon-AM-Full-Time-Internship---Real-Assets--Aug-2027---Jan-2028-_R20063477",
+"detected_at": "2026-12-26 04:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:transamerica:AEGONAM:R20063477",
+"_ts": 1798277786
 }
 ]
