@@ -6390,7 +6390,6 @@
 "workday:unilever|wd3|Unilever_Early_Careers": 6,
 "workday:unilever|wd3|Unilever_Experienced_Professionals": 6,
 "workday:unisys|wd5|External": 6,
-"workday:unitytech|wd1|Unity": 6,
 "workday:vfc|wd5|vfc_careers": 6,
 "workday:vhr-otsuka|wd1|RecorExternal": 6,
 "workday:viavisolutions|wd1|careers": 6,
@@ -6402,23 +6401,23 @@
 "fails_v": 2,
 "last_digest": 1798324265,
 "last_run": {
-"boards": 768,
-"duration_s": 198.8,
+"boards": 4810,
+"duration_s": 488.3,
 "errors": {
-"0": 14,
-"429": 235
+"0": 17,
+"429": 1001
 },
 "excluded_citizen_only": 0,
-"failed": 249,
+"failed": 1018,
 "immediate": 0,
-"interns": 3222,
-"jobs": 54419,
+"interns": 7419,
+"jobs": 179325,
 "new_alerts": 0,
-"ok": 519,
-"ran_at": "2026-12-26 17:31 ET",
-"throttled": 249,
+"ok": 3792,
+"ran_at": "2026-12-26 17:40 ET",
+"throttled": 1018,
 "top_boards": 376,
-"top_ok": 352,
+"top_ok": 356,
 "tracked_intern_postings": 36778
 },
 "sigs": {
@@ -14623,5 +14622,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2309
+"sweep_n": 2310
 }
