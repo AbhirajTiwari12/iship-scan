@@ -1,19 +1,19 @@
-# Internship digest — Fri Dec 25, 07:35 PM ET
+# Internship digest — Fri Dec 25, 10:00 PM ET
 
-**2 new** since the last digest · 173 more from the past 12h still worth applying to.
+**1 new** since the last digest · 174 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 2 new
+## Group 1 · Prestigious / high-signal (B to C) — 1 new
 
-- **Astera Labs** — [Applications Engineer Intern - Custom Silicon](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005)  
-  San Jose, CA · posted 2026-12-25 15:16 ET · B · Hardware/Chips
-- **AMETEK** — [Montvale Engineering Intern Coining Montvale NJ 07645](https://jobs.ametek.com/job/Montvale-Engineering-Intern-Coining-Montvale-NJ-07645/1444773000/?utm_source=zapply)  
-  Montvale, US · posted 2026-12-25 18:48 ET (first seen) · C · Other Eng
+- **State Street** — [Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091)  
+  Quincy, Massachusetts · posted 2026-12-25 21:08 ET (first seen) · C+ · SWE
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
+- **Astera Labs** — [Applications Engineer Intern - Custom Silicon](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005)  
+  San Jose, CA · posted 2026-12-25 15:16 ET · B · Hardware/Chips
 - **Astera Labs** — [Product Applications Engineer Intern (Custom Silicon)](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005)  
   San Jose, CA · posted 2026-12-25 15:16 ET · B · Hardware/Chips
 - **Siemens** — [Research Intern - Scientific Machine Learning for Physics and Simulation](https://siemens.avature.net/en_US/externaljobs/JobDetail/530519)  
@@ -92,8 +92,6 @@
   Rochester, NY | Poughkeepsie, NY · posted 2026-12-25 10:42 ET · C · Hardware/Chips · ❔ eligibility unverified
 - **IBM** — [Quantum Algorithms and Quantum Machine Learning Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=132433)  
   Chicago, IL · posted 2026-12-25 10:42 ET · C · AI/ML · ❔ eligibility unverified
-- **IBM** — [AI Software Engineer Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214)  
-  San Jose, CA | Durham, NC | NYC | Poughkeepsie, NY · posted 2026-12-25 10:42 ET · C · AI/ML · ❔ eligibility unverified
 
 ### Group 3 · Smaller / lesser-known companies
 
