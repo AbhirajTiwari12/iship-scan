@@ -5952,7 +5952,7 @@
 "greenhouse:layerzerolabs": 34,
 "greenhouse:lucidbots": 72,
 "greenhouse:omnicomhealth": 19,
-"greenhouse:qgenda": 71,
+"greenhouse:qgenda": 72,
 "greenhouse:shein": 98,
 "greenhouse:speechmatics": 43,
 "greenhouse:udemy": 353,
@@ -6219,10 +6219,10 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 67,
+"lever:3pillarglobal": 68,
 "lever:bumbleinc": 32,
 "lever:gravie": 70,
-"lever:zushealth": 51,
+"lever:zushealth": 52,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 32,
 "rippling:duku-ai": 68,
 "workable:coldquanta": 39,
@@ -6291,27 +6291,27 @@
 "workday:visa|wd5|Visa": 6
 },
 "fails_v": 2,
-"last_digest": 1798238085,
+"last_digest": 1798245335,
 "last_run": {
-"boards": 4917,
-"duration_s": 473.4,
+"boards": 4720,
+"duration_s": 335.6,
 "errors": {
-"0": 42,
+"0": 34,
 "404": 3,
-"429": 1050
+"429": 879
 },
 "excluded_citizen_only": 0,
-"failed": 1095,
-"immediate": 0,
-"interns": 7360,
-"jobs": 179568,
-"new_alerts": 0,
-"ok": 3822,
-"ran_at": "2026-12-25 19:27 ET",
-"throttled": 1092,
+"failed": 916,
+"immediate": 1,
+"interns": 7302,
+"jobs": 180407,
+"new_alerts": 1,
+"ok": 3804,
+"ran_at": "2026-12-25 19:35 ET",
+"throttled": 913,
 "top_boards": 404,
-"top_ok": 361,
-"tracked_intern_postings": 36344
+"top_ok": 370,
+"tracked_intern_postings": 36345
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7054,6 +7054,7 @@
 "association of universities for research in astronomy|bachelors nggong post": 1798214837,
 "assurant|it": 1797267850,
 "astera labs|applications custom engineer product silicon": 1798229861,
+"astera labs|applications custom engineer silicon": 1798245335,
 "astera labs|engineer integrity signal": 1797710905,
 "astera|research": 1797962428,
 "astranis|associate it support technician": 1797620312,
@@ -14294,5 +14295,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2218
+"sweep_n": 2219
 }

@@ -1,8 +1,13 @@
-# Internship digest — Fri Dec 25, 05:34 PM ET
+# Internship digest — Fri Dec 25, 07:35 PM ET
 
-**0 new** since the last digest · 177 more from the past 12h still worth applying to.
+**2 new** since the last digest · 173 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 1 · Prestigious / high-signal (B to C) — 2 new
+
+- **Astera Labs** — [Applications Engineer Intern - Custom Silicon](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005)  
+  San Jose, CA · posted 2026-12-25 15:16 ET · B · Hardware/Chips
+- **AMETEK** — [Montvale Engineering Intern Coining Montvale NJ 07645](https://jobs.ametek.com/job/Montvale-Engineering-Intern-Coining-Montvale-NJ-07645/1444773000/?utm_source=zapply)  
+  Montvale, US · posted 2026-12-25 18:48 ET (first seen) · C · Other Eng
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -160,8 +165,6 @@ _No new postings since the last digest._
   SSC Irving TX · posted 2026-12-24 19:46 ET · AI/ML
 - **Southern First Bank** — [Information Technology Intern](https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783)  
   Greenville, SC · posted 2026-12-25 10:33 ET · SWE
-- **Institute of Nuclear Power Operations** — [Programmer Analyst Co-op - Application Services, Fall 2026](https://recruiting.ultipro.com/INS1016/JobBoard/8f8e9718-eea6-c41c-e0e9-5b8d1caea3e2/OpportunityDetail?opportunityId=be65f145-245a-4ce6-bd36-41e502fe1fa9)  
-  Atlanta, GA · posted 2026-12-25 05:15 ET · SWE
 - **SMS group** — [Software Developer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201077083372_131&requisitionId=9201077083372_131)  
   Pittsburgh, PA · posted 2026-12-25 15:04 ET · SWE · ❔ eligibility unverified
 - **Areté Associates** — [Scientific Computing Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=9201079646533_1&requisitionId=9201079646533_1)  
@@ -172,6 +175,8 @@ _No new postings since the last digest._
   Rosemont, IL · posted 2026-12-25 14:59 ET · SWE · ❔ eligibility unverified
 - **Drive Medical** — [Software Engineer 1 Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201599881434_101&requisitionId=9201599881434_101)  
   Somerset, PA · posted 2026-12-25 14:55 ET · SWE · ❔ eligibility unverified
+- **Drive Medical** — [Firmware Intern 1](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=030385b6-b9d3-4793-bd14-f4571196a104&jobId=9201600327972_17&requisitionId=9201600327972_17)  
+  Somerset, PA · posted 2026-12-25 14:55 ET · Embedded/Firmware · ❔ eligibility unverified
 
 ### Group 4 · Big-name non-tech companies with software teams
 
