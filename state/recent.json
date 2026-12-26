@@ -68398,5 +68398,24 @@
 "source": "workday",
 "id": "wd:pg:1000:R000165294",
 "_ts": 1798275338
+},
+{
+"role_title": "Associate Scientist, Post Doc Fellow- AI/ML for Protein Design",
+"company": "Merck",
+"posted_at": "2026-12-26 03:58 ET (first seen)",
+"link": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1",
+"detected_at": "2026-12-26 03:58 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "USA - Massachusetts - Cambridge (320 Bent Street)",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 46,
+"source": "workday",
+"id": "wd:msd:searchjobs:R431889",
+"_ts": 1798275518
 }
 ]
