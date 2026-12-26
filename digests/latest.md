@@ -1,11 +1,11 @@
-# Internship digest — Sat Dec 26, 08:32 AM ET
+# Internship digest — Sat Dec 26, 10:01 AM ET
 
 **1 new** since the last digest · 96 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 1 new
+## Group 4 · Big-name non-tech companies with software teams — 1 new
 
-- **ENFOS** — [Software Engineer Intern (Summer 2027)](https://swejoblists.com/jobs/software-engineer-intern-summer-2027-enfos-54541?utm_source=github&utm_medium=readme&utm_campaign=internships)  
-  Durham, NC · posted 2026-12-26 · SWE
+- **Elevance Health** — [Summer 2027 Training Coordinator Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Summer-2027-Training-Coordinator-Intern_JR215977)  
+  IN-INDIANAPOLIS, 220 VIRGINIA AVE · posted 2026-12-26 09:01 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -40,8 +40,6 @@
   Newport Beach, CA · posted 2026-12-26 06:22 ET · B- · Hardware/Chips · ❔ eligibility unverified
 - **MIT Lincoln Laboratory** — [Human Health and Performance Systems Co-op](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors)  
   Lexington, MA · posted 2026-12-26 05:23 ET · B · Other Eng
-- **State Street** — [Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091)  
-  Quincy, Massachusetts · posted 2026-12-25 21:08 ET (first seen) · C+ · SWE
 - **MACOM** — [Device Integration Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3735/application?c=macomtech)  
   Lowell, MA · posted 2026-12-26 06:22 ET · B- · General · ❔ eligibility unverified
 - **MACOM** — [Acoustic Wave Device Modeling and Design Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3684/application?c=macomtech)  
@@ -97,6 +95,8 @@
   Remote in USA | Herndon, VA · posted 2026-12-26 05:53 ET · AI/ML · 📍DC · ❔ eligibility unverified
 - **Liebherr** — [Software Development Intern](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors)  
   Newport News, VA · posted 2026-12-26 06:26 ET · SWE · 📍VA/MD
+- **ENFOS** — [Software Engineer Intern (Summer 2027)](https://swejoblists.com/jobs/software-engineer-intern-summer-2027-enfos-54541?utm_source=github&utm_medium=readme&utm_campaign=internships)  
+  Durham, NC · posted 2026-12-26 · SWE
 - **Palomar Products** — [Hardware Engineering Intern](https://palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite)  
   Rancho Santa Margarita, CA · posted 2026-12-26 06:35 ET · Hardware/Chips · ✅ US Person (PR ok)
 - **New York Power Authority** — [AI Engineer Intern](https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors)  
@@ -169,8 +169,6 @@
   White Plains, NY · posted 2026-12-26 06:34 ET · General
 - **New York Power Authority** — [Data Management Intern](https://careers.nypa.gov/job/White-Plains-Data-Management-Intern-NY-10601/1448789800/?ats=successfactors)  
   White Plains, NY · posted 2026-12-26 06:34 ET · General
-- **Schaeffler** — [Pricing Co-op](https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors)  
-  Fort Mill, SC · posted 2026-12-26 06:31 ET · General
 
 ### Group 4 · Big-name non-tech companies with software teams
 
