@@ -1,11 +1,126 @@
-# Internship digest — Sat Dec 26, 10:01 AM ET
+# Internship digest — Sat Dec 26, 11:32 AM ET
 
-**1 new** since the last digest · 96 more from the past 12h still worth applying to.
+**57 new** since the last digest · 97 more from the past 12h still worth applying to.
 
-## Group 4 · Big-name non-tech companies with software teams — 1 new
+## Group 1 · Prestigious / high-signal (B to C) — 3 new
 
-- **Elevance Health** — [Summer 2027 Training Coordinator Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Summer-2027-Training-Coordinator-Intern_JR215977)  
-  IN-INDIANAPOLIS, 220 VIRGINIA AVE · posted 2026-12-26 09:01 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
+- **Teradyne** — [Mixed-Signal and Analog Circuit Design Engineer Intern](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern,-Summer-2027,-(Teradyne,-Agoura-Hills,-CA)-CA-91301/1456052600/?ats=successfactors)  
+  Agoura Hills, CA · posted 2026-12-26 10:22 ET · B- · Hardware/Chips
+- **Teradyne** — [AI Engineer Intern](https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors)  
+  North Reading, MA · posted 2026-12-26 10:22 ET · B- · AI/ML
+- **Teradyne** — [Test Engineer Co-op](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300/?ats=successfactors)  
+  North Reading, MA · posted 2026-12-26 10:21 ET · B- · Hardware/Chips
+
+## Group 3 · Smaller / lesser-known companies — 54 new
+
+- **Chartway Credit Union** — [Core Developer Intern - Core Developer](https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway)  
+  Virginia Beach, VA · posted 2026-12-26 10:53 ET · SWE · 📍VA/MD · ❔ eligibility unverified
+- **Chartway Credit Union** — [Data Engineering Intern](https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway)  
+  Virginia Beach, VA · posted 2026-12-26 10:53 ET · Other Eng · 📍VA/MD · ❔ eligibility unverified
+- **FEG Investment Advisors** — [Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea)  
+  Cincinnati, OH · posted 2026-12-26 10:41 ET · SWE
+- **Elmington** — [Data Analytics Intern - Business Intelligence](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6974d4d5801977e889d820abb&id=8a7885a8a184742e01a1c0cf8c513fd9)  
+  Nashville, TN · posted 2026-12-26 10:29 ET · SWE
+- **Design Ready Controls** — [Software Developer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a2898623013715)  
+  Brooklyn Park, MN · posted 2026-12-26 10:28 ET · SWE
+- **Design Ready Controls** — [Test and Automation Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b)  
+  Brooklyn Park, MN · posted 2026-12-26 10:28 ET · SWE
+- **Henkel** — [Business Analytics Intern](https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel)  
+  Culver City, CA · posted 2026-12-26 10:56 ET · SWE · ❔ eligibility unverified
+- **Henkel** — [Pricing and Analytics Intern](https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel)  
+  Rocky Hill, CT · posted 2026-12-26 10:56 ET · SWE · ❔ eligibility unverified
+- **Henkel** — [R&D Consumer Technology & Insights Intern - Summer 2027](https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel)  
+  Darien, CT · posted 2026-12-26 10:56 ET · SWE · ❔ eligibility unverified
+- **Linde** — [AI/Digital Intern](https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde)  
+  Tonawanda, NY · posted 2026-12-26 10:56 ET · AI/ML · ❔ eligibility unverified
+- **University of New Mexico** — [Student Technical Specialist Intern](https://unm.csod.com/ux/ats/careersite/18/requisition/38787/application?c=unm)  
+  Albuquerque, NM · posted 2026-12-26 10:49 ET · SWE · ❔ eligibility unverified
+- **MedPro Group** — [Application Developer Intern](https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou)  
+  Fort Wayne, IN · posted 2026-12-26 10:30 ET · SWE · ❔ eligibility unverified
+- **Barge Design Solutions** — [Digital Data and Analytics Intern](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge)  
+  Nashville, TN · posted 2026-12-26 10:28 ET · SWE · ❔ eligibility unverified
+- **Electronic Theatre Controls (ETC)** — [Software Engineer Intern](https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply)  
+  Middleton, WI · posted 2026-12-26 10:20 ET · SWE · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Physical AI for Dexterous, Contact-Rich Humanoid Manipulation Intern](https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Multimodal Embodied AI Intern](https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Generative Modeling, Inference, and Uncertainty Quantification Intern](https://merl.clearcompany.com/careers/jobs/f33d6cb4-e076-84d2-b826-453ad708cbcd/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Robotic Manipulation and Control of Deformable Objects Intern](https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · Embedded/Firmware · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Training Efficient Vision + Language Reasoning Models Intern](https://merl.clearcompany.com/careers/jobs/0c4fe71f-8ceb-9bd7-1eb9-ed2c8a2552d1/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Physical AI Reasoning Intern](https://merl.clearcompany.com/careers/jobs/6318615a-25da-f43d-5231-0222d2f4a456/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Research Intern - Time Series Foundation Models](https://merl.clearcompany.com/careers/jobs/80ae6e18-794e-84f3-561f-876b68fe48f7/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Data-Driven Estimation and Control for Spatiotemporal Dynamics Intern](https://merl.clearcompany.com/careers/jobs/8ee0515f-30c3-2dc9-a26e-72e6966451e5/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · Embedded/Firmware · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Neuromorphic Computing for Future AI Intern](https://merl.clearcompany.com/careers/jobs/8850695f-c510-e592-9f89-88dc9896f798/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Robot Learning Research Intern - Human-Guided Robot Learning and Collaborative Interactions](https://merl.clearcompany.com/careers/jobs/f6dd2a52-d147-50e0-c8ba-a94763926d7c/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Scientific Machine Learning for PDE Surrogate Modeling Intern](https://merl.clearcompany.com/careers/jobs/9806ab8c-3b04-4073-0708-0f44031d5c5e/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Embodied Multi-Agent Cooperation Intern](https://merl.clearcompany.com/careers/jobs/ecf84154-27c2-5e85-2619-24ac7a5093db/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Research Intern - AI-Aided Fluid Modeling and Engineering Design](https://merl.clearcompany.com/careers/jobs/a2ed2f14-0568-977d-c95c-24fbd4c8b348/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Robotic Disassembly Intern - Robotic Disassembly](https://merl.clearcompany.com/careers/jobs/bff24001-5489-2b5f-fff3-87abfad75207/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · Embedded/Firmware · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Audio Research Intern - Multiple Teams](https://merl.clearcompany.com/careers/jobs/8b60e0da-438a-580f-0975-4bb5524bdbcf/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Vision-Language-Action Policies for Real-World Robotic Manipulation Intern](https://merl.clearcompany.com/careers/jobs/48928e43-df96-6099-1f1d-18ef820a8e0a/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · Embedded/Firmware · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Embodied AI & Humanoid Robotics Intern](https://merl.clearcompany.com/careers/jobs/e620640e-7cf0-5449-b4b3-b5b90dbadbd9/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Farm Bureau Financial Services** — [Information Technology Intern](https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs)  
+  West Des Moines, IA · posted 2026-12-26 10:09 ET · SWE · ❔ eligibility unverified
+- **Farm Bureau Financial Services** — [Information Technology Intern - Data Management](https://fbfs.csod.com/ux/ats/careersite/1/requisition/6827/application?c=fbfs)  
+  West Des Moines, IA · posted 2026-12-26 10:09 ET · SWE · ❔ eligibility unverified
+- **Edible Brands** — [Software Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768640844_66&requisitionId=9205768640844_66)  
+  Sandy Springs, GA · posted 2026-12-26 10:06 ET · SWE · ❔ eligibility unverified
+- **Edible Brands** — [Data Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3496665c-85f2-452a-8263-0aeb92099601&jobId=9205768639550_60&requisitionId=9205768639550_60)  
+  Sandy Springs, GA · posted 2026-12-26 10:06 ET · SWE · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Radar/Sensor Reasoning Models Intern](https://merl.clearcompany.com/careers/jobs/0d3855f7-b4e2-8dd2-3fb1-4d579610d849/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · EE/ECE · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Multi-modal sensor fusion for predictive maintenance Intern](https://merl.clearcompany.com/careers/jobs/e4fc5513-ad86-50d2-1e59-6d1521319b0f/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · EE/ECE · ❔ eligibility unverified
+- **Rocketdyne** — [Electrical Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2e2e53cb-a46b-4af4-8de5-702135f719fe&jobId=92294051_371&requisitionId=92294051_371)  
+  Mason, OH · posted 2026-12-26 10:11 ET · EE/ECE · ❔ eligibility unverified
+- **StataCorp** — [Econometrics Intern](https://stata.clearcompany.com/careers/jobs/040407fb-c883-8d94-17c3-ecc32adccad8/apply)  
+  College Station, TX · posted 2026-12-26 10:50 ET · General · ❔ eligibility unverified
+- **StataCorp** — [Statistics Intern](https://stata.clearcompany.com/careers/jobs/9cf06e6c-aac1-5416-38fc-fce92ae5cee0/apply)  
+  College Station, TX · posted 2026-12-26 10:50 ET · General · ❔ eligibility unverified
+- **University of New Mexico** — [Student GIS Analyst Intern](https://unm.csod.com/ux/ats/careersite/18/requisition/38773/application?c=unm)  
+  Albuquerque, NM · posted 2026-12-26 10:49 ET · General · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [3D Object Detection and Recognition Intern](https://merl.clearcompany.com/careers/jobs/1afdc5b2-2971-da4d-c092-267fa50dce8e/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · General · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Multi-Modal Sensing and Understanding Intern](https://merl.clearcompany.com/careers/jobs/5b5a8899-71d5-adab-fbe4-0ef527e247f9/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · General · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Multimodal Algorithmic Reasoning Intern](https://merl.clearcompany.com/careers/jobs/f9569200-1b1b-fae1-dd3d-beab1b4ec3f9/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · General · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [3D Reconstruction of Dynamic Scenes Intern - 3D Reconstruction of Dynamic Scenes](https://merl.clearcompany.com/careers/jobs/499f95a9-5312-3b4a-c925-bc740285eadd/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · General · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Human-Robot Interaction Based on Multimodal Scene Understanding Intern](https://merl.clearcompany.com/careers/jobs/92b0962a-d0f2-d244-ccd2-494c790b7185/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · General · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Humanoid Dexterous Manipulation Intern](https://merl.clearcompany.com/careers/jobs/48fa3fba-25a6-91c1-9988-3ee91c040ce2/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · General · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Neural Spatial Audio Processing Intern](https://merl.clearcompany.com/careers/jobs/9923d124-595e-12fb-1beb-c553ed993857/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · General · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Multimodal Tracking and Imaging Intern](https://merl.clearcompany.com/careers/jobs/1cf7cd2d-0b32-d0a1-3965-55aeeef98905/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · General · ❔ eligibility unverified
+- **University of New Mexico** — [Student Research Data Assistant Intern](https://unm.csod.com/ux/ats/careersite/18/requisition/38627/application?c=unm)  
+  Albuquerque, NM · posted 2026-12-26 10:49 ET · Other Eng · ❔ eligibility unverified
+- **Allen Institute** — [ASPIRE Data Intern - Brain Health: Mapping connections between open science resources and precision medicine programs in brain health](https://alleninstitute.clearcompany.com/careers/jobs/0994e5db-cab2-724b-a02c-2889e340abf6/apply)  
+  Seattle, WA · posted 2026-12-26 10:47 ET · Other Eng · ❔ eligibility unverified
+- **Brim Financial** — [Engineer Intern](https://brim.clearcompany.com/careers/jobs/f0d50b5e-c9ac-6ea3-a8f6-d55672ec547c/apply)  
+  Remote in Canada · posted 2026-12-26 10:35 ET · Other Eng · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Anomaly Localization for Industrial Inspection Intern](https://merl.clearcompany.com/careers/jobs/8a5a17ba-e5d8-c75a-018c-127369b6a9ed/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · Other Eng · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Optical sensing for airflow reconstruction Intern](https://merl.clearcompany.com/careers/jobs/e3a567de-f8af-1812-eff9-e062804ee92c/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · Other Eng · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -174,6 +289,8 @@
 
 - **Meijer** — [Data Science Intern - Summer 2027](https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579)  
   Grand Rapids, MI · posted 2026-12-26 03:55 ET (first seen) · G4 · AI/ML
+- **Elevance Health** — [Summer 2027 Training Coordinator Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Summer-2027-Training-Coordinator-Intern_JR215977)  
+  IN-INDIANAPOLIS, 220 VIRGINIA AVE · posted 2026-12-26 09:01 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
 - **Merck** — [Associate Scientist, Post Doc Fellow- AI/ML for Protein Design](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1)  
   USA - Massachusetts - Cambridge (320 Bent Street) · posted 2026-12-26 03:58 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
 - **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/VA---Richlands/Pharmacy-Intern_R1140284)  

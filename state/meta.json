@@ -6461,25 +6461,25 @@
 "workdaysite:sysco|wd5|syscocareers": 6
 },
 "fails_v": 2,
-"last_digest": 1798297287,
+"last_digest": 1798302775,
 "last_run": {
-"boards": 4743,
-"duration_s": 485.5,
+"boards": 4546,
+"duration_s": 335.9,
 "errors": {
 "0": 7,
-"429": 914
+"429": 734
 },
 "excluded_citizen_only": 0,
-"failed": 921,
+"failed": 741,
 "immediate": 0,
-"interns": 7407,
-"jobs": 179331,
+"interns": 7438,
+"jobs": 180547,
 "new_alerts": 0,
-"ok": 3822,
-"ran_at": "2026-12-26 11:24 ET",
-"throttled": 921,
+"ok": 3805,
+"ran_at": "2026-12-26 11:32 ET",
+"throttled": 741,
 "top_boards": 351,
-"top_ok": 348,
+"top_ok": 351,
 "tracked_intern_postings": 36686
 },
 "sigs": {
@@ -14638,5 +14638,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2284
+"sweep_n": 2285
 }
