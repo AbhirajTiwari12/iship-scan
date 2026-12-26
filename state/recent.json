@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Associate Engagement Manager Intern, AWS Professional Services",
-"company": "AWS",
-"posted_at": "2026-12-11",
-"link": "https://www.amazon.jobs/en/jobs/10627154/associate-engagement-manager-intern-aws-professional-services",
-"detected_at": "2026-12-12 04:06 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "General",
-"location": "Arlington, New York",
-"dc_area": "DC",
-"eligibility": "OK",
-"level": "",
-"score": 99,
-"source": "feed:quant-scraper-bigtech",
-"id": "fd:quant-scraper-bigtech:amazon.jobs/en/jobs/10627154/associate-engagement-manager-intern-aws-professional-services",
-"_ts": 1797066387
-},
-{
-"role_title": "Quantitative Research Intern, Summer 2027",
-"company": "Akuna Capital",
-"posted_at": "2026-12-11",
-"link": "https://www.akunacapital.com/careers/job/8036614/?gh_jid=8036614",
-"detected_at": "2026-12-12 04:09 ET",
-"priority": "IMMEDIATE",
-"group": 0,
-"tier": "B+",
-"category": "AI/ML",
-"location": "Chicago",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 98,
-"source": "feed:quant-scraper",
-"id": "fd:quant-scraper:https://www.akunacapital.com/careers/job/8036614/",
-"_ts": 1797066568
-},
-{
 "role_title": "Business Process Technology Intern",
 "company": "Voya Financial",
 "posted_at": "2026-12-12 04:40 ET (first seen)",
@@ -68417,5 +68379,24 @@
 "source": "workday",
 "id": "wd:msd:searchjobs:R431889",
 "_ts": 1798275518
+},
+{
+"role_title": "Intern, Quality Assurance",
+"company": "Moderna",
+"posted_at": "2026-12-26 04:14 ET (first seen)",
+"link": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Laval---Canada/Intern--Quality-Assurance_R19944",
+"detected_at": "2026-12-26 04:14 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 36,
+"source": "workday",
+"id": "wd:modernatx:M_tx:Laval - Canada",
+"_ts": 1798276460
 }
 ]
