@@ -6222,7 +6222,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 69,
 "lever:bumbleinc": 32,
-"lever:gravie": 71,
+"lever:gravie": 72,
 "lever:zushealth": 53,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 32,
 "rippling:duku-ai": 72,
@@ -6266,7 +6266,6 @@
 "workday:barclays|wd3|External_Career_Site_Barclays": 6,
 "workday:bdx|wd1|EXTERNAL_CAREER_SITE_USA": 6,
 "workday:bdx|wd1|US_EARLY_TALENT_SITE": 6,
-"workday:belron|wd3|Safelite_Careers": 2,
 "workday:bestbuycanada|wd3|BestBuyCA_Career": 6,
 "workday:biibhr|wd3|external": 6,
 "workday:blackrock|wd1|BlackRock_Early_Careers_Program": 6,
@@ -6281,7 +6280,6 @@
 "workday:bpinternational|wd3|bpCareers": 6,
 "workday:bpinternational|wd3|bpEarlyCareers": 6,
 "workday:bpinternational|wd3|bpPrivateExternalCareersSite": 6,
-"workday:bristolmyerssquibb|wd5|bms": 5,
 "workday:broadridge|wd5|careers": 6,
 "workday:caci|wd1|external": 6,
 "workday:cadence|wd1|External_Careers": 6,
@@ -6319,7 +6317,6 @@
 "workday:cubic|wd1|cubic_global_careers": 6,
 "workday:curtisswright|wd1|cw_external_career_site": 6,
 "workday:cvshealth|wd1|CVS_Health_Careers": 6,
-"workday:cvshealth|wd1|cvs_health_careers": 2,
 "workday:cw|wd1|external": 6,
 "workday:danaher|wd1|DanaherJobs": 6,
 "workday:danaher|wd1|danaherjobs": 11,
@@ -6380,7 +6377,6 @@
 "workday:guidewire|wd5|external": 6,
 "workday:harman|wd3|HARMAN": 6,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
-"workday:heinz|wd1|KraftHeinz_Careers_BC": 4,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:hiscox|wd3|Hiscox_External_Site": 1,
 "workday:hitachi|wd1|hitachi": 6,
@@ -6485,7 +6481,6 @@
 "workday:priceline|wd1|Priceline": 6,
 "workday:priceline|wd1|priceline-collegehiring": 6,
 "workday:proofpoint|wd5|proofpointcareers": 6,
-"workday:pwc|wd3|Global_Campus_Careers": 1,
 "workday:quickenloans|wd5|rocket_careers": 6,
 "workday:rakuten|wd1|RakutenAmericas": 6,
 "workday:rbc|wd3|ExternalPrivatePostingStudents": 6,
@@ -6569,23 +6564,23 @@
 "last_digest": 1798254011,
 "last_run": {
 "boards": 623,
-"duration_s": 128.9,
+"duration_s": 157.8,
 "errors": {
 "0": 1,
-"429": 107
+"429": 106
 },
 "excluded_citizen_only": 0,
-"failed": 108,
+"failed": 107,
 "immediate": 0,
-"interns": 2959,
-"jobs": 54063,
-"new_alerts": 0,
-"ok": 515,
-"ran_at": "2026-12-26 05:13 ET",
-"throttled": 108,
+"interns": 2964,
+"jobs": 54131,
+"new_alerts": 1,
+"ok": 516,
+"ran_at": "2026-12-26 05:28 ET",
+"throttled": 107,
 "top_boards": 333,
-"top_ok": 333,
-"tracked_intern_postings": 36411
+"top_ok": 331,
+"tracked_intern_postings": 36412
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8643,7 +8638,7 @@
 "cvs health|data engineering innovation technology undergraduate": 1797346235,
 "cvs health|foreign grad international pharmacy": 1796748629,
 "cvs health|grad pharmacy": 1797267130,
-"cvs health|pharmacy": 1797679740,
+"cvs health|pharmacy": 1798280896,
 "cvshealth|analytics consulting corporate services undergraduate": 1796202102,
 "cybernetic labs|engineer software": 1796076870,
 "cybertrust|analyst cybertrust soc": 1796202102,
@@ -14577,5 +14572,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2258
+"sweep_n": 2259
 }
