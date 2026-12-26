@@ -5671,6 +5671,7 @@
 "workday:toyota|wd503|tmna": 1795995225,
 "workday:tplink|wd503|External": 1795995225,
 "workday:tp|wd107|TP-ICAP": 1797318584,
+"workday:trafigura|wd3|TrafiguraCareerSite": 1798250460,
 "workday:tranetechnologies|wd12|trane_technologies_careers": 1795999879,
 "workday:transamerica|wd5|AEGONAM": 1795999879,
 "workday:transamerica|wd5|AUK_JobSite": 1795995225,
@@ -5927,7 +5928,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 346,
 "ashby:context": 73,
 "ashby:corvus-robotics": 35,
-"ashby:cursor": 368,
+"ashby:cursor": 370,
 "ashby:dittoai": 35,
 "ashby:icon": 10,
 "ashby:lendable": 74,
@@ -6293,25 +6294,25 @@
 "fails_v": 2,
 "last_digest": 1798245335,
 "last_run": {
-"boards": 4918,
-"duration_s": 465.9,
+"boards": 871,
+"duration_s": 208.2,
 "errors": {
-"0": 21,
-"404": 3,
-"429": 1058
+"0": 259,
+"404": 1,
+"429": 89
 },
 "excluded_citizen_only": 0,
-"failed": 1082,
-"immediate": 0,
-"interns": 7335,
-"jobs": 180195,
-"new_alerts": 0,
-"ok": 3836,
-"ran_at": "2026-12-25 20:52 ET",
-"throttled": 1079,
+"failed": 349,
+"immediate": 1,
+"interns": 2095,
+"jobs": 52451,
+"new_alerts": 1,
+"ok": 522,
+"ran_at": "2026-12-25 21:08 ET",
+"throttled": 348,
 "top_boards": 404,
-"top_ok": 387,
-"tracked_intern_postings": 36351
+"top_ok": 375,
+"tracked_intern_postings": 36352
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13198,7 +13199,7 @@
 "state street|ai enterprise governance management risk state street": 1797266637,
 "state street|alpha state street": 1797450827,
 "state street|america asset management manager north relationship state street": 1796798912,
-"state street|analyst center cyber full jan june operations security time": 1798087696,
+"state street|analyst center cyber full jan june operations security time": 1798250922,
 "state street|analytics centralized enterprise management modeling operations risk": 1796139070,
 "state street|analytics centralized enterprise management modeling operations risk state street": 1796133823,
 "state street|crd manager project": 1797625185,
@@ -14295,5 +14296,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2224
+"sweep_n": 2225
 }
