@@ -1,15 +1,32 @@
-# Internship digest — Sat Dec 26, 02:33 PM ET
+# Internship digest — Sat Dec 26, 04:02 PM ET
 
-**3 new** since the last digest · 183 more from the past 12h still worth applying to.
+**10 new** since the last digest · 182 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 3 new
+## Group 3 · Smaller / lesser-known companies — 9 new
 
-- **Air Transport Services Group** — [ATG Intern Enterprise Data Analytics](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65)  
-  Wilmington, OH · posted 2026-12-26 14:21 ET · SWE
-- **Air Transport Services Group** — [Data Analytics AI Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685)  
-  Wilmington, OH · posted 2026-12-26 14:21 ET · AI/ML
-- **Air Transport Services Group** — [Talent Acquisition Systems and Analytics Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4)  
-  Wilmington, OH · posted 2026-12-26 14:21 ET · SWE
+- **MonoSol** — [Application Development Intern](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e)  
+  Chicago, IL · posted 2026-12-26 14:45 ET · SWE
+- **Endeavour** — [2027 Summer BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009)  
+  United States (Remote) · posted 2026-12-26 15:00 ET · AI/ML
+- **Endeavour** — [Edged Energy - 2027 Summer Infrastructure Engineering Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009)  
+  United States (Remote) · posted 2026-12-26 15:00 ET · SWE
+- **iManage** — [Applied AI Intern](https://job-boards.greenhouse.io/imanage/jobs/4551811009)  
+  Chicago, United States · posted 2026-12-26 15:00 ET · AI/ML
+- **E-gineering** — [Summer 2027 Software Development Intern](https://job-boards.greenhouse.io/eginterns/jobs/8770427002)  
+  Indianapolis, IN · posted 2026-12-26 15:00 ET · SWE
+- **Cypherpunk** — [Software Engineering Intern](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5)  
+  New York City · posted 2026-12-26 15:00 ET · SWE · ❔ eligibility unverified
+- **Tenet Healthcare** — [Data Engineer Intern  – Summer 2027 – Onsite in Dallas, TX](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291)  
+  Dallas, TX, United States · posted 2026-12-26 15:00 ET · SWE · ❔ eligibility unverified
+- **The Manitowoc Company** — [Summer 2027 Intern - Cybersecurity](https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3330)  
+  Shady Grove, PA, United States · posted 2026-12-26 15:00 ET · General · ❔ eligibility unverified
+- **American Society of Anesthesiologists** — [Quality Summer Intern - Product Management](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf)  
+  Schaumburg, IL · posted 2026-12-26 15:11 ET · Other Eng
+
+## Group 4 · Big-name non-tech companies with software teams — 1 new
+
+- **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Franklin-WI/Pharmacy-Pre-Grad-Intern---WM_R-2745156-2)  
+  Franklin, WI · posted 2026-12-26 14:55 ET (first seen) · G4 · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -131,6 +148,12 @@
   Virginia Beach, VA · posted 2026-12-26 10:53 ET · SWE · 📍VA/MD · ❔ eligibility unverified
 - **Chartway Credit Union** — [Data Engineering Intern](https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway)  
   Virginia Beach, VA · posted 2026-12-26 10:53 ET · Other Eng · 📍VA/MD · ❔ eligibility unverified
+- **Air Transport Services Group** — [ATG Intern Enterprise Data Analytics](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65)  
+  Wilmington, OH · posted 2026-12-26 14:21 ET · SWE
+- **Air Transport Services Group** — [Data Analytics AI Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685)  
+  Wilmington, OH · posted 2026-12-26 14:21 ET · AI/ML
+- **Air Transport Services Group** — [Talent Acquisition Systems and Analytics Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=b99ddd28-1eab-48f2-9ed9-bda8f85613f4)  
+  Wilmington, OH · posted 2026-12-26 14:21 ET · SWE
 - **WILLIS RE (UK) LIMITED** — [Intern - Catastrophe Analytics & Advisory](https://www.dreamworkhq.com/job/6638e709-f59e-4f22-b6ed-90fd25148689?utm_source=github&utm_campaign=gh-tech-internships)  
   Atlanta, US · posted 2026-12-25 21:33 ET · SWE
 - **CCU** — [Digital Platforms Intern - Summer 2027](https://www.dreamworkhq.com/job/6aee19c9-a925-4a7a-8ccd-9e3ece1e886f?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -193,31 +216,17 @@
   Canton, MI · posted 2026-12-26 05:13 ET · SWE
 - **Yazaki** — [Electric Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors)  
   Canton, MI · posted 2026-12-26 05:13 ET · Hardware/Chips
-- **Yazaki** — [Electrical Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electrical-Engineer,-Electronic-Hardware-MI/1379152355/?ats=successfactors)  
-  Canton, MI · posted 2026-12-26 05:13 ET · Hardware/Chips
-- **SPX Technologies** — [Procurement Analytics Intern](https://careers.spx.com/job/Elk-Grove-Village-Procurement-Analytics-Intern-Illi-60007/1433399500/?ats=successfactors)  
-  Elk Grove Village, IL · posted 2026-12-26 05:11 ET · SWE
-- **SPX Technologies** — [Embedded Software Engineer Intern](https://careers.spx.com/job/Fremont-Intern,-Embedded-Software-Engineer-Cali-94538/1456504000/?ats=successfactors)  
-  Fremont, CA · posted 2026-12-26 05:11 ET · Embedded/Firmware
 
 ### Group 4 · Big-name non-tech companies with software teams
 
-- **Meijer** — [Data Science Intern - Summer 2027](https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579)  
-  Grand Rapids, MI · posted 2026-12-26 03:55 ET (first seen) · G4 · AI/ML
 - **Elevance Health** — [Summer 2027 Training Coordinator Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Summer-2027-Training-Coordinator-Intern_JR215977)  
   IN-INDIANAPOLIS, 220 VIRGINIA AVE · posted 2026-12-26 09:01 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
-- **Merck** — [Associate Scientist, Post Doc Fellow- AI/ML for Protein Design](https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/Associate-Scientist--Post-Doc-Fellow--AI-ML-for-Protein-Design_R431889-1)  
-  USA - Massachusetts - Cambridge (320 Bent Street) · posted 2026-12-26 03:58 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
 - **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/VA---Richlands/Pharmacy-Intern_R1140284)  
   VA - Richlands · posted 2026-12-26 05:28 ET (first seen) · G4 · General
 - **PulteGroup** — [Construction Intern Summer 2027 - Indianapolis/Louisville](https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Carmel-IN/Construction-Intern-Summer-2027---Indianapolis-Louisville_JR9943)  
   Carmel, IN · posted 2026-12-26 05:04 ET (first seen) · G4 · General
 - **PulteGroup** — [Construction Intern Summer 2027 - Raleigh](https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Raleigh-North-Carolina/Construction-Intern-Summer-2027---Raleigh_JR9932)  
   Raleigh, North Carolina · posted 2026-12-26 05:04 ET (first seen) · G4 · General
-- **Levi Strauss & Co.** — [Men's Merchandising Intern](https://levistraussandco.wd5.myworkdayjobs.com/external/job/Ixelles-Belgium/Men-s-Merchandising-Intern_R-0161345)  
-  location n/a · posted 2026-12-26 03:55 ET (first seen) · G4 · General
-- **Procter & Gamble** — [Medical Intern Occupational Health](https://pg.wd5.myworkdayjobs.com/1000/job/VALLEJO-PLANT/Medical-Intern-Occupational-Health_R000165294)  
-  VALLEJO PLANT · posted 2026-12-26 03:55 ET (first seen) · G4 · General
 - **Sephora** — [Ecommerce Engineer Intern](https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors)  
   SF · posted 2026-12-26 05:34 ET · G4 · Other Eng
 - **Moderna** — [Intern, Quality Assurance](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Laval---Canada/Intern--Quality-Assurance_R19944)  
