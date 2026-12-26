@@ -5925,14 +5925,14 @@
 "ashby:ai-bio": 33,
 "ashby:apiphany": 22,
 "ashby:bridger": 38,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 352,
-"ashby:context": 74,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 354,
+"ashby:context": 75,
 "ashby:corvus-robotics": 35,
 "ashby:cursor": 381,
 "ashby:dittoai": 40,
 "ashby:icon": 14,
 "ashby:lendable": 78,
-"ashby:limble": 95,
+"ashby:limble": 96,
 "ashby:oligo": 43,
 "ashby:parabola-io": 74,
 "ashby:the-robotics-company": 96,
@@ -6432,27 +6432,28 @@
 "workdaysite:snapchat|wd1|snap": 6
 },
 "fails_v": 2,
-"last_digest": 1798308036,
+"last_digest": 1798313634,
 "last_run": {
 "boards": 733,
-"duration_s": 174.0,
+"duration_s": 185.5,
 "errors": {
-"0": 5,
+"0": 14,
 "404": 1,
-"429": 201
+"429": 200,
+"503": 2
 },
 "excluded_citizen_only": 0,
-"failed": 207,
+"failed": 217,
 "immediate": 0,
-"interns": 3273,
-"jobs": 54672,
-"new_alerts": 0,
-"ok": 526,
-"ran_at": "2026-12-26 14:24 ET",
-"throttled": 206,
+"interns": 3237,
+"jobs": 54320,
+"new_alerts": 3,
+"ok": 516,
+"ran_at": "2026-12-26 14:33 ET",
+"throttled": 216,
 "top_boards": 363,
-"top_ok": 347,
-"tracked_intern_postings": 36753
+"top_ok": 338,
+"tracked_intern_postings": 36756
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6676,6 +6677,9 @@
 "air liquide|engineer junior": 1797870599,
 "air space intelligence|27 engineer software": 1797369090,
 "air space intelligence|engineer software": 1797365090,
+"air transport services|acquisition analytics systems talent": 1798313634,
+"air transport services|ai analytics data": 1798313634,
+"air transport services|analytics atg data enterprise": 1798313634,
 "airbnb|data guest host phd science": 1797878649,
 "airbnb|data guest host science": 1797881864,
 "airborne maintenance and engineering services|engineer software": 1798168193,
@@ -14641,5 +14645,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2296
+"sweep_n": 2297
 }
