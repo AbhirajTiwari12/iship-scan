@@ -5936,9 +5936,9 @@
 "ashby:oligo": 39,
 "ashby:parabola-io": 70,
 "ashby:the-robotics-company": 96,
-"greenhouse:60decibelsinc": 47,
+"greenhouse:60decibelsinc": 48,
 "greenhouse:abnormalsecurity": 89,
-"greenhouse:adelphirealworld": 19,
+"greenhouse:adelphirealworld": 21,
 "greenhouse:amca": 78,
 "greenhouse:apolloio": 99,
 "greenhouse:auctane": 91,
@@ -6294,25 +6294,25 @@
 "fails_v": 2,
 "last_digest": 1798254011,
 "last_run": {
-"boards": 875,
-"duration_s": 195.2,
+"boards": 4922,
+"duration_s": 670.1,
 "errors": {
-"0": 48,
-"429": 288,
-"503": 1
+"0": 52,
+"404": 1,
+"429": 1080
 },
 "excluded_citizen_only": 0,
-"failed": 337,
+"failed": 1133,
 "immediate": 0,
-"interns": 3104,
-"jobs": 54899,
+"interns": 7146,
+"jobs": 176380,
 "new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-26 00:20 ET",
-"throttled": 337,
+"ok": 3789,
+"ran_at": "2026-12-26 00:45 ET",
+"throttled": 1132,
 "top_boards": 403,
-"top_ok": 364,
-"tracked_intern_postings": 36356
+"top_ok": 378,
+"tracked_intern_postings": 36357
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14296,5 +14296,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2238
+"sweep_n": 2240
 }
