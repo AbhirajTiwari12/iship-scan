@@ -6224,6 +6224,14 @@
 "lever:bumbleinc": 32,
 "lever:gravie": 70,
 "lever:zushealth": 53,
+"oracle:eevd.fa.us6.oraclecloud.com|CX_1": 1,
+"oracle:ejcu.fa.us6.oraclecloud.com|CX_1033": 1,
+"oracle:encd.fa.em3.oraclecloud.com|CX_6005": 1,
+"oracle:ewvl.fa.us8.oraclecloud.com|CX_1": 1,
+"oracle:fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": 1,
+"oracle:fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": 1,
+"oracle:fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": 1,
+"oracle:fa-exki-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": 1,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 32,
 "rippling:duku-ai": 68,
 "workable:coldquanta": 39,
@@ -6294,24 +6302,25 @@
 "fails_v": 2,
 "last_digest": 1798254011,
 "last_run": {
-"boards": 4712,
-"duration_s": 400.7,
+"boards": 4909,
+"duration_s": 530.6,
 "errors": {
-"0": 30,
-"429": 842,
-"503": 42
+"0": 39,
+"302": 8,
+"429": 1066,
+"503": 63
 },
 "excluded_citizen_only": 0,
-"failed": 914,
+"failed": 1176,
 "immediate": 0,
-"interns": 6890,
-"jobs": 177785,
+"interns": 6871,
+"jobs": 172890,
 "new_alerts": 0,
-"ok": 3798,
-"ran_at": "2026-12-25 22:00 ET",
-"throttled": 914,
+"ok": 3733,
+"ran_at": "2026-12-25 22:19 ET",
+"throttled": 1168,
 "top_boards": 403,
-"top_ok": 368,
+"top_ok": 359,
 "tracked_intern_postings": 36352
 },
 "sigs": {
@@ -14296,5 +14305,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2229
+"sweep_n": 2230
 }
