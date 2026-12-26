@@ -5955,7 +5955,7 @@
 "greenhouse:omnicomhealth": 23,
 "greenhouse:qgenda": 73,
 "greenhouse:shein": 102,
-"greenhouse:speechmatics": 43,
+"greenhouse:speechmatics": 44,
 "greenhouse:udemy": 367,
 "greenhouse:unlimitedtechnology": 22,
 "greenhouse:xai": 382,
@@ -6279,7 +6279,6 @@
 "workday:edwards|wd5|edwardscareers": 6,
 "workday:equifax|wd5|UR_External": 6,
 "workday:fanniemae|wd1|FannieMaeCareers": 6,
-"workday:ffive|wd5|f5jobs": 6,
 "workday:fil|wd3|001": 6,
 "workday:fiserv|wd5|ext": 6,
 "workday:fmr|wd1|FidelityCareers": 6,
@@ -6400,22 +6399,22 @@
 "last_digest": 1798324265,
 "last_run": {
 "boards": 767,
-"duration_s": 201.3,
+"duration_s": 196.2,
 "errors": {
-"0": 11,
-"429": 214
+"0": 3,
+"429": 211
 },
 "excluded_citizen_only": 0,
-"failed": 225,
-"immediate": 1,
-"interns": 3300,
-"jobs": 55221,
-"new_alerts": 1,
-"ok": 542,
-"ran_at": "2026-12-26 18:01 ET",
-"throttled": 225,
+"failed": 214,
+"immediate": 0,
+"interns": 3363,
+"jobs": 55544,
+"new_alerts": 0,
+"ok": 553,
+"ran_at": "2026-12-26 18:14 ET",
+"throttled": 214,
 "top_boards": 375,
-"top_ok": 353,
+"top_ok": 363,
 "tracked_intern_postings": 36779
 },
 "sigs": {
@@ -14621,5 +14620,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2311
+"sweep_n": 2312
 }
