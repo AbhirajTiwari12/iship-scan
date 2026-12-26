@@ -68455,5 +68455,24 @@
 "source": "workday",
 "id": "wd:statestreet:global:R-801091",
 "_ts": 1798250922
+},
+{
+"role_title": "Intern, Mechanical Engineering",
+"company": "Intuitivemachines",
+"posted_at": "2026-12-26 01:24 ET (first seen)",
+"link": "https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--Mechanical-Engineering_R24637",
+"detected_at": "2026-12-26 01:24 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "San Jose, CA",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (permanent resident)",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:intuitivemachines:lanterisspace:R24637",
+"_ts": 1798266286
 }
 ]
