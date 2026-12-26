@@ -5929,7 +5929,7 @@
 "ashby:context": 73,
 "ashby:corvus-robotics": 35,
 "ashby:cursor": 381,
-"ashby:dittoai": 36,
+"ashby:dittoai": 37,
 "ashby:icon": 14,
 "ashby:lendable": 78,
 "ashby:limble": 94,
@@ -6296,7 +6296,6 @@
 "workday:ecolab|wd1|ecolab_external": 6,
 "workday:edwards|wd5|edwardscareers": 6,
 "workday:equifax|wd5|UR_External": 6,
-"workday:equifax|wd5|external": 6,
 "workday:fanniemae|wd1|FannieMaeCareers": 6,
 "workday:ffive|wd5|f5jobs": 6,
 "workday:fil|wd3|001": 6,
@@ -6312,7 +6311,6 @@
 "workday:gehc|wd5|GEHC_ExternalSite": 6,
 "workday:geico|wd1|External": 6,
 "workday:generalmotors|wd5|Careers_GM": 6,
-"workday:genesys|wd1|2_genesys_jobs": 6,
 "workday:genesys|wd1|Genesys": 6,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 40,
@@ -6378,13 +6376,11 @@
 "workday:mymoose|wd1|careers": 6,
 "workday:nasdaq|wd1|Global_External_Site": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
-"workday:newday|wd3|NewDay": 1,
 "workday:ngc|wd1|northrop_grumman_restricted_site": 75,
 "workday:northwesternmutual|wd5|corporate-careers": 6,
 "workday:nvidia|wd5|NVIDIAExternalCareerSite": 6,
 "workday:nvidia|wd5|nvidiaexternalcareersite": 6,
 "workday:oreillyauto|wd1|oreilly": 6,
-"workday:oshkoshcorporation|wd5|Oshkosh": 6,
 "workday:pae|wd1|amentum_careers": 6,
 "workday:paloaltonetworks|wd5|hidden-private-pawn-temp-gateway-147258369": 3,
 "workday:paloaltonetworks|wd5|panwexternalcareers": 6,
@@ -6434,7 +6430,6 @@
 "workday:vfc|wd5|vfc_careers": 6,
 "workday:vhr-otsuka|wd1|RecorExternal": 6,
 "workday:viavisolutions|wd1|careers": 6,
-"workday:visa|wd5|visa_talent_portal": 6,
 "workday:workday|wd5|Workday_Jobs": 6,
 "workday:zillow|wd5|Zillow_Group_External": 6,
 "workday:zoom|wd5|Zoom": 6,
@@ -6445,24 +6440,22 @@
 "fails_v": 2,
 "last_digest": 1798308036,
 "last_run": {
-"boards": 4573,
-"duration_s": 353.2,
+"boards": 723,
+"duration_s": 182.5,
 "errors": {
-"0": 12,
-"404": 1,
-"429": 718
+"429": 167
 },
 "excluded_citizen_only": 0,
-"failed": 731,
+"failed": 167,
 "immediate": 0,
-"interns": 7598,
-"jobs": 181752,
+"interns": 3326,
+"jobs": 55660,
 "new_alerts": 0,
-"ok": 3842,
-"ran_at": "2026-12-26 13:00 ET",
-"throttled": 730,
+"ok": 556,
+"ran_at": "2026-12-26 13:26 ET",
+"throttled": 167,
 "top_boards": 358,
-"top_ok": 358,
+"top_ok": 349,
 "tracked_intern_postings": 36752
 },
 "sigs": {
@@ -14652,5 +14645,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2291
+"sweep_n": 2292
 }
