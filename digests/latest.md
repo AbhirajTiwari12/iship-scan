@@ -1,8 +1,16 @@
-# Internship digest — Sat Dec 26, 07:06 AM ET
+# Internship digest — Sat Dec 26, 08:32 AM ET
 
-**95 new** since the last digest · 2 more from the past 12h still worth applying to.
+**1 new** since the last digest · 96 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 27 new
+## Group 3 · Smaller / lesser-known companies — 1 new
+
+- **ENFOS** — [Software Engineer Intern (Summer 2027)](https://swejoblists.com/jobs/software-engineer-intern-summer-2027-enfos-54541?utm_source=github&utm_medium=readme&utm_campaign=internships)  
+  Durham, NC · posted 2026-12-26 · SWE
+
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
 
 - **JPL** — [Interactive / Web Development Intern](https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027)  
   Harrisburg, PA · posted 2026-12-26 06:25 ET · B · SWE · ✅ US Person (PR ok)
@@ -32,6 +40,8 @@
   Newport Beach, CA · posted 2026-12-26 06:22 ET · B- · Hardware/Chips · ❔ eligibility unverified
 - **MIT Lincoln Laboratory** — [Human Health and Performance Systems Co-op](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors)  
   Lexington, MA · posted 2026-12-26 05:23 ET · B · Other Eng
+- **State Street** — [Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091)  
+  Quincy, Massachusetts · posted 2026-12-25 21:08 ET (first seen) · C+ · SWE
 - **MACOM** — [Device Integration Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3735/application?c=macomtech)  
   Lowell, MA · posted 2026-12-26 06:22 ET · B- · General · ❔ eligibility unverified
 - **MACOM** — [Acoustic Wave Device Modeling and Design Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3684/application?c=macomtech)  
@@ -59,7 +69,7 @@
 - **MACOM** — [Radio Frequency Product Engineering Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3683/application?c=macomtech)  
   Lowell, MA · posted 2026-12-26 06:22 ET · B- · Other Eng · ❔ eligibility unverified
 
-## Group 0 · Reach (A+ to B+) — 6 new
+### Group 0 · Reach (A+ to B+)
 
 - **Ayar Labs** — [Photonic Device Design Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b17fd72122cb)  
   San Jose, CA · posted 2026-12-26 06:25 ET · B+ · Hardware/Chips
@@ -74,12 +84,12 @@
 - **Ayar Labs** — [Photonics Design Intern - Multiphysics Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b1789e972004)  
   San Jose, CA · posted 2026-12-26 06:25 ET · B+ · General
 
-## Group 2 · C- tier (consulting, defense subs, IT services) — 1 new
+### Group 2 · C- tier (consulting, defense subs, IT services)
 
 - **Huntington Ingalls Industries** — [Software Engineer Intern](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors)  
   Columbia, MD · posted 2026-12-26 06:02 ET · C- · SWE · 📍VA/MD
 
-## Group 3 · Smaller / lesser-known companies — 52 new
+### Group 3 · Smaller / lesser-known companies
 
 - **Hubbell** — [Engineering Intern - AI Software](https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors)  
   Herndon, VA · posted 2026-12-26 05:42 ET · AI/ML · 📍DC
@@ -161,32 +171,8 @@
   White Plains, NY · posted 2026-12-26 06:34 ET · General
 - **Schaeffler** — [Pricing Co-op](https://jobs.schaeffler.com/job/Fort-Mill,-SC-Coop-Pricing-SC-29715/1449949833/?ats=successfactors)  
   Fort Mill, SC · posted 2026-12-26 06:31 ET · General
-- **The Davey Tree Expert Company** — [GIS Intern](https://jobs.davey.com/job/Richfield-GIS-Intern-OH-44286/1268649600/?ats=successfactors)  
-  Richfield, OH · posted 2026-12-26 06:11 ET · General · ✅ US Person (PR ok)
-- **Chiesi** — [Data Governance Intern](https://careers.chiesi.com/job/Cary,-NC-Intern,-Data-Governance-Summer-2027-NC/1380111957/?ats=successfactors)  
-  Cary, NC · posted 2026-12-26 05:39 ET · General
-- **St. Louis CITY SC** — [Data Analyst Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839ea2397fdc01a276a0af431c6e)  
-  St. Louis, MO · posted 2026-12-26 05:27 ET · General
-- **St. Louis CITY SC** — [Product Management Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c69520a6c801956d72bdd61968&id=8a78839fa2397dff01a275d5a9306ad6)  
-  St. Louis, MO · posted 2026-12-26 05:27 ET · General
-- **Aegon Asset Management** — [Aegon AM Full Time Internship – Real Assets (Aug. 2027 - Jan. 2028)](https://transamerica.wd5.myworkdayjobs.com/AEGONAM/job/Cedar-Rapids-Iowa/Aegon-AM-Full-Time-Internship---Real-Assets--Aug-2027---Jan-2028-_R20063477)  
-  2 Locations · posted 2026-12-26 04:36 ET (first seen) · General
-- **Valley National Bank** — [Corporate Social Responsibility Intern](https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001243963200)  
-  Morristown, NJ · posted 2026-12-26 05:53 ET · General · ❔ eligibility unverified
-- **Southwire** — [Senior Analyst Intern - Quality Data & Systems](https://careers.southwire.com/job/Carrollton-Senior-Analyst,-Quality-Data-&-Systems-GA-30117/1448901600/?ats=successfactors)  
-  Carrollton, GA · posted 2026-12-26 06:34 ET · Other Eng
-- **Modine** — [Engineering/Program Management Intern](https://careers.modine.com/job/Remote-EngineeringProgram-Management-Intern/1440080900/?ats=successfactors)  
-  Remote in USA · posted 2026-12-26 06:10 ET · Other Eng
-- **Hubbell** — [Test Engineering Intern](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Test-Engineering-MO-63146/1421652500/?ats=successfactors)  
-  St. Louis, MO · posted 2026-12-26 05:42 ET · Other Eng
-- **Intuitivemachines** — [Intern, Mechanical Engineering](https://intuitivemachines.wd115.myworkdayjobs.com/lanterisspace/job/San-Jose-CA/Intern--Mechanical-Engineering_R24637)  
-  San Jose, CA · posted 2026-12-26 01:24 ET (first seen) · Other Eng · ✅ US Person (PR ok)
-- **IPG Photonics** — [Data Quality Analyst Co-op Intern](https://myjobs.adp.com/ipgjobs/cx/job-details?reqId=5001229433800)  
-  Marlborough, MA · posted 2026-12-26 06:34 ET · Other Eng · ❔ eligibility unverified
-- **Valley National Bank** — [Data Engineering Intern](https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001239933000)  
-  Morristown, NJ | NYC · posted 2026-12-26 05:53 ET · Other Eng · ❔ eligibility unverified
 
-## Group 4 · Big-name non-tech companies with software teams — 9 new
+### Group 4 · Big-name non-tech companies with software teams
 
 - **Meijer** — [Data Science Intern - Summer 2027](https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Data-Science-Intern---Summer-2027_R000699579)  
   Grand Rapids, MI · posted 2026-12-26 03:55 ET (first seen) · G4 · AI/ML
@@ -206,14 +192,4 @@
   SF · posted 2026-12-26 05:34 ET · G4 · Other Eng
 - **Moderna** — [Intern, Quality Assurance](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Laval---Canada/Intern--Quality-Assurance_R19944)  
   location n/a · posted 2026-12-26 04:14 ET (first seen) · G4 · Other Eng · ❔ eligibility unverified
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 1 · Prestigious / high-signal (B to C)
-
-- **Astera Labs** — [Applications Engineer Intern - Custom Silicon](https://job-boards.greenhouse.io/asteraearlycareer2027/jobs/4766655005)  
-  San Jose, CA · posted 2026-12-25 15:16 ET · B · Hardware/Chips
-- **State Street** — [Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091)  
-  Quincy, Massachusetts · posted 2026-12-25 21:08 ET (first seen) · C+ · SWE
 
