@@ -68398,5 +68398,24 @@
 "source": "workday",
 "id": "wd:modernatx:M_tx:Laval - Canada",
 "_ts": 1798276460
+},
+{
+"role_title": "Automation Intern",
+"company": "Amcor",
+"posted_at": "2026-12-26 04:17 ET (first seen)",
+"link": "https://amcor.wd5.myworkdayjobs.com/amcor_external_career_site/job/RPSNA-Evansville-EVV-IN/Automation-Intern_REQ_99463",
+"detected_at": "2026-12-26 04:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "RPSNA Evansville (EVV) IN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:amcor:amcor_external_career_site:REQ_99463",
+"_ts": 1798276667
 }
 ]
