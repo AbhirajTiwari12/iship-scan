@@ -6229,7 +6229,6 @@
 "workable:coldquanta": 43,
 "workable:twgai": 88,
 "workday:23andme|wd5|23": 9,
-"workday:3m|wd1|Search": 6,
 "workday:advanceauto|wd5|advanceexternalcareers": 6,
 "workday:aep|wd1|AEPCareerSite": 6,
 "workday:allegromicro|wd5|allegrocareers": 6,
@@ -6401,25 +6400,25 @@
 "workdaysite:snapchat|wd1|snap": 6
 },
 "fails_v": 2,
-"last_digest": 1798318925,
+"last_digest": 1798324265,
 "last_run": {
 "boards": 768,
-"duration_s": 196.7,
+"duration_s": 198.8,
 "errors": {
-"0": 120,
-"429": 92
+"0": 14,
+"429": 235
 },
 "excluded_citizen_only": 0,
-"failed": 212,
+"failed": 249,
 "immediate": 0,
-"interns": 3326,
-"jobs": 55631,
+"interns": 3222,
+"jobs": 54419,
 "new_alerts": 0,
-"ok": 556,
-"ran_at": "2026-12-26 17:17 ET",
-"throttled": 212,
+"ok": 519,
+"ran_at": "2026-12-26 17:31 ET",
+"throttled": 249,
 "top_boards": 376,
-"top_ok": 363,
+"top_ok": 352,
 "tracked_intern_postings": 36778
 },
 "sigs": {
@@ -14624,5 +14623,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2308
+"sweep_n": 2309
 }

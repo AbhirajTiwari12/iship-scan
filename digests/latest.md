@@ -1,32 +1,8 @@
-# Internship digest — Sat Dec 26, 04:02 PM ET
+# Internship digest — Sat Dec 26, 05:31 PM ET
 
-**10 new** since the last digest · 182 more from the past 12h still worth applying to.
+**0 new** since the last digest · 186 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 9 new
-
-- **MonoSol** — [Application Development Intern](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e)  
-  Chicago, IL · posted 2026-12-26 14:45 ET · SWE
-- **Endeavour** — [2027 Summer BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009)  
-  United States (Remote) · posted 2026-12-26 15:00 ET · AI/ML
-- **Endeavour** — [Edged Energy - 2027 Summer Infrastructure Engineering Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009)  
-  United States (Remote) · posted 2026-12-26 15:00 ET · SWE
-- **iManage** — [Applied AI Intern](https://job-boards.greenhouse.io/imanage/jobs/4551811009)  
-  Chicago, United States · posted 2026-12-26 15:00 ET · AI/ML
-- **E-gineering** — [Summer 2027 Software Development Intern](https://job-boards.greenhouse.io/eginterns/jobs/8770427002)  
-  Indianapolis, IN · posted 2026-12-26 15:00 ET · SWE
-- **Cypherpunk** — [Software Engineering Intern](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5)  
-  New York City · posted 2026-12-26 15:00 ET · SWE · ❔ eligibility unverified
-- **Tenet Healthcare** — [Data Engineer Intern  – Summer 2027 – Onsite in Dallas, TX](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291)  
-  Dallas, TX, United States · posted 2026-12-26 15:00 ET · SWE · ❔ eligibility unverified
-- **The Manitowoc Company** — [Summer 2027 Intern - Cybersecurity](https://fda.fa.us1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3330)  
-  Shady Grove, PA, United States · posted 2026-12-26 15:00 ET · General · ❔ eligibility unverified
-- **American Society of Anesthesiologists** — [Quality Summer Intern - Product Management](https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf)  
-  Schaumburg, IL · posted 2026-12-26 15:11 ET · Other Eng
-
-## Group 4 · Big-name non-tech companies with software teams — 1 new
-
-- **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Franklin-WI/Pharmacy-Pre-Grad-Intern---WM_R-2745156-2)  
-  Franklin, WI · posted 2026-12-26 14:55 ET (first seen) · G4 · General
+_No new postings since the last digest._
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -148,6 +124,16 @@
   Virginia Beach, VA · posted 2026-12-26 10:53 ET · SWE · 📍VA/MD · ❔ eligibility unverified
 - **Chartway Credit Union** — [Data Engineering Intern](https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway)  
   Virginia Beach, VA · posted 2026-12-26 10:53 ET · Other Eng · 📍VA/MD · ❔ eligibility unverified
+- **MonoSol** — [Application Development Intern](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e)  
+  Chicago, IL · posted 2026-12-26 14:45 ET · SWE
+- **Endeavour** — [2027 Summer BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009)  
+  United States (Remote) · posted 2026-12-26 15:00 ET · AI/ML
+- **Endeavour** — [Edged Energy - 2027 Summer Infrastructure Engineering Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4534389009)  
+  United States (Remote) · posted 2026-12-26 15:00 ET · SWE
+- **iManage** — [Applied AI Intern](https://job-boards.greenhouse.io/imanage/jobs/4551811009)  
+  Chicago, United States · posted 2026-12-26 15:00 ET · AI/ML
+- **E-gineering** — [Summer 2027 Software Development Intern](https://job-boards.greenhouse.io/eginterns/jobs/8770427002)  
+  Indianapolis, IN · posted 2026-12-26 15:00 ET · SWE
 - **Air Transport Services Group** — [ATG Intern Enterprise Data Analytics](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=0598548c-a614-4b32-befe-a6f60d726f65)  
   Wilmington, OH · posted 2026-12-26 14:21 ET · SWE
 - **Air Transport Services Group** — [Data Analytics AI Intern](https://recruiting.ultipro.com/AIR1013ATSG/JobBoard/19b24670-858f-4e9c-83fe-19af689cc30f/OpportunityDetail?opportunityId=6f64f19c-2fb4-48da-ab24-581fb0da5685)  
@@ -206,29 +192,13 @@
   Houston, TX · posted 2026-12-26 05:30 ET · AI/ML
 - **EssilorLuxottica** — [Business Transformation & Analytics Intern](https://careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833/?ats=successfactors)  
   Mason, OH · posted 2026-12-26 05:29 ET · SWE
-- **Mativ Holdings** — [Data Science and Business Analytics Intern](https://careers.mativ.com/job/Alpharetta-Data-Science-and-Business-Analytics-Intern-GA-30009/1444573400/?ats=successfactors)  
-  Alpharetta, GA · posted 2026-12-26 05:28 ET · AI/ML
-- **Purdue University** — [Undergraduate Realtime Simulation Programmer Intern](https://careers.purdue.edu/job/West-Lafayette-Undergraduate-Realtime-Simulation-Programmer-IN-47906/1459549700/?ats=successfactors)  
-  West Lafayette, IN · posted 2026-12-26 05:18 ET · SWE
-- **Miller Industries, LLC** — [Design Automation Development Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c685eb8d25018602f8fc6b03fc&id=8a78859fa2397f4601a29e0d71be3e12)  
-  Fenton, MI · posted 2026-12-26 05:14 ET · SWE
-- **Yazaki** — [Software Engineer Intern - EI Software](https://careers.yazaki.com/job/Canton-Intern,-Software-Engineer,-EI-Software-MI/1379130155/?ats=successfactors)  
-  Canton, MI · posted 2026-12-26 05:13 ET · SWE
-- **Yazaki** — [Electric Engineer Intern - Electronic Hardware](https://careers.yazaki.com/job/Canton-Intern,-Electric-Engineer,-Electronic-Hardware-MI/1379131455/?ats=successfactors)  
-  Canton, MI · posted 2026-12-26 05:13 ET · Hardware/Chips
 
 ### Group 4 · Big-name non-tech companies with software teams
 
 - **Elevance Health** — [Summer 2027 Training Coordinator Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Summer-2027-Training-Coordinator-Intern_JR215977)  
   IN-INDIANAPOLIS, 220 VIRGINIA AVE · posted 2026-12-26 09:01 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/VA---Richlands/Pharmacy-Intern_R1140284)  
-  VA - Richlands · posted 2026-12-26 05:28 ET (first seen) · G4 · General
-- **PulteGroup** — [Construction Intern Summer 2027 - Indianapolis/Louisville](https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Carmel-IN/Construction-Intern-Summer-2027---Indianapolis-Louisville_JR9943)  
-  Carmel, IN · posted 2026-12-26 05:04 ET (first seen) · G4 · General
-- **PulteGroup** — [Construction Intern Summer 2027 - Raleigh](https://pultegroup.wd1.myworkdayjobs.com/PGI/job/Raleigh-North-Carolina/Construction-Intern-Summer-2027---Raleigh_JR9932)  
-  Raleigh, North Carolina · posted 2026-12-26 05:04 ET (first seen) · G4 · General
+- **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Franklin-WI/Pharmacy-Pre-Grad-Intern---WM_R-2745156-2)  
+  Franklin, WI · posted 2026-12-26 14:55 ET (first seen) · G4 · General
 - **Sephora** — [Ecommerce Engineer Intern](https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors)  
   SF · posted 2026-12-26 05:34 ET · G4 · Other Eng
-- **Moderna** — [Intern, Quality Assurance](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Laval---Canada/Intern--Quality-Assurance_R19944)  
-  location n/a · posted 2026-12-26 04:14 ET (first seen) · G4 · Other Eng · ❔ eligibility unverified
 
