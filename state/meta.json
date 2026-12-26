@@ -5925,14 +5925,14 @@
 "ashby:ai-bio": 33,
 "ashby:apiphany": 22,
 "ashby:bridger": 38,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 358,
-"ashby:context": 76,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 359,
+"ashby:context": 77,
 "ashby:corvus-robotics": 35,
 "ashby:cursor": 381,
 "ashby:dittoai": 40,
 "ashby:icon": 14,
 "ashby:lendable": 78,
-"ashby:limble": 97,
+"ashby:limble": 98,
 "ashby:oligo": 43,
 "ashby:parabola-io": 74,
 "ashby:the-robotics-company": 96,
@@ -6434,25 +6434,25 @@
 "fails_v": 2,
 "last_digest": 1798313634,
 "last_run": {
-"boards": 4784,
-"duration_s": 516.7,
+"boards": 4587,
+"duration_s": 415.5,
 "errors": {
-"0": 22,
+"0": 15,
 "404": 3,
-"429": 1013
+"429": 732
 },
 "excluded_citizen_only": 0,
-"failed": 1038,
+"failed": 750,
 "immediate": 0,
-"interns": 7239,
-"jobs": 177806,
-"new_alerts": 0,
-"ok": 3746,
-"ran_at": "2026-12-26 14:46 ET",
-"throttled": 1035,
+"interns": 7505,
+"jobs": 181210,
+"new_alerts": 1,
+"ok": 3837,
+"ran_at": "2026-12-26 14:55 ET",
+"throttled": 747,
 "top_boards": 363,
-"top_ok": 345,
-"tracked_intern_postings": 36756
+"top_ok": 352,
+"tracked_intern_postings": 36757
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14355,7 +14355,7 @@
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1797896533,
 "walmart|grad optometrist pre wm": 1798127174,
-"walmart|grad pharmacy pre wm": 1797976487,
+"walmart|grad pharmacy pre wm": 1798314930,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
 "walt disney|audio design disney entertainment live systems": 1797437987,
@@ -14644,5 +14644,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2298
+"sweep_n": 2299
 }
