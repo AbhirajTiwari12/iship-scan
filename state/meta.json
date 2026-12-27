@@ -5953,7 +5953,7 @@
 "greenhouse:layerzerolabs": 37,
 "greenhouse:lucidbots": 76,
 "greenhouse:omnicomhealth": 23,
-"greenhouse:qgenda": 75,
+"greenhouse:qgenda": 76,
 "greenhouse:shein": 102,
 "greenhouse:speechmatics": 47,
 "greenhouse:udemy": 367,
@@ -6220,10 +6220,10 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 71,
+"lever:3pillarglobal": 72,
 "lever:bumbleinc": 47,
 "lever:gravie": 74,
-"lever:zushealth": 55,
+"lever:zushealth": 56,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 46,
 "rippling:duku-ai": 72,
 "workable:coldquanta": 43,
@@ -6382,24 +6382,25 @@
 "fails_v": 2,
 "last_digest": 1798331576,
 "last_run": {
-"boards": 791,
-"duration_s": 189.7,
+"boards": 4837,
+"duration_s": 455.7,
 "errors": {
-"0": 20,
-"429": 241
+"0": 24,
+"404": 3,
+"429": 991
 },
 "excluded_citizen_only": 0,
-"failed": 261,
+"failed": 1018,
 "immediate": 0,
-"interns": 3195,
-"jobs": 54670,
-"new_alerts": 0,
-"ok": 530,
-"ran_at": "2026-12-26 19:32 ET",
-"throttled": 261,
+"interns": 7485,
+"jobs": 179304,
+"new_alerts": 5,
+"ok": 3819,
+"ran_at": "2026-12-26 19:36 ET",
+"throttled": 1015,
 "top_boards": 384,
-"top_ok": 357,
-"tracked_intern_postings": 36784
+"top_ok": 364,
+"tracked_intern_postings": 36790
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8530,6 +8531,8 @@
 "danaher|management product": 1796933095,
 "dana|apparel design intimate": 1798136142,
 "dartmouth health|dartmouth hitchcock programs undergraduate": 1797342819,
+"data device|electrical engineer": 1798331769,
+"data device|engineer software": 1798331769,
 "datadog|phd research science": 1796052261,
 "datadog|research science": 1796056506,
 "davey tree expert|engineering software": 1797964686,
@@ -10248,6 +10251,9 @@
 "kentucky farm bureau mutual ins|assistant business research": 1796963518,
 "kentucky farm bureau|analyst application programmer": 1796772828,
 "kentucky farm bureau|assistant business research": 1796772828,
+"kentucky personnel cabinet|analytics data family health kentucky office program services team": 1798331769,
+"kentucky personnel cabinet|department highways kentucky team transportation": 1798331769,
+"kentucky personnel cabinet|information kentucky office program protection public team technology": 1798331769,
 "keybank|cleveland insights oh research": 1796158872,
 "keyfactor campus recruiting|ai analytics development software": 1797283323,
 "keyfactor|ai analytics development software": 1797284503,
@@ -14609,5 +14615,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2317
+"sweep_n": 2318
 }
