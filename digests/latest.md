@@ -1,14 +1,16 @@
-# Internship digest — Sun Dec 27, 10:06 AM ET
+# Internship digest — Sun Dec 27, 11:34 AM ET
 
-**1 new** since the last digest · 13 more from the past 12h still worth applying to.
+**0 new** since the last digest · 11 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 1 new
-
-- **AMETEK** — [Atlanta Engineering Intern GA 30339](https://jobs.ametek.com/job/Atlanta-Engineering-Intern-GA-30339/1435733800/?utm_source=zapply)  
-  Atlanta, US · posted 2026-12-27 08:41 ET (first seen) · C · Other Eng
+_No new postings since the last digest._
 
 ---
 ## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
+
+- **AMETEK** — [Atlanta Engineering Intern GA 30339](https://jobs.ametek.com/job/Atlanta-Engineering-Intern-GA-30339/1435733800/?utm_source=zapply)  
+  Atlanta, US · posted 2026-12-27 08:41 ET (first seen) · C · Other Eng
 
 ### Group 3 · Smaller / lesser-known companies
 
@@ -32,10 +34,4 @@
   Houston, TX · posted 2026-12-26 05:16 ET · General
 - **ENGIE** — [GIS Intern - Grid Scale Renewables](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors)  
   Houston, TX · posted 2026-12-26 05:16 ET · General
-- **CLEAR** — [Product Intern, C1](https://job-boards.greenhouse.io/clear/jobs/8507034)  
-  New York, New York, United States · posted 2026-12-26 23:13 ET · General
-- **CLEAR** — [Product Intern, Travel](https://job-boards.greenhouse.io/clear/jobs/8507148)  
-  New York, New York, United States · posted 2026-12-26 23:14 ET · General
-- **CLEAR** — [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848)  
-  New York, NY, United States · posted 2026-12-26 23:17 ET · Other Eng
 
