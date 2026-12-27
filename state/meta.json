@@ -5942,9 +5942,9 @@
 "greenhouse:amca": 82,
 "greenhouse:apolloio": 104,
 "greenhouse:auctane": 95,
-"greenhouse:breezecash": 34,
+"greenhouse:breezecash": 36,
 "greenhouse:coursera": 60,
-"greenhouse:cribl": 87,
+"greenhouse:cribl": 89,
 "greenhouse:defenseunicorns": 36,
 "greenhouse:drivewealth": 70,
 "greenhouse:goldenpetbrands": 13,
@@ -5956,7 +5956,7 @@
 "greenhouse:qgenda": 77,
 "greenhouse:shein": 102,
 "greenhouse:speechmatics": 47,
-"greenhouse:udemy": 374,
+"greenhouse:udemy": 380,
 "greenhouse:unlimitedtechnology": 22,
 "greenhouse:xai": 382,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6298,7 +6298,6 @@
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
 "workday:marmon|wd501|Marmon_MSIP_Internships": 46,
-"workday:mars|wd3|external": 6,
 "workday:marvell|wd1|MarvellCareers2": 6,
 "workday:mastercard|wd1|Public_Posting_Site": 9,
 "workday:medtronic|wd1|MedtronicCareers": 6,
@@ -6352,24 +6351,24 @@
 "fails_v": 2,
 "last_digest": 1798340767,
 "last_run": {
-"boards": 821,
-"duration_s": 196.0,
+"boards": 4867,
+"duration_s": 526.9,
 "errors": {
-"0": 32,
-"404": 1,
-"429": 244
+"0": 26,
+"404": 3,
+"429": 1057
 },
 "excluded_citizen_only": 0,
-"failed": 277,
+"failed": 1086,
 "immediate": 0,
-"interns": 3165,
-"jobs": 55004,
+"interns": 7260,
+"jobs": 178137,
 "new_alerts": 0,
-"ok": 544,
-"ran_at": "2026-12-26 23:30 ET",
-"throttled": 276,
+"ok": 3781,
+"ran_at": "2026-12-26 23:52 ET",
+"throttled": 1083,
 "top_boards": 394,
-"top_ok": 361,
+"top_ok": 374,
 "tracked_intern_postings": 36816
 },
 "sigs": {
@@ -14593,5 +14592,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2334
+"sweep_n": 2336
 }
