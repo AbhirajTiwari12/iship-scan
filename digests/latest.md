@@ -1,8 +1,11 @@
-# Internship digest — Sun Dec 27, 08:32 AM ET
+# Internship digest — Sun Dec 27, 10:06 AM ET
 
-**0 new** since the last digest · 16 more from the past 12h still worth applying to.
+**1 new** since the last digest · 13 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 1 · Prestigious / high-signal (B to C) — 1 new
+
+- **AMETEK** — [Atlanta Engineering Intern GA 30339](https://jobs.ametek.com/job/Atlanta-Engineering-Intern-GA-30339/1435733800/?utm_source=zapply)  
+  Atlanta, US · posted 2026-12-27 08:41 ET (first seen) · C · Other Eng
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -17,10 +20,6 @@ _No new postings since the last digest._
   Houston, TX · posted 2026-12-26 05:16 ET · SWE
 - **ENGIE** — [Performance Analytics Intern](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors)  
   Houston, TX · posted 2026-12-26 05:16 ET · SWE
-- **CLEAR** — [Brand Protection & Security Intelligence Intern](https://job-boards.greenhouse.io/clear/jobs/8506274)  
-  New York, New York, United States · posted 2026-12-26 21:18 ET · SWE
-- **CLEAR** — [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036)  
-  New York, New York, United States · posted 2026-12-26 21:17 ET · AI/ML
 - **American Industrial Transport** — [Software Development & Quality Assurance Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160)  
   St Charles, MO · posted 2026-12-27 05:38 ET · SWE · ❔ eligibility unverified
 - **American Industrial Transport** — [Data & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114)  
@@ -37,8 +36,6 @@ _No new postings since the last digest._
   New York, New York, United States · posted 2026-12-26 23:13 ET · General
 - **CLEAR** — [Product Intern, Travel](https://job-boards.greenhouse.io/clear/jobs/8507148)  
   New York, New York, United States · posted 2026-12-26 23:14 ET · General
-- **CLEAR** — [Revenue Enablement Intern](https://job-boards.greenhouse.io/clear/jobs/8506270)  
-  New York, New York, United States · posted 2026-12-26 21:16 ET · General
 - **CLEAR** — [Engineering Intern](https://job-boards.greenhouse.io/clear/jobs/8501848)  
   New York, NY, United States · posted 2026-12-26 23:17 ET · Other Eng
 

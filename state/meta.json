@@ -5933,7 +5933,7 @@
 "ashby:icon": 18,
 "ashby:lendable": 78,
 "ashby:limble": 98,
-"ashby:oligo": 45,
+"ashby:oligo": 47,
 "ashby:parabola-io": 78,
 "ashby:the-robotics-company": 101,
 "greenhouse:60decibelsinc": 53,
@@ -5958,7 +5958,7 @@
 "greenhouse:speechmatics": 47,
 "greenhouse:udemy": 380,
 "greenhouse:unlimitedtechnology": 26,
-"greenhouse:xai": 389,
+"greenhouse:xai": 395,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6221,7 +6221,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 73,
-"lever:bumbleinc": 47,
+"lever:bumbleinc": 48,
 "lever:gravie": 78,
 "lever:zushealth": 57,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 46,
@@ -6321,27 +6321,27 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798378345,
+"last_digest": 1798383963,
 "last_run": {
-"boards": 4885,
-"duration_s": 487.7,
+"boards": 841,
+"duration_s": 200.3,
 "errors": {
-"0": 33,
-"404": 2,
-"429": 1069
+"0": 58,
+"404": 1,
+"429": 267
 },
 "excluded_citizen_only": 0,
-"failed": 1104,
+"failed": 326,
 "immediate": 0,
-"interns": 7184,
-"jobs": 178811,
+"interns": 3064,
+"jobs": 54154,
 "new_alerts": 0,
-"ok": 3781,
-"ran_at": "2026-12-27 09:31 ET",
-"throttled": 1102,
+"ok": 515,
+"ran_at": "2026-12-27 10:06 ET",
+"throttled": 325,
 "top_boards": 404,
-"top_ok": 370,
-"tracked_intern_postings": 36845
+"top_ok": 350,
+"tracked_intern_postings": 36847
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14574,5 +14574,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2376
+"sweep_n": 2378
 }
