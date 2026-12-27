@@ -6224,7 +6224,7 @@
 "lever:bumbleinc": 60,
 "lever:gravie": 78,
 "lever:zushealth": 57,
-"oracle:jpmc.fa.oraclecloud.com|CX_1001": 46,
+"oracle:jpmc.fa.oraclecloud.com|CX_1001": 47,
 "rippling:duku-ai": 76,
 "workable:coldquanta": 47,
 "workable:twgai": 92,
@@ -6260,7 +6260,7 @@
 "workday:gen|wd1|careers": 46,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
 "workday:gsk|wd5|GSKCareers": 6,
-"workday:gtsgbu|wd3|Careers": 251,
+"workday:gtsgbu|wd3|Careers": 252,
 "workday:guardianlife|wd5|guardian-life-careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
@@ -6323,23 +6323,25 @@
 "fails_v": 2,
 "last_digest": 1798389260,
 "last_run": {
-"boards": 4684,
-"duration_s": 298.6,
+"boards": 842,
+"duration_s": 200.2,
 "errors": {
-"0": 48,
-"429": 819
+"0": 50,
+"302": 1,
+"403": 1,
+"429": 243
 },
 "excluded_citizen_only": 0,
-"failed": 867,
+"failed": 295,
 "immediate": 0,
-"interns": 7268,
-"jobs": 180234,
+"interns": 3069,
+"jobs": 55169,
 "new_alerts": 0,
-"ok": 3817,
-"ran_at": "2026-12-27 11:34 ET",
-"throttled": 867,
+"ok": 547,
+"ran_at": "2026-12-27 12:00 ET",
+"throttled": 293,
 "top_boards": 403,
-"top_ok": 356,
+"top_ok": 368,
 "tracked_intern_postings": 36848
 },
 "sigs": {
@@ -14573,5 +14575,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2385
+"sweep_n": 2386
 }
