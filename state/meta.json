@@ -5924,7 +5924,7 @@
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 15,
 "ashby:ai-bio": 33,
 "ashby:apiphany": 26,
-"ashby:bridger": 39,
+"ashby:bridger": 40,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 359,
 "ashby:context": 77,
 "ashby:corvus-robotics": 39,
@@ -5934,7 +5934,7 @@
 "ashby:lendable": 78,
 "ashby:limble": 98,
 "ashby:oligo": 43,
-"ashby:parabola-io": 75,
+"ashby:parabola-io": 76,
 "ashby:the-robotics-company": 101,
 "greenhouse:60decibelsinc": 53,
 "greenhouse:abnormalsecurity": 93,
@@ -5950,14 +5950,14 @@
 "greenhouse:goldenpetbrands": 13,
 "greenhouse:hankooktireamericacorp": 93,
 "greenhouse:interwellhealth": 35,
-"greenhouse:layerzerolabs": 38,
+"greenhouse:layerzerolabs": 39,
 "greenhouse:lucidbots": 76,
 "greenhouse:omnicomhealth": 27,
 "greenhouse:qgenda": 77,
 "greenhouse:shein": 102,
 "greenhouse:speechmatics": 47,
 "greenhouse:udemy": 380,
-"greenhouse:unlimitedtechnology": 23,
+"greenhouse:unlimitedtechnology": 24,
 "greenhouse:xai": 382,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6325,23 +6325,23 @@
 "last_digest": 1798340767,
 "last_run": {
 "boards": 839,
-"duration_s": 193.1,
+"duration_s": 181.7,
 "errors": {
-"0": 45,
-"429": 253
+"0": 62,
+"429": 262
 },
 "excluded_citizen_only": 0,
-"failed": 298,
+"failed": 324,
 "immediate": 0,
-"interns": 3103,
-"jobs": 55036,
-"new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-27 04:20 ET",
-"throttled": 298,
+"interns": 2955,
+"jobs": 54096,
+"new_alerts": 1,
+"ok": 515,
+"ran_at": "2026-12-27 04:39 ET",
+"throttled": 324,
 "top_boards": 403,
-"top_ok": 354,
-"tracked_intern_postings": 36824
+"top_ok": 352,
+"tracked_intern_postings": 36825
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8697,6 +8697,7 @@
 "engelhart|gas na power research": 1798040203,
 "engelhart|gas power research": 1798056488,
 "engelhart|quantitative research": 1798042518,
+"engie|gis grid renewables scale": 1798364340,
 "engineering systems|visualization": 1797697773,
 "ensign bickford industries|analytics data": 1797074090,
 "ensign bickford industries|rewards total": 1797266831,
@@ -14564,5 +14565,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2354
+"sweep_n": 2355
 }

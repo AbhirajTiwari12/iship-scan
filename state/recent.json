@@ -70735,5 +70735,24 @@
 "source": "greenhouse",
 "id": "gh:clear:8501848",
 "_ts": 1798345363
+},
+{
+"role_title": "GIS Intern - Grid Scale Renewables",
+"company": "ENGIE",
+"posted_at": "2026-12-26 05:16 ET",
+"link": "https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors",
+"detected_at": "2026-12-27 04:39 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Houston, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "feed:simplify",
+"id": "fd:simplify:07c5dd9d-1409-49c4-b614-148b14b20a6f",
+"_ts": 1798364340
 }
 ]
