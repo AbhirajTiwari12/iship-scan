@@ -5923,7 +5923,7 @@
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 15,
 "ashby:ai-bio": 33,
-"ashby:apiphany": 23,
+"ashby:apiphany": 25,
 "ashby:bridger": 38,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 359,
 "ashby:context": 77,
@@ -5939,7 +5939,7 @@
 "greenhouse:60decibelsinc": 53,
 "greenhouse:abnormalsecurity": 93,
 "greenhouse:adelphirealworld": 27,
-"greenhouse:amca": 83,
+"greenhouse:amca": 85,
 "greenhouse:apolloio": 104,
 "greenhouse:auctane": 95,
 "greenhouse:breezecash": 36,
@@ -6282,7 +6282,6 @@
 "workday:kansashealthsystem|wd1|careers": 3,
 "workday:kbr|wd5|KBR_Careers": 6,
 "workday:kbr|wd5|kbr_careers": 6,
-"workday:kla|wd1|search": 6,
 "workday:kyndryl|wd5|KyndrylProfessionalCareers": 6,
 "workday:labcorp|wd1|external": 6,
 "workday:latticesemi|wd5|latticesemiconductorscareers": 9,
@@ -6297,7 +6296,6 @@
 "workday:medtronic|wd1|redeploymentmedtroniccareers": 6,
 "workday:mgmresorts|wd5|MGMCareers": 7,
 "workday:montrose|wd1|meg": 6,
-"workday:motorolasolutions|wd5|Careers": 6,
 "workday:mtb|wd5|Campus": 6,
 "workday:mymoose|wd1|careers": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
@@ -6316,7 +6314,6 @@
 "workday:rollsroyce|wd3|professional": 6,
 "workday:semtech|wd1|SemtechCareers": 6,
 "workday:smucker|wd5|US_External_Careers": 12,
-"workday:sonyglobal|wd1|Sony_Europe_Careers": 6,
 "workday:southernwater|wd3|SouthernWater": 1,
 "workday:spgi|wd5|SPGI_Careers": 6,
 "workday:spgi|wd5|spgi_internal": 6,
@@ -6337,23 +6334,24 @@
 "fails_v": 2,
 "last_digest": 1798340767,
 "last_run": {
-"boards": 840,
-"duration_s": 200.6,
+"boards": 4890,
+"duration_s": 499.4,
 "errors": {
-"0": 54,
-"429": 269
+"0": 42,
+"404": 2,
+"429": 1041
 },
 "excluded_citizen_only": 0,
-"failed": 323,
+"failed": 1085,
 "immediate": 0,
-"interns": 3078,
-"jobs": 54227,
+"interns": 7241,
+"jobs": 179865,
 "new_alerts": 0,
-"ok": 517,
-"ran_at": "2026-12-27 01:25 ET",
-"throttled": 323,
+"ok": 3805,
+"ran_at": "2026-12-27 01:48 ET",
+"throttled": 1083,
 "top_boards": 401,
-"top_ok": 350,
+"top_ok": 364,
 "tracked_intern_postings": 36823
 },
 "sigs": {
@@ -14577,5 +14575,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2342
+"sweep_n": 2344
 }
