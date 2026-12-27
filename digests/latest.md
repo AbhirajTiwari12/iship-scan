@@ -1,8 +1,16 @@
-# Internship digest — Sun Dec 27, 01:02 PM ET
+# Internship digest — Sun Dec 27, 02:31 PM ET
 
-**4 new** since the last digest · 11 more from the past 12h still worth applying to.
+**1 new** since the last digest · 15 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 3 new
+## Group 4 · Big-name non-tech companies with software teams — 1 new
+
+- **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/New-Albany-MS/Pharmacy-Pre-Grad-Intern---WM_R-2733503-2)  
+  New Albany, MS · posted 2026-12-27 13:45 ET (first seen) · G4 · General
+
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
 
 - **Tyler Technologies** — [DevOps Engineer Intern - Summer 2027](https://jobs.jobvite.com/tylertech/job/o5APAfwO)  
   Plano, TX · posted 2026-12-27 · C+ · SWE
@@ -10,22 +18,13 @@
   Orono, ME · posted 2026-12-27 · C+ · SWE
 - **Tyler Technologies** — [Software Development Intern - Summer 2027](https://jobs.jobvite.com/tylertech/job/oMAPAfwv)  
   Plano, TX · posted 2026-12-27 · C+ · SWE
-
-## Group 3 · Smaller / lesser-known companies — 1 new
-
-- **Clera** — [Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a)  
-  United States · posted 2026-12-27 12:14 ET · Hardware/Chips
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 1 · Prestigious / high-signal (B to C)
-
 - **AMETEK** — [Atlanta Engineering Intern GA 30339](https://jobs.ametek.com/job/Atlanta-Engineering-Intern-GA-30339/1435733800/?utm_source=zapply)  
   Atlanta, US · posted 2026-12-27 08:41 ET (first seen) · C · Other Eng
 
 ### Group 3 · Smaller / lesser-known companies
 
+- **Clera** — [Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a)  
+  United States · posted 2026-12-27 12:14 ET · Hardware/Chips
 - **ENGIE** — [Application Development Intern - Grid Scale Renewables GIS](https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors)  
   Houston, TX · posted 2026-12-26 05:16 ET · SWE
 - **ENGIE** — [AI Governance & Agent Development Intern](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors)  
