@@ -5945,7 +5945,7 @@
 "greenhouse:breezecash": 36,
 "greenhouse:coursera": 73,
 "greenhouse:cribl": 89,
-"greenhouse:defenseunicorns": 36,
+"greenhouse:defenseunicorns": 37,
 "greenhouse:drivewealth": 74,
 "greenhouse:goldenpetbrands": 17,
 "greenhouse:hankooktireamericacorp": 97,
@@ -6324,21 +6324,21 @@
 "boards": 845,
 "duration_s": 189.1,
 "errors": {
-"0": 289,
-"429": 70
+"0": 63,
+"429": 244
 },
 "excluded_citizen_only": 0,
-"failed": 359,
+"failed": 307,
 "immediate": 0,
-"interns": 1969,
-"jobs": 51295,
-"new_alerts": 0,
-"ok": 486,
-"ran_at": "2026-12-27 16:01 ET",
-"throttled": 359,
+"interns": 2999,
+"jobs": 54888,
+"new_alerts": 3,
+"ok": 538,
+"ran_at": "2026-12-27 16:19 ET",
+"throttled": 307,
 "top_boards": 403,
-"top_ok": 367,
-"tracked_intern_postings": 36857
+"top_ok": 358,
+"tracked_intern_postings": 36860
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11133,6 +11133,9 @@
 "mit lincoln laboratory|group program research resilience safety transportation": 1798281256,
 "mit lincoln laboratory|health human performance systems": 1798281256,
 "mit lincoln laboratory|multiple program research teams": 1798281256,
+"mitek|ai": 1798406381,
+"mitek|data scientist": 1798406381,
+"mitek|engineering software structure": 1798406381,
 "mitre|analytics data economic research": 1796075264,
 "mitre|communications engineering": 1798048080,
 "mitre|cyber engineer operations": 1796022707,
@@ -14576,5 +14579,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2403
+"sweep_n": 2404
 }
