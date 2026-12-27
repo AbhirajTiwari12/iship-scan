@@ -6244,7 +6244,6 @@
 "workday:boeing|wd1|EXTERNAL_CAREERS": 8,
 "workday:boeing|wd1|INTERN": 6,
 "workday:boeing|wd1|external_subsidiary": 6,
-"workday:cadence|wd1|Univ_Careers": 6,
 "workday:carmax|wd1|External": 6,
 "workday:cat|wd5|CaterpillarCareers": 17,
 "workday:cboe|wd1|External_Career_CBOE": 6,
@@ -6270,7 +6269,6 @@
 "workday:fox|wd1|Domestic": 6,
 "workday:gapinc|wd1|GAPINC": 9,
 "workday:gdit|wd5|external_career_site": 15,
-"workday:gehc|wd5|GEHC_ExternalSite": 6,
 "workday:geico|wd1|External": 6,
 "workday:gensler|wd1|genslercareers": 6,
 "workday:gen|wd1|careers": 40,
@@ -6281,7 +6279,6 @@
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
-"workday:hpe|wd5|jobsathpe": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
 "workday:huntelec|wd501|HuntElectric_Careers": 18,
 "workday:huron|wd1|huroncareers": 6,
@@ -6323,7 +6320,6 @@
 "workday:ngc|wd1|northrop_grumman_restricted_site": 75,
 "workday:northwesternmutual|wd5|corporate-careers": 6,
 "workday:oreillyauto|wd1|oreilly": 6,
-"workday:pae|wd1|amentum_careers": 6,
 "workday:paloaltonetworks|wd5|hidden-private-pawn-temp-gateway-147258369": 3,
 "workday:parsons|wd5|Search": 6,
 "workday:pitneybowes|wd1|pbcareers": 6,
@@ -6363,25 +6359,24 @@
 "fails_v": 2,
 "last_digest": 1798340767,
 "last_run": {
-"boards": 4651,
-"duration_s": 336.2,
+"boards": 809,
+"duration_s": 191.1,
 "errors": {
-"0": 28,
-"429": 827,
-"503": 3
+"0": 27,
+"429": 254
 },
 "excluded_citizen_only": 0,
-"failed": 858,
+"failed": 281,
 "immediate": 0,
-"interns": 7242,
-"jobs": 179892,
+"interns": 3157,
+"jobs": 54602,
 "new_alerts": 0,
-"ok": 3793,
-"ran_at": "2026-12-26 22:06 ET",
-"throttled": 858,
+"ok": 528,
+"ran_at": "2026-12-26 22:32 ET",
+"throttled": 281,
 "top_boards": 392,
-"top_ok": 360,
-"tracked_intern_postings": 36804
+"top_ok": 356,
+"tracked_intern_postings": 36811
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14600,5 +14595,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2329
+"sweep_n": 2330
 }
