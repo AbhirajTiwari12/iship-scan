@@ -5955,7 +5955,7 @@
 "greenhouse:omnicomhealth": 27,
 "greenhouse:qgenda": 77,
 "greenhouse:shein": 106,
-"greenhouse:speechmatics": 49,
+"greenhouse:speechmatics": 50,
 "greenhouse:udemy": 380,
 "greenhouse:unlimitedtechnology": 26,
 "greenhouse:xai": 395,
@@ -6322,22 +6322,22 @@
 "last_digest": 1798410780,
 "last_run": {
 "boards": 843,
-"duration_s": 178.7,
+"duration_s": 202.3,
 "errors": {
-"0": 55,
-"429": 264
+"0": 97,
+"429": 217
 },
 "excluded_citizen_only": 0,
-"failed": 319,
+"failed": 314,
 "immediate": 0,
-"interns": 2929,
-"jobs": 54283,
-"new_alerts": 6,
-"ok": 524,
-"ran_at": "2026-12-27 18:37 ET",
-"throttled": 319,
+"interns": 2976,
+"jobs": 53883,
+"new_alerts": 0,
+"ok": 529,
+"ran_at": "2026-12-27 18:48 ET",
+"throttled": 314,
 "top_boards": 403,
-"top_ok": 352,
+"top_ok": 355,
 "tracked_intern_postings": 36873
 },
 "sigs": {
@@ -14589,5 +14589,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2413
+"sweep_n": 2414
 }
