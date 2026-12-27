@@ -1,16 +1,30 @@
-# Internship digest — Sat Dec 26, 05:31 PM ET
+# Internship digest — Sat Dec 26, 07:32 PM ET
 
-**0 new** since the last digest · 186 more from the past 12h still worth applying to.
+**6 new** since the last digest · 102 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 1 · Prestigious / high-signal (B to C) — 1 new
+
+- **Applied Materials** — [2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Materials-Engineering-Co-op--Thin-Film----Doctorate--Gloucester--MA-_R2630285?utm_source=zapply)  
+  Gloucester,MA · posted 2026-12-26 18:01 ET (first seen) · B- · Other Eng · ❔ eligibility unverified
+
+## Group 3 · Smaller / lesser-known companies — 5 new
+
+- **ACS Technologies** — [Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3)  
+  Florence, SC | South Carolina | Greenville, SC · posted 2026-12-26 18:42 ET · SWE
+- **Advanced Assembly Products** — [AI & Automation Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812)  
+  Van Buren Twp, MI · posted 2026-12-26 18:10 ET · AI/ML
+- **Fishbeck** — [Data Science and AI/Machine Learning Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421)  
+  Grand Rapids, MI · posted 2026-12-26 18:08 ET · AI/ML
+- **Cuyahoga Community College** — [Computer Science Intern](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c)  
+  Parma, OH · posted 2026-12-26 18:52 ET · SWE · ❔ eligibility unverified
+- **Brewer Science** — [Electro-Mechanical Systems Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91)  
+  Strafford, MO · posted 2026-12-26 18:03 ET · EE/ECE
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
-- **JPL** — [Interactive / Web Development Intern](https://jpl.applytojob.com/apply/ytnDdZoKkO/Interactive-Web-Development-Intern-Summer-2027)  
-  Harrisburg, PA · posted 2026-12-26 06:25 ET · B · SWE · ✅ US Person (PR ok)
 - **STMicroelectronics** — [Embedded Software Development Intern - Audio DSP Platform, Embedded Software Design & Development](https://stmicroelectronics.eightfold.ai/careers/job/563637171891598)  
   Carmel, IN · posted 2026-12-26 11:16 ET · B- · Embedded/Firmware
 - **STMicroelectronics** — [ASIC Design Verification Intern - Mixed Verification Engineering](https://stmicroelectronics.eightfold.ai/careers/job/563637173661821)  
@@ -33,93 +47,21 @@ _No new postings since the last digest._
   North Reading, MA · posted 2026-12-26 10:22 ET · B- · AI/ML
 - **Teradyne** — [Test Engineer Co-op](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1454985300/?ats=successfactors)  
   North Reading, MA · posted 2026-12-26 10:21 ET · B- · Hardware/Chips
-- **Lam Research** — [Computational Software Engineering Intern](https://opportunities.lamresearch.com/job/Waltham-2027-Summer-Computational-Software-Engineering-Intern-PhD-MA-02451/1456206800/?ats=successfactors)  
-  Waltham, MA · posted 2026-12-26 05:36 ET · B- · SWE
-- **MACOM** — [Radio Frequency Product Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3759/application?c=macomtech)  
-  Morrisville, NC · posted 2026-12-26 06:22 ET · B- · Hardware/Chips · ❔ eligibility unverified
-- **MACOM** — [Hardware Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3787/application?c=macomtech)  
-  Newport Beach, CA · posted 2026-12-26 06:22 ET · B- · Hardware/Chips · ❔ eligibility unverified
-- **MACOM** — [Linear Photonics Software Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3963/application?c=macomtech)  
-  Hamilton Township, NJ · posted 2026-12-26 06:22 ET · B- · SWE · ❔ eligibility unverified
-- **MACOM** — [Semiconductor Process & Device Failure Analysis Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3780/application?c=macomtech)  
-  Durham, NC · posted 2026-12-26 06:22 ET · B- · Hardware/Chips · ❔ eligibility unverified
-- **MACOM** — [Signal Integrity Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3799/application?c=macomtech)  
-  Newport Beach, CA · posted 2026-12-26 06:22 ET · B- · Hardware/Chips · ❔ eligibility unverified
-- **MACOM** — [Microwave and RF IC Design Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3957/application?c=macomtech)  
-  Lowell, MA · posted 2026-12-26 06:22 ET · B- · Hardware/Chips · ❔ eligibility unverified
-- **MACOM** — [Digital Circuit Design Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3699/application?c=macomtech)  
-  Newport Beach, CA · posted 2026-12-26 06:22 ET · B- · Hardware/Chips · ❔ eligibility unverified
-- **MACOM** — [Big Data Factory Automation Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3731/application?c=macomtech)  
-  Durham, NC · posted 2026-12-26 06:22 ET · B- · SWE · ❔ eligibility unverified
-- **MACOM** — [RF Electrical Engineer Diode Product Engineering Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3680/application?c=macomtech)  
-  Lowell, MA · posted 2026-12-26 06:22 ET · B- · Hardware/Chips · ❔ eligibility unverified
-- **MACOM** — [Sales Opportunity Analytics Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3711/application?c=macomtech)  
-  Lowell, MA · posted 2026-12-26 06:22 ET · B- · SWE · ❔ eligibility unverified
-- **MACOM** — [Product Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3696/application?c=macomtech)  
-  Newport Beach, CA · posted 2026-12-26 06:22 ET · B- · Hardware/Chips · ❔ eligibility unverified
-- **MIT Lincoln Laboratory** — [Human Health and Performance Systems Co-op](https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-(January-August-2027)-Group-02-24-MA-02420/1441842300/?ats=successfactors)  
-  Lexington, MA · posted 2026-12-26 05:23 ET · B · Other Eng
-- **MACOM** — [Device Integration Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3735/application?c=macomtech)  
-  Lowell, MA · posted 2026-12-26 06:22 ET · B- · General · ❔ eligibility unverified
-- **MACOM** — [Acoustic Wave Device Modeling and Design Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3684/application?c=macomtech)  
-  Lowell, MA · posted 2026-12-26 06:22 ET · B- · General · ❔ eligibility unverified
-- **MACOM** — [IC Design Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3688/application?c=macomtech)  
-  Milpitas, CA · posted 2026-12-26 06:22 ET · B- · General · ❔ eligibility unverified
-- **MACOM** — [GaN Device Characterization & Modeling Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3695/application?c=macomtech)  
-  Lowell, MA · posted 2026-12-26 06:22 ET · B- · General · ❔ eligibility unverified
 - **PSEG** — [Summer 2027 IT Intern - EAPS Integration](https://www.dreamworkhq.com/job/6a91956c-1e11-4e65-a290-c4b5113dbad8?utm_source=github&utm_campaign=gh-tech-internships)  
   United States · posted 2026-12-25 21:37 ET · C · SWE · ✅ US Person (PR ok)
 - **PSEG** — [Summer 2027 IT Intern - Meter to Cash Team](https://www.dreamworkhq.com/job/802478b1-0681-449f-a4ec-1d6e33291801?utm_source=github&utm_campaign=gh-tech-internships)  
   United States · posted 2026-12-25 21:34 ET · C · SWE · ✅ US Person (PR ok)
-- **Fujitsu** — [Research Intern - AI Security](https://www.jobs.global.fujitsu.com/job/Pittsburgh,-Pennsylvania-Research-Intern,-AI-Security-FRA-PA/4404850/?ats=successfactors)  
-  United States · posted 2026-12-26 06:08 ET · C · AI/ML
-- **Landis+Gyr** — [General Engineering Lab and Test Engineer Co-op](https://careers.landisgyr.com/job/Lafayette-Co-op-General-Engineering-Lab-and-Test-Engineering-IN/1431112833/?ats=successfactors)  
-  Lafayette, IN · posted 2026-12-26 05:51 ET · C · Hardware/Chips
-- **Landis+Gyr** — [Software Engineering Intern - IoT & Device Data Analytics](https://careers.landisgyr.com/job/Alpharetta-Intern-Software-Engineering-IoT-&-Device-Data-Analytics-GA-30004/1467331833/?ats=successfactors)  
-  Alpharetta, GA · posted 2026-12-26 05:51 ET · C · Embedded/Firmware
-- **Landis+Gyr** — [Hardware Engineer Intern](https://careers.landisgyr.com/job/Pequot-Lakes-Intern-Hardware-Engineering-MN/1467334333/?ats=successfactors)  
-  Pequot Lakes, MN · posted 2026-12-26 05:51 ET · C · Hardware/Chips
-- **MACOM** — [Engineering Technician Co-op](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3924/application?c=macomtech)  
-  Lowell, MA · posted 2026-12-26 06:22 ET · B- · Other Eng · ❔ eligibility unverified
-- **MACOM** — [Device Integration Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3756/application?c=macomtech)  
-  Lowell, MA · posted 2026-12-26 06:22 ET · B- · Other Eng · ❔ eligibility unverified
-- **MACOM** — [Reliability Engineering Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3682/application?c=macomtech)  
-  Lowell, MA · posted 2026-12-26 06:22 ET · B- · Other Eng · ❔ eligibility unverified
-- **MACOM** — [Design Engineer Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3701/application?c=macomtech)  
-  Newport Beach, CA · posted 2026-12-26 06:22 ET · B- · Other Eng · ❔ eligibility unverified
-- **MACOM** — [Radio Frequency Product Engineering Intern](https://macomtech.csod.com/ux/ats/careersite/4/requisition/3683/application?c=macomtech)  
-  Lowell, MA · posted 2026-12-26 06:22 ET · B- · Other Eng · ❔ eligibility unverified
-
-### Group 0 · Reach (A+ to B+)
-
-- **Ayar Labs** — [Photonic Device Design Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b17fd72122cb)  
-  San Jose, CA · posted 2026-12-26 06:25 ET · B+ · Hardware/Chips
-- **Ayar Labs** — [Semiconductor Laser Modeling and Characterization Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b165bd2e12e1)  
-  San Jose, CA · posted 2026-12-26 06:25 ET · B+ · Hardware/Chips
-- **Ayar Labs** — [Optical Packaging Intern - Optical Validation & Statistical Analysis](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a78859fa1ccddd201a1d5f1ce793685)  
-  San Jose, CA · posted 2026-12-26 06:25 ET · B+ · Hardware/Chips
-- **Ayar Labs** — [Experimentalist Intern - Lasers and Opto-electronic System](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b16d4967169e)  
-  San Jose, CA · posted 2026-12-26 06:25 ET · B+ · EE/ECE
-- **Ayar Labs** — [Photonics Design Intern - Advanced Filter Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b174c1a41e2a)  
-  San Jose, CA · posted 2026-12-26 06:25 ET · B+ · General
-- **Ayar Labs** — [Photonics Design Intern - Multiphysics Design](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c66a3387ef016a468ba9d104e6&id=8a7887a8a18473d601a1b1789e972004)  
-  San Jose, CA · posted 2026-12-26 06:25 ET · B+ · General
-
-### Group 2 · C- tier (consulting, defense subs, IT services)
-
-- **Huntington Ingalls Industries** — [Software Engineer Intern](https://jobs.hii-tsd.com/job/Columbia,-MD-Software-Engineer-Intern-(Multiple-Levels)-30069-Mary/1425423000/?ats=successfactors)  
-  Columbia, MD · posted 2026-12-26 06:02 ET · C- · SWE · 📍VA/MD
+- **Kiewit** — [Electrical Design Intern - Kiewit Industrial & Water Engineering (Summer 2027)](https://www.dreamworkhq.com/job/eac9f195-904d-4517-a55d-170e43e8ff41?utm_source=github&utm_campaign=gh-tech-internships)  
+  location n/a · posted 2026-12-25 20:01 ET · C · EE/ECE
+- **Kiewit** — [Structural Design Intern - Kiewit Power Engineering (Summer 2027)](https://www.dreamworkhq.com/job/1c00c86a-3941-4cd5-9e44-bc3f2b308bbb?utm_source=github&utm_campaign=gh-tech-internships)  
+  location n/a · posted 2026-12-25 20:01 ET · C · Other Eng
+- **Kiewit** — [Civil Design Intern - Kiewit Power Engineering (Summer 2027)](https://www.dreamworkhq.com/job/292ce2ab-eed6-4072-8612-3ccb68d40706?utm_source=github&utm_campaign=gh-tech-internships)  
+  location n/a · posted 2026-12-25 20:00 ET · C · Other Eng
 
 ### Group 3 · Smaller / lesser-known companies
 
-- **Hubbell** — [Engineering Intern - AI Software](https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors)  
-  Herndon, VA · posted 2026-12-26 05:42 ET · AI/ML · 📍DC
-- **Constellis** — [AI Engineering Intern](https://myjobs.adp.com/constelliscareers/cx/job-details?reqId=5001225003506)  
-  Remote in USA | Herndon, VA · posted 2026-12-26 05:53 ET · AI/ML · 📍DC · ❔ eligibility unverified
 - **Fanniemae** — [Enterprise - Cybersecurity Program - Intern](https://www.dreamworkhq.com/job/fa5b6a96-03f9-4b83-9282-dac8cdf30cd2?utm_source=github&utm_campaign=gh-tech-internships)  
   Reston Town Center · posted 2026-12-25 21:38 ET · General · 📍DC
-- **Liebherr** — [Software Development Intern](https://careers.liebherr.com/job/Newport-News,-VA-Software-Development-Intern-Spring-2027-VA-23601/1456197633/?ats=successfactors)  
-  Newport News, VA · posted 2026-12-26 06:26 ET · SWE · 📍VA/MD
 - **Chartway Credit Union** — [Core Developer Intern - Core Developer](https://chartway.csod.com/ux/ats/careersite/8/requisition/2372/application?c=chartway)  
   Virginia Beach, VA · posted 2026-12-26 10:53 ET · SWE · 📍VA/MD · ❔ eligibility unverified
 - **Chartway Credit Union** — [Data Engineering Intern](https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway)  
@@ -162,36 +104,42 @@ _No new postings since the last digest._
   Brooklyn Park, MN · posted 2026-12-26 10:28 ET · SWE
 - **ENFOS** — [Software Engineer Intern (Summer 2027)](https://swejoblists.com/jobs/software-engineer-intern-summer-2027-enfos-54541?utm_source=github&utm_medium=readme&utm_campaign=internships)  
   Durham, NC · posted 2026-12-26 · SWE
-- **Palomar Products** — [Hardware Engineering Intern](https://palomarproducts.applytojob.com/apply/B9odFrLBen/Hardware-Engineering-Intern-Onsite)  
-  Rancho Santa Margarita, CA · posted 2026-12-26 06:35 ET · Hardware/Chips · ✅ US Person (PR ok)
-- **New York Power Authority** — [AI Engineer Intern](https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors)  
-  White Plains, NY · posted 2026-12-26 06:34 ET · AI/ML
-- **Capcom** — [Data Science & Business Analytics Intern](https://jobs.jobvite.com/capcomusa/job/o6MaBfwn?nl=1&nl=1&fr=false)  
-  SF · posted 2026-12-26 06:04 ET · AI/ML
-- **Teleflex** — [Software Engineer Intern](https://careers.teleflex.com/job/Morrisville-Software-Engineering-Intern-(Summer-2027)-NC-27560/1459727500/?ats=successfactors)  
-  Morrisville, NC · posted 2026-12-26 05:54 ET · SWE
-- **Hubbell** — [Finance – Pricing Data Analytics Intern](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Pricing-Data-Analytics-Intern-MO-63146/1427571200/?ats=successfactors)  
-  St. Louis, MO · posted 2026-12-26 05:42 ET · SWE
-- **Hubbell** — [Operations Intern - SAP Data Analytics](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Operations-SAP-Data-Analytics-MO-63146/1421642600/?ats=successfactors)  
-  St. Louis, MO · posted 2026-12-26 05:42 ET · SWE
-- **Hubbell** — [Finance Intern - Reporting & Automation](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Reporting-&-Automation-MO-63146/1431911200/?ats=successfactors)  
-  St. Louis, MO · posted 2026-12-26 05:42 ET · SWE
-- **Hubbell** — [Marketing Intern - Digital Analytics](https://careers.hubbell.com/job/Greenville-2027-Summer-Intern-Marketing-Digital-Analytics-SC-29615/1424513600/?ats=successfactors)  
-  Greenville, SC · posted 2026-12-26 05:42 ET · SWE
-- **Hubbell** — [Finance Intern - Analytics & Reporting](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Finance-Analytics-&-Reporting-MO-63146/1428998700/?ats=successfactors)  
-  St. Louis, MO · posted 2026-12-26 05:42 ET · SWE
-- **Hubbell** — [Engineering Intern - Software](https://careers.hubbell.com/job/St_-Louis-2027-Summer-Intern-Engineering-Software-MO-63146/1424513200/?ats=successfactors)  
-  St. Louis, MO · posted 2026-12-26 05:42 ET · SWE
-- **Chiesi** — [Data Science & Analytics Intern](https://careers.chiesi.com/job/Boston,-MA-Intern,-Data-Science-&-Analytics-Summer-2027-MA-02108/1379730757/?ats=successfactors)  
-  Boston, MA · posted 2026-12-26 05:39 ET · AI/ML
-- **Chiesi** — [AI Analyst Intern](https://careers.chiesi.com/job/Cary,-NC-Intern,-AI-Analyst-Summer-2027-NC/1380114157/?ats=successfactors)  
-  Cary, NC · posted 2026-12-26 05:39 ET · AI/ML
-- **Arrow Senior Living** — [Analytics Intern](https://jobs.jobvite.com/arrowseniorliving/job/ogK7Afwr?nl=1&nl=1&fr=false)  
-  St Charles, MO · posted 2026-12-26 05:36 ET · SWE
-- **TGS** — [Data Science Intern - R&T](https://careers.tgs.com/job/Houston-Data-Science-Intern-(R&T)-TX-77001/1376626855/?ats=successfactors)  
-  Houston, TX · posted 2026-12-26 05:30 ET · AI/ML
-- **EssilorLuxottica** — [Business Transformation & Analytics Intern](https://careers.essilorluxottica.com/job/Mason-EyeMed-Business-Transformation-&-Analytics-Summer-2027-Intern-OH-45040/1460337833/?ats=successfactors)  
-  Mason, OH · posted 2026-12-26 05:29 ET · SWE
+- **Cypherpunk** — [Software Engineering Intern](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5)  
+  New York City · posted 2026-12-26 15:00 ET · SWE · ❔ eligibility unverified
+- **Tenet Healthcare** — [Data Engineer Intern  – Summer 2027 – Onsite in Dallas, TX](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291)  
+  Dallas, TX, United States · posted 2026-12-26 15:00 ET · SWE · ❔ eligibility unverified
+- **TetraMem** — [Hardware Analog Intern](https://tetramem.clearcompany.com/careers/jobs/24e6e7ca-480f-1c3f-9155-9be186ad16d1/apply)  
+  San Jose, CA · posted 2026-12-26 11:14 ET · Hardware/Chips · ❔ eligibility unverified
+- **TetraMem** — [Digital Hardware Intern](https://tetramem.clearcompany.com/careers/jobs/6e0366f9-460f-0ce8-5e12-11e93d13b466/apply)  
+  San Jose, CA · posted 2026-12-26 11:14 ET · Hardware/Chips · ❔ eligibility unverified
+- **Americo Financial Life and Annuity** — [Software Development Intern](https://americo.clearcompany.com/careers/jobs/6f5dc318-050b-f2ae-129e-8cfcfe2cd202/apply)  
+  Kansas City, MO · posted 2026-12-26 11:03 ET · SWE · ❔ eligibility unverified
+- **NorthPoint Development** — [Software Engineer Intern](https://northpoint.clearcompany.com/careers/jobs/8b425b51-f476-aba3-c98b-5010c0a61973/apply)  
+  Kansas City, MO · posted 2026-12-26 11:01 ET · SWE · ❔ eligibility unverified
+- **Henkel** — [Business Analytics Intern](https://henkel.csod.com/ux/ats/careersite/1/requisition/90768/application?c=henkel)  
+  Culver City, CA · posted 2026-12-26 10:56 ET · SWE · ❔ eligibility unverified
+- **Henkel** — [Pricing and Analytics Intern](https://henkel.csod.com/ux/ats/careersite/1/requisition/87716/application?c=henkel)  
+  Rocky Hill, CT · posted 2026-12-26 10:56 ET · SWE · ❔ eligibility unverified
+- **Henkel** — [R&D Consumer Technology & Insights Intern - Summer 2027](https://henkel.csod.com/ux/ats/careersite/1/requisition/87484/application?c=henkel)  
+  Darien, CT · posted 2026-12-26 10:56 ET · SWE · ❔ eligibility unverified
+- **Linde** — [AI/Digital Intern](https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde)  
+  Tonawanda, NY · posted 2026-12-26 10:56 ET · AI/ML · ❔ eligibility unverified
+- **University of New Mexico** — [Student Technical Specialist Intern](https://unm.csod.com/ux/ats/careersite/18/requisition/38787/application?c=unm)  
+  Albuquerque, NM · posted 2026-12-26 10:49 ET · SWE · ❔ eligibility unverified
+- **MedPro Group** — [Application Developer Intern](https://medprou.csod.com/ux/ats/careersite/5/requisition/2184/application?c=medprou)  
+  Fort Wayne, IN · posted 2026-12-26 10:30 ET · SWE · ❔ eligibility unverified
+- **Barge Design Solutions** — [Digital Data and Analytics Intern](https://barge.csod.com/ux/ats/careersite/4/requisition/1698/application?c=barge)  
+  Nashville, TN · posted 2026-12-26 10:28 ET · SWE · ❔ eligibility unverified
+- **Electronic Theatre Controls (ETC)** — [Software Engineer Intern](https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply)  
+  Middleton, WI · posted 2026-12-26 10:20 ET · SWE · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Physical AI for Dexterous, Contact-Rich Humanoid Manipulation Intern](https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Multimodal Embodied AI Intern](https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Generative Modeling, Inference, and Uncertainty Quantification Intern](https://merl.clearcompany.com/careers/jobs/f33d6cb4-e076-84d2-b826-453ad708cbcd/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
+- **Mitsubishi Electric Research Laboratories** — [Robotic Manipulation and Control of Deformable Objects Intern](https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply)  
+  Cambridge, MA · posted 2026-12-26 10:17 ET · Embedded/Firmware · ❔ eligibility unverified
 
 ### Group 4 · Big-name non-tech companies with software teams
 
@@ -199,6 +147,4 @@ _No new postings since the last digest._
   IN-INDIANAPOLIS, 220 VIRGINIA AVE · posted 2026-12-26 09:01 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
 - **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Franklin-WI/Pharmacy-Pre-Grad-Intern---WM_R-2745156-2)  
   Franklin, WI · posted 2026-12-26 14:55 ET (first seen) · G4 · General
-- **Sephora** — [Ecommerce Engineer Intern](https://jobs.sephora.com/USA/job/San-Francisco-Intern,-eCommerce-Engineering-CA-USA_520580/1374302455/?ats=successfactors)  
-  SF · posted 2026-12-26 05:34 ET · G4 · Other Eng
 

@@ -5953,7 +5953,7 @@
 "greenhouse:layerzerolabs": 37,
 "greenhouse:lucidbots": 76,
 "greenhouse:omnicomhealth": 23,
-"greenhouse:qgenda": 74,
+"greenhouse:qgenda": 75,
 "greenhouse:shein": 102,
 "greenhouse:speechmatics": 47,
 "greenhouse:udemy": 367,
@@ -6220,10 +6220,10 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 70,
+"lever:3pillarglobal": 71,
 "lever:bumbleinc": 47,
 "lever:gravie": 74,
-"lever:zushealth": 54,
+"lever:zushealth": 55,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 46,
 "rippling:duku-ai": 72,
 "workable:coldquanta": 43,
@@ -6269,7 +6269,6 @@
 "workday:draftkings|wd1|Employee_Referral_Portal": 6,
 "workday:draper|wd5|Draper_Careers": 6,
 "workday:dtna|wd5|dtna_affiliate": 6,
-"workday:dtna|wd5|dtna_external": 6,
 "workday:ebay|wd5|apply": 6,
 "workday:ecolab|wd1|ecolab_external": 6,
 "workday:edwards|wd5|edwardscareers": 6,
@@ -6338,7 +6337,6 @@
 "workday:ngc|wd1|northrop_grumman_restricted_site": 75,
 "workday:northwesternmutual|wd5|corporate-careers": 6,
 "workday:nvidia|wd5|NVIDIAExternalCareerSite": 6,
-"workday:nvidia|wd5|nvidiaexternalcareersite": 6,
 "workday:oreillyauto|wd1|oreilly": 6,
 "workday:pae|wd1|amentum_careers": 6,
 "workday:paloaltonetworks|wd5|hidden-private-pawn-temp-gateway-147258369": 3,
@@ -6382,25 +6380,25 @@
 "workday:workday|wd5|Workday_Jobs": 6
 },
 "fails_v": 2,
-"last_digest": 1798324265,
+"last_digest": 1798331576,
 "last_run": {
 "boards": 791,
-"duration_s": 190.1,
+"duration_s": 189.7,
 "errors": {
-"0": 170,
-"429": 67
+"0": 20,
+"429": 241
 },
 "excluded_citizen_only": 0,
-"failed": 237,
+"failed": 261,
 "immediate": 0,
-"interns": 3215,
-"jobs": 54630,
+"interns": 3195,
+"jobs": 54670,
 "new_alerts": 0,
-"ok": 554,
-"ran_at": "2026-12-26 19:12 ET",
-"throttled": 237,
+"ok": 530,
+"ran_at": "2026-12-26 19:32 ET",
+"throttled": 261,
 "top_boards": 384,
-"top_ok": 366,
+"top_ok": 357,
 "tracked_intern_postings": 36784
 },
 "sigs": {
@@ -14611,5 +14609,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2316
+"sweep_n": 2317
 }
