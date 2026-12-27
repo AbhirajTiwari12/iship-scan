@@ -1,8 +1,15 @@
-# Internship digest — Sun Dec 27, 04:01 PM ET
+# Internship digest — Sun Dec 27, 05:33 PM ET
 
-**0 new** since the last digest · 16 more from the past 12h still worth applying to.
+**3 new** since the last digest · 15 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 3 · Smaller / lesser-known companies — 3 new
+
+- **MiTek** — [Data Scientist Intern](https://go.vansh.nyc/2bg)  
+  Earth City, MO · posted 2026-12-26 12:09 ET · AI/ML · ❔ eligibility unverified
+- **MiTek** — [AI Intern](https://go.vansh.nyc/2bh)  
+  Greenwood Village, CO · posted 2026-12-26 12:09 ET · AI/ML · ❔ eligibility unverified
+- **MiTek** — [Software Engineering Intern, Structure](https://go.vansh.nyc/2bi)  
+  Greenwood Village, CO · posted 2026-12-26 12:09 ET · SWE · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -39,8 +46,6 @@ _No new postings since the last digest._
 - **ENGIE** — [Performance Reporting Intern](https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355/?ats=successfactors)  
   Houston, TX · posted 2026-12-26 05:16 ET · General
 - **ENGIE** — [Data Transformation Intern](https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors)  
-  Houston, TX · posted 2026-12-26 05:16 ET · General
-- **ENGIE** — [GIS Intern - Grid Scale Renewables](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors)  
   Houston, TX · posted 2026-12-26 05:16 ET · General
 
 ### Group 4 · Big-name non-tech companies with software teams
