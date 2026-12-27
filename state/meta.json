@@ -5955,7 +5955,7 @@
 "greenhouse:omnicomhealth": 27,
 "greenhouse:qgenda": 77,
 "greenhouse:shein": 106,
-"greenhouse:speechmatics": 47,
+"greenhouse:speechmatics": 48,
 "greenhouse:udemy": 380,
 "greenhouse:unlimitedtechnology": 26,
 "greenhouse:xai": 395,
@@ -6321,24 +6321,25 @@
 "fails_v": 2,
 "last_digest": 1798410780,
 "last_run": {
-"boards": 4692,
-"duration_s": 352.5,
+"boards": 4887,
+"duration_s": 298.9,
 "errors": {
 "0": 33,
-"429": 852
+"404": 1,
+"429": 1012
 },
 "excluded_citizen_only": 0,
-"failed": 885,
+"failed": 1046,
 "immediate": 0,
-"interns": 7189,
-"jobs": 180161,
+"interns": 7260,
+"jobs": 181008,
 "new_alerts": 2,
-"ok": 3807,
-"ran_at": "2026-12-27 17:54 ET",
-"throttled": 885,
-"top_boards": 404,
+"ok": 3841,
+"ran_at": "2026-12-27 18:13 ET",
+"throttled": 1045,
+"top_boards": 403,
 "top_ok": 371,
-"tracked_intern_postings": 36862
+"tracked_intern_postings": 36866
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12079,7 +12080,9 @@
 "portland state university foundation|assistant data technology": 1796110275,
 "post|abap programming sap": 1796948018,
 "post|analytics applied": 1796859104,
+"powell|electrical engineering": 1798413180,
 "powell|engineering manufacturing": 1798412066,
+"powell|engineering mechanical": 1798413180,
 "powell|sourcing strategic": 1798412066,
 "ppg industries|data management master": 1796144102,
 "ppm|ppm": 1796070038,
@@ -14581,5 +14584,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2411
+"sweep_n": 2412
 }
