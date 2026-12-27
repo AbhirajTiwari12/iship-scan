@@ -70925,5 +70925,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:b1447d03-7248-46d8-9f14-3ce27ed6b2b3",
 "_ts": 1798328249
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "ACS Technologies",
+"posted_at": "2026-12-26 18:42 ET",
+"link": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3",
+"detected_at": "2026-12-26 19:05 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Florence, SC | South Carolina | Greenville, SC",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:simplify",
+"id": "fd:simplify:571e087e-716f-4487-bf9f-c09142157347",
+"_ts": 1798329926
+},
+{
+"role_title": "Computer Science Intern",
+"company": "Cuyahoga Community College",
+"posted_at": "2026-12-26 18:52 ET",
+"link": "https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c",
+"detected_at": "2026-12-26 19:05 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Parma, OH",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:3afb9160-cbc1-43f7-9a4c-8c7fa7c8c6ee",
+"_ts": 1798329926
 }
 ]
