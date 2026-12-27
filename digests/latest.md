@@ -1,11 +1,8 @@
-# Internship digest — Sun Dec 27, 02:31 PM ET
+# Internship digest — Sun Dec 27, 04:01 PM ET
 
-**1 new** since the last digest · 15 more from the past 12h still worth applying to.
+**0 new** since the last digest · 16 more from the past 12h still worth applying to.
 
-## Group 4 · Big-name non-tech companies with software teams — 1 new
-
-- **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/New-Albany-MS/Pharmacy-Pre-Grad-Intern---WM_R-2733503-2)  
-  New Albany, MS · posted 2026-12-27 13:45 ET (first seen) · G4 · General
+_No new postings since the last digest._
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -45,4 +42,9 @@
   Houston, TX · posted 2026-12-26 05:16 ET · General
 - **ENGIE** — [GIS Intern - Grid Scale Renewables](https://jobs.engie.com/job/HOUSTON-Intern-GIS-(Grid-Scale-Renewables)-TX-77056/1377256555/?ats=successfactors)  
   Houston, TX · posted 2026-12-26 05:16 ET · General
+
+### Group 4 · Big-name non-tech companies with software teams
+
+- **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/New-Albany-MS/Pharmacy-Pre-Grad-Intern---WM_R-2733503-2)  
+  New Albany, MS · posted 2026-12-27 13:45 ET (first seen) · G4 · General
 
