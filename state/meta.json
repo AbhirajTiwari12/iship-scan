@@ -5928,7 +5928,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 359,
 "ashby:context": 77,
 "ashby:corvus-robotics": 39,
-"ashby:cursor": 388,
+"ashby:cursor": 392,
 "ashby:dittoai": 40,
 "ashby:icon": 14,
 "ashby:lendable": 78,
@@ -6301,7 +6301,7 @@
 "workday:kyndryl|wd5|KyndrylProfessionalCareers": 6,
 "workday:labcorp|wd1|external": 6,
 "workday:latticesemi|wd5|latticesemiconductorscareers": 9,
-"workday:lendingclub|wd1|external": 42,
+"workday:lendingclub|wd1|external": 44,
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
@@ -6363,25 +6363,26 @@
 "fails_v": 2,
 "last_digest": 1798331576,
 "last_run": {
-"boards": 4848,
-"duration_s": 501.8,
+"boards": 804,
+"duration_s": 204.9,
 "errors": {
-"0": 25,
+"0": 11,
 "404": 1,
-"429": 1007
+"422": 1,
+"429": 226
 },
-"excluded_citizen_only": 0,
-"failed": 1033,
+"excluded_citizen_only": 1,
+"failed": 239,
 "immediate": 0,
-"interns": 7334,
-"jobs": 179977,
-"new_alerts": 3,
-"ok": 3815,
-"ran_at": "2026-12-26 21:29 ET",
-"throttled": 1032,
+"interns": 3183,
+"jobs": 55661,
+"new_alerts": 0,
+"ok": 565,
+"ran_at": "2026-12-26 21:50 ET",
+"throttled": 237,
 "top_boards": 391,
-"top_ok": 366,
-"tracked_intern_postings": 36803
+"top_ok": 375,
+"tracked_intern_postings": 36804
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7267,6 +7268,7 @@
 "badger meter|desk service": 1796166108,
 "bae systems|additive ii manufacturing onsite": 1796911847,
 "bae systems|austin engineering ii industrial tx": 1796882169,
+"bae systems|c4isr engineering onsite software": 1798339851,
 "bae systems|ca diego engineering iii quality san": 1796852924,
 "bae systems|engineering greenlawn iii manufacturing ny": 1796914244,
 "bae systems|engineering hardware iii onsite": 1798315349,
@@ -14599,5 +14601,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2326
+"sweep_n": 2327
 }
