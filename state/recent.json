@@ -70735,5 +70735,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:e1adf800-09cd-4234-9b9c-581a1c28057f",
 "_ts": 1798406381
+},
+{
+"role_title": "Strategic Sourcing Intern",
+"company": "Powell",
+"posted_at": "2026-12-27",
+"link": "https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8276",
+"detected_at": "2026-12-27 17:54 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Houston, TX, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:ekcf:CX_1:8276",
+"_ts": 1798412066
+},
+{
+"role_title": "Manufacturing Engineering Intern",
+"company": "Powell",
+"posted_at": "2026-12-27",
+"link": "https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8273",
+"detected_at": "2026-12-27 17:54 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Northlake, IL, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:ekcf:CX_1:8273",
+"_ts": 1798412066
 }
 ]

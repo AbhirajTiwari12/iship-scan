@@ -6321,24 +6321,24 @@
 "fails_v": 2,
 "last_digest": 1798410780,
 "last_run": {
-"boards": 848,
-"duration_s": 194.9,
+"boards": 4692,
+"duration_s": 352.5,
 "errors": {
-"0": 50,
-"429": 266
+"0": 33,
+"429": 852
 },
 "excluded_citizen_only": 0,
-"failed": 316,
+"failed": 885,
 "immediate": 0,
-"interns": 3021,
-"jobs": 54492,
-"new_alerts": 0,
-"ok": 532,
-"ran_at": "2026-12-27 17:50 ET",
-"throttled": 316,
+"interns": 7189,
+"jobs": 180161,
+"new_alerts": 2,
+"ok": 3807,
+"ran_at": "2026-12-27 17:54 ET",
+"throttled": 885,
 "top_boards": 404,
-"top_ok": 355,
-"tracked_intern_postings": 36860
+"top_ok": 371,
+"tracked_intern_postings": 36862
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12079,6 +12079,8 @@
 "portland state university foundation|assistant data technology": 1796110275,
 "post|abap programming sap": 1796948018,
 "post|analytics applied": 1796859104,
+"powell|engineering manufacturing": 1798412066,
+"powell|sourcing strategic": 1798412066,
 "ppg industries|data management master": 1796144102,
 "ppm|ppm": 1796070038,
 "pratt industries|automation digital systems": 1797529266,
@@ -14579,5 +14581,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2410
+"sweep_n": 2411
 }
