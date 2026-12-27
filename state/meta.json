@@ -6222,7 +6222,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 73,
 "lever:bumbleinc": 47,
-"lever:gravie": 75,
+"lever:gravie": 76,
 "lever:zushealth": 57,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 46,
 "rippling:duku-ai": 76,
@@ -6325,23 +6325,23 @@
 "last_digest": 1798340767,
 "last_run": {
 "boards": 839,
-"duration_s": 200.0,
+"duration_s": 213.1,
 "errors": {
-"0": 262,
-"429": 73
+"0": 47,
+"429": 256
 },
 "excluded_citizen_only": 0,
-"failed": 335,
+"failed": 303,
 "immediate": 0,
-"interns": 2023,
-"jobs": 51855,
-"new_alerts": 0,
-"ok": 504,
-"ran_at": "2026-12-27 05:18 ET",
-"throttled": 335,
+"interns": 3078,
+"jobs": 54828,
+"new_alerts": 3,
+"ok": 536,
+"ran_at": "2026-12-27 05:36 ET",
+"throttled": 303,
 "top_boards": 403,
-"top_ok": 369,
-"tracked_intern_postings": 36825
+"top_ok": 361,
+"tracked_intern_postings": 36828
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8697,6 +8697,9 @@
 "engelhart|gas na power research": 1798040203,
 "engelhart|gas power research": 1798056488,
 "engelhart|quantitative research": 1798042518,
+"engie|agent ai development governance": 1798367788,
+"engie|analytics performance": 1798367788,
+"engie|application integration": 1798367788,
 "engie|gis grid renewables scale": 1798364340,
 "engineering systems|visualization": 1797697773,
 "ensign bickford industries|analytics data": 1797074090,
@@ -14565,5 +14568,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2358
+"sweep_n": 2359
 }
