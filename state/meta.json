@@ -5929,7 +5929,7 @@
 "ashby:context": 77,
 "ashby:corvus-robotics": 39,
 "ashby:cursor": 394,
-"ashby:dittoai": 42,
+"ashby:dittoai": 43,
 "ashby:icon": 18,
 "ashby:lendable": 82,
 "ashby:limble": 98,
@@ -6323,25 +6323,24 @@
 "fails_v": 2,
 "last_digest": 1798394536,
 "last_run": {
-"boards": 4887,
-"duration_s": 559.9,
+"boards": 840,
+"duration_s": 206.1,
 "errors": {
-"0": 39,
-"404": 1,
-"429": 1028
+"0": 40,
+"429": 263
 },
 "excluded_citizen_only": 0,
-"failed": 1068,
+"failed": 303,
 "immediate": 0,
-"interns": 7299,
-"jobs": 179927,
-"new_alerts": 0,
-"ok": 3819,
-"ran_at": "2026-12-27 13:23 ET",
-"throttled": 1067,
+"interns": 3058,
+"jobs": 54858,
+"new_alerts": 1,
+"ok": 537,
+"ran_at": "2026-12-27 13:45 ET",
+"throttled": 303,
 "top_boards": 403,
-"top_ok": 369,
-"tracked_intern_postings": 36856
+"top_ok": 367,
+"tracked_intern_postings": 36857
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14290,7 +14289,7 @@
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1797896533,
 "walmart|grad optometrist pre wm": 1798127174,
-"walmart|grad pharmacy pre wm": 1798314930,
+"walmart|grad pharmacy pre wm": 1798397123,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
 "walt disney|audio design disney entertainment live systems": 1797437987,
@@ -14579,5 +14578,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2392
+"sweep_n": 2393
 }

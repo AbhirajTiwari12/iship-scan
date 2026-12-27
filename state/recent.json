@@ -70697,5 +70697,24 @@
 "source": "feed:speedyapply",
 "id": "fd:speedyapply:https://jobs.jobvite.com/tylertech/job/oMAPAfwv",
 "_ts": 1798394536
+},
+{
+"role_title": "Pharmacy Pre-Grad Intern - WM",
+"company": "Walmart",
+"posted_at": "2026-12-27 13:45 ET (first seen)",
+"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/New-Albany-MS/Pharmacy-Pre-Grad-Intern---WM_R-2733503-2",
+"detected_at": "2026-12-27 13:45 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "New Albany, MS",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:walmart:Non-WorkdayInternal:R-2733503",
+"_ts": 1798397123
 }
 ]
