@@ -1,24 +1,25 @@
-# Internship digest — Sat Dec 26, 07:32 PM ET
+# Internship digest — Sat Dec 26, 10:06 PM ET
 
-**6 new** since the last digest · 102 more from the past 12h still worth applying to.
+**8 new** since the last digest · 106 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 1 new
+## Group 3 · Smaller / lesser-known companies — 8 new
 
-- **Applied Materials** — [2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Materials-Engineering-Co-op--Thin-Film----Doctorate--Gloucester--MA-_R2630285?utm_source=zapply)  
-  Gloucester,MA · posted 2026-12-26 18:01 ET (first seen) · B- · Other Eng · ❔ eligibility unverified
-
-## Group 3 · Smaller / lesser-known companies — 5 new
-
-- **ACS Technologies** — [Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3)  
-  Florence, SC | South Carolina | Greenville, SC · posted 2026-12-26 18:42 ET · SWE
-- **Advanced Assembly Products** — [AI & Automation Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812)  
-  Van Buren Twp, MI · posted 2026-12-26 18:10 ET · AI/ML
-- **Fishbeck** — [Data Science and AI/Machine Learning Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421)  
-  Grand Rapids, MI · posted 2026-12-26 18:08 ET · AI/ML
-- **Cuyahoga Community College** — [Computer Science Intern](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c)  
-  Parma, OH · posted 2026-12-26 18:52 ET · SWE · ❔ eligibility unverified
-- **Brewer Science** — [Electro-Mechanical Systems Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91)  
-  Strafford, MO · posted 2026-12-26 18:03 ET · EE/ECE
+- **CLEAR** — [Brand Protection & Security Intelligence Intern](https://job-boards.greenhouse.io/clear/jobs/8506274)  
+  New York, New York, United States · posted 2026-12-26 21:18 ET · SWE
+- **CLEAR** — [Conversational AI & Member Experience Intern](https://job-boards.greenhouse.io/clear/jobs/8507036)  
+  New York, New York, United States · posted 2026-12-26 21:17 ET · AI/ML
+- **Data Device Corporation** — [Software Engineer Intern - Software](https://ddc.clearcompany.com/careers/jobs/2606ccbc-c0a9-ce82-412b-e04d093880a0/apply)  
+  Poway, CA · posted 2026-12-26 19:18 ET · SWE · ❔ eligibility unverified
+- **Kentucky Personnel Cabinet** — [Team Kentucky Internship Program - Health & Family Services, Office of Data Analytics](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82798/application?c=kypersonnelcabinet)  
+  Frankfort, KY · posted 2026-12-26 18:59 ET · SWE · ❔ eligibility unverified
+- **Kentucky Personnel Cabinet** — [Team Kentucky Internship Program - Public Protection, Office of Information Technology](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet)  
+  Frankfort, KY · posted 2026-12-26 18:59 ET · SWE · ❔ eligibility unverified
+- **Data Device Corporation** — [Electrical Engineer Intern](https://ddc.clearcompany.com/careers/jobs/9cc1f42f-941c-f2a1-20fd-3407864051a9/apply)  
+  Poway, CA · posted 2026-12-26 19:18 ET · EE/ECE · ❔ eligibility unverified
+- **CLEAR** — [Revenue Enablement Intern](https://job-boards.greenhouse.io/clear/jobs/8506270)  
+  New York, New York, United States · posted 2026-12-26 21:16 ET · General
+- **Kentucky Personnel Cabinet** — [Team Kentucky Internship - Transportation, Department of Highways](https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82785/application?c=kypersonnelcabinet)  
+  Frankfort, KY · posted 2026-12-26 19:00 ET · General · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -51,6 +52,8 @@
   United States · posted 2026-12-25 21:37 ET · C · SWE · ✅ US Person (PR ok)
 - **PSEG** — [Summer 2027 IT Intern - Meter to Cash Team](https://www.dreamworkhq.com/job/802478b1-0681-449f-a4ec-1d6e33291801?utm_source=github&utm_campaign=gh-tech-internships)  
   United States · posted 2026-12-25 21:34 ET · C · SWE · ✅ US Person (PR ok)
+- **Applied Materials** — [2027 Spring Materials Engineering Co-op (Modeling, Thin Film) - Doctorate (Gloucester, MA)](https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Spring-Materials-Engineering-Co-op--Thin-Film----Doctorate--Gloucester--MA-_R2630285?utm_source=zapply)  
+  Gloucester,MA · posted 2026-12-26 18:01 ET (first seen) · B- · Other Eng · ❔ eligibility unverified
 - **Kiewit** — [Electrical Design Intern - Kiewit Industrial & Water Engineering (Summer 2027)](https://www.dreamworkhq.com/job/eac9f195-904d-4517-a55d-170e43e8ff41?utm_source=github&utm_campaign=gh-tech-internships)  
   location n/a · posted 2026-12-25 20:01 ET · C · EE/ECE
 - **Kiewit** — [Structural Design Intern - Kiewit Power Engineering (Summer 2027)](https://www.dreamworkhq.com/job/1c00c86a-3941-4cd5-9e44-bc3f2b308bbb?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -66,6 +69,12 @@
   Virginia Beach, VA · posted 2026-12-26 10:53 ET · SWE · 📍VA/MD · ❔ eligibility unverified
 - **Chartway Credit Union** — [Data Engineering Intern](https://chartway.csod.com/ux/ats/careersite/8/requisition/2368/application?c=chartway)  
   Virginia Beach, VA · posted 2026-12-26 10:53 ET · Other Eng · 📍VA/MD · ❔ eligibility unverified
+- **ACS Technologies** — [Software Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882605a4a9832015a4dfb52683116&id=8a7882325a6efe9e015a7095cdf75ca3)  
+  Florence, SC | South Carolina | Greenville, SC · posted 2026-12-26 18:42 ET · SWE
+- **Advanced Assembly Products** — [AI & Automation Engineer Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d094b427e80194b8fbcc3700f9&id=8a78879e9fd3ba5c019fd7b302796812)  
+  Van Buren Twp, MI · posted 2026-12-26 18:10 ET · AI/ML
+- **Fishbeck** — [Data Science and AI/Machine Learning Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7882675847984a01586a96a318115f&id=8a7887a8a0abfc8001a0b5c434900421)  
+  Grand Rapids, MI · posted 2026-12-26 18:08 ET · AI/ML
 - **MonoSol** — [Application Development Intern](https://monosol.rec.pro.ukg.net/MON1507MOLC/JobBoard/6e10b0b1-af98-47be-b3b1-35217fd176e7/OpportunityDetail?opportunityId=a3dacd16-48b5-43f0-b3c3-657cc0fd449e)  
   Chicago, IL · posted 2026-12-26 14:45 ET · SWE
 - **Endeavour** — [2027 Summer BIM & VDC AI Automation Intern](https://job-boards.greenhouse.io/summer_intern_program/jobs/4505575009)  
@@ -102,8 +111,10 @@
   Brooklyn Park, MN · posted 2026-12-26 10:28 ET · SWE
 - **Design Ready Controls** — [Test and Automation Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c67036b68d0170796f73392245&id=8a78859fa2397f4601a28989b879380b)  
   Brooklyn Park, MN · posted 2026-12-26 10:28 ET · SWE
-- **ENFOS** — [Software Engineer Intern (Summer 2027)](https://swejoblists.com/jobs/software-engineer-intern-summer-2027-enfos-54541?utm_source=github&utm_medium=readme&utm_campaign=internships)  
-  Durham, NC · posted 2026-12-26 · SWE
+- **Cuyahoga Community College** — [Computer Science Intern](https://tri-c.csod.com/ux/ats/careersite/10/requisition/6488/application?c=tri-c)  
+  Parma, OH · posted 2026-12-26 18:52 ET · SWE · ❔ eligibility unverified
+- **Brewer Science** — [Electro-Mechanical Systems Intern](https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8acda110429450380142bb4441fe1efd&id=8a7887a8a1f5f44e01a20a292d4d3a91)  
+  Strafford, MO · posted 2026-12-26 18:03 ET · EE/ECE
 - **Cypherpunk** — [Software Engineering Intern](https://jobs.ashbyhq.com/cypherpunk/79b9582a-87bb-4540-86b9-06d2b4f30df5)  
   New York City · posted 2026-12-26 15:00 ET · SWE · ❔ eligibility unverified
 - **Tenet Healthcare** — [Data Engineer Intern  – Summer 2027 – Onsite in Dallas, TX](https://eodr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2603028291)  
@@ -132,19 +143,9 @@
   Nashville, TN · posted 2026-12-26 10:28 ET · SWE · ❔ eligibility unverified
 - **Electronic Theatre Controls (ETC)** — [Software Engineer Intern](https://etcconnect.clearcompany.com/careers/jobs/536234b0-0ab5-1521-21b7-1836e5ae3bd0/apply)  
   Middleton, WI · posted 2026-12-26 10:20 ET · SWE · ❔ eligibility unverified
-- **Mitsubishi Electric Research Laboratories** — [Physical AI for Dexterous, Contact-Rich Humanoid Manipulation Intern](https://merl.clearcompany.com/careers/jobs/3772111d-be87-1494-0baf-8035fef8d0f9/apply)  
-  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
-- **Mitsubishi Electric Research Laboratories** — [Multimodal Embodied AI Intern](https://merl.clearcompany.com/careers/jobs/4a823b25-a8e4-e763-b6c1-6d364b132f24/apply)  
-  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
-- **Mitsubishi Electric Research Laboratories** — [Generative Modeling, Inference, and Uncertainty Quantification Intern](https://merl.clearcompany.com/careers/jobs/f33d6cb4-e076-84d2-b826-453ad708cbcd/apply)  
-  Cambridge, MA · posted 2026-12-26 10:17 ET · AI/ML · ❔ eligibility unverified
-- **Mitsubishi Electric Research Laboratories** — [Robotic Manipulation and Control of Deformable Objects Intern](https://merl.clearcompany.com/careers/jobs/3a2b21a9-a921-0ff4-8473-3c4eac1615d4/apply)  
-  Cambridge, MA · posted 2026-12-26 10:17 ET · Embedded/Firmware · ❔ eligibility unverified
 
 ### Group 4 · Big-name non-tech companies with software teams
 
-- **Elevance Health** — [Summer 2027 Training Coordinator Intern](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/IN-INDIANAPOLIS-220-VIRGINIA-AVE/Summer-2027-Training-Coordinator-Intern_JR215977)  
-  IN-INDIANAPOLIS, 220 VIRGINIA AVE · posted 2026-12-26 09:01 ET (first seen) · G4 · AI/ML · ❔ eligibility unverified
 - **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Franklin-WI/Pharmacy-Pre-Grad-Intern---WM_R-2745156-2)  
   Franklin, WI · posted 2026-12-26 14:55 ET (first seen) · G4 · General
 
