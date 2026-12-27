@@ -5955,7 +5955,7 @@
 "greenhouse:omnicomhealth": 27,
 "greenhouse:qgenda": 77,
 "greenhouse:shein": 106,
-"greenhouse:speechmatics": 48,
+"greenhouse:speechmatics": 49,
 "greenhouse:udemy": 380,
 "greenhouse:unlimitedtechnology": 26,
 "greenhouse:xai": 395,
@@ -6322,23 +6322,23 @@
 "last_digest": 1798410780,
 "last_run": {
 "boards": 843,
-"duration_s": 203.5,
+"duration_s": 178.7,
 "errors": {
-"0": 44,
-"429": 251
+"0": 55,
+"429": 264
 },
 "excluded_citizen_only": 0,
-"failed": 295,
+"failed": 319,
 "immediate": 0,
-"interns": 3084,
-"jobs": 55104,
-"new_alerts": 0,
-"ok": 548,
-"ran_at": "2026-12-27 18:18 ET",
-"throttled": 295,
+"interns": 2929,
+"jobs": 54283,
+"new_alerts": 6,
+"ok": 524,
+"ran_at": "2026-12-27 18:37 ET",
+"throttled": 319,
 "top_boards": 403,
-"top_ok": 362,
-"tracked_intern_postings": 36866
+"top_ok": 352,
+"tracked_intern_postings": 36873
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7373,6 +7373,8 @@
 "becton dickinson|d r": 1796162605,
 "becton dickinson|electrical mechanical technician": 1796753374,
 "becton dickinson|global technician": 1797862154,
+"beech nut nutrition|analytics business category sales": 1798414630,
+"beech nut nutrition|engineering": 1798414630,
 "beli|data science": 1797239058,
 "beli|engineer software": 1797239058,
 "berkley|data science": 1796415094,
@@ -9340,6 +9342,8 @@
 "geosyntec consultants|civil engineer environmental": 1796044785,
 "geosyntec consultants|engineering geotechnical": 1796693761,
 "geosyntec consultants|resources water": 1796161077,
+"geronimo power|analysis meteorology performance": 1798414630,
+"geronimo power|gis": 1798414630,
 "gevernova|engineer ge gridos software test vernova": 1796960529,
 "gevernova|leadership management product program": 1797352762,
 "gh|ai software": 1798115534,
@@ -11740,6 +11744,7 @@
 "oceaneering|engineer software": 1798229272,
 "oceaneering|engineering software": 1796151086,
 "oceanfirst bank|data department engineering": 1798222517,
+"oceanfirst bank|data engineering": 1798414630,
 "oceanfirst bank|department information security": 1798222517,
 "oceanx|ai data": 1798061273,
 "oceanx|applications data ocean": 1798061273,
@@ -12026,6 +12031,7 @@
 "plexus|engineer software": 1798211246,
 "plexus|environmental health safety": 1796255536,
 "plexus|leadership operations": 1796255536,
+"plymouth rock assurance|data science": 1798414630,
 "plymouth rock|data science": 1798222517,
 "pma companies|cyber security": 1796586270,
 "pnc bank|analytics data modeling undergraduate": 1796867566,
@@ -14583,5 +14589,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2412
+"sweep_n": 2413
 }
