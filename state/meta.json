@@ -6281,7 +6281,7 @@
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 46,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 47,
 "workday:mastercard|wd1|Public_Posting_Site": 9,
 "workday:medtronic|wd1|MedtronicCareers": 6,
 "workday:medtronic|wd1|redeploymentmedtroniccareers": 6,
@@ -6321,27 +6321,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798372831,
+"last_digest": 1798378345,
 "last_run": {
-"boards": 840,
-"duration_s": 200.7,
+"boards": 4881,
+"duration_s": 528.0,
 "errors": {
-"0": 39,
-"403": 1,
-"429": 259
+"0": 29,
+"429": 1028
 },
 "excluded_citizen_only": 0,
-"failed": 299,
+"failed": 1057,
 "immediate": 0,
-"interns": 3063,
-"jobs": 54920,
+"interns": 7128,
+"jobs": 178718,
 "new_alerts": 0,
-"ok": 541,
-"ran_at": "2026-12-27 08:09 ET",
-"throttled": 298,
+"ok": 3824,
+"ran_at": "2026-12-27 08:32 ET",
+"throttled": 1057,
 "top_boards": 403,
-"top_ok": 368,
-"tracked_intern_postings": 36840
+"top_ok": 372,
+"tracked_intern_postings": 36844
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14574,5 +14573,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2370
+"sweep_n": 2372
 }
