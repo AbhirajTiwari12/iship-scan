@@ -5928,7 +5928,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 359,
 "ashby:context": 77,
 "ashby:corvus-robotics": 39,
-"ashby:cursor": 392,
+"ashby:cursor": 394,
 "ashby:dittoai": 40,
 "ashby:icon": 14,
 "ashby:lendable": 78,
@@ -6363,25 +6363,24 @@
 "fails_v": 2,
 "last_digest": 1798331576,
 "last_run": {
-"boards": 804,
-"duration_s": 204.9,
+"boards": 4848,
+"duration_s": 488.9,
 "errors": {
-"0": 11,
+"0": 9,
 "404": 1,
-"422": 1,
-"429": 226
+"429": 988
 },
-"excluded_citizen_only": 1,
-"failed": 239,
+"excluded_citizen_only": 0,
+"failed": 998,
 "immediate": 0,
-"interns": 3183,
-"jobs": 55661,
+"interns": 7220,
+"jobs": 180322,
 "new_alerts": 0,
-"ok": 565,
-"ran_at": "2026-12-26 21:50 ET",
-"throttled": 237,
+"ok": 3850,
+"ran_at": "2026-12-26 21:57 ET",
+"throttled": 997,
 "top_boards": 391,
-"top_ok": 375,
+"top_ok": 386,
 "tracked_intern_postings": 36804
 },
 "sigs": {
@@ -14601,5 +14600,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2327
+"sweep_n": 2328
 }
