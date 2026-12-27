@@ -5936,9 +5936,9 @@
 "ashby:oligo": 43,
 "ashby:parabola-io": 74,
 "ashby:the-robotics-company": 101,
-"greenhouse:60decibelsinc": 50,
+"greenhouse:60decibelsinc": 51,
 "greenhouse:abnormalsecurity": 93,
-"greenhouse:adelphirealworld": 24,
+"greenhouse:adelphirealworld": 25,
 "greenhouse:amca": 82,
 "greenhouse:apolloio": 104,
 "greenhouse:auctane": 95,
@@ -6244,7 +6244,6 @@
 "workday:carmax|wd1|External": 6,
 "workday:cat|wd5|CaterpillarCareers": 17,
 "workday:cboe|wd1|External_Career_CBOE": 6,
-"workday:cdw|wd5|careers": 6,
 "workday:circlek|wd3|circlekstorejobs": 6,
 "workday:cognex|wd1|External_Career_Site": 11,
 "workday:conocophillips|wd1|External": 6,
@@ -6281,8 +6280,6 @@
 "workday:huron|wd1|huroncareers": 6,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
-"workday:intel|wd1|External": 6,
-"workday:intuitive|wd1|irtc_careers": 6,
 "workday:itw|wd5|external": 6,
 "workday:jci|wd5|JCI_Confidential": 6,
 "workday:kansashealthsystem|wd1|careers": 3,
@@ -6322,7 +6319,6 @@
 "workday:rollsroyce|wd3|professional": 6,
 "workday:semtech|wd1|SemtechCareers": 6,
 "workday:smucker|wd5|US_External_Careers": 12,
-"workday:snc|wd1|snc_external_career_site": 6,
 "workday:sonyglobal|wd1|Sony_Europe_Careers": 6,
 "workday:southernwater|wd3|SouthernWater": 1,
 "workday:spgi|wd5|SPGI_Careers": 6,
@@ -6345,25 +6341,24 @@
 "fails_v": 2,
 "last_digest": 1798340767,
 "last_run": {
-"boards": 4878,
-"duration_s": 673.9,
+"boards": 831,
+"duration_s": 196.3,
 "errors": {
-"0": 1094,
-"404": 1,
-"429": 377
+"0": 39,
+"429": 230
 },
-"excluded_citizen_only": 0,
-"failed": 1472,
+"excluded_citizen_only": 1,
+"failed": 269,
 "immediate": 0,
-"interns": 6806,
-"jobs": 163663,
+"interns": 3221,
+"jobs": 55656,
 "new_alerts": 0,
-"ok": 3406,
-"ran_at": "2026-12-27 00:20 ET",
-"throttled": 1471,
+"ok": 562,
+"ran_at": "2026-12-27 00:47 ET",
+"throttled": 269,
 "top_boards": 397,
-"top_ok": 347,
-"tracked_intern_postings": 36819
+"top_ok": 373,
+"tracked_intern_postings": 36823
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13089,7 +13084,7 @@
 "siemens|engineer engineering product software": 1798214837,
 "siemens|learning machine physics research scientific simulation": 1798232776,
 "siemens|learning machine power research systems": 1798218382,
-"sierra nevada|ai": 1797995519,
+"sierra nevada|ai": 1798350445,
 "sierra nevada|electrical engineering": 1796079268,
 "sierra space|ai analytics infrastructure it": 1796319013,
 "sierra space|cybersecurity": 1796319013,
@@ -14586,5 +14581,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2338
+"sweep_n": 2339
 }
