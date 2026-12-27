@@ -6322,22 +6322,22 @@
 "last_digest": 1798405267,
 "last_run": {
 "boards": 845,
-"duration_s": 189.1,
+"duration_s": 194.0,
 "errors": {
-"0": 63,
-"429": 244
+"0": 54,
+"429": 258
 },
 "excluded_citizen_only": 0,
-"failed": 307,
+"failed": 312,
 "immediate": 0,
-"interns": 2999,
-"jobs": 54888,
-"new_alerts": 3,
-"ok": 538,
-"ran_at": "2026-12-27 16:19 ET",
-"throttled": 307,
+"interns": 3033,
+"jobs": 54642,
+"new_alerts": 0,
+"ok": 533,
+"ran_at": "2026-12-27 16:22 ET",
+"throttled": 312,
 "top_boards": 403,
-"top_ok": 358,
+"top_ok": 354,
 "tracked_intern_postings": 36860
 },
 "sigs": {
