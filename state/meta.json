@@ -5942,9 +5942,9 @@
 "greenhouse:amca": 82,
 "greenhouse:apolloio": 104,
 "greenhouse:auctane": 95,
-"greenhouse:breezecash": 32,
+"greenhouse:breezecash": 33,
 "greenhouse:coursera": 60,
-"greenhouse:cribl": 85,
+"greenhouse:cribl": 86,
 "greenhouse:defenseunicorns": 36,
 "greenhouse:drivewealth": 70,
 "greenhouse:goldenpetbrands": 13,
@@ -5956,7 +5956,7 @@
 "greenhouse:qgenda": 77,
 "greenhouse:shein": 102,
 "greenhouse:speechmatics": 47,
-"greenhouse:udemy": 367,
+"greenhouse:udemy": 368,
 "greenhouse:unlimitedtechnology": 22,
 "greenhouse:xai": 382,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6338,7 +6338,6 @@
 "workday:spgi|wd5|spgi_internal": 6,
 "workday:ssctech|wd1|ssctechnologies": 6,
 "workday:statestreet|wd1|Global": 6,
-"workday:thales|wd3|Careers": 6,
 "workday:thomsonreuters|wd5|External_Career_Site": 6,
 "workday:thoughtspot|wd5|careers": 3,
 "workday:trellix|wd1|EnterpriseCareers": 6,
@@ -6348,7 +6347,6 @@
 "workday:ukgrantt|wd3|careersgrantthornton": 6,
 "workday:umd|wd1|UMCP": 3,
 "workday:unilever|wd3|Unilever_Early_Careers": 6,
-"workday:unilever|wd3|Unilever_Experienced_Professionals": 6,
 "workday:unisys|wd5|External": 6,
 "workday:vfc|wd5|vfc_careers": 6,
 "workday:vhr-otsuka|wd1|RecorExternal": 6,
@@ -6357,25 +6355,25 @@
 "fails_v": 2,
 "last_digest": 1798340767,
 "last_run": {
-"boards": 4848,
-"duration_s": 501.1,
+"boards": 4670,
+"duration_s": 352.7,
 "errors": {
-"0": 12,
-"429": 1003,
-"503": 1
+"0": 24,
+"404": 3,
+"429": 829
 },
-"excluded_citizen_only": 0,
-"failed": 1016,
+"excluded_citizen_only": 1,
+"failed": 856,
 "immediate": 0,
-"interns": 7329,
-"jobs": 180061,
+"interns": 7391,
+"jobs": 180614,
 "new_alerts": 0,
-"ok": 3832,
-"ran_at": "2026-12-26 22:55 ET",
-"throttled": 1016,
-"top_boards": 392,
-"top_ok": 377,
-"tracked_intern_postings": 36812
+"ok": 3814,
+"ran_at": "2026-12-26 23:03 ET",
+"throttled": 853,
+"top_boards": 394,
+"top_ok": 369,
+"tracked_intern_postings": 36813
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7263,6 +7261,7 @@
 "bae systems|austin engineering ii industrial tx": 1796882169,
 "bae systems|c4isr engineering onsite software": 1798339851,
 "bae systems|ca diego engineering iii quality san": 1796852924,
+"bae systems|electronic finance hybrid iii systems": 1798344239,
 "bae systems|engineering greenlawn iii manufacturing ny": 1796914244,
 "bae systems|engineering hardware iii onsite": 1798315349,
 "bae systems|engineering ii manufacturing": 1796274326,
@@ -14594,5 +14593,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2332
+"sweep_n": 2333
 }
