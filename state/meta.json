@@ -5929,7 +5929,7 @@
 "ashby:context": 77,
 "ashby:corvus-robotics": 39,
 "ashby:cursor": 394,
-"ashby:dittoai": 40,
+"ashby:dittoai": 41,
 "ashby:icon": 18,
 "ashby:lendable": 82,
 "ashby:limble": 98,
@@ -6321,28 +6321,27 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798389260,
+"last_digest": 1798394536,
 "last_run": {
-"boards": 842,
-"duration_s": 205.7,
+"boards": 4690,
+"duration_s": 436.2,
 "errors": {
-"0": 256,
-"302": 1,
-"403": 1,
-"429": 72
+"0": 37,
+"404": 1,
+"429": 835
 },
 "excluded_citizen_only": 0,
-"failed": 330,
-"immediate": 0,
-"interns": 2108,
-"jobs": 52046,
-"new_alerts": 0,
-"ok": 512,
-"ran_at": "2026-12-27 12:58 ET",
-"throttled": 328,
+"failed": 873,
+"immediate": 3,
+"interns": 7185,
+"jobs": 180498,
+"new_alerts": 3,
+"ok": 3817,
+"ran_at": "2026-12-27 13:02 ET",
+"throttled": 872,
 "top_boards": 403,
-"top_ok": 374,
-"tracked_intern_postings": 36851
+"top_ok": 369,
+"tracked_intern_postings": 36856
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13968,6 +13967,9 @@
 "twin labs|core engineer platform research": 1796256397,
 "twitch interactive|engineering software": 1796370136,
 "two six technologies|research": 1797269604,
+"tyler technologies|development program round software umaine year": 1798394536,
+"tyler technologies|development software": 1798394536,
+"tyler technologies|devops engineer": 1798394536,
 "tyson foods|1st bow broken maintenance ok shift": 1796935278,
 "tyson foods|1st clarksville maintenance mg01 plant shift": 1796653709,
 "tyson foods|ar cobb microbiology round siloam springs year": 1797347163,
@@ -14577,5 +14579,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2390
+"sweep_n": 2391
 }

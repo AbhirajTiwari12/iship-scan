@@ -1,8 +1,20 @@
-# Internship digest — Sun Dec 27, 11:34 AM ET
+# Internship digest — Sun Dec 27, 01:02 PM ET
 
-**0 new** since the last digest · 11 more from the past 12h still worth applying to.
+**4 new** since the last digest · 11 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 1 · Prestigious / high-signal (B to C) — 3 new
+
+- **Tyler Technologies** — [DevOps Engineer Intern - Summer 2027](https://jobs.jobvite.com/tylertech/job/o5APAfwO)  
+  Plano, TX · posted 2026-12-27 · C+ · SWE
+- **Tyler Technologies** — [Software Development Intern - Year-Round - UMaine Internship Program](https://jobs.jobvite.com/tylertech/job/ouQXAfwB)  
+  Orono, ME · posted 2026-12-27 · C+ · SWE
+- **Tyler Technologies** — [Software Development Intern - Summer 2027](https://jobs.jobvite.com/tylertech/job/oMAPAfwv)  
+  Plano, TX · posted 2026-12-27 · C+ · SWE
+
+## Group 3 · Smaller / lesser-known companies — 1 new
+
+- **Clera** — [Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a)  
+  United States · posted 2026-12-27 12:14 ET · Hardware/Chips
 
 ---
 ## Still fresh (detected in the last 12 hours)
