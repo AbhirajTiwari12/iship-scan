@@ -5930,7 +5930,7 @@
 "ashby:corvus-robotics": 43,
 "ashby:cursor": 407,
 "ashby:dittoai": 44,
-"ashby:icon": 18,
+"ashby:icon": 20,
 "ashby:lendable": 82,
 "ashby:limble": 103,
 "ashby:oligo": 47,
@@ -5941,7 +5941,7 @@
 "greenhouse:adelphirealworld": 31,
 "greenhouse:amca": 90,
 "greenhouse:apolloio": 108,
-"greenhouse:auctane": 99,
+"greenhouse:auctane": 101,
 "greenhouse:breezecash": 41,
 "greenhouse:coursera": 73,
 "greenhouse:cribl": 94,
@@ -6264,7 +6264,6 @@
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
 "workday:huntelec|wd501|HuntElectric_Careers": 20,
-"workday:huron|wd1|huroncareers": 6,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6318,25 +6317,25 @@
 "fails_v": 2,
 "last_digest": 1798426812,
 "last_run": {
-"boards": 4906,
-"duration_s": 501.8,
+"boards": 4903,
+"duration_s": 541.6,
 "errors": {
-"0": 31,
+"0": 27,
 "404": 2,
-"429": 1002
+"429": 1049
 },
 "excluded_citizen_only": 0,
-"failed": 1035,
+"failed": 1078,
 "immediate": 0,
-"interns": 7331,
-"jobs": 181621,
-"new_alerts": 1,
-"ok": 3871,
-"ran_at": "2026-12-28 01:55 ET",
-"throttled": 1033,
+"interns": 7148,
+"jobs": 179563,
+"new_alerts": 2,
+"ok": 3825,
+"ran_at": "2026-12-28 02:25 ET",
+"throttled": 1076,
 "top_boards": 403,
-"top_ok": 375,
-"tracked_intern_postings": 36950
+"top_ok": 385,
+"tracked_intern_postings": 36957
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12468,6 +12467,7 @@
 "robert bosch venture capital|assistant hrbp": 1796696603,
 "robert bosch venture capital|assurance quality supplier": 1798103984,
 "robert bosch venture capital|at belgium bosch brussels opportunities": 1797243884,
+"robert bosch venture capital|balikpapan workshop": 1798442703,
 "robert bosch venture capital|bosch bqms hcp quality": 1797407696,
 "robert bosch venture capital|bosch calibration hcp project": 1797389345,
 "robert bosch venture capital|bosch connected design ebike mandatory products prototyping systems ui ux": 1796133823,
@@ -12909,6 +12909,7 @@
 "saputo|maintenance reliability": 1796654248,
 "sargent and lundy|cad drafter nuclear": 1796075264,
 "sargent and lundy|controls engineering instrumentation nuclear": 1796048238,
+"sargent and lundy|cyber security": 1798442703,
 "sargent and lundy|design energy group industrial mechanical": 1796739936,
 "sargent and lundy|distribution engineer grid transmission": 1797456587,
 "sargent and lundy|electrical engineering nuclear": 1796048238,
@@ -14602,5 +14603,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2444
+"sweep_n": 2446
 }
