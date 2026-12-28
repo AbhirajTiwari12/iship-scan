@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798497040,
 "last_run": {
-"boards": 4781,
-"duration_s": 354.2,
+"boards": 861,
+"duration_s": 179.0,
 "errors": {
-"0": 54,
-"429": 897
+"0": 50,
+"429": 262
 },
 "excluded_citizen_only": 0,
-"failed": 951,
+"failed": 312,
 "immediate": 0,
-"interns": 7246,
-"jobs": 180373,
-"new_alerts": 2,
-"ok": 3830,
-"ran_at": "2026-12-28 17:43 ET",
-"throttled": 951,
+"interns": 3023,
+"jobs": 55118,
+"new_alerts": 1,
+"ok": 549,
+"ran_at": "2026-12-28 17:58 ET",
+"throttled": 312,
 "top_boards": 404,
-"top_ok": 348,
-"tracked_intern_postings": 37649
+"top_ok": 360,
+"tracked_intern_postings": 37653
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13419,7 +13419,7 @@
 "smithgroup|branded experience": 1798136142,
 "smiths detection|customer engineer pt reliability": 1798494284,
 "smiths detection|programming": 1796659408,
-"smiths|customer engineer pt reliability": 1796271315,
+"smiths|customer engineer pt reliability": 1798498716,
 "smrt|architectural paid student": 1796305108,
 "sms|developer software": 1798231167,
 "sms|engineering": 1798231167,
