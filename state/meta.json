@@ -5921,7 +5921,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 17,
+"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 18,
 "ashby:ai-bio": 37,
 "ashby:apiphany": 26,
 "ashby:bridger": 42,
@@ -5935,12 +5935,12 @@
 "ashby:limble": 103,
 "ashby:oligo": 47,
 "ashby:parabola-io": 78,
-"ashby:the-robotics-company": 103,
+"ashby:the-robotics-company": 104,
 "greenhouse:60decibelsinc": 53,
 "greenhouse:abnormalsecurity": 97,
 "greenhouse:adelphirealworld": 27,
 "greenhouse:amca": 86,
-"greenhouse:apolloio": 106,
+"greenhouse:apolloio": 107,
 "greenhouse:auctane": 99,
 "greenhouse:breezecash": 36,
 "greenhouse:coursera": 73,
@@ -6320,25 +6320,24 @@
 "fails_v": 2,
 "last_digest": 1798417910,
 "last_run": {
-"boards": 4698,
-"duration_s": 352.3,
+"boards": 4893,
+"duration_s": 525.8,
 "errors": {
-"0": 55,
-"403": 1,
+"0": 48,
 "404": 3,
-"429": 860
+"429": 1060
 },
 "excluded_citizen_only": 0,
-"failed": 919,
+"failed": 1111,
 "immediate": 0,
-"interns": 7115,
-"jobs": 179613,
-"new_alerts": 1,
-"ok": 3779,
-"ran_at": "2026-12-27 20:18 ET",
-"throttled": 915,
+"interns": 7233,
+"jobs": 179784,
+"new_alerts": 0,
+"ok": 3782,
+"ran_at": "2026-12-27 20:37 ET",
+"throttled": 1108,
 "top_boards": 404,
-"top_ok": 353,
+"top_ok": 358,
 "tracked_intern_postings": 36890
 },
 "sigs": {
@@ -14602,5 +14601,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2421
+"sweep_n": 2422
 }
