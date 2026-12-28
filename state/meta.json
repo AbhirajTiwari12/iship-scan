@@ -5925,14 +5925,14 @@
 "ashby:ai-bio": 41,
 "ashby:apiphany": 30,
 "ashby:bridger": 47,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 383,
-"ashby:context": 85,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 384,
+"ashby:context": 86,
 "ashby:corvus-robotics": 43,
 "ashby:cursor": 407,
 "ashby:dittoai": 48,
 "ashby:icon": 22,
 "ashby:lendable": 86,
-"ashby:limble": 106,
+"ashby:limble": 107,
 "ashby:oligo": 51,
 "ashby:parabola-io": 83,
 "ashby:the-robotics-company": 105,
@@ -6314,25 +6314,25 @@
 "fails_v": 2,
 "last_digest": 1798486300,
 "last_run": {
-"boards": 4903,
-"duration_s": 566.6,
+"boards": 4706,
+"duration_s": 310.3,
 "errors": {
-"0": 44,
+"0": 66,
 "404": 3,
-"429": 1084
+"429": 865
 },
 "excluded_citizen_only": 0,
-"failed": 1131,
-"immediate": 0,
-"interns": 6871,
-"jobs": 177139,
-"new_alerts": 1,
+"failed": 934,
+"immediate": 1,
+"interns": 6970,
+"jobs": 178529,
+"new_alerts": 3,
 "ok": 3772,
-"ran_at": "2026-12-28 14:38 ET",
-"throttled": 1128,
+"ran_at": "2026-12-28 14:48 ET",
+"throttled": 931,
 "top_boards": 403,
-"top_ok": 362,
-"tracked_intern_postings": 37212
+"top_ok": 340,
+"tracked_intern_postings": 37226
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9647,6 +9647,7 @@
 "houston engineering|it support": 1796305108,
 "howmet aerospace|automation engineering program": 1796333162,
 "howmet aerospace|continuous improvement": 1797894291,
+"howmet aerospace|controls electrical engineer mi whitehall": 1798487292,
 "howmet aerospace|design engineering": 1798050263,
 "howmet aerospace|engineer": 1797437987,
 "howmet aerospace|engineer facilities": 1797894291,
@@ -10009,6 +10010,7 @@
 "intuitive surgical|computer engineering vision": 1796693761,
 "intuitive surgical|embedded engineer software": 1796178661,
 "intuitive surgical|embedded engineering software": 1796170330,
+"intuitive surgical|engineer learning reinforcement": 1798487292,
 "intuitive surgical|engineer manufacturing software": 1797388362,
 "intuitive surgical|engineer software": 1796178661,
 "intuitive surgical|engineering foundation intuitive mechanical": 1796753169,
@@ -10107,6 +10109,7 @@
 "jabil|engineering systems": 1796165928,
 "jabil|environmental health safety": 1797583169,
 "jabil|hris": 1796400105,
+"jackson laboratory|administrator program student": 1798487292,
 "jackson laboratory|neu platforms software student": 1797347869,
 "jacobs pillow dance festival|editing photography": 1798136142,
 "jain|commodities extern quantitative research": 1797550615,
@@ -14657,5 +14660,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2496
+"sweep_n": 2497
 }
