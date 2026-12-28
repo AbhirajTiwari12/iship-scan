@@ -1,24 +1,5 @@
 [
 {
-"role_title": "2027 Software Engineer Intern - Baltimore MD",
-"company": "Northrop Grumman",
-"posted_at": "2026-12-14",
-"link": "https://ngc.wd1.myworkdayjobs.com/northrop_grumman_external_site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Software-Engineer-Intern---Baltimore-MD_R10264008",
-"detected_at": "2026-12-14 11:35 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "SWE",
-"location": "Linthicum, MD",
-"dc_area": "DC",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 94,
-"source": "feed:applyguy",
-"id": "fd:applyguy:8e31a76b-b149-40b6-85e6-db0a7d53a31f",
-"_ts": 1797266138
-},
-{
 "role_title": "Firmware Development Undergraduate Engineer",
 "company": "Intel",
 "posted_at": "2026-12-14 11:39 ET (first seen)",
@@ -69405,5 +69386,43 @@
 "source": "workday",
 "id": "wd:gehc:GEHC_ExternalSite:R4050968",
 "_ts": 1798475571
+},
+{
+"role_title": "Workforce Analytics Intern",
+"company": "CareSource",
+"posted_at": "2026-12-27 19:00 ET",
+"link": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Dayton-WFH/Workforce-Analytics-Department-Intern_R14766",
+"detected_at": "2026-12-28 11:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Dayton, OH | United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:95e0e3f8-93d3-459b-8daf-f4b12853909a",
+"_ts": 1798475774
+},
+{
+"role_title": "2027 Summer Internship - IT Encounter modernization and Automation",
+"company": "CareSource",
+"posted_at": "2026-12-27 19:00 ET",
+"link": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---IT-Encounter-modernization-and-Automation_R14786",
+"detected_at": "2026-12-28 11:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Remote in USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:2dd321ff-215f-444e-8318-c743bd542c39",
+"_ts": 1798475774
 }
 ]

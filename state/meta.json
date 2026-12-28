@@ -6316,23 +6316,23 @@
 "last_digest": 1798475571,
 "last_run": {
 "boards": 848,
-"duration_s": 197.5,
+"duration_s": 202.4,
 "errors": {
-"0": 45,
-"429": 248
+"0": 29,
+"429": 268
 },
 "excluded_citizen_only": 0,
-"failed": 293,
-"immediate": 1,
-"interns": 2956,
-"jobs": 55238,
-"new_alerts": 1,
-"ok": 555,
-"ran_at": "2026-12-28 11:32 ET",
-"throttled": 293,
+"failed": 297,
+"immediate": 0,
+"interns": 2961,
+"jobs": 55204,
+"new_alerts": 2,
+"ok": 551,
+"ran_at": "2026-12-28 11:36 ET",
+"throttled": 297,
 "top_boards": 403,
-"top_ok": 371,
-"tracked_intern_postings": 37118
+"top_ok": 373,
+"tracked_intern_postings": 37120
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7805,6 +7805,8 @@
 "careersenus itt|engineering qa": 1796305108,
 "caresource|ai business process program": 1796319553,
 "caresource|ai healthcare operations": 1797436990,
+"caresource|analytics workforce": 1798475774,
+"caresource|automation encounter it modernization": 1798475774,
 "caresource|cybersecurity program": 1797267850,
 "caresource|data monitoring program": 1796072381,
 "caresource|engineer program software": 1796072381,
