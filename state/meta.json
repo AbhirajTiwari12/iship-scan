@@ -5921,7 +5921,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 18,
+"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 19,
 "ashby:ai-bio": 37,
 "ashby:apiphany": 26,
 "ashby:bridger": 42,
@@ -5935,12 +5935,12 @@
 "ashby:limble": 103,
 "ashby:oligo": 47,
 "ashby:parabola-io": 78,
-"ashby:the-robotics-company": 104,
+"ashby:the-robotics-company": 105,
 "greenhouse:60decibelsinc": 53,
 "greenhouse:abnormalsecurity": 97,
 "greenhouse:adelphirealworld": 27,
 "greenhouse:amca": 86,
-"greenhouse:apolloio": 107,
+"greenhouse:apolloio": 108,
 "greenhouse:auctane": 99,
 "greenhouse:breezecash": 36,
 "greenhouse:coursera": 73,
@@ -6264,7 +6264,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
-"workday:huntelec|wd501|HuntElectric_Careers": 19,
+"workday:huntelec|wd501|HuntElectric_Careers": 20,
 "workday:huron|wd1|huroncareers": 6,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
@@ -6320,25 +6320,24 @@
 "fails_v": 2,
 "last_digest": 1798417910,
 "last_run": {
-"boards": 4893,
-"duration_s": 525.8,
+"boards": 846,
+"duration_s": 205.1,
 "errors": {
-"0": 48,
-"404": 3,
-"429": 1060
+"0": 292,
+"429": 37
 },
 "excluded_citizen_only": 0,
-"failed": 1111,
-"immediate": 0,
-"interns": 7233,
-"jobs": 179784,
-"new_alerts": 0,
-"ok": 3782,
-"ran_at": "2026-12-27 20:37 ET",
-"throttled": 1108,
+"failed": 329,
+"immediate": 1,
+"interns": 2106,
+"jobs": 52314,
+"new_alerts": 1,
+"ok": 517,
+"ran_at": "2026-12-27 20:59 ET",
+"throttled": 329,
 "top_boards": 404,
-"top_ok": 358,
-"tracked_intern_postings": 36890
+"top_ok": 388,
+"tracked_intern_postings": 36892
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9109,7 +9108,7 @@
 "ge vernova|conversion jan may power solutions storage": 1797634769,
 "ge vernova|culture inclusion jan may to": 1796937168,
 "ge vernova|development digital program technology": 1796992963,
-"ge vernova|engineer field": 1798107979,
+"ge vernova|engineer field": 1798423159,
 "ge vernova|engineer ge gridos software test vernova": 1796952677,
 "ge vernova|engineer ge manufacturing vernova": 1797462810,
 "ge vernova|engineering field gas ge power vernova": 1798073663,
@@ -14601,5 +14600,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2422
+"sweep_n": 2423
 }
