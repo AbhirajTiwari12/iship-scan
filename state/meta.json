@@ -5931,7 +5931,7 @@
 "ashby:cursor": 407,
 "ashby:dittoai": 44,
 "ashby:icon": 22,
-"ashby:lendable": 85,
+"ashby:lendable": 86,
 "ashby:limble": 103,
 "ashby:oligo": 51,
 "ashby:parabola-io": 83,
@@ -5946,7 +5946,7 @@
 "greenhouse:coursera": 73,
 "greenhouse:cribl": 94,
 "greenhouse:defenseunicorns": 40,
-"greenhouse:drivewealth": 77,
+"greenhouse:drivewealth": 78,
 "greenhouse:goldenpetbrands": 21,
 "greenhouse:hankooktireamericacorp": 101,
 "greenhouse:interwellhealth": 39,
@@ -5954,7 +5954,7 @@
 "greenhouse:lucidbots": 82,
 "greenhouse:omnicomhealth": 31,
 "greenhouse:qgenda": 81,
-"greenhouse:shein": 109,
+"greenhouse:shein": 110,
 "greenhouse:speechmatics": 51,
 "greenhouse:udemy": 394,
 "greenhouse:unlimitedtechnology": 31,
@@ -6254,7 +6254,7 @@
 "workday:gen|wd1|careers": 46,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
 "workday:gsk|wd5|GSKCareers": 6,
-"workday:gtsgbu|wd3|Careers": 270,
+"workday:gtsgbu|wd3|Careers": 271,
 "workday:guardianlife|wd5|guardian-life-careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
@@ -6314,26 +6314,26 @@
 "fails_v": 2,
 "last_digest": 1798475571,
 "last_run": {
-"boards": 4903,
-"duration_s": 577.7,
+"boards": 4706,
+"duration_s": 408.6,
 "errors": {
-"0": 37,
+"0": 57,
 "403": 1,
 "404": 3,
-"429": 1079
+"429": 848
 },
 "excluded_citizen_only": 0,
-"failed": 1120,
+"failed": 909,
 "immediate": 0,
-"interns": 7002,
-"jobs": 178966,
+"interns": 7058,
+"jobs": 179820,
 "new_alerts": 2,
-"ok": 3783,
-"ran_at": "2026-12-28 12:41 ET",
-"throttled": 1116,
+"ok": 3797,
+"ran_at": "2026-12-28 12:51 ET",
+"throttled": 905,
 "top_boards": 403,
-"top_ok": 375,
-"tracked_intern_postings": 37158
+"top_ok": 351,
+"tracked_intern_postings": 37161
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7001,6 +7001,7 @@
 "arup|consulting digital geospatial": 1797590313,
 "asana|engineer software": 1796934458,
 "ascend learning|engineer software": 1797275209,
+"ascendis pharma|ascendis": 1798480267,
 "ascension|analyst technology": 1796816214,
 "ascension|care critical respiratory therapy": 1797828944,
 "ascension|ct technologist": 1797799794,
@@ -10213,6 +10214,7 @@
 "justice mission|design innovation": 1796202102,
 "kaiser permanente|analytics data": 1798144454,
 "kaiser permanente|level master s student temp": 1796774741,
+"kbr wyle services|application developer goes r satellites series software": 1798480267,
 "kbr wyle services|automation development planetary sampling": 1797529266,
 "kbra|modeling ny quantitative": 1796963518,
 "kearney and|group technology": 1796054615,
@@ -14639,5 +14641,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2488
+"sweep_n": 2489
 }
