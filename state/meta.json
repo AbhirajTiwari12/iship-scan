@@ -6318,25 +6318,24 @@
 "fails_v": 2,
 "last_digest": 1798426812,
 "last_run": {
-"boards": 4704,
-"duration_s": 370.9,
+"boards": 854,
+"duration_s": 220.1,
 "errors": {
-"0": 44,
-"404": 2,
-"429": 841
+"0": 306,
+"429": 38
 },
 "excluded_citizen_only": 0,
-"failed": 887,
-"immediate": 0,
-"interns": 7089,
-"jobs": 180327,
-"new_alerts": 2,
-"ok": 3817,
-"ran_at": "2026-12-28 00:36 ET",
-"throttled": 885,
+"failed": 344,
+"immediate": 1,
+"interns": 2052,
+"jobs": 52053,
+"new_alerts": 1,
+"ok": 510,
+"ran_at": "2026-12-28 00:42 ET",
+"throttled": 344,
 "top_boards": 403,
-"top_ok": 368,
-"tracked_intern_postings": 36943
+"top_ok": 377,
+"tracked_intern_postings": 36947
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9108,7 +9107,7 @@
 "ge vernova|conversion jan may power solutions storage": 1797634769,
 "ge vernova|culture inclusion jan may to": 1796937168,
 "ge vernova|development digital program technology": 1796992963,
-"ge vernova|engineer field": 1798423159,
+"ge vernova|engineer field": 1798436555,
 "ge vernova|engineer ge gridos software test vernova": 1796952677,
 "ge vernova|engineer ge manufacturing vernova": 1797462810,
 "ge vernova|engineering field gas ge power vernova": 1798073663,
