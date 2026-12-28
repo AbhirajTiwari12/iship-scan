@@ -5876,6 +5876,7 @@
 "workday:vialto|wd107|vialtoexternalcareers": 1795995225,
 "workday:viatris|wd5|External": 1795995225,
 "workday:viavisolutions|wd1|careers": 1795995225,
+"workday:vibrantz|wd503|vibrantzcareers": 1798497231,
 "workday:vibrant|wd5|VEH_EXTERNAL_CAREER_SITE": 1795995225,
 "workday:virtua|wd1|Virtua_Health_External_Career_Site": 1795999879,
 "workday:visa|wd5|Visa": 1795995225,
@@ -6402,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798497040,
 "last_run": {
-"boards": 861,
-"duration_s": 186.0,
+"boards": 4973,
+"duration_s": 535.8,
 "errors": {
-"0": 60,
-"429": 250
+"0": 26,
+"429": 1089
 },
 "excluded_citizen_only": 0,
-"failed": 310,
+"failed": 1115,
 "immediate": 0,
-"interns": 2928,
-"jobs": 54999,
-"new_alerts": 0,
-"ok": 551,
-"ran_at": "2026-12-28 17:30 ET",
-"throttled": 310,
+"interns": 7237,
+"jobs": 179921,
+"new_alerts": 2,
+"ok": 3858,
+"ran_at": "2026-12-28 17:33 ET",
+"throttled": 1115,
 "top_boards": 404,
-"top_ok": 359,
-"tracked_intern_postings": 37640
+"top_ok": 377,
+"tracked_intern_postings": 37646
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8312,6 +8313,7 @@
 "colliers|rotterdam valuations": 1797235841,
 "cologix|analyst it management project": 1798492012,
 "cologix|analytics business data intelligence": 1798492012,
+"cologix|helpdesk it": 1798497231,
 "colonial pipeline|cyber": 1797267850,
 "coloplast|design instructional": 1796202102,
 "colorfuel|developer software": 1796417557,
@@ -11877,7 +11879,7 @@
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
 "nvidia|ai communications local marketing": 1797390536,
-"nvidia|ai content creation gaming management mba pc product": 1796747394,
+"nvidia|ai content creation gaming management mba pc product": 1798497231,
 "nvidia|ai developer performance soc technology": 1796305887,
 "nvidia|ai developer physical relations": 1797376479,
 "nvidia|ai digital factory twin": 1797471384,
@@ -14815,5 +14817,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2507
+"sweep_n": 2508
 }

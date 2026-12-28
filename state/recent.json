@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Structural Engineer Intern",
-"company": "Thornton Tomasetti",
-"posted_at": "2026-12-14 17:32 ET (first seen)",
-"link": "https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/Boston-MA-USA/Structural-Engineer-Intern_R7718",
-"detected_at": "2026-12-14 17:32 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "Boston, MA, USA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "workday",
-"id": "wd:tt:thorntontomasetti:R7718",
-"_ts": 1797287524
-},
-{
 "role_title": "Pharmacy Pre-Grad Intern - WM",
 "company": "Walmart",
 "posted_at": "2026-12-14 17:41 ET (first seen)",
@@ -66612,5 +66593,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:7e5bd2f2-3ec2-4b51-af92-bf2323a2ce1c",
 "_ts": 1798494896
+},
+{
+"role_title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-28 17:33 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420",
+"detected_at": "2026-12-28 17:33 ET",
+"priority": "DIGEST",
+"group": 0,
+"tier": "A",
+"category": "AI/ML",
+"location": "US, CA, Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "MBA",
+"score": 91,
+"source": "workday",
+"id": "wd:nvidia:NVIDIAExternalCareerSite:JR2028420",
+"_ts": 1798497231
+},
+{
+"role_title": "Summer Internship - IT Helpdesk",
+"company": "Cologix",
+"posted_at": "2026-12-28 17:26 ET",
+"link": "https://jobs.lever.co/cologix/4a975e22-0aa4-4c90-8fe6-21645f0c2ff6",
+"detected_at": "2026-12-28 17:33 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Denver,  CO",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "lever",
+"id": "lv:cologix:4a975e22-0aa4-4c90-8fe6-21645f0c2ff6",
+"_ts": 1798497231
 }
 ]
