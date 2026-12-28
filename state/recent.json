@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Software Development Intern, Analytics & AI",
-"company": "Keyfactor",
-"posted_at": "2026-12-13 19:00 ET",
-"link": "https://go.vansh.nyc/207",
-"detected_at": "2026-12-14 16:41 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "AI/ML",
-"location": "Remote | United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "feed:vansh",
-"id": "fd:vansh:475aea15-3fb9-4510-adcf-8de3442b7152",
-"_ts": 1797284503
-},
-{
 "role_title": "2027 Spring Materials Engineering Co-op (Thin Film) - Doctorate (Gloucester, MA)",
 "company": "Applied Materials",
 "posted_at": "2026-12-14 16:44 ET (first seen)",
@@ -66669,5 +66650,24 @@
 "source": "lever",
 "id": "lv:Xpansiv%20:bb29dc0b-a9b9-4fe5-932f-0db110b0ce76",
 "_ts": 1798493706
+},
+{
+"role_title": "Customer Reliability Engineer Intern (PT)",
+"company": "Smiths Detection Group",
+"posted_at": "2026-12-28 16:47 ET",
+"link": "https://jobs.smartrecruiters.com/SmithsGroup2/744000169175189",
+"detected_at": "2026-12-28 16:44 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Port Arthur, TX, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "smartrecruiters",
+"id": "sr:SmithsGroup2:744000169175189",
+"_ts": 1798494284
 }
 ]

@@ -5283,6 +5283,7 @@
 "workday:nshe|wd1|UNR-external": 1795995546,
 "workday:nshe|wd1|unlv-external": 1795995225,
 "workday:nshs|wd1|ns-eeh": 1795999879,
+"workday:nsu|wd501|nsu": 1798494284,
 "workday:ntrs|wd1|northerntrust": 1795995225,
 "workday:ntst|wd1|careers": 1795995225,
 "workday:nutrabolt|wd108|BloomNu_Careers": 1796693761,
@@ -6031,7 +6032,7 @@
 "greenhouse:breezecash": 41,
 "greenhouse:coursera": 86,
 "greenhouse:cribl": 94,
-"greenhouse:defenseunicorns": 43,
+"greenhouse:defenseunicorns": 44,
 "greenhouse:drivewealth": 78,
 "greenhouse:goldenpetbrands": 21,
 "greenhouse:hankooktireamericacorp": 101,
@@ -6400,25 +6401,25 @@
 "fails_v": 2,
 "last_digest": 1798491613,
 "last_run": {
-"boards": 4971,
-"duration_s": 560.1,
+"boards": 4780,
+"duration_s": 403.8,
 "errors": {
-"0": 20,
+"0": 33,
 "404": 1,
-"429": 1070
+"429": 852
 },
 "excluded_citizen_only": 0,
-"failed": 1091,
+"failed": 886,
 "immediate": 0,
-"interns": 7382,
-"jobs": 180902,
-"new_alerts": 4,
-"ok": 3880,
-"ran_at": "2026-12-28 16:35 ET",
-"throttled": 1090,
+"interns": 7362,
+"jobs": 181479,
+"new_alerts": 1,
+"ok": 3894,
+"ran_at": "2026-12-28 16:44 ET",
+"throttled": 885,
 "top_boards": 403,
-"top_ok": 383,
-"tracked_intern_postings": 37604
+"top_ok": 369,
+"tracked_intern_postings": 37606
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13402,7 +13403,7 @@
 "smith+nephew|machining": 1796237149,
 "smithfield foods|3 jamesport osu production sc": 1796747585,
 "smithgroup|branded experience": 1798136142,
-"smiths detection|customer engineer pt reliability": 1797285262,
+"smiths detection|customer engineer pt reliability": 1798494284,
 "smiths detection|programming": 1796659408,
 "smiths|customer engineer pt reliability": 1796271315,
 "smrt|architectural paid student": 1796305108,
@@ -14798,5 +14799,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2504
+"sweep_n": 2505
 }
