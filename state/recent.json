@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Returning Aquatic Staff – Summer 2027 (Part Time)",
-"company": "City of Burlington",
-"posted_at": "2026-12-14 08:45 ET (first seen)",
-"link": "https://cityofburlington.wd10.myworkdayjobs.com/cob/job/All-Pools/Returning-Aquatic-Staff---Summer-2027--Part-Time-_JR0000001106",
-"detected_at": "2026-12-14 08:45 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "All Pools",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "workday",
-"id": "wd:cityofburlington:cob:JR0000001106",
-"_ts": 1797255900
-},
-{
 "role_title": "Pharmacy Pre-Grad Intern - WM",
 "company": "Walmart",
 "posted_at": "2026-12-14 08:56 ET (first seen)",
@@ -70089,5 +70070,43 @@
 "source": "oracle",
 "id": "or:hdhl:CX_1:1009492",
 "_ts": 1798464479
+},
+{
+"role_title": "Electrical Engineering Intern - Buildings (Summer 2027)",
+"company": "Stantec",
+"posted_at": "2026-12-28",
+"link": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009468",
+"detected_at": "2026-12-28 08:47 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "EE/ECE",
+"location": "Phoenix, AZ, United States | Boise, ID, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "oracle",
+"id": "or:hdhl:CX_1:1009468",
+"_ts": 1798465677
+},
+{
+"role_title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
+"company": "Stantec",
+"posted_at": "2026-12-28",
+"link": "https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009490",
+"detected_at": "2026-12-28 08:47 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Denver, CO, United States | Phoenix, AZ, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:hdhl:CX_1:1009490",
+"_ts": 1798465677
 }
 ]

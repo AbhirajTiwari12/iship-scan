@@ -6315,24 +6315,24 @@
 "fails_v": 2,
 "last_digest": 1798464892,
 "last_run": {
-"boards": 848,
-"duration_s": 192.9,
+"boards": 4889,
+"duration_s": 522.4,
 "errors": {
-"0": 45,
-"429": 261
+"0": 41,
+"429": 1048
 },
 "excluded_citizen_only": 0,
-"failed": 306,
+"failed": 1089,
 "immediate": 0,
-"interns": 3028,
-"jobs": 54784,
-"new_alerts": 0,
-"ok": 542,
-"ran_at": "2026-12-28 08:34 ET",
-"throttled": 306,
+"interns": 7236,
+"jobs": 179352,
+"new_alerts": 2,
+"ok": 3800,
+"ran_at": "2026-12-28 08:47 ET",
+"throttled": 1089,
 "top_boards": 403,
-"top_ok": 367,
-"tracked_intern_postings": 37064
+"top_ok": 360,
+"tracked_intern_postings": 37070
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13346,8 +13346,8 @@
 "stanleygroup|design student transportation": 1798306036,
 "stantec|applied research water": 1796304179,
 "stantec|architectural": 1796234959,
-"stantec|buildings electrical engineering": 1798464479,
-"stantec|buildings engineering mechanical": 1798464479,
+"stantec|buildings electrical engineering": 1798465677,
+"stantec|buildings engineering mechanical": 1798465677,
 "stantec|buildings engineering process": 1797868874,
 "stantec|buildings plumbing": 1798464479,
 "stantec|civil community development engineering": 1796217902,
@@ -14609,5 +14609,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2471
+"sweep_n": 2472
 }
