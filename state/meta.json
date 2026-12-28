@@ -6313,26 +6313,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798470128,
+"last_digest": 1798475571,
 "last_run": {
 "boards": 848,
-"duration_s": 195.5,
+"duration_s": 197.5,
 "errors": {
 "0": 45,
-"429": 238
+"429": 248
 },
 "excluded_citizen_only": 0,
-"failed": 283,
-"immediate": 2,
-"interns": 2901,
-"jobs": 55018,
-"new_alerts": 2,
-"ok": 565,
-"ran_at": "2026-12-28 11:29 ET",
-"throttled": 283,
+"failed": 293,
+"immediate": 1,
+"interns": 2956,
+"jobs": 55238,
+"new_alerts": 1,
+"ok": 555,
+"ran_at": "2026-12-28 11:32 ET",
+"throttled": 293,
 "top_boards": 403,
-"top_ok": 387,
-"tracked_intern_postings": 37116
+"top_ok": 371,
+"tracked_intern_postings": 37118
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9093,7 +9093,7 @@
 "ge healthcare|engineer software testautomatisierung": 1797523847,
 "ge healthcare|latam technical training": 1796071552,
 "ge healthcare|leadership management operations program": 1796407115,
-"ge healthcare|student worker": 1797594362,
+"ge healthcare|student worker": 1798475571,
 "ge vernova|1 conversion engineering power storage": 1796654248,
 "ge vernova|1 engineering services": 1796120921,
 "ge vernova|11 3 analyst category decarbonization sbti scope": 1796859814,
