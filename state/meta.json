@@ -5520,6 +5520,7 @@
 "workday:rrts|wd1|careers": 1795999879,
 "workday:rsli|wd503|rsli-confidential": 1797882080,
 "workday:rsm|wd1|RSMCareers": 1795995225,
+"workday:rush|wd501|JoinRush": 1798496075,
 "workday:russell|wd5|russellinvestments": 1795995225,
 "workday:rxo|wd501|rxojobs": 1795995225,
 "workday:ryancompanies|wd5|ryancompanies": 1795995225,
@@ -6399,26 +6400,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798491613,
+"last_digest": 1798497040,
 "last_run": {
 "boards": 861,
-"duration_s": 183.0,
+"duration_s": 186.0,
 "errors": {
-"0": 63,
-"429": 258
+"0": 60,
+"429": 250
 },
 "excluded_citizen_only": 0,
-"failed": 321,
+"failed": 310,
 "immediate": 0,
-"interns": 3004,
-"jobs": 54802,
+"interns": 2928,
+"jobs": 54999,
 "new_alerts": 0,
-"ok": 540,
-"ran_at": "2026-12-28 17:11 ET",
-"throttled": 321,
+"ok": 551,
+"ran_at": "2026-12-28 17:30 ET",
+"throttled": 310,
 "top_boards": 404,
-"top_ok": 354,
-"tracked_intern_postings": 37636
+"top_ok": 359,
+"tracked_intern_postings": 37640
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14814,5 +14815,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2506
+"sweep_n": 2507
 }
