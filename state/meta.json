@@ -6044,7 +6044,7 @@
 "greenhouse:omnicomhealth": 31,
 "greenhouse:qgenda": 81,
 "greenhouse:shein": 110,
-"greenhouse:speechmatics": 54,
+"greenhouse:speechmatics": 55,
 "greenhouse:udemy": 394,
 "greenhouse:unlimitedtechnology": 31,
 "greenhouse:xai": 407,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798497040,
 "last_run": {
-"boards": 4970,
-"duration_s": 517.2,
+"boards": 4780,
+"duration_s": 348.1,
 "errors": {
-"0": 39,
+"0": 36,
 "404": 1,
-"429": 1087
+"429": 895
 },
-"excluded_citizen_only": 0,
-"failed": 1127,
+"excluded_citizen_only": 1,
+"failed": 932,
 "immediate": 0,
-"interns": 7249,
-"jobs": 179668,
-"new_alerts": 0,
-"ok": 3843,
-"ran_at": "2026-12-28 18:31 ET",
-"throttled": 1126,
+"interns": 7334,
+"jobs": 181396,
+"new_alerts": 8,
+"ok": 3848,
+"ran_at": "2026-12-28 18:40 ET",
+"throttled": 931,
 "top_boards": 403,
-"top_ok": 361,
-"tracked_intern_postings": 37660
+"top_ok": 365,
+"tracked_intern_postings": 37672
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7693,6 +7693,12 @@
 "bose|copywriter": 1796305108,
 "bose|data genai nlp science": 1796202818,
 "boskalis|academy boskalis": 1798010468,
+"boston children s hospital|ai coach college healthcare program": 1798501215,
+"boston children s hospital|analysis brain coach college image learning machine": 1798501215,
+"boston children s hospital|analytics people": 1798501215,
+"boston children s hospital|coach college data program quality research": 1798501215,
+"boston children s hospital|coach college innovation program": 1798501215,
+"boston children s hospital|engineer software": 1798501215,
 "boston dynamics|actuation engineer mechanical": 1796927184,
 "boston dynamics|ai atlas logistics ml robotics software team": 1797610104,
 "boston dynamics|ai logistics ml robotics software stretch team": 1797610714,
@@ -10038,6 +10044,7 @@
 "instacart|economics learning machine phd": 1797370312,
 "instacart|engineer learning machine phd": 1797370312,
 "institute for building technology and safety|ai contact customer testing": 1797457485,
+"institute for foundation models|ai product research": 1798501215,
 "institute of electrical and electronics engineers|management product": 1797614773,
 "institute of foundation models|ai product research": 1798497786,
 "institute of nuclear power operations|analyst application programmer services": 1798195103,
@@ -11356,6 +11363,7 @@
 "mitsubishi electric research laboratories|modal multi sensing understanding": 1798299297,
 "mitsubishi electric research laboratories|models radar reasoning sensor": 1798299297,
 "mkg productions|designer graphic": 1796305108,
+"mobius logic|autonomous computational research systems": 1798501215,
 "modernatx|focus m maintenance o operations software": 1796415094,
 "moderna|assurance quality": 1798276460,
 "moderna|biometrics": 1797983499,
@@ -12742,6 +12750,7 @@
 "roche|analytical development digital pharmaceutical sciences technical": 1796963518,
 "roche|antibody bioconjugation conjugates d expression f m master novel oligonucleotide s strategies thesis": 1796306428,
 "roche|applications sequencing workflows": 1796440769,
+"roche|assay development phcs": 1798501215,
 "roche|associate d r": 1796911056,
 "roche|biostatistics phd": 1796919570,
 "roche|campus english portuguese program spanish trilingual university": 1796661864,
@@ -14823,5 +14832,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2512
+"sweep_n": 2513
 }
