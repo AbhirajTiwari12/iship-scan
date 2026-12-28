@@ -5928,7 +5928,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 373,
 "ashby:context": 82,
 "ashby:corvus-robotics": 43,
-"ashby:cursor": 397,
+"ashby:cursor": 398,
 "ashby:dittoai": 44,
 "ashby:icon": 18,
 "ashby:lendable": 82,
@@ -6320,25 +6320,25 @@
 "fails_v": 2,
 "last_digest": 1798417910,
 "last_run": {
-"boards": 847,
-"duration_s": 204.7,
+"boards": 4693,
+"duration_s": 352.9,
 "errors": {
-"0": 69,
+"0": 30,
 "404": 1,
-"429": 207
+"429": 855
 },
 "excluded_citizen_only": 0,
-"failed": 277,
+"failed": 886,
 "immediate": 0,
-"interns": 2989,
-"jobs": 55172,
-"new_alerts": 0,
-"ok": 570,
-"ran_at": "2026-12-27 21:12 ET",
-"throttled": 276,
+"interns": 7258,
+"jobs": 180571,
+"new_alerts": 1,
+"ok": 3807,
+"ran_at": "2026-12-27 21:16 ET",
+"throttled": 885,
 "top_boards": 404,
-"top_ok": 389,
-"tracked_intern_postings": 36892
+"top_ok": 375,
+"tracked_intern_postings": 36893
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10766,6 +10766,7 @@
 "marmon|design engineering": 1796401151,
 "marmon|development engineering product": 1797640551,
 "marmon|engineer m365 sharepoint": 1796693761,
+"marmon|engineering": 1798424178,
 "marmon|engineering fleet": 1797434635,
 "marmon|engineering maintenance": 1796401151,
 "marmon|engineering mechanical": 1796406530,
@@ -14601,5 +14602,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2424
+"sweep_n": 2425
 }

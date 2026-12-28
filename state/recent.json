@@ -71096,5 +71096,24 @@
 "source": "workday",
 "id": "wd:gevernova:vernova_externalsite:R5062973",
 "_ts": 1798423159
+},
+{
+"role_title": "Engineering Intern",
+"company": "Marmon Holdings",
+"posted_at": "2026-12-27 21:16 ET (first seen)",
+"link": "https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Hartselle-AL/Engineering-Intern_JR0000047698",
+"detected_at": "2026-12-27 21:16 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Hartselle, AL",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:marmon:Marmon_Careers:JR0000047698",
+"_ts": 1798424178
 }
 ]
