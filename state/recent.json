@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Design Intern – CalPoly LA-Metro",
-"company": "AECOM",
-"posted_at": "2026-12-14 10:31 ET",
-"link": "https://jobs.smartrecruiters.com/AECOM2/744000166978565",
-"detected_at": "2026-12-14 10:31 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "General",
-"location": "Los Angeles, CA, US",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 71,
-"source": "smartrecruiters",
-"id": "sr:AECOM2:744000166978565",
-"_ts": 1797262268
-},
-{
 "role_title": "Autonomy Engineering Intern",
 "company": "Oshkosh",
 "posted_at": "2026-12-14 10:37 ET (first seen)",
@@ -69785,5 +69766,24 @@
 "source": "smartrecruiters",
 "id": "sr:Veolia:744000169132459",
 "_ts": 1798471430
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-28 10:33 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Long-Beach-California-United-States-of-America/Intern_JR048314",
+"detected_at": "2026-12-28 10:33 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Long Beach, California, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR048314",
+"_ts": 1798472002
 }
 ]
