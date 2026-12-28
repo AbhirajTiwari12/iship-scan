@@ -5931,7 +5931,7 @@
 "ashby:cursor": 407,
 "ashby:dittoai": 44,
 "ashby:icon": 22,
-"ashby:lendable": 83,
+"ashby:lendable": 84,
 "ashby:limble": 103,
 "ashby:oligo": 51,
 "ashby:parabola-io": 83,
@@ -5946,7 +5946,7 @@
 "greenhouse:coursera": 73,
 "greenhouse:cribl": 94,
 "greenhouse:defenseunicorns": 40,
-"greenhouse:drivewealth": 75,
+"greenhouse:drivewealth": 76,
 "greenhouse:goldenpetbrands": 21,
 "greenhouse:hankooktireamericacorp": 101,
 "greenhouse:interwellhealth": 39,
@@ -5954,7 +5954,7 @@
 "greenhouse:lucidbots": 82,
 "greenhouse:omnicomhealth": 31,
 "greenhouse:qgenda": 81,
-"greenhouse:shein": 107,
+"greenhouse:shein": 108,
 "greenhouse:speechmatics": 51,
 "greenhouse:udemy": 394,
 "greenhouse:unlimitedtechnology": 31,
@@ -6254,7 +6254,7 @@
 "workday:gen|wd1|careers": 46,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
 "workday:gsk|wd5|GSKCareers": 6,
-"workday:gtsgbu|wd3|Careers": 266,
+"workday:gtsgbu|wd3|Careers": 267,
 "workday:guardianlife|wd5|guardian-life-careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
@@ -6314,26 +6314,26 @@
 "fails_v": 2,
 "last_digest": 1798475571,
 "last_run": {
-"boards": 4903,
-"duration_s": 453.8,
+"boards": 4706,
+"duration_s": 430.3,
 "errors": {
 "0": 46,
 "403": 1,
 "404": 3,
-"429": 991
+"429": 861
 },
 "excluded_citizen_only": 0,
-"failed": 1041,
-"immediate": 0,
-"interns": 7021,
-"jobs": 180687,
-"new_alerts": 1,
-"ok": 3862,
-"ran_at": "2026-12-28 12:12 ET",
-"throttled": 1037,
+"failed": 911,
+"immediate": 1,
+"interns": 7061,
+"jobs": 180020,
+"new_alerts": 2,
+"ok": 3795,
+"ran_at": "2026-12-28 12:20 ET",
+"throttled": 907,
 "top_boards": 403,
-"top_ok": 362,
-"tracked_intern_postings": 37142
+"top_ok": 364,
+"tracked_intern_postings": 37146
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9161,6 +9161,7 @@
 "genentech|ai aibt delta foundational research": 1797887329,
 "genentech|ai aidd discovery drug": 1796285946,
 "genentech|ai aidd discovery drug learning machine scientist": 1797262871,
+"genentech|ai applied scientific vivo workflows": 1798478426,
 "genentech|ai automation lab multimodal": 1796919042,
 "genentech|ai bioanalytical management operations project rbio sciences": 1797958850,
 "genentech|ai biology computational drug medicine modeling response": 1796941036,
@@ -14305,6 +14306,7 @@
 "vizient|commit program purchased services": 1796058959,
 "vizo financial corporate credit union|development must pa paid reside software": 1797217009,
 "vizo financial corporate credit union|development software": 1797225378,
+"voleon|associate operations": 1798478426,
 "voya financial|business process technology": 1797068445,
 "voya financial|emerging markets student": 1797344365,
 "voya financial|finance strategy technology": 1796319013,
@@ -14635,5 +14637,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2486
+"sweep_n": 2487
 }
