@@ -6315,24 +6315,24 @@
 "fails_v": 2,
 "last_digest": 1798475571,
 "last_run": {
-"boards": 848,
-"duration_s": 202.4,
+"boards": 4889,
+"duration_s": 545.7,
 "errors": {
-"0": 29,
-"429": 268
+"0": 43,
+"429": 1058
 },
 "excluded_citizen_only": 0,
-"failed": 297,
+"failed": 1101,
 "immediate": 0,
-"interns": 2961,
-"jobs": 55204,
-"new_alerts": 2,
-"ok": 551,
-"ran_at": "2026-12-28 11:36 ET",
-"throttled": 297,
+"interns": 6988,
+"jobs": 177980,
+"new_alerts": 3,
+"ok": 3788,
+"ran_at": "2026-12-28 11:42 ET",
+"throttled": 1101,
 "top_boards": 403,
-"top_ok": 373,
-"tracked_intern_postings": 37120
+"top_ok": 359,
+"tracked_intern_postings": 37126
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8696,6 +8696,7 @@
 "empire state realty trust|ai": 1797372221,
 "empire state realty trust|construction design": 1797449647,
 "empire state realty trust|infrastructure network": 1796249301,
+"empower|supervision": 1798476169,
 "enact mortgage insurance|engineering software": 1796141278,
 "enact|engineering software": 1796207605,
 "endeavour|ai automation bim vdc": 1798315349,
@@ -13867,6 +13868,7 @@
 "tkfc lc|management product": 1797400163,
 "tmeic|ai applications et26075 learning machine": 1796223159,
 "tmeic|ai applications learning machine": 1796247509,
+"tmeic|college et26156 is roanoke scholar": 1798476169,
 "tmna services|application bala cynwyd development engineering hybrid pa software": 1797785001,
 "tmna services|bala cynwyd full hybrid information pa technology time": 1796305108,
 "tmnas|application bala cynwyd development engineering hybrid pa software": 1797617583,
@@ -13989,7 +13991,7 @@
 "trimedx|biomedical engineering skillbridge": 1797345546,
 "trinity life sciences|analytics associate commercial": 1797962428,
 "trinity life sciences|client tech": 1797965981,
-"trinzic|application developer goes r satellites series software": 1798474325,
+"trinzic|application developer goes r satellites series software": 1798476169,
 "trinzic|automation development planetary sampling": 1797364676,
 "trinzic|engineer mechanical": 1797350851,
 "triple crown|architectural design": 1797529266,
@@ -14627,5 +14629,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2483
+"sweep_n": 2484
 }
