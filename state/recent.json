@@ -66840,5 +66840,43 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:9b1dbf7f-b0cc-4378-a2e6-ba1e5d6d8010",
 "_ts": 1798490116
+},
+{
+"role_title": "Residential Property Management Internship",
+"company": "Comstock Companies",
+"posted_at": "2026-12-28 15:26 ET",
+"link": "https://job-boards.greenhouse.io/comstock/jobs/4570566009",
+"detected_at": "2026-12-28 15:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Rockville MD, Reston VA or Ashburn VA",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 45,
+"source": "greenhouse",
+"id": "gh:comstock:4570566009",
+"_ts": 1798490311
+},
+{
+"role_title": "Community Engagement Intern",
+"company": "STCU",
+"posted_at": "2026-12-28 15:35 ET",
+"link": "https://jobs.smartrecruiters.com/STCU1/744000169167480",
+"detected_at": "2026-12-28 15:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Liberty Lake, WA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:STCU1:744000169167480",
+"_ts": 1798490311
 }
 ]
