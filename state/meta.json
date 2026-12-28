@@ -5922,7 +5922,7 @@
 },
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 19,
-"ashby:ai-bio": 39,
+"ashby:ai-bio": 40,
 "ashby:apiphany": 30,
 "ashby:bridger": 47,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 373,
@@ -5951,7 +5951,7 @@
 "greenhouse:hankooktireamericacorp": 101,
 "greenhouse:interwellhealth": 39,
 "greenhouse:layerzerolabs": 45,
-"greenhouse:lucidbots": 80,
+"greenhouse:lucidbots": 81,
 "greenhouse:omnicomhealth": 31,
 "greenhouse:qgenda": 81,
 "greenhouse:shein": 106,
@@ -6221,7 +6221,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 77,
-"lever:bumbleinc": 70,
+"lever:bumbleinc": 71,
 "lever:gravie": 82,
 "lever:zushealth": 61,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 60,
@@ -6315,25 +6315,25 @@
 "fails_v": 2,
 "last_digest": 1798470128,
 "last_run": {
-"boards": 849,
-"duration_s": 223.1,
+"boards": 4896,
+"duration_s": 559.7,
 "errors": {
-"0": 30,
-"404": 1,
-"429": 254
+"0": 39,
+"404": 3,
+"429": 1077
 },
 "excluded_citizen_only": 0,
-"failed": 285,
-"immediate": 2,
-"interns": 3039,
-"jobs": 55694,
-"new_alerts": 2,
-"ok": 564,
-"ran_at": "2026-12-28 10:40 ET",
-"throttled": 284,
+"failed": 1119,
+"immediate": 1,
+"interns": 6996,
+"jobs": 178232,
+"new_alerts": 4,
+"ok": 3777,
+"ran_at": "2026-12-28 10:44 ET",
+"throttled": 1116,
 "top_boards": 404,
-"top_ok": 381,
-"tracked_intern_postings": 37097
+"top_ok": 367,
+"tracked_intern_postings": 37102
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8906,6 +8906,7 @@
 "firefly aerospace|engineering software": 1796664709,
 "firefly aerospace|engineering systems": 1796693761,
 "firefly aerospace|equipment ground support": 1796666069,
+"firefly aerospace|fellow technical": 1798472656,
 "firefly aerospace|launch site": 1796666885,
 "firefly aerospace|machine manufacturing shop": 1796666885,
 "firefly aerospace|manufacturing propulsion": 1796666885,
@@ -10455,6 +10456,7 @@
 "legrand|engineer industrial": 1797859968,
 "legrand|engineer mechanical": 1797859968,
 "legrand|engineering mechanical": 1796744159,
+"legrand|engineering operations": 1798472656,
 "legrand|engineering quality": 1796080345,
 "legrand|maintenance tooling": 1796668891,
 "leidos|administration cybersecurity system": 1796734782,
@@ -13360,6 +13362,7 @@
 "stantec|civil engineering": 1797519026,
 "stantec|civil engineering transportation": 1796228343,
 "stantec|civil engineering water": 1796327039,
+"stantec|delivery engineering power": 1798472656,
 "stantec|electrical engineering water": 1796329843,
 "stantec|energy engineering line resources transmission": 1798034775,
 "stantec|engineering mining structural": 1797361185,
@@ -14073,6 +14076,7 @@
 "university of kansas medical center|college part temporary time": 1797344556,
 "university of kansas|digital graduate hourly photography student": 1797324056,
 "university of maine presque isle|programmer": 1796083678,
+"university of maine system|4 bryant center h learning pond program seasonal": 1798472656,
 "university of maine system|bsw coordinator online": 1797010042,
 "university of miami|assistant research temp": 1796463085,
 "university of nevada reno|27 28 assistant resident return senior student worker": 1796111941,
@@ -14614,5 +14618,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2479
+"sweep_n": 2480
 }
