@@ -6031,7 +6031,7 @@
 "greenhouse:breezecash": 41,
 "greenhouse:coursera": 86,
 "greenhouse:cribl": 94,
-"greenhouse:defenseunicorns": 41,
+"greenhouse:defenseunicorns": 42,
 "greenhouse:drivewealth": 78,
 "greenhouse:goldenpetbrands": 21,
 "greenhouse:hankooktireamericacorp": 101,
@@ -6400,24 +6400,25 @@
 "fails_v": 2,
 "last_digest": 1798491613,
 "last_run": {
-"boards": 858,
-"duration_s": 188.2,
+"boards": 4780,
+"duration_s": 368.0,
 "errors": {
-"0": 41,
-"429": 267
+"0": 37,
+"404": 1,
+"429": 859
 },
 "excluded_citizen_only": 0,
-"failed": 308,
+"failed": 897,
 "immediate": 0,
-"interns": 2996,
-"jobs": 55078,
-"new_alerts": 0,
-"ok": 550,
-"ran_at": "2026-12-28 16:12 ET",
-"throttled": 308,
+"interns": 7262,
+"jobs": 181422,
+"new_alerts": 4,
+"ok": 3883,
+"ran_at": "2026-12-28 16:16 ET",
+"throttled": 896,
 "top_boards": 403,
-"top_ok": 366,
-"tracked_intern_postings": 37594
+"top_ok": 368,
+"tracked_intern_postings": 37598
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6902,9 +6903,11 @@
 "amgen|evidence grad implementation": 1797549641,
 "amgen|global health impact inclusive undergrad": 1796844149,
 "amgen|grad regulatory writing": 1797288643,
+"amh|compliance governance it risk": 1798492577,
 "amh|construction manager project": 1797976487,
 "amh|field services": 1796749232,
 "amh|hcm systems": 1797894886,
+"amh|it security": 1798492577,
 "amh|management resident": 1797630302,
 "amneal new jersey|49 control design engineering equipment pw troubleshooting": 1796963518,
 "amperesand|engineering quality": 1797283516,
@@ -12489,6 +12492,7 @@
 "reekon tools|design": 1798306036,
 "reframe systems|dream": 1797265535,
 "regal rexnord|information technology": 1797550615,
+"regeneron pharmaceuticals|analytics planning strategy workplace": 1798492577,
 "regent|engineering hydrodynamics": 1798038504,
 "regions bank|data digital etp operations technology": 1796065046,
 "rehlko|engineering product": 1797281781,
@@ -14498,7 +14502,7 @@
 "walmart|engineer ii software": 1796101462,
 "walmart|grad hrly pharmacy": 1797896533,
 "walmart|grad optometrist pre wm": 1798127174,
-"walmart|grad pharmacy pre wm": 1798473937,
+"walmart|grad pharmacy pre wm": 1798492577,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
 "walt disney|audio design disney entertainment live systems": 1797437987,
@@ -14790,5 +14794,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2502
+"sweep_n": 2503
 }
