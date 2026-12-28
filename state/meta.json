@@ -5948,7 +5948,7 @@
 "greenhouse:defenseunicorns": 40,
 "greenhouse:drivewealth": 74,
 "greenhouse:goldenpetbrands": 17,
-"greenhouse:hankooktireamericacorp": 98,
+"greenhouse:hankooktireamericacorp": 99,
 "greenhouse:interwellhealth": 39,
 "greenhouse:layerzerolabs": 45,
 "greenhouse:lucidbots": 78,
@@ -6315,25 +6315,24 @@
 "fails_v": 2,
 "last_digest": 1798426812,
 "last_run": {
-"boards": 4896,
-"duration_s": 496.5,
+"boards": 850,
+"duration_s": 192.6,
 "errors": {
-"0": 35,
-"404": 1,
-"429": 1056
+"0": 40,
+"429": 247
 },
 "excluded_citizen_only": 0,
-"failed": 1092,
+"failed": 287,
 "immediate": 0,
-"interns": 7188,
-"jobs": 179676,
-"new_alerts": 0,
-"ok": 3804,
-"ran_at": "2026-12-28 06:18 ET",
-"throttled": 1091,
+"interns": 3068,
+"jobs": 55379,
+"new_alerts": 1,
+"ok": 563,
+"ran_at": "2026-12-28 06:44 ET",
+"throttled": 287,
 "top_boards": 404,
-"top_ok": 376,
-"tracked_intern_postings": 37036
+"top_ok": 374,
+"tracked_intern_postings": 37042
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6926,6 +6925,7 @@
 "applied materials|line management product": 1796437931,
 "applied research associates|computational science": 1797869331,
 "applied research associates|data science": 1797866349,
+"applied technical services|agentic ai developer": 1798458251,
 "applied visions and software design solutions|embedded engineering systems": 1797697773,
 "apply for the software engineer intern job|engineer job software": 1797049694,
 "aps|computer electrical engineer engineering palo verde": 1798136142,
@@ -14606,5 +14606,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2462
+"sweep_n": 2463
 }
