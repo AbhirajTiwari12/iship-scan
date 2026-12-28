@@ -66631,5 +66631,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:233d4b13-1b2f-45fb-af4d-07a5fe14a3b0",
 "_ts": 1798486300
+},
+{
+"role_title": "College/Student Intern",
+"company": "Quest Diagnostics",
+"posted_at": "2026-12-28",
+"link": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76789",
+"detected_at": "2026-12-28 14:35 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Cincinnati, OH, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:hdox:CX_1:76789",
+"_ts": 1798486520
 }
 ]
