@@ -69785,5 +69785,43 @@
 "source": "workday",
 "id": "wd:ms:private:JR048314",
 "_ts": 1798472002
+},
+{
+"role_title": "Investment Data Science Summer Analyst Intern",
+"company": "Blackstone",
+"posted_at": "2026-12-27 19:00 ET",
+"link": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/New-York/XMLNAME-2028-Blackstone-Investment-Data-Science-Summer-Analyst_46788",
+"detected_at": "2026-12-28 10:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "NYC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:acdd02f1-7697-4e75-a15a-d7b5f30a4f1a",
+"_ts": 1798472214
+},
+{
+"role_title": "Production Management Intern- Summer 2027 (Multiple Locations)- Campus Recruiting",
+"company": "Hormel Foods",
+"posted_at": "2026-12-28 10:36 ET (first seen)",
+"link": "https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35332?utm_source=zapply",
+"detected_at": "2026-12-28 10:36 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Austin, MN, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/35332",
+"_ts": 1798472214
 }
 ]
