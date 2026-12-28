@@ -6315,24 +6315,24 @@
 "fails_v": 2,
 "last_digest": 1798470128,
 "last_run": {
-"boards": 848,
-"duration_s": 204.0,
+"boards": 4889,
+"duration_s": 395.1,
 "errors": {
-"0": 43,
-"429": 270
+"0": 38,
+"429": 1032
 },
 "excluded_citizen_only": 0,
-"failed": 313,
+"failed": 1070,
 "immediate": 0,
-"interns": 2895,
-"jobs": 54639,
-"new_alerts": 4,
-"ok": 535,
-"ran_at": "2026-12-28 11:05 ET",
-"throttled": 313,
+"interns": 7033,
+"jobs": 179935,
+"new_alerts": 2,
+"ok": 3819,
+"ran_at": "2026-12-28 11:12 ET",
+"throttled": 1070,
 "top_boards": 403,
 "top_ok": 359,
-"tracked_intern_postings": 37110
+"tracked_intern_postings": 37112
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9024,6 +9024,7 @@
 "frost|analyst security": 1796548796,
 "fujitsu|ai research security": 1798285089,
 "fussball club cincinnati fc cincinnati|activation day game partnerships": 1796764073,
+"fussball club cincinnati fc cincinnati|analyst performance": 1798474325,
 "fussball club cincinnati fc cincinnati|human resource": 1796922407,
 "g2|ai engineering": 1796693761,
 "gaf|analytics hr planning workforce": 1797266831,
@@ -13984,6 +13985,7 @@
 "trimedx|biomedical engineering skillbridge": 1797345546,
 "trinity life sciences|analytics associate commercial": 1797962428,
 "trinity life sciences|client tech": 1797965981,
+"trinzic|application developer goes r satellites series software": 1798474325,
 "trinzic|automation development planetary sampling": 1797364676,
 "trinzic|engineer mechanical": 1797350851,
 "triple crown|architectural design": 1797529266,
@@ -14621,5 +14623,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2481
+"sweep_n": 2482
 }
