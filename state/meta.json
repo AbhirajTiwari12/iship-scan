@@ -5922,7 +5922,7 @@
 },
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 19,
-"ashby:ai-bio": 40,
+"ashby:ai-bio": 41,
 "ashby:apiphany": 30,
 "ashby:bridger": 47,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 373,
@@ -5951,7 +5951,7 @@
 "greenhouse:hankooktireamericacorp": 101,
 "greenhouse:interwellhealth": 39,
 "greenhouse:layerzerolabs": 45,
-"greenhouse:lucidbots": 81,
+"greenhouse:lucidbots": 82,
 "greenhouse:omnicomhealth": 31,
 "greenhouse:qgenda": 81,
 "greenhouse:shein": 106,
@@ -6221,7 +6221,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 77,
-"lever:bumbleinc": 71,
+"lever:bumbleinc": 72,
 "lever:gravie": 82,
 "lever:zushealth": 61,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 60,
@@ -6315,25 +6315,25 @@
 "fails_v": 2,
 "last_digest": 1798470128,
 "last_run": {
-"boards": 4896,
-"duration_s": 559.7,
+"boards": 4699,
+"duration_s": 321.1,
 "errors": {
-"0": 39,
+"0": 41,
 "404": 3,
-"429": 1077
+"429": 879
 },
 "excluded_citizen_only": 0,
-"failed": 1119,
-"immediate": 1,
-"interns": 6996,
-"jobs": 178232,
-"new_alerts": 4,
-"ok": 3777,
-"ran_at": "2026-12-28 10:44 ET",
-"throttled": 1116,
+"failed": 923,
+"immediate": 0,
+"interns": 7048,
+"jobs": 179240,
+"new_alerts": 1,
+"ok": 3776,
+"ran_at": "2026-12-28 10:53 ET",
+"throttled": 920,
 "top_boards": 404,
-"top_ok": 367,
-"tracked_intern_postings": 37102
+"top_ok": 361,
+"tracked_intern_postings": 37104
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10341,6 +10341,7 @@
 "kraft heinz|d r technologist": 1796279464,
 "kraft heinz|development research": 1796653709,
 "kresge foundation|graduate information technology": 1797529266,
+"kroger|300 pharmacy pharmcst": 1798473237,
 "kroger|chain engineering supply": 1796058348,
 "kroger|chain information supply tech": 1796936967,
 "kroger|chain network planning supply": 1797454006,
@@ -14618,5 +14619,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2480
+"sweep_n": 2481
 }
