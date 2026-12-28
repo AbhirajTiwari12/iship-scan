@@ -5921,7 +5921,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 15,
+"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 16,
 "ashby:ai-bio": 37,
 "ashby:apiphany": 26,
 "ashby:bridger": 42,
@@ -5935,12 +5935,12 @@
 "ashby:limble": 103,
 "ashby:oligo": 47,
 "ashby:parabola-io": 78,
-"ashby:the-robotics-company": 101,
+"ashby:the-robotics-company": 102,
 "greenhouse:60decibelsinc": 53,
 "greenhouse:abnormalsecurity": 97,
 "greenhouse:adelphirealworld": 27,
 "greenhouse:amca": 86,
-"greenhouse:apolloio": 104,
+"greenhouse:apolloio": 105,
 "greenhouse:auctane": 99,
 "greenhouse:breezecash": 36,
 "greenhouse:coursera": 73,
@@ -5953,7 +5953,7 @@
 "greenhouse:layerzerolabs": 41,
 "greenhouse:lucidbots": 78,
 "greenhouse:omnicomhealth": 27,
-"greenhouse:qgenda": 80,
+"greenhouse:qgenda": 81,
 "greenhouse:shein": 106,
 "greenhouse:speechmatics": 51,
 "greenhouse:udemy": 380,
@@ -6220,10 +6220,10 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 76,
+"lever:3pillarglobal": 77,
 "lever:bumbleinc": 60,
 "lever:gravie": 78,
-"lever:zushealth": 60,
+"lever:zushealth": 61,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 60,
 "rippling:duku-ai": 76,
 "workable:coldquanta": 47,
@@ -6320,24 +6320,23 @@
 "fails_v": 2,
 "last_digest": 1798417910,
 "last_run": {
-"boards": 4895,
-"duration_s": 527.6,
+"boards": 846,
+"duration_s": 204.6,
 "errors": {
-"0": 43,
-"404": 3,
-"429": 1047
+"0": 57,
+"429": 263
 },
 "excluded_citizen_only": 0,
-"failed": 1093,
+"failed": 320,
 "immediate": 0,
-"interns": 7027,
-"jobs": 177980,
+"interns": 2969,
+"jobs": 54343,
 "new_alerts": 0,
-"ok": 3802,
-"ran_at": "2026-12-27 19:41 ET",
-"throttled": 1090,
+"ok": 526,
+"ran_at": "2026-12-27 20:15 ET",
+"throttled": 320,
 "top_boards": 404,
-"top_ok": 358,
+"top_ok": 355,
 "tracked_intern_postings": 36888
 },
 "sigs": {
@@ -14600,5 +14599,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2418
+"sweep_n": 2420
 }
