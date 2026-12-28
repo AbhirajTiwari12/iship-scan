@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Intern - Regulatory Affairs - Minneapolis, MN – Summer 2027",
-"company": "Philips",
-"posted_at": "2026-12-14 14:49 ET (first seen)",
-"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Regulatory-Affairs---Minneapolis--MN---Summer-2027_592496",
-"detected_at": "2026-12-14 14:49 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "General",
-"location": "Plymouth, Minnesota, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 77,
-"source": "workday",
-"id": "wd:philips:jobs-and-careers:592496",
-"_ts": 1797277762
-},
-{
-"role_title": "2027 Summer - Client Advisor Student Intern",
-"company": "Royal Bank of Canada",
-"posted_at": "2026-12-14 14:55 ET (first seen)",
-"link": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/BROSSARD-Quebec-Canada/XMLNAME-2027-Summer---Client-Advisor-Student-Intern_R-0000195176",
-"detected_at": "2026-12-14 14:55 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "General",
-"location": "4 Locations",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 77,
-"source": "workday",
-"id": "wd:rbc:ExternalPrivatePostingStudents:R-0000195176",
-"_ts": 1797278155
-},
-{
 "role_title": "Electrical Engineer Intern (Summer 2027)(Onsite)",
 "company": "RTX",
 "posted_at": "2026-12-14 14:59 ET (first seen)",
@@ -66669,5 +66631,24 @@
 "source": "workday",
 "id": "wd:thejacksonlaboratory:External_JAX:JR006487",
 "_ts": 1798487292
+},
+{
+"role_title": "Engineering Co-Op",
+"company": "Thermo Fisher Scientific",
+"posted_at": "2026-12-28 14:56 ET (first seen)",
+"link": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Allentown-Pennsylvania-USA/Engineering-Co-Op_R-01372098",
+"detected_at": "2026-12-28 14:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Allentown, Pennsylvania, USA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:thermofisher:ThermoFisherCareers:R-01372098",
+"_ts": 1798487797
 }
 ]
