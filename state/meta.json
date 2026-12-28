@@ -5930,7 +5930,7 @@
 "ashby:corvus-robotics": 43,
 "ashby:cursor": 407,
 "ashby:dittoai": 44,
-"ashby:icon": 20,
+"ashby:icon": 22,
 "ashby:lendable": 82,
 "ashby:limble": 103,
 "ashby:oligo": 47,
@@ -5941,7 +5941,7 @@
 "greenhouse:adelphirealworld": 31,
 "greenhouse:amca": 90,
 "greenhouse:apolloio": 108,
-"greenhouse:auctane": 101,
+"greenhouse:auctane": 103,
 "greenhouse:breezecash": 41,
 "greenhouse:coursera": 73,
 "greenhouse:cribl": 94,
@@ -6235,7 +6235,6 @@
 "workday:amplify|wd1|Amplify_Careers": 6,
 "workday:bakerhughes|wd5|BakerHughes": 6,
 "workday:bdx|wd1|EXTERNAL_CAREER_SITE_USA": 6,
-"workday:biibhr|wd3|external": 6,
 "workday:boarshead|wd1|BHC": 7,
 "workday:boeing|wd1|EXTERNAL_CAREERS": 8,
 "workday:boeing|wd1|INTERN": 6,
@@ -6318,24 +6317,24 @@
 "last_digest": 1798426812,
 "last_run": {
 "boards": 4903,
-"duration_s": 541.6,
+"duration_s": 505.9,
 "errors": {
-"0": 27,
+"0": 46,
 "404": 2,
-"429": 1049
+"429": 975
 },
 "excluded_citizen_only": 0,
-"failed": 1078,
+"failed": 1023,
 "immediate": 0,
-"interns": 7148,
-"jobs": 179563,
-"new_alerts": 2,
-"ok": 3825,
-"ran_at": "2026-12-28 02:25 ET",
-"throttled": 1076,
+"interns": 7276,
+"jobs": 181480,
+"new_alerts": 1,
+"ok": 3880,
+"ran_at": "2026-12-28 02:53 ET",
+"throttled": 1021,
 "top_boards": 403,
-"top_ok": 385,
-"tracked_intern_postings": 36957
+"top_ok": 366,
+"tracked_intern_postings": 36960
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12475,6 +12474,7 @@
 "robert bosch venture capital|bosch facility hcp management": 1796697135,
 "robert bosch venture capital|bosch hcp management quality systems": 1797385260,
 "robert bosch venture capital|bosch hcp metallurgical quality": 1797211304,
+"robert bosch venture capital|bosch hcp production": 1798444420,
 "robert bosch venture capital|bosch hcp project quality": 1797385260,
 "robert bosch venture capital|care contract customer fixed term": 1796300709,
 "robert bosch venture capital|chassis management product": 1797249134,
@@ -14603,5 +14603,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2446
+"sweep_n": 2448
 }
