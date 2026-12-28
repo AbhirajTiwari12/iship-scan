@@ -5933,7 +5933,7 @@
 "ashby:icon": 22,
 "ashby:lendable": 82,
 "ashby:limble": 103,
-"ashby:oligo": 47,
+"ashby:oligo": 48,
 "ashby:parabola-io": 83,
 "ashby:the-robotics-company": 105,
 "greenhouse:60decibelsinc": 56,
@@ -5958,7 +5958,7 @@
 "greenhouse:speechmatics": 51,
 "greenhouse:udemy": 394,
 "greenhouse:unlimitedtechnology": 31,
-"greenhouse:xai": 395,
+"greenhouse:xai": 400,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6275,7 +6275,7 @@
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 49,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 50,
 "workday:mastercard|wd1|Public_Posting_Site": 9,
 "workday:medtronic|wd1|MedtronicCareers": 6,
 "workday:medtronic|wd1|redeploymentmedtroniccareers": 6,
@@ -6284,7 +6284,7 @@
 "workday:mtb|wd5|Campus": 6,
 "workday:mymoose|wd1|careers": 6,
 "workday:ncino|wd5|nCinoCareers": 6,
-"workday:ngc|wd1|northrop_grumman_restricted_site": 75,
+"workday:ngc|wd1|northrop_grumman_restricted_site": 77,
 "workday:northwesternmutual|wd5|corporate-careers": 6,
 "workday:oreillyauto|wd1|oreilly": 6,
 "workday:paloaltonetworks|wd5|hidden-private-pawn-temp-gateway-147258369": 3,
@@ -6315,24 +6315,27 @@
 "fails_v": 2,
 "last_digest": 1798464892,
 "last_run": {
-"boards": 4889,
-"duration_s": 522.4,
+"boards": 4893,
+"duration_s": 581.1,
 "errors": {
-"0": 41,
-"429": 1048
+"0": 33,
+"403": 1,
+"404": 2,
+"429": 1075,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 1089,
+"failed": 1112,
 "immediate": 0,
-"interns": 7236,
-"jobs": 179352,
-"new_alerts": 2,
-"ok": 3800,
-"ran_at": "2026-12-28 08:47 ET",
-"throttled": 1089,
-"top_boards": 403,
-"top_ok": 360,
-"tracked_intern_postings": 37070
+"interns": 6959,
+"jobs": 177655,
+"new_alerts": 1,
+"ok": 3781,
+"ran_at": "2026-12-28 09:16 ET",
+"throttled": 1109,
+"top_boards": 404,
+"top_ok": 369,
+"tracked_intern_postings": 37078
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8214,6 +8217,7 @@
 "commonwealth of massachusetts|environmental governance social": 1797295031,
 "community health systems|5a cardiac prn student tele": 1797537505,
 "community health systems|advanced cardiac prn student therapy": 1796329843,
+"community health systems|advanced cardiac student therapy": 1798467393,
 "community health systems|i pharmacy": 1796402224,
 "community health systems|pharmacy prn": 1798049234,
 "computershare|operations securities service specialist": 1796422137,
@@ -14609,5 +14613,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2472
+"sweep_n": 2474
 }
