@@ -71115,5 +71115,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:052185ba-4b96-4d6c-9c03-210134fddb0a",
 "_ts": 1798418119
+},
+{
+"role_title": "Software Engineering Intern, Production",
+"company": "MiTek",
+"posted_at": "2026-12-26 12:09 ET",
+"link": "https://go.vansh.nyc/2bj",
+"detected_at": "2026-12-27 20:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Chesterfield, MO",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:vansh",
+"id": "fd:vansh:f0e55a6a-69ef-4895-8546-43dccf680e98",
+"_ts": 1798420722
 }
 ]
