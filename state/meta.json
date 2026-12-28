@@ -6275,7 +6275,7 @@
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 48,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 49,
 "workday:mastercard|wd1|Public_Posting_Site": 9,
 "workday:medtronic|wd1|MedtronicCareers": 6,
 "workday:medtronic|wd1|redeploymentmedtroniccareers": 6,
@@ -6315,24 +6315,25 @@
 "fails_v": 2,
 "last_digest": 1798459627,
 "last_run": {
-"boards": 4889,
-"duration_s": 540.6,
+"boards": 4694,
+"duration_s": 410.1,
 "errors": {
-"0": 44,
-"429": 1092
+"0": 37,
+"403": 1,
+"429": 843
 },
 "excluded_citizen_only": 0,
-"failed": 1136,
+"failed": 881,
 "immediate": 0,
-"interns": 6980,
-"jobs": 177646,
-"new_alerts": 1,
-"ok": 3753,
-"ran_at": "2026-12-28 08:18 ET",
-"throttled": 1136,
+"interns": 7118,
+"jobs": 179821,
+"new_alerts": 3,
+"ok": 3813,
+"ran_at": "2026-12-28 08:27 ET",
+"throttled": 880,
 "top_boards": 403,
-"top_ok": 355,
-"tracked_intern_postings": 37061
+"top_ok": 365,
+"tracked_intern_postings": 37064
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13346,7 +13347,10 @@
 "stanleygroup|design student transportation": 1798306036,
 "stantec|applied research water": 1796304179,
 "stantec|architectural": 1796234959,
+"stantec|buildings electrical engineering": 1798464479,
+"stantec|buildings engineering mechanical": 1798464479,
 "stantec|buildings engineering process": 1797868874,
+"stantec|buildings plumbing": 1798464479,
 "stantec|civil community development engineering": 1796217902,
 "stantec|civil energy engineering geotechnical resources": 1797947897,
 "stantec|civil engineering": 1797519026,
@@ -14606,5 +14610,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2470
+"sweep_n": 2471
 }
