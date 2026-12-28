@@ -70564,5 +70564,24 @@
 "source": "workday",
 "id": "wd:marmon:Marmon_Careers:JR0000047698",
 "_ts": 1798424178
+},
+{
+"role_title": "Intern - Inspection",
+"company": "GE Aerospace",
+"posted_at": "2026-12-27 22:50 ET (first seen)",
+"link": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Subang/Intern---Inspection_R5041883-1",
+"detected_at": "2026-12-27 22:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Subang",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "workday",
+"id": "wd:geaerospace:ge_externalsite:R5041883",
+"_ts": 1798429838
 }
 ]

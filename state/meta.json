@@ -6320,24 +6320,24 @@
 "fails_v": 2,
 "last_digest": 1798426812,
 "last_run": {
-"boards": 4885,
-"duration_s": 505.6,
+"boards": 846,
+"duration_s": 213.1,
 "errors": {
-"0": 30,
-"429": 1069
+"0": 46,
+"429": 244
 },
 "excluded_citizen_only": 0,
-"failed": 1099,
-"immediate": 0,
-"interns": 7024,
-"jobs": 178928,
-"new_alerts": 0,
-"ok": 3786,
-"ran_at": "2026-12-27 22:32 ET",
-"throttled": 1099,
+"failed": 290,
+"immediate": 1,
+"interns": 3018,
+"jobs": 55161,
+"new_alerts": 1,
+"ok": 556,
+"ran_at": "2026-12-27 22:50 ET",
+"throttled": 290,
 "top_boards": 403,
-"top_ok": 368,
-"tracked_intern_postings": 36904
+"top_ok": 376,
+"tracked_intern_postings": 36910
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9073,6 +9073,7 @@
 "ge aerospace|design designer external": 1796420032,
 "ge aerospace|enterprise optimization": 1796169894,
 "ge aerospace|full high hire manufacturing path school time to": 1796053718,
+"ge aerospace|inspection": 1798429838,
 "ge appliances|ai crowds insights lab synthetic": 1796402224,
 "ge appliances|design industrial long year": 1796048238,
 "ge appliances|design interaction long year": 1796048238,
@@ -14601,5 +14602,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2430
+"sweep_n": 2431
 }
