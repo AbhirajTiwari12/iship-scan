@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Dream Internship",
-"company": "Reframe Systems",
-"posted_at": "2026-12-14 11:25 ET (first seen)",
-"link": "https://zapply.jobs/l/d/ashby-reframesystems-884c94f5-d61a-4721-bffb-9cb1fe809f91?s=gh-internships-2027",
-"detected_at": "2026-12-14 11:25 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Billerica, MA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 31,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/ashby-reframesystems-884c94f5-d61a-4721-bffb-9cb1fe809f91",
-"_ts": 1797265535
-},
-{
 "role_title": "Biochemistry & Protein Science Summer Intern",
 "company": "AstraZeneca",
 "posted_at": "2026-12-14 11:32 ET (first seen)",
@@ -69386,5 +69367,43 @@
 "source": "workday",
 "id": "wd:ms:private:JR048313",
 "_ts": 1798474942
+},
+{
+"role_title": "Athens Manufacturing, Summer 2027 Co-Op",
+"company": "Johnson & Johnson",
+"posted_at": "2026-12-28 11:29 ET (first seen)",
+"link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Athens-Georgia-United-States-of-America/Athens-Manufacturing--Summer-2027-Co-Op_R-117783",
+"detected_at": "2026-12-28 11:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Athens, Georgia, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:jj:JJ:R-117783",
+"_ts": 1798475371
+},
+{
+"role_title": "GTO Manufacturing Engineering Co-op, Summer 2027",
+"company": "Johnson & Johnson",
+"posted_at": "2026-12-28 11:29 ET (first seen)",
+"link": "https://jj.wd5.myworkdayjobs.com/JJ/job/Cornelia-Georgia-United-States-of-America/GTO-Manufacturing-Engineering-Co-op--Summer-2027_R-103371",
+"detected_at": "2026-12-28 11:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Cornelia, Georgia, United States of America",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (green card)",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:jj:JJ:R-103371",
+"_ts": 1798475371
 }
 ]
