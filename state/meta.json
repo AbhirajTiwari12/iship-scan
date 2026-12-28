@@ -6316,23 +6316,23 @@
 "last_digest": 1798426812,
 "last_run": {
 "boards": 848,
-"duration_s": 220.6,
+"duration_s": 191.1,
 "errors": {
-"0": 61,
-"429": 254
+"0": 54,
+"429": 257
 },
 "excluded_citizen_only": 0,
-"failed": 315,
+"failed": 311,
 "immediate": 0,
-"interns": 2916,
-"jobs": 54258,
+"interns": 2958,
+"jobs": 54678,
 "new_alerts": 1,
-"ok": 533,
-"ran_at": "2026-12-28 04:11 ET",
-"throttled": 315,
+"ok": 537,
+"ran_at": "2026-12-28 04:15 ET",
+"throttled": 311,
 "top_boards": 403,
-"top_ok": 358,
-"tracked_intern_postings": 36998
+"top_ok": 357,
+"tracked_intern_postings": 37001
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7484,6 +7484,7 @@
 "bluecross blueshield of south carolina|all majors student": 1796049988,
 "blueskyinnovators|cci clearance cybersecurity devsecops eligible secret": 1797217009,
 "bmo|10 ai weeks": 1798449087,
+"bmo|10 analyst weeks": 1798449310,
 "bmo|analyst global markets new technical york": 1796083318,
 "bmo|analyst global markets new york": 1797988955,
 "bmo|banking ignite program s u": 1796412436,
