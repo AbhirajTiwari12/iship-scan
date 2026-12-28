@@ -1,15 +1,51 @@
-# Internship digest — Sun Dec 27, 05:33 PM ET
+# Internship digest — Sun Dec 27, 07:31 PM ET
 
-**3 new** since the last digest · 15 more from the past 12h still worth applying to.
+**21 new** since the last digest · 9 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 3 new
+## Group 3 · Smaller / lesser-known companies — 21 new
 
-- **MiTek** — [Data Scientist Intern](https://go.vansh.nyc/2bg)  
-  Earth City, MO · posted 2026-12-26 12:09 ET · AI/ML · ❔ eligibility unverified
-- **MiTek** — [AI Intern](https://go.vansh.nyc/2bh)  
-  Greenwood Village, CO · posted 2026-12-26 12:09 ET · AI/ML · ❔ eligibility unverified
-- **MiTek** — [Software Engineering Intern, Structure](https://go.vansh.nyc/2bi)  
-  Greenwood Village, CO · posted 2026-12-26 12:09 ET · SWE · ❔ eligibility unverified
+- **RouteOne** — [Software Engineer Intern - Java](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171129228_1&requisitionId=9203171129228_1)  
+  Farmington Hills, MI · posted 2026-12-27 18:51 ET · SWE · ❔ eligibility unverified
+- **RouteOne** — [Software Engineer Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171126782_1&requisitionId=9203171126782_1)  
+  Farmington Hills, MI · posted 2026-12-27 18:51 ET · SWE · ❔ eligibility unverified
+- **TransTech Group** — [Business Data Analyst Intern - AI & Fabric](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=97125276-4780-4e11-a423-c8307f114837&jobId=9201079967281_1&requisitionId=9201079967281_1)  
+  Chagrin Falls, OH · posted 2026-12-27 18:47 ET · AI/ML · ❔ eligibility unverified
+- **HORIBA** — [Technical Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbb7835e-3833-44fd-9ad9-e37beab84893&jobId=9200793311320_1&requisitionId=9200793311320_1)  
+  United States · posted 2026-12-27 18:43 ET · SWE · ❔ eligibility unverified
+- **Simmonds Precision Products** — [Software Engineer Co-op](https://myjobs.adp.com/simmondsprecision/cx/job-details?reqId=5001234587406)  
+  Vergennes, VT · posted 2026-12-27 18:35 ET · SWE · ❔ eligibility unverified
+- **Boston Public Health Commission** — [AI Engineer Intern](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001241313006)  
+  Boston, MA · posted 2026-12-27 18:31 ET · AI/ML · ❔ eligibility unverified
+- **Beech-Nut Nutrition Company** — [Category and Business Analytics Intern - Sales](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1)  
+  New Jersey | Amsterdam, NY · posted 2026-12-27 18:22 ET · SWE · ❔ eligibility unverified
+- **Plymouth Rock Assurance** — [Data Science Intern](https://myjobs.adp.com/plymouthrock/cx/job-details?reqId=5001245042200)  
+  Boston, MA · posted 2026-12-27 18:06 ET · AI/ML · ❔ eligibility unverified
+- **Powell** — [Electrical Engineering Intern](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8263)  
+  Houston, TX, United States · posted 2026-12-27 · EE/ECE
+- **Advantest** — [Electrical Engineer Intern](https://myjobs.adp.com/advantestcareers/cx/job-details?reqId=5001243637700)  
+  San Jose, CA · posted 2026-12-27 18:40 ET · EE/ECE · ❔ eligibility unverified
+- **Powell** — [Strategic Sourcing Intern](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8276)  
+  Houston, TX, United States · posted 2026-12-27 · General
+- **RouteOne** — [Business Intelligence Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2bc03731-0e10-40bd-a980-bea0d9de1afa&jobId=9203171117244_1&requisitionId=9203171117244_1)  
+  Farmington Hills, MI · posted 2026-12-27 18:51 ET · General · ❔ eligibility unverified
+- **Associated** — [Lifecycle Analyst Intern](https://myjobs.adp.com/associated/cx/job-details?reqId=5001243193106)  
+  Hanover Park, IL · posted 2026-12-27 18:36 ET · General · ❔ eligibility unverified
+- **Seminole Electric Cooperative** — [Load Forecasting Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=63c8eb61-8f10-4ecf-bbae-279ca27342ae&jobId=9201109824191_1&requisitionId=9201109824191_1)  
+  Tampa, FL · posted 2026-12-27 18:36 ET · General · ❔ eligibility unverified
+- **Boston Public Health Commission** — [Health System Navigator Intern - School Based Health Centers](https://myjobs.adp.com/bphccareers/cx/job-details?reqId=5001243716606)  
+  Boston, MA · posted 2026-12-27 18:31 ET · General · ❔ eligibility unverified
+- **Geronimo Power** — [GIS Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201700806013_1&requisitionId=9201700806013_1)  
+  Bloomington, MN · posted 2026-12-27 18:14 ET · General · ❔ eligibility unverified
+- **Geronimo Power** — [Meteorology Performance Analysis Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fbca7958-04ed-4a4a-8891-cf252ce432a2&jobId=9201661284513_1&requisitionId=9201661284513_1)  
+  Bloomington, MN · posted 2026-12-27 18:14 ET · General · ❔ eligibility unverified
+- **Powell** — [Mechanical Engineering Intern](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8262)  
+  Houston, TX, United States · posted 2026-12-27 · Other Eng
+- **Powell** — [Manufacturing Engineering Intern](https://ekcf.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8273)  
+  Northlake, IL, United States · posted 2026-12-27 · Other Eng
+- **Beech-Nut Nutrition Company** — [Engineering Co-op](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201209978359_8&requisitionId=9201209978359_8)  
+  Amsterdam, NY · posted 2026-12-27 18:22 ET · Other Eng · ❔ eligibility unverified
+- **OceanFirst Bank** — [Data and Engineering Intern - Data and Engineering](https://myjobs.adp.com/ofbexternal/cx/job-details?reqId=5001244940200)  
+  Red Bank, NJ · posted 2026-12-27 18:16 ET · Other Eng · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -29,24 +65,12 @@
 
 - **Clera** — [Product Engineer Intern, Mobile](https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a)  
   United States · posted 2026-12-27 12:14 ET · Hardware/Chips
-- **ENGIE** — [Application Development Intern - Grid Scale Renewables GIS](https://jobs.engie.com/job/HOUSTON-Intern-Application-Development-(Grid-Scale-Renewables-GIS)-TX-77056/1377257555/?ats=successfactors)  
-  Houston, TX · posted 2026-12-26 05:16 ET · SWE
-- **ENGIE** — [AI Governance & Agent Development Intern](https://jobs.engie.com/job/HOUSTON-Intern-AI-Governance-&-Agent-Development-TX-77056/1378548655/?ats=successfactors)  
-  Houston, TX · posted 2026-12-26 05:16 ET · AI/ML
-- **ENGIE** — [Application Integration Intern](https://jobs.engie.com/job/HOUSTON-Application-Integration-Intern-TX-77056/1379755655/?ats=successfactors)  
-  Houston, TX · posted 2026-12-26 05:16 ET · SWE
-- **ENGIE** — [Performance Analytics Intern](https://jobs.engie.com/job/HOUSTON-Performance-Analytics-Intern-TX-77056/1379442055/?ats=successfactors)  
-  Houston, TX · posted 2026-12-26 05:16 ET · SWE
-- **American Industrial Transport** — [Software Development & Quality Assurance Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160)  
-  St Charles, MO · posted 2026-12-27 05:38 ET · SWE · ❔ eligibility unverified
-- **American Industrial Transport** — [Data & Analytics Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897847260_114&requisitionId=9200897847260_114)  
-  St Charles, MO · posted 2026-12-27 05:38 ET · SWE · ❔ eligibility unverified
-- **CLEAR** — [Product Intern](https://job-boards.greenhouse.io/clear/jobs/8507034)  
-  NYC · posted 2026-12-26 23:13 ET · General
-- **ENGIE** — [Performance Reporting Intern](https://jobs.engie.com/job/HOUSTON-Intern,-Performance-Reporting-TX-77056/1379774355/?ats=successfactors)  
-  Houston, TX · posted 2026-12-26 05:16 ET · General
-- **ENGIE** — [Data Transformation Intern](https://jobs.engie.com/job/HOUSTON-Data-Transformation-Intern-TX-77056/1379752255/?ats=successfactors)  
-  Houston, TX · posted 2026-12-26 05:16 ET · General
+- **MiTek** — [Data Scientist Intern](https://go.vansh.nyc/2bg)  
+  Earth City, MO · posted 2026-12-26 12:09 ET · AI/ML · ❔ eligibility unverified
+- **MiTek** — [AI Intern](https://go.vansh.nyc/2bh)  
+  Greenwood Village, CO · posted 2026-12-26 12:09 ET · AI/ML · ❔ eligibility unverified
+- **MiTek** — [Software Engineering Intern, Structure](https://go.vansh.nyc/2bi)  
+  Greenwood Village, CO · posted 2026-12-26 12:09 ET · SWE · ❔ eligibility unverified
 
 ### Group 4 · Big-name non-tech companies with software teams
 

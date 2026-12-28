@@ -5953,7 +5953,7 @@
 "greenhouse:layerzerolabs": 41,
 "greenhouse:lucidbots": 78,
 "greenhouse:omnicomhealth": 27,
-"greenhouse:qgenda": 78,
+"greenhouse:qgenda": 79,
 "greenhouse:shein": 106,
 "greenhouse:speechmatics": 51,
 "greenhouse:udemy": 380,
@@ -6220,10 +6220,10 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 74,
+"lever:3pillarglobal": 75,
 "lever:bumbleinc": 60,
 "lever:gravie": 78,
-"lever:zushealth": 58,
+"lever:zushealth": 59,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 60,
 "rippling:duku-ai": 76,
 "workable:coldquanta": 47,
@@ -6318,25 +6318,25 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798410780,
+"last_digest": 1798417910,
 "last_run": {
 "boards": 849,
-"duration_s": 195.4,
+"duration_s": 205.2,
 "errors": {
-"0": 62,
-"429": 258
+"0": 50,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 320,
+"failed": 319,
 "immediate": 0,
-"interns": 3012,
-"jobs": 54518,
+"interns": 3011,
+"jobs": 54645,
 "new_alerts": 0,
-"ok": 529,
-"ran_at": "2026-12-27 19:18 ET",
-"throttled": 320,
+"ok": 530,
+"ran_at": "2026-12-27 19:31 ET",
+"throttled": 319,
 "top_boards": 404,
-"top_ok": 343,
+"top_ok": 356,
 "tracked_intern_postings": 36885
 },
 "sigs": {
@@ -14598,5 +14598,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2416
+"sweep_n": 2417
 }
