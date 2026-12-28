@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Summer 2027 Intern - AI Builder",
-"company": "Salesforce",
-"posted_at": "2026-12-14 15:56 ET (first seen)",
-"link": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372293",
-"detected_at": "2026-12-14 15:56 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "AI/ML",
-"location": "New York - New York",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:salesforce:Futureforce_Internships:JR372293",
-"_ts": 1797281781
-},
-{
-"role_title": "Product Engineering Intern 2027",
-"company": "Rehlko",
-"posted_at": "2026-12-14 15:56 ET (first seen)",
-"link": "https://rehlko.wd12.myworkdayjobs.com/Reh/job/KohlerWI/Product-Engineering-Intern-2027_R05299",
-"detected_at": "2026-12-14 15:56 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Other Eng",
-"location": "Kohler,WI",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 30,
-"source": "workday",
-"id": "wd:rehlko:Reh:R05299",
-"_ts": 1797281781
-},
-{
 "role_title": "Plant Engineering Intern (Summer 2027)",
 "company": "RTX",
 "posted_at": "2026-12-14 16:02 ET (first seen)",
@@ -66840,5 +66802,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:f8588bf0-3b9d-4d11-a399-8aedbb7e6c08",
 "_ts": 1798491182
+},
+{
+"role_title": "Acoustic and Vibration Technologies Intern (Summer 2027)",
+"company": "Draper",
+"posted_at": "2026-12-28 15:56 ET (first seen)",
+"link": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Acoustic-and-Vibration-Technologies-Intern--Summer-2027-_JR003003-1",
+"detected_at": "2026-12-28 15:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Cambridge, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "workday",
+"id": "wd:draper:Draper_Careers:JR003003",
+"_ts": 1798491396
 }
 ]

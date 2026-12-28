@@ -6028,7 +6028,7 @@
 "greenhouse:apolloio": 108,
 "greenhouse:auctane": 103,
 "greenhouse:breezecash": 41,
-"greenhouse:coursera": 85,
+"greenhouse:coursera": 86,
 "greenhouse:cribl": 94,
 "greenhouse:defenseunicorns": 40,
 "greenhouse:drivewealth": 78,
@@ -6400,24 +6400,24 @@
 "last_digest": 1798486300,
 "last_run": {
 "boards": 857,
-"duration_s": 210.4,
+"duration_s": 213.1,
 "errors": {
-"0": 53,
+"0": 50,
 "404": 1,
-"429": 269
+"429": 265
 },
 "excluded_citizen_only": 0,
-"failed": 323,
+"failed": 316,
 "immediate": 1,
-"interns": 2875,
-"jobs": 54506,
-"new_alerts": 2,
-"ok": 534,
-"ran_at": "2026-12-28 15:53 ET",
-"throttled": 322,
+"interns": 2917,
+"jobs": 54835,
+"new_alerts": 1,
+"ok": 541,
+"ran_at": "2026-12-28 15:56 ET",
+"throttled": 315,
 "top_boards": 405,
-"top_ok": 356,
-"tracked_intern_postings": 37582
+"top_ok": 357,
+"tracked_intern_postings": 37583
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8679,6 +8679,7 @@
 "dp world|contracts sourcing strategic": 1796817773,
 "draftkings|data engineer": 1796068129,
 "draper|a fp": 1796411404,
+"draper|acoustic technologies vibration": 1798491396,
 "draper|closeout contracts": 1797361185,
 "draper|concepts design systems": 1796744718,
 "draper|contested environment integration test": 1797523847,
