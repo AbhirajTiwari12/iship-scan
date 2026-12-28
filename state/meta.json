@@ -6321,23 +6321,23 @@
 "last_digest": 1798417910,
 "last_run": {
 "boards": 849,
-"duration_s": 205.2,
+"duration_s": 188.9,
 "errors": {
-"0": 50,
+"0": 46,
 "429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 319,
+"failed": 315,
 "immediate": 0,
-"interns": 3011,
-"jobs": 54645,
-"new_alerts": 0,
-"ok": 530,
-"ran_at": "2026-12-27 19:31 ET",
-"throttled": 319,
+"interns": 3087,
+"jobs": 54628,
+"new_alerts": 1,
+"ok": 534,
+"ran_at": "2026-12-27 19:35 ET",
+"throttled": 315,
 "top_boards": 404,
-"top_ok": 356,
-"tracked_intern_postings": 36885
+"top_ok": 357,
+"tracked_intern_postings": 36888
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11100,6 +11100,7 @@
 "milwaukee brewers|events meetings": 1797521482,
 "milwaukee bucks|analytics business strategy": 1797785001,
 "milwaukee bucks|developer digital platforms": 1797785001,
+"milwaukee bucks|insights research": 1798418119,
 "minitab|devops engineering software": 1796224899,
 "minitab|digital marketing": 1796071732,
 "minnesota childrens museum|costume design props": 1796305108,
