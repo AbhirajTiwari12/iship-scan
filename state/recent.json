@@ -69367,5 +69367,24 @@
 "source": "greenhouse",
 "id": "gh:fccincinnati:8243928003",
 "_ts": 1798474325
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-28 11:22 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Long-Beach-California-United-States-of-America/Intern_JR048313",
+"detected_at": "2026-12-28 11:22 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Long Beach, California, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR048313",
+"_ts": 1798474942
 }
 ]

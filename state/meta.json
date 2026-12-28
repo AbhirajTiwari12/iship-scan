@@ -6315,24 +6315,24 @@
 "fails_v": 2,
 "last_digest": 1798470128,
 "last_run": {
-"boards": 848,
-"duration_s": 184.1,
+"boards": 4692,
+"duration_s": 425.1,
 "errors": {
-"0": 47,
-"429": 265
+"0": 20,
+"429": 867
 },
 "excluded_citizen_only": 0,
-"failed": 312,
-"immediate": 0,
-"interns": 2890,
-"jobs": 54590,
-"new_alerts": 0,
-"ok": 536,
-"ran_at": "2026-12-28 11:18 ET",
-"throttled": 312,
+"failed": 887,
+"immediate": 1,
+"interns": 7099,
+"jobs": 180474,
+"new_alerts": 1,
+"ok": 3805,
+"ran_at": "2026-12-28 11:22 ET",
+"throttled": 887,
 "top_boards": 403,
-"top_ok": 361,
-"tracked_intern_postings": 37112
+"top_ok": 380,
+"tracked_intern_postings": 37114
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11264,7 +11264,7 @@
 "moog|excellence operational": 1797266637,
 "moog|manufacturing": 1796154318,
 "moog|systems test": 1796951604,
-"morgan stanley|": 1798472002,
+"morgan stanley|": 1798474942,
 "morgan stanley|pwm": 1797345365,
 "morgan street|security": 1796867566,
 "morningstar|": 1796156081,
@@ -14623,5 +14623,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2482
+"sweep_n": 2483
 }
