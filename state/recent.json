@@ -70260,5 +70260,24 @@
 "source": "workday",
 "id": "wd:gevernova:only_confidential_executive_recruiting:R5062973",
 "_ts": 1798436555
+},
+{
+"role_title": "Digital Customer Experience Student - Summer 2027 (4 months)",
+"company": "Canadian Tire",
+"posted_at": "2026-12-28 01:55 ET (first seen)",
+"link": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644",
+"detected_at": "2026-12-28 01:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Oakville, ON",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:canadiantirecorporation:Enterprise_External_Careers_Site:JR168644",
+"_ts": 1798440922
 }
 ]
