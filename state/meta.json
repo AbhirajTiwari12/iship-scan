@@ -5544,6 +5544,7 @@
 "workday:saputo|wd5|saputo_external_careers": 1795995225,
 "workday:sarahbush|wd1|sarahbush": 1795995225,
 "workday:sarepta|wd5|sarepta_external": 1795995225,
+"workday:sargentlundy|wd503|SargentLundyCareers": 1798492012,
 "workday:sartorius|wd3|sartoriuscareers": 1795999879,
 "workday:sbasite|wd5|SBA_Communications_Careers": 1795995225,
 "workday:sbdinc|wd1|Stanley_Black_Decker_Career_Site": 1795995225,
@@ -6030,7 +6031,7 @@
 "greenhouse:breezecash": 41,
 "greenhouse:coursera": 86,
 "greenhouse:cribl": 94,
-"greenhouse:defenseunicorns": 40,
+"greenhouse:defenseunicorns": 41,
 "greenhouse:drivewealth": 78,
 "greenhouse:goldenpetbrands": 21,
 "greenhouse:hankooktireamericacorp": 101,
@@ -6399,24 +6400,25 @@
 "fails_v": 2,
 "last_digest": 1798491613,
 "last_run": {
-"boards": 858,
-"duration_s": 205.4,
+"boards": 4971,
+"duration_s": 354.2,
 "errors": {
-"0": 46,
-"429": 276
+"0": 49,
+"404": 1,
+"429": 1056
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 1,
-"interns": 2913,
-"jobs": 54546,
-"new_alerts": 1,
-"ok": 536,
-"ran_at": "2026-12-28 16:00 ET",
-"throttled": 322,
+"failed": 1106,
+"immediate": 0,
+"interns": 7227,
+"jobs": 180963,
+"new_alerts": 4,
+"ok": 3865,
+"ran_at": "2026-12-28 16:06 ET",
+"throttled": 1105,
 "top_boards": 403,
-"top_ok": 358,
-"tracked_intern_postings": 37587
+"top_ok": 353,
+"tracked_intern_postings": 37593
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8298,6 +8300,8 @@
 "collaborative robotics|engineering test": 1797380765,
 "collaborative robotics|platform swe": 1797371650,
 "colliers|rotterdam valuations": 1797235841,
+"cologix|analyst it management project": 1798492012,
+"cologix|analytics business data intelligence": 1798492012,
 "colonial pipeline|cyber": 1797267850,
 "coloplast|design instructional": 1796202102,
 "colorfuel|developer software": 1796417557,
@@ -13069,6 +13073,7 @@
 "saputo|engineering process": 1796070605,
 "saputo|maintenance": 1797267850,
 "saputo|maintenance reliability": 1796654248,
+"sargent and lundy|1 electrical energy engineer entry industrial level": 1798492012,
 "sargent and lundy|cad drafter nuclear": 1796075264,
 "sargent and lundy|controls engineering instrumentation nuclear": 1796048238,
 "sargent and lundy|cyber security": 1798442703,
@@ -13414,6 +13419,7 @@
 "socotec|building envelope": 1798129865,
 "socotec|construction engineering materials technician": 1798129865,
 "socotec|engineering fire life safety": 1798129865,
+"socotec|laboratory technician": 1798492012,
 "solar turbines|ehs": 1797266831,
 "solar turbines|engineering": 1796411618,
 "solenis|": 1797267850,
@@ -14785,5 +14791,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2501
+"sweep_n": 2502
 }
