@@ -6401,23 +6401,23 @@
 "fails_v": 2,
 "last_digest": 1798491613,
 "last_run": {
-"boards": 858,
-"duration_s": 190.1,
+"boards": 861,
+"duration_s": 183.0,
 "errors": {
-"0": 41,
-"429": 269
+"0": 63,
+"429": 258
 },
 "excluded_citizen_only": 0,
-"failed": 310,
+"failed": 321,
 "immediate": 0,
-"interns": 2999,
-"jobs": 54982,
-"new_alerts": 2,
-"ok": 548,
-"ran_at": "2026-12-28 16:54 ET",
-"throttled": 310,
-"top_boards": 403,
-"top_ok": 365,
+"interns": 3004,
+"jobs": 54802,
+"new_alerts": 0,
+"ok": 540,
+"ran_at": "2026-12-28 17:11 ET",
+"throttled": 321,
+"top_boards": 404,
+"top_ok": 354,
 "tracked_intern_postings": 37636
 },
 "sigs": {
@@ -14814,5 +14814,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2505
+"sweep_n": 2506
 }
