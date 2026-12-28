@@ -66821,5 +66821,24 @@
 "source": "workday",
 "id": "wd:draper:Draper_Careers:JR003003",
 "_ts": 1798491396
+},
+{
+"role_title": "UX Designer Intern",
+"company": "Workday",
+"posted_at": "2026-12-28 16:00 ET (first seen)",
+"link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/USA-CA-Pleasanton/UX-Designer-Intern_JR-0112808",
+"detected_at": "2026-12-28 16:00 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "USA, CA, Pleasanton",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 80,
+"source": "workday",
+"id": "wd:workday:Workday_Early_Career:JR-0112808",
+"_ts": 1798491613
 }
 ]

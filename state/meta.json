@@ -6397,27 +6397,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798486300,
+"last_digest": 1798491613,
 "last_run": {
-"boards": 857,
-"duration_s": 213.1,
+"boards": 858,
+"duration_s": 205.4,
 "errors": {
-"0": 50,
-"404": 1,
-"429": 265
+"0": 46,
+"429": 276
 },
 "excluded_citizen_only": 0,
-"failed": 316,
+"failed": 322,
 "immediate": 1,
-"interns": 2917,
-"jobs": 54835,
+"interns": 2913,
+"jobs": 54546,
 "new_alerts": 1,
-"ok": 541,
-"ran_at": "2026-12-28 15:56 ET",
-"throttled": 315,
-"top_boards": 405,
-"top_ok": 357,
-"tracked_intern_postings": 37583
+"ok": 536,
+"ran_at": "2026-12-28 16:00 ET",
+"throttled": 322,
+"top_boards": 403,
+"top_ok": 358,
+"tracked_intern_postings": 37587
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14627,6 +14626,7 @@
 "workday|canada engineer learning machine": 1796619251,
 "workday|cohort workday": 1796325346,
 "workday|data scientist": 1797291452,
+"workday|designer ux": 1798491613,
 "worldvision|analytics data impact": 1797130887,
 "worthington enterprises|development engineering new product": 1797454410,
 "worthington enterprises|it": 1798050263,
