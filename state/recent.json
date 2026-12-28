@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Pharmacy Pre-Grad Intern - WM",
-"company": "Walmart",
-"posted_at": "2026-12-14 17:41 ET (first seen)",
-"link": "https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-TX-COLUMBUS-00503-WAL-MART/Pharmacy-Pre-Grad-Intern---WM_R-2738513-2",
-"detected_at": "2026-12-14 17:41 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "(USA) TX COLUMBUS 00503 WAL-MART",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:walmart:Non-WorkdayInternal:R-2738513",
-"_ts": 1797288075
-},
-{
 "role_title": "Applied AI Engineering Intern",
 "company": "Toll Brothers",
 "posted_at": "2026-12-14 17:37 ET",
@@ -66631,5 +66612,43 @@
 "source": "lever",
 "id": "lv:cologix:4a975e22-0aa4-4c90-8fe6-21645f0c2ff6",
 "_ts": 1798497231
+},
+{
+"role_title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-28 17:43 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420",
+"detected_at": "2026-12-28 17:43 ET",
+"priority": "DIGEST",
+"group": 0,
+"tier": "A",
+"category": "AI/ML",
+"location": "US, CA, Santa Clara",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "MBA",
+"score": 89,
+"source": "workday",
+"id": "wd:nvidia:nvidiaexternalcareersite:JR2028420",
+"_ts": 1798497786
+},
+{
+"role_title": "AI Research Intern - Product",
+"company": "Institute of Foundation Models",
+"posted_at": "2026-12-28 17:37 ET",
+"link": "https://jobs.lever.co/ifm-us/4438cd6d-44cd-4945-a861-311c0b4015b8",
+"detected_at": "2026-12-28 17:43 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "lever",
+"id": "lv:ifm-us:4438cd6d-44cd-4945-a861-311c0b4015b8",
+"_ts": 1798497786
 }
 ]

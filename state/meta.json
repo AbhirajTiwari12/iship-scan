@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798497040,
 "last_run": {
-"boards": 4973,
-"duration_s": 535.8,
+"boards": 4781,
+"duration_s": 354.2,
 "errors": {
-"0": 26,
-"429": 1089
+"0": 54,
+"429": 897
 },
 "excluded_citizen_only": 0,
-"failed": 1115,
+"failed": 951,
 "immediate": 0,
-"interns": 7237,
-"jobs": 179921,
+"interns": 7246,
+"jobs": 180373,
 "new_alerts": 2,
-"ok": 3858,
-"ran_at": "2026-12-28 17:33 ET",
-"throttled": 1115,
+"ok": 3830,
+"ran_at": "2026-12-28 17:43 ET",
+"throttled": 951,
 "top_boards": 404,
-"top_ok": 377,
-"tracked_intern_postings": 37646
+"top_ok": 348,
+"tracked_intern_postings": 37649
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10037,6 +10037,7 @@
 "instacart|engineer learning machine phd": 1797370312,
 "institute for building technology and safety|ai contact customer testing": 1797457485,
 "institute of electrical and electronics engineers|management product": 1797614773,
+"institute of foundation models|ai product research": 1798497786,
 "institute of nuclear power operations|analyst application programmer services": 1798195103,
 "insulet|analytics august hybrid june product": 1797881864,
 "insulet|analytics product": 1797885646,
@@ -11879,7 +11880,7 @@
 "nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai applications engineering hardware physical": 1796077467,
 "nvidia|ai communications local marketing": 1797390536,
-"nvidia|ai content creation gaming management mba pc product": 1798497231,
+"nvidia|ai content creation gaming management mba pc product": 1798497786,
 "nvidia|ai developer performance soc technology": 1796305887,
 "nvidia|ai developer physical relations": 1797376479,
 "nvidia|ai digital factory twin": 1797471384,
@@ -14817,5 +14818,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2508
+"sweep_n": 2509
 }
