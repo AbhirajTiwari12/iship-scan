@@ -6315,24 +6315,24 @@
 "fails_v": 2,
 "last_digest": 1798475571,
 "last_run": {
-"boards": 4889,
-"duration_s": 545.7,
+"boards": 4692,
+"duration_s": 436.6,
 "errors": {
-"0": 43,
-"429": 1058
+"0": 14,
+"429": 832
 },
 "excluded_citizen_only": 0,
-"failed": 1101,
-"immediate": 0,
-"interns": 6988,
-"jobs": 177980,
-"new_alerts": 3,
-"ok": 3788,
-"ran_at": "2026-12-28 11:42 ET",
-"throttled": 1101,
+"failed": 846,
+"immediate": 1,
+"interns": 7038,
+"jobs": 181023,
+"new_alerts": 2,
+"ok": 3846,
+"ran_at": "2026-12-28 11:52 ET",
+"throttled": 846,
 "top_boards": 403,
-"top_ok": 359,
-"tracked_intern_postings": 37126
+"top_ok": 390,
+"tracked_intern_postings": 37128
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12273,7 +12273,7 @@
 "ralliant|engineering platform software": 1796074175,
 "ralliant|engineering quantum sensing": 1796925783,
 "ralliant|engineering software": 1796397793,
-"ramboll|air quality": 1796734782,
+"ramboll|air quality": 1798476733,
 "ramboll|analyst aug feb placement wind": 1797325384,
 "ramboll|copy environment health": 1798034775,
 "ramboll|engineering environmental science": 1796228343,
@@ -13793,6 +13793,7 @@
 "texas instruments|atd engineer product test": 1796311273,
 "texas instruments|austin engineering sales tx": 1796414868,
 "texas instruments|design digital engineering verification": 1796153155,
+"texas instruments|digital experience marketing operations web": 1798476733,
 "texas instruments|eng product test": 1796748858,
 "texas instruments|engineer kilby labs learning machine research": 1796166684,
 "texas instruments|engineer magnetics systems": 1796429146,
@@ -14629,5 +14630,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2484
+"sweep_n": 2485
 }
