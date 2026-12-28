@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Chemical Analysis Intern (Summer 2027) (On-Site)",
-"company": "RTX",
-"posted_at": "2026-12-14 14:36 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893966?s=gh-internships-2027",
-"detected_at": "2026-12-14 14:36 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "Other Eng",
-"location": "AZ-TUCSON-M02",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 66,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893966",
-"_ts": 1797276982
-},
-{
 "role_title": "Landscape Architect Intern",
 "company": "Dewberry",
 "posted_at": "2026-12-14 14:39 ET (first seen)",
@@ -66650,5 +66631,24 @@
 "source": "oracle",
 "id": "or:hdox:CX_1:76789",
 "_ts": 1798486520
+},
+{
+"role_title": "Mechanical Engineering Intern - Summer 2027",
+"company": "WSP",
+"posted_at": "2026-12-28",
+"link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613",
+"detected_at": "2026-12-28 14:38 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "San Diego, CA, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "oracle",
+"id": "or:emit:CX_2001:100613",
+"_ts": 1798486708
 }
 ]

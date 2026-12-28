@@ -5925,14 +5925,14 @@
 "ashby:ai-bio": 41,
 "ashby:apiphany": 30,
 "ashby:bridger": 47,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 382,
-"ashby:context": 84,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 383,
+"ashby:context": 85,
 "ashby:corvus-robotics": 43,
 "ashby:cursor": 407,
 "ashby:dittoai": 48,
 "ashby:icon": 22,
 "ashby:lendable": 86,
-"ashby:limble": 105,
+"ashby:limble": 106,
 "ashby:oligo": 51,
 "ashby:parabola-io": 83,
 "ashby:the-robotics-company": 105,
@@ -6314,25 +6314,25 @@
 "fails_v": 2,
 "last_digest": 1798486300,
 "last_run": {
-"boards": 852,
-"duration_s": 185.4,
+"boards": 4903,
+"duration_s": 566.6,
 "errors": {
-"0": 57,
-"404": 1,
-"429": 276
+"0": 44,
+"404": 3,
+"429": 1084
 },
 "excluded_citizen_only": 0,
-"failed": 334,
+"failed": 1131,
 "immediate": 0,
-"interns": 2833,
-"jobs": 53951,
+"interns": 6871,
+"jobs": 177139,
 "new_alerts": 1,
-"ok": 518,
-"ran_at": "2026-12-28 14:35 ET",
-"throttled": 333,
+"ok": 3772,
+"ran_at": "2026-12-28 14:38 ET",
+"throttled": 1128,
 "top_boards": 403,
-"top_ok": 350,
-"tracked_intern_postings": 37211
+"top_ok": 362,
+"tracked_intern_postings": 37212
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14529,7 +14529,7 @@
 "wsp|electrical engineering substation": 1796932740,
 "wsp|engineering geotechnical": 1796660044,
 "wsp|engineering line transmission": 1797521482,
-"wsp|engineering mechanical": 1798477954,
+"wsp|engineering mechanical": 1798486708,
 "wsp|engineering resources water": 1797373398,
 "wsp|engineering structural": 1797373398,
 "wsp|engineering substation": 1797519692,
@@ -14657,5 +14657,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2495
+"sweep_n": 2496
 }
