@@ -5929,7 +5929,7 @@
 "ashby:context": 82,
 "ashby:corvus-robotics": 43,
 "ashby:cursor": 407,
-"ashby:dittoai": 45,
+"ashby:dittoai": 47,
 "ashby:icon": 22,
 "ashby:lendable": 86,
 "ashby:limble": 103,
@@ -6315,24 +6315,24 @@
 "last_digest": 1798480890,
 "last_run": {
 "boards": 4896,
-"duration_s": 484.2,
+"duration_s": 525.2,
 "errors": {
-"0": 19,
+"0": 54,
 "404": 1,
-"429": 991
+"429": 1073
 },
 "excluded_citizen_only": 0,
-"failed": 1011,
-"immediate": 0,
-"interns": 7174,
-"jobs": 182097,
-"new_alerts": 0,
-"ok": 3885,
-"ran_at": "2026-12-28 13:11 ET",
-"throttled": 1010,
+"failed": 1128,
+"immediate": 1,
+"interns": 6876,
+"jobs": 177293,
+"new_alerts": 1,
+"ok": 3768,
+"ran_at": "2026-12-28 13:39 ET",
+"throttled": 1127,
 "top_boards": 403,
-"top_ok": 386,
-"tracked_intern_postings": 37166
+"top_ok": 350,
+"tracked_intern_postings": 37174
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13512,7 +13512,7 @@
 "state street|development full jan june stack time": 1797488736,
 "state street|engineer full intergration jan june services software time": 1797488736,
 "state street|engineer full jan june software time": 1796130354,
-"state street|engineering full jan june software time": 1796653709,
+"state street|engineering full jan june software time": 1798483185,
 "state street|liquidity product team": 1796254462,
 "statestreet|engineer full jan june software time": 1796154138,
 "stbancorp|management product systems": 1796061722,
@@ -14640,5 +14640,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2490
+"sweep_n": 2492
 }
