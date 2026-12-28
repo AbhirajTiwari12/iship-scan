@@ -5947,7 +5947,7 @@
 "greenhouse:cribl": 94,
 "greenhouse:defenseunicorns": 40,
 "greenhouse:drivewealth": 74,
-"greenhouse:goldenpetbrands": 20,
+"greenhouse:goldenpetbrands": 21,
 "greenhouse:hankooktireamericacorp": 101,
 "greenhouse:interwellhealth": 39,
 "greenhouse:layerzerolabs": 45,
@@ -6226,8 +6226,8 @@
 "lever:zushealth": 61,
 "oracle:jpmc.fa.oraclecloud.com|CX_1001": 60,
 "rippling:duku-ai": 80,
-"workable:coldquanta": 49,
-"workable:twgai": 95,
+"workable:coldquanta": 50,
+"workable:twgai": 96,
 "workday:23andme|wd5|23": 9,
 "workday:advanceauto|wd5|advanceexternalcareers": 6,
 "workday:ameriprise|wd5|Ameriprise": 6,
@@ -6315,25 +6315,24 @@
 "fails_v": 2,
 "last_digest": 1798459627,
 "last_run": {
-"boards": 4899,
-"duration_s": 554.4,
+"boards": 4889,
+"duration_s": 540.6,
 "errors": {
-"0": 47,
-"404": 2,
-"429": 1081
+"0": 44,
+"429": 1092
 },
 "excluded_citizen_only": 0,
-"failed": 1130,
+"failed": 1136,
 "immediate": 0,
-"interns": 6993,
-"jobs": 177204,
-"new_alerts": 0,
-"ok": 3769,
-"ran_at": "2026-12-28 07:48 ET",
-"throttled": 1128,
+"interns": 6980,
+"jobs": 177646,
+"new_alerts": 1,
+"ok": 3753,
+"ran_at": "2026-12-28 08:18 ET",
+"throttled": 1136,
 "top_boards": 403,
-"top_ok": 359,
-"tracked_intern_postings": 37058
+"top_ok": 355,
+"tracked_intern_postings": 37061
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8864,7 +8863,7 @@
 "fedex freight|10591 apprentice b class driver": 1797519026,
 "fedex freight|apprentice b class driver": 1797517295,
 "fedex freight|apprentice city driver": 1797890866,
-"fedex freight|apprentice driver road": 1798005441,
+"fedex freight|apprentice driver road": 1798463921,
 "feg investment advisors|engineer software": 1798301102,
 "fidelity investments|analyst equity research": 1796398350,
 "fidelity investments|corporate services support undergraduate": 1796937563,
@@ -14607,5 +14606,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2468
+"sweep_n": 2470
 }
