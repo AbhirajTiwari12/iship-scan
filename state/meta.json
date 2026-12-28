@@ -5931,7 +5931,7 @@
 "ashby:cursor": 407,
 "ashby:dittoai": 44,
 "ashby:icon": 22,
-"ashby:lendable": 82,
+"ashby:lendable": 83,
 "ashby:limble": 103,
 "ashby:oligo": 51,
 "ashby:parabola-io": 83,
@@ -5946,7 +5946,7 @@
 "greenhouse:coursera": 73,
 "greenhouse:cribl": 94,
 "greenhouse:defenseunicorns": 40,
-"greenhouse:drivewealth": 74,
+"greenhouse:drivewealth": 75,
 "greenhouse:goldenpetbrands": 21,
 "greenhouse:hankooktireamericacorp": 101,
 "greenhouse:interwellhealth": 39,
@@ -5954,7 +5954,7 @@
 "greenhouse:lucidbots": 82,
 "greenhouse:omnicomhealth": 31,
 "greenhouse:qgenda": 81,
-"greenhouse:shein": 106,
+"greenhouse:shein": 107,
 "greenhouse:speechmatics": 51,
 "greenhouse:udemy": 394,
 "greenhouse:unlimitedtechnology": 31,
@@ -6254,7 +6254,7 @@
 "workday:gen|wd1|careers": 46,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
 "workday:gsk|wd5|GSKCareers": 6,
-"workday:gtsgbu|wd3|Careers": 265,
+"workday:gtsgbu|wd3|Careers": 266,
 "workday:guardianlife|wd5|guardian-life-careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
@@ -6314,25 +6314,26 @@
 "fails_v": 2,
 "last_digest": 1798475571,
 "last_run": {
-"boards": 850,
-"duration_s": 184.2,
+"boards": 4903,
+"duration_s": 453.8,
 "errors": {
-"0": 51,
+"0": 46,
 "403": 1,
-"429": 247
+"404": 3,
+"429": 991
 },
 "excluded_citizen_only": 0,
-"failed": 299,
-"immediate": 1,
-"interns": 2993,
-"jobs": 55129,
-"new_alerts": 3,
-"ok": 551,
-"ran_at": "2026-12-28 12:06 ET",
-"throttled": 298,
+"failed": 1041,
+"immediate": 0,
+"interns": 7021,
+"jobs": 180687,
+"new_alerts": 1,
+"ok": 3862,
+"ran_at": "2026-12-28 12:12 ET",
+"throttled": 1037,
 "top_boards": 403,
-"top_ok": 366,
-"tracked_intern_postings": 37140
+"top_ok": 362,
+"tracked_intern_postings": 37142
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14507,7 +14508,7 @@
 "wsp|electrical engineering substation": 1796932740,
 "wsp|engineering geotechnical": 1796660044,
 "wsp|engineering line transmission": 1797521482,
-"wsp|engineering mechanical": 1798064821,
+"wsp|engineering mechanical": 1798477954,
 "wsp|engineering resources water": 1797373398,
 "wsp|engineering structural": 1797373398,
 "wsp|engineering substation": 1797519692,
@@ -14634,5 +14635,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2485
+"sweep_n": 2486
 }
