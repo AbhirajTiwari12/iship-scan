@@ -1,24 +1,5 @@
 [
 {
-"role_title": "WPP Media Graduate Internship: Performance and Programmatic",
-"company": "WPP Media",
-"posted_at": "2026-12-14 06:00 ET",
-"link": "https://job-boards.greenhouse.io/wppmedia/jobs/5509664008",
-"detected_at": "2026-12-14 06:03 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Beirut, Lebanon",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "greenhouse",
-"id": "gh:wppmedia:5509664008",
-"_ts": 1797246229
-},
-{
 "role_title": "KHAI Agentic AI Platform Intern-2027",
 "company": "NVIDIA",
 "posted_at": "2026-12-14 06:23 ET (first seen)",
@@ -70089,5 +70070,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:bs.com/External/job/Chicago-IL-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031550",
 "_ts": 1798449310
+},
+{
+"role_title": "College Intern - Technical",
+"company": "Teledyne",
+"posted_at": "2026-12-28 06:05 ET (first seen)",
+"link": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433?utm_source=zapply",
+"detected_at": "2026-12-28 06:05 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "Woodridge, IL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "feed:zapply",
+"id": "fd:zapply:d1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433",
+"_ts": 1798455921
+},
+{
+"role_title": "Sustainability Engineer Intern",
+"company": "Ball",
+"posted_at": "2026-12-28 05:54 ET",
+"link": "https://jobs.ball.com/corp_packaging/job/Westminster-Intern,-Sustainability-Engineering-CO-80021/1460330300/?ats=successfactors",
+"detected_at": "2026-12-28 06:05 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Westminster, CO",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "feed:simplify",
+"id": "fd:simplify:fcf8c020-5064-42ee-86a2-be3fad6d027a",
+"_ts": 1798455921
 }
 ]
