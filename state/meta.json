@@ -5925,14 +5925,14 @@
 "ashby:ai-bio": 41,
 "ashby:apiphany": 30,
 "ashby:bridger": 47,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 373,
-"ashby:context": 82,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 376,
+"ashby:context": 83,
 "ashby:corvus-robotics": 43,
 "ashby:cursor": 407,
-"ashby:dittoai": 47,
+"ashby:dittoai": 48,
 "ashby:icon": 22,
 "ashby:lendable": 86,
-"ashby:limble": 103,
+"ashby:limble": 104,
 "ashby:oligo": 51,
 "ashby:parabola-io": 83,
 "ashby:the-robotics-company": 105,
@@ -6314,25 +6314,25 @@
 "fails_v": 2,
 "last_digest": 1798480890,
 "last_run": {
-"boards": 4896,
-"duration_s": 525.2,
+"boards": 4903,
+"duration_s": 393.7,
 "errors": {
-"0": 54,
-"404": 1,
-"429": 1073
+"0": 33,
+"404": 3,
+"429": 1041
 },
 "excluded_citizen_only": 0,
-"failed": 1128,
-"immediate": 1,
-"interns": 6876,
-"jobs": 177293,
+"failed": 1077,
+"immediate": 0,
+"interns": 7118,
+"jobs": 180540,
 "new_alerts": 1,
-"ok": 3768,
-"ran_at": "2026-12-28 13:39 ET",
-"throttled": 1127,
+"ok": 3826,
+"ran_at": "2026-12-28 14:08 ET",
+"throttled": 1074,
 "top_boards": 403,
-"top_ok": 350,
-"tracked_intern_postings": 37174
+"top_ok": 375,
+"tracked_intern_postings": 37179
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14521,6 +14521,7 @@
 "wsp|environmental": 1797368227,
 "wsp|environmental planning": 1796757276,
 "wsp|field services": 1797396271,
+"wsp|geology": 1798484888,
 "wsp|gis": 1797303892,
 "wsp|grid intelligent solutions": 1797502012,
 "wsp|safety": 1797500301,
@@ -14640,5 +14641,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2492
+"sweep_n": 2494
 }
