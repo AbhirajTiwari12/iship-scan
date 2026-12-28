@@ -6315,24 +6315,24 @@
 "fails_v": 2,
 "last_digest": 1798475571,
 "last_run": {
-"boards": 4692,
-"duration_s": 436.6,
+"boards": 848,
+"duration_s": 196.7,
 "errors": {
-"0": 14,
-"429": 832
+"0": 288,
+"429": 36
 },
 "excluded_citizen_only": 0,
-"failed": 846,
-"immediate": 1,
-"interns": 7038,
-"jobs": 181023,
+"failed": 324,
+"immediate": 2,
+"interns": 2117,
+"jobs": 52360,
 "new_alerts": 2,
-"ok": 3846,
-"ran_at": "2026-12-28 11:52 ET",
-"throttled": 846,
+"ok": 524,
+"ran_at": "2026-12-28 11:59 ET",
+"throttled": 324,
 "top_boards": 403,
-"top_ok": 390,
-"tracked_intern_postings": 37128
+"top_ok": 392,
+"tracked_intern_postings": 37130
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6733,6 +6733,7 @@
 "american axle|controls engineering kettering": 1797414702,
 "american cancer society cancer action network|education health outreach prevention project public student tobacco viva": 1796248580,
 "american eagle financial credit unionorporated|endpoint it systems": 1796586270,
+"american electric power|apprentice i iii telecom": 1798477175,
 "american electric power|areas columbus engineering nearby oh": 1796324767,
 "american electric power|areas columbus nearby oh technology": 1796074175,
 "american electric power|design experience user": 1796312640,
@@ -11068,6 +11069,7 @@
 "microsoft|ai digital fabrication machines materials models research": 1796332802,
 "microsoft|ai efficient research": 1797440872,
 "microsoft|ai engineer llm ml opportunities redmond software students university": 1796112596,
+"microsoft|ai frameworks research": 1798477175,
 "microsoft|ai gpu inference optimization research": 1797359551,
 "microsoft|ai interaction learning msr research": 1797878649,
 "microsoft|applied locations multiple opportunities phd science": 1797535097,

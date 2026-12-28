@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Multifunctional IS Analyst - Intern",
-"company": "Lockheed Martin",
-"posted_at": "2026-12-14 11:55 ET (first seen)",
-"link": "https://zapply.jobs/l/d/eightfold-lockheedmartin-996477501057?s=gh-internships-2027",
-"detected_at": "2026-12-14 11:55 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "General",
-"location": "Eielson AFB, AK",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 75,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/eightfold-lockheedmartin-996477501057",
-"_ts": 1797267310
-},
-{
 "role_title": "AI Engineer Intern",
 "company": "T-Mobile",
 "posted_at": "2026-12-13 19:00 ET",
@@ -68303,5 +68284,43 @@
 "source": "smartrecruiters",
 "id": "sr:Ramboll3:744000169145788",
 "_ts": 1798476733
+},
+{
+"role_title": "Research Intern - AI Frameworks",
+"company": "Microsoft",
+"posted_at": "2026-12-28 11:33 ET",
+"link": "https://apply.careers.microsoft.com/careers/job/1970393557167996",
+"detected_at": "2026-12-28 11:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "United States, Washington, Redmond",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "microsoft",
+"id": "msft:1970393557167996",
+"_ts": 1798477175
+},
+{
+"role_title": "Telecom Apprentice III - I",
+"company": "American Electric Power",
+"posted_at": "2026-12-28 11:59 ET (first seen)",
+"link": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/Corpus-Christi-TX/Telecom-Apprentice-III---I_R22095",
+"detected_at": "2026-12-28 11:59 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "EE/ECE",
+"location": "Corpus Christi, TX",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:aep:AEPCareerSite:R22095",
+"_ts": 1798477175
 }
 ]
