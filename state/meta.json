@@ -6031,7 +6031,7 @@
 "greenhouse:breezecash": 41,
 "greenhouse:coursera": 86,
 "greenhouse:cribl": 94,
-"greenhouse:defenseunicorns": 42,
+"greenhouse:defenseunicorns": 43,
 "greenhouse:drivewealth": 78,
 "greenhouse:goldenpetbrands": 21,
 "greenhouse:hankooktireamericacorp": 101,
@@ -6400,25 +6400,25 @@
 "fails_v": 2,
 "last_digest": 1798491613,
 "last_run": {
-"boards": 4780,
-"duration_s": 368.0,
+"boards": 4971,
+"duration_s": 560.1,
 "errors": {
-"0": 37,
+"0": 20,
 "404": 1,
-"429": 859
+"429": 1070
 },
 "excluded_citizen_only": 0,
-"failed": 897,
+"failed": 1091,
 "immediate": 0,
-"interns": 7262,
-"jobs": 181422,
+"interns": 7382,
+"jobs": 180902,
 "new_alerts": 4,
-"ok": 3883,
-"ran_at": "2026-12-28 16:16 ET",
-"throttled": 896,
+"ok": 3880,
+"ran_at": "2026-12-28 16:35 ET",
+"throttled": 1090,
 "top_boards": 403,
-"top_ok": 368,
-"tracked_intern_postings": 37598
+"top_ok": 383,
+"tracked_intern_postings": 37604
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8263,6 +8263,8 @@
 "cobot|platform swe": 1797372802,
 "coco robotics|engineer ml": 1796083678,
 "coco|engineer ml": 1796074175,
+"codal|design": 1798493706,
+"codal|engineer full software stack": 1798493706,
 "code metal|formal methods research": 1796429146,
 "codehs|curriculum development": 1797785001,
 "coderabbit|engineer software": 1796693761,
@@ -14708,6 +14710,8 @@
 "xometry|accounting reporting sec technical": 1796416313,
 "xometry|analytics marketing": 1796416313,
 "xometry|recruiting": 1796411042,
+"xpansiv|april culture february people": 1798493706,
+"xpansiv|april devops february": 1798493706,
 "xpeng motors|closed foundation loop models research rl scientist world": 1796693761,
 "xpeng motors|multiple research scientist teams": 1796693761,
 "xpeng|closed foundation loop models research rl scientist world": 1796705703,
@@ -14794,5 +14798,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2503
+"sweep_n": 2504
 }
