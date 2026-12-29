@@ -6013,7 +6013,7 @@
 },
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 23,
-"ashby:ai-bio": 42,
+"ashby:ai-bio": 43,
 "ashby:apiphany": 34,
 "ashby:bridger": 51,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 386,
@@ -6043,7 +6043,7 @@
 "greenhouse:interwellhealth": 43,
 "greenhouse:jobsatphamily": 6,
 "greenhouse:layerzerolabs": 48,
-"greenhouse:lucidbots": 83,
+"greenhouse:lucidbots": 84,
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
 "greenhouse:shein": 110,
@@ -6312,7 +6312,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 81,
-"lever:bumbleinc": 75,
+"lever:bumbleinc": 76,
 "lever:commonlit": 10,
 "lever:gravie": 86,
 "lever:zushealth": 65,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798556411,
 "last_run": {
-"boards": 4976,
-"duration_s": 449.1,
+"boards": 4784,
+"duration_s": 431.8,
 "errors": {
-"0": 31,
-"404": 4,
-"429": 1044
+"0": 39,
+"404": 3,
+"429": 881
 },
 "excluded_citizen_only": 0,
-"failed": 1079,
+"failed": 923,
 "immediate": 0,
-"interns": 7149,
-"jobs": 181661,
-"new_alerts": 1,
-"ok": 3897,
-"ran_at": "2026-12-29 10:03 ET",
-"throttled": 1075,
+"interns": 6995,
+"jobs": 180654,
+"new_alerts": 3,
+"ok": 3861,
+"ran_at": "2026-12-29 10:11 ET",
+"throttled": 920,
 "top_boards": 404,
-"top_ok": 374,
-"tracked_intern_postings": 37848
+"top_ok": 365,
+"tracked_intern_postings": 37851
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11683,7 +11683,7 @@
 "new york times|global operations program security": 1797867212,
 "newmark|": 1796233245,
 "newmark|consulting management newmark": 1797716443,
-"newmark|rev": 1797877387,
+"newmark|rev": 1798557087,
 "newyork presbyterian|diem per pharmacy": 1796332126,
 "nexstar|accounts payable": 1797267850,
 "nexstar|digital louis news st unpaid": 1796331585,
@@ -13250,6 +13250,7 @@
 "securian financial|application apprentice data development engineering": 1796774741,
 "sec|management product": 1797370854,
 "self help credit union|clean energy impact": 1797899520,
+"self help credit union|community engagement research strategy": 1798557087,
 "semianalysis|ai tokenomics": 1796591814,
 "seminole electric cooperative|forecasting load": 1798416415,
 "semtech|applications engineer placement university year": 1796960529,
@@ -14739,6 +14740,7 @@
 "woven by toyota|engineer learning machine platform": 1797357053,
 "woven|engineer fusion learning machine pose sensor vehicle": 1796693761,
 "woven|engineer learning machine platform": 1797354510,
+"woven|engineer software tooling": 1798557087,
 "wpp media|associate client facing functions media program": 1796061722,
 "wpp media|associate corporate functions program": 1796061722,
 "wpp media|graduate media performance programmatic wpp": 1797246229,
@@ -14893,5 +14895,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2574
+"sweep_n": 2575
 }
