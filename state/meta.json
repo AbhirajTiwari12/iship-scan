@@ -6013,7 +6013,7 @@
 },
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 23,
-"ashby:ai-bio": 44,
+"ashby:ai-bio": 45,
 "ashby:apiphany": 34,
 "ashby:bridger": 51,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 386,
@@ -6043,7 +6043,7 @@
 "greenhouse:interwellhealth": 43,
 "greenhouse:jobsatphamily": 6,
 "greenhouse:layerzerolabs": 48,
-"greenhouse:lucidbots": 85,
+"greenhouse:lucidbots": 86,
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
 "greenhouse:shein": 110,
@@ -6312,7 +6312,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 81,
-"lever:bumbleinc": 81,
+"lever:bumbleinc": 82,
 "lever:commonlit": 10,
 "lever:gravie": 86,
 "lever:zushealth": 65,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798556411,
 "last_run": {
-"boards": 4975,
-"duration_s": 640.9,
+"boards": 4784,
+"duration_s": 404.8,
 "errors": {
-"0": 35,
+"0": 23,
 "404": 3,
-"429": 1072
+"429": 844
 },
 "excluded_citizen_only": 0,
-"failed": 1110,
-"immediate": 0,
-"interns": 7170,
-"jobs": 180392,
-"new_alerts": 1,
-"ok": 3865,
-"ran_at": "2026-12-29 10:32 ET",
-"throttled": 1107,
+"failed": 870,
+"immediate": 1,
+"interns": 7173,
+"jobs": 182909,
+"new_alerts": 2,
+"ok": 3914,
+"ran_at": "2026-12-29 10:42 ET",
+"throttled": 867,
 "top_boards": 404,
-"top_ok": 368,
-"tracked_intern_postings": 37853
+"top_ok": 387,
+"tracked_intern_postings": 37861
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9516,6 +9516,7 @@
 "globalfoundries|automation commercial systems": 1796343124,
 "globalfoundries|circuit design master or phd s": 1796259702,
 "globalfoundries|cpu design development ip processor risc v verification": 1797429296,
+"globalfoundries|cpu design engineer engineering ip": 1798558979,
 "globalfoundries|design engineer verification": 1796395999,
 "globalfoundries|design planning site space": 1797878002,
 "globalfoundries|device engineering photonics silicon": 1796334312,
@@ -14739,6 +14740,7 @@
 "worthington enterprises|it": 1798050263,
 "woven by toyota|engineer fusion learning machine pose sensor vehicle": 1796693761,
 "woven by toyota|engineer learning machine platform": 1797357053,
+"woven|embedded engineer software": 1798558979,
 "woven|engineer fusion learning machine pose sensor vehicle": 1796693761,
 "woven|engineer learning machine platform": 1797354510,
 "woven|engineer software tooling": 1798557087,
@@ -14896,5 +14898,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2576
+"sweep_n": 2577
 }
