@@ -6018,7 +6018,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 386,
 "ashby:context": 86,
 "ashby:corvus-robotics": 47,
-"ashby:cursor": 409,
+"ashby:cursor": 410,
 "ashby:dittoai": 48,
 "ashby:icon": 22,
 "ashby:lendable": 86,
@@ -6406,24 +6406,24 @@
 "last_digest": 1798504644,
 "last_run": {
 "boards": 859,
-"duration_s": 196.6,
+"duration_s": 201.2,
 "errors": {
-"0": 31,
+"0": 68,
 "404": 1,
-"429": 253
+"429": 257
 },
 "excluded_citizen_only": 0,
-"failed": 285,
-"immediate": 1,
-"interns": 3071,
-"jobs": 56078,
+"failed": 326,
+"immediate": 0,
+"interns": 2854,
+"jobs": 53858,
 "new_alerts": 1,
-"ok": 574,
-"ran_at": "2026-12-28 21:20 ET",
-"throttled": 284,
+"ok": 533,
+"ran_at": "2026-12-28 21:23 ET",
+"throttled": 325,
 "top_boards": 404,
-"top_ok": 380,
-"tracked_intern_postings": 37747
+"top_ok": 365,
+"tracked_intern_postings": 37748
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10291,6 +10291,7 @@
 "jll|birmingham building july start surveying": 1798033611,
 "jll|boston ma pds": 1796693761,
 "jll|brooklyn engineering ny": 1798133350,
+"jll|ca consulting pleasanton": 1798511036,
 "jll|charlotte fm nc pds": 1798075418,
 "jll|charlotte hsse nc": 1797967713,
 "jll|chicago il pds": 1797623743,
