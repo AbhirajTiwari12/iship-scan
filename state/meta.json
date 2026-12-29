@@ -6038,7 +6038,7 @@
 "greenhouse:cribl": 97,
 "greenhouse:defenseunicorns": 44,
 "greenhouse:drivewealth": 78,
-"greenhouse:goldenpetbrands": 22,
+"greenhouse:goldenpetbrands": 24,
 "greenhouse:hankooktireamericacorp": 105,
 "greenhouse:interwellhealth": 43,
 "greenhouse:layerzerolabs": 48,
@@ -6316,8 +6316,8 @@
 "lever:gravie": 86,
 "lever:zushealth": 65,
 "rippling:duku-ai": 84,
-"workable:coldquanta": 51,
-"workable:twgai": 97,
+"workable:coldquanta": 52,
+"workable:twgai": 99,
 "workday:23andme|wd5|23": 9,
 "workday:advanceauto|wd5|advanceexternalcareers": 6,
 "workday:ameriprise|wd5|Ameriprise": 6,
@@ -6402,24 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798545770,
 "last_run": {
-"boards": 858,
-"duration_s": 178.9,
+"boards": 4979,
+"duration_s": 545.2,
 "errors": {
-"0": 52,
-"429": 258
+"0": 31,
+"404": 2,
+"429": 1074
 },
 "excluded_citizen_only": 0,
-"failed": 310,
+"failed": 1107,
 "immediate": 0,
-"interns": 2800,
-"jobs": 54830,
+"interns": 6989,
+"jobs": 179632,
 "new_alerts": 0,
-"ok": 548,
-"ran_at": "2026-12-29 07:12 ET",
-"throttled": 310,
+"ok": 3872,
+"ran_at": "2026-12-29 07:35 ET",
+"throttled": 1105,
 "top_boards": 403,
-"top_ok": 361,
-"tracked_intern_postings": 37821
+"top_ok": 376,
+"tracked_intern_postings": 37824
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14884,5 +14885,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2562
+"sweep_n": 2564
 }
