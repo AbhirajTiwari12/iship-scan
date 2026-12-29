@@ -64294,5 +64294,24 @@
 "source": "workday",
 "id": "wd:jd:Campus_Career_Site:JR104304",
 "_ts": 1798551938
+},
+{
+"role_title": "2027 Summer Intern - Consulting (IMPACT) - Houston",
+"company": "S&P Global",
+"posted_at": "2026-12-28",
+"link": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Consulting--IMPACT----Houston_333566-1?utm_source=zapply",
+"detected_at": "2026-12-29 08:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "General",
+"location": "TX - HOUSTON",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 75,
+"source": "feed:zapply",
+"id": "fd:zapply:/job/US---TX---HOUSTON/XMLNAME-2027-Summer-Intern---Consulting--IMPACT----Houston_333566-1",
+"_ts": 1798552341
 }
 ]

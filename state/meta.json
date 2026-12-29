@@ -6403,26 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798551134,
 "last_run": {
-"boards": 4780,
-"duration_s": 400.2,
+"boards": 858,
+"duration_s": 206.1,
 "errors": {
-"0": 54,
-"403": 1,
-"404": 1,
-"429": 886
+"0": 50,
+"429": 275
 },
-"excluded_citizen_only": 1,
-"failed": 942,
-"immediate": 0,
-"interns": 7028,
-"jobs": 180250,
+"excluded_citizen_only": 0,
+"failed": 325,
+"immediate": 1,
+"interns": 2761,
+"jobs": 54421,
 "new_alerts": 1,
-"ok": 3838,
-"ran_at": "2026-12-29 08:45 ET",
-"throttled": 940,
+"ok": 533,
+"ran_at": "2026-12-29 08:52 ET",
+"throttled": 325,
 "top_boards": 403,
-"top_ok": 344,
-"tracked_intern_postings": 37834
+"top_ok": 360,
+"tracked_intern_postings": 37836
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13028,6 +13026,7 @@
 "s and p|agribusiness agronomist economist": 1796864546,
 "s and p|agribusiness geography": 1796864546,
 "s and p|americas client coverage": 1797013717,
+"s and p|consulting houston impact": 1798552341,
 "s and p|design index": 1796149863,
 "s and p|engineer learning machine": 1796662982,
 "s and p|etss impact": 1798510471,
