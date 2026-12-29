@@ -1,43 +1,5 @@
 [
 {
-"role_title": "HBO internship: IT Project Support Intern",
-"company": "JBT Marel",
-"posted_at": "2026-12-15 08:14 ET (first seen)",
-"link": "https://jbtm.wd108.myworkdayjobs.com/jbt_marel_career_site/job/NL---Boxmeer-JP/HBO-internship--IT-Project-Support-Intern_25489",
-"detected_at": "2026-12-15 08:14 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "2 Locations",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "workday",
-"id": "wd:jbtm:jbt_marel_career_site:25489",
-"_ts": 1797340444
-},
-{
-"role_title": "Intern (f/m/d)",
-"company": "Renesas Electronics",
-"posted_at": "2026-12-15 08:18 ET",
-"link": "https://jobs.smartrecruiters.com/RenesasElectronics/744000167214530",
-"detected_at": "2026-12-15 08:19 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "General",
-"location": "Bourne End, GB",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 82,
-"source": "smartrecruiters",
-"id": "sr:RenesasElectronics:744000167214530",
-"_ts": 1797340779
-},
-{
 "role_title": "University Intern-US",
 "company": "Marriott International",
 "posted_at": "2026-12-15",
@@ -64313,5 +64275,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:6aecdebb-97b2-495f-be0b-e2662ace1189",
 "_ts": 1798549889
+},
+{
+"role_title": "Intern",
+"company": "Hitachi",
+"posted_at": "2026-12-29 08:32 ET (first seen)",
+"link": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Ramadan-City--El-Sharkia-Egypt/Intern_R0151565",
+"detected_at": "2026-12-29 08:32 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 69,
+"source": "workday",
+"id": "wd:hitachi:hitachi:R0151565",
+"_ts": 1798551134
 }
 ]

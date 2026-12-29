@@ -6339,7 +6339,7 @@
 "workday:gapinc|wd1|GAPINC": 9,
 "workday:geico|wd1|External": 6,
 "workday:gensler|wd1|genslercareers": 6,
-"workday:gen|wd1|careers": 46,
+"workday:gen|wd1|careers": 48,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
 "workday:gsk|wd5|GSKCareers": 6,
 "workday:gtsgbu|wd3|Careers": 271,
@@ -6362,7 +6362,7 @@
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 50,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 51,
 "workday:mastercard|wd1|Public_Posting_Site": 9,
 "workday:medtronic|wd1|MedtronicCareers": 6,
 "workday:medtronic|wd1|redeploymentmedtroniccareers": 6,
@@ -6400,26 +6400,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798545770,
+"last_digest": 1798551134,
 "last_run": {
 "boards": 858,
-"duration_s": 199.1,
+"duration_s": 202.3,
 "errors": {
-"0": 43,
-"429": 267
+"0": 33,
+"429": 254
 },
 "excluded_citizen_only": 0,
-"failed": 310,
-"immediate": 0,
-"interns": 2813,
-"jobs": 54875,
+"failed": 287,
+"immediate": 1,
+"interns": 2857,
+"jobs": 55713,
 "new_alerts": 1,
-"ok": 548,
-"ran_at": "2026-12-29 08:11 ET",
-"throttled": 310,
+"ok": 571,
+"ran_at": "2026-12-29 08:32 ET",
+"throttled": 287,
 "top_boards": 403,
-"top_ok": 365,
-"tracked_intern_postings": 37831
+"top_ok": 388,
+"tracked_intern_postings": 37832
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9713,6 +9713,7 @@
 "hikma pharmaceuticals|engineer it manufacturing ops software": 1796415094,
 "hilb|casualty property": 1796567654,
 "hilb|retirement services": 1796663676,
+"hitachi|": 1798551134,
 "hitachi|ai developer productivity software tooling": 1796747394,
 "hitachi|ai industrial knowledge vlm": 1797568454,
 "hitachi|component engineering": 1796753776,
@@ -14886,5 +14887,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2566
+"sweep_n": 2567
 }
