@@ -6401,25 +6401,24 @@
 "fails_v": 2,
 "last_digest": 1798583732,
 "last_run": {
-"boards": 4784,
-"duration_s": 425.7,
+"boards": 860,
+"duration_s": 200.7,
 "errors": {
-"0": 30,
-"404": 1,
-"429": 895
+"0": 71,
+"429": 264
 },
-"excluded_citizen_only": 1,
-"failed": 926,
+"excluded_citizen_only": 0,
+"failed": 335,
 "immediate": 0,
-"interns": 7188,
-"jobs": 181341,
+"interns": 2784,
+"jobs": 53934,
 "new_alerts": 1,
-"ok": 3858,
-"ran_at": "2026-12-29 18:03 ET",
-"throttled": 925,
+"ok": 525,
+"ran_at": "2026-12-29 18:16 ET",
+"throttled": 335,
 "top_boards": 403,
-"top_ok": 373,
-"tracked_intern_postings": 38124
+"top_ok": 345,
+"tracked_intern_postings": 38128
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7421,6 +7420,7 @@
 "barry wehmiller|analytics marketing": 1797266831,
 "barry wehmiller|data market product value": 1797031911,
 "barry wehmiller|electrical engineering": 1796936077,
+"barry wehmiller|engineer mechanical": 1798586208,
 "barry wehmiller|engineer quality": 1796747585,
 "barry wehmiller|engineering industrial": 1796771039,
 "barry wehmiller|engineering mechanical": 1796936077,
