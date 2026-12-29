@@ -6018,7 +6018,7 @@
 "ashby:bridger": 51,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 400,
 "ashby:context": 91,
-"ashby:corvus-robotics": 49,
+"ashby:corvus-robotics": 50,
 "ashby:cursor": 418,
 "ashby:dittoai": 52,
 "ashby:icon": 27,
@@ -6034,13 +6034,13 @@
 "greenhouse:apolloio": 112,
 "greenhouse:auctane": 108,
 "greenhouse:breezecash": 44,
-"greenhouse:coursera": 92,
+"greenhouse:coursera": 93,
 "greenhouse:cribl": 97,
 "greenhouse:defenseunicorns": 44,
 "greenhouse:drivewealth": 82,
 "greenhouse:goldenpetbrands": 25,
 "greenhouse:hankooktireamericacorp": 105,
-"greenhouse:interwellhealth": 45,
+"greenhouse:interwellhealth": 46,
 "greenhouse:layerzerolabs": 48,
 "greenhouse:lucidbots": 86,
 "greenhouse:omnicomhealth": 35,
@@ -6402,25 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798572660,
 "last_run": {
-"boards": 4975,
-"duration_s": 532.6,
+"boards": 4784,
+"duration_s": 325.2,
 "errors": {
-"0": 62,
-"404": 4,
-"429": 1045
+"0": 32,
+"404": 3,
+"429": 908
 },
 "excluded_citizen_only": 0,
-"failed": 1111,
+"failed": 943,
 "immediate": 0,
-"interns": 7076,
-"jobs": 179144,
-"new_alerts": 1,
-"ok": 3864,
-"ran_at": "2026-12-29 15:30 ET",
-"throttled": 1107,
+"interns": 7161,
+"jobs": 179665,
+"new_alerts": 2,
+"ok": 3841,
+"ran_at": "2026-12-29 15:40 ET",
+"throttled": 940,
 "top_boards": 405,
-"top_ok": 342,
-"tracked_intern_postings": 38069
+"top_ok": 369,
+"tracked_intern_postings": 38074
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7941,6 +7941,7 @@
 "caresource|engineer program software": 1796072381,
 "caresource|engineer software": 1796081814,
 "caresource|markets products program": 1796154911,
+"caresource|outcomes performance quality": 1798576822,
 "cariad|able assistance away be contract data engineer i must no relocation right start to vla": 1796507293,
 "cariad|able assistance away be contract engineer i infrastructure must no optimization relocation right start to triage vla": 1796507293,
 "cariad|contract data engineer i vla": 1796320191,
@@ -10397,6 +10398,7 @@
 "jpl|development interactive web": 1798285089,
 "jpmorgan chase|analyst markets quantitative research": 1796693761,
 "jpmorgan chase|analytics associate fast focused program solutions team": 1796330466,
+"just born|innovation": 1798576822,
 "justice mission|adult design instructional learning": 1797217009,
 "justice mission|design": 1796202102,
 "justice mission|design innovation": 1796202102,
@@ -14964,5 +14966,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2596
+"sweep_n": 2597
 }
