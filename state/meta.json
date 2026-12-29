@@ -6026,9 +6026,9 @@
 "ashby:oligo": 51,
 "ashby:parabola-io": 83,
 "ashby:the-robotics-company": 109,
-"greenhouse:60decibelsinc": 57,
+"greenhouse:60decibelsinc": 58,
 "greenhouse:abnormalsecurity": 101,
-"greenhouse:adelphirealworld": 32,
+"greenhouse:adelphirealworld": 33,
 "greenhouse:amca": 90,
 "greenhouse:apolloio": 112,
 "greenhouse:auctane": 103,
@@ -6406,23 +6406,23 @@
 "last_digest": 1798513314,
 "last_run": {
 "boards": 864,
-"duration_s": 192.2,
+"duration_s": 210.2,
 "errors": {
-"0": 52,
-"429": 274
+"0": 41,
+"429": 256
 },
 "excluded_citizen_only": 0,
-"failed": 326,
-"immediate": 0,
-"interns": 2981,
-"jobs": 54783,
-"new_alerts": 0,
-"ok": 538,
-"ran_at": "2026-12-29 00:08 ET",
-"throttled": 326,
+"failed": 297,
+"immediate": 3,
+"interns": 3088,
+"jobs": 55739,
+"new_alerts": 3,
+"ok": 567,
+"ran_at": "2026-12-29 00:27 ET",
+"throttled": 297,
 "top_boards": 403,
-"top_ok": 361,
-"tracked_intern_postings": 37773
+"top_ok": 375,
+"tracked_intern_postings": 37777
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12863,10 +12863,13 @@
 "rolls royce motorcars|developer digitalization software": 1797906911,
 "rolls royce motorcars|innovation it research": 1797906911,
 "rolls royce|business corporate enterprise functions": 1797655563,
+"rolls royce|care center customer gasc": 1798522056,
+"rolls royce|distribution network": 1798522056,
 "rolls royce|electrical": 1796282917,
 "rolls royce|engine inventory management parts planner": 1798517606,
 "rolls royce|engineering facility test": 1796918411,
 "rolls royce|engineering safety technology": 1797658542,
+"rolls royce|fbsg manufacturing operations": 1798522056,
 "rolls royce|information isso officer security system": 1796231184,
 "rolls royce|management mgoa order": 1798519314,
 "rolls royce|management order service": 1798517606,
@@ -14870,5 +14873,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2532
+"sweep_n": 2533
 }
