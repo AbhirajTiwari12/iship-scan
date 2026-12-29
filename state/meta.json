@@ -6015,7 +6015,7 @@
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 23,
 "ashby:ai-bio": 41,
 "ashby:apiphany": 34,
-"ashby:bridger": 49,
+"ashby:bridger": 50,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 386,
 "ashby:context": 86,
 "ashby:corvus-robotics": 47,
@@ -6025,7 +6025,7 @@
 "ashby:lendable": 86,
 "ashby:limble": 107,
 "ashby:oligo": 51,
-"ashby:parabola-io": 85,
+"ashby:parabola-io": 86,
 "ashby:the-robotics-company": 109,
 "greenhouse:60decibelsinc": 60,
 "greenhouse:abnormalsecurity": 101,
@@ -6402,24 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 858,
-"duration_s": 189.7,
+"boards": 4975,
+"duration_s": 564.8,
 "errors": {
-"0": 52,
-"429": 270
+"0": 39,
+"404": 2,
+"429": 1073
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 1,
-"interns": 2967,
-"jobs": 54782,
-"new_alerts": 1,
-"ok": 536,
-"ran_at": "2026-12-29 04:31 ET",
-"throttled": 322,
+"failed": 1114,
+"immediate": 0,
+"interns": 7271,
+"jobs": 180199,
+"new_alerts": 2,
+"ok": 3861,
+"ran_at": "2026-12-29 04:44 ET",
+"throttled": 1112,
 "top_boards": 403,
-"top_ok": 356,
-"tracked_intern_postings": 37804
+"top_ok": 362,
+"tracked_intern_postings": 37806
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12708,9 +12709,11 @@
 "robert bosch venture capital|compliance control export trade": 1796195790,
 "robert bosch venture capital|consultant eit mm sap sx": 1798189491,
 "robert bosch venture capital|control engineer systems": 1796946921,
+"robert bosch venture capital|controller junior": 1798537471,
 "robert bosch venture capital|d diversity equity f global governance inclusion m recruiting": 1796130354,
 "robert bosch venture capital|d eng5 engineer engineering gh laboratory ps r software test th": 1796884884,
 "robert bosch venture capital|data engineer": 1796198115,
+"robert bosch venture capital|delivery direct transport": 1798537471,
 "robert bosch venture capital|design div ebike engineer extracurricular f m mechanical": 1797593175,
 "robert bosch venture capital|design engineering mechanical": 1796756127,
 "robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
@@ -14878,5 +14881,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2551
+"sweep_n": 2552
 }
