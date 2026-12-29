@@ -61900,5 +61900,24 @@
 "source": "feed:vansh",
 "id": "fd:vansh:de3034f9-f2fb-4940-b4ab-5e437689132e",
 "_ts": 1798561259
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-29 11:24 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/Columbus-Ohio-United-States-of-America/Intern_JR048372",
+"detected_at": "2026-12-29 11:24 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "Columbus, Ohio, United States of America",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 85,
+"source": "workday",
+"id": "wd:ms:private:JR048372",
+"_ts": 1798561454
 }
 ]
