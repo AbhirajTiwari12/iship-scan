@@ -6039,7 +6039,7 @@
 "greenhouse:defenseunicorns": 44,
 "greenhouse:drivewealth": 78,
 "greenhouse:goldenpetbrands": 21,
-"greenhouse:hankooktireamericacorp": 101,
+"greenhouse:hankooktireamericacorp": 102,
 "greenhouse:interwellhealth": 43,
 "greenhouse:layerzerolabs": 48,
 "greenhouse:lucidbots": 82,
@@ -6402,25 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 4778,
-"duration_s": 351.0,
+"boards": 4976,
+"duration_s": 327.8,
 "errors": {
-"0": 26,
+"0": 32,
 "404": 1,
-"429": 877
+"429": 1029
 },
 "excluded_citizen_only": 0,
-"failed": 904,
+"failed": 1062,
 "immediate": 0,
-"interns": 7200,
-"jobs": 181565,
+"interns": 7350,
+"jobs": 182134,
 "new_alerts": 1,
-"ok": 3874,
-"ran_at": "2026-12-29 05:51 ET",
-"throttled": 903,
-"top_boards": 403,
-"top_ok": 373,
-"tracked_intern_postings": 37811
+"ok": 3914,
+"ran_at": "2026-12-29 06:09 ET",
+"throttled": 1061,
+"top_boards": 404,
+"top_ok": 376,
+"tracked_intern_postings": 37815
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12095,6 +12095,7 @@
 "parsons|engineering roadway": 1796075264,
 "parsons|engineering structural": 1796170330,
 "parsons|engineering transportation": 1797426127,
+"parsons|it national saudi trainee": 1798542590,
 "parspec|application engineer": 1796693761,
 "partners|2 it level retail support": 1797293276,
 "partners|category management": 1797345546,
@@ -14882,5 +14883,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2557
+"sweep_n": 2558
 }
