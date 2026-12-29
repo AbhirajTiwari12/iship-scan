@@ -4308,6 +4308,7 @@
 "workday:brooksauto|wd1|Brooks_External_Site": 1795999879,
 "workday:brownhealth|wd12|External_Careers": 1795995225,
 "workday:brown|wd5|staff-careers-brown": 1795995225,
+"workday:brucepower|wd3|BrucePower": 1798527304,
 "workday:brunswick|wd1|search": 1795995225,
 "workday:btisolutions|wd12|External": 1795995225,
 "workday:buildertrend|wd108|External_Careers": 1795995225,
@@ -6013,7 +6014,7 @@
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 23,
 "ashby:ai-bio": 41,
-"ashby:apiphany": 33,
+"ashby:apiphany": 34,
 "ashby:bridger": 47,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 386,
 "ashby:context": 86,
@@ -6029,7 +6030,7 @@
 "greenhouse:60decibelsinc": 60,
 "greenhouse:abnormalsecurity": 101,
 "greenhouse:adelphirealworld": 36,
-"greenhouse:amca": 93,
+"greenhouse:amca": 94,
 "greenhouse:apolloio": 112,
 "greenhouse:auctane": 103,
 "greenhouse:breezecash": 44,
@@ -6312,7 +6313,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 81,
 "lever:bumbleinc": 73,
-"lever:commonlit": 9,
+"lever:commonlit": 10,
 "lever:gravie": 82,
 "lever:zushealth": 65,
 "rippling:duku-ai": 80,
@@ -6403,23 +6404,24 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 867,
-"duration_s": 200.5,
+"boards": 4987,
+"duration_s": 502.7,
 "errors": {
-"0": 56,
-"429": 249
+"0": 36,
+"404": 3,
+"429": 1040
 },
 "excluded_citizen_only": 0,
-"failed": 305,
+"failed": 1079,
 "immediate": 0,
-"interns": 3025,
-"jobs": 55093,
-"new_alerts": 1,
-"ok": 562,
-"ran_at": "2026-12-29 01:51 ET",
-"throttled": 305,
+"interns": 7319,
+"jobs": 181771,
+"new_alerts": 0,
+"ok": 3908,
+"ran_at": "2026-12-29 01:55 ET",
+"throttled": 1076,
 "top_boards": 403,
-"top_ok": 366,
+"top_ok": 373,
 "tracked_intern_postings": 37789
 },
 "sigs": {
@@ -14876,5 +14878,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2539
+"sweep_n": 2540
 }
