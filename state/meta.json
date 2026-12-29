@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798561878,
 "last_run": {
-"boards": 858,
-"duration_s": 188.6,
+"boards": 4968,
+"duration_s": 662.9,
 "errors": {
-"0": 274,
-"429": 84
+"0": 32,
+"429": 1122
 },
 "excluded_citizen_only": 0,
-"failed": 358,
+"failed": 1154,
 "immediate": 0,
-"interns": 2056,
-"jobs": 51647,
-"new_alerts": 0,
-"ok": 500,
-"ran_at": "2026-12-29 11:31 ET",
-"throttled": 358,
+"interns": 6906,
+"jobs": 175238,
+"new_alerts": 2,
+"ok": 3814,
+"ran_at": "2026-12-29 11:34 ET",
+"throttled": 1154,
 "top_boards": 403,
-"top_ok": 382,
-"tracked_intern_postings": 37899
+"top_ok": 367,
+"tracked_intern_postings": 37902
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6513,6 +6513,7 @@
 "accuweather|college forecasting pa state": 1797968933,
 "accuweather|forecasting": 1796654878,
 "accuweather|forecasting ks wichita": 1797967713,
+"acds|ai operations part time": 1798562070,
 "ace hardware|12 ace full hardware home marketing paid services time weeks": 1796331585,
 "ace hardware|12 community employee engagement full paid time weeks": 1797267850,
 "acima|cybersecurity": 1797879173,
@@ -8751,6 +8752,7 @@
 "dzyne technologies|electrical engineering": 1798281256,
 "e gineering|development software": 1798315349,
 "e ink|display epaper": 1797624399,
+"eagle wireless|program": 1798562070,
 "eaglepicher technologies|engineer product": 1797519026,
 "eaton|air design engineer product refueling to": 1796121462,
 "eaton|chain quality": 1796053358,
@@ -14903,5 +14905,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2579
+"sweep_n": 2580
 }

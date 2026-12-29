@@ -61919,5 +61919,43 @@
 "source": "workday",
 "id": "wd:nvidia:NVIDIAExternalCareerSite:JR2032227",
 "_ts": 1798561663
+},
+{
+"role_title": "Part-Time AI Operations Intern",
+"company": "Acds",
+"posted_at": "2026-12-29 11:18 ET",
+"link": "https://jobs.lever.co/acds/b0349ef4-15e9-4a0f-873f-b6a10fac1e59",
+"detected_at": "2026-12-29 11:34 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Lowell, AR",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "lever",
+"id": "lv:acds:b0349ef4-15e9-4a0f-873f-b6a10fac1e59",
+"_ts": 1798562070
+},
+{
+"role_title": "Summer Internship Program",
+"company": "Eagle Wireless",
+"posted_at": "2026-12-29 11:34 ET (first seen)",
+"link": "https://ats.rippling.com/eagle-wireless/jobs/d0024c83-0e4f-477a-9b5c-3fad54d1302c",
+"detected_at": "2026-12-29 11:34 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "St Louis Park, MN",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "rippling",
+"id": "rp:eagle-wireless:d0024c83-0e4f-477a-9b5c-3fad54d1302c",
+"_ts": 1798562070
 }
 ]
