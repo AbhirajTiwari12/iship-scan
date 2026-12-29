@@ -6020,7 +6020,7 @@
 "ashby:context": 86,
 "ashby:corvus-robotics": 47,
 "ashby:cursor": 418,
-"ashby:dittoai": 51,
+"ashby:dittoai": 52,
 "ashby:icon": 27,
 "ashby:lendable": 90,
 "ashby:limble": 107,
@@ -6402,25 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798567249,
 "last_run": {
-"boards": 4975,
-"duration_s": 564.3,
+"boards": 4784,
+"duration_s": 318.6,
 "errors": {
-"0": 30,
+"0": 49,
 "404": 1,
-"429": 1099
+"429": 895
 },
 "excluded_citizen_only": 0,
-"failed": 1130,
+"failed": 945,
 "immediate": 0,
-"interns": 6914,
-"jobs": 178940,
-"new_alerts": 2,
-"ok": 3845,
-"ran_at": "2026-12-29 13:32 ET",
-"throttled": 1129,
+"interns": 7065,
+"jobs": 180207,
+"new_alerts": 1,
+"ok": 3839,
+"ran_at": "2026-12-29 13:42 ET",
+"throttled": 944,
 "top_boards": 403,
-"top_ok": 374,
-"tracked_intern_postings": 37957
+"top_ok": 355,
+"tracked_intern_postings": 37963
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9581,6 +9581,7 @@
 "grand canyon university|adjunct college counseling faculty humanities online practicum school sciences social": 1797345546,
 "grande cheese|analytics sales": 1798169584,
 "granite construction|analytics data engineering people": 1796254462,
+"grant thornton|modeling valuation": 1798569730,
 "graybar|": 1797266831,
 "great american insurance|analyst asset it management": 1796331585,
 "great american insurance|analyst technical": 1797636935,
@@ -14919,5 +14920,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2588
+"sweep_n": 2589
 }
