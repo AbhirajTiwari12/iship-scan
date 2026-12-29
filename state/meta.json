@@ -6404,23 +6404,23 @@
 "last_digest": 1798556411,
 "last_run": {
 "boards": 858,
-"duration_s": 205.3,
+"duration_s": 210.0,
 "errors": {
-"0": 266,
-"429": 79
+"0": 38,
+"429": 244
 },
 "excluded_citizen_only": 0,
-"failed": 345,
-"immediate": 1,
-"interns": 2092,
-"jobs": 52044,
-"new_alerts": 1,
-"ok": 513,
-"ran_at": "2026-12-29 11:24 ET",
-"throttled": 345,
+"failed": 282,
+"immediate": 2,
+"interns": 2785,
+"jobs": 55731,
+"new_alerts": 2,
+"ok": 576,
+"ran_at": "2026-12-29 11:27 ET",
+"throttled": 282,
 "top_boards": 403,
-"top_ok": 385,
-"tracked_intern_postings": 37897
+"top_ok": 380,
+"tracked_intern_postings": 37899
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11933,6 +11933,8 @@
 "nvidia|algorithm deep engineering learning": 1796909419,
 "nvidia|analog circuit designer mixed rdss signal": 1796095108,
 "nvidia|applied ml physics research": 1797376065,
+"nvidia|asic design": 1798561663,
+"nvidia|asic engineer rdss verification": 1798561663,
 "nvidia|automation industrial management omniverse product simulation": 1797385980,
 "nvidia|automotive developer drive management nvidia relationship": 1796102885,
 "nvidia|business innovation operations services software": 1796102885,
