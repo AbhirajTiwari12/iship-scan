@@ -6039,7 +6039,7 @@
 "greenhouse:defenseunicorns": 44,
 "greenhouse:drivewealth": 78,
 "greenhouse:goldenpetbrands": 21,
-"greenhouse:hankooktireamericacorp": 102,
+"greenhouse:hankooktireamericacorp": 103,
 "greenhouse:interwellhealth": 43,
 "greenhouse:layerzerolabs": 48,
 "greenhouse:lucidbots": 82,
@@ -6402,24 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 860,
-"duration_s": 195.6,
+"boards": 4786,
+"duration_s": 346.0,
 "errors": {
-"0": 43,
-"429": 256
+"0": 58,
+"404": 1,
+"429": 884
 },
 "excluded_citizen_only": 0,
-"failed": 299,
+"failed": 943,
 "immediate": 0,
-"interns": 2948,
-"jobs": 55365,
-"new_alerts": 0,
-"ok": 561,
-"ran_at": "2026-12-29 06:15 ET",
-"throttled": 299,
+"interns": 7147,
+"jobs": 180544,
+"new_alerts": 1,
+"ok": 3843,
+"ran_at": "2026-12-29 06:18 ET",
+"throttled": 942,
 "top_boards": 404,
-"top_ok": 374,
-"tracked_intern_postings": 37815
+"top_ok": 348,
+"tracked_intern_postings": 37818
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14588,6 +14589,7 @@
 "walmart|grad hrly pharmacy": 1797896533,
 "walmart|grad optometrist pre wm": 1798127174,
 "walmart|grad pharmacy pre wm": 1798492577,
+"walmart|graduated optometrist pre pri": 1798543139,
 "walt disney|abc internships new news production york": 1796137861,
 "walt disney|antipiracy technical": 1796903519,
 "walt disney|audio design disney entertainment live systems": 1797437987,
@@ -14882,5 +14884,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2558
+"sweep_n": 2559
 }

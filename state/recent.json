@@ -64465,5 +64465,24 @@
 "source": "workday",
 "id": "wd:parsons:Search:SA - Al Khobar",
 "_ts": 1798542590
+},
+{
+"role_title": "(PRI) Optometrist Pre-Graduated Intern",
+"company": "Walmart",
+"posted_at": "2026-12-28",
+"link": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-PR-MAYAGUEZ-02067-WAL-MART/XMLNAME--PRI--Optometrist-Pre-Graduated-Intern_R-2746404?utm_source=zapply",
+"detected_at": "2026-12-29 06:18 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "(USA) PR MAYAGUEZ 02067 WAL-MART",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:ob/USA-PR-MAYAGUEZ-02067-WAL-MART/XMLNAME--PRI--Optometrist-Pre-Graduated-Intern_R-2746404",
+"_ts": 1798543139
 }
 ]
