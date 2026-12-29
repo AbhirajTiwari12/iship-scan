@@ -6010,7 +6010,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 21,
+"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 22,
 "ashby:ai-bio": 41,
 "ashby:apiphany": 30,
 "ashby:bridger": 47,
@@ -6024,12 +6024,12 @@
 "ashby:limble": 107,
 "ashby:oligo": 51,
 "ashby:parabola-io": 83,
-"ashby:the-robotics-company": 107,
+"ashby:the-robotics-company": 108,
 "greenhouse:60decibelsinc": 56,
 "greenhouse:abnormalsecurity": 101,
 "greenhouse:adelphirealworld": 31,
 "greenhouse:amca": 90,
-"greenhouse:apolloio": 110,
+"greenhouse:apolloio": 111,
 "greenhouse:auctane": 103,
 "greenhouse:breezecash": 41,
 "greenhouse:coursera": 86,
@@ -6350,7 +6350,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
-"workday:huntelec|wd501|HuntElectric_Careers": 21,
+"workday:huntelec|wd501|HuntElectric_Careers": 22,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6404,26 +6404,26 @@
 "fails_v": 2,
 "last_digest": 1798504644,
 "last_run": {
-"boards": 4975,
-"duration_s": 507.5,
+"boards": 4785,
+"duration_s": 368.0,
 "errors": {
-"0": 62,
-"404": 4,
-"429": 1074,
-"503": 1
+"0": 24,
+"403": 1,
+"404": 3,
+"429": 846
 },
 "excluded_citizen_only": 0,
-"failed": 1141,
-"immediate": 0,
-"interns": 7215,
-"jobs": 178855,
-"new_alerts": 0,
-"ok": 3834,
-"ran_at": "2026-12-28 20:26 ET",
-"throttled": 1137,
+"failed": 874,
+"immediate": 1,
+"interns": 7347,
+"jobs": 182137,
+"new_alerts": 2,
+"ok": 3911,
+"ran_at": "2026-12-28 20:35 ET",
+"throttled": 870,
 "top_boards": 404,
-"top_ok": 341,
-"tracked_intern_postings": 37691
+"top_ok": 382,
+"tracked_intern_postings": 37693
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8346,6 +8346,7 @@
 "comstock companies|management property residential": 1798490311,
 "conagra brands|chicago d r": 1797379361,
 "conagra brands|d r": 1797379361,
+"conagra brands|engineering": 1798508143,
 "cone health|pharmacy student": 1796065046,
 "conec|engineering": 1797877387,
 "connectprep|analyst data": 1798217306,
@@ -9211,6 +9212,7 @@
 "ge aerospace|enterprise optimization": 1796169894,
 "ge aerospace|full high hire manufacturing path school time to": 1796053718,
 "ge aerospace|inspection": 1798429838,
+"ge aerospace|it support": 1798508143,
 "ge appliances|ai crowds insights lab synthetic": 1796402224,
 "ge appliances|design industrial long year": 1796048238,
 "ge appliances|design interaction long year": 1796048238,
@@ -14836,5 +14838,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2520
+"sweep_n": 2521
 }
