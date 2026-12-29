@@ -6036,7 +6036,7 @@
 "greenhouse:breezecash": 44,
 "greenhouse:coursera": 98,
 "greenhouse:cribl": 97,
-"greenhouse:defenseunicorns": 46,
+"greenhouse:defenseunicorns": 47,
 "greenhouse:drivewealth": 82,
 "greenhouse:goldenpetbrands": 25,
 "greenhouse:hankooktireamericacorp": 105,
@@ -6402,25 +6402,24 @@
 "fails_v": 2,
 "last_digest": 1798578469,
 "last_run": {
-"boards": 4974,
-"duration_s": 550.8,
+"boards": 861,
+"duration_s": 191.5,
 "errors": {
-"0": 28,
-"404": 1,
-"429": 1090
+"0": 52,
+"429": 262
 },
 "excluded_citizen_only": 0,
-"failed": 1119,
-"immediate": 0,
-"interns": 7075,
-"jobs": 180010,
+"failed": 314,
+"immediate": 1,
+"interns": 2798,
+"jobs": 54654,
 "new_alerts": 1,
-"ok": 3855,
-"ran_at": "2026-12-29 16:27 ET",
-"throttled": 1118,
+"ok": 547,
+"ran_at": "2026-12-29 16:43 ET",
+"throttled": 314,
 "top_boards": 403,
-"top_ok": 378,
-"tracked_intern_postings": 38096
+"top_ok": 360,
+"tracked_intern_postings": 38102
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11234,6 +11233,7 @@
 "micron technology|ate dram engineer test": 1797379563,
 "micron technology|ate engineer id1 process": 1796164102,
 "micron technology|ate id1 ph process": 1796163742,
+"micron technology|business cloud design eng fellow innovation memory systems unit": 1798580586,
 "micron technology|cmbu management product": 1796694511,
 "micron technology|cmos integration process": 1798489713,
 "micron technology|compatibility compute engineer system": 1797277581,
@@ -14969,5 +14969,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2600
+"sweep_n": 2601
 }
