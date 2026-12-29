@@ -6021,7 +6021,7 @@
 "ashby:corvus-robotics": 47,
 "ashby:cursor": 418,
 "ashby:dittoai": 48,
-"ashby:icon": 26,
+"ashby:icon": 27,
 "ashby:lendable": 86,
 "ashby:limble": 107,
 "ashby:oligo": 51,
@@ -6032,7 +6032,7 @@
 "greenhouse:adelphirealworld": 36,
 "greenhouse:amca": 94,
 "greenhouse:apolloio": 112,
-"greenhouse:auctane": 107,
+"greenhouse:auctane": 108,
 "greenhouse:breezecash": 44,
 "greenhouse:coursera": 86,
 "greenhouse:cribl": 97,
@@ -6043,7 +6043,7 @@
 "greenhouse:interwellhealth": 43,
 "greenhouse:layerzerolabs": 45,
 "greenhouse:lucidbots": 82,
-"greenhouse:omnicomhealth": 31,
+"greenhouse:omnicomhealth": 32,
 "greenhouse:qgenda": 84,
 "greenhouse:shein": 110,
 "greenhouse:speechmatics": 56,
@@ -6316,7 +6316,7 @@
 "lever:commonlit": 10,
 "lever:gravie": 82,
 "lever:zushealth": 65,
-"rippling:duku-ai": 80,
+"rippling:duku-ai": 81,
 "workable:coldquanta": 50,
 "workable:twgai": 96,
 "workday:23andme|wd5|23": 9,
@@ -6404,25 +6404,25 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 4982,
-"duration_s": 535.7,
+"boards": 4973,
+"duration_s": 534.9,
 "errors": {
-"0": 43,
+"0": 34,
 "404": 2,
-"429": 1069
+"429": 1103
 },
 "excluded_citizen_only": 0,
-"failed": 1114,
+"failed": 1139,
 "immediate": 0,
-"interns": 7428,
-"jobs": 180777,
+"interns": 7169,
+"jobs": 179507,
 "new_alerts": 0,
-"ok": 3868,
-"ran_at": "2026-12-29 02:49 ET",
-"throttled": 1112,
+"ok": 3834,
+"ran_at": "2026-12-29 03:18 ET",
+"throttled": 1137,
 "top_boards": 403,
-"top_ok": 370,
-"tracked_intern_postings": 37793
+"top_ok": 364,
+"tracked_intern_postings": 37794
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14879,5 +14879,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2544
+"sweep_n": 2546
 }
