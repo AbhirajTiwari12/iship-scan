@@ -61653,5 +61653,24 @@
 "source": "workday",
 "id": "wd:nvidia:nvidiaexternalcareersite:JR2032227",
 "_ts": 1798562754
+},
+{
+"role_title": "H.O.M.E Optimization Intern",
+"company": "City of Philadelphia",
+"posted_at": "2026-12-29 12:02 ET",
+"link": "https://jobs.smartrecruiters.com/CityofPhiladelphia/744000169261919",
+"detected_at": "2026-12-29 12:05 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Philadelphia, PA, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "smartrecruiters",
+"id": "sr:CityofPhiladelphia:744000169261919",
+"_ts": 1798563956
 }
 ]
