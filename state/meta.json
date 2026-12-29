@@ -6046,7 +6046,7 @@
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
 "greenhouse:shein": 114,
-"greenhouse:speechmatics": 56,
+"greenhouse:speechmatics": 57,
 "greenhouse:udemy": 405,
 "greenhouse:xai": 419,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6401,24 +6401,25 @@
 "fails_v": 2,
 "last_digest": 1798583732,
 "last_run": {
-"boards": 4977,
-"duration_s": 480.9,
+"boards": 4784,
+"duration_s": 425.7,
 "errors": {
-"0": 39,
-"429": 1089
+"0": 30,
+"404": 1,
+"429": 895
 },
-"excluded_citizen_only": 0,
-"failed": 1128,
+"excluded_citizen_only": 1,
+"failed": 926,
 "immediate": 0,
-"interns": 7004,
-"jobs": 178415,
-"new_alerts": 0,
-"ok": 3849,
-"ran_at": "2026-12-29 17:55 ET",
-"throttled": 1128,
-"top_boards": 404,
-"top_ok": 365,
-"tracked_intern_postings": 38120
+"interns": 7188,
+"jobs": 181341,
+"new_alerts": 1,
+"ok": 3858,
+"ran_at": "2026-12-29 18:03 ET",
+"throttled": 925,
+"top_boards": 403,
+"top_ok": 373,
+"tracked_intern_postings": 38124
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12475,6 +12476,7 @@
 "qualcomm|6 cambridge engineer formal fy27 gpu months": 1796867566,
 "qualcomm|6 d engineering france fy27 month r wireless": 1798029553,
 "qualcomm|6 embedded engineering fy27 learning machine months salzburg systems": 1797629109,
+"qualcomm|ai artificial boulder citizenship diego government intelligence learning machine ml or qgov qualcomm required san technologies": 1798585400,
 "qualcomm|ai engineer government learning machine multiple teams technologies": 1798575003,
 "qualcomm|ai engineer government learning machine technologies": 1798575466,
 "qualcomm|ai fy27 hasharon hod israel research": 1798551938,
@@ -13574,6 +13576,7 @@
 "socotec|building envelope": 1798129865,
 "socotec|construction engineering materials technician": 1798129865,
 "socotec|engineering fire life safety": 1798129865,
+"socotec|engineering geotechnical": 1798585400,
 "socotec|laboratory technician": 1798492012,
 "solar turbines|ehs": 1797266831,
 "solar turbines|engineering": 1796411618,
@@ -14971,5 +14974,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2606
+"sweep_n": 2607
 }
