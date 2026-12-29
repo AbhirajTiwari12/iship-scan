@@ -6036,7 +6036,7 @@
 "greenhouse:breezecash": 44,
 "greenhouse:coursera": 98,
 "greenhouse:cribl": 97,
-"greenhouse:defenseunicorns": 47,
+"greenhouse:defenseunicorns": 48,
 "greenhouse:drivewealth": 82,
 "greenhouse:goldenpetbrands": 25,
 "greenhouse:hankooktireamericacorp": 105,
@@ -6365,7 +6365,6 @@
 "workday:marmon|wd501|Marmon_MSIP_Internships": 52,
 "workday:mastercard|wd1|Public_Posting_Site": 9,
 "workday:medtronic|wd1|MedtronicCareers": 6,
-"workday:medtronic|wd1|redeploymentmedtroniccareers": 6,
 "workday:mgmresorts|wd5|MGMCareers": 7,
 "workday:montrose|wd1|meg": 6,
 "workday:mtb|wd5|Campus": 6,
@@ -6402,24 +6401,25 @@
 "fails_v": 2,
 "last_digest": 1798578469,
 "last_run": {
-"boards": 861,
-"duration_s": 191.5,
+"boards": 4974,
+"duration_s": 500.1,
 "errors": {
-"0": 52,
-"429": 262
+"0": 35,
+"404": 1,
+"429": 1068
 },
 "excluded_citizen_only": 0,
-"failed": 314,
+"failed": 1104,
 "immediate": 1,
-"interns": 2798,
-"jobs": 54654,
+"interns": 7099,
+"jobs": 180300,
 "new_alerts": 1,
-"ok": 547,
-"ran_at": "2026-12-29 16:43 ET",
-"throttled": 314,
+"ok": 3870,
+"ran_at": "2026-12-29 16:56 ET",
+"throttled": 1103,
 "top_boards": 403,
-"top_ok": 360,
-"tracked_intern_postings": 38102
+"top_ok": 368,
+"tracked_intern_postings": 38104
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8535,6 +8535,7 @@
 "crowdstrike|engineering falcon guardian product": 1796317311,
 "crowdstrike|gbr sales technical": 1797554210,
 "crowdstrike|global launch public sector": 1796660459,
+"crowdstrike|information launch security": 1798581367,
 "crowdstrike|intelligence launch": 1796355372,
 "crowdstrike|intelligence launch threat": 1797376065,
 "crowdstrike|it launch": 1796944473,
@@ -14969,5 +14970,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2601
+"sweep_n": 2602
 }
