@@ -6022,7 +6022,7 @@
 "ashby:cursor": 418,
 "ashby:dittoai": 48,
 "ashby:icon": 27,
-"ashby:lendable": 87,
+"ashby:lendable": 88,
 "ashby:limble": 107,
 "ashby:oligo": 55,
 "ashby:parabola-io": 87,
@@ -6037,7 +6037,7 @@
 "greenhouse:coursera": 86,
 "greenhouse:cribl": 97,
 "greenhouse:defenseunicorns": 44,
-"greenhouse:drivewealth": 79,
+"greenhouse:drivewealth": 80,
 "greenhouse:goldenpetbrands": 25,
 "greenhouse:hankooktireamericacorp": 105,
 "greenhouse:interwellhealth": 43,
@@ -6045,7 +6045,7 @@
 "greenhouse:lucidbots": 86,
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
-"greenhouse:shein": 111,
+"greenhouse:shein": 112,
 "greenhouse:speechmatics": 56,
 "greenhouse:udemy": 405,
 "greenhouse:xai": 419,
@@ -6402,26 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798561878,
 "last_run": {
-"boards": 4982,
-"duration_s": 446.1,
+"boards": 4791,
+"duration_s": 432.6,
 "errors": {
-"0": 33,
-"403": 1,
+"0": 47,
 "404": 3,
-"429": 1034
+"429": 903
 },
 "excluded_citizen_only": 0,
-"failed": 1071,
-"immediate": 0,
-"interns": 7125,
-"jobs": 182135,
+"failed": 953,
+"immediate": 1,
+"interns": 6965,
+"jobs": 180392,
 "new_alerts": 1,
-"ok": 3911,
-"ran_at": "2026-12-29 12:05 ET",
-"throttled": 1067,
+"ok": 3838,
+"ran_at": "2026-12-29 12:13 ET",
+"throttled": 950,
 "top_boards": 403,
-"top_ok": 379,
-"tracked_intern_postings": 37916
+"top_ok": 362,
+"tracked_intern_postings": 37917
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8857,6 +8856,7 @@
 "engie|gis grid renewables scale": 1798364340,
 "engie|performance reporting": 1798369737,
 "engineering systems|visualization": 1797697773,
+"engineers gate|quantitative researcher": 1798564421,
 "ensign bickford industries|analytics data": 1797074090,
 "ensign bickford industries|rewards total": 1797266831,
 "entegris|ai continuous improvement": 1797344556,
@@ -14907,5 +14907,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2582
+"sweep_n": 2583
 }
