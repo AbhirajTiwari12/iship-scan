@@ -1,24 +1,5 @@
 [
 {
-"role_title": "University - 2027 Summer Games Systems Engineer Intern - El Segundo, CA",
-"company": "Booz Allen Hamilton",
-"posted_at": "2026-12-15 01:11 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248366?s=gh-internships-2027",
-"detected_at": "2026-12-15 01:11 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "SWE",
-"location": "El Segundo, CA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 76,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-bah-bah-jobs-R0248366",
-"_ts": 1797315066
-},
-{
 "role_title": "2027 Internship, Summer - Data Science",
 "company": "Red Bull",
 "posted_at": "2026-12-15 01:50 ET",
@@ -65244,5 +65225,24 @@
 "source": "workday",
 "id": "wd:rollsroyce:Intern_Graduate:JR6165487",
 "_ts": 1798524463
+},
+{
+"role_title": "DevOps Intern",
+"company": "Xpansiv",
+"posted_at": "2026-12-28 19:00 ET",
+"link": "https://go.vansh.nyc/2cn",
+"detected_at": "2026-12-29 01:17 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "New York, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:fdfe14c1-7230-423d-81d5-af70fa54f53e",
+"_ts": 1798525035
 }
 ]
