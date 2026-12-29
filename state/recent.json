@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Software Engineering Intern",
-"company": "Amazon",
-"posted_at": "2026-12-15",
-"link": "https://www.amazon.jobs/en/jobs/10622146/software-engineering-intern",
-"detected_at": "2026-12-15 18:45 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "SWE",
-"location": "San Francisco, California, USA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 94,
-"source": "amazon",
-"id": "amzn:10622146",
-"_ts": 1797378316
-},
-{
 "role_title": "Software Developer Intern, Java",
 "company": "W.R. Berkley",
 "posted_at": "2026-12-15 18:37 ET",
@@ -59601,5 +59582,43 @@
 "source": "feed:simplify",
 "id": "fd:simplify:fe95613c-1e1a-496e-83b3-fd9f7fae2de6",
 "_ts": 1798587521
+},
+{
+"role_title": "ASIC Verification Engineer - Hardware (RDSS Intern)",
+"company": "NVIDIA",
+"posted_at": "2026-12-29 18:45 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Taiwan-Taipei/ASIC-Verification-Engineer---Hardware--RDSS-Intern-_JR2032229-1",
+"detected_at": "2026-12-29 18:45 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "Hardware/Chips",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 104,
+"source": "workday",
+"id": "wd:nvidia:nvidiaexternalcareersite:JR2032229",
+"_ts": 1798587936
+},
+{
+"role_title": "SOC Design Team Methodology Engineer (RDSS Intern)",
+"company": "NVIDIA",
+"posted_at": "2026-12-29 18:45 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Taiwan-Hsinchu/SOC-Design-Team-Methodology-Engineer--RDSS-Intern-_JR2032225",
+"detected_at": "2026-12-29 18:45 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "Hardware/Chips",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 104,
+"source": "workday",
+"id": "wd:nvidia:nvidiaexternalcareersite:JR2032225",
+"_ts": 1798587936
 }
 ]
