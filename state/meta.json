@@ -6404,25 +6404,24 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 4789,
-"duration_s": 360.0,
+"boards": 864,
+"duration_s": 204.3,
 "errors": {
-"0": 47,
-"404": 2,
-"429": 898
+"0": 66,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 947,
+"failed": 338,
 "immediate": 0,
-"interns": 7318,
-"jobs": 180536,
+"interns": 2948,
+"jobs": 54413,
 "new_alerts": 1,
-"ok": 3842,
-"ran_at": "2026-12-29 00:40 ET",
-"throttled": 945,
+"ok": 526,
+"ran_at": "2026-12-29 00:53 ET",
+"throttled": 338,
 "top_boards": 403,
-"top_ok": 358,
-"tracked_intern_postings": 37778
+"top_ok": 349,
+"tracked_intern_postings": 37780
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14243,6 +14242,7 @@
 "tsys|cyber security": 1796867566,
 "ttm technologies|account management": 1797964686,
 "ttm technologies|chemical engineer": 1797215277,
+"ttm technologies|engineer process": 1798523586,
 "ttm technologies|engineering mechanical": 1797215277,
 "turner and townsend|advisory": 1797454815,
 "turtle and hughes|data services": 1796415094,
