@@ -6028,7 +6028,7 @@
 "ashby:the-robotics-company": 109,
 "greenhouse:60decibelsinc": 58,
 "greenhouse:abnormalsecurity": 101,
-"greenhouse:adelphirealworld": 33,
+"greenhouse:adelphirealworld": 34,
 "greenhouse:amca": 90,
 "greenhouse:apolloio": 112,
 "greenhouse:auctane": 103,
@@ -6405,23 +6405,24 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 864,
-"duration_s": 210.2,
+"boards": 4980,
+"duration_s": 537.5,
 "errors": {
-"0": 41,
-"429": 256
+"0": 39,
+"404": 1,
+"429": 1083
 },
 "excluded_citizen_only": 0,
-"failed": 297,
-"immediate": 3,
-"interns": 3088,
-"jobs": 55739,
-"new_alerts": 3,
-"ok": 567,
-"ran_at": "2026-12-29 00:27 ET",
-"throttled": 297,
+"failed": 1123,
+"immediate": 0,
+"interns": 7272,
+"jobs": 179303,
+"new_alerts": 0,
+"ok": 3857,
+"ran_at": "2026-12-29 00:31 ET",
+"throttled": 1122,
 "top_boards": 403,
-"top_ok": 375,
+"top_ok": 369,
 "tracked_intern_postings": 37777
 },
 "sigs": {
@@ -14873,5 +14874,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2533
+"sweep_n": 2534
 }
