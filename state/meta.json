@@ -6022,7 +6022,7 @@
 "ashby:cursor": 418,
 "ashby:dittoai": 48,
 "ashby:icon": 27,
-"ashby:lendable": 89,
+"ashby:lendable": 90,
 "ashby:limble": 107,
 "ashby:oligo": 55,
 "ashby:parabola-io": 87,
@@ -6037,7 +6037,7 @@
 "greenhouse:coursera": 86,
 "greenhouse:cribl": 97,
 "greenhouse:defenseunicorns": 44,
-"greenhouse:drivewealth": 81,
+"greenhouse:drivewealth": 82,
 "greenhouse:goldenpetbrands": 25,
 "greenhouse:hankooktireamericacorp": 105,
 "greenhouse:interwellhealth": 43,
@@ -6045,7 +6045,7 @@
 "greenhouse:lucidbots": 86,
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
-"greenhouse:shein": 113,
+"greenhouse:shein": 114,
 "greenhouse:speechmatics": 56,
 "greenhouse:udemy": 405,
 "greenhouse:xai": 419,
@@ -6342,7 +6342,7 @@
 "workday:gen|wd1|careers": 49,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
 "workday:gsk|wd5|GSKCareers": 6,
-"workday:gtsgbu|wd3|Careers": 277,
+"workday:gtsgbu|wd3|Careers": 278,
 "workday:guardianlife|wd5|guardian-life-careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
@@ -6402,26 +6402,26 @@
 "fails_v": 2,
 "last_digest": 1798561878,
 "last_run": {
-"boards": 4982,
-"duration_s": 531.4,
+"boards": 4791,
+"duration_s": 467.7,
 "errors": {
-"0": 58,
+"0": 31,
 "403": 1,
 "404": 3,
-"429": 1106
+"429": 853
 },
 "excluded_citizen_only": 0,
-"failed": 1168,
+"failed": 888,
 "immediate": 0,
-"interns": 6922,
-"jobs": 178241,
+"interns": 7198,
+"jobs": 182519,
 "new_alerts": 1,
-"ok": 3814,
-"ran_at": "2026-12-29 12:33 ET",
-"throttled": 1164,
+"ok": 3903,
+"ran_at": "2026-12-29 12:43 ET",
+"throttled": 884,
 "top_boards": 403,
-"top_ok": 351,
-"tracked_intern_postings": 37923
+"top_ok": 383,
+"tracked_intern_postings": 37930
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7600,6 +7600,7 @@
 "bluecross blueshield of south carolina|all majors student": 1796049988,
 "blueskyinnovators|cci clearance cybersecurity devsecops eligible secret": 1797217009,
 "bmo|10 ai weeks": 1798449087,
+"bmo|10 analyst data regulatory weeks": 1798566191,
 "bmo|10 analyst weeks": 1798449310,
 "bmo|analyst global markets new technical york": 1796083318,
 "bmo|analyst global markets new york": 1797988955,
@@ -14909,5 +14910,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2584
+"sweep_n": 2585
 }
