@@ -6044,7 +6044,7 @@
 "greenhouse:omnicomhealth": 31,
 "greenhouse:qgenda": 81,
 "greenhouse:shein": 110,
-"greenhouse:speechmatics": 55,
+"greenhouse:speechmatics": 56,
 "greenhouse:udemy": 394,
 "greenhouse:unlimitedtechnology": 31,
 "greenhouse:xai": 407,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798497040,
 "last_run": {
-"boards": 4780,
-"duration_s": 348.1,
+"boards": 4970,
+"duration_s": 495.0,
 "errors": {
-"0": 36,
+"0": 46,
 "404": 1,
-"429": 895
+"429": 1037
 },
-"excluded_citizen_only": 1,
-"failed": 932,
+"excluded_citizen_only": 0,
+"failed": 1084,
 "immediate": 0,
-"interns": 7334,
-"jobs": 181396,
-"new_alerts": 8,
-"ok": 3848,
-"ran_at": "2026-12-28 18:40 ET",
-"throttled": 931,
+"interns": 7338,
+"jobs": 181785,
+"new_alerts": 1,
+"ok": 3886,
+"ran_at": "2026-12-28 18:59 ET",
+"throttled": 1083,
 "top_boards": 403,
-"top_ok": 365,
-"tracked_intern_postings": 37672
+"top_ok": 362,
+"tracked_intern_postings": 37676
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8321,6 +8321,7 @@
 "cologix|ai center data development software": 1798499538,
 "cologix|analyst it management project": 1798492012,
 "cologix|analytics business data intelligence": 1798492012,
+"cologix|engineering solutions": 1798502374,
 "cologix|helpdesk it": 1798497231,
 "colonial pipeline|cyber": 1797267850,
 "coloplast|design instructional": 1796202102,
@@ -14832,5 +14833,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2513
+"sweep_n": 2514
 }
