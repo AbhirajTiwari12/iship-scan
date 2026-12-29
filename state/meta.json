@@ -6026,9 +6026,9 @@
 "ashby:oligo": 51,
 "ashby:parabola-io": 83,
 "ashby:the-robotics-company": 109,
-"greenhouse:60decibelsinc": 58,
+"greenhouse:60decibelsinc": 59,
 "greenhouse:abnormalsecurity": 101,
-"greenhouse:adelphirealworld": 34,
+"greenhouse:adelphirealworld": 35,
 "greenhouse:amca": 90,
 "greenhouse:apolloio": 112,
 "greenhouse:auctane": 103,
@@ -6330,7 +6330,6 @@
 "workday:boeing|wd1|INTERN": 6,
 "workday:boeing|wd1|external_subsidiary": 6,
 "workday:carmax|wd1|External": 6,
-"workday:circlek|wd3|circlekstorejobs": 6,
 "workday:conocophillips|wd1|External": 6,
 "workday:cvshealth|wd1|CVS_Health_Careers": 6,
 "workday:cw|wd1|external": 6,
@@ -6405,25 +6404,25 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 4980,
-"duration_s": 537.5,
+"boards": 4789,
+"duration_s": 360.0,
 "errors": {
-"0": 39,
-"404": 1,
-"429": 1083
+"0": 47,
+"404": 2,
+"429": 898
 },
 "excluded_citizen_only": 0,
-"failed": 1123,
+"failed": 947,
 "immediate": 0,
-"interns": 7272,
-"jobs": 179303,
-"new_alerts": 0,
-"ok": 3857,
-"ran_at": "2026-12-29 00:31 ET",
-"throttled": 1122,
+"interns": 7318,
+"jobs": 180536,
+"new_alerts": 1,
+"ok": 3842,
+"ran_at": "2026-12-29 00:40 ET",
+"throttled": 945,
 "top_boards": 403,
-"top_ok": 369,
-"tracked_intern_postings": 37777
+"top_ok": 358,
+"tracked_intern_postings": 37778
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13873,6 +13872,7 @@
 "takeda|data engineer process": 1796717309,
 "takeda|data engineer process program": 1796693761,
 "takeda|dmpk learning machine program quantitative": 1796305108,
+"takeda|manufacturing tianjin": 1798522826,
 "talentmanagementsolution|engineer software": 1796080880,
 "taleo social sourcing|computational design": 1797886179,
 "taleo social sourcing|designer lighting": 1798136142,
@@ -14874,5 +14874,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2534
+"sweep_n": 2535
 }

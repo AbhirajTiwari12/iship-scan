@@ -65225,5 +65225,24 @@
 "source": "workday",
 "id": "wd:rollsroyce:Intern_Graduate:JR6165484",
 "_ts": 1798522056
+},
+{
+"role_title": "Intern, Manufacturing,Tianjin",
+"company": "Takeda",
+"posted_at": "2026-12-29 00:40 ET (first seen)",
+"link": "https://takeda.wd502.myworkdayjobs.com/external/job/CHN---Tianjin---Manufacturing/Intern--Manufacturing-Tianjin_R0197277",
+"detected_at": "2026-12-29 00:40 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "CHN - Tianjin - Manufacturing",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "workday",
+"id": "wd:takeda:external:R0197277",
+"_ts": 1798522826
 }
 ]
