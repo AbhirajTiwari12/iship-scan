@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Intern, Flight Operations",
-"company": "Castelion",
-"posted_at": "2026-12-15 13:39 ET",
-"link": "https://job-boards.greenhouse.io/castelioncorporation/jobs/4554739009",
-"detected_at": "2026-12-15 13:46 ET",
-"priority": "IMMEDIATE",
-"group": 0,
-"tier": "B+",
-"category": "General",
-"location": "Torrance, CA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 91,
-"source": "greenhouse",
-"id": "gh:castelioncorporation:4554739009",
-"_ts": 1797360364
-},
-{
-"role_title": "R5041604 Data Science and AI Digital Technology Intern",
-"company": "GE Aerospace",
-"posted_at": "2026-12-15 13:52 ET (first seen)",
-"link": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Queretaro/R5041604-Data-Science-and-AI-Digital-Technology-Intern_R5044686-2",
-"detected_at": "2026-12-15 13:52 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "AI/ML",
-"location": "Queretaro",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 76,
-"source": "workday",
-"id": "wd:geaerospace:ge_externalsite:R5044686",
-"_ts": 1797360765
-},
-{
 "role_title": "Contracts Closeout Intern (Summer 2027)",
 "company": "Draper",
 "posted_at": "2026-12-15 13:59 ET (first seen)",
@@ -61026,5 +60988,24 @@
 "source": "oracle",
 "id": "or:ehzq:CX_1:115706",
 "_ts": 1798569730
+},
+{
+"role_title": "Manufacturing Test Engineer Co-Op",
+"company": "Boston Dynamics",
+"posted_at": "2026-12-29 13:54 ET (first seen)",
+"link": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Manufacturing-Test-Engineer-Co-Op_R3562",
+"detected_at": "2026-12-29 13:54 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "B+",
+"category": "Hardware/Chips",
+"location": "Waltham Office (POST)",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 96,
+"source": "workday",
+"id": "wd:bostondynamics:Boston_Dynamics:R3562",
+"_ts": 1798570444
 }
 ]

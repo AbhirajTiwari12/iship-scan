@@ -6402,25 +6402,24 @@
 "fails_v": 2,
 "last_digest": 1798567249,
 "last_run": {
-"boards": 4784,
-"duration_s": 318.6,
+"boards": 858,
+"duration_s": 206.1,
 "errors": {
-"0": 49,
-"404": 1,
-"429": 895
+"0": 55,
+"429": 266
 },
 "excluded_citizen_only": 0,
-"failed": 945,
-"immediate": 0,
-"interns": 7065,
-"jobs": 180207,
+"failed": 321,
+"immediate": 1,
+"interns": 2772,
+"jobs": 54538,
 "new_alerts": 1,
-"ok": 3839,
-"ran_at": "2026-12-29 13:42 ET",
-"throttled": 944,
+"ok": 537,
+"ran_at": "2026-12-29 13:54 ET",
+"throttled": 321,
 "top_boards": 403,
-"top_ok": 355,
-"tracked_intern_postings": 37963
+"top_ok": 352,
+"tracked_intern_postings": 37969
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7723,6 +7722,7 @@
 "boston dynamics|electrical engineer": 1796239291,
 "boston dynamics|electrical engineer platform": 1796693761,
 "boston dynamics|engineer manipulation mechanical": 1796239291,
+"boston dynamics|engineer manufacturing test": 1798570444,
 "boston dynamics|engineer mechanical platform": 1796829839,
 "boston dynamics|engineer multiple software teams": 1797624399,
 "boston dynamics|engineer systems test": 1797535480,
