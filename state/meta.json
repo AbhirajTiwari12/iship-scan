@@ -6342,7 +6342,7 @@
 "workday:gen|wd1|careers": 49,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
 "workday:gsk|wd5|GSKCareers": 6,
-"workday:gtsgbu|wd3|Careers": 279,
+"workday:gtsgbu|wd3|Careers": 280,
 "workday:guardianlife|wd5|guardian-life-careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
@@ -6400,27 +6400,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798561878,
+"last_digest": 1798567249,
 "last_run": {
-"boards": 859,
-"duration_s": 198.6,
+"boards": 858,
+"duration_s": 202.3,
 "errors": {
-"0": 266,
-"403": 1,
-"429": 85
+"0": 308,
+"429": 35
 },
 "excluded_citizen_only": 0,
-"failed": 352,
-"immediate": 1,
-"interns": 2072,
-"jobs": 51753,
-"new_alerts": 1,
-"ok": 507,
-"ran_at": "2026-12-29 12:51 ET",
-"throttled": 351,
+"failed": 343,
+"immediate": 0,
+"interns": 2051,
+"jobs": 52193,
+"new_alerts": 0,
+"ok": 515,
+"ran_at": "2026-12-29 13:00 ET",
+"throttled": 343,
 "top_boards": 403,
-"top_ok": 379,
-"tracked_intern_postings": 37931
+"top_ok": 383,
+"tracked_intern_postings": 37932
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
