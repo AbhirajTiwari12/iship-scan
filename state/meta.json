@@ -6015,7 +6015,7 @@
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 23,
 "ashby:ai-bio": 41,
 "ashby:apiphany": 34,
-"ashby:bridger": 48,
+"ashby:bridger": 49,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 386,
 "ashby:context": 86,
 "ashby:corvus-robotics": 47,
@@ -6025,7 +6025,7 @@
 "ashby:lendable": 86,
 "ashby:limble": 107,
 "ashby:oligo": 51,
-"ashby:parabola-io": 84,
+"ashby:parabola-io": 85,
 "ashby:the-robotics-company": 109,
 "greenhouse:60decibelsinc": 60,
 "greenhouse:abnormalsecurity": 101,
@@ -6041,7 +6041,7 @@
 "greenhouse:goldenpetbrands": 21,
 "greenhouse:hankooktireamericacorp": 101,
 "greenhouse:interwellhealth": 43,
-"greenhouse:layerzerolabs": 46,
+"greenhouse:layerzerolabs": 47,
 "greenhouse:lucidbots": 82,
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
@@ -6402,25 +6402,24 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 4975,
-"duration_s": 493.8,
+"boards": 858,
+"duration_s": 189.7,
 "errors": {
-"0": 46,
-"404": 3,
-"429": 1087
+"0": 52,
+"429": 270
 },
 "excluded_citizen_only": 0,
-"failed": 1136,
-"immediate": 0,
-"interns": 7172,
-"jobs": 179227,
-"new_alerts": 0,
-"ok": 3839,
-"ran_at": "2026-12-29 04:16 ET",
-"throttled": 1133,
+"failed": 322,
+"immediate": 1,
+"interns": 2967,
+"jobs": 54782,
+"new_alerts": 1,
+"ok": 536,
+"ran_at": "2026-12-29 04:31 ET",
+"throttled": 322,
 "top_boards": 403,
-"top_ok": 355,
-"tracked_intern_postings": 37800
+"top_ok": 356,
+"tracked_intern_postings": 37804
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12568,6 +12567,7 @@
 "renesas electronics|design verification": 1797447757,
 "renesas electronics|engineer process": 1796747910,
 "renesas electronics|engineer validation": 1796991668,
+"renesas electronics|engineer verification": 1798536694,
 "renesas electronics|engineering lab reliability stress": 1796847987,
 "renesas electronics|engineering product": 1796718041,
 "renesas electronics|equipment maintenance technician": 1796745329,
@@ -14878,5 +14878,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2550
+"sweep_n": 2551
 }

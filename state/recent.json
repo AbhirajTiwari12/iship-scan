@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Controlling Intern",
-"company": "Littelfuse",
-"posted_at": "2026-12-15 04:19 ET (first seen)",
-"link": "https://littelfuse.wd1.myworkdayjobs.com/Littelfuse-Careers/job/Dole/Controlling-Intern_JR-113192",
-"detected_at": "2026-12-15 04:19 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "General",
-"location": "Dole",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 71,
-"source": "workday",
-"id": "wd:littelfuse:Littelfuse-Careers:JR-113192",
-"_ts": 1797326357
-},
-{
 "role_title": "Technical Intern",
 "company": "DXC Technology",
 "posted_at": "2026-12-15 04:31 ET (first seen)",
@@ -64484,5 +64465,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:pgi.wd5.myworkdayjobs.com/SPGI_Careers/job/US---TX---HOUSTON/Summer-Intern---FCRS_333554-1",
 "_ts": 1798532878
+},
+{
+"role_title": "Intern Verification Engineer",
+"company": "Renesas Electronics",
+"posted_at": "2026-12-29 04:30 ET",
+"link": "https://jobs.smartrecruiters.com/RenesasElectronics/744000169204869",
+"detected_at": "2026-12-29 04:31 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "Lviv, UA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "smartrecruiters",
+"id": "sr:RenesasElectronics:744000169204869",
+"_ts": 1798536694
 }
 ]
