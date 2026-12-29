@@ -6046,7 +6046,7 @@
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
 "greenhouse:shein": 114,
-"greenhouse:speechmatics": 58,
+"greenhouse:speechmatics": 59,
 "greenhouse:udemy": 405,
 "greenhouse:xai": 419,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6401,25 +6401,25 @@
 "fails_v": 2,
 "last_digest": 1798583732,
 "last_run": {
-"boards": 4974,
-"duration_s": 553.4,
+"boards": 4784,
+"duration_s": 341.4,
 "errors": {
-"0": 42,
+"0": 38,
 "404": 1,
-"429": 1104
+"429": 874
 },
 "excluded_citizen_only": 0,
-"failed": 1147,
-"immediate": 0,
-"interns": 7056,
-"jobs": 179081,
-"new_alerts": 2,
-"ok": 3827,
-"ran_at": "2026-12-29 18:23 ET",
-"throttled": 1146,
+"failed": 913,
+"immediate": 2,
+"interns": 7109,
+"jobs": 180523,
+"new_alerts": 3,
+"ok": 3871,
+"ran_at": "2026-12-29 18:32 ET",
+"throttled": 912,
 "top_boards": 403,
-"top_ok": 360,
-"tracked_intern_postings": 38137
+"top_ok": 366,
+"tracked_intern_postings": 38140
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9549,6 +9549,7 @@
 "globus medical|electrical engineering": 1796319553,
 "globus medical|engineer project": 1797809049,
 "globus medical|engineering mechanical": 1796319553,
+"glydways|autonomy engineering software": 1798587175,
 "gm financial|automation process robotic": 1796693761,
 "gm financial|data engineer": 1797598416,
 "gm financial|development engineer software": 1797609603,
@@ -11980,6 +11981,7 @@
 "nvidia|analog circuit designer mixed rdss signal": 1796095108,
 "nvidia|applied ml physics research": 1797376065,
 "nvidia|asic design": 1798562754,
+"nvidia|asic engineer hardware rdss verification": 1798587175,
 "nvidia|asic engineer rdss verification": 1798562754,
 "nvidia|automation industrial management omniverse product simulation": 1797385980,
 "nvidia|automotive developer drive management nvidia relationship": 1796102885,
@@ -11991,6 +11993,7 @@
 "nvidia|cosmos engineering software": 1797385980,
 "nvidia|d engineering internships nvidia ph": 1796359300,
 "nvidia|deep engineer learning software": 1796198855,
+"nvidia|design engineer methodology rdss soc team": 1798587175,
 "nvidia|design engineer mixed rdss signal": 1797385980,
 "nvidia|design physical vlsi": 1796098761,
 "nvidia|dgx engineering marketing technical": 1797979039,
@@ -14976,5 +14979,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2608
+"sweep_n": 2609
 }
