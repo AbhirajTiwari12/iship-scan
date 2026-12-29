@@ -6405,23 +6405,23 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 4966,
-"duration_s": 452.1,
+"boards": 858,
+"duration_s": 192.2,
 "errors": {
-"0": 30,
-"429": 1025
+"0": 223,
+"429": 108
 },
 "excluded_citizen_only": 0,
-"failed": 1055,
+"failed": 331,
 "immediate": 0,
-"interns": 7363,
-"jobs": 181655,
+"interns": 2850,
+"jobs": 53138,
 "new_alerts": 0,
-"ok": 3911,
-"ran_at": "2026-12-28 22:01 ET",
-"throttled": 1055,
+"ok": 527,
+"ran_at": "2026-12-28 22:09 ET",
+"throttled": 331,
 "top_boards": 403,
-"top_ok": 371,
+"top_ok": 377,
 "tracked_intern_postings": 37756
 },
 "sigs": {
