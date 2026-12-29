@@ -6020,7 +6020,7 @@
 "ashby:context": 86,
 "ashby:corvus-robotics": 47,
 "ashby:cursor": 418,
-"ashby:dittoai": 49,
+"ashby:dittoai": 50,
 "ashby:icon": 27,
 "ashby:lendable": 90,
 "ashby:limble": 107,
@@ -6402,25 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798567249,
 "last_run": {
-"boards": 4975,
-"duration_s": 434.0,
+"boards": 4784,
+"duration_s": 439.6,
 "errors": {
-"0": 33,
+"0": 27,
 "404": 1,
-"429": 1028
+"429": 868
 },
-"excluded_citizen_only": 0,
-"failed": 1062,
+"excluded_citizen_only": 1,
+"failed": 896,
 "immediate": 0,
-"interns": 7155,
-"jobs": 182504,
-"new_alerts": 5,
-"ok": 3913,
-"ran_at": "2026-12-29 13:04 ET",
-"throttled": 1061,
+"interns": 7205,
+"jobs": 181956,
+"new_alerts": 1,
+"ok": 3888,
+"ran_at": "2026-12-29 13:11 ET",
+"throttled": 895,
 "top_boards": 403,
-"top_ok": 376,
-"tracked_intern_postings": 37942
+"top_ok": 375,
+"tracked_intern_postings": 37947
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10184,6 +10184,7 @@
 "intuitivemachines|electrical engineering test": 1797318584,
 "intuitivemachines|engineering manufacturing structures": 1797915644,
 "intuitivemachines|engineering mechanical": 1798266286,
+"intuitivemachines|engineering systems": 1798567910,
 "intuitivemachines|infrastructure it": 1797632050,
 "intuitivemachines|infrastructure v": 1797441465,
 "intuitivemachines|it support": 1797632050,
@@ -14277,6 +14278,7 @@
 "ttm technologies|engineer process": 1798523586,
 "ttm technologies|engineering mechanical": 1797215277,
 "turner and townsend|advisory": 1797454815,
+"turner and townsend|digital": 1798567910,
 "turtle and hughes|data services": 1796415094,
 "twenty six defense|electrical engineer": 1797421089,
 "twenty six defense|embedded engineer software": 1797899520,
@@ -14914,5 +14916,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2586
+"sweep_n": 2587
 }
