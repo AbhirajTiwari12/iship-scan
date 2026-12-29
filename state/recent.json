@@ -65263,5 +65263,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:ch.wd5.myworkdayjobs.com/jobs/job/Syracuse-NY/Process-Engineer-Intern--Summer-2027-_R19852",
 "_ts": 1798523586
+},
+{
+"role_title": "Driver Apprentice-City",
+"company": "FedEx Freight",
+"posted_at": "2026-12-29 00:59 ET (first seen)",
+"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFIMTIron-Mountain/Driver-Apprentice-City_RC7302",
+"detected_at": "2026-12-29 00:59 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "FXF-US/USA/FXFIMT/Iron Mountain",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:freight:FXF_External_Career_Site:RC7302",
+"_ts": 1798523998
 }
 ]

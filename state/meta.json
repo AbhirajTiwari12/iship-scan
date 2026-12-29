@@ -6026,9 +6026,9 @@
 "ashby:oligo": 51,
 "ashby:parabola-io": 83,
 "ashby:the-robotics-company": 109,
-"greenhouse:60decibelsinc": 59,
+"greenhouse:60decibelsinc": 60,
 "greenhouse:abnormalsecurity": 101,
-"greenhouse:adelphirealworld": 35,
+"greenhouse:adelphirealworld": 36,
 "greenhouse:amca": 90,
 "greenhouse:apolloio": 112,
 "greenhouse:auctane": 103,
@@ -6404,24 +6404,25 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 864,
-"duration_s": 204.3,
+"boards": 4980,
+"duration_s": 445.6,
 "errors": {
-"0": 66,
-"429": 272
+"0": 41,
+"404": 2,
+"429": 1073
 },
 "excluded_citizen_only": 0,
-"failed": 338,
+"failed": 1116,
 "immediate": 0,
-"interns": 2948,
-"jobs": 54413,
+"interns": 7314,
+"jobs": 180867,
 "new_alerts": 1,
-"ok": 526,
-"ran_at": "2026-12-29 00:53 ET",
-"throttled": 338,
+"ok": 3864,
+"ran_at": "2026-12-29 00:59 ET",
+"throttled": 1114,
 "top_boards": 403,
-"top_ok": 349,
-"tracked_intern_postings": 37780
+"top_ok": 364,
+"tracked_intern_postings": 37781
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9008,7 +9009,7 @@
 "fedex freight|10580 apprentice driver road": 1798002018,
 "fedex freight|10591 apprentice b class driver": 1797519026,
 "fedex freight|apprentice b class driver": 1797517295,
-"fedex freight|apprentice city driver": 1797890866,
+"fedex freight|apprentice city driver": 1798523998,
 "fedex freight|apprentice driver road": 1798463921,
 "feg investment advisors|engineer software": 1798301102,
 "fidelity investments|analyst equity research": 1796398350,
@@ -14874,5 +14875,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2535
+"sweep_n": 2536
 }
