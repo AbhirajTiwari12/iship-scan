@@ -6401,25 +6401,24 @@
 "fails_v": 2,
 "last_digest": 1798578469,
 "last_run": {
-"boards": 4974,
-"duration_s": 500.1,
+"boards": 4977,
+"duration_s": 585.4,
 "errors": {
-"0": 35,
-"404": 1,
-"429": 1068
+"0": 27,
+"429": 1034
 },
 "excluded_citizen_only": 0,
-"failed": 1104,
+"failed": 1061,
 "immediate": 1,
-"interns": 7099,
-"jobs": 180300,
-"new_alerts": 1,
-"ok": 3870,
-"ran_at": "2026-12-29 16:56 ET",
-"throttled": 1103,
-"top_boards": 403,
-"top_ok": 368,
-"tracked_intern_postings": 38104
+"interns": 7230,
+"jobs": 181818,
+"new_alerts": 3,
+"ok": 3916,
+"ran_at": "2026-12-29 17:25 ET",
+"throttled": 1061,
+"top_boards": 404,
+"top_ok": 374,
+"tracked_intern_postings": 38116
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8086,6 +8085,7 @@
 "cgi|developer program software": 1797049694,
 "chanel|january merchandising start visual": 1796053909,
 "chanel|merchandising visual": 1798054423,
+"chanel|stockist": 1798583114,
 "chanel|vm": 1796028939,
 "chaos industries|engineer hardware systems": 1796898152,
 "chaosindustries|engineer hardware systems": 1796867566,
@@ -9307,6 +9307,7 @@
 "gelber|graduation infrastructure part school time year": 1796414405,
 "genentech|": 1797441465,
 "genentech|a analytics center computational cscoe excellence sciences w workflows": 1797458972,
+"genentech|access affairs evidence institute public technical": 1798583114,
 "genentech|adme dmpk drug metabolism modeling pharmacokinetics pk vitro": 1797626427,
 "genentech|advanced center light microscopy pathology research": 1797887329,
 "genentech|agentic ai aibt cscoe discovery drug": 1797271449,
@@ -12407,7 +12408,7 @@
 "progress rail|3 software student support": 1798510471,
 "progress rail|3 student support": 1798510471,
 "progress rail|management product student support": 1798510471,
-"proofpoint|account manager technical": 1796377167,
+"proofpoint|account manager technical": 1798583114,
 "proofpoint|agentic engineer security software": 1796178661,
 "proofpoint|agentic engineering security software": 1796173502,
 "proofpoint|ai education": 1797000026,
@@ -14970,5 +14971,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2602
+"sweep_n": 2604
 }
