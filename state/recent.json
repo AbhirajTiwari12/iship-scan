@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Intern - Toxicology",
-"company": "LabCorp",
-"posted_at": "2026-12-14 21:19 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-labcorp-external-2630326?s=gh-internships-2027",
-"detected_at": "2026-12-14 21:19 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Saint Paul MN",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 39,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-labcorp-external-2630326",
-"_ts": 1797301149
-},
-{
 "role_title": "Engineering Applications Developer Intern",
 "company": "Airbus",
 "posted_at": "2026-12-13 19:00 ET",
@@ -65795,5 +65776,24 @@
 "source": "smartrecruiters",
 "id": "sr:Veolia:744000169184939",
 "_ts": 1798510471
+},
+{
+"role_title": "Digital Technology Intern, Application Development",
+"company": "Oshkosh",
+"posted_at": "2026-12-28 21:08 ET",
+"link": "https://go.vansh.nyc/2ck",
+"detected_at": "2026-12-28 21:20 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Roy, UT",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "feed:vansh",
+"id": "fd:vansh:3e7a7414-9d7b-4582-b8bc-7c7c10a648e8",
+"_ts": 1798510835
 }
 ]
