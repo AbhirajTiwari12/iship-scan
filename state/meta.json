@@ -6036,7 +6036,7 @@
 "greenhouse:breezecash": 44,
 "greenhouse:coursera": 98,
 "greenhouse:cribl": 97,
-"greenhouse:defenseunicorns": 44,
+"greenhouse:defenseunicorns": 45,
 "greenhouse:drivewealth": 82,
 "greenhouse:goldenpetbrands": 25,
 "greenhouse:hankooktireamericacorp": 105,
@@ -6400,27 +6400,27 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798572660,
+"last_digest": 1798578469,
 "last_run": {
-"boards": 4975,
-"duration_s": 485.5,
+"boards": 4783,
+"duration_s": 384.8,
 "errors": {
-"0": 34,
-"404": 4,
-"429": 1049
+"0": 13,
+"404": 1,
+"429": 841
 },
-"excluded_citizen_only": 0,
-"failed": 1087,
-"immediate": 0,
-"interns": 7215,
-"jobs": 181857,
+"excluded_citizen_only": 1,
+"failed": 855,
+"immediate": 1,
+"interns": 7321,
+"jobs": 183074,
 "new_alerts": 1,
-"ok": 3888,
-"ran_at": "2026-12-29 15:59 ET",
-"throttled": 1083,
-"top_boards": 405,
-"top_ok": 370,
-"tracked_intern_postings": 38089
+"ok": 3928,
+"ran_at": "2026-12-29 16:07 ET",
+"throttled": 854,
+"top_boards": 403,
+"top_ok": 388,
+"tracked_intern_postings": 38094
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11493,7 +11493,7 @@
 "moog|excellence operational": 1797266637,
 "moog|manufacturing": 1796154318,
 "moog|systems test": 1796951604,
-"morgan stanley|": 1798561454,
+"morgan stanley|": 1798578469,
 "morgan stanley|pwm": 1797345365,
 "morgan street|security": 1796867566,
 "morningstar|": 1796156081,
@@ -14205,7 +14205,7 @@
 "torch technologies|electrical engineer": 1796693761,
 "torch technologies|electrical engineering": 1796693761,
 "torch technologies|electrical engineering interns only returning": 1796999453,
-"torch technologies|engineering injection signal": 1798563758,
+"torch technologies|engineering injection signal": 1798578469,
 "toro|automation company engineering toro": 1796149432,
 "toro|company engineering manufacturing toro": 1796320191,
 "toro|digital hammerhead marketing": 1797266831,
@@ -14969,5 +14969,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2598
+"sweep_n": 2599
 }

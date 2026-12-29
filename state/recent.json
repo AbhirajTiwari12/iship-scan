@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Summer Intern 2027 - Fixed Income Intern",
-"company": "Manulife",
-"posted_at": "2026-12-15 16:05 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26120326?s=gh-internships-2027",
-"detected_at": "2026-12-15 16:05 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Boston, Massachusetts",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 31,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26120326",
-"_ts": 1797368732
-},
-{
 "role_title": "Software Engineer Intern (Summer '27)",
 "company": "Air Space Intelligence",
 "posted_at": "2026-12-15",
@@ -60760,5 +60741,24 @@
 "source": "greenhouse",
 "id": "gh:fervoenergy:4435834009",
 "_ts": 1798577966
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-29 16:07 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/West-Conshohocken-Pennsylvania-United-States-of-America/Intern_JR047978",
+"detected_at": "2026-12-29 16:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "West Conshohocken, Pennsylvania, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR047978",
+"_ts": 1798578469
 }
 ]
