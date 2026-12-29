@@ -6016,14 +6016,14 @@
 "ashby:ai-bio": 45,
 "ashby:apiphany": 34,
 "ashby:bridger": 51,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 388,
-"ashby:context": 87,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 394,
+"ashby:context": 89,
 "ashby:corvus-robotics": 47,
 "ashby:cursor": 418,
 "ashby:dittoai": 52,
 "ashby:icon": 27,
 "ashby:lendable": 90,
-"ashby:limble": 108,
+"ashby:limble": 110,
 "ashby:oligo": 55,
 "ashby:parabola-io": 87,
 "ashby:the-robotics-company": 109,
@@ -6400,27 +6400,27 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798567249,
+"last_digest": 1798572660,
 "last_run": {
-"boards": 861,
-"duration_s": 190.5,
+"boards": 4982,
+"duration_s": 512.4,
 "errors": {
-"0": 41,
-"404": 1,
-"429": 270
+"0": 53,
+"404": 3,
+"429": 1097
 },
 "excluded_citizen_only": 0,
-"failed": 312,
+"failed": 1153,
 "immediate": 0,
-"interns": 2768,
-"jobs": 54838,
-"new_alerts": 24,
-"ok": 549,
-"ran_at": "2026-12-29 14:08 ET",
-"throttled": 311,
+"interns": 7010,
+"jobs": 179141,
+"new_alerts": 0,
+"ok": 3829,
+"ran_at": "2026-12-29 14:31 ET",
+"throttled": 1150,
 "top_boards": 403,
-"top_ok": 366,
-"tracked_intern_postings": 38015
+"top_ok": 353,
+"tracked_intern_postings": 38020
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14949,5 +14949,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2590
+"sweep_n": 2592
 }
