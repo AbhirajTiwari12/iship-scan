@@ -65301,5 +65301,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:ob/Reston-VA/XMLNAME-2027-Summer-Intern--Learning-Solutions-Designer--Reston--VA-_R2603779",
 "_ts": 1798518172
+},
+{
+"role_title": "Intern, Order Management (MGOA)",
+"company": "Rolls-Royce",
+"posted_at": "2026-12-28 23:41 ET (first seen)",
+"link": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Tukang/Intern--Order-Management--MGOA-_JR6165475",
+"detected_at": "2026-12-28 23:41 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "General",
+"location": "Tukang",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 71,
+"source": "workday",
+"id": "wd:rollsroyce:Intern_Graduate:JR6165475",
+"_ts": 1798519314
 }
 ]
