@@ -6013,7 +6013,7 @@
 },
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 23,
-"ashby:ai-bio": 41,
+"ashby:ai-bio": 42,
 "ashby:apiphany": 34,
 "ashby:bridger": 51,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 386,
@@ -6041,9 +6041,9 @@
 "greenhouse:goldenpetbrands": 25,
 "greenhouse:hankooktireamericacorp": 105,
 "greenhouse:interwellhealth": 43,
-"greenhouse:jobsatphamily": 5,
+"greenhouse:jobsatphamily": 6,
 "greenhouse:layerzerolabs": 48,
-"greenhouse:lucidbots": 82,
+"greenhouse:lucidbots": 83,
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
 "greenhouse:shein": 110,
@@ -6312,7 +6312,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 81,
-"lever:bumbleinc": 74,
+"lever:bumbleinc": 75,
 "lever:commonlit": 10,
 "lever:gravie": 86,
 "lever:zushealth": 65,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798556411,
 "last_run": {
-"boards": 859,
-"duration_s": 198.7,
+"boards": 4976,
+"duration_s": 449.1,
 "errors": {
-"0": 259,
-"404": 1,
-"429": 73
+"0": 31,
+"404": 4,
+"429": 1044
 },
 "excluded_citizen_only": 0,
-"failed": 333,
-"immediate": 1,
-"interns": 2058,
-"jobs": 52658,
+"failed": 1079,
+"immediate": 0,
+"interns": 7149,
+"jobs": 181661,
 "new_alerts": 1,
-"ok": 526,
-"ran_at": "2026-12-29 10:00 ET",
-"throttled": 332,
+"ok": 3897,
+"ran_at": "2026-12-29 10:03 ET",
+"throttled": 1075,
 "top_boards": 404,
-"top_ok": 389,
-"tracked_intern_postings": 37846
+"top_ok": 374,
+"tracked_intern_postings": 37848
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10887,6 +10887,7 @@
 "m and t bank|banking business corporate program": 1796738622,
 "m and t bank|banking corporate insurance program services": 1797350029,
 "m and t bank|banking corporate print program services": 1797350029,
+"m and t bank|banking corporate program": 1798556617,
 "m and t bank|high program school technology": 1797038923,
 "m and t bank|medford": 1797345186,
 "m and t bank|technology": 1796270595,
@@ -14892,5 +14893,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2573
+"sweep_n": 2574
 }

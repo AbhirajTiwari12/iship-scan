@@ -62280,5 +62280,24 @@
 "source": "workday",
 "id": "wd:jabil:jabil_careers:J2476478",
 "_ts": 1798556411
+},
+{
+"role_title": "2027 Corporate Summer Internship Program- Corporate Banking",
+"company": "M&T Bank",
+"posted_at": "2026-12-29 10:03 ET (first seen)",
+"link": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Boston-MA/XMLNAME-2027-Corporate-Summer-Internship-Program--Corporate-Banking_R92505?utm_source=zapply",
+"detected_at": "2026-12-29 10:03 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Boston, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:s/job/Boston-MA/XMLNAME-2027-Corporate-Summer-Internship-Program--Corporate-Banking_R92505",
+"_ts": 1798556617
 }
 ]
