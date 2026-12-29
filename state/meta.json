@@ -6021,7 +6021,7 @@
 "ashby:corvus-robotics": 47,
 "ashby:cursor": 418,
 "ashby:dittoai": 48,
-"ashby:icon": 24,
+"ashby:icon": 25,
 "ashby:lendable": 86,
 "ashby:limble": 107,
 "ashby:oligo": 51,
@@ -6032,7 +6032,7 @@
 "greenhouse:adelphirealworld": 36,
 "greenhouse:amca": 94,
 "greenhouse:apolloio": 112,
-"greenhouse:auctane": 105,
+"greenhouse:auctane": 106,
 "greenhouse:breezecash": 44,
 "greenhouse:coursera": 86,
 "greenhouse:cribl": 97,
@@ -6404,25 +6404,24 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 4982,
-"duration_s": 499.4,
+"boards": 858,
+"duration_s": 197.8,
 "errors": {
-"0": 65,
-"404": 2,
-"429": 1092
+"0": 57,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 1159,
+"failed": 326,
 "immediate": 0,
-"interns": 7203,
-"jobs": 179733,
-"new_alerts": 0,
-"ok": 3823,
-"ran_at": "2026-12-29 02:22 ET",
-"throttled": 1157,
+"interns": 2921,
+"jobs": 54594,
+"new_alerts": 1,
+"ok": 532,
+"ran_at": "2026-12-29 02:36 ET",
+"throttled": 326,
 "top_boards": 403,
 "top_ok": 347,
-"tracked_intern_postings": 37791
+"tracked_intern_postings": 37793
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10294,6 +10293,7 @@
 "jll|ca consulting pleasanton": 1798511036,
 "jll|charlotte fm nc pds": 1798075418,
 "jll|charlotte hsse nc": 1797967713,
+"jll|charlotte nc occupancy planning": 1798529786,
 "jll|chicago il pds": 1797623743,
 "jll|ct hartford pds": 1796849058,
 "jll|ct pds stamford": 1797887997,
@@ -14878,5 +14878,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2542
+"sweep_n": 2543
 }

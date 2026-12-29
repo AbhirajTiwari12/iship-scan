@@ -64769,5 +64769,24 @@
 "source": "workday",
 "id": "wd:icf:icfexternal_career_site:R2603779",
 "_ts": 1798527101
+},
+{
+"role_title": "Occupancy Planning Summer 2027 Internship -   Charlotte, NC",
+"company": "JLL",
+"posted_at": "2026-12-29 02:36 ET (first seen)",
+"link": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Charlotte-NC/Occupancy-Planning-Summer-2027-Internship-----Charlotte--NC_REQ556643?utm_source=zapply",
+"detected_at": "2026-12-29 02:36 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Charlotte, NC",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 39,
+"source": "feed:zapply",
+"id": "fd:zapply:ers/job/Charlotte-NC/Occupancy-Planning-Summer-2027-Internship-----Charlotte--NC_REQ556643",
+"_ts": 1798529786
 }
 ]
