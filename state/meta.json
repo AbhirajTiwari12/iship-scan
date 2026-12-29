@@ -6022,7 +6022,7 @@
 "ashby:cursor": 418,
 "ashby:dittoai": 48,
 "ashby:icon": 27,
-"ashby:lendable": 88,
+"ashby:lendable": 89,
 "ashby:limble": 107,
 "ashby:oligo": 55,
 "ashby:parabola-io": 87,
@@ -6037,7 +6037,7 @@
 "greenhouse:coursera": 86,
 "greenhouse:cribl": 97,
 "greenhouse:defenseunicorns": 44,
-"greenhouse:drivewealth": 80,
+"greenhouse:drivewealth": 81,
 "greenhouse:goldenpetbrands": 25,
 "greenhouse:hankooktireamericacorp": 105,
 "greenhouse:interwellhealth": 43,
@@ -6045,7 +6045,7 @@
 "greenhouse:lucidbots": 86,
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
-"greenhouse:shein": 112,
+"greenhouse:shein": 113,
 "greenhouse:speechmatics": 56,
 "greenhouse:udemy": 405,
 "greenhouse:xai": 419,
@@ -6342,7 +6342,7 @@
 "workday:gen|wd1|careers": 49,
 "workday:globalhr|wd5|Private_Posting_No_TMP": 20,
 "workday:gsk|wd5|GSKCareers": 6,
-"workday:gtsgbu|wd3|Careers": 274,
+"workday:gtsgbu|wd3|Careers": 277,
 "workday:guardianlife|wd5|guardian-life-careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers": 6,
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
@@ -6402,24 +6402,26 @@
 "fails_v": 2,
 "last_digest": 1798561878,
 "last_run": {
-"boards": 859,
-"duration_s": 203.1,
+"boards": 4982,
+"duration_s": 531.4,
 "errors": {
-"0": 52,
-"429": 271
+"0": 58,
+"403": 1,
+"404": 3,
+"429": 1106
 },
 "excluded_citizen_only": 0,
-"failed": 323,
+"failed": 1168,
 "immediate": 0,
-"interns": 2685,
-"jobs": 54237,
+"interns": 6922,
+"jobs": 178241,
 "new_alerts": 1,
-"ok": 536,
-"ran_at": "2026-12-29 12:24 ET",
-"throttled": 323,
+"ok": 3814,
+"ran_at": "2026-12-29 12:33 ET",
+"throttled": 1164,
 "top_boards": 403,
-"top_ok": 357,
-"tracked_intern_postings": 37920
+"top_ok": 351,
+"tracked_intern_postings": 37923
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8583,7 +8585,7 @@
 "cvs health|corporate undergraduate underwriting": 1797679560,
 "cvs health|data engineer": 1797291452,
 "cvs health|data engineering innovation technology undergraduate": 1797346235,
-"cvs health|foreign grad international pharmacy": 1796748629,
+"cvs health|foreign grad international pharmacy": 1798565638,
 "cvs health|grad pharmacy": 1797267130,
 "cvs health|pharmacy": 1798280896,
 "cvshealth|analytics consulting corporate services undergraduate": 1796202102,
@@ -14907,5 +14909,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2583
+"sweep_n": 2584
 }
