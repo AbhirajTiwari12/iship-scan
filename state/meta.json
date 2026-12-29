@@ -6013,7 +6013,7 @@
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 23,
 "ashby:ai-bio": 41,
-"ashby:apiphany": 30,
+"ashby:apiphany": 31,
 "ashby:bridger": 47,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 386,
 "ashby:context": 86,
@@ -6029,7 +6029,7 @@
 "greenhouse:60decibelsinc": 60,
 "greenhouse:abnormalsecurity": 101,
 "greenhouse:adelphirealworld": 36,
-"greenhouse:amca": 90,
+"greenhouse:amca": 91,
 "greenhouse:apolloio": 112,
 "greenhouse:auctane": 103,
 "greenhouse:breezecash": 44,
@@ -6312,7 +6312,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 81,
 "lever:bumbleinc": 73,
-"lever:commonlit": 6,
+"lever:commonlit": 7,
 "lever:gravie": 82,
 "lever:zushealth": 65,
 "rippling:duku-ai": 80,
@@ -6404,25 +6404,25 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 4980,
-"duration_s": 445.6,
+"boards": 4796,
+"duration_s": 367.0,
 "errors": {
-"0": 41,
-"404": 2,
-"429": 1073
+"0": 30,
+"404": 3,
+"429": 869
 },
 "excluded_citizen_only": 0,
-"failed": 1116,
-"immediate": 0,
-"interns": 7314,
-"jobs": 180867,
-"new_alerts": 1,
-"ok": 3864,
-"ran_at": "2026-12-29 00:59 ET",
-"throttled": 1114,
+"failed": 902,
+"immediate": 2,
+"interns": 7431,
+"jobs": 182047,
+"new_alerts": 2,
+"ok": 3894,
+"ran_at": "2026-12-29 01:07 ET",
+"throttled": 899,
 "top_boards": 403,
-"top_ok": 364,
-"tracked_intern_postings": 37781
+"top_ok": 379,
+"tracked_intern_postings": 37784
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12864,12 +12864,14 @@
 "rolls royce motorcars|innovation it research": 1797906911,
 "rolls royce|business corporate enterprise functions": 1797655563,
 "rolls royce|care center customer gasc": 1798522056,
+"rolls royce|control fbsg planning": 1798524463,
 "rolls royce|distribution network": 1798522056,
 "rolls royce|electrical": 1796282917,
 "rolls royce|engine inventory management parts planner": 1798517606,
 "rolls royce|engineering facility test": 1796918411,
 "rolls royce|engineering safety technology": 1797658542,
 "rolls royce|fbsg manufacturing operations": 1798522056,
+"rolls royce|fbsg manufacturing services": 1798524463,
 "rolls royce|information isso officer security system": 1796231184,
 "rolls royce|management mgoa order": 1798519314,
 "rolls royce|management order service": 1798517606,
@@ -14875,5 +14877,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2536
+"sweep_n": 2537
 }
