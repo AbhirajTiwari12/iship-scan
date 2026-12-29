@@ -6403,23 +6403,23 @@
 "last_digest": 1798545770,
 "last_run": {
 "boards": 858,
-"duration_s": 191.3,
+"duration_s": 199.1,
 "errors": {
-"0": 46,
-"429": 265
+"0": 43,
+"429": 267
 },
 "excluded_citizen_only": 0,
-"failed": 311,
-"immediate": 1,
-"interns": 2827,
-"jobs": 54829,
+"failed": 310,
+"immediate": 0,
+"interns": 2813,
+"jobs": 54875,
 "new_alerts": 1,
-"ok": 547,
-"ran_at": "2026-12-29 07:52 ET",
-"throttled": 311,
+"ok": 548,
+"ran_at": "2026-12-29 08:11 ET",
+"throttled": 310,
 "top_boards": 403,
-"top_ok": 364,
-"tracked_intern_postings": 37825
+"top_ok": 365,
+"tracked_intern_postings": 37831
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10914,6 +10914,7 @@
 "madison realty|analytics business": 1796745706,
 "maersk|": 1798109245,
 "maersk|analytics insights": 1796693761,
+"magma space|embedded engineering software": 1798549889,
 "magna|": 1797231851,
 "magna|ai business improvement process": 1796853458,
 "magna|ai learning machine student vision": 1796159980,
@@ -14885,5 +14886,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2565
+"sweep_n": 2566
 }

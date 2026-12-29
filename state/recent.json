@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Associate Scientist Lab Sciences Intern",
-"company": "Sanofi",
-"posted_at": "2026-12-15 07:55 ET (first seen)",
-"link": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Gent/Associate-Scientist-Lab-Sciences-Intern_R2882944",
-"detected_at": "2026-12-15 07:55 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "Other Eng",
-"location": "Gent",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 36,
-"source": "workday",
-"id": "wd:sanofi:SanofiCareers:R2882944",
-"_ts": 1797339318
-},
-{
-"role_title": "Community Impact Capital Intern",
-"company": "Huntington Bancshares",
-"posted_at": "2026-12-15 07:55 ET (first seen)",
-"link": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Clayton-MO/Community-Impact-Capital-Intern_R0078628",
-"detected_at": "2026-12-15 07:55 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Clayton, MO",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "workday",
-"id": "wd:huntington:HNBcareers:R0078628",
-"_ts": 1797339318
-},
-{
 "role_title": "HBO internship: IT Project Support Intern",
 "company": "JBT Marel",
 "posted_at": "2026-12-15 08:14 ET (first seen)",
@@ -64332,5 +64294,24 @@
 "source": "smartrecruiters",
 "id": "sr:RenesasElectronics:744000169227119",
 "_ts": 1798548726
+},
+{
+"role_title": "Embedded Software Engineering Intern",
+"company": "Magma Space",
+"posted_at": "2026-12-29 08:07 ET",
+"link": "https://go.vansh.nyc/2co",
+"detected_at": "2026-12-29 08:11 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Embedded/Firmware",
+"location": "Washington, DC",
+"dc_area": "DC",
+"eligibility": "OK",
+"level": "",
+"score": 52,
+"source": "feed:vansh",
+"id": "fd:vansh:6aecdebb-97b2-495f-be0b-e2662ace1189",
+"_ts": 1798549889
 }
 ]
