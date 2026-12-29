@@ -64503,5 +64503,24 @@
 "source": "smartrecruiters",
 "id": "sr:BoschGroup:744000169206559",
 "_ts": 1798537471
+},
+{
+"role_title": "AI Engineer Intern",
+"company": "Volga Partners",
+"posted_at": "2026-12-29",
+"link": "https://apply.workable.com/j/5511B7B580",
+"detected_at": "2026-12-29 05:51 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Pakistan (Remote)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workable",
+"id": "wk:volga-partners:5511B7B580",
+"_ts": 1798541468
 }
 ]

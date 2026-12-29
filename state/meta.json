@@ -6313,7 +6313,7 @@
 "lever:3pillarglobal": 81,
 "lever:bumbleinc": 73,
 "lever:commonlit": 10,
-"lever:gravie": 85,
+"lever:gravie": 86,
 "lever:zushealth": 65,
 "rippling:duku-ai": 84,
 "workable:coldquanta": 50,
@@ -6402,25 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 4969,
-"duration_s": 528.8,
+"boards": 4778,
+"duration_s": 351.0,
 "errors": {
-"0": 48,
+"0": 26,
 "404": 1,
-"429": 1097
+"429": 877
 },
 "excluded_citizen_only": 0,
-"failed": 1146,
+"failed": 904,
 "immediate": 0,
-"interns": 7170,
-"jobs": 179269,
-"new_alerts": 0,
-"ok": 3823,
-"ran_at": "2026-12-29 05:41 ET",
-"throttled": 1145,
+"interns": 7200,
+"jobs": 181565,
+"new_alerts": 1,
+"ok": 3874,
+"ran_at": "2026-12-29 05:51 ET",
+"throttled": 903,
 "top_boards": 403,
-"top_ok": 352,
-"tracked_intern_postings": 37810
+"top_ok": 373,
+"tracked_intern_postings": 37811
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14545,6 +14545,7 @@
 "vizo financial corporate credit union|development must pa paid reside software": 1797217009,
 "vizo financial corporate credit union|development software": 1797225378,
 "voleon|associate operations": 1798478426,
+"volga partners|ai engineer": 1798541468,
 "voya financial|business process technology": 1797068445,
 "voya financial|emerging markets student": 1797344365,
 "voya financial|finance strategy technology": 1796319013,
@@ -14881,5 +14882,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2556
+"sweep_n": 2557
 }
