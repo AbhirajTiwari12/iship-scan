@@ -6013,7 +6013,7 @@
 },
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 23,
-"ashby:ai-bio": 43,
+"ashby:ai-bio": 44,
 "ashby:apiphany": 34,
 "ashby:bridger": 51,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 386,
@@ -6043,7 +6043,7 @@
 "greenhouse:interwellhealth": 43,
 "greenhouse:jobsatphamily": 6,
 "greenhouse:layerzerolabs": 48,
-"greenhouse:lucidbots": 84,
+"greenhouse:lucidbots": 85,
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
 "greenhouse:shein": 110,
@@ -6312,7 +6312,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 81,
-"lever:bumbleinc": 79,
+"lever:bumbleinc": 81,
 "lever:commonlit": 10,
 "lever:gravie": 86,
 "lever:zushealth": 65,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798556411,
 "last_run": {
-"boards": 859,
-"duration_s": 195.9,
+"boards": 4975,
+"duration_s": 640.9,
 "errors": {
-"0": 67,
-"404": 1,
-"429": 278
+"0": 35,
+"404": 3,
+"429": 1072
 },
 "excluded_citizen_only": 0,
-"failed": 346,
-"immediate": 1,
-"interns": 2681,
-"jobs": 53739,
+"failed": 1110,
+"immediate": 0,
+"interns": 7170,
+"jobs": 180392,
 "new_alerts": 1,
-"ok": 513,
-"ran_at": "2026-12-29 10:25 ET",
-"throttled": 345,
+"ok": 3865,
+"ran_at": "2026-12-29 10:32 ET",
+"throttled": 1107,
 "top_boards": 404,
-"top_ok": 347,
-"tracked_intern_postings": 37852
+"top_ok": 368,
+"tracked_intern_postings": 37853
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10983,7 +10983,7 @@
 "marriott|b f": 1797909734,
 "marriott|b f service": 1796623228,
 "marriott|b f university": 1796647181,
-"marriott|beverage food": 1796140184,
+"marriott|beverage food": 1798558320,
 "marriott|bvlgari communications digital hotel milano pr": 1796300131,
 "marriott|bvlgari hotel kitchen milano": 1796414405,
 "marriott|bvlgari hotel milano revenue": 1797371257,
@@ -14896,5 +14896,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2575
+"sweep_n": 2576
 }
