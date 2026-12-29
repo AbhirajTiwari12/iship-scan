@@ -6036,7 +6036,7 @@
 "greenhouse:breezecash": 44,
 "greenhouse:coursera": 98,
 "greenhouse:cribl": 97,
-"greenhouse:defenseunicorns": 45,
+"greenhouse:defenseunicorns": 46,
 "greenhouse:drivewealth": 82,
 "greenhouse:goldenpetbrands": 25,
 "greenhouse:hankooktireamericacorp": 105,
@@ -6402,25 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798578469,
 "last_run": {
-"boards": 4783,
-"duration_s": 384.8,
+"boards": 4974,
+"duration_s": 550.8,
 "errors": {
-"0": 13,
+"0": 28,
 "404": 1,
-"429": 841
+"429": 1090
 },
-"excluded_citizen_only": 1,
-"failed": 855,
-"immediate": 1,
-"interns": 7321,
-"jobs": 183074,
+"excluded_citizen_only": 0,
+"failed": 1119,
+"immediate": 0,
+"interns": 7075,
+"jobs": 180010,
 "new_alerts": 1,
-"ok": 3928,
-"ran_at": "2026-12-29 16:07 ET",
-"throttled": 854,
+"ok": 3855,
+"ran_at": "2026-12-29 16:27 ET",
+"throttled": 1118,
 "top_boards": 403,
-"top_ok": 388,
-"tracked_intern_postings": 38094
+"top_ok": 378,
+"tracked_intern_postings": 38096
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8411,7 +8411,7 @@
 "copart|analyst strategic": 1797961883,
 "copart|engineer erp software": 1797608404,
 "copart|engineer software": 1797603886,
-"copart|engineering software": 1797864929,
+"copart|engineering software": 1798579673,
 "copeland|support technical": 1796437271,
 "corbion|data lab": 1797697773,
 "corcept therapeutics|access heor market rwe": 1797356169,
@@ -14969,5 +14969,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2599
+"sweep_n": 2600
 }
