@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Data Analytics Internal Audit Intern",
-"company": "Panasonic North America",
-"posted_at": "2026-12-14 16:36 ET",
-"link": "https://go.vansh.nyc/20D",
-"detected_at": "2026-12-14 19:43 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "SWE",
-"location": "Newark, NJ",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "feed:vansh",
-"id": "fd:vansh:9fb26334-26ed-41a7-8709-1b2213551490",
-"_ts": 1797295427
-},
-{
-"role_title": "Product Design Intern (2027)",
-"company": "GoFundMe",
-"posted_at": "2026-12-14 19:32 ET",
-"link": "https://job-boards.greenhouse.io/gofundme/jobs/8380503",
-"detected_at": "2026-12-14 19:47 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "San Francisco, CA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "greenhouse",
-"id": "gh:gofundme:8380503",
-"_ts": 1797295636
-},
-{
 "role_title": "University - 2027 Summer Games Systems Engineer Intern - El Segundo, CA",
 "company": "Booz Allen",
 "posted_at": "2026-12-14 20:03 ET (first seen)",
@@ -65491,5 +65453,24 @@
 "source": "lever",
 "id": "lv:cologix:7b42871a-5a97-45da-997e-b42f4e3f1545",
 "_ts": 1798502374
+},
+{
+"role_title": "Sales Tech Internship- Summer 2027",
+"company": "CrowdStrike",
+"posted_at": "2026-12-28 19:50 ET (first seen)",
+"link": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Arlington-VA/Sales-Tech-Internship--Summer-2027_R30806?utm_source=zapply",
+"detected_at": "2026-12-28 19:50 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "SWE",
+"location": "Arlington, VA",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 104,
+"source": "feed:zapply",
+"id": "fd:zapply:bs.com/crowdstrikecareers/job/USA---Arlington-VA/Sales-Tech-Internship--Summer-2027_R30806",
+"_ts": 1798505459
 }
 ]
