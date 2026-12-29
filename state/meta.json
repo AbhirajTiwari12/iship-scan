@@ -6020,7 +6020,7 @@
 "ashby:context": 86,
 "ashby:corvus-robotics": 47,
 "ashby:cursor": 418,
-"ashby:dittoai": 48,
+"ashby:dittoai": 49,
 "ashby:icon": 27,
 "ashby:lendable": 90,
 "ashby:limble": 107,
@@ -6402,24 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798567249,
 "last_run": {
-"boards": 858,
-"duration_s": 202.3,
+"boards": 4975,
+"duration_s": 434.0,
 "errors": {
-"0": 308,
-"429": 35
+"0": 33,
+"404": 1,
+"429": 1028
 },
 "excluded_citizen_only": 0,
-"failed": 343,
+"failed": 1062,
 "immediate": 0,
-"interns": 2051,
-"jobs": 52193,
-"new_alerts": 0,
-"ok": 515,
-"ran_at": "2026-12-29 13:00 ET",
-"throttled": 343,
+"interns": 7155,
+"jobs": 182504,
+"new_alerts": 5,
+"ok": 3913,
+"ran_at": "2026-12-29 13:04 ET",
+"throttled": 1061,
 "top_boards": 403,
-"top_ok": 383,
-"tracked_intern_postings": 37932
+"top_ok": 376,
+"tracked_intern_postings": 37942
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8359,6 +8360,7 @@
 "conagra brands|chicago d r": 1797379361,
 "conagra brands|d r": 1797379361,
 "conagra brands|engineering": 1798508143,
+"concept|member staff technical": 1798567456,
 "cone health|pharmacy student": 1796065046,
 "conec|engineering": 1797877387,
 "connectprep|analyst data": 1798217306,
@@ -10143,6 +10145,7 @@
 "intermountain healthcare|analyst data": 1796056686,
 "intermountain healthcare|cook": 1796668283,
 "intermountain healthcare|hospital inpatient pharmacy": 1797981059,
+"intermountain healthcare|pharmacy": 1798567456,
 "intermountain healthcare|support system": 1796159412,
 "internships|development software": 1796770521,
 "intersystems|affairs government": 1797523265,
@@ -13615,7 +13618,7 @@
 "stantec|buildings engineering mechanical": 1798465677,
 "stantec|buildings engineering process": 1797868874,
 "stantec|buildings plumbing": 1798464479,
-"stantec|civil community development engineering": 1796217902,
+"stantec|civil community development engineering": 1798567456,
 "stantec|civil energy engineering geotechnical resources": 1797947897,
 "stantec|civil engineering": 1797519026,
 "stantec|civil engineering transportation": 1796228343,
@@ -13847,6 +13850,7 @@
 "synthomer|engineering": 1796267862,
 "sysco|": 1797551222,
 "sysco|dev engineer software": 1797286606,
+"syska hennessy|engineering plumbing": 1798567456,
 "systems engineering|information technology": 1796415094,
 "systems planning and analysis|ai developer full stack": 1796832070,
 "systems planning and analysis|software ui ux": 1796667672,
@@ -13887,6 +13891,7 @@
 "takeda pharmaceutical|automation program": 1798222517,
 "takeda pharmaceutical|business excellence program": 1798222517,
 "takeda pharmaceutical|data engineer process program": 1798222517,
+"takeda|ai discovery drug ml program": 1798567456,
 "takeda|ai manufacturing ml science": 1798211246,
 "takeda|analytics data program quality systems": 1797614773,
 "takeda|analytics data quality systems": 1797547916,
@@ -14909,5 +14914,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2585
+"sweep_n": 2586
 }
