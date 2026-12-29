@@ -6046,7 +6046,7 @@
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
 "greenhouse:shein": 114,
-"greenhouse:speechmatics": 57,
+"greenhouse:speechmatics": 58,
 "greenhouse:udemy": 405,
 "greenhouse:xai": 419,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6401,24 +6401,25 @@
 "fails_v": 2,
 "last_digest": 1798583732,
 "last_run": {
-"boards": 860,
-"duration_s": 200.7,
+"boards": 4974,
+"duration_s": 553.4,
 "errors": {
-"0": 71,
-"429": 264
+"0": 42,
+"404": 1,
+"429": 1104
 },
 "excluded_citizen_only": 0,
-"failed": 335,
+"failed": 1147,
 "immediate": 0,
-"interns": 2784,
-"jobs": 53934,
-"new_alerts": 1,
-"ok": 525,
-"ran_at": "2026-12-29 18:16 ET",
-"throttled": 335,
+"interns": 7056,
+"jobs": 179081,
+"new_alerts": 2,
+"ok": 3827,
+"ran_at": "2026-12-29 18:23 ET",
+"throttled": 1146,
 "top_boards": 403,
-"top_ok": 345,
-"tracked_intern_postings": 38128
+"top_ok": 360,
+"tracked_intern_postings": 38137
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10165,7 +10166,7 @@
 "intermountain healthcare|actuarial": 1797352762,
 "intermountain healthcare|analyst data": 1796056686,
 "intermountain healthcare|cook": 1796668283,
-"intermountain healthcare|hospital inpatient pharmacy": 1797981059,
+"intermountain healthcare|hospital inpatient pharmacy": 1798586604,
 "intermountain healthcare|pharmacy": 1798567456,
 "intermountain healthcare|support system": 1796159412,
 "internships|development software": 1796770521,
@@ -14728,6 +14729,7 @@
 "weg electric|management product": 1797543194,
 "weiss asset management|fundamental": 1797629706,
 "weld county|pretrial services student unc": 1796738812,
+"wellmark|analyst security": 1798586604,
 "west bend insurance|engineer it software": 1796132203,
 "west bend|engineer it software": 1796142116,
 "west monroe|cloud consulting cybersecurity infrastructure": 1798139649,
@@ -14974,5 +14976,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2607
+"sweep_n": 2608
 }
