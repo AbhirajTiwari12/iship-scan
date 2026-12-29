@@ -6399,25 +6399,25 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798578469,
+"last_digest": 1798583732,
 "last_run": {
-"boards": 4977,
-"duration_s": 585.4,
+"boards": 4785,
+"duration_s": 368.3,
 "errors": {
-"0": 27,
-"429": 1034
+"0": 35,
+"429": 916
 },
 "excluded_citizen_only": 0,
-"failed": 1061,
-"immediate": 1,
-"interns": 7230,
-"jobs": 181818,
-"new_alerts": 3,
-"ok": 3916,
-"ran_at": "2026-12-29 17:25 ET",
-"throttled": 1061,
+"failed": 951,
+"immediate": 0,
+"interns": 7095,
+"jobs": 180478,
+"new_alerts": 0,
+"ok": 3834,
+"ran_at": "2026-12-29 17:35 ET",
+"throttled": 951,
 "top_boards": 404,
-"top_ok": 374,
+"top_ok": 366,
 "tracked_intern_postings": 38116
 },
 "sigs": {
@@ -14971,5 +14971,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2604
+"sweep_n": 2605
 }
