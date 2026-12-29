@@ -6041,6 +6041,7 @@
 "greenhouse:goldenpetbrands": 25,
 "greenhouse:hankooktireamericacorp": 105,
 "greenhouse:interwellhealth": 43,
+"greenhouse:jobsatphamily": 1,
 "greenhouse:layerzerolabs": 48,
 "greenhouse:lucidbots": 82,
 "greenhouse:omnicomhealth": 35,
@@ -6362,7 +6363,7 @@
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 51,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 52,
 "workday:mastercard|wd1|Public_Posting_Site": 9,
 "workday:medtronic|wd1|MedtronicCareers": 6,
 "workday:medtronic|wd1|redeploymentmedtroniccareers": 6,
@@ -6402,25 +6403,26 @@
 "fails_v": 2,
 "last_digest": 1798551134,
 "last_run": {
-"boards": 4969,
-"duration_s": 570.8,
+"boards": 4780,
+"duration_s": 400.2,
 "errors": {
-"0": 12,
+"0": 54,
 "403": 1,
-"429": 1067
+"404": 1,
+"429": 886
 },
-"excluded_citizen_only": 0,
-"failed": 1080,
+"excluded_citizen_only": 1,
+"failed": 942,
 "immediate": 0,
-"interns": 7219,
-"jobs": 180532,
-"new_alerts": 0,
-"ok": 3889,
-"ran_at": "2026-12-29 08:35 ET",
-"throttled": 1079,
+"interns": 7028,
+"jobs": 180250,
+"new_alerts": 1,
+"ok": 3838,
+"ran_at": "2026-12-29 08:45 ET",
+"throttled": 940,
 "top_boards": 403,
-"top_ok": 389,
-"tracked_intern_postings": 37832
+"top_ok": 344,
+"tracked_intern_postings": 37834
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10282,6 +10284,7 @@
 "jencap|houston insurance tx": 1796412796,
 "jencap|insurance ma worcester": 1796412796,
 "jencap|insurance new ny york": 1796835666,
+"jingdong|assistant category jd young": 1798551938,
 "jingdong|control jd quality young": 1797934700,
 "jll|26 27 boston leasing ma": 1796400464,
 "jll|advisory houston tx valuations": 1796421610,
@@ -12422,6 +12425,7 @@
 "qualcomm|6 cambridge engineer formal fy27 gpu months": 1796867566,
 "qualcomm|6 d engineering france fy27 month r wireless": 1798029553,
 "qualcomm|6 embedded engineering fy27 learning machine months salzburg systems": 1797629109,
+"qualcomm|ai fy27 hasharon hod israel research": 1798551938,
 "qualcomm|digital fy27 hw kfar netter rf": 1797388766,
 "qualcomm|embedded engineer hardware python systems": 1796709615,
 "qualcomm|engineering fy27 gan ramat software": 1796937369,
@@ -14888,5 +14892,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2568
+"sweep_n": 2569
 }
