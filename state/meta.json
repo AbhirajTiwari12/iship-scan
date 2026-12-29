@@ -6024,7 +6024,7 @@
 "ashby:icon": 27,
 "ashby:lendable": 86,
 "ashby:limble": 107,
-"ashby:oligo": 52,
+"ashby:oligo": 54,
 "ashby:parabola-io": 87,
 "ashby:the-robotics-company": 109,
 "greenhouse:60decibelsinc": 60,
@@ -6041,7 +6041,7 @@
 "greenhouse:goldenpetbrands": 25,
 "greenhouse:hankooktireamericacorp": 105,
 "greenhouse:interwellhealth": 43,
-"greenhouse:jobsatphamily": 2,
+"greenhouse:jobsatphamily": 4,
 "greenhouse:layerzerolabs": 48,
 "greenhouse:lucidbots": 82,
 "greenhouse:omnicomhealth": 35,
@@ -6049,7 +6049,7 @@
 "greenhouse:shein": 110,
 "greenhouse:speechmatics": 56,
 "greenhouse:udemy": 405,
-"greenhouse:xai": 409,
+"greenhouse:xai": 415,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6404,23 +6404,23 @@
 "last_digest": 1798551134,
 "last_run": {
 "boards": 4973,
-"duration_s": 451.1,
+"duration_s": 570.5,
 "errors": {
-"0": 47,
+"0": 37,
 "404": 3,
-"429": 1039
+"429": 1073
 },
 "excluded_citizen_only": 0,
-"failed": 1089,
+"failed": 1113,
 "immediate": 0,
-"interns": 7179,
-"jobs": 181848,
+"interns": 7001,
+"jobs": 179792,
 "new_alerts": 0,
-"ok": 3884,
-"ran_at": "2026-12-29 09:05 ET",
-"throttled": 1086,
+"ok": 3860,
+"ran_at": "2026-12-29 09:33 ET",
+"throttled": 1110,
 "top_boards": 404,
-"top_ok": 352,
+"top_ok": 364,
 "tracked_intern_postings": 37838
 },
 "sigs": {
@@ -14892,5 +14892,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2570
+"sweep_n": 2572
 }
