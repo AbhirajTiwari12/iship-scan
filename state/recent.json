@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Data Science Engineering Intern",
-"company": "Boston Scientific",
-"posted_at": "2026-12-15 12:22 ET (first seen)",
-"link": "https://zapply.jobs/l/d/eightfold-bostonscientific-563602813638090?s=gh-awesome-ml-internships-2027",
-"detected_at": "2026-12-15 12:22 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "AI/ML",
-"location": "Arden Hills US-MN, United...",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 82,
-"source": "feed:zapply-ml",
-"id": "fd:zapply-ml:https://zapply.jobs/l/d/eightfold-bostonscientific-563602813638090",
-"_ts": 1797355368
-},
-{
-"role_title": "Intern",
-"company": "Equifax",
-"posted_at": "2026-12-15 12:22 ET (first seen)",
-"link": "https://equifax.wd5.myworkdayjobs.com/external/job/CRI---Heredia/Intern_J00180727",
-"detected_at": "2026-12-15 12:22 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "General",
-"location": "CRI - Heredia",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 77,
-"source": "workday",
-"id": "wd:equifax:external:J00180727",
-"_ts": 1797355368
-},
-{
 "role_title": "Controls Engineer Co-op",
 "company": "Trane Technologies",
 "posted_at": "2026-12-15 12:25 ET (first seen)",
@@ -61558,5 +61520,24 @@
 "source": "lever",
 "id": "lv:cfsenergy:8a8ad837-3770-444f-8c5b-ae2cf883da77",
 "_ts": 1798564859
+},
+{
+"role_title": "Intern, Electrical Engineering",
+"company": "Moog",
+"posted_at": "2026-12-29 12:24 ET (first seen)",
+"link": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Intern--Electrical-Engineering_R-26-22228",
+"detected_at": "2026-12-29 12:24 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "EE/ECE",
+"location": "Buffalo, NY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 60,
+"source": "workday",
+"id": "wd:moog:moog_external_career_site:R-26-22228",
+"_ts": 1798565049
 }
 ]

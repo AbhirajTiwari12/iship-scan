@@ -6403,24 +6403,23 @@
 "last_digest": 1798561878,
 "last_run": {
 "boards": 859,
-"duration_s": 185.5,
+"duration_s": 203.1,
 "errors": {
-"0": 58,
-"403": 1,
-"429": 272
+"0": 52,
+"429": 271
 },
 "excluded_citizen_only": 0,
-"failed": 331,
-"immediate": 1,
-"interns": 2652,
-"jobs": 53951,
+"failed": 323,
+"immediate": 0,
+"interns": 2685,
+"jobs": 54237,
 "new_alerts": 1,
-"ok": 528,
-"ran_at": "2026-12-29 12:20 ET",
-"throttled": 330,
+"ok": 536,
+"ran_at": "2026-12-29 12:24 ET",
+"throttled": 323,
 "top_boards": 403,
 "top_ok": 357,
-"tracked_intern_postings": 37919
+"tracked_intern_postings": 37920
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11452,7 +11451,7 @@
 "moog|design embedded engineering systems": 1797615915,
 "moog|design engineering": 1796951604,
 "moog|ehs": 1797634127,
-"moog|electrical engineering": 1797880646,
+"moog|electrical engineering": 1798565049,
 "moog|engineering facilities": 1797005935,
 "moog|engineering industrial manufacturing": 1797486168,
 "moog|engineering internships undergraduate wolverhampton": 1797359551,
