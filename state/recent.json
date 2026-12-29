@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Internship IoT, Software & GenAI",
-"company": "Robert Bosch Venture Capital",
-"posted_at": "2026-12-15 06:29 ET",
-"link": "https://jobs.smartrecruiters.com/BoschGroup/744000167179938",
-"detected_at": "2026-12-15 06:29 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Embedded/Firmware",
-"location": "München, BY, DE",
-"dc_area": "",
-"eligibility": "US_PERSON_OK (us Person)",
-"level": "",
-"score": 40,
-"source": "smartrecruiters",
-"id": "sr:BoschGroup:744000167179938",
-"_ts": 1797334142
-},
-{
 "role_title": "College Intern Technical Support - English Speaker",
 "company": "Hewlett Packard Enterprise",
 "posted_at": "2026-12-15 07:08 ET (first seen)",
@@ -64484,5 +64465,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:ob/USA-PR-MAYAGUEZ-02067-WAL-MART/XMLNAME--PRI--Optometrist-Pre-Graduated-Intern_R-2746404",
 "_ts": 1798543139
+},
+{
+"role_title": "Quality Intern",
+"company": "Philips",
+"posted_at": "2026-12-29 06:34 ET (first seen)",
+"link": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Moskva/Quality-Intern_597047",
+"detected_at": "2026-12-29 06:34 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Moskva",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "workday",
+"id": "wd:philips:jobs-and-careers:597047",
+"_ts": 1798544076
 }
 ]

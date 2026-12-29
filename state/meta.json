@@ -6402,25 +6402,24 @@
 "fails_v": 2,
 "last_digest": 1798513314,
 "last_run": {
-"boards": 4786,
-"duration_s": 346.0,
+"boards": 860,
+"duration_s": 186.7,
 "errors": {
-"0": 58,
-"404": 1,
-"429": 884
+"0": 55,
+"429": 268
 },
 "excluded_citizen_only": 0,
-"failed": 943,
-"immediate": 0,
-"interns": 7147,
-"jobs": 180544,
+"failed": 323,
+"immediate": 1,
+"interns": 2757,
+"jobs": 54447,
 "new_alerts": 1,
-"ok": 3843,
-"ran_at": "2026-12-29 06:18 ET",
-"throttled": 942,
+"ok": 537,
+"ran_at": "2026-12-29 06:34 ET",
+"throttled": 323,
 "top_boards": 404,
-"top_ok": 348,
-"tracked_intern_postings": 37818
+"top_ok": 353,
+"tracked_intern_postings": 37819
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12195,6 +12194,7 @@
 "philips|function pd people": 1796811003,
 "philips|lean": 1796695995,
 "philips|mechatronics": 1796897543,
+"philips|quality": 1798544076,
 "philips|training": 1796695995,
 "phinia|environmental global security": 1796266751,
 "phlux technologies|engineer software": 1798185029,
