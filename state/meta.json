@@ -6020,7 +6020,7 @@
 "ashby:context": 86,
 "ashby:corvus-robotics": 47,
 "ashby:cursor": 418,
-"ashby:dittoai": 50,
+"ashby:dittoai": 51,
 "ashby:icon": 27,
 "ashby:lendable": 90,
 "ashby:limble": 107,
@@ -6402,24 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798567249,
 "last_run": {
-"boards": 858,
-"duration_s": 200.2,
+"boards": 4975,
+"duration_s": 564.3,
 "errors": {
-"0": 58,
-"429": 261
+"0": 30,
+"404": 1,
+"429": 1099
 },
 "excluded_citizen_only": 0,
-"failed": 319,
+"failed": 1130,
 "immediate": 0,
-"interns": 2702,
-"jobs": 54494,
+"interns": 6914,
+"jobs": 178940,
 "new_alerts": 2,
-"ok": 539,
-"ran_at": "2026-12-29 13:19 ET",
-"throttled": 319,
+"ok": 3845,
+"ran_at": "2026-12-29 13:32 ET",
+"throttled": 1129,
 "top_boards": 403,
-"top_ok": 356,
-"tracked_intern_postings": 37952
+"top_ok": 374,
+"tracked_intern_postings": 37957
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8197,7 +8198,7 @@
 "city of olathe|camps parties recreation": 1797267850,
 "city of olathe|human reasources": 1797267850,
 "city of olathe|maintenance park seasonal worker": 1797267850,
-"city of philadelphia|archival development planning": 1797524582,
+"city of philadelphia|archival development planning": 1798569146,
 "city of philadelphia|development housing income mixed planning": 1796757795,
 "city of philadelphia|e h m o optimization": 1798563956,
 "city of philadelphia|housing income mixed": 1797529266,
@@ -13827,6 +13828,7 @@
 "symbotic|buyer": 1797280059,
 "symbotic|end engineer front software": 1796757593,
 "symbotic|engineer software": 1797885646,
+"symbotic|engineering layout": 1798569146,
 "symbotic|perception robot": 1798477584,
 "syngenta|breeding early stage wheat": 1796318496,
 "syngenta|field technical": 1797028318,
@@ -14917,5 +14919,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2587
+"sweep_n": 2588
 }
