@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Technical Sales Intern - Account Management",
-"company": "Marvell",
-"posted_at": "2026-12-15 07:38 ET (first seen)",
-"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Shenzhen/Technical-Sales-Intern---Account-Management_2604615",
-"detected_at": "2026-12-15 07:38 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "SWE",
-"location": "2 Locations",
-"dc_area": "",
-"eligibility": "US_PERSON_OK (permanent resident)",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:marvell:MarvellCareers:2604615",
-"_ts": 1797338307
-},
-{
 "role_title": "Associate Scientist Lab Sciences Intern",
 "company": "Sanofi",
 "posted_at": "2026-12-15 07:55 ET (first seen)",
@@ -64332,5 +64313,24 @@
 "source": "workday",
 "id": "wd:philips:jobs-and-careers:597047",
 "_ts": 1798544076
+},
+{
+"role_title": "Analog IC Design Intern (f/m/d)",
+"company": "Renesas Electronics",
+"posted_at": "2026-12-29 07:48 ET",
+"link": "https://jobs.smartrecruiters.com/RenesasElectronics/744000169227119",
+"detected_at": "2026-12-29 07:52 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "Munich, Dresden, DE",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 89,
+"source": "smartrecruiters",
+"id": "sr:RenesasElectronics:744000169227119",
+"_ts": 1798548726
 }
 ]
