@@ -6042,7 +6042,7 @@
 "greenhouse:layerzerolabs": 45,
 "greenhouse:lucidbots": 82,
 "greenhouse:omnicomhealth": 31,
-"greenhouse:qgenda": 83,
+"greenhouse:qgenda": 84,
 "greenhouse:shein": 110,
 "greenhouse:speechmatics": 56,
 "greenhouse:udemy": 394,
@@ -6309,11 +6309,11 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 80,
+"lever:3pillarglobal": 81,
 "lever:bumbleinc": 73,
-"lever:commonlit": 3,
+"lever:commonlit": 4,
 "lever:gravie": 82,
-"lever:zushealth": 64,
+"lever:zushealth": 65,
 "rippling:duku-ai": 80,
 "workable:coldquanta": 50,
 "workable:twgai": 96,
@@ -6404,24 +6404,25 @@
 "fails_v": 2,
 "last_digest": 1798504644,
 "last_run": {
-"boards": 861,
-"duration_s": 214.7,
+"boards": 4977,
+"duration_s": 556.7,
 "errors": {
-"0": 52,
-"429": 270
+"0": 54,
+"404": 4,
+"429": 1073
 },
 "excluded_citizen_only": 0,
-"failed": 322,
+"failed": 1131,
 "immediate": 1,
-"interns": 3032,
-"jobs": 54691,
+"interns": 7223,
+"jobs": 179959,
 "new_alerts": 1,
-"ok": 539,
-"ran_at": "2026-12-28 19:50 ET",
-"throttled": 322,
+"ok": 3846,
+"ran_at": "2026-12-28 19:57 ET",
+"throttled": 1127,
 "top_boards": 404,
-"top_ok": 356,
-"tracked_intern_postings": 37685
+"top_ok": 351,
+"tracked_intern_postings": 37686
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11900,6 +11901,7 @@
 "nvidia|ai digital factory twin": 1797471384,
 "nvidia|ai engineer inference software systems": 1796254462,
 "nvidia|ai engineer marketing physical technical": 1797970765,
+"nvidia|ai engineering events marketing physical program technical": 1798505865,
 "nvidia|ai engineering inference software systems": 1796281910,
 "nvidia|ai fluids materials modeling surrogate thermals": 1797471384,
 "nvidia|ai local manager marketing mba product": 1796730681,
@@ -14833,5 +14835,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2517
+"sweep_n": 2518
 }
