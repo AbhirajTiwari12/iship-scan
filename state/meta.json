@@ -6014,7 +6014,7 @@
 },
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 27,
-"ashby:ai-bio": 47,
+"ashby:ai-bio": 48,
 "ashby:apiphany": 38,
 "ashby:bridger": 56,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 400,
@@ -6043,7 +6043,7 @@
 "greenhouse:hankooktireamericacorp": 110,
 "greenhouse:interwellhealth": 47,
 "greenhouse:layerzerolabs": 52,
-"greenhouse:lucidbots": 87,
+"greenhouse:lucidbots": 88,
 "greenhouse:omnicomhealth": 39,
 "greenhouse:qgenda": 89,
 "greenhouse:shein": 114,
@@ -6313,7 +6313,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 86,
-"lever:bumbleinc": 91,
+"lever:bumbleinc": 92,
 "lever:commonlit": 14,
 "lever:gravie": 90,
 "lever:zushealth": 70,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798642819,
 "last_run": {
-"boards": 4976,
-"duration_s": 555.2,
+"boards": 4785,
+"duration_s": 413.7,
 "errors": {
-"0": 37,
+"0": 21,
 "404": 3,
-"429": 1066
+"429": 897
 },
 "excluded_citizen_only": 0,
-"failed": 1106,
+"failed": 921,
 "immediate": 0,
-"interns": 7243,
-"jobs": 180211,
-"new_alerts": 0,
-"ok": 3870,
-"ran_at": "2026-12-30 10:21 ET",
-"throttled": 1103,
+"interns": 7231,
+"jobs": 180990,
+"new_alerts": 1,
+"ok": 3864,
+"ran_at": "2026-12-30 10:31 ET",
+"throttled": 918,
 "top_boards": 404,
-"top_ok": 367,
-"tracked_intern_postings": 38328
+"top_ok": 383,
+"tracked_intern_postings": 38329
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8341,7 +8341,6 @@
 "connectprep|analyst data": 1798217306,
 "connelly partners|analytics data": 1797206660,
 "conning and|analyst data investment": 1796202102,
-"conning|analyst data investment": 1796052261,
 "conocophillips|alaska ansep success university": 1796437091,
 "conocophillips|information technology": 1796717817,
 "consor|transportation": 1796405901,
@@ -8606,7 +8605,6 @@
 "dartmouth health|dartmouth hitchcock programs undergraduate": 1797342819,
 "data device|electrical engineer": 1798331769,
 "data device|engineer software": 1798331769,
-"datadog|phd research science": 1796052261,
 "datadog|research science": 1796056506,
 "davey tree expert|engineering software": 1797964686,
 "davey tree expert|gis": 1798285089,
@@ -9546,7 +9544,6 @@
 "gordon food service|": 1796157647,
 "gordon food service|administrator associate network": 1796151086,
 "gordon food service|analyst category insights": 1796081814,
-"gordon food service|analyst category insights na": 1796052261,
 "gordon food service|category management": 1796739936,
 "gordon food service|category mmsc technology": 1796774741,
 "gordon food service|category support": 1797379563,
@@ -11719,7 +11716,6 @@
 "nissan|ca clara research santa": 1796056506,
 "niterra|analyst product": 1797886179,
 "niterra|design engineer product": 1797886179,
-"njm insurance|i t technical workday": 1796052261,
 "njm insurance|it technical workday": 1796055385,
 "nlight|electrical engineering": 1797379563,
 "nlight|engineer software": 1796861099,
@@ -14193,6 +14189,7 @@
 "tranetechnologies|analyst business systems": 1796151521,
 "tranetechnologies|applied mechanics": 1796332126,
 "tranetechnologies|apprentice controls hvac technician": 1797006523,
+"tranetechnologies|apprentice controls technician": 1798644690,
 "tranetechnologies|controls engineer": 1797349654,
 "tranetechnologies|controls technician": 1796833904,
 "tranetechnologies|design mechanical": 1796835666,
@@ -14909,5 +14906,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2672
+"sweep_n": 2673
 }
