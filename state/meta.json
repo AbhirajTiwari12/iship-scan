@@ -6314,7 +6314,7 @@
 "lever:3pillarglobal": 86,
 "lever:bumbleinc": 85,
 "lever:commonlit": 14,
-"lever:gravie": 88,
+"lever:gravie": 90,
 "lever:zushealth": 70,
 "rippling:duku-ai": 88,
 "workable:coldquanta": 53,
@@ -6403,24 +6403,24 @@
 "last_digest": 1798599697,
 "last_run": {
 "boards": 4969,
-"duration_s": 484.5,
+"duration_s": 486.0,
 "errors": {
-"0": 41,
+"0": 30,
 "404": 1,
-"429": 1070
+"429": 1078
 },
 "excluded_citizen_only": 0,
-"failed": 1112,
+"failed": 1109,
 "immediate": 0,
-"interns": 7144,
-"jobs": 179115,
+"interns": 7031,
+"jobs": 179558,
 "new_alerts": 0,
-"ok": 3857,
-"ran_at": "2026-12-30 05:26 ET",
-"throttled": 1111,
+"ok": 3860,
+"ran_at": "2026-12-30 05:54 ET",
+"throttled": 1108,
 "top_boards": 403,
-"top_ok": 358,
-"tracked_intern_postings": 38281
+"top_ok": 370,
+"tracked_intern_postings": 38282
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10866,7 +10866,6 @@
 "los angeles capital|business engineering systems": 1798229272,
 "los angeles capital|global trading": 1798229272,
 "los angeles capital|research": 1798229272,
-"louis dreyfus|change organisational": 1796034886,
 "louis dreyfus|trader trainee": 1797614773,
 "lowe s|litigation undergraduate": 1796138890,
 "lowes foods grocery stores|ai construction estimating project reporting tools": 1796846200,
@@ -14922,7 +14921,6 @@
 "zeiss|automation f flexible m platform robotics x": 1796738192,
 "zeiss|cfd effects f m simulation triboelectric x": 1796319553,
 "zeiss|d f m r x": 1797133816,
-"zeiss|data f m science x": 1796035985,
 "zeiss|development f global m organizational x": 1797593175,
 "zeiss|f internal m venturing x": 1796113737,
 "zeiss|f m metrology optical x": 1796642123,
@@ -14965,5 +14963,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2652
+"sweep_n": 2654
 }
