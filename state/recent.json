@@ -1,43 +1,5 @@
 [
 {
-"role_title": "State Street Alpha - Summer Internship 2027",
-"company": "State Street",
-"posted_at": "2026-12-16 14:53 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-statestreet-global-R-802438?s=gh-internships-2027",
-"detected_at": "2026-12-16 14:53 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "General",
-"location": "Boston, Massachusetts",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 75,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-statestreet-global-R-802438",
-"_ts": 1797450827
-},
-{
-"role_title": "Intern, WIFI - Wireless Researcher",
-"company": "InterDigital",
-"posted_at": "2026-12-16 14:53 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-interdigital-interdigital-intern-REQ26-1182?s=gh-internships-2027",
-"detected_at": "2026-12-16 14:53 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Embedded/Firmware",
-"location": "Melville, NY",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-interdigital-interdigital-intern-REQ26-1182",
-"_ts": 1797450827
-},
-{
 "role_title": "Internship - Mechanical Analysis Engineer",
 "company": "ASML",
 "posted_at": "2026-12-16 15:03 ET (first seen)",
@@ -57150,5 +57112,24 @@
 "source": "smartrecruiters",
 "id": "sr:CityAndCountyOfSanFrancisco1:3743990017669836",
 "_ts": 1798660338
+},
+{
+"role_title": "Engineer Intern - Mechanical (Summer 2027)",
+"company": "Oshkosh",
+"posted_at": "2026-12-30 15:01 ET (first seen)",
+"link": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Orlando-Florida-United-States/Engineering-Intern---Mechanical--Summer-2027-_R49823",
+"detected_at": "2026-12-30 15:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Orlando, Florida, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "workday",
+"id": "wd:oshkoshcorporation:Oshkosh:R49823",
+"_ts": 1798660904
 }
 ]
