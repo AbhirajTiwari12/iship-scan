@@ -57112,5 +57112,24 @@
 "source": "workday",
 "id": "wd:moog:moog_external_career_site:R-26-22026",
 "_ts": 1798659506
+},
+{
+"role_title": "Intern",
+"company": "Morgan Stanley",
+"posted_at": "2026-12-30 14:42 ET (first seen)",
+"link": "https://ms.wd5.myworkdayjobs.com/private/job/St-Petersburg-Florida-United-States-of-America/Intern_JR048390",
+"detected_at": "2026-12-30 14:42 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "St Petersburg, Florida, United States of America",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:ms:private:JR048390",
+"_ts": 1798659721
 }
 ]
