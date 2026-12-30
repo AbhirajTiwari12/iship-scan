@@ -6037,7 +6037,7 @@
 "greenhouse:breezecash": 48,
 "greenhouse:coursera": 111,
 "greenhouse:cribl": 101,
-"greenhouse:defenseunicorns": 48,
+"greenhouse:defenseunicorns": 49,
 "greenhouse:drivewealth": 86,
 "greenhouse:goldenpetbrands": 28,
 "greenhouse:hankooktireamericacorp": 110,
@@ -6403,24 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798664780,
 "last_run": {
-"boards": 861,
-"duration_s": 181.6,
+"boards": 4973,
+"duration_s": 494.2,
 "errors": {
-"0": 59,
-"429": 269
+"0": 49,
+"404": 1,
+"429": 1079
 },
 "excluded_citizen_only": 0,
-"failed": 328,
+"failed": 1129,
 "immediate": 0,
-"interns": 2942,
-"jobs": 54393,
-"new_alerts": 0,
-"ok": 533,
-"ran_at": "2026-12-30 16:06 ET",
-"throttled": 328,
+"interns": 7154,
+"jobs": 177569,
+"new_alerts": 1,
+"ok": 3844,
+"ran_at": "2026-12-30 16:19 ET",
+"throttled": 1128,
 "top_boards": 403,
-"top_ok": 349,
-"tracked_intern_postings": 38585
+"top_ok": 353,
+"tracked_intern_postings": 38586
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9707,7 +9708,6 @@
 "honeywell|bachelor engineering hse s": 1796262149,
 "honeywell|bachelor environment health s safety specialist": 1796260791,
 "honeywell|bachelor hse ne oh or s": 1797349039,
-"honeywell|bachelor management materials s": 1796072864,
 "honeywell|bachelors engineer software": 1796073983,
 "honeywell|bachelors sourcing specialist strategic": 1797464075,
 "honeywell|c construction controls engineering level masters pp project": 1797894098,
@@ -10194,7 +10194,6 @@
 "jabil|engineer manufacturing": 1796165568,
 "jabil|engineering": 1797506337,
 "jabil|engineering plastics": 1796331405,
-"jabil|engineering product test verification": 1796073044,
 "jabil|engineering systems": 1796165928,
 "jabil|environmental health safety": 1797583169,
 "jabil|hris": 1796400105,
@@ -10388,7 +10387,6 @@
 "kira learning|ai engineer research": 1797624399,
 "kira|27 ai engineering research": 1797619347,
 "kla|agentic ai engineering evaluation ml model scalability": 1796657215,
-"kla|ai analytics engineering robotics": 1796073224,
 "kla|ai analytics installation modernization opex systems": 1796781823,
 "kla|ai bonding induced informed learning machine modeling overlay physics shape wafer": 1796347215,
 "kla|ai edge sensors smart": 1796916180,
@@ -14649,6 +14647,7 @@
 "woven by toyota|engineer learning machine platform": 1797357053,
 "woven by toyota|engineer software tooling": 1798561259,
 "woven|embedded engineer software": 1798558979,
+"woven|engineer full software stack": 1798665541,
 "woven|engineer fusion learning machine pose sensor vehicle": 1796693761,
 "woven|engineer learning machine platform": 1797354510,
 "woven|engineer software tooling": 1798557087,
@@ -14805,5 +14804,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2695
+"sweep_n": 2696
 }
