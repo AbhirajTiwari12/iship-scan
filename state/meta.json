@@ -6043,7 +6043,7 @@
 "greenhouse:interwellhealth": 47,
 "greenhouse:layerzerolabs": 48,
 "greenhouse:lucidbots": 86,
-"greenhouse:omnicomhealth": 35,
+"greenhouse:omnicomhealth": 36,
 "greenhouse:qgenda": 89,
 "greenhouse:shein": 114,
 "greenhouse:speechmatics": 60,
@@ -6316,7 +6316,7 @@
 "lever:commonlit": 14,
 "lever:gravie": 86,
 "lever:zushealth": 70,
-"rippling:duku-ai": 84,
+"rippling:duku-ai": 85,
 "workable:coldquanta": 53,
 "workable:twgai": 100,
 "workday:23andme|wd5|23": 9,
@@ -6402,24 +6402,24 @@
 "fails_v": 2,
 "last_digest": 1798599697,
 "last_run": {
-"boards": 860,
-"duration_s": 197.8,
+"boards": 863,
+"duration_s": 191.9,
 "errors": {
-"0": 48,
-"429": 275
+"0": 52,
+"429": 270
 },
 "excluded_citizen_only": 0,
-"failed": 323,
+"failed": 322,
 "immediate": 0,
-"interns": 2791,
-"jobs": 54346,
-"new_alerts": 1,
-"ok": 537,
-"ran_at": "2026-12-30 02:47 ET",
-"throttled": 323,
+"interns": 2828,
+"jobs": 54596,
+"new_alerts": 0,
+"ok": 541,
+"ran_at": "2026-12-30 03:08 ET",
+"throttled": 322,
 "top_boards": 403,
-"top_ok": 362,
-"tracked_intern_postings": 38273
+"top_ok": 352,
+"tracked_intern_postings": 38274
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10755,14 +10755,10 @@
 "littelfuse|planner": 1797568454,
 "little caesars enterprises|data it": 1796654248,
 "little caesars enterprises|detroit hybrid it portfolio": 1796142476,
-"live nation entertainment|analytics strategy": 1796025610,
 "live nation entertainment|associate college festiverse management product": 1796427284,
 "live nation entertainment|booking": 1796063363,
 "live nation entertainment|insights social": 1796145976,
 "live nation entertainment|media new sponsorship ventures": 1796424894,
-"live nation entertainment|nation vip": 1796025610,
-"live nation entertainment|post production": 1796025610,
-"live nation entertainment|social": 1796025610,
 "live nation|analytics strategy": 1796029654,
 "live nation|booking": 1796029654,
 "live nation|insights social": 1796151086,
@@ -11940,7 +11936,6 @@
 "nrel|photocatalysis post round undergraduate year": 1798131608,
 "nucor|1 automation controls engineering level nsmem": 1796122194,
 "nucor|drafter modeler": 1797964686,
-"nucor|engineer software": 1796025610,
 "nuro|ms phd reconstruction scenario": 1797890866,
 "nuro|reconstruction scenario": 1797899520,
 "nvent|buyer": 1796209196,
@@ -12788,7 +12783,6 @@
 "robert bosch venture capital|delivery direct transport": 1798537471,
 "robert bosch venture capital|design div ebike engineer extracurricular f m mechanical": 1797593175,
 "robert bosch venture capital|design engineering mechanical": 1796756127,
-"robert bosch venture capital|developer div embedded extracurricular f firmware gui m support": 1796025610,
 "robert bosch venture capital|diablo marketing npd technical tools": 1796755571,
 "robert bosch venture capital|digital management mandatory product strategy": 1797937555,
 "robert bosch venture capital|digital management product strategy": 1797935848,
@@ -14980,5 +14974,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2641
+"sweep_n": 2642
 }
