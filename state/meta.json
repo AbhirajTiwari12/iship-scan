@@ -6401,24 +6401,24 @@
 "fails_v": 2,
 "last_digest": 1798599697,
 "last_run": {
-"boards": 4971,
-"duration_s": 293.3,
+"boards": 862,
+"duration_s": 177.0,
 "errors": {
-"0": 32,
-"429": 1026
+"0": 58,
+"429": 264
 },
 "excluded_citizen_only": 0,
-"failed": 1058,
+"failed": 322,
 "immediate": 1,
-"interns": 7152,
-"jobs": 181727,
+"interns": 2766,
+"jobs": 54694,
 "new_alerts": 1,
-"ok": 3913,
-"ran_at": "2026-12-29 22:11 ET",
-"throttled": 1058,
+"ok": 540,
+"ran_at": "2026-12-29 22:16 ET",
+"throttled": 322,
 "top_boards": 403,
-"top_ok": 370,
-"tracked_intern_postings": 38214
+"top_ok": 351,
+"tracked_intern_postings": 38215
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12952,6 +12952,7 @@
 "rolls royce|electrical": 1796282917,
 "rolls royce|engine inventory management parts planner": 1798517606,
 "rolls royce|engineering facility test": 1796918411,
+"rolls royce|engineering lifecycle": 1798600566,
 "rolls royce|engineering safety technology": 1797658542,
 "rolls royce|fbsg manufacturing operations": 1798522056,
 "rolls royce|fbsg manufacturing services": 1798524463,

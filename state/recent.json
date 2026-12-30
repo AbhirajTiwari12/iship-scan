@@ -58328,5 +58328,24 @@
 "source": "workday",
 "id": "wd:geaerospace:ge_externalsite:R5042898",
 "_ts": 1798600268
+},
+{
+"role_title": "Intern, Lifecycle Engineering",
+"company": "Rolls-Royce",
+"posted_at": "2026-12-29 22:16 ET (first seen)",
+"link": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Intern--Lifecycle-Engineering_JR6165493",
+"detected_at": "2026-12-29 22:16 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Seletar (SG-SE)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "workday",
+"id": "wd:rollsroyce:Intern_Graduate:JR6165493",
+"_ts": 1798600566
 }
 ]
