@@ -6404,23 +6404,23 @@
 "last_digest": 1798653703,
 "last_run": {
 "boards": 859,
-"duration_s": 213.1,
+"duration_s": 197.1,
 "errors": {
-"0": 38,
-"429": 245
+"0": 239,
+"429": 101
 },
 "excluded_citizen_only": 0,
-"failed": 283,
-"immediate": 2,
-"interns": 3047,
-"jobs": 56080,
-"new_alerts": 3,
-"ok": 576,
-"ran_at": "2026-12-30 13:41 ET",
-"throttled": 283,
+"failed": 340,
+"immediate": 1,
+"interns": 2043,
+"jobs": 52315,
+"new_alerts": 1,
+"ok": 519,
+"ran_at": "2026-12-30 13:45 ET",
+"throttled": 340,
 "top_boards": 403,
-"top_ok": 374,
-"tracked_intern_postings": 38488
+"top_ok": 381,
+"tracked_intern_postings": 38489
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7935,6 +7935,7 @@
 "caterpillar|apprentice generalist it": 1797357852,
 "caterpillar|autonomy corporate engineering intelligent systems": 1796861099,
 "caterpillar|batam caterpillar indonesia program": 1797529999,
+"caterpillar|data engine": 1798656324,
 "caterpillar|engineering": 1796398350,
 "caterpillar|information technology": 1796067225,
 "caterpillar|quality": 1797488367,
