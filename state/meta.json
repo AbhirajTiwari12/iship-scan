@@ -6047,7 +6047,7 @@
 "greenhouse:omnicomhealth": 39,
 "greenhouse:qgenda": 89,
 "greenhouse:shein": 118,
-"greenhouse:speechmatics": 63,
+"greenhouse:speechmatics": 64,
 "greenhouse:tribalscale": 10,
 "greenhouse:udemy": 419,
 "greenhouse:xai": 431,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798669842,
 "last_run": {
-"boards": 4973,
-"duration_s": 536.6,
+"boards": 4783,
+"duration_s": 323.7,
 "errors": {
-"0": 38,
+"0": 63,
 "404": 1,
-"429": 1088
+"429": 887
 },
 "excluded_citizen_only": 0,
-"failed": 1127,
+"failed": 951,
 "immediate": 0,
-"interns": 7273,
-"jobs": 179670,
-"new_alerts": 1,
-"ok": 3846,
-"ran_at": "2026-12-30 18:41 ET",
-"throttled": 1126,
+"interns": 7272,
+"jobs": 179399,
+"new_alerts": 2,
+"ok": 3832,
+"ran_at": "2026-12-30 18:50 ET",
+"throttled": 950,
 "top_boards": 403,
-"top_ok": 364,
-"tracked_intern_postings": 38646
+"top_ok": 339,
+"tracked_intern_postings": 38654
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8528,6 +8528,7 @@
 "dairyland power cooperative|crosse la network on site technician wi": 1796319553,
 "dalio family office|ai data": 1798222517,
 "dalio family office|applications data ocean": 1798222517,
+"dalio family office|data": 1798674655,
 "dallas college|assistant bloomberg lab non student study work": 1797344556,
 "dallas mavericks|analytics business": 1797529266,
 "danaher|": 1796984927,
@@ -9051,7 +9052,6 @@
 "fortive|design industrial": 1797353909,
 "fortive|ehs specialist": 1796088195,
 "fortive|engineer service": 1796086006,
-"fortive|materials planning": 1796082606,
 "fortive|validation verification": 1796850738,
 "fortrea|aiml development rapid studio": 1796739936,
 "fortrea|analytics business durham nc operations": 1796125796,
@@ -9697,7 +9697,6 @@
 "honeywell|bachelors sourcing specialist strategic": 1797464075,
 "honeywell|c construction controls engineering level masters pp project": 1797894098,
 "honeywell|chemical engineering level master s": 1796173909,
-"honeywell|controls masters project": 1796082606,
 "honeywell|cyber global masters security software": 1796773681,
 "honeywell|data eng master s": 1796409284,
 "honeywell|data engineer engineering": 1796430963,
@@ -12067,7 +12066,6 @@
 "philips|account all genders key": 1797026300,
 "philips|acoustics bothell engineering ultrasound wa": 1796831534,
 "philips|adoption fi healthcare li non thesis": 1796657833,
-"philips|advanced engineer manufacturing mn plymouth": 1796082174,
 "philips|affairs ca diego regulatory san": 1798051575,
 "philips|affairs minneapolis mn regulatory": 1797277762,
 "philips|ai data engineering ml mn plymouth": 1798566662,
@@ -14203,6 +14201,7 @@
 "unity|ai engineer enterprise fellow office principal technical": 1797537104,
 "univera healthcare|ai available college engineering multiple openings": 1797049694,
 "univera healthcare|ai college engineering": 1798673706,
+"univera healthcare|ai engineering": 1798674655,
 "universal health services|": 1797033945,
 "universal health services|analyst information security": 1797007255,
 "universal health services|engineer software": 1796920516,
@@ -14751,5 +14750,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2706
+"sweep_n": 2707
 }
