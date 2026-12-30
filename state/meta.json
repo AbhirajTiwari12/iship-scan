@@ -6039,7 +6039,7 @@
 "greenhouse:cribl": 101,
 "greenhouse:defenseunicorns": 48,
 "greenhouse:drivewealth": 82,
-"greenhouse:goldenpetbrands": 26,
+"greenhouse:goldenpetbrands": 28,
 "greenhouse:hankooktireamericacorp": 110,
 "greenhouse:interwellhealth": 47,
 "greenhouse:layerzerolabs": 52,
@@ -6318,8 +6318,8 @@
 "lever:gravie": 90,
 "lever:zushealth": 70,
 "rippling:duku-ai": 88,
-"workable:coldquanta": 54,
-"workable:twgai": 101,
+"workable:coldquanta": 56,
+"workable:twgai": 103,
 "workday:23andme|wd5|23": 9,
 "workday:advanceauto|wd5|advanceexternalcareers": 6,
 "workday:ameriprise|wd5|Ameriprise": 6,
@@ -6404,24 +6404,24 @@
 "last_digest": 1798632440,
 "last_run": {
 "boards": 4979,
-"duration_s": 584.8,
+"duration_s": 585.2,
 "errors": {
-"0": 42,
+"0": 50,
 "404": 3,
-"429": 1085
+"429": 1099
 },
 "excluded_citizen_only": 0,
-"failed": 1130,
+"failed": 1152,
 "immediate": 0,
-"interns": 7088,
-"jobs": 179522,
+"interns": 7010,
+"jobs": 177358,
 "new_alerts": 0,
-"ok": 3849,
-"ran_at": "2026-12-30 07:20 ET",
-"throttled": 1127,
+"ok": 3827,
+"ran_at": "2026-12-30 07:50 ET",
+"throttled": 1149,
 "top_boards": 403,
-"top_ok": 365,
-"tracked_intern_postings": 38309
+"top_ok": 362,
+"tracked_intern_postings": 38313
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6657,7 +6657,6 @@
 "airbnb|data guest host science": 1797881864,
 "airborne maintenance and engineering services|engineer software": 1798168193,
 "airbus|": 1797319332,
-"airbus|1 a350 discover i line production s19 support": 1796042179,
 "airbus|27 airframe master": 1796048058,
 "airbus|a320 engineering liaison long term": 1797897502,
 "airbus|a330 chief discover engineer i office": 1796135092,
@@ -6677,7 +6676,6 @@
 "airbus|aircraft d f field fire m protection": 1797935459,
 "airbus|analyst data services short support term": 1797451998,
 "airbus|analyst data services support": 1797464439,
-"airbus|analytics data discover i sa": 1796041828,
 "airbus|applications developer engineering": 1797302231,
 "airbus|applications developer engineering long term": 1797294833,
 "airbus|bp cadiz discover fmre i": 1797524030,
@@ -7978,7 +7976,6 @@
 "caterpillar|autonomy corporate engineering intelligent systems": 1796861099,
 "caterpillar|batam caterpillar indonesia program": 1797529999,
 "caterpillar|engineering": 1796398350,
-"caterpillar|graduates students": 1796041635,
 "caterpillar|information technology": 1796067225,
 "caterpillar|quality": 1797488367,
 "caterpillar|recruitment": 1796198495,
@@ -12746,7 +12743,6 @@
 "robert bosch venture capital|ai automation diablo digital marketing tools": 1796053909,
 "robert bosch venture capital|ai automation diablo production tools video": 1796055578,
 "robert bosch venture capital|ai bosch deployment digitalization hcp quality": 1797816126,
-"robert bosch venture capital|ai computer data div embedded engineer extracurricular f m vision": 1796042899,
 "robert bosch venture capital|ai embedded system": 1796693761,
 "robert bosch venture capital|ai engineering native software": 1797864929,
 "robert bosch venture capital|ai foundation ml models": 1797898385,
@@ -14971,5 +14967,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2660
+"sweep_n": 2662
 }
