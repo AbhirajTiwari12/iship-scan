@@ -1,24 +1,5 @@
 [
 {
-"role_title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
-"company": "Amazon",
-"posted_at": "2026-12-16",
-"link": "https://www.amazon.jobs/en/jobs/10631376/nlp-engineer-intern-summer-2027-artificial-general-intelligence",
-"detected_at": "2026-12-16 15:20 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "AI/ML",
-"location": "Boston, Massachusetts, USA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 94,
-"source": "amazon",
-"id": "amzn:10631376",
-"_ts": 1797452416
-},
-{
 "role_title": "Hardware Lab Engineering Intern",
 "company": "Johnson Controls",
 "posted_at": "2026-12-16 15:30 ET (first seen)",
@@ -56998,5 +56979,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:db6b4d1f-d3b1-4b25-9a0d-a394bf37dd7a",
 "_ts": 1798661762
+},
+{
+"role_title": "Qnity Internship Program - Mechanic, Electrician, and High Performance Machine Operator",
+"company": "Qnity",
+"posted_at": "2026-12-30 15:23 ET (first seen)",
+"link": "https://qnity.wd503.myworkdayjobs.com/Jobs/job/Newark-Delaware/Qnity-Internship-Program---Mechanic--Electrician--and-High-Performance-Machine-Operator_254548W",
+"detected_at": "2026-12-30 15:23 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Newark, Delaware",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:qnity:Jobs:254548W",
+"_ts": 1798662180
+},
+{
+"role_title": "Powerhouse and Chemical Operator Internship",
+"company": "Qnity",
+"posted_at": "2026-12-30 15:23 ET (first seen)",
+"link": "https://qnity.wd503.myworkdayjobs.com/Jobs/job/Newark-Delaware/Powerhouse-and-Chemical-Operator-Internship_254547W",
+"detected_at": "2026-12-30 15:23 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Newark, Delaware",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "workday",
+"id": "wd:qnity:Jobs:254547W",
+"_ts": 1798662180
 }
 ]
