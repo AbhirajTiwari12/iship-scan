@@ -6364,7 +6364,7 @@
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 53,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 54,
 "workday:mastercard|wd1|Public_Posting_Site": 9,
 "workday:medtronic|wd1|MedtronicCareers": 6,
 "workday:mgmresorts|wd5|MGMCareers": 7,
@@ -6401,25 +6401,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798632440,
+"last_digest": 1798637546,
 "last_run": {
-"boards": 4969,
-"duration_s": 597.8,
+"boards": 4780,
+"duration_s": 411.2,
 "errors": {
-"0": 25,
-"429": 1088
+"0": 59,
+"403": 1,
+"429": 906
 },
 "excluded_citizen_only": 0,
-"failed": 1113,
+"failed": 966,
 "immediate": 0,
-"interns": 7159,
-"jobs": 179604,
+"interns": 7000,
+"jobs": 179032,
 "new_alerts": 0,
-"ok": 3856,
-"ran_at": "2026-12-30 08:22 ET",
-"throttled": 1113,
+"ok": 3814,
+"ran_at": "2026-12-30 08:32 ET",
+"throttled": 965,
 "top_boards": 403,
-"top_ok": 377,
+"top_ok": 340,
 "tracked_intern_postings": 38317
 },
 "sigs": {
@@ -11285,7 +11286,6 @@
 "microsoft|applied opportunities phd science turing": 1796177219,
 "microsoft|applied opportunities scientist turing": 1796177219,
 "microsoft|applied sciences": 1797233971,
-"microsoft|area solution specialists": 1796045370,
 "microsoft|av producer": 1796706021,
 "microsoft|backend cloud distributed engineer opportunities redmond software students university": 1796112596,
 "microsoft|compiler inference llm optimization research runtime": 1796937563,
@@ -14963,5 +14963,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2664
+"sweep_n": 2665
 }
