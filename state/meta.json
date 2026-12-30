@@ -6402,23 +6402,23 @@
 "last_digest": 1798590617,
 "last_run": {
 "boards": 865,
-"duration_s": 199.5,
+"duration_s": 213.9,
 "errors": {
-"0": 45,
-"429": 272
+"0": 58,
+"429": 268
 },
 "excluded_citizen_only": 0,
-"failed": 317,
-"immediate": 1,
-"interns": 2803,
-"jobs": 54886,
+"failed": 326,
+"immediate": 2,
+"interns": 2818,
+"jobs": 54503,
 "new_alerts": 2,
-"ok": 548,
-"ran_at": "2026-12-29 19:36 ET",
-"throttled": 317,
+"ok": 539,
+"ran_at": "2026-12-29 19:40 ET",
+"throttled": 326,
 "top_boards": 404,
-"top_ok": 369,
-"tracked_intern_postings": 38175
+"top_ok": 355,
+"tracked_intern_postings": 38177
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11983,6 +11983,7 @@
 "nvidia|asic design": 1798562754,
 "nvidia|asic engineer hardware rdss verification": 1798587936,
 "nvidia|asic engineer rdss verification": 1798562754,
+"nvidia|asic verification": 1798591202,
 "nvidia|automation industrial management omniverse product simulation": 1797385980,
 "nvidia|automotive developer drive management nvidia relationship": 1796102885,
 "nvidia|business innovation operations services software": 1796102885,
@@ -11995,6 +11996,7 @@
 "nvidia|deep engineer learning software": 1796198855,
 "nvidia|design engineer methodology rdss soc team": 1798587936,
 "nvidia|design engineer mixed rdss signal": 1797385980,
+"nvidia|design methodology soc team": 1798591202,
 "nvidia|design physical vlsi": 1796098761,
 "nvidia|dgx engineering marketing technical": 1797979039,
 "nvidia|engineer infrastructure software test": 1796058959,
