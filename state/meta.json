@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798664780,
 "last_run": {
-"boards": 865,
-"duration_s": 192.6,
+"boards": 4784,
+"duration_s": 333.8,
 "errors": {
-"0": 50,
-"429": 275
+"0": 44,
+"429": 910
 },
 "excluded_citizen_only": 0,
-"failed": 325,
+"failed": 954,
 "immediate": 0,
-"interns": 2979,
-"jobs": 54775,
-"new_alerts": 0,
-"ok": 540,
-"ran_at": "2026-12-30 17:21 ET",
-"throttled": 325,
+"interns": 7268,
+"jobs": 179104,
+"new_alerts": 4,
+"ok": 3830,
+"ran_at": "2026-12-30 17:25 ET",
+"throttled": 954,
 "top_boards": 404,
 "top_ok": 359,
-"tracked_intern_postings": 38605
+"tracked_intern_postings": 38609
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8395,6 +8395,7 @@
 "crane|1 engineering part time": 1796159412,
 "crane|2 engineering part time": 1796159412,
 "crane|analytics data it programs": 1796149432,
+"crane|design engineer": 1798669505,
 "crane|designer mechanical": 1798049234,
 "crane|electrical electronics engineer power": 1796243530,
 "crane|electrical electronics engineering power": 1796416736,
@@ -8407,9 +8408,9 @@
 "crane|engineer test": 1796871708,
 "crane|engineering": 1796251788,
 "crane|engineering industrial": 1797877387,
-"crane|engineering manufacturing": 1796156081,
+"crane|engineering manufacturing": 1798669505,
 "crane|engineering mechanical": 1796263393,
-"crane|engineering quality": 1796154911,
+"crane|engineering quality": 1798669505,
 "crane|engineering software": 1796437091,
 "crane|engineering systems": 1796871708,
 "crane|engineering test": 1796871900,
@@ -9065,7 +9066,6 @@
 "forward networks|engineering productivity": 1796837396,
 "forwardnetworks|ai engineering": 1796963518,
 "forwardnetworks|apps engineer java software team": 1796963518,
-"four hands|asset digital management": 1796077467,
 "four seasons|": 1796188840,
 "four seasons|culture people": 1796642123,
 "fox|angeles ca corporation fox los program": 1796662801,
@@ -9891,8 +9891,6 @@
 "ijm|design": 1796078533,
 "ijm|design innovation": 1796078533,
 "ijm|events": 1796078533,
-"ijm|executive": 1796077467,
-"ijm|global programs": 1796077467,
 "illinois housing development authority|engineer software": 1797275209,
 "illinois housing development|engineer software": 1796507293,
 "illinois tool works|development software": 1797968133,
@@ -11816,7 +11814,6 @@
 "nvidia|agentic automation management program technical tools workflows": 1797016253,
 "nvidia|agentic cybersecurity phd research": 1797466710,
 "nvidia|ai applications engineer hardware physical": 1796094132,
-"nvidia|ai applications engineering hardware physical": 1796077467,
 "nvidia|ai communications local marketing": 1797390536,
 "nvidia|ai content creation gaming management mba pc product": 1798497786,
 "nvidia|ai developer performance soc technology": 1796305887,
@@ -14607,6 +14604,7 @@
 "worthington enterprises|development engineering new product": 1797454410,
 "worthington enterprises|it": 1798050263,
 "woven by toyota|embedded engineer software": 1798561259,
+"woven by toyota|engineer full software stack": 1798669505,
 "woven by toyota|engineer fusion learning machine pose sensor vehicle": 1796693761,
 "woven by toyota|engineer learning machine platform": 1797357053,
 "woven by toyota|engineer software tooling": 1798561259,
@@ -14768,5 +14766,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2700
+"sweep_n": 2701
 }
