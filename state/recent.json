@@ -1,43 +1,5 @@
 [
 {
-"role_title": "2027 Summer Intern, Speech Research (ASR Interpretability)",
-"company": "Samsung Research America",
-"posted_at": "2026-12-16 14:16 ET",
-"link": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8983802002",
-"detected_at": "2026-12-16 14:20 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "Other Eng",
-"location": "665 Clyde Avenue, Mountain View,  CA, USA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 74,
-"source": "greenhouse",
-"id": "gh:samsungresearchamericainternship:8983802002",
-"_ts": 1797448832
-},
-{
-"role_title": "Loss Management IT Intern",
-"company": "Arch Capital Group",
-"posted_at": "2026-12-16 14:20 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-archgroup-careers-R26_1138?s=gh-internships-2027",
-"detected_at": "2026-12-16 14:20 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Greensboro, NC United States of...",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-archgroup-careers-R26_1138",
-"_ts": 1797448832
-},
-{
 "role_title": "Software Product Manager (Summer 2027)",
 "company": "Trimble",
 "posted_at": "2026-12-16 14:30 ET (first seen)",
@@ -57264,5 +57226,24 @@
 "source": "feed:speedyapply",
 "id": "fd:speedyapply:https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073",
 "_ts": 1798658367
+},
+{
+"role_title": "High School Intern Summer 2027 - PRN",
+"company": "Parkland Health",
+"posted_at": "2026-12-30 14:22 ET (first seen)",
+"link": "https://parklandhospital.wd12.myworkdayjobs.com/Parkland_Careers/job/Moody-Outpatient-Center-5th-Floor/High-School-Intern-Summer-2027-PRN_991454",
+"detected_at": "2026-12-30 14:22 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Moody Outpatient Center 5th Floor",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:parklandhospital:Parkland_Careers:991454",
+"_ts": 1798658554
 }
 ]

@@ -6017,14 +6017,14 @@
 "ashby:ai-bio": 49,
 "ashby:apiphany": 38,
 "ashby:bridger": 56,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 405,
-"ashby:context": 92,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 406,
+"ashby:context": 93,
 "ashby:corvus-robotics": 51,
 "ashby:cursor": 431,
 "ashby:dittoai": 56,
 "ashby:icon": 31,
 "ashby:lendable": 94,
-"ashby:limble": 113,
+"ashby:limble": 114,
 "ashby:oligo": 59,
 "ashby:parabola-io": 92,
 "ashby:the-robotics-company": 113,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798653703,
 "last_run": {
-"boards": 862,
-"duration_s": 184.5,
+"boards": 4982,
+"duration_s": 536.1,
 "errors": {
-"0": 68,
-"404": 1,
-"429": 277
+"0": 57,
+"404": 3,
+"429": 1109
 },
 "excluded_citizen_only": 0,
-"failed": 346,
+"failed": 1169,
 "immediate": 0,
-"interns": 2936,
-"jobs": 53834,
-"new_alerts": 3,
-"ok": 516,
-"ran_at": "2026-12-30 14:19 ET",
-"throttled": 345,
+"interns": 7008,
+"jobs": 177165,
+"new_alerts": 1,
+"ok": 3813,
+"ran_at": "2026-12-30 14:22 ET",
+"throttled": 1166,
 "top_boards": 403,
-"top_ok": 339,
-"tracked_intern_postings": 38525
+"top_ok": 348,
+"tracked_intern_postings": 38528
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12042,6 +12042,7 @@
 "panera bread|it program support": 1796437271,
 "paradigm design|architectural": 1796867566,
 "parker hannifin|engineering software": 1798222517,
+"parkland health|high prn school": 1798658554,
 "parsons|": 1797262665,
 "parsons|business national transformation uae": 1797866349,
 "parsons|civil engineering national saudi trainee": 1798603211,
@@ -14838,5 +14839,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2687
+"sweep_n": 2688
 }
