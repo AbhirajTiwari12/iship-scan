@@ -1,24 +1,5 @@
 [
 {
-"role_title": "[Bosch HcP - Internship] Project and Calibration Intern",
-"company": "Robert Bosch Venture Capital",
-"posted_at": "2026-12-15 21:48 ET",
-"link": "https://jobs.smartrecruiters.com/BoschGroup/744000167354689",
-"detected_at": "2026-12-15 21:49 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "An Phuoc Commune, Dong Nai, VN",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "smartrecruiters",
-"id": "sr:BoschGroup:744000167354689",
-"_ts": 1797389345
-},
-{
 "role_title": "Marketing Communications Intern- Local AI Summer 2027",
 "company": "NVIDIA",
 "posted_at": "2026-12-15 22:05 ET (first seen)",
@@ -58385,5 +58366,24 @@
 "source": "rippling",
 "id": "rp:lilac-solutions:8d7d7543-274b-4530-b437-3c1412642cf7",
 "_ts": 1798598586
+},
+{
+"role_title": "Internship in International Mobility - Digitalization & Analytics",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-29 21:55 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000169352509",
+"detected_at": "2026-12-29 21:52 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Bayan Lepas, Pulau Pinang, MY",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000169352509",
+"_ts": 1798599151
 }
 ]

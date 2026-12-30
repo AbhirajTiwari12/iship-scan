@@ -6019,7 +6019,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 400,
 "ashby:context": 91,
 "ashby:corvus-robotics": 51,
-"ashby:cursor": 429,
+"ashby:cursor": 430,
 "ashby:dittoai": 52,
 "ashby:icon": 27,
 "ashby:lendable": 90,
@@ -6358,7 +6358,7 @@
 "workday:kbr|wd5|kbr_careers": 6,
 "workday:kyndryl|wd5|KyndrylProfessionalCareers": 6,
 "workday:labcorp|wd1|external": 6,
-"workday:lendingclub|wd1|external": 44,
+"workday:lendingclub|wd1|external": 45,
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
@@ -6401,25 +6401,26 @@
 "fails_v": 2,
 "last_digest": 1798590617,
 "last_run": {
-"boards": 4977,
-"duration_s": 547.5,
+"boards": 4785,
+"duration_s": 350.0,
 "errors": {
-"0": 40,
+"0": 49,
 "404": 1,
-"429": 1082
+"422": 1,
+"429": 887
 },
 "excluded_citizen_only": 0,
-"failed": 1123,
+"failed": 938,
 "immediate": 0,
-"interns": 7256,
-"jobs": 179410,
+"interns": 7036,
+"jobs": 179711,
 "new_alerts": 1,
-"ok": 3854,
-"ran_at": "2026-12-29 21:43 ET",
-"throttled": 1122,
+"ok": 3847,
+"ran_at": "2026-12-29 21:52 ET",
+"throttled": 936,
 "top_boards": 404,
-"top_ok": 366,
-"tracked_intern_postings": 38212
+"top_ok": 350,
+"tracked_intern_postings": 38213
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12765,6 +12766,7 @@
 "robert bosch venture capital|ai foundation ml models": 1797898385,
 "robert bosch venture capital|ai research": 1796230471,
 "robert bosch venture capital|analytics digital projects": 1798117296,
+"robert bosch venture capital|analytics digitalization international mobility": 1798599151,
 "robert bosch venture capital|assistant digital engagement operations": 1798084827,
 "robert bosch venture capital|assistant engineering genai knowledge": 1797519026,
 "robert bosch venture capital|assistant hrbp": 1796696603,
@@ -14986,5 +14988,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2622
+"sweep_n": 2623
 }
