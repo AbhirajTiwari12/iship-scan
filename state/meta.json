@@ -6044,7 +6044,7 @@
 "greenhouse:layerzerolabs": 48,
 "greenhouse:lucidbots": 86,
 "greenhouse:omnicomhealth": 35,
-"greenhouse:qgenda": 85,
+"greenhouse:qgenda": 86,
 "greenhouse:shein": 114,
 "greenhouse:speechmatics": 60,
 "greenhouse:udemy": 405,
@@ -6310,11 +6310,11 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 82,
+"lever:3pillarglobal": 83,
 "lever:bumbleinc": 85,
 "lever:commonlit": 10,
 "lever:gravie": 86,
-"lever:zushealth": 66,
+"lever:zushealth": 67,
 "rippling:duku-ai": 84,
 "workable:coldquanta": 53,
 "workable:twgai": 100,
@@ -6401,24 +6401,25 @@
 "fails_v": 2,
 "last_digest": 1798583732,
 "last_run": {
-"boards": 865,
-"duration_s": 196.0,
+"boards": 4981,
+"duration_s": 537.4,
 "errors": {
-"0": 73,
-"429": 285
+"0": 60,
+"404": 3,
+"429": 1111
 },
 "excluded_citizen_only": 0,
-"failed": 358,
+"failed": 1174,
 "immediate": 0,
-"interns": 2692,
-"jobs": 53351,
-"new_alerts": 1,
-"ok": 507,
-"ran_at": "2026-12-29 19:14 ET",
-"throttled": 358,
+"interns": 6915,
+"jobs": 177532,
+"new_alerts": 2,
+"ok": 3807,
+"ran_at": "2026-12-29 19:21 ET",
+"throttled": 1171,
 "top_boards": 404,
-"top_ok": 343,
-"tracked_intern_postings": 38165
+"top_ok": 344,
+"tracked_intern_postings": 38169
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9306,7 +9307,9 @@
 "gelber|graduation infrastructure part school time year": 1796414405,
 "genentech|": 1797441465,
 "genentech|a analytics center computational cscoe excellence sciences w workflows": 1797458972,
+"genentech|access advocacy affairs alliances issue public": 1798590060,
 "genentech|access affairs evidence institute public technical": 1798583114,
+"genentech|access affairs evidence public": 1798590060,
 "genentech|adme dmpk drug metabolism modeling pharmacokinetics pk vitro": 1797626427,
 "genentech|advanced center light microscopy pathology research": 1797887329,
 "genentech|agentic ai aibt cscoe discovery drug": 1797271449,
@@ -14974,5 +14977,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2611
+"sweep_n": 2612
 }
