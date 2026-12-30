@@ -6403,23 +6403,23 @@
 "fails_v": 2,
 "last_digest": 1798648292,
 "last_run": {
-"boards": 859,
-"duration_s": 201.0,
+"boards": 4969,
+"duration_s": 556.3,
 "errors": {
-"0": 68,
-"429": 272
+"0": 34,
+"429": 1086
 },
 "excluded_citizen_only": 0,
-"failed": 340,
+"failed": 1120,
 "immediate": 0,
-"interns": 2799,
-"jobs": 53858,
-"new_alerts": 1,
-"ok": 519,
-"ran_at": "2026-12-30 11:42 ET",
-"throttled": 340,
+"interns": 7116,
+"jobs": 179769,
+"new_alerts": 0,
+"ok": 3849,
+"ran_at": "2026-12-30 11:52 ET",
+"throttled": 1120,
 "top_boards": 403,
-"top_ok": 347,
+"top_ok": 369,
 "tracked_intern_postings": 38361
 },
 "sigs": {
@@ -7668,7 +7668,6 @@
 "bosch|agentic ai engineering platform software": 1797952633,
 "bosch|ai automation creative diablo tools": 1796058959,
 "bosch|ai automation design diablo digital tools": 1796060044,
-"bosch|ai automation diablo digital marketing tools": 1796057257,
 "bosch|ai automation diablo production tools video": 1796059684,
 "bosch|ai embedded system": 1796693761,
 "bosch|ai foundation ml models": 1797902288,
@@ -9233,7 +9232,6 @@
 "ge vernova|ge hitachi licensing nuclear vernova": 1797006862,
 "ge vernova|ge lean materials vernova": 1796713056,
 "ge vernova|ge licensing team vernova": 1796824282,
-"ge vernova|ge manufacturing nuclear vernova": 1796057066,
 "ge vernova|ge manufacturing schenectady vernova": 1796769653,
 "ge vernova|ge power systems vernova": 1797006862,
 "ge vernova|itr operations services": 1796669883,
@@ -10210,7 +10208,6 @@
 "jabil|advanced it planning": 1796331405,
 "jabil|automation engineer mdc": 1797453227,
 "jabil|business engagement it": 1797506337,
-"jabil|cirt cybersecurity incident response": 1796057257,
 "jabil|control coordinator document": 1796916180,
 "jabil|control document": 1796847401,
 "jabil|design mold": 1796318833,
@@ -11666,7 +11663,6 @@
 "nielseniq|analyst career cs early niq program": 1796404098,
 "nielseniq|analytics customer insights success": 1796786430,
 "nightwing intelligence solutions|cyber engineer": 1796081814,
-"nightwing intelligence solutions|cyber engineering": 1796057257,
 "nightwing intelligence solutions|developer software": 1797440872,
 "nightwing|cyber engineering": 1796058959,
 "nightwing|developer software": 1797443190,
@@ -14866,5 +14862,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2677
+"sweep_n": 2678
 }
