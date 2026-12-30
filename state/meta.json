@@ -6014,7 +6014,7 @@
 },
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 27,
-"ashby:ai-bio": 45,
+"ashby:ai-bio": 46,
 "ashby:apiphany": 38,
 "ashby:bridger": 56,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 400,
@@ -6313,7 +6313,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 86,
-"lever:bumbleinc": 85,
+"lever:bumbleinc": 86,
 "lever:commonlit": 14,
 "lever:gravie": 90,
 "lever:zushealth": 70,
@@ -6401,26 +6401,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798637546,
+"last_digest": 1798642819,
 "last_run": {
-"boards": 4973,
-"duration_s": 442.8,
+"boards": 4785,
+"duration_s": 482.7,
 "errors": {
-"0": 29,
+"0": 32,
 "404": 2,
-"429": 1054
+"429": 886
 },
 "excluded_citizen_only": 0,
-"failed": 1085,
+"failed": 920,
 "immediate": 0,
-"interns": 7275,
-"jobs": 181381,
+"interns": 7220,
+"jobs": 181583,
 "new_alerts": 0,
-"ok": 3888,
-"ran_at": "2026-12-30 09:52 ET",
-"throttled": 1083,
+"ok": 3865,
+"ran_at": "2026-12-30 10:00 ET",
+"throttled": 918,
 "top_boards": 404,
-"top_ok": 373,
+"top_ok": 371,
 "tracked_intern_postings": 38326
 },
 "sigs": {
@@ -8190,7 +8190,6 @@
 "cityofnewyork|it": 1797529266,
 "civil and environmental consultants|architecture landscape": 1796149863,
 "civil and environmental consultants|civil engineering": 1796228343,
-"civil and environmental consultants|ecologist": 1796050557,
 "civil and environmental consultants|engineering geotechnical": 1796149863,
 "civil and environmental consultants|engineering transportation": 1796693761,
 "civil and environmental consultants|environmental": 1796230471,
@@ -8209,7 +8208,6 @@
 "clarios|excellence operations": 1797457152,
 "clarios|florence oe quality sc": 1797344556,
 "clarios|metalurgia": 1796260971,
-"clarios|services tech": 1796050557,
 "clario|engineer software": 1797495185,
 "clarity innovations|engineer re vr": 1797359551,
 "clarityinnovates|engineer re vr": 1797454410,
@@ -10127,7 +10125,6 @@
 "intel|mexico new recruiting undergrad wpm": 1797872912,
 "intera|data environmental management science technology": 1798056488,
 "intercontinental exchange|agentic ai data program science": 1796657007,
-"intercontinental exchange|engineering program software": 1796050363,
 "intercontinental exchange|management product program": 1796246746,
 "interdigital|6g d ph ran research": 1796663676,
 "interdigital|researcher wifi wireless": 1797450827,
@@ -10545,7 +10542,6 @@
 "kroger|pharmacy pharmcst": 1798045106,
 "kroll bond rating agency|modeling ny quantitative": 1796742324,
 "kroll bond rating agency|modeling quantitative": 1796745706,
-"kroll|acquisitions junior mergers": 1796050557,
 "kroll|acquisitions mergers": 1796142977,
 "kroll|go market to": 1797200178,
 "kroll|opinions transaction": 1796693761,
@@ -10690,7 +10686,6 @@
 "lewis resource management|it": 1797614773,
 "lexington medical|engineering manufacturing": 1796924123,
 "lexington medical|engineering mechanical": 1796941036,
-"lexisnexis risk solutions|insurance management product": 1796050557,
 "lg energy solution vertech|analyst bess": 1798213150,
 "lg energy solution vertech|analyst product": 1798213150,
 "lg energy solution vertech|data quality": 1798213150,
@@ -14919,5 +14914,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2670
+"sweep_n": 2671
 }

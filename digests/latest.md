@@ -1,8 +1,11 @@
-# Internship digest — Wed Dec 30, 08:32 AM ET
+# Internship digest — Wed Dec 30, 10:00 AM ET
 
-**0 new** since the last digest · 38 more from the past 12h still worth applying to.
+**1 new** since the last digest · 27 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 1 · Prestigious / high-signal (B to C) — 1 new
+
+- **Oscar Health** — [Pharmacy Intern](https://oscarhealth.com/careers/jobs?gh_jid=8521556)  
+  New York, New York, United States · posted 2026-12-30 09:40 ET · B · General
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -11,8 +14,6 @@ _No new postings since the last digest._
 
 - **Micron Technology** — [Intern - Supply Management Analyst](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Intern---Supply-Management-Analyst_JR116339)  
   Manassas, VA -  Fab 6 · posted 2026-12-29 23:33 ET (first seen) · C+ · General · 📍DC · ❔ eligibility unverified
-- **Micron Technology** — [Intern - Supply Management Analyst](https://micron.wd1.myworkdayjobs.com/external/job/Manassas-VA----Fab-6/Intern---Supply-Management-Analyst_JR116339?utm_source=zapply)  
-  Manassas, VA -  Fab 6 · posted 2026-12-29 21:02 ET (first seen) · C+ · General · 📍DC · ❔ eligibility unverified
 - **State Street** — [AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)](https://statestreet.wd1.myworkdayjobs.com/global/job/Austin-Texas/AI-Security---Cybersecurity--Technology-Intern---Full-time-Internship--Jan--June-2027-_R-801284)  
   3 Locations · posted 2026-12-29 23:40 ET (first seen) · C+ · AI/ML
 - **Xcel Energy** — [Control Room Operator B Apprentice - Maddox Station - Hobbs, NM](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Hobbs-NM-88241/Control-Room-Operator-A-or-B---Maddox-Station---Hobbs--NM_JR117156-1)  
@@ -32,19 +33,8 @@ _No new postings since the last digest._
 - **Rolls-Royce** — [Intern, Lifecycle Engineering](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Intern--Lifecycle-Engineering_JR6165493)  
   Seletar (SG-SE) · posted 2026-12-29 22:16 ET (first seen) · C · Other Eng
 
-### Group 0 · Reach (A+ to B+)
-
-- **NVIDIA** — [Developer Relations Manager Intern, CSP Team – Summer 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048)  
-  US, CA, Santa Clara · posted 2026-12-29 20:44 ET (first seen) · A · SWE
-- **NVIDIA** — [SOC Design Team Methodology Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Taiwan-Hsinchu/SOC-Design-Team-Methodology-Intern---2027_JR2032224)  
-  2 Locations · posted 2026-12-29 20:44 ET (first seen) · A · Hardware/Chips
-- **NVIDIA** — [ASIC Verification Intern - 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/Taiwan-Taipei/ASIC-Verification-Intern---2027_JR2032226-1)  
-  2 Locations · posted 2026-12-29 20:44 ET (first seen) · A · Hardware/Chips
-
 ### Group 2 · C- tier (consulting, defense subs, IT services)
 
-- **Parsons** — [Co-op Trainee (Civil Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/search/job/SA---Riyadh-Qiddiya/Co-op-Trainee--Civil-Engineering---Saudi-National-_R190010)  
-  location n/a · posted 2026-12-29 20:41 ET (first seen) · C- · Other Eng
 - **Parsons** — [Co-op Trainee (Civil Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh-Qiddiya/Co-op-Trainee--Civil-Engineering---Saudi-National-_R190010)  
   location n/a · posted 2026-12-29 23:00 ET (first seen) · C- · Other Eng · ❔ eligibility unverified
 
@@ -78,23 +68,11 @@ _No new postings since the last digest._
   Thành phố Hồ Chí Minh, Hồ Chí Minh, VN · posted 2026-12-30 01:14 ET · AI/ML
 - **FedEx Freight** — [Driver Apprentice-City](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFKCYKansas-City/Driver-Apprentice-City_RC7147)  
   FXF-US/USA/FXFKCY/Kansas City · posted 2026-12-30 01:06 ET (first seen) · Embedded/Firmware
-- **Robert Bosch Venture Capital** — [Internship in International Mobility - Digitalization & Analytics](https://jobs.smartrecruiters.com/BoschGroup/744000169352509)  
-  Bayan Lepas, Pulau Pinang, MY · posted 2026-12-29 21:55 ET · SWE
-- **Lilac Solutions** — [Process Engineer Intern – Separation Technologies, Summer 2027](https://ats.rippling.com/lilac-solutions/jobs/8d7d7543-274b-4530-b437-3c1412642cf7)  
-  Berkeley, CA · posted 2026-12-29 21:43 ET (first seen) · Hardware/Chips · ❔ eligibility unverified
-- **Lilac Solutions** — [Chemistry & Process Technology Intern, Summer 2027](https://ats.rippling.com/lilac-solutions/jobs/de46d47a-4ffc-4e04-bf38-1fe5317173a3)  
-  Berkeley, CA · posted 2026-12-29 21:24 ET (first seen) · SWE · ❔ eligibility unverified
-- **TSC** — [Computer Engineer Intern](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2)  
-  Plymouth, MA · posted 2026-12-28 19:00 ET · EE/ECE · ❔ eligibility unverified
 - **City of Oklahoma City** — [Intern (Part-Time/Year-Round) - City](https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4560)  
   Oklahoma  City, OK, United States · posted 2026-12-30 · General
-- **Diamond Foundry** — [Summer R&D Intern](https://jobs.lever.co/diamondfoundry/f8007144-e63d-4bea-8936-85af8a1697ff)  
-  Bay Area, California · posted 2026-12-28 15:53 ET · Other Eng
 
 ### Group 4 · Big-name non-tech companies with software teams
 
 - **Mondelez International** — [Production Planning Intern](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Binh-Duong-Vietnam/Production-Planning-Intern_R-185476)  
   2 Locations · posted 2026-12-30 02:47 ET (first seen) · G4 · General
-- **JLL** — [HVAC Technician Summer 2027 Internship - Spartanburg, SC](https://jll.wd1.myworkdayjobs.com/jllcareers/job/Spartanburg-SC/HVAC-Technician-Summer-2027-Internship---Spartanburg--SC_REQ557278?utm_source=zapply)  
-  Spartanburg, SC · posted 2026-12-29 21:02 ET (first seen) · G4 · Other Eng · ❔ eligibility unverified
 
