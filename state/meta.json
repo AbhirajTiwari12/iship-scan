@@ -6019,7 +6019,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 400,
 "ashby:context": 91,
 "ashby:corvus-robotics": 51,
-"ashby:cursor": 427,
+"ashby:cursor": 429,
 "ashby:dittoai": 52,
 "ashby:icon": 27,
 "ashby:lendable": 90,
@@ -6401,25 +6401,25 @@
 "fails_v": 2,
 "last_digest": 1798590617,
 "last_run": {
-"boards": 863,
-"duration_s": 185.2,
+"boards": 4977,
+"duration_s": 547.5,
 "errors": {
-"0": 53,
+"0": 40,
 "404": 1,
-"429": 268
+"429": 1082
 },
 "excluded_citizen_only": 0,
-"failed": 322,
+"failed": 1123,
 "immediate": 0,
-"interns": 2800,
-"jobs": 54520,
+"interns": 7256,
+"jobs": 179410,
 "new_alerts": 1,
-"ok": 541,
-"ran_at": "2026-12-29 21:36 ET",
-"throttled": 321,
+"ok": 3854,
+"ran_at": "2026-12-29 21:43 ET",
+"throttled": 1122,
 "top_boards": 404,
-"top_ok": 360,
-"tracked_intern_postings": 38203
+"top_ok": 366,
+"tracked_intern_postings": 38212
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10746,6 +10746,7 @@
 "light and wonder|engineering software": 1796156081,
 "lightmatter|development laser": 1796848284,
 "lilac solutions|chemistry process technology": 1798597484,
+"lilac solutions|engineer process separation technologies": 1798598586,
 "lilly|program student": 1797435660,
 "linde|ai digital": 1798301102,
 "linde|artificial generative intelligence learning machine": 1798222517,
@@ -14985,5 +14986,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2621
+"sweep_n": 2622
 }
