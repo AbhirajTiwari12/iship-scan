@@ -6364,7 +6364,7 @@
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 52,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 53,
 "workday:mastercard|wd1|Public_Posting_Site": 9,
 "workday:medtronic|wd1|MedtronicCareers": 6,
 "workday:mgmresorts|wd5|MGMCareers": 7,
@@ -6403,25 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798632440,
 "last_run": {
-"boards": 4979,
-"duration_s": 585.2,
+"boards": 4969,
+"duration_s": 597.8,
 "errors": {
-"0": 50,
-"404": 3,
-"429": 1099
+"0": 25,
+"429": 1088
 },
 "excluded_citizen_only": 0,
-"failed": 1152,
+"failed": 1113,
 "immediate": 0,
-"interns": 7010,
-"jobs": 177358,
+"interns": 7159,
+"jobs": 179604,
 "new_alerts": 0,
-"ok": 3827,
-"ran_at": "2026-12-30 07:50 ET",
-"throttled": 1149,
+"ok": 3856,
+"ran_at": "2026-12-30 08:22 ET",
+"throttled": 1113,
 "top_boards": 403,
-"top_ok": 362,
-"tracked_intern_postings": 38313
+"top_ok": 377,
+"tracked_intern_postings": 38317
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9514,7 +9513,6 @@
 "genworth|engineering software": 1796143742,
 "geoprobe systems|development software": 1796771039,
 "georgetown university|graduate programs special": 1797267850,
-"geosyntec consultants|civil engineer environmental": 1796044785,
 "geosyntec consultants|engineering geotechnical": 1796693761,
 "geosyntec consultants|resources water": 1796161077,
 "geronimo power|analysis meteorology performance": 1798414630,
@@ -10584,7 +10582,6 @@
 "l3harris technologies|engineering software": 1798590998,
 "l3harris|design engineer tool": 1797400163,
 "l3harris|engineer systems": 1796122194,
-"labcorp|acquisitions integration mergers": 1796043588,
 "labcorp|affairs medical oncology": 1796950251,
 "labcorp|analyst business it": 1797554595,
 "labcorp|analytics data management risk science tax treasury": 1796944281,
@@ -14687,7 +14684,6 @@
 "watts water|engineering": 1796319553,
 "watts water|gps student worker": 1796147598,
 "wavestone1|ai data level undergraduate": 1798136142,
-"wavestone|3 6 consultant cybersecurity from months to": 1796044785,
 "wavestone|6 consultant cybersecurity months": 1797503404,
 "wavestone|ai data level undergraduate": 1798052829,
 "wavestone|artificial consulting cybersecurity intelligence luxembourg wavestone": 1796899932,
@@ -14967,5 +14963,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2662
+"sweep_n": 2664
 }
