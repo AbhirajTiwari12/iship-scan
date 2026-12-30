@@ -6021,7 +6021,7 @@
 "ashby:context": 91,
 "ashby:corvus-robotics": 51,
 "ashby:cursor": 431,
-"ashby:dittoai": 55,
+"ashby:dittoai": 56,
 "ashby:icon": 31,
 "ashby:lendable": 94,
 "ashby:limble": 112,
@@ -6048,7 +6048,7 @@
 "greenhouse:qgenda": 89,
 "greenhouse:shein": 118,
 "greenhouse:speechmatics": 60,
-"greenhouse:tribalscale": 9,
+"greenhouse:tribalscale": 10,
 "greenhouse:udemy": 419,
 "greenhouse:xai": 431,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6403,24 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798653703,
 "last_run": {
-"boards": 859,
-"duration_s": 206.7,
+"boards": 4976,
+"duration_s": 587.4,
 "errors": {
-"0": 132,
-"429": 181
+"0": 39,
+"404": 2,
+"429": 1067
 },
 "excluded_citizen_only": 0,
-"failed": 313,
+"failed": 1108,
 "immediate": 0,
-"interns": 2795,
-"jobs": 54283,
-"new_alerts": 2,
-"ok": 546,
-"ran_at": "2026-12-30 13:48 ET",
-"throttled": 313,
+"interns": 7250,
+"jobs": 179321,
+"new_alerts": 1,
+"ok": 3868,
+"ran_at": "2026-12-30 13:52 ET",
+"throttled": 1106,
 "top_boards": 403,
-"top_ok": 381,
-"tracked_intern_postings": 38493
+"top_ok": 367,
+"tracked_intern_postings": 38500
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11406,6 +11407,7 @@
 "moog|engineering industrial manufacturing": 1797486168,
 "moog|engineering internships undergraduate wolverhampton": 1797359551,
 "moog|engineering manufacturing": 1796142977,
+"moog|engineering mechanical": 1798656735,
 "moog|engineering product": 1797634127,
 "moog|engineering project": 1796331405,
 "moog|engineering quality": 1796507293,
@@ -14846,5 +14848,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2685
+"sweep_n": 2686
 }
