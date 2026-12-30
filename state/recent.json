@@ -55592,5 +55592,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:ayjobs.com/Careers/job/Spartanburg-South-Carolina/Manufacturing-Engineering-Co-op_JR102426",
 "_ts": 1798669505
+},
+{
+"role_title": "Internship - R&D Software Development (Hybrid, Boston)",
+"company": "Haemonetics",
+"posted_at": "2026-12-30",
+"link": "https://haemonetics.wd5.myworkdayjobs.com/hae/job/Boston-MA/Internship---R-D-Software-Development--Hybrid--Boston-_R11359",
+"detected_at": "2026-12-30 17:33 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Boston, MA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:4f2b2a18-ac1e-43f8-a84c-17d7bbf0b5cc",
+"_ts": 1798670029
 }
 ]
