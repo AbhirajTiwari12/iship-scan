@@ -6401,25 +6401,25 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798664780,
+"last_digest": 1798669842,
 "last_run": {
-"boards": 4784,
-"duration_s": 333.8,
+"boards": 865,
+"duration_s": 183.7,
 "errors": {
-"0": 44,
-"429": 910
+"0": 61,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 954,
+"failed": 333,
 "immediate": 0,
-"interns": 7268,
-"jobs": 179104,
-"new_alerts": 4,
-"ok": 3830,
-"ran_at": "2026-12-30 17:25 ET",
-"throttled": 954,
+"interns": 2932,
+"jobs": 54380,
+"new_alerts": 0,
+"ok": 532,
+"ran_at": "2026-12-30 17:30 ET",
+"throttled": 333,
 "top_boards": 404,
-"top_ok": 359,
+"top_ok": 351,
 "tracked_intern_postings": 38609
 },
 "sigs": {
