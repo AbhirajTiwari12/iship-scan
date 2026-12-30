@@ -6021,7 +6021,7 @@
 "ashby:corvus-robotics": 51,
 "ashby:cursor": 431,
 "ashby:dittoai": 52,
-"ashby:icon": 28,
+"ashby:icon": 29,
 "ashby:lendable": 90,
 "ashby:limble": 112,
 "ashby:oligo": 55,
@@ -6032,7 +6032,7 @@
 "greenhouse:adelphirealworld": 39,
 "greenhouse:amca": 97,
 "greenhouse:apolloio": 116,
-"greenhouse:auctane": 109,
+"greenhouse:auctane": 110,
 "greenhouse:breezecash": 48,
 "greenhouse:coursera": 98,
 "greenhouse:cribl": 101,
@@ -6047,7 +6047,7 @@
 "greenhouse:qgenda": 89,
 "greenhouse:shein": 114,
 "greenhouse:speechmatics": 60,
-"greenhouse:tribalscale": 5,
+"greenhouse:tribalscale": 6,
 "greenhouse:udemy": 419,
 "greenhouse:xai": 419,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6403,23 +6403,23 @@
 "last_digest": 1798599697,
 "last_run": {
 "boards": 860,
-"duration_s": 193.2,
+"duration_s": 201.2,
 "errors": {
-"0": 52,
-"429": 273
+"0": 48,
+"429": 275
 },
 "excluded_citizen_only": 0,
-"failed": 325,
-"immediate": 0,
-"interns": 2792,
-"jobs": 54327,
-"new_alerts": 0,
-"ok": 535,
-"ran_at": "2026-12-30 02:10 ET",
-"throttled": 325,
+"failed": 323,
+"immediate": 1,
+"interns": 2773,
+"jobs": 54585,
+"new_alerts": 1,
+"ok": 537,
+"ran_at": "2026-12-30 02:19 ET",
+"throttled": 323,
 "top_boards": 403,
-"top_ok": 355,
-"tracked_intern_postings": 38267
+"top_ok": 359,
+"tracked_intern_postings": 38268
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9210,7 +9210,7 @@
 "gd information technology|enterprise gdit it program": 1796305108,
 "gd ots|design support technical tool": 1797454410,
 "gd ots|engineer qa support technical": 1797454410,
-"gdit|administrator boundary enclave jmsc p": 1796258097,
+"gdit|administrator boundary enclave jmsc p": 1798615178,
 "gdit|ai angencies defense ml": 1796943156,
 "gdit|analytics associate data gdit program": 1797883832,
 "gdit|artificial associate intelligence learning machine": 1797074373,
@@ -11389,11 +11389,9 @@
 "mitek|engineering software structure": 1798406381,
 "mitre|analytics data economic research": 1796075264,
 "mitre|communications engineering": 1798048080,
-"mitre|cyber engineer operations": 1796022707,
 "mitre|electronics embedded prototype security": 1796064866,
 "mitre|engineer sensors underwater": 1797890283,
 "mitre|engineer systems": 1796255536,
-"mitre|futures tech": 1796022707,
 "mitsubishi electric research laboratories|3d detection object recognition": 1798299297,
 "mitsubishi electric research laboratories|3d dynamic reconstruction scenes": 1798299297,
 "mitsubishi electric research laboratories|action language manipulation policies real robotic vision world": 1798299297,
@@ -14985,5 +14983,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2638
+"sweep_n": 2639
 }
