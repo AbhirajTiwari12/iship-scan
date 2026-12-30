@@ -6012,7 +6012,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 23,
+"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 24,
 "ashby:ai-bio": 45,
 "ashby:apiphany": 34,
 "ashby:bridger": 51,
@@ -6026,12 +6026,12 @@
 "ashby:limble": 112,
 "ashby:oligo": 55,
 "ashby:parabola-io": 87,
-"ashby:the-robotics-company": 109,
+"ashby:the-robotics-company": 110,
 "greenhouse:60decibelsinc": 60,
 "greenhouse:abnormalsecurity": 104,
 "greenhouse:adelphirealworld": 36,
 "greenhouse:amca": 94,
-"greenhouse:apolloio": 112,
+"greenhouse:apolloio": 113,
 "greenhouse:auctane": 108,
 "greenhouse:breezecash": 44,
 "greenhouse:coursera": 98,
@@ -6401,24 +6401,25 @@
 "fails_v": 2,
 "last_digest": 1798590617,
 "last_run": {
-"boards": 862,
-"duration_s": 212.3,
+"boards": 4979,
+"duration_s": 494.0,
 "errors": {
-"0": 56,
-"429": 275
+"0": 54,
+"404": 3,
+"429": 1104
 },
-"excluded_citizen_only": 0,
-"failed": 331,
-"immediate": 1,
-"interns": 2758,
-"jobs": 54275,
-"new_alerts": 4,
-"ok": 531,
-"ran_at": "2026-12-29 20:05 ET",
-"throttled": 331,
+"excluded_citizen_only": 2,
+"failed": 1161,
+"immediate": 0,
+"interns": 6952,
+"jobs": 177772,
+"new_alerts": 0,
+"ok": 3818,
+"ran_at": "2026-12-29 20:19 ET",
+"throttled": 1158,
 "top_boards": 404,
-"top_ok": 353,
-"tracked_intern_postings": 38186
+"top_ok": 354,
+"tracked_intern_postings": 38190
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14335,6 +14336,8 @@
 "trustage|compliance hybrid information madison technology wi": 1796086198,
 "truveta|ai generative learning llms machine phd": 1797031911,
 "truveta|ai generative llms ml phd": 1797020433,
+"tsc|computer engineering": 1798593543,
+"tsc|engineering hardware": 1798593543,
 "tsys|3 cyber security": 1796867566,
 "tsys|cyber security": 1796867566,
 "ttm technologies|account management": 1797964686,
@@ -14981,5 +14984,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2615
+"sweep_n": 2616
 }
