@@ -6039,7 +6039,7 @@
 "greenhouse:defenseunicorns": 48,
 "greenhouse:drivewealth": 82,
 "greenhouse:goldenpetbrands": 25,
-"greenhouse:hankooktireamericacorp": 106,
+"greenhouse:hankooktireamericacorp": 107,
 "greenhouse:interwellhealth": 47,
 "greenhouse:layerzerolabs": 52,
 "greenhouse:lucidbots": 86,
@@ -6402,24 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798599697,
 "last_run": {
-"boards": 861,
-"duration_s": 196.0,
+"boards": 4976,
+"duration_s": 520.0,
 "errors": {
-"0": 37,
-"429": 271
+"0": 47,
+"404": 1,
+"429": 1107
 },
 "excluded_citizen_only": 0,
-"failed": 308,
+"failed": 1155,
 "immediate": 0,
-"interns": 2959,
-"jobs": 55121,
+"interns": 7035,
+"jobs": 178404,
 "new_alerts": 1,
-"ok": 553,
-"ran_at": "2026-12-30 06:15 ET",
-"throttled": 308,
+"ok": 3821,
+"ran_at": "2026-12-30 06:22 ET",
+"throttled": 1154,
 "top_boards": 404,
-"top_ok": 361,
-"tracked_intern_postings": 38301
+"top_ok": 357,
+"tracked_intern_postings": 38302
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6699,7 +6700,7 @@
 "aircapture|management program technical": 1797883832,
 "aires|application it support": 1796202102,
 "airgas|process weld": 1796058959,
-"aj bell|apprenticeship degree development software": 1796312640,
+"aj bell|apprenticeship degree development software": 1798629720,
 "akamai technologies|management product": 1797361687,
 "akuna capital|quantitative research": 1797066568,
 "albany|automation controls": 1797529266,
@@ -14970,5 +14971,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2655
+"sweep_n": 2656
 }
