@@ -6046,7 +6046,7 @@
 "greenhouse:omnicomhealth": 35,
 "greenhouse:qgenda": 84,
 "greenhouse:shein": 114,
-"greenhouse:speechmatics": 59,
+"greenhouse:speechmatics": 60,
 "greenhouse:udemy": 405,
 "greenhouse:xai": 419,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6401,23 +6401,24 @@
 "fails_v": 2,
 "last_digest": 1798583732,
 "last_run": {
-"boards": 860,
-"duration_s": 203.4,
+"boards": 4974,
+"duration_s": 515.9,
 "errors": {
-"0": 63,
-"429": 271
+"0": 60,
+"404": 1,
+"429": 1130
 },
 "excluded_citizen_only": 0,
-"failed": 334,
-"immediate": 2,
-"interns": 2716,
-"jobs": 54086,
-"new_alerts": 2,
-"ok": 526,
-"ran_at": "2026-12-29 18:45 ET",
-"throttled": 334,
+"failed": 1191,
+"immediate": 0,
+"interns": 6910,
+"jobs": 177100,
+"new_alerts": 0,
+"ok": 3783,
+"ran_at": "2026-12-29 18:52 ET",
+"throttled": 1190,
 "top_boards": 403,
-"top_ok": 351,
+"top_ok": 341,
 "tracked_intern_postings": 38148
 },
 "sigs": {
@@ -14971,5 +14972,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2609
+"sweep_n": 2610
 }
