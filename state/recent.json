@@ -58708,5 +58708,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:0034d776-21f8-457a-bedd-c4211057db10",
 "_ts": 1798592757
+},
+{
+"role_title": "Developer Relations Manager Intern, CSP Team – Summer 2027",
+"company": "NVIDIA",
+"posted_at": "2026-12-29 20:27 ET (first seen)",
+"link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048",
+"detected_at": "2026-12-29 20:27 ET",
+"priority": "IMMEDIATE",
+"group": 0,
+"tier": "A",
+"category": "SWE",
+"location": "US, CA, Santa Clara",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 106,
+"source": "workday",
+"id": "wd:nvidia:NVIDIAExternalCareerSite:JR2032048",
+"_ts": 1798594066
 }
 ]
