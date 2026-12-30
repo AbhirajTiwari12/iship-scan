@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Software Product Manager (Summer 2027)",
-"company": "Trimble",
-"posted_at": "2026-12-16 14:30 ET (first seen)",
-"link": "https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286",
-"detected_at": "2026-12-16 14:30 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "SWE",
-"location": "US - CO, Westminster",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 89,
-"source": "workday",
-"id": "wd:trimble:TrimbleCareers:R58286",
-"_ts": 1797449430
-},
-{
-"role_title": "Front Desk University Internship",
-"company": "Marriott International",
-"posted_at": "2026-12-16",
-"link": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26163652",
-"detected_at": "2026-12-16 14:30 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Seattle, WA, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "oracle",
-"id": "or:ejwl:CX:26163652",
-"_ts": 1797449430
-},
-{
 "role_title": "Robotics Intern",
 "company": "Meta",
 "posted_at": "2026-12-16 14:08 ET",
@@ -57245,5 +57207,24 @@
 "source": "workday",
 "id": "wd:parklandhospital:Parkland_Careers:991454",
 "_ts": 1798658554
+},
+{
+"role_title": "Student Engineering Intern - Mechanical",
+"company": "RE/SPEC Inc.",
+"posted_at": "2026-12-30 14:31 ET (first seen)",
+"link": "https://jobs.smartrecruiters.com/RESPECInc/744000169430719?utm_source=zapply",
+"detected_at": "2026-12-30 14:31 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "Juneau, AK",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "feed:zapply",
+"id": "fd:zapply:https://jobs.smartrecruiters.com/RESPECInc/744000169430719",
+"_ts": 1798659111
 }
 ]

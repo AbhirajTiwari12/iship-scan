@@ -6017,14 +6017,14 @@
 "ashby:ai-bio": 49,
 "ashby:apiphany": 38,
 "ashby:bridger": 56,
-"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 406,
-"ashby:context": 93,
+"ashby:c898d712-c4ab-4157-954a-5df226a781e2": 407,
+"ashby:context": 94,
 "ashby:corvus-robotics": 51,
 "ashby:cursor": 431,
 "ashby:dittoai": 56,
 "ashby:icon": 31,
 "ashby:lendable": 94,
-"ashby:limble": 114,
+"ashby:limble": 115,
 "ashby:oligo": 59,
 "ashby:parabola-io": 92,
 "ashby:the-robotics-company": 113,
@@ -6401,27 +6401,27 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798653703,
+"last_digest": 1798659111,
 "last_run": {
-"boards": 4982,
-"duration_s": 536.1,
+"boards": 4791,
+"duration_s": 390.6,
 "errors": {
-"0": 57,
+"0": 22,
 "404": 3,
-"429": 1109
+"429": 837
 },
 "excluded_citizen_only": 0,
-"failed": 1169,
+"failed": 862,
 "immediate": 0,
-"interns": 7008,
-"jobs": 177165,
+"interns": 7551,
+"jobs": 182130,
 "new_alerts": 1,
-"ok": 3813,
-"ran_at": "2026-12-30 14:22 ET",
-"throttled": 1166,
+"ok": 3929,
+"ran_at": "2026-12-30 14:31 ET",
+"throttled": 859,
 "top_boards": 403,
-"top_ok": 348,
-"tracked_intern_postings": 38528
+"top_ok": 393,
+"tracked_intern_postings": 38529
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10212,7 +10212,6 @@
 "jabil|control coordinator document": 1796916180,
 "jabil|control document": 1796847401,
 "jabil|design mold": 1796318833,
-"jabil|ehs": 1796066689,
 "jabil|electronics engineer power software": 1796331405,
 "jabil|engineer manufacturing": 1796165568,
 "jabil|engineering": 1797506337,
@@ -12502,6 +12501,7 @@
 "re build manufacturing|engineering mechanical": 1796166684,
 "re build manufacturing|fabrication high school welding": 1797364676,
 "re spec|engineering geology student": 1797016941,
+"re spec|engineering mechanical student": 1798659111,
 "realityworks|design industrial": 1798050263,
 "rebuildmanufacturing|design engineer harness wire": 1797130887,
 "red bull|analysis rbii team": 1797459392,
@@ -14000,7 +14000,6 @@
 "texas instruments|engineering magnetics systems": 1797485374,
 "texas instruments|engineering mems systems": 1796237605,
 "texas instruments|engineering phd test": 1796068858,
-"texas instruments|engineering product test": 1796067034,
 "texas rangers|photography": 1798050263,
 "textron|1 electrical engineer": 1796693761,
 "textron|1 engineer software": 1796661254,
@@ -14250,7 +14249,6 @@
 "ulteig|management product": 1797453227,
 "umb bank|data management product": 1797049694,
 "umbexternal|data management product": 1796963518,
-"umb|analytics reporting risk": 1796066689,
 "umb|corporate trust": 1796332126,
 "umb|data management product": 1797266831,
 "unanet|ai builder": 1797758431,
@@ -14839,5 +14837,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2688
+"sweep_n": 2689
 }
