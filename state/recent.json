@@ -58309,5 +58309,24 @@
 "source": "workday",
 "id": "wd:rollsroyce:Intern_Graduate:JR6165496",
 "_ts": 1798603001
+},
+{
+"role_title": "Co-op Trainee (Civil Engineering) (Saudi National)",
+"company": "Parsons",
+"posted_at": "2026-12-29 23:00 ET (first seen)",
+"link": "https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh-Qiddiya/Co-op-Trainee--Civil-Engineering---Saudi-National-_R190010",
+"detected_at": "2026-12-29 23:00 ET",
+"priority": "DIGEST",
+"group": 2,
+"tier": "C-",
+"category": "Other Eng",
+"location": "",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 50,
+"source": "workday",
+"id": "wd:parsons:Search:SA - Riyadh, Qiddiya",
+"_ts": 1798603211
 }
 ]
