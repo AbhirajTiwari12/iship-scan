@@ -6014,7 +6014,7 @@
 },
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 27,
-"ashby:ai-bio": 46,
+"ashby:ai-bio": 47,
 "ashby:apiphany": 38,
 "ashby:bridger": 56,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 400,
@@ -6043,7 +6043,7 @@
 "greenhouse:hankooktireamericacorp": 110,
 "greenhouse:interwellhealth": 47,
 "greenhouse:layerzerolabs": 52,
-"greenhouse:lucidbots": 86,
+"greenhouse:lucidbots": 87,
 "greenhouse:omnicomhealth": 39,
 "greenhouse:qgenda": 89,
 "greenhouse:shein": 114,
@@ -6313,7 +6313,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 86,
-"lever:bumbleinc": 89,
+"lever:bumbleinc": 91,
 "lever:commonlit": 14,
 "lever:gravie": 90,
 "lever:zushealth": 70,
@@ -6403,22 +6403,22 @@
 "fails_v": 2,
 "last_digest": 1798642819,
 "last_run": {
-"boards": 860,
-"duration_s": 209.1,
+"boards": 4976,
+"duration_s": 555.2,
 "errors": {
-"0": 49,
-"404": 1,
-"429": 256
+"0": 37,
+"404": 3,
+"429": 1066
 },
 "excluded_citizen_only": 0,
-"failed": 306,
+"failed": 1106,
 "immediate": 0,
-"interns": 2893,
-"jobs": 55017,
-"new_alerts": 2,
-"ok": 554,
-"ran_at": "2026-12-30 10:14 ET",
-"throttled": 305,
+"interns": 7243,
+"jobs": 180211,
+"new_alerts": 0,
+"ok": 3870,
+"ran_at": "2026-12-30 10:21 ET",
+"throttled": 1103,
 "top_boards": 404,
 "top_ok": 367,
 "tracked_intern_postings": 38328
@@ -14909,5 +14909,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2671
+"sweep_n": 2672
 }
