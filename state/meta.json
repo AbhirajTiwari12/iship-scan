@@ -6401,26 +6401,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798642819,
+"last_digest": 1798648292,
 "last_run": {
-"boards": 4969,
-"duration_s": 595.6,
+"boards": 4778,
+"duration_s": 463.5,
 "errors": {
-"0": 24,
-"429": 1069
+"0": 56,
+"429": 885
 },
 "excluded_citizen_only": 0,
-"failed": 1093,
+"failed": 941,
 "immediate": 0,
-"interns": 7172,
-"jobs": 180465,
-"new_alerts": 2,
-"ok": 3876,
-"ran_at": "2026-12-30 11:21 ET",
-"throttled": 1093,
+"interns": 7222,
+"jobs": 179960,
+"new_alerts": 6,
+"ok": 3837,
+"ran_at": "2026-12-30 11:31 ET",
+"throttled": 941,
 "top_boards": 403,
-"top_ok": 375,
-"tracked_intern_postings": 38342
+"top_ok": 342,
+"tracked_intern_postings": 38357
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6575,6 +6575,7 @@
 "aecom|permitting planning selection site": 1796739396,
 "aecom|project support": 1797604301,
 "aegon asset management|aegon am assets aug full jan real time": 1798277786,
+"aeg|axs knowledge product": 1798648292,
 "aerospace|acquisition analysis decision graduate research space systems": 1796738622,
 "aerospace|acquisition analytics decision research undergraduate": 1796738622,
 "aerospace|analog circuit engineering grad power": 1796738622,
@@ -7305,6 +7306,7 @@
 "axcelis technologies|data scientist": 1796739936,
 "axcelis technologies|engineering introduction new npi product": 1796319553,
 "axos bank|design ux": 1797966776,
+"axs|axs knowledge product": 1798648292,
 "ayar labs|advanced design filter photonics": 1798285089,
 "ayar labs|analysis optical packaging statistical validation": 1798285089,
 "ayar labs|characterization laser modeling semiconductor": 1798285089,
@@ -7360,6 +7362,7 @@
 "bank iowa|it": 1797529266,
 "bank of china|adc cybersecurity information rsd": 1796184367,
 "bank of montreal|10 ai weeks": 1798444942,
+"bank of montreal|10 analyst controls governance weeks": 1798648292,
 "bank of montreal|10 analyst data regulatory weeks": 1798560757,
 "bank of montreal|10 analyst weeks": 1798444942,
 "bank of montreal|4 agent de gestion mois portefeuille stage t": 1798560757,
@@ -7846,7 +7849,6 @@
 "caci|digital processing signal": 1796319553,
 "caci|electrical engineering": 1796711390,
 "caci|embedded engineering software": 1796711390,
-"caci|engineering rf systems": 1796056146,
 "caci|engineering software": 1796651143,
 "caci|engineering systems": 1796654503,
 "cadence design systems|ai associate marketing transformation": 1796058959,
@@ -9573,6 +9575,7 @@
 "guidewell mutual|actuarial part time": 1797875177,
 "guidewell mutual|ai fellow solutions": 1796693761,
 "gusto|engineer software": 1796062643,
+"haemonetics|boston devops hybrid": 1798648292,
 "haier|ai crowds insights lab synthetic": 1796415094,
 "haleon|6 chemistry jan modeling months preformulation product start": 1797040666,
 "haleon|pharmaceutical school sciences vcu": 1797887329,
@@ -9603,6 +9606,7 @@
 "hatchcareers|automation controls engineering": 1797964686,
 "hatchcareers|desk it service technician": 1797964686,
 "hcsc|analyst careers downers early grove systems": 1797267850,
+"health management academy|helpdesk it": 1798648292,
 "healthcare|data science solventum": 1796693761,
 "healthcorps|education health teen": 1797454815,
 "hearst|audience team": 1797524582,
@@ -12789,6 +12793,7 @@
 "roche|definition multiple product teams": 1796266751,
 "roche|department development diseases donor early infectious molecular research screening within": 1797468753,
 "roche|development early lab molecular research": 1797442606,
+"roche|development early lab pathology research scientist": 1798648292,
 "roche|development engineer hardware mechanical systems": 1796292100,
 "roche|development engineer instrument systems": 1796320476,
 "roche|development engineer systems": 1797350851,
@@ -14873,5 +14878,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2676
+"sweep_n": 2677
 }

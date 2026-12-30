@@ -1,42 +1,65 @@
-# Internship digest — Wed Dec 30, 10:00 AM ET
+# Internship digest — Wed Dec 30, 11:31 AM ET
 
-**1 new** since the last digest · 27 more from the past 12h still worth applying to.
+**16 new** since the last digest · 22 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 1 new
+## Group 0 · Reach (A+ to B+) — 3 new
 
-- **Oscar Health** — [Pharmacy Intern](https://oscarhealth.com/careers/jobs?gh_jid=8521556)  
-  New York, New York, United States · posted 2026-12-30 09:40 ET · B · General
+- **NVIDIA** — [Software Engineering Intern, Agentic Log Analysis - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Software-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031744)  
+  2 Locations · posted 2026-12-30 11:01 ET (first seen) · A · SWE
+- **NVIDIA** — [Deep Learning Algorithms Engineer Intern, ACOT - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/Deep-Learning-Algorithms-Engineer-Intern--ACOT---2027_JR2031561)  
+  2 Locations · posted 2026-12-30 11:01 ET (first seen) · A · AI/ML
+- **NVIDIA** — [AI ML Engineering Intern, Agentic Log Analysis - 2027](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-ML-Engineering-Intern--Agentic-Log-Analysis---2027_JR2031746)  
+  2 Locations · posted 2026-12-30 11:01 ET (first seen) · A · AI/ML · ❔ eligibility unverified
+
+## Group 3 · Smaller / lesser-known companies — 10 new
+
+- **The Health Management Academy** — [Intern, IT Helpdesk](https://job-boards.greenhouse.io/thehealthmanagementacademy/jobs/5521809008)  
+  Arlington, VA · posted 2026-12-30 11:28 ET · SWE · 📍DC
+- **Bank of Montreal** — [Governance and Controls Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks](https://bmo.wd3.myworkdayjobs.com/Campus/job/Chicago-IL-USA/Governance-and-Controls-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260035185-1)  
+  Chicago, IL, USA · posted 2026-12-30 11:31 ET (first seen) · Embedded/Firmware
+- **Tranetechnologies** — [Controls Technician Apprentice](https://tranetechnologies.wd12.myworkdayjobs.com/trane_technologies_careers/job/Davenport-Iowa/Controls-Technician-Apprentice_JR-22055-1)  
+  Davenport, Iowa · posted 2026-12-30 10:31 ET (first seen) · Embedded/Firmware
+- **Green Bay Packaging** — [Data Analytics Intern](https://go.vansh.nyc/2d6)  
+  Green Bay, WI · posted 2026-12-30 10:07 ET · SWE
+- **PODS** — [IT Data Analytics & Application Integration Intern](https://go.vansh.nyc/2d7)  
+  Clearwater, FL · posted 2026-12-30 10:07 ET · SWE
+- **Haemonetics** — [Internship - DevOps (Hybrid, Boston)](https://haemonetics.wd5.myworkdayjobs.com/hae/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353)  
+  Boston, MA · posted 2026-12-30 · SWE · ❔ eligibility unverified
+- **AEG** — [Spring Intern, Product Knowledge (AXS)](https://job-boards.greenhouse.io/aegworldwide/jobs/8971827002)  
+  Los Angeles, CA · posted 2026-12-30 11:25 ET · General
+- **AXS** — [Spring Intern, Product Knowledge (AXS)](https://job-boards.greenhouse.io/axs/jobs/8971826002)  
+  Los Angeles, CA · posted 2026-12-30 11:25 ET · General
+- **Sargent & Lundy** — [Mechanical Engineering Intern - Nuclear (Summer 2027)](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Hato-Rey-PR/Mechanical-Engineering-Intern---Nuclear--Summer-2027-_JR-2026-27590)  
+  Hato Rey, PR · posted 2026-12-30 11:21 ET (first seen) · Other Eng
+- **WSP** — [Civil Engineering (Underground Transmission) Intern - Summer 2027](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/101926)  
+  New York, NY, United States · posted 2026-12-30 · Other Eng
+
+## Group 4 · Big-name non-tech companies with software teams — 3 new
+
+- **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-MI-CLINTON-TOWNSHIP-04660-WM-SUPERCENTER/Pharmacy-Pre-Grad-Intern---WM_R-2747926)  
+  (USA) MI CLINTON TOWNSHIP 04660 WM SUPERCENTER · posted 2026-12-30 11:21 ET (first seen) · G4 · General
+- **Genentech** — [2027 Summer Intern - Protein Sciences](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Protein-Sciences_202612-131289)  
+  South San Francisco · posted 2026-12-30 11:01 ET (first seen) · G4 · General
+- **Roche** — [2027 Summer Intern - Pathology Lab Research & Early Development Scientist](https://roche.wd3.myworkdayjobs.com/roche-ext/job/Tucson/XMLNAME-2027-Summer-Intern---Pathology-Lab-Research---Early-Development-Scientist_202612-131020)  
+  Tucson · posted 2026-12-30 11:31 ET (first seen) · G4 · Other Eng · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
+- **Oscar Health** — [Pharmacy Intern](https://oscarhealth.com/careers/jobs?gh_jid=8521556)  
+  New York, New York, United States · posted 2026-12-30 09:40 ET · B · General
 - **Micron Technology** — [Intern - Supply Management Analyst](https://micron.wd1.myworkdayjobs.com/External/job/Manassas-VA----Fab-6/Intern---Supply-Management-Analyst_JR116339)  
   Manassas, VA -  Fab 6 · posted 2026-12-29 23:33 ET (first seen) · C+ · General · 📍DC · ❔ eligibility unverified
 - **State Street** — [AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)](https://statestreet.wd1.myworkdayjobs.com/global/job/Austin-Texas/AI-Security---Cybersecurity--Technology-Intern---Full-time-Internship--Jan--June-2027-_R-801284)  
   3 Locations · posted 2026-12-29 23:40 ET (first seen) · C+ · AI/ML
 - **Xcel Energy** — [Control Room Operator B Apprentice - Maddox Station - Hobbs, NM](https://xcelenergy.wd1.myworkdayjobs.com/External/job/Hobbs-NM-88241/Control-Room-Operator-A-or-B---Maddox-Station---Hobbs--NM_JR117156-1)  
   Hobbs, NM, 88241 · posted 2026-12-29 23:40 ET (first seen) · C · Embedded/Firmware
-- **Rolls-Royce** — [Intern, Digital Manufacturing Technology](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Intern--Digital-Manufacturing-Technology_JR6165497)  
-  Seletar (SG-SE) · posted 2026-12-29 22:56 ET (first seen) · C · SWE
-- **GE Aerospace** — [FLIGHT DECK Intern](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/Subang/FLIGHT-DECK-Intern_R5042898-1)  
-  Subang · posted 2026-12-29 22:11 ET (first seen) · C · General
 - **GDIT** — [JMSC-P Boundary Enclave Administrator (INTERN)](https://gdit.wd5.myworkdayjobs.com/external_career_site/job/USA-HI-Schofield/JMSC-P-Boundary-Enclave-Administrator--INTERN-_RQ234581?utm_source=zapply)  
   USA HI Schofield · posted 2026-12-30 02:19 ET (first seen) · C · General · ❔ eligibility unverified
-- **Rolls-Royce** — [Intern, Customer Operations](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Intern--Customer-Operations_JR6165498)  
-  Seletar (SG-SE) · posted 2026-12-29 22:56 ET (first seen) · C · General · ❔ eligibility unverified
 - **AECOM** — [Engineering Intern III](https://jobs.smartrecruiters.com/AECOM2/744000169355199)  
   Honolulu, HI, US · posted 2026-12-29 23:55 ET · C · Other Eng
-- **Rolls-Royce** — [Intern, Materials Engineering](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Intern--Materials-Engineering_JR6165496)  
-  Seletar (SG-SE) · posted 2026-12-29 22:56 ET (first seen) · C · Other Eng
-- **Rolls-Royce** — [Intern, Lifecycle Engineering](https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Seletar-SG-SE/Intern--Lifecycle-Engineering_JR6165493)  
-  Seletar (SG-SE) · posted 2026-12-29 22:16 ET (first seen) · C · Other Eng
-
-### Group 2 · C- tier (consulting, defense subs, IT services)
-
-- **Parsons** — [Co-op Trainee (Civil Engineering) (Saudi National)](https://parsons.wd5.myworkdayjobs.com/Search/job/SA---Riyadh-Qiddiya/Co-op-Trainee--Civil-Engineering---Saudi-National-_R190010)  
-  location n/a · posted 2026-12-29 23:00 ET (first seen) · C- · Other Eng · ❔ eligibility unverified
 
 ### Group 3 · Smaller / lesser-known companies
 
