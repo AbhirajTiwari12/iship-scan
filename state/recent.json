@@ -57207,5 +57207,43 @@
 "source": "workday",
 "id": "wd:cat:CaterpillarCareers:R0000410656",
 "_ts": 1798656324
+},
+{
+"role_title": "Pharmacy Student Intern",
+"company": "Albertsons",
+"posted_at": "2026-12-30",
+"link": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807974",
+"detected_at": "2026-12-30 13:48 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Los Lunas, NM, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "oracle",
+"id": "or:eofd:CX_1001:807974",
+"_ts": 1798656525
+},
+{
+"role_title": "Pharmacy Graduate Intern",
+"company": "Albertsons",
+"posted_at": "2026-12-30",
+"link": "https://eofd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/807977",
+"detected_at": "2026-12-30 13:48 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "Brownwood, TX, United States | Albuquerque, NM, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "MS",
+"score": 41,
+"source": "oracle",
+"id": "or:eofd:CX_1001:807977",
+"_ts": 1798656525
 }
 ]
