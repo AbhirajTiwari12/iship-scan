@@ -5890,6 +5890,7 @@
 "workday:volarisgroup|wd3|AssetWorks": 1795995225,
 "workday:volarisgroup|wd3|BiblioCommons": 1795995225,
 "workday:volarisgroup|wd3|GoAssetWorks": 1795995225,
+"workday:volarisgroup|wd3|helmoperations": 1798630258,
 "workday:volarisgroup|wd3|volaris": 1795995225,
 "workday:vrtx|wd501|vertex_careers": 1795995225,
 "workday:vrtx|wd501|vertex_intern": 1795995225,
@@ -6039,7 +6040,7 @@
 "greenhouse:defenseunicorns": 48,
 "greenhouse:drivewealth": 82,
 "greenhouse:goldenpetbrands": 25,
-"greenhouse:hankooktireamericacorp": 107,
+"greenhouse:hankooktireamericacorp": 109,
 "greenhouse:interwellhealth": 47,
 "greenhouse:layerzerolabs": 52,
 "greenhouse:lucidbots": 86,
@@ -6403,24 +6404,24 @@
 "last_digest": 1798599697,
 "last_run": {
 "boards": 4976,
-"duration_s": 520.0,
+"duration_s": 522.3,
 "errors": {
-"0": 47,
+"0": 54,
 "404": 1,
-"429": 1107
+"429": 1063
 },
 "excluded_citizen_only": 0,
-"failed": 1155,
+"failed": 1118,
 "immediate": 0,
-"interns": 7035,
-"jobs": 178404,
-"new_alerts": 1,
-"ok": 3821,
-"ran_at": "2026-12-30 06:22 ET",
-"throttled": 1154,
+"interns": 7292,
+"jobs": 180714,
+"new_alerts": 0,
+"ok": 3858,
+"ran_at": "2026-12-30 06:49 ET",
+"throttled": 1117,
 "top_boards": 404,
-"top_ok": 357,
-"tracked_intern_postings": 38302
+"top_ok": 352,
+"tracked_intern_postings": 38306
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11006,7 +11007,6 @@
 "marriott|104 b club f residences w": 1796819699,
 "marriott|6 beverage focused food month university": 1797599699,
 "marriott|6 desk focused front full month time university": 1797976487,
-"marriott|aruba b carlton f ritz": 1796039241,
 "marriott|aruba beverage carlton food ritz": 1797101241,
 "marriott|aruba carlton engineering ritz": 1797614773,
 "marriott|b excelsior f gallia hotel": 1797417481,
@@ -14971,5 +14971,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2656
+"sweep_n": 2658
 }
