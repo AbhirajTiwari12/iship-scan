@@ -6402,23 +6402,23 @@
 "last_digest": 1798599697,
 "last_run": {
 "boards": 862,
-"duration_s": 177.0,
+"duration_s": 190.3,
 "errors": {
-"0": 58,
-"429": 264
+"0": 228,
+"429": 116
 },
 "excluded_citizen_only": 0,
-"failed": 322,
-"immediate": 1,
-"interns": 2766,
-"jobs": 54694,
-"new_alerts": 1,
-"ok": 540,
-"ran_at": "2026-12-29 22:16 ET",
-"throttled": 322,
+"failed": 344,
+"immediate": 0,
+"interns": 2656,
+"jobs": 52919,
+"new_alerts": 0,
+"ok": 518,
+"ran_at": "2026-12-29 22:19 ET",
+"throttled": 344,
 "top_boards": 403,
-"top_ok": 351,
-"tracked_intern_postings": 38215
+"top_ok": 360,
+"tracked_intern_postings": 38216
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
