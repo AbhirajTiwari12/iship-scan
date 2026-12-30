@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Field Services Intern",
-"company": "WSP",
-"posted_at": "2026-12-16",
-"link": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/TRCR_2026-25029",
-"detected_at": "2026-12-15 23:44 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Lancaster, PA, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 33,
-"source": "oracle",
-"id": "or:emit:CX_2001:TRCR_2026-25029",
-"_ts": 1797396271
-},
-{
 "role_title": "Driver Apprentice-Road",
 "company": "FedEx Freight",
 "posted_at": "2026-12-16 00:03 ET (first seen)",
@@ -58347,5 +58328,24 @@
 "source": "workday",
 "id": "wd:xcelenergy:External:JR117156",
 "_ts": 1798605607
+},
+{
+"role_title": "Engineering Intern III",
+"company": "AECOM",
+"posted_at": "2026-12-29 23:55 ET",
+"link": "https://jobs.smartrecruiters.com/AECOM2/744000169355199",
+"detected_at": "2026-12-29 23:58 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Honolulu, HI, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "smartrecruiters",
+"id": "sr:AECOM2:744000169355199",
+"_ts": 1798606682
 }
 ]
