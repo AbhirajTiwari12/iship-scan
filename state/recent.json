@@ -57568,5 +57568,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:837e82aa-937b-4c69-b939-eac8bf2ab8de",
 "_ts": 1798628587
+},
+{
+"role_title": "Engineering and Technical Services Planning Intern",
+"company": "DC Water",
+"posted_at": "2026-12-30 05:36 ET",
+"link": "https://go.vansh.nyc/2cZ",
+"detected_at": "2026-12-30 06:15 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Washington, DC",
+"dc_area": "DC",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 50,
+"source": "feed:vansh",
+"id": "fd:vansh:c123878f-f02e-41c3-ac2b-4ece704495c2",
+"_ts": 1798629334
 }
 ]
