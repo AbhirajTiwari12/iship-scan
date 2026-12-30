@@ -6403,25 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798637546,
 "last_run": {
-"boards": 4780,
-"duration_s": 411.2,
+"boards": 4969,
+"duration_s": 537.2,
 "errors": {
-"0": 59,
-"403": 1,
-"429": 906
+"0": 56,
+"429": 1103
 },
 "excluded_citizen_only": 0,
-"failed": 966,
+"failed": 1159,
 "immediate": 0,
-"interns": 7000,
-"jobs": 179032,
+"interns": 6967,
+"jobs": 179052,
 "new_alerts": 0,
-"ok": 3814,
-"ran_at": "2026-12-30 08:32 ET",
-"throttled": 965,
+"ok": 3810,
+"ran_at": "2026-12-30 08:51 ET",
+"throttled": 1159,
 "top_boards": 403,
-"top_ok": 340,
-"tracked_intern_postings": 38317
+"top_ok": 343,
+"tracked_intern_postings": 38319
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6972,7 +6971,6 @@
 "anduril|operational specialist support": 1797291452,
 "angi|ai data engineering": 1797379563,
 "angi|data engineering": 1797378502,
-"ankura consulting|advisory construction disputes university": 1796046505,
 "annapurna labs u s|annapurna cloud development engineer hardware labs mechanical thermal": 1797278357,
 "antares nuclear|directed energy": 1797021496,
 "antares nuclear|engineering ms nuclear phd": 1796345449,
@@ -9250,7 +9248,6 @@
 "ge healthcare|ame eid engineering": 1796843064,
 "ge healthcare|apprentice engineer mammography systems": 1797344556,
 "ge healthcare|de eid fulfillment operaciones soporte": 1797877387,
-"ge healthcare|devices engineering medical student systems worker": 1796046325,
 "ge healthcare|eid engineering": 1796843064,
 "ge healthcare|engineer software": 1797523847,
 "ge healthcare|engineer software testautomatisierung": 1797523847,
@@ -12585,7 +12582,6 @@
 "red bull|analysis rbii team": 1797459392,
 "red bull|analytics crm data": 1797456587,
 "red bull|category international": 1796407709,
-"red bull|commerce international q": 1796046505,
 "red bull|community manager": 1797252453,
 "red bull|control operations room": 1797456587,
 "red bull|data development process transactional": 1796203197,
@@ -12790,7 +12786,6 @@
 "robert bosch venture capital|governance it security so": 1796283754,
 "robert bosch venture capital|logistics technical writing": 1796647369,
 "robert bosch venture capital|marketing training": 1796380570,
-"robert bosch venture capital|painter": 1796046505,
 "robert bosch venture capital|sales technical": 1796121641,
 "robert bosch|agentic ai engineering platform software": 1798028366,
 "robinhood|affairs external": 1796112416,
@@ -14963,5 +14958,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2665
+"sweep_n": 2666
 }
