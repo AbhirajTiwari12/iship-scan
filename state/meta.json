@@ -6012,7 +6012,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 25,
+"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 26,
 "ashby:ai-bio": 45,
 "ashby:apiphany": 34,
 "ashby:bridger": 51,
@@ -6026,12 +6026,12 @@
 "ashby:limble": 112,
 "ashby:oligo": 55,
 "ashby:parabola-io": 87,
-"ashby:the-robotics-company": 111,
+"ashby:the-robotics-company": 112,
 "greenhouse:60decibelsinc": 60,
 "greenhouse:abnormalsecurity": 104,
 "greenhouse:adelphirealworld": 36,
 "greenhouse:amca": 94,
-"greenhouse:apolloio": 114,
+"greenhouse:apolloio": 115,
 "greenhouse:auctane": 108,
 "greenhouse:breezecash": 44,
 "greenhouse:coursera": 98,
@@ -6401,24 +6401,25 @@
 "fails_v": 2,
 "last_digest": 1798590617,
 "last_run": {
-"boards": 862,
-"duration_s": 201.4,
+"boards": 4979,
+"duration_s": 487.7,
 "errors": {
-"0": 43,
-"429": 249
+"0": 48,
+"404": 3,
+"429": 1071
 },
 "excluded_citizen_only": 0,
-"failed": 292,
-"immediate": 3,
-"interns": 2875,
-"jobs": 55671,
-"new_alerts": 3,
-"ok": 570,
-"ran_at": "2026-12-29 20:44 ET",
-"throttled": 292,
+"failed": 1122,
+"immediate": 0,
+"interns": 7088,
+"jobs": 179749,
+"new_alerts": 1,
+"ok": 3857,
+"ran_at": "2026-12-29 20:48 ET",
+"throttled": 1119,
 "top_boards": 404,
-"top_ok": 371,
-"tracked_intern_postings": 38195
+"top_ok": 357,
+"tracked_intern_postings": 38196
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8678,6 +8679,7 @@
 "diablo tools|ai automation creative diablo tools": 1796202102,
 "diablo tools|ai automation design diablo digital tools": 1796202102,
 "diablo tools|ai automation diablo production tools video": 1796202102,
+"diamond foundry|d r": 1798595285,
 "diamond foundry|device engineering": 1796256397,
 "diamond foundry|end engineering front team": 1796250094,
 "diamond foundry|metrology optical spectroscopy": 1796931055,
@@ -14982,5 +14984,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2617
+"sweep_n": 2618
 }
