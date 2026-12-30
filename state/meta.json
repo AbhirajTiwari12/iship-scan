@@ -6027,9 +6027,9 @@
 "ashby:oligo": 55,
 "ashby:parabola-io": 87,
 "ashby:the-robotics-company": 113,
-"greenhouse:60decibelsinc": 61,
+"greenhouse:60decibelsinc": 63,
 "greenhouse:abnormalsecurity": 104,
-"greenhouse:adelphirealworld": 37,
+"greenhouse:adelphirealworld": 38,
 "greenhouse:amca": 94,
 "greenhouse:apolloio": 116,
 "greenhouse:auctane": 108,
@@ -6401,24 +6401,25 @@
 "fails_v": 2,
 "last_digest": 1798599697,
 "last_run": {
-"boards": 867,
-"duration_s": 202.9,
+"boards": 4984,
+"duration_s": 589.0,
 "errors": {
-"0": 282,
-"429": 89
+"0": 26,
+"404": 2,
+"429": 1053
 },
 "excluded_citizen_only": 0,
-"failed": 371,
+"failed": 1081,
 "immediate": 0,
-"interns": 2008,
-"jobs": 51380,
+"interns": 7173,
+"jobs": 181189,
 "new_alerts": 0,
-"ok": 496,
-"ran_at": "2026-12-30 00:14 ET",
-"throttled": 371,
+"ok": 3903,
+"ran_at": "2026-12-30 00:37 ET",
+"throttled": 1079,
 "top_boards": 403,
-"top_ok": 370,
-"tracked_intern_postings": 38257
+"top_ok": 383,
+"tracked_intern_postings": 38258
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11015,7 +11016,6 @@
 "marriott|104 b club f residences w": 1796819699,
 "marriott|6 beverage focused food month university": 1797599699,
 "marriott|6 desk focused front full month time university": 1797976487,
-"marriott|ap university": 1796015819,
 "marriott|aruba b carlton f ritz": 1796039241,
 "marriott|aruba beverage carlton food ritz": 1797101241,
 "marriott|aruba carlton engineering ritz": 1797614773,
@@ -14989,5 +14989,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2630
+"sweep_n": 2632
 }
