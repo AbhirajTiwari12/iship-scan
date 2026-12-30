@@ -6401,24 +6401,24 @@
 "fails_v": 2,
 "last_digest": 1798599697,
 "last_run": {
-"boards": 4971,
-"duration_s": 527.4,
+"boards": 862,
+"duration_s": 205.5,
 "errors": {
-"0": 34,
-"429": 1063
+"0": 55,
+"429": 251
 },
 "excluded_citizen_only": 0,
-"failed": 1097,
-"immediate": 0,
-"interns": 7240,
-"jobs": 179764,
-"new_alerts": 0,
-"ok": 3874,
-"ran_at": "2026-12-29 22:41 ET",
-"throttled": 1097,
+"failed": 306,
+"immediate": 3,
+"interns": 2820,
+"jobs": 54717,
+"new_alerts": 3,
+"ok": 556,
+"ran_at": "2026-12-29 22:56 ET",
+"throttled": 306,
 "top_boards": 403,
-"top_ok": 366,
-"tracked_intern_postings": 38227
+"top_ok": 362,
+"tracked_intern_postings": 38236
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12948,11 +12948,14 @@
 "rolls royce|business corporate enterprise functions": 1797655563,
 "rolls royce|care center customer gasc": 1798522056,
 "rolls royce|control fbsg planning": 1798524463,
+"rolls royce|customer operations": 1798603001,
+"rolls royce|digital manufacturing technology": 1798603001,
 "rolls royce|distribution network": 1798522056,
 "rolls royce|electrical": 1796282917,
 "rolls royce|engine inventory management parts planner": 1798517606,
 "rolls royce|engineering facility test": 1796918411,
 "rolls royce|engineering lifecycle": 1798600566,
+"rolls royce|engineering materials": 1798603001,
 "rolls royce|engineering safety technology": 1797658542,
 "rolls royce|fbsg manufacturing operations": 1798522056,
 "rolls royce|fbsg manufacturing services": 1798524463,
@@ -14988,5 +14991,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2626
+"sweep_n": 2625
 }
