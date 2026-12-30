@@ -6021,7 +6021,7 @@
 "ashby:corvus-robotics": 51,
 "ashby:cursor": 431,
 "ashby:dittoai": 52,
-"ashby:icon": 30,
+"ashby:icon": 31,
 "ashby:lendable": 90,
 "ashby:limble": 112,
 "ashby:oligo": 55,
@@ -6032,7 +6032,7 @@
 "greenhouse:adelphirealworld": 39,
 "greenhouse:amca": 97,
 "greenhouse:apolloio": 116,
-"greenhouse:auctane": 111,
+"greenhouse:auctane": 112,
 "greenhouse:breezecash": 48,
 "greenhouse:coursera": 98,
 "greenhouse:cribl": 101,
@@ -6402,25 +6402,24 @@
 "fails_v": 2,
 "last_digest": 1798599697,
 "last_run": {
-"boards": 4984,
-"duration_s": 526.7,
+"boards": 860,
+"duration_s": 197.8,
 "errors": {
-"0": 55,
-"404": 2,
-"429": 1121
+"0": 48,
+"429": 275
 },
 "excluded_citizen_only": 0,
-"failed": 1178,
+"failed": 323,
 "immediate": 0,
-"interns": 7009,
-"jobs": 178076,
-"new_alerts": 0,
-"ok": 3806,
-"ran_at": "2026-12-30 02:32 ET",
-"throttled": 1176,
+"interns": 2791,
+"jobs": 54346,
+"new_alerts": 1,
+"ok": 537,
+"ran_at": "2026-12-30 02:47 ET",
+"throttled": 323,
 "top_boards": 403,
-"top_ok": 357,
-"tracked_intern_postings": 38271
+"top_ok": 362,
+"tracked_intern_postings": 38273
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11454,6 +11453,7 @@
 "momentive|management product": 1797267850,
 "monarch quantum|monarch program quantum technology track": 1797619347,
 "monarch quantum|technology track": 1797624399,
+"mondelez|planning production": 1798616839,
 "mongodb|ai nyc people transformation": 1796738192,
 "monolithic power systems|applications engineer field": 1797013347,
 "monolithic power systems|engineer ios ipados": 1797539738,
@@ -14980,5 +14980,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2640
+"sweep_n": 2641
 }

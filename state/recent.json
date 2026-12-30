@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Production Engineering Co-op",
-"company": "Johnson & Johnson",
-"posted_at": "2026-12-16 02:41 ET (first seen)",
-"link": "https://zapply.jobs/l/d/workday-jj-jj-R-099226?s=gh-internships-2027",
-"detected_at": "2026-12-16 02:41 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C+",
-"category": "Other Eng",
-"location": "Danvers, Massachusetts, United...",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 72,
-"source": "feed:zapply",
-"id": "fd:zapply:https://zapply.jobs/l/d/workday-jj-jj-R-099226",
-"_ts": 1797406897
-},
-{
 "role_title": "[Bosch HcP - Internship] Quality Intern - BQMS",
 "company": "Robert Bosch Venture Capital",
 "posted_at": "2026-12-16 02:40 ET",
@@ -57739,5 +57720,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:l_career_site/job/USA-HI-Schofield/JMSC-P-Boundary-Enclave-Administrator--INTERN-_RQ234581",
 "_ts": 1798615178
+},
+{
+"role_title": "Production Planning Intern",
+"company": "Mondelez International",
+"posted_at": "2026-12-30 02:47 ET (first seen)",
+"link": "https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Binh-Duong-Vietnam/Production-Planning-Intern_R-185476",
+"detected_at": "2026-12-30 02:47 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workdaysite",
+"id": "wd:mdlz:External:R-185476",
+"_ts": 1798616839
 }
 ]
