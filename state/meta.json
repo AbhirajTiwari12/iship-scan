@@ -6037,7 +6037,7 @@
 "greenhouse:breezecash": 48,
 "greenhouse:coursera": 111,
 "greenhouse:cribl": 101,
-"greenhouse:defenseunicorns": 50,
+"greenhouse:defenseunicorns": 51,
 "greenhouse:drivewealth": 86,
 "greenhouse:goldenpetbrands": 28,
 "greenhouse:hankooktireamericacorp": 110,
@@ -6403,24 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798664780,
 "last_run": {
-"boards": 861,
-"duration_s": 199.6,
+"boards": 4973,
+"duration_s": 444.4,
 "errors": {
-"0": 37,
-"429": 250
+"0": 27,
+"404": 1,
+"429": 1051
 },
 "excluded_citizen_only": 0,
-"failed": 287,
-"immediate": 1,
-"interns": 3058,
-"jobs": 55862,
-"new_alerts": 1,
-"ok": 574,
-"ran_at": "2026-12-30 16:40 ET",
-"throttled": 287,
+"failed": 1079,
+"immediate": 4,
+"interns": 7402,
+"jobs": 180928,
+"new_alerts": 4,
+"ok": 3894,
+"ran_at": "2026-12-30 16:47 ET",
+"throttled": 1078,
 "top_boards": 403,
-"top_ok": 384,
-"tracked_intern_postings": 38590
+"top_ok": 376,
+"tracked_intern_postings": 38599
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9198,7 +9199,7 @@
 "ge vernova|engineering field gas ge power vernova": 1798073663,
 "ge vernova|engineering ge grid vernova": 1796911640,
 "ge vernova|engineering ge lean manufacturing vernova": 1797961289,
-"ge vernova|engineering ge service steam vernova": 1797456933,
+"ge vernova|engineering ge service steam vernova": 1798667241,
 "ge vernova|engineering manufacturing": 1796847757,
 "ge vernova|gas ge greenville manufacturing power vernova": 1796859814,
 "ge vernova|ge global projects transformation vernova": 1797620312,
@@ -11783,9 +11784,11 @@
 "nrel|5g cyber graduate research security undergraduate": 1796100942,
 "nrel|agentic emt graduate modeling power round si simulations system year": 1797375458,
 "nrel|agrivoltaics graduate modeling": 1797275209,
+"nrel|analysis centers data graduate power round si year": 1798667241,
 "nrel|analysis data geospatial graduate modeling round science year": 1797275209,
 "nrel|analysis graduate grid integration mining vehicle": 1796252147,
 "nrel|ancillary generation graduate grid next round scheduling services year": 1796694511,
+"nrel|anderson benchmark correlated graduate impurity interfacing model round year": 1798667241,
 "nrel|assessment bulk center data dynamic graduate impact modeling power round system year": 1796694511,
 "nrel|assessment bulk dynamic graduate grid monitoring round security year": 1797375458,
 "nrel|biology graduate molecular post round undergraduate year": 1796342045,
@@ -11797,6 +11800,7 @@
 "nrel|chemistry post round undergraduate year": 1798488444,
 "nrel|chiral hybrid round semiconductors undergraduate year": 1796342045,
 "nrel|computing emulation graduate optimization quantum": 1797968933,
+"nrel|correlated embedding graduate materials quantum round strongly undergraduate year": 1798667241,
 "nrel|cybersecurity graduate ml si student": 1796095288,
 "nrel|engineered graduate latex processing report roll round to wood year": 1796694511,
 "nrel|engineering mechanical undergraduate": 1796162785,
@@ -14789,5 +14793,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2697
+"sweep_n": 2698
 }
