@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798669842,
 "last_run": {
-"boards": 865,
-"duration_s": 180.8,
+"boards": 4976,
+"duration_s": 510.8,
 "errors": {
-"0": 56,
-"429": 270
+"0": 42,
+"429": 1095
 },
 "excluded_citizen_only": 0,
-"failed": 326,
-"immediate": 0,
-"interns": 2966,
-"jobs": 54591,
+"failed": 1137,
+"immediate": 1,
+"interns": 7278,
+"jobs": 179069,
 "new_alerts": 1,
-"ok": 539,
-"ran_at": "2026-12-30 17:33 ET",
-"throttled": 326,
+"ok": 3839,
+"ran_at": "2026-12-30 17:43 ET",
+"throttled": 1137,
 "top_boards": 404,
-"top_ok": 364,
-"tracked_intern_postings": 38610
+"top_ok": 360,
+"tracked_intern_postings": 38611
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7035,7 +7035,6 @@
 "arconic|environmental health safety": 1796334854,
 "ardmore roderick|2612220jci02 design mep": 1796305108,
 "ardmore roderick|2612230yki02 civil design engineering": 1796586270,
-"ares management|": 1796078533,
 "arete associates|computing math physics scientific": 1798231167,
 "arete associates|computing scientific": 1798231167,
 "arete associates|development science software": 1798231167,
@@ -9888,10 +9887,6 @@
 "iheartmedia|podcast production": 1796101462,
 "iheartmedia|research team ux": 1796101462,
 "ijm|adult design instructional learning": 1797267850,
-"ijm|advocacy leadership survivor": 1796078533,
-"ijm|design": 1796078533,
-"ijm|design innovation": 1796078533,
-"ijm|events": 1796078533,
 "illinois housing development authority|engineer software": 1797275209,
 "illinois housing development|engineer software": 1796507293,
 "illinois tool works|development software": 1797968133,
@@ -11465,6 +11460,7 @@
 "nabors|canrig engineering mechatronics robotics": 1796867566,
 "nabors|cybersecurity it": 1798222517,
 "nabors|rigline": 1798222517,
+"nasa jet propulsion laboratory|academic administration business part time": 1798670590,
 "nasa jet propulsion laboratory|management order task": 1796752170,
 "nascar|nascar next program": 1796140724,
 "nasdaq|business coordination presales support": 1796693761,
@@ -14313,7 +14309,6 @@
 "venerable|it": 1797124361,
 "ventrilo ai|engineer software": 1798224278,
 "veolia environnement|": 1796693761,
-"veolia environnement|apprentice field representative service": 1796078533,
 "veolia environnement|assemblies engineering": 1796354251,
 "veolia environnement|d r": 1796425336,
 "veolia environnement|engineer manufacturing software": 1796358539,
@@ -14765,5 +14760,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2701
+"sweep_n": 2702
 }

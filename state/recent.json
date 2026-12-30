@@ -1,24 +1,5 @@
 [
 {
-"role_title": "User Experience Design Intern (Bachelor's)",
-"company": "Honeywell",
-"posted_at": "2026-12-16",
-"link": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159357",
-"detected_at": "2026-12-16 17:39 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "General",
-"location": "Atlanta, GA, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 71,
-"source": "oracle",
-"id": "or:ibqbjb:Honeywell:159357",
-"_ts": 1797460764
-},
-{
 "role_title": "Software Engineering Summer Internship-Minneapolis, MN (Starting June 2027)",
 "company": "Target",
 "posted_at": "2026-12-16 17:51 ET (first seen)",
@@ -55611,5 +55592,24 @@
 "source": "feed:applyguy",
 "id": "fd:applyguy:4f2b2a18-ac1e-43f8-a84c-17d7bbf0b5cc",
 "_ts": 1798670029
+},
+{
+"role_title": "Business Administration Academic Part Time Intern",
+"company": "NASA Jet Propulsion Laboratory",
+"posted_at": "2026-12-30 17:43 ET (first seen)",
+"link": "https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Academic-Part-Time-Intern_R6089",
+"detected_at": "2026-12-30 17:43 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "General",
+"location": "JPL Campus",
+"dc_area": "",
+"eligibility": "US_PERSON_OK (Permanent Resident)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:citjpl:Jobs:R6089",
+"_ts": 1798670590
 }
 ]
