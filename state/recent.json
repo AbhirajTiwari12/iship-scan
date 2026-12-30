@@ -57796,5 +57796,43 @@
 "source": "workday",
 "id": "wd:freight:FXF_External_Career_Site:RC7147",
 "_ts": 1798610794
+},
+{
+"role_title": "[SX/EIT-MM] Data & AI / AI Agent Engineer Intern",
+"company": "Robert Bosch Venture Capital",
+"posted_at": "2026-12-30 01:14 ET",
+"link": "https://jobs.smartrecruiters.com/BoschGroup/744000169357939",
+"detected_at": "2026-12-30 01:16 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "AI/ML",
+"location": "Thành phố Hồ Chí Minh, Hồ Chí Minh, VN",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "smartrecruiters",
+"id": "sr:BoschGroup:744000169357939",
+"_ts": 1798611365
+},
+{
+"role_title": "Intern (Part-Time/Year-Round) - City",
+"company": "City of Oklahoma City",
+"posted_at": "2026-12-30",
+"link": "https://fa-etyr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/4560",
+"detected_at": "2026-12-30 01:16 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Oklahoma  City, OK, United States",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "oracle",
+"id": "or:fa-etyr-saasfaprod1:CX_2:4560",
+"_ts": 1798611365
 }
 ]

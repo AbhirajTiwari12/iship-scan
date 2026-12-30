@@ -6014,7 +6014,7 @@
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 27,
 "ashby:ai-bio": 45,
-"ashby:apiphany": 35,
+"ashby:apiphany": 36,
 "ashby:bridger": 51,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 400,
 "ashby:context": 91,
@@ -6030,7 +6030,7 @@
 "greenhouse:60decibelsinc": 63,
 "greenhouse:abnormalsecurity": 104,
 "greenhouse:adelphirealworld": 39,
-"greenhouse:amca": 95,
+"greenhouse:amca": 96,
 "greenhouse:apolloio": 116,
 "greenhouse:auctane": 108,
 "greenhouse:breezecash": 48,
@@ -6047,7 +6047,7 @@
 "greenhouse:qgenda": 89,
 "greenhouse:shein": 114,
 "greenhouse:speechmatics": 60,
-"greenhouse:tribalscale": 1,
+"greenhouse:tribalscale": 2,
 "greenhouse:udemy": 419,
 "greenhouse:xai": 419,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6313,7 +6313,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 86,
 "lever:bumbleinc": 85,
-"lever:commonlit": 11,
+"lever:commonlit": 12,
 "lever:gravie": 86,
 "lever:zushealth": 70,
 "rippling:duku-ai": 84,
@@ -6402,24 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798599697,
 "last_run": {
-"boards": 869,
-"duration_s": 182.5,
+"boards": 4799,
+"duration_s": 390.1,
 "errors": {
-"0": 59,
-"429": 277
+"0": 37,
+"404": 4,
+"429": 898
 },
 "excluded_citizen_only": 0,
-"failed": 336,
+"failed": 939,
 "immediate": 0,
-"interns": 2816,
-"jobs": 54291,
-"new_alerts": 0,
-"ok": 533,
-"ran_at": "2026-12-30 01:12 ET",
-"throttled": 336,
+"interns": 7198,
+"jobs": 181085,
+"new_alerts": 2,
+"ok": 3860,
+"ran_at": "2026-12-30 01:16 ET",
+"throttled": 935,
 "top_boards": 403,
-"top_ok": 355,
-"tracked_intern_postings": 38264
+"top_ok": 368,
+"tracked_intern_postings": 38266
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8196,7 +8197,7 @@
 "city of new york|aide analyst business college qa": 1797063803,
 "city of new york|data graduate science": 1798306036,
 "city of new york|design engineer": 1796305108,
-"city of oklahoma city|city part round time year": 1798093539,
+"city of oklahoma city|city part round time year": 1798611365,
 "city of olathe|aquatics recreation": 1797267850,
 "city of olathe|camps parties recreation": 1797267850,
 "city of olathe|human reasources": 1797267850,
@@ -12750,6 +12751,7 @@
 "robert bosch venture capital|6 application it meses pasantia support technical": 1797962428,
 "robert bosch venture capital|a i integration": 1796936602,
 "robert bosch venture capital|administration recruitment support": 1797435869,
+"robert bosch venture capital|agent ai data eit engineer mm sx": 1798611365,
 "robert bosch venture capital|agentic ai engineering platform software": 1797947897,
 "robert bosch venture capital|ai application f m paid team": 1797847504,
 "robert bosch venture capital|ai automation": 1796699998,
@@ -14989,5 +14991,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2634
+"sweep_n": 2635
 }
