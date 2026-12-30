@@ -6401,24 +6401,24 @@
 "fails_v": 2,
 "last_digest": 1798599697,
 "last_run": {
-"boards": 862,
-"duration_s": 197.8,
+"boards": 4971,
+"duration_s": 293.3,
 "errors": {
-"0": 266,
-"429": 114
+"0": 32,
+"429": 1026
 },
 "excluded_citizen_only": 0,
-"failed": 380,
-"immediate": 0,
-"interns": 2008,
-"jobs": 51120,
-"new_alerts": 0,
-"ok": 482,
-"ran_at": "2026-12-29 22:01 ET",
-"throttled": 380,
+"failed": 1058,
+"immediate": 1,
+"interns": 7152,
+"jobs": 181727,
+"new_alerts": 1,
+"ok": 3913,
+"ran_at": "2026-12-29 22:11 ET",
+"throttled": 1058,
 "top_boards": 403,
-"top_ok": 350,
-"tracked_intern_postings": 38213
+"top_ok": 370,
+"tracked_intern_postings": 38214
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9236,6 +9236,7 @@
 "ge aerospace|ai data digital r5041604 science technology": 1797360765,
 "ge aerospace|computer electric electrical engineering power science systems": 1796139546,
 "ge aerospace|computer electric electrical engineering science systems": 1796154318,
+"ge aerospace|deck flight": 1798600268,
 "ge aerospace|design designer external": 1796420032,
 "ge aerospace|design mechanical": 1798477584,
 "ge aerospace|enterprise optimization": 1796169894,
@@ -14986,5 +14987,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2623
+"sweep_n": 2624
 }
