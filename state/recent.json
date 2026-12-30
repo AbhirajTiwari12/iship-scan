@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Internship - Diagnostics and Data Intelligence",
-"company": "ASML",
-"posted_at": "2026-12-15 19:12 ET (first seen)",
-"link": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Austin-TX-USA/Internship---Diagnostics-and-Data-Intelligence_J-00361195",
-"detected_at": "2026-12-15 19:12 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "General",
-"location": "Austin, TX, USA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 85,
-"source": "workday",
-"id": "wd:asml:asmlext1:J-00361195",
-"_ts": 1797379958
-},
-{
 "role_title": "Undergraduate/Graduate Intern (year-round) –Chemical Engineering/Biomass conversion/Catalytic...",
 "company": "NREL",
 "posted_at": "2026-12-15 19:16 ET (first seen)",
@@ -59354,5 +59335,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:7a96e9a3-bd1e-4fb6-8910-7c6ce34b490a",
 "_ts": 1798589298
+},
+{
+"role_title": "Software Developer Intern",
+"company": "Precision Strip",
+"posted_at": "2026-12-29 02:00 ET",
+"link": "https://go.vansh.nyc/2cP",
+"detected_at": "2026-12-29 19:14 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Minster, OH",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:3be93ed0-93ac-49a8-a0d6-ee7259161e3a",
+"_ts": 1798589680
 }
 ]

@@ -6402,23 +6402,23 @@
 "last_digest": 1798583732,
 "last_run": {
 "boards": 865,
-"duration_s": 191.4,
+"duration_s": 196.0,
 "errors": {
-"0": 59,
-"429": 275
+"0": 73,
+"429": 285
 },
 "excluded_citizen_only": 0,
-"failed": 334,
+"failed": 358,
 "immediate": 0,
-"interns": 2747,
-"jobs": 54327,
-"new_alerts": 4,
-"ok": 531,
-"ran_at": "2026-12-29 19:08 ET",
-"throttled": 334,
+"interns": 2692,
+"jobs": 53351,
+"new_alerts": 1,
+"ok": 507,
+"ran_at": "2026-12-29 19:14 ET",
+"throttled": 358,
 "top_boards": 404,
-"top_ok": 347,
-"tracked_intern_postings": 38159
+"top_ok": 343,
+"tracked_intern_postings": 38165
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -12371,6 +12371,7 @@
 "ppg industries|data management master": 1796144102,
 "ppm|ppm": 1796070038,
 "pratt industries|automation digital systems": 1797529266,
+"precision strip|developer software": 1798589680,
 "premier bankcard|development premier software": 1796415094,
 "premier brands|apparel design wholesale": 1798136142,
 "pricewaterhousecoopers pwc|01 02 ct fy27 ge gen start tlw trainee ve west": 1796320191,
