@@ -6314,7 +6314,7 @@
 "lever:3pillarglobal": 86,
 "lever:bumbleinc": 85,
 "lever:commonlit": 14,
-"lever:gravie": 86,
+"lever:gravie": 88,
 "lever:zushealth": 70,
 "rippling:duku-ai": 88,
 "workable:coldquanta": 53,
@@ -6402,24 +6402,24 @@
 "fails_v": 2,
 "last_digest": 1798599697,
 "last_run": {
-"boards": 4975,
-"duration_s": 530.4,
+"boards": 4969,
+"duration_s": 484.5,
 "errors": {
-"0": 40,
-"404": 2,
-"429": 1005
+"0": 41,
+"404": 1,
+"429": 1070
 },
 "excluded_citizen_only": 0,
-"failed": 1047,
+"failed": 1112,
 "immediate": 0,
-"interns": 7265,
-"jobs": 182065,
+"interns": 7144,
+"jobs": 179115,
 "new_alerts": 0,
-"ok": 3928,
-"ran_at": "2026-12-30 04:58 ET",
-"throttled": 1045,
+"ok": 3857,
+"ran_at": "2026-12-30 05:26 ET",
+"throttled": 1111,
 "top_boards": 403,
-"top_ok": 365,
+"top_ok": 358,
 "tracked_intern_postings": 38281
 },
 "sigs": {
@@ -9145,7 +9145,6 @@
 "four seasons|": 1796188840,
 "four seasons|at formentor four housekeeping mallorca resort season seasons": 1796047092,
 "four seasons|culture people": 1796642123,
-"four seasons|it": 1796034231,
 "fox|angeles ca corporation fox los program": 1796662801,
 "fox|angeles ca fox los program technology": 1796668891,
 "fox|development engineer product": 1797357647,
@@ -14966,5 +14965,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2650
+"sweep_n": 2652
 }
