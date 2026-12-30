@@ -6039,7 +6039,7 @@
 "greenhouse:defenseunicorns": 48,
 "greenhouse:drivewealth": 82,
 "greenhouse:goldenpetbrands": 25,
-"greenhouse:hankooktireamericacorp": 105,
+"greenhouse:hankooktireamericacorp": 106,
 "greenhouse:interwellhealth": 47,
 "greenhouse:layerzerolabs": 52,
 "greenhouse:lucidbots": 86,
@@ -6402,25 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798599697,
 "last_run": {
-"boards": 4969,
-"duration_s": 486.0,
+"boards": 4786,
+"duration_s": 355.0,
 "errors": {
-"0": 30,
+"0": 43,
 "404": 1,
-"429": 1078
+"429": 899
 },
 "excluded_citizen_only": 0,
-"failed": 1109,
+"failed": 943,
 "immediate": 0,
-"interns": 7031,
-"jobs": 179558,
-"new_alerts": 0,
-"ok": 3860,
-"ran_at": "2026-12-30 05:54 ET",
-"throttled": 1108,
-"top_boards": 403,
-"top_ok": 370,
-"tracked_intern_postings": 38282
+"interns": 7081,
+"jobs": 179925,
+"new_alerts": 9,
+"ok": 3843,
+"ran_at": "2026-12-30 06:03 ET",
+"throttled": 942,
+"top_boards": 404,
+"top_ok": 361,
+"tracked_intern_postings": 38295
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6685,7 +6685,6 @@
 "airbus|center me paint": 1797487054,
 "airbus|discover engineering i procurement services": 1796213193,
 "airbus|discover i illescas improvement performance plant": 1796920516,
-"airbus|discover i installation systems": 1796036506,
 "airbus|discover i officer services supply": 1798024733,
 "airbus|discover i partnerships technology": 1797601290,
 "airbus|discover i production support": 1796213193,
@@ -8637,6 +8636,15 @@
 "davey tree expert|gis": 1798285089,
 "daycos|engineer software": 1796126893,
 "dayton freight lines|management": 1797262871,
+"dc water|analytics asset data facilities": 1798628587,
+"dc water|analytics data it": 1798628587,
+"dc water|analytics data pumping": 1798628587,
+"dc water|asset management operations": 1798628587,
+"dc water|data inventory lfdc": 1798628587,
+"dc water|engineering multiple planning services teams technical": 1798628587,
+"dc water|gis": 1798628587,
+"dc water|infrastructure water": 1798628587,
+"dc water|innovation": 1798628587,
 "deckers brands|ecommerce hoka na": 1796175612,
 "dedicated computing|bom change component engineering lifecycle": 1798157018,
 "defenseunicorns|engineer platform skillbridge": 1797964686,
@@ -14963,5 +14971,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2654
+"sweep_n": 2655
 }
