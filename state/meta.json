@@ -6402,23 +6402,23 @@
 "last_digest": 1798590617,
 "last_run": {
 "boards": 865,
-"duration_s": 213.9,
+"duration_s": 191.5,
 "errors": {
-"0": 58,
-"429": 268
+"0": 49,
+"429": 271
 },
 "excluded_citizen_only": 0,
-"failed": 326,
-"immediate": 2,
-"interns": 2818,
-"jobs": 54503,
-"new_alerts": 2,
-"ok": 539,
-"ran_at": "2026-12-29 19:40 ET",
-"throttled": 326,
+"failed": 320,
+"immediate": 0,
+"interns": 2788,
+"jobs": 54652,
+"new_alerts": 1,
+"ok": 545,
+"ran_at": "2026-12-29 19:46 ET",
+"throttled": 320,
 "top_boards": 404,
-"top_ok": 355,
-"tracked_intern_postings": 38177
+"top_ok": 359,
+"tracked_intern_postings": 38179
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13956,6 +13956,7 @@
 "takeda pharmaceutical|automation program": 1798222517,
 "takeda pharmaceutical|business excellence program": 1798222517,
 "takeda pharmaceutical|data engineer process program": 1798222517,
+"takeda|ai discovery drug ml": 1798591612,
 "takeda|ai discovery drug ml program": 1798567456,
 "takeda|ai manufacturing ml science": 1798211246,
 "takeda|analytics data program quality systems": 1797614773,
