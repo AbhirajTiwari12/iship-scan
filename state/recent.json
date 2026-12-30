@@ -58632,5 +58632,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:eers/job/Spartanburg-SC/HVAC-Technician-Summer-2027-Internship---Spartanburg--SC_REQ557278",
 "_ts": 1798596144
+},
+{
+"role_title": "Chemistry & Process Technology Intern, Summer 2027",
+"company": "Lilac Solutions",
+"posted_at": "2026-12-29 21:24 ET (first seen)",
+"link": "https://ats.rippling.com/lilac-solutions/jobs/de46d47a-4ffc-4e04-bf38-1fe5317173a3",
+"detected_at": "2026-12-29 21:24 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Berkeley, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "rippling",
+"id": "rp:lilac-solutions:de46d47a-4ffc-4e04-bf38-1fe5317173a3",
+"_ts": 1798597484
 }
 ]
