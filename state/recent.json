@@ -58309,5 +58309,43 @@
 "source": "workday",
 "id": "wd:micron:External:JR116339",
 "_ts": 1798605207
+},
+{
+"role_title": "AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)",
+"company": "State Street",
+"posted_at": "2026-12-29 23:40 ET (first seen)",
+"link": "https://statestreet.wd1.myworkdayjobs.com/global/job/Austin-Texas/AI-Security---Cybersecurity--Technology-Intern---Full-time-Internship--Jan--June-2027-_R-801284",
+"detected_at": "2026-12-29 23:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "AI/ML",
+"location": "3 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:statestreet:global:R-801284",
+"_ts": 1798605607
+},
+{
+"role_title": "Control Room Operator B Apprentice - Maddox Station - Hobbs, NM",
+"company": "Xcel Energy",
+"posted_at": "2026-12-29 23:40 ET (first seen)",
+"link": "https://xcelenergy.wd1.myworkdayjobs.com/External/job/Hobbs-NM-88241/Control-Room-Operator-A-or-B---Maddox-Station---Hobbs--NM_JR117156-1",
+"detected_at": "2026-12-29 23:40 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Embedded/Firmware",
+"location": "Hobbs, NM, 88241",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:xcelenergy:External:JR117156",
+"_ts": 1798605607
 }
 ]
