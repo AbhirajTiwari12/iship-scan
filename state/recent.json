@@ -1,24 +1,5 @@
 [
 {
-"role_title": "2027 Intern - Design Research",
-"company": "Adobe",
-"posted_at": "2026-12-16 23:15 ET (first seen)",
-"link": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Design-Research_R173610",
-"detected_at": "2026-12-16 23:15 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B-",
-"category": "Other Eng",
-"location": "2 Locations",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 79,
-"source": "workday",
-"id": "wd:adobe:external_experienced:R173610",
-"_ts": 1797480936
-},
-{
 "role_title": "HPE Labs - Quantum Computing Research Associate Intern",
 "company": "HPE",
 "posted_at": "2026-12-16 23:31 ET (first seen)",
@@ -55174,5 +55155,24 @@
 "source": "feed:trakker-hardware",
 "id": "fd:trakker-hardware:18844665",
 "_ts": 1798684949
+},
+{
+"role_title": "Technology Solutions Intern",
+"company": "Brown & Brown Insurance",
+"posted_at": "2026-12-30 23:23 ET (first seen)",
+"link": "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004531?utm_source=zapply",
+"detected_at": "2026-12-30 23:23 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Plano, TX, USA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Technology-Solutions-Intern_R26_0000004531",
+"_ts": 1798690999
 }
 ]
