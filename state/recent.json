@@ -51963,5 +51963,24 @@
 "source": "workday",
 "id": "wd:bostondynamics:Boston_Dynamics:R3565",
 "_ts": 1798748059
+},
+{
+"role_title": "Software Development Intern",
+"company": "ICCU",
+"posted_at": "2026-12-31 15:07 ET",
+"link": "https://go.vansh.nyc/2dU",
+"detected_at": "2026-12-31 15:18 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Meridian, ID",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:vansh",
+"id": "fd:vansh:e51062cf-9980-493e-aa8d-fa54c5be63af",
+"_ts": 1798748285
 }
 ]
