@@ -6404,23 +6404,23 @@
 "last_digest": 1798740302,
 "last_run": {
 "boards": 861,
-"duration_s": 207.4,
+"duration_s": 203.2,
 "errors": {
-"0": 80,
-"429": 236
+"0": 285,
+"429": 74
 },
 "excluded_citizen_only": 0,
-"failed": 316,
+"failed": 359,
 "immediate": 1,
-"interns": 2895,
-"jobs": 54190,
+"interns": 1950,
+"jobs": 51439,
 "new_alerts": 1,
-"ok": 545,
-"ran_at": "2026-12-31 13:14 ET",
-"throttled": 316,
+"ok": 502,
+"ran_at": "2026-12-31 13:21 ET",
+"throttled": 359,
 "top_boards": 403,
 "top_ok": 369,
-"tracked_intern_postings": 38894
+"tracked_intern_postings": 38896
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9070,6 +9070,7 @@
 "ge healthcare|advanced engineering manufacturing": 1797877387,
 "ge healthcare|ame eid engineering": 1796843064,
 "ge healthcare|apprentice engineer mammography systems": 1797344556,
+"ge healthcare|approvisionnement automation automatisation cha chain curit cybers cybersecurity d de en et la logicielle ne s security software stagiaire supply": 1798741273,
 "ge healthcare|de eid fulfillment operaciones soporte": 1797877387,
 "ge healthcare|eid engineering": 1796843064,
 "ge healthcare|engineer software": 1797523847,
@@ -10380,8 +10381,6 @@
 "las vegas valley water district|care customer": 1796738812,
 "las vegas valley water district|inventory management technician": 1797344556,
 "lawrence berkeley national laboratory|assistant data environmental management student": 1797031911,
-"lawrence livermore national laboratory llnl|atmospheric earth energy graduate": 1796149252,
-"lawrence livermore national laboratory llnl|atmospheric earth energy undergraduate": 1796149252,
 "lawrence livermore national laboratory llnl|biosciences biotechnology division graduate": 1797285886,
 "lawrence livermore national laboratory llnl|biosciences biotechnology division undergraduate": 1797285886,
 "lawrence livermore national laboratory llnl|division engineering graduate national nsed security": 1797377742,
@@ -11819,7 +11818,6 @@
 "parsons|computer electro optical systems vision": 1798575003,
 "parsons|computer engineer": 1797291452,
 "parsons|computer engineering": 1796424156,
-"parsons|computer robotics vision": 1796149252,
 "parsons|control guidance missile systems": 1796424156,
 "parsons|data science": 1796429146,
 "parsons|electrical engineering": 1797262665,
