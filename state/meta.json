@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798733210,
 "last_run": {
-"boards": 861,
-"duration_s": 199.5,
+"boards": 4969,
+"duration_s": 575.0,
 "errors": {
-"0": 46,
-"429": 266
+"0": 18,
+"429": 1078
 },
 "excluded_citizen_only": 0,
-"failed": 312,
+"failed": 1096,
 "immediate": 1,
-"interns": 3002,
-"jobs": 54975,
-"new_alerts": 1,
-"ok": 549,
-"ran_at": "2026-12-31 11:17 ET",
-"throttled": 312,
+"interns": 7338,
+"jobs": 180353,
+"new_alerts": 2,
+"ok": 3873,
+"ran_at": "2026-12-31 11:27 ET",
+"throttled": 1096,
 "top_boards": 403,
-"top_ok": 367,
-"tracked_intern_postings": 38844
+"top_ok": 381,
+"tracked_intern_postings": 38848
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8874,7 +8874,7 @@
 "fedex freight|10591 apprentice b class driver": 1797519026,
 "fedex freight|apprentice b class driver": 1797517295,
 "fedex freight|apprentice city driver": 1798610794,
-"fedex freight|apprentice driver road": 1798694681,
+"fedex freight|apprentice driver road": 1798734441,
 "fedex freight|data scientist": 1798570850,
 "feg investment advisors|engineer software": 1798301102,
 "fervo energy|construction": 1798577966,
@@ -12693,7 +12693,6 @@
 "rtx|electrical engineer": 1796254462,
 "rtx|electrical engineer onsite": 1797278357,
 "rtx|electrical engineering": 1796274686,
-"rtx|electrical engineering manufacturing": 1796141936,
 "rtx|electrical engineering onsite": 1797379361,
 "rtx|electrical engineering solutions test": 1796163367,
 "rtx|electro engineer optics systems": 1796409284,
@@ -12805,7 +12804,7 @@
 "samsung research|agent ai engineer ml research security": 1796776423,
 "samsung research|agentic browser engineer research": 1798046393,
 "samsung research|ai connectivity incubation research wireless": 1796844913,
-"samsung research|ai research wireless": 1796254462,
+"samsung research|ai research wireless": 1798734441,
 "samsung research|asr interpretability research speech": 1797448832,
 "samsung research|computational designer": 1796757593,
 "samsung research|device foundations information intelligence on theoretic": 1798733210,
@@ -14315,7 +14314,6 @@
 "weiss asset management|fundamental": 1797629706,
 "weld county|pretrial services student unc": 1796738812,
 "wellmark|analyst security": 1798586604,
-"west bend|engineer it software": 1796142116,
 "west monroe|cloud consulting cybersecurity infrastructure": 1798139649,
 "western alliance|az cre phoenix residential": 1797266831,
 "western alliance|business columbus escrow oh services technology": 1796142476,
@@ -14548,5 +14546,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2761
+"sweep_n": 2762
 }
