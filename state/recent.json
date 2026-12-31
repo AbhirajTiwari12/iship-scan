@@ -53331,5 +53331,24 @@
 "source": "workday",
 "id": "wd:marvell:MarvellCareers:2604594",
 "_ts": 1798736866
+},
+{
+"role_title": "Strategic Funding & Patient Access Intern",
+"company": "Intuitive Surgical",
+"posted_at": "2026-12-31 12:12 ET",
+"link": "https://jobs.smartrecruiters.com/Intuitive/744000169536417",
+"detected_at": "2026-12-31 12:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Sunnyvale, CA, US (Remote)",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "smartrecruiters",
+"id": "sr:Intuitive:744000169536417",
+"_ts": 1798737272
 }
 ]
