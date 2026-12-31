@@ -6016,7 +6016,7 @@
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 31,
 "ashby:ai-bio": 49,
 "ashby:apiphany": 43,
-"ashby:bridger": 57,
+"ashby:bridger": 59,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 412,
 "ashby:context": 95,
 "ashby:corvus-robotics": 56,
@@ -6026,7 +6026,7 @@
 "ashby:lendable": 94,
 "ashby:limble": 116,
 "ashby:oligo": 59,
-"ashby:parabola-io": 93,
+"ashby:parabola-io": 95,
 "ashby:the-robotics-company": 117,
 "greenhouse:60decibelsinc": 67,
 "greenhouse:abnormalsecurity": 109,
@@ -6044,7 +6044,7 @@
 "greenhouse:goldenpetbrands": 28,
 "greenhouse:hankooktireamericacorp": 110,
 "greenhouse:interwellhealth": 52,
-"greenhouse:layerzerolabs": 53,
+"greenhouse:layerzerolabs": 54,
 "greenhouse:lucidbots": 89,
 "greenhouse:omnicomhealth": 43,
 "greenhouse:qgenda": 93,
@@ -6403,24 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798686021,
 "last_run": {
-"boards": 861,
-"duration_s": 185.9,
+"boards": 4975,
+"duration_s": 497.8,
 "errors": {
-"0": 54,
-"429": 275
+"0": 44,
+"404": 2,
+"429": 1066
 },
 "excluded_citizen_only": 0,
-"failed": 329,
+"failed": 1112,
 "immediate": 0,
-"interns": 2946,
-"jobs": 54349,
+"interns": 7293,
+"jobs": 179403,
 "new_alerts": 0,
-"ok": 532,
-"ran_at": "2026-12-31 04:19 ET",
-"throttled": 329,
+"ok": 3863,
+"ran_at": "2026-12-31 04:41 ET",
+"throttled": 1110,
 "top_boards": 403,
-"top_ok": 355,
-"tracked_intern_postings": 38813
+"top_ok": 360,
+"tracked_intern_postings": 38816
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11488,7 +11489,6 @@
 "nc careers|curriculum development operators wastewater": 1796693761,
 "nc careers|data groundwater quality visualization": 1796693761,
 "nc careers|design education horticulture": 1796693761,
-"ncr atleos|automation robotics": 1796117839,
 "ncr voyix|engineer software": 1797857008,
 "ncr|engineer software": 1796417557,
 "nebo agency|engineering full stack": 1796772301,
@@ -13140,7 +13140,6 @@
 "shure|data global management product": 1797099998,
 "shure|embedded software": 1797099998,
 "sia partners|advisory ai cio consultant data final year": 1797439192,
-"sia partners|banking consultant final year": 1796117126,
 "sia partners|consultant energy utilities": 1797247380,
 "sia partners|consultant final management year": 1796132735,
 "sidearm sports|intelligence partner": 1797608404,
@@ -14683,5 +14682,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2746
+"sweep_n": 2748
 }
