@@ -6403,23 +6403,23 @@
 "last_digest": 1798686021,
 "last_run": {
 "boards": 4971,
-"duration_s": 475.1,
+"duration_s": 494.1,
 "errors": {
-"0": 43,
-"429": 1108
+"0": 26,
+"429": 1051
 },
 "excluded_citizen_only": 0,
-"failed": 1151,
+"failed": 1077,
 "immediate": 0,
-"interns": 7295,
-"jobs": 178389,
+"interns": 7345,
+"jobs": 180819,
 "new_alerts": 0,
-"ok": 3820,
-"ran_at": "2026-12-30 22:32 ET",
-"throttled": 1151,
+"ok": 3894,
+"ran_at": "2026-12-30 22:59 ET",
+"throttled": 1077,
 "top_boards": 403,
-"top_ok": 354,
-"tracked_intern_postings": 38771
+"top_ok": 375,
+"tracked_intern_postings": 38774
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7257,7 +7257,6 @@
 "auto owners insurance|modeler predictive": 1797266831,
 "autodesk|ai phd research": 1798229272,
 "autodesk|researcher": 1798229272,
-"autonation|analyst auto merchandising parts": 1796097497,
 "autonation|architecture engineering operations security": 1796098043,
 "autonation|coordinator it project": 1796145976,
 "autonation|cyber it security": 1796147598,
@@ -14731,5 +14730,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2722
+"sweep_n": 2724
 }
