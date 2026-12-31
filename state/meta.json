@@ -6042,7 +6042,7 @@
 "greenhouse:drivewealth": 86,
 "greenhouse:fschumacherco": 6,
 "greenhouse:goldenpetbrands": 28,
-"greenhouse:hankooktireamericacorp": 113,
+"greenhouse:hankooktireamericacorp": 114,
 "greenhouse:interwellhealth": 52,
 "greenhouse:layerzerolabs": 55,
 "greenhouse:lucidbots": 89,
@@ -6401,26 +6401,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798686021,
+"last_digest": 1798718562,
 "last_run": {
-"boards": 863,
-"duration_s": 197.7,
+"boards": 861,
+"duration_s": 196.7,
 "errors": {
-"0": 59,
-"429": 272
+"0": 56,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 331,
+"failed": 325,
 "immediate": 0,
-"interns": 2982,
-"jobs": 54540,
+"interns": 3014,
+"jobs": 54574,
 "new_alerts": 0,
-"ok": 532,
-"ran_at": "2026-12-31 06:43 ET",
-"throttled": 331,
-"top_boards": 404,
-"top_ok": 356,
-"tracked_intern_postings": 38830
+"ok": 536,
+"ran_at": "2026-12-31 07:02 ET",
+"throttled": 325,
+"top_boards": 403,
+"top_ok": 351,
+"tracked_intern_postings": 38831
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9033,7 +9033,6 @@
 "fortive|design industrial": 1797353909,
 "fortive|validation verification": 1796850738,
 "fortrea|aiml development rapid studio": 1796739936,
-"fortrea|analytics business durham nc operations": 1796125796,
 "fortrea|proposals": 1796748629,
 "forward networks|ai engineering": 1796835074,
 "forward networks|apps engineer java software team": 1796835666,
@@ -14635,5 +14634,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2756
+"sweep_n": 2757
 }
