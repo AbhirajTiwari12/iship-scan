@@ -6404,23 +6404,23 @@
 "last_digest": 1798756233,
 "last_run": {
 "boards": 868,
-"duration_s": 198.7,
+"duration_s": 196.2,
 "errors": {
-"0": 52,
-"429": 276
+"0": 40,
+"429": 279
 },
 "excluded_citizen_only": 0,
-"failed": 328,
-"immediate": 0,
-"interns": 2926,
-"jobs": 54583,
-"new_alerts": 0,
-"ok": 540,
-"ran_at": "2026-12-31 17:30 ET",
-"throttled": 328,
+"failed": 319,
+"immediate": 3,
+"interns": 3060,
+"jobs": 54991,
+"new_alerts": 3,
+"ok": 549,
+"ran_at": "2026-12-31 17:51 ET",
+"throttled": 319,
 "top_boards": 404,
-"top_ok": 354,
-"tracked_intern_postings": 39006
+"top_ok": 360,
+"tracked_intern_postings": 39011
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7254,6 +7254,7 @@
 "aviva|underwriting": 1796439111,
 "aws|associate aws engagement manager national professional security services": 1797066387,
 "aws|associate aws engagement manager professional services": 1797066387,
+"aws|cloud development engineer hardware": 1798757489,
 "axalta|intelligence market": 1796739936,
 "axcelis technologies|data scientist": 1796739936,
 "axcelis technologies|engineering introduction new npi product": 1796319553,
@@ -7593,7 +7594,6 @@
 "bosch|engineering quality": 1796662982,
 "bosch|firmware scalable systems update": 1796836456,
 "bosch|logistics technical writing": 1796651871,
-"bose|analyst analytics chain data supply": 1796165388,
 "bose|audio learning machine research": 1797000433,
 "bose|copywriter": 1796305108,
 "bose|data genai nlp science": 1796202818,
@@ -10299,7 +10299,6 @@
 "kroll|opinions transaction": 1796693761,
 "kroll|portfolio valuation": 1796297305,
 "kroll|services valuation": 1797269604,
-"kudu dynamics|aviation engineer software": 1796165016,
 "kulicke and soffa|bb engineering process": 1796936077,
 "kulicke and soffa|electrical": 1796936077,
 "l3harris technologies|cloud engineer software": 1796774741,
@@ -11046,6 +11045,8 @@
 "mitre|analytics data economic research": 1798673706,
 "mitre|autonomous systems": 1798673706,
 "mitre|communications engineering": 1798048080,
+"mitre|computer electrical engineering internships or": 1798757489,
+"mitre|cybersecurity information internships security": 1798757489,
 "mitre|data engineering science": 1798673706,
 "mitre|data science": 1798673706,
 "mitre|engineer sensors underwater": 1797890283,
@@ -11197,7 +11198,6 @@
 "motorolasolutions|engineering software": 1797565759,
 "motorolasolutions|software system technologist": 1797976487,
 "motorola|analyst data": 1798659928,
-"motorola|analyst soc": 1796165016,
 "motorola|applications engineer i software": 1797563292,
 "motorola|audio engineering software": 1796936602,
 "motorola|business manager presale": 1797452416,
@@ -11734,7 +11734,6 @@
 "pacific northwest national laboratory|computing phd quantum": 1797465866,
 "pacific northwest national laboratory|deployment detection nsip physical systems undergraduate": 1797377742,
 "pae consulting engineers|angeles ca design engineer los plumbing": 1798743142,
-"pae|dod engineering skillbridge software": 1796165016,
 "pae|engineer software": 1797986221,
 "pae|programmer software": 1796924123,
 "palantir|deployed engineer forward government software": 1796281910,
@@ -12230,7 +12229,6 @@
 "renesaselectronics|analog design": 1796867566,
 "renesaselectronics|design mixed signal system": 1796867566,
 "renesaselectronics|design verification": 1797529266,
-"republic services|": 1796164462,
 "republic services|apprentice diesel paid technician training": 1798749035,
 "rescale|agent engineer platform software": 1797009532,
 "rescale|agentic ai solutions": 1796429146,
@@ -12458,7 +12456,6 @@
 "rocket companies|post production": 1796929097,
 "rocket companies|print technician": 1796225524,
 "rocket companies|securitization": 1797443935,
-"rocket lab|design rf": 1796164462,
 "rocket lab|flight software": 1797008747,
 "rocket lab|information systems": 1798657361,
 "rocket mortgage|application developer marketing": 1797551430,
@@ -14392,5 +14389,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2787
+"sweep_n": 2788
 }
