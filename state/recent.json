@@ -51545,5 +51545,24 @@
 "source": "workday",
 "id": "wd:walmart:Non-WorkdayInternal:R-2750354",
 "_ts": 1798754749
+},
+{
+"role_title": "Front End Engineering Apprentice - 1st Shift",
+"company": "Ttmtech",
+"posted_at": "2026-12-31",
+"link": "https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Santa-Ana-CA/Front-End-Engineering-Apprentice---1st-Shift_R20019",
+"detected_at": "2026-12-31 17:12 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Santa Ana, CA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:applyguy",
+"id": "fd:applyguy:0b427c27-e314-4339-b823-f9038ce732dd",
+"_ts": 1798755139
 }
 ]
