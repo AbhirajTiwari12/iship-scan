@@ -6013,7 +6013,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 27,
+"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 28,
 "ashby:ai-bio": 49,
 "ashby:apiphany": 38,
 "ashby:bridger": 56,
@@ -6027,12 +6027,12 @@
 "ashby:limble": 116,
 "ashby:oligo": 59,
 "ashby:parabola-io": 92,
-"ashby:the-robotics-company": 113,
+"ashby:the-robotics-company": 114,
 "greenhouse:60decibelsinc": 63,
 "greenhouse:abnormalsecurity": 109,
 "greenhouse:adelphirealworld": 39,
 "greenhouse:amca": 97,
-"greenhouse:apolloio": 116,
+"greenhouse:apolloio": 117,
 "greenhouse:auctane": 112,
 "greenhouse:breezecash": 48,
 "greenhouse:coursera": 111,
@@ -6403,23 +6403,23 @@
 "last_digest": 1798677007,
 "last_run": {
 "boards": 863,
-"duration_s": 194.8,
+"duration_s": 211.4,
 "errors": {
-"0": 255,
-"429": 107
+"0": 43,
+"429": 265
 },
 "excluded_citizen_only": 0,
-"failed": 362,
-"immediate": 1,
-"interns": 1996,
-"jobs": 51470,
-"new_alerts": 1,
-"ok": 501,
-"ran_at": "2026-12-30 20:02 ET",
-"throttled": 362,
+"failed": 308,
+"immediate": 0,
+"interns": 2962,
+"jobs": 55112,
+"new_alerts": 0,
+"ok": 555,
+"ran_at": "2026-12-30 20:14 ET",
+"throttled": 308,
 "top_boards": 404,
-"top_ok": 370,
-"tracked_intern_postings": 38715
+"top_ok": 366,
+"tracked_intern_postings": 38716
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6604,7 +6604,6 @@
 "aerospace|formal graduate methods researcher": 1796251788,
 "aerospace|graduate structural technologies": 1796296711,
 "aerospace|manufacturing operations process undergraduate": 1797984632,
-"aerospace|thermostructures undergraduate": 1796087326,
 "aerovironment|ai analytics data generative": 1796693761,
 "aerovironment|analytics data genai": 1796739936,
 "aerovironment|assurance engineering quality software": 1796938595,
@@ -14144,7 +14143,6 @@
 "u haul|development software": 1796870825,
 "u s bank|apprentice engineer mainframe software": 1796653709,
 "u s venture|analytics data engineer": 1798675391,
-"uber freight|engineer software": 1796087326,
 "uber|engineer software": 1797651346,
 "uber|engineering phd software": 1797641078,
 "ucar the university for atmospheric research|engineering eol program research super undergraduate": 1796341487,
@@ -14741,5 +14739,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2711
+"sweep_n": 2712
 }
