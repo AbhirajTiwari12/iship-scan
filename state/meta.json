@@ -6401,25 +6401,25 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798751090,
+"last_digest": 1798756233,
 "last_run": {
-"boards": 4976,
-"duration_s": 525.5,
+"boards": 868,
+"duration_s": 198.7,
 "errors": {
-"0": 37,
-"429": 1105
+"0": 52,
+"429": 276
 },
 "excluded_citizen_only": 0,
-"failed": 1142,
+"failed": 328,
 "immediate": 0,
-"interns": 7166,
-"jobs": 178247,
+"interns": 2926,
+"jobs": 54583,
 "new_alerts": 0,
-"ok": 3834,
-"ran_at": "2026-12-31 17:15 ET",
-"throttled": 1142,
+"ok": 540,
+"ran_at": "2026-12-31 17:30 ET",
+"throttled": 328,
 "top_boards": 404,
-"top_ok": 364,
+"top_ok": 354,
 "tracked_intern_postings": 39006
 },
 "sigs": {
@@ -7313,7 +7313,6 @@
 "bank of montreal|4 associate banking months personal": 1798444942,
 "bank of montreal|4 client conseiller hiver la le mois re stage victoriaville": 1796299568,
 "bank of montreal|4 client e la le mois repr sentant service t": 1798560757,
-"bank of montreal|4 engineer months software": 1796163367,
 "bank of montreal|analyst banking chicago corporate": 1796700555,
 "bank of montreal|analyst banking chicago corporate diversified leveraged": 1796700555,
 "bank of montreal|analyst banking chicago corporate global markets": 1796700555,
@@ -7887,7 +7886,6 @@
 "centene|communications it specialist undergraduate": 1796903519,
 "centene|community data impact reporting": 1796166684,
 "centene|design digital master operations s ux": 1796867566,
-"centene|engineer graduate learning machine": 1796163367,
 "centene|engineer learning machine": 1796166684,
 "centene|graduate pharmacy quality": 1796205715,
 "centene|improvement initiatives process strategic": 1797556318,
@@ -8065,7 +8063,6 @@
 "clarios|ehs geneva il": 1796260971,
 "clarios|engineering fl manufacturing tampa": 1797070739,
 "clarios|engineering geneva il": 1796764459,
-"clarios|engineering ia oak red": 1796163367,
 "clarios|engineering modeling product": 1797362463,
 "clarios|excellence operations": 1797457152,
 "clarios|florence oe quality sc": 1797344556,
@@ -8667,7 +8664,6 @@
 "emerson electric|cloud engineering software": 1796797153,
 "emerson electric|digital engineer hardware": 1796256397,
 "emerson electric|digital engineering hardware": 1796226451,
-"emerson electric|engineering": 1796163922,
 "emerson electric|engineering mechanical": 1796237149,
 "emerson|cloud engineering software": 1796867566,
 "emerson|digital engineering hardware": 1796232149,
@@ -10905,8 +10901,6 @@
 "micron technology|applications engineer product": 1797617959,
 "micron technology|architecture enterprise ssd": 1796777314,
 "micron technology|ate dram engineer test": 1797379563,
-"micron technology|ate engineer id1 process": 1796164102,
-"micron technology|ate id1 ph process": 1796163742,
 "micron technology|business cloud design eng fellow innovation memory systems unit": 1798580586,
 "micron technology|cmbu management product": 1796694511,
 "micron technology|cmos integration process": 1798489713,
@@ -12593,7 +12587,6 @@
 "rtx|electrical engineer onsite": 1797278357,
 "rtx|electrical engineering": 1796274686,
 "rtx|electrical engineering onsite": 1797379361,
-"rtx|electrical engineering solutions test": 1796163367,
 "rtx|electro engineer optics systems": 1796409284,
 "rtx|enablement engineering factory": 1796934458,
 "rtx|engineer industrial": 1796187752,
@@ -14399,5 +14392,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2786
+"sweep_n": 2787
 }
