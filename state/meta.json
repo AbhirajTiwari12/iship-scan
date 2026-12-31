@@ -6403,23 +6403,23 @@
 "last_digest": 1798686021,
 "last_run": {
 "boards": 4971,
-"duration_s": 329.5,
+"duration_s": 475.1,
 "errors": {
-"0": 40,
-"429": 1049
+"0": 43,
+"429": 1108
 },
 "excluded_citizen_only": 0,
-"failed": 1089,
+"failed": 1151,
 "immediate": 0,
-"interns": 7271,
-"jobs": 180069,
+"interns": 7295,
+"jobs": 178389,
 "new_alerts": 0,
-"ok": 3882,
-"ran_at": "2026-12-30 22:06 ET",
-"throttled": 1089,
+"ok": 3820,
+"ran_at": "2026-12-30 22:32 ET",
+"throttled": 1151,
 "top_boards": 403,
-"top_ok": 359,
-"tracked_intern_postings": 38766
+"top_ok": 354,
+"tracked_intern_postings": 38771
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7788,7 +7788,6 @@
 "by light professional it services|ai": 1796166684,
 "by light|ai": 1797049694,
 "bytedance|agent ai engineer project security software": 1798075418,
-"bytedance|cis engineer software": 1796095288,
 "bytedance|distributed engineer infrastructure software storage": 1796695995,
 "bytedance|engineer graduate software": 1796123222,
 "c h robinson|": 1797266637,
@@ -9452,7 +9451,6 @@
 "goaly|ai ms phd research scientist": 1796847987,
 "goaly|ai research scientist": 1796859104,
 "gofundme|data science": 1796207605,
-"gofundme|decision science": 1796095828,
 "gofundme|design product": 1797295636,
 "gofundme|engineer learning machine": 1796253918,
 "gofundme|engineer software": 1796261633,
@@ -10521,7 +10519,6 @@
 "legendcareers|data omics science": 1796963518,
 "legendcareers|data science translational": 1796963518,
 "lego|analytics": 1798051575,
-"lego|central execution sourcing student worker": 1796094725,
 "lego|student worker": 1797416886,
 "legrand|copper engineering": 1796945195,
 "legrand|electrical engineering part time": 1796907749,
@@ -10999,7 +10996,6 @@
 "meta|actuation devices materials phd research scientist": 1796937369,
 "meta|advanced ai embodied labs manufacturing reality": 1796709615,
 "meta|advanced ai embodied manufacturing": 1796693761,
-"meta|agentic multimodal post research scientist training": 1796095828,
 "meta|agentic phd policy research robot scientist": 1796376761,
 "meta|agentic policy research robot scientist": 1796340908,
 "meta|ai core learning machine phd research scientist": 1796111941,
@@ -11764,7 +11760,6 @@
 "nrel|chiral hybrid round semiconductors undergraduate year": 1796342045,
 "nrel|computing emulation graduate optimization quantum": 1797968933,
 "nrel|correlated embedding graduate materials quantum round strongly undergraduate year": 1798667241,
-"nrel|cybersecurity graduate ml si student": 1796095288,
 "nrel|engineered graduate latex processing report roll round to wood year": 1796694511,
 "nrel|engineering mechanical undergraduate": 1796162785,
 "nrel|graduate grid modeling one planning year": 1797359355,
@@ -11807,7 +11802,6 @@
 "nvidia|ai management operations program technical": 1797016253,
 "nvidia|algorithm applied autonomous deep driving learning": 1796363261,
 "nvidia|algorithm deep engineering learning": 1796909419,
-"nvidia|analog circuit designer mixed rdss signal": 1796095108,
 "nvidia|applied ml physics research": 1797376065,
 "nvidia|asic design": 1798562754,
 "nvidia|asic engineer hardware rdss verification": 1798587936,
@@ -14737,5 +14731,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2720
+"sweep_n": 2722
 }
