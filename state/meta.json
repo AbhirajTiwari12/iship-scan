@@ -6039,9 +6039,9 @@
 "greenhouse:breezecash": 52,
 "greenhouse:coursera": 123,
 "greenhouse:cribl": 105,
-"greenhouse:defenseunicorns": 55,
+"greenhouse:defenseunicorns": 56,
 "greenhouse:drivewealth": 90,
-"greenhouse:fschumacherco": 9,
+"greenhouse:fschumacherco": 10,
 "greenhouse:goldenpetbrands": 31,
 "greenhouse:hankooktireamericacorp": 114,
 "greenhouse:interwellhealth": 56,
@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798751090,
 "last_run": {
-"boards": 863,
-"duration_s": 188.0,
+"boards": 868,
+"duration_s": 191.7,
 "errors": {
-"0": 57,
-"429": 292
+"0": 49,
+"429": 275
 },
 "excluded_citizen_only": 0,
-"failed": 349,
+"failed": 324,
 "immediate": 0,
-"interns": 2884,
-"jobs": 52837,
-"new_alerts": 0,
-"ok": 514,
-"ran_at": "2026-12-31 16:53 ET",
-"throttled": 349,
-"top_boards": 403,
-"top_ok": 359,
-"tracked_intern_postings": 39003
+"interns": 3015,
+"jobs": 54825,
+"new_alerts": 1,
+"ok": 544,
+"ran_at": "2026-12-31 17:05 ET",
+"throttled": 324,
+"top_boards": 404,
+"top_ok": 362,
+"tracked_intern_postings": 39004
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7401,8 +7401,6 @@
 "becklar|design web": 1797529266,
 "becton dickinson|bd biomedical d engineering mechanical or program r": 1797282713,
 "becton dickinson|biomedical d engineering management mechanical office or project r": 1797524222,
-"becton dickinson|d new r": 1796162605,
-"becton dickinson|d r": 1796162605,
 "becton dickinson|electrical mechanical technician": 1796753374,
 "becton dickinson|global technician": 1797862154,
 "bedrock robotics|product": 1798571316,
@@ -7886,7 +7884,6 @@
 "centene|analyst data": 1796166684,
 "centene|analyst data equity health undergraduate": 1796331405,
 "centene|analyst data hub product quality undergraduate": 1797266637,
-"centene|analyst data undergraduate": 1796162245,
 "centene|analytics data pharmacy services": 1796166684,
 "centene|analytics data pharmacy specialty undergraduate": 1797538378,
 "centene|care graduate managed pharmacy": 1796738622,
@@ -8416,7 +8413,6 @@
 "curtiss wright|engineer systems": 1796169894,
 "curtiss wright|engineering mechanical": 1796327996,
 "cushing terrell|architecture": 1798655895,
-"cushman and wakefield|": 1796162245,
 "cushman and wakefield|eic": 1796662982,
 "cushman and wakefield|transformation": 1796402224,
 "cuyahoga community college|computer science": 1798329926,
@@ -14132,7 +14128,7 @@
 "walmart|academy club corporate international management merchandising s sam trainee": 1798074802,
 "walmart|apd automation corporate engineer": 1796920516,
 "walmart|corporate delivery engagement last loyalty mile rewards": 1798000890,
-"walmart|grad hrly pharmacy": 1797896533,
+"walmart|grad hrly pharmacy": 1798754749,
 "walmart|grad optometrist pre wm": 1798127174,
 "walmart|grad pharmacy pre wm": 1798746261,
 "walmart|graduated optometrist pre pri": 1798543139,
@@ -14412,5 +14408,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2784
+"sweep_n": 2785
 }
