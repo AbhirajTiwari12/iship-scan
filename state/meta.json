@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798735035,
 "last_run": {
-"boards": 861,
-"duration_s": 203.2,
+"boards": 4969,
+"duration_s": 552.9,
 "errors": {
-"0": 62,
-"429": 277
+"0": 49,
+"429": 1063
 },
 "excluded_citizen_only": 0,
-"failed": 339,
-"immediate": 1,
-"interns": 2990,
-"jobs": 54125,
-"new_alerts": 1,
-"ok": 522,
-"ran_at": "2026-12-31 11:54 ET",
-"throttled": 339,
+"failed": 1112,
+"immediate": 0,
+"interns": 7294,
+"jobs": 179782,
+"new_alerts": 2,
+"ok": 3857,
+"ran_at": "2026-12-31 11:58 ET",
+"throttled": 1112,
 "top_boards": 403,
-"top_ok": 347,
-"tracked_intern_postings": 38862
+"top_ok": 351,
+"tracked_intern_postings": 38864
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7659,7 +7659,6 @@
 "bostondynamics|controls logistics robotics software stretch team": 1797626000,
 "bostondynamics|engineer systems test": 1797557544,
 "bostondynamics|general logistics robotics software stretch team": 1797626000,
-"bound|engineering": 1796144102,
 "bp|accounting az control reporting upstream": 1796917355,
 "bp|control engineer instrument oman upstream": 1796587711,
 "bp|culture oman people upstream": 1796587711,
@@ -8144,7 +8143,6 @@
 "cme|ai applied research": 1797031911,
 "cme|ai applied research round year": 1797018355,
 "cme|analytics data": 1796332442,
-"cme|cyber defense monitoring": 1796144102,
 "cme|data investigations market regulation": 1798058387,
 "cme|otc products rates": 1796933837,
 "cnh industrial|firmware software": 1798735035,
@@ -11608,8 +11606,8 @@
 "northwell health|engineer software urology": 1797972527,
 "northwell health|pharmacy vivohealth": 1797437391,
 "northwestern energy|analyst geospatial": 1796586270,
-"northwestern medicine|assistant forest hospital lake medicine northwestern physician pre program undergraduate": 1797000848,
-"northwestern medicine|assistant hospital memorial northwestern physician pre program undergraduate": 1797000848,
+"northwestern medicine|assistant forest hospital lake medicine northwestern physician pre program undergraduate": 1798736295,
+"northwestern medicine|assistant hospital memorial northwestern physician pre program undergraduate": 1798736295,
 "northwestern medicine|information services": 1796248580,
 "northwestern medicine|med pre program undergraduate": 1797023330,
 "northwestern medicine|pre program psychology undergraduate": 1797001391,
@@ -11618,7 +11616,6 @@
 "novartis|data development digital drug product schaftenau solutions stewardship tirol": 1797414702,
 "novelis|analytics consumption data": 1797401861,
 "novogradac|analyst junior": 1798494691,
-"nov|engineering gas industry oil": 1796144102,
 "nowadays|engineer product": 1798023971,
 "nrel|agentic emt graduate modeling power round si simulations system year": 1797375458,
 "nrel|agrivoltaics graduate modeling": 1797275209,
@@ -12066,7 +12063,6 @@
 "powell|engineering manufacturing": 1798412066,
 "powell|engineering mechanical": 1798413180,
 "powell|sourcing strategic": 1798412066,
-"ppg industries|data management master": 1796144102,
 "pratt industries|automation digital systems": 1797529266,
 "precision strip|developer software": 1798589680,
 "premier bankcard|development premier software": 1796415094,
@@ -14521,7 +14517,6 @@
 "zoetis|formulations pharmaceutical": 1797971703,
 "zoetis|global manufacturing technology": 1797014551,
 "zoetis|information security": 1796244098,
-"zoetis|managed services": 1796144102,
 "zoll medical|application it": 1796738812,
 "zoll medical|development engineering test": 1796772828,
 "zoll medical|electrical engineering": 1796411618,
@@ -14537,5 +14532,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2763
+"sweep_n": 2764
 }
