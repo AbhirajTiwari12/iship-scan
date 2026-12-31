@@ -6046,7 +6046,7 @@
 "greenhouse:interwellhealth": 52,
 "greenhouse:layerzerolabs": 52,
 "greenhouse:lucidbots": 89,
-"greenhouse:omnicomhealth": 40,
+"greenhouse:omnicomhealth": 42,
 "greenhouse:qgenda": 93,
 "greenhouse:shein": 118,
 "greenhouse:speechmatics": 64,
@@ -6319,7 +6319,7 @@
 "lever:commonlit": 19,
 "lever:gravie": 90,
 "lever:zushealth": 74,
-"rippling:duku-ai": 89,
+"rippling:duku-ai": 91,
 "workable:coldquanta": 56,
 "workable:twgai": 103,
 "workday:23andme|wd5|23": 9,
@@ -6403,24 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798686021,
 "last_run": {
-"boards": 865,
-"duration_s": 194.3,
+"boards": 4974,
+"duration_s": 509.4,
 "errors": {
-"0": 46,
-"429": 273
+"0": 64,
+"404": 2,
+"429": 1099
 },
 "excluded_citizen_only": 0,
-"failed": 319,
+"failed": 1165,
 "immediate": 0,
-"interns": 2998,
-"jobs": 54793,
+"interns": 7201,
+"jobs": 177652,
 "new_alerts": 0,
-"ok": 546,
-"ran_at": "2026-12-31 03:23 ET",
-"throttled": 319,
+"ok": 3809,
+"ran_at": "2026-12-31 03:45 ET",
+"throttled": 1163,
 "top_boards": 403,
-"top_ok": 368,
-"tracked_intern_postings": 38804
+"top_ok": 334,
+"tracked_intern_postings": 38810
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14648,7 +14649,6 @@
 "zeiss|cfd effects f m simulation triboelectric x": 1796319553,
 "zeiss|d f m r x": 1797133816,
 "zeiss|development f global m organizational x": 1797593175,
-"zeiss|f internal m venturing x": 1796113737,
 "zeiss|f m metrology optical x": 1796642123,
 "zeiss|f m micro optical simulations structures wave x": 1796114850,
 "zeiss|f m modeling simulation systems thermal x": 1797593175,
@@ -14686,5 +14686,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2742
+"sweep_n": 2744
 }
