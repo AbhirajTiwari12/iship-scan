@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Controls Engineering Intern",
-"company": "Vulcan Elements",
-"posted_at": "2026-12-17 12:02 ET",
-"link": "https://job-boards.greenhouse.io/vulcanelements/jobs/5503766008",
-"detected_at": "2026-12-17 12:03 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Embedded/Firmware",
-"location": "Benson, North Carolina",
-"dc_area": "",
-"eligibility": "US_PERSON_OK (U.S. Person)",
-"level": "",
-"score": 40,
-"source": "greenhouse",
-"id": "gh:vulcanelements:5503766008",
-"_ts": 1797527012
-},
-{
 "role_title": "RF Design Engineering Intern",
 "company": "Analog Devices",
 "posted_at": "2026-12-17 12:15 ET (first seen)",
@@ -53312,5 +53293,43 @@
 "source": "smartrecruiters",
 "id": "sr:NorthwesternMedicine:744000169536089",
 "_ts": 1798736295
+},
+{
+"role_title": "Analog Design Intern",
+"company": "Marvell",
+"posted_at": "2026-12-31 12:07 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/VN---Da-Nang/Analog-Design-Intern_2604583",
+"detected_at": "2026-12-31 12:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "VN - Da Nang",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers:2604583",
+"_ts": 1798736866
+},
+{
+"role_title": "Analog Layout Intern",
+"company": "Marvell",
+"posted_at": "2026-12-31 12:07 ET (first seen)",
+"link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/VN---Da-Nang/Analog-Layout-Intern_2604594",
+"detected_at": "2026-12-31 12:07 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "Hardware/Chips",
+"location": "VN - Da Nang",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 87,
+"source": "workday",
+"id": "wd:marvell:MarvellCareers:2604594",
+"_ts": 1798736866
 }
 ]
