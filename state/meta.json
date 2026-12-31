@@ -6042,7 +6042,7 @@
 "greenhouse:drivewealth": 86,
 "greenhouse:fschumacherco": 6,
 "greenhouse:goldenpetbrands": 28,
-"greenhouse:hankooktireamericacorp": 111,
+"greenhouse:hankooktireamericacorp": 113,
 "greenhouse:interwellhealth": 52,
 "greenhouse:layerzerolabs": 55,
 "greenhouse:lucidbots": 89,
@@ -6404,22 +6404,22 @@
 "last_digest": 1798686021,
 "last_run": {
 "boards": 863,
-"duration_s": 194.9,
+"duration_s": 197.7,
 "errors": {
-"0": 56,
-"429": 276
+"0": 59,
+"429": 272
 },
 "excluded_citizen_only": 0,
-"failed": 332,
+"failed": 331,
 "immediate": 0,
-"interns": 2985,
-"jobs": 54215,
+"interns": 2982,
+"jobs": 54540,
 "new_alerts": 0,
-"ok": 531,
-"ran_at": "2026-12-31 06:13 ET",
-"throttled": 332,
+"ok": 532,
+"ran_at": "2026-12-31 06:43 ET",
+"throttled": 331,
 "top_boards": 404,
-"top_ok": 353,
+"top_ok": 356,
 "tracked_intern_postings": 38830
 },
 "sigs": {
@@ -11095,7 +11095,6 @@
 "microsoft|design product": 1796668283,
 "microsoft|engineer future mechanical pathfinding platforms research server solutions thermo": 1796846200,
 "microsoft|engineer opportunities students university ux": 1798050263,
-"microsoft|engineer ux": 1796125052,
 "microsoft|foundations language large model research": 1798678186,
 "microsoft|gliders mind research": 1796177219,
 "microsoft|innovation manager program senior": 1796177219,
@@ -12899,7 +12898,6 @@
 "sanofi|6 development months mrna process": 1797004886,
 "sanofi|6 diseases months pharmacovigilance rare": 1796395612,
 "sanofi|affairs medical neurology": 1797589636,
-"sanofi|affairs medical oncology student worker": 1796124872,
 "sanofi|ai analytical cambridge chemistry nmr": 1796664169,
 "sanofi|all experience genders support workplace": 1796397793,
 "sanofi|analytical bioassay development framingham impurities ma": 1796698850,
@@ -14637,5 +14635,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2754
+"sweep_n": 2756
 }
