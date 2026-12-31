@@ -6022,7 +6022,7 @@
 "ashby:corvus-robotics": 56,
 "ashby:cursor": 443,
 "ashby:dittoai": 56,
-"ashby:icon": 31,
+"ashby:icon": 32,
 "ashby:lendable": 94,
 "ashby:limble": 116,
 "ashby:oligo": 59,
@@ -6031,16 +6031,16 @@
 "greenhouse:60decibelsinc": 67,
 "greenhouse:abnormalsecurity": 109,
 "greenhouse:adelphirealworld": 42,
-"greenhouse:affirmedrxpbc": 5,
+"greenhouse:affirmedrxpbc": 6,
 "greenhouse:amca": 101,
 "greenhouse:apolloio": 120,
-"greenhouse:auctane": 112,
+"greenhouse:auctane": 113,
 "greenhouse:breezecash": 52,
 "greenhouse:coursera": 111,
 "greenhouse:cribl": 105,
 "greenhouse:defenseunicorns": 52,
 "greenhouse:drivewealth": 86,
-"greenhouse:fschumacherco": 5,
+"greenhouse:fschumacherco": 6,
 "greenhouse:goldenpetbrands": 28,
 "greenhouse:hankooktireamericacorp": 110,
 "greenhouse:interwellhealth": 52,
@@ -6403,23 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798686021,
 "last_run": {
-"boards": 862,
-"duration_s": 198.5,
+"boards": 4986,
+"duration_s": 538.2,
 "errors": {
-"0": 46,
-"429": 267
+"0": 58,
+"404": 4,
+"429": 1099
 },
 "excluded_citizen_only": 0,
-"failed": 313,
-"immediate": 1,
-"interns": 2990,
-"jobs": 54941,
-"new_alerts": 1,
-"ok": 549,
-"ran_at": "2026-12-31 02:05 ET",
-"throttled": 313,
+"failed": 1161,
+"immediate": 0,
+"interns": 7178,
+"jobs": 178176,
+"new_alerts": 0,
+"ok": 3825,
+"ran_at": "2026-12-31 02:18 ET",
+"throttled": 1157,
 "top_boards": 403,
-"top_ok": 360,
+"top_ok": 352,
 "tracked_intern_postings": 38800
 },
 "sigs": {
@@ -14710,5 +14711,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2737
+"sweep_n": 2738
 }
