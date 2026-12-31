@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Atlantic Health Sports Medicine Summer Internship – Morristown",
-"company": "Atlantic Health System",
-"posted_at": "2026-12-17",
-"link": "https://erqh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/34824",
-"detected_at": "2026-12-17 13:58 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "General",
-"location": "Morristown, NJ, United States",
-"dc_area": "",
-"eligibility": "US_PERSON_OK (permanent resident)",
-"level": "",
-"score": 33,
-"source": "oracle",
-"id": "or:erqh:CX_1001:34824",
-"_ts": 1797533931
-},
-{
 "role_title": "Software Engineering Intern",
 "company": "Intuitive Surgical",
 "posted_at": "2026-12-17 14:04 ET",
@@ -52419,5 +52400,24 @@
 "source": "feed:dreamwork",
 "id": "fd:dreamwork:40aa955e-6893-4349-9d4b-4768f9b899f0",
 "_ts": 1798743142
+},
+{
+"role_title": "College Intern - Technical",
+"company": "Teledyne",
+"posted_at": "2026-12-31 14:01 ET (first seen)",
+"link": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433",
+"detected_at": "2026-12-31 14:01 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "US - Woodridge, IL",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 76,
+"source": "workday",
+"id": "wd:flir:flircareers:REQ38433",
+"_ts": 1798743691
 }
 ]
