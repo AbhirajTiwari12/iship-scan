@@ -6317,7 +6317,7 @@
 "lever:3pillarglobal": 90,
 "lever:bumbleinc": 97,
 "lever:commonlit": 19,
-"lever:gravie": 91,
+"lever:gravie": 93,
 "lever:zushealth": 74,
 "rippling:duku-ai": 92,
 "workable:coldquanta": 56,
@@ -6403,24 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798686021,
 "last_run": {
-"boards": 861,
-"duration_s": 196.9,
+"boards": 4969,
+"duration_s": 550.2,
 "errors": {
-"0": 50,
-"429": 271
+"0": 35,
+"404": 1,
+"429": 1058
 },
 "excluded_citizen_only": 0,
-"failed": 321,
+"failed": 1094,
 "immediate": 0,
-"interns": 2995,
-"jobs": 54707,
+"interns": 7290,
+"jobs": 179950,
 "new_alerts": 0,
-"ok": 540,
-"ran_at": "2026-12-31 05:15 ET",
-"throttled": 321,
+"ok": 3875,
+"ran_at": "2026-12-31 05:37 ET",
+"throttled": 1093,
 "top_boards": 403,
-"top_ok": 360,
-"tracked_intern_postings": 38819
+"top_ok": 364,
+"tracked_intern_postings": 38821
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9148,7 +9149,6 @@
 "ge healthcare|leadership management operations program": 1796407115,
 "ge healthcare|student worker": 1798475571,
 "ge vernova|1 conversion engineering power storage": 1796654248,
-"ge vernova|1 engineering services": 1796120921,
 "ge vernova|11 3 analyst category decarbonization sbti scope": 1796859814,
 "ge vernova|12 6 engineering ge manufacturing months schenectady vernova": 1797537505,
 "ge vernova|2 castings cores": 1797352545,
@@ -9184,7 +9184,6 @@
 "ge vernova|itr operations services": 1796669883,
 "ge vernova|leadership management product program": 1797352545,
 "ge vernova|power systems": 1796901226,
-"ge vernova|services": 1796120921,
 "ge vernova|sourcing strategic": 1796653709,
 "geico|ai applied learning machine research": 1797885646,
 "geico|ai software tdp": 1796747394,
@@ -14675,5 +14674,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2750
+"sweep_n": 2752
 }
