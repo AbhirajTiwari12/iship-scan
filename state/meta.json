@@ -6022,7 +6022,7 @@
 "ashby:corvus-robotics": 56,
 "ashby:cursor": 443,
 "ashby:dittoai": 56,
-"ashby:icon": 32,
+"ashby:icon": 34,
 "ashby:lendable": 94,
 "ashby:limble": 116,
 "ashby:oligo": 59,
@@ -6034,7 +6034,7 @@
 "greenhouse:affirmedrxpbc": 6,
 "greenhouse:amca": 101,
 "greenhouse:apolloio": 120,
-"greenhouse:auctane": 113,
+"greenhouse:auctane": 115,
 "greenhouse:breezecash": 52,
 "greenhouse:coursera": 111,
 "greenhouse:cribl": 105,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798686021,
 "last_run": {
-"boards": 4986,
-"duration_s": 538.2,
+"boards": 4984,
+"duration_s": 530.0,
 "errors": {
-"0": 58,
-"404": 4,
-"429": 1099
+"0": 46,
+"404": 2,
+"429": 1113
 },
 "excluded_citizen_only": 0,
 "failed": 1161,
 "immediate": 0,
-"interns": 7178,
-"jobs": 178176,
+"interns": 7257,
+"jobs": 178420,
 "new_alerts": 0,
-"ok": 3825,
-"ran_at": "2026-12-31 02:18 ET",
-"throttled": 1157,
+"ok": 3823,
+"ran_at": "2026-12-31 02:46 ET",
+"throttled": 1159,
 "top_boards": 403,
-"top_ok": 352,
-"tracked_intern_postings": 38800
+"top_ok": 365,
+"tracked_intern_postings": 38802
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6653,7 +6653,6 @@
 "airbus|acols11": 1797321218,
 "airbus|acols12": 1796695995,
 "airbus|acols21": 1798177383,
-"airbus|acolsl": 1796110275,
 "airbus|acolsmb": 1797403521,
 "airbus|acoq6": 1796346598,
 "airbus|aerodynamic ai d driven f m simulations": 1796657215,
@@ -12174,7 +12173,6 @@
 "port authority of ny and nj|photography videography": 1796963518,
 "port authority of ny and nj|programs security technology": 1797049694,
 "portage learning|development software": 1796870825,
-"portland state university foundation|assistant data technology": 1796110275,
 "postman|ai engineer": 1798571316,
 "post|abap programming sap": 1796948018,
 "post|analytics applied": 1796859104,
@@ -14711,5 +14709,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2738
+"sweep_n": 2740
 }

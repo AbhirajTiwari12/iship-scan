@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Driver Apprentice-City",
-"company": "FedEx Freight",
-"posted_at": "2026-12-17 02:35 ET (first seen)",
-"link": "https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFGJNGrand-Junction/Driver-Apprentice-City_RC7106",
-"detected_at": "2026-12-17 02:35 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "Embedded/Firmware",
-"location": "FXF-US/USA/FXFGJN/Grand Junction",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "workday",
-"id": "wd:freight:FXF_External_Career_Site:RC7106",
-"_ts": 1797492940
-},
-{
 "role_title": "Software Engineer Intern",
 "company": "Clario",
 "posted_at": "2026-12-17 03:07 ET",
