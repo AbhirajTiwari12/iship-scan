@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Intern, GTM Business Systems & Automation",
-"company": "Planet",
-"posted_at": "2026-12-17 13:12 ET",
-"link": "https://job-boards.greenhouse.io/planetlabs/jobs/8448331",
-"detected_at": "2026-12-17 13:12 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "B",
-"category": "SWE",
-"location": "San Francisco, CA",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 94,
-"source": "greenhouse",
-"id": "gh:planetlabs:8448331",
-"_ts": 1797531156
-},
-{
-"role_title": "Research Scientist Intern - Summer 2027",
-"company": "PhysicsX",
-"posted_at": "2026-12-17 13:10 ET",
-"link": "https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5083341101",
-"detected_at": "2026-12-17 13:12 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "AI/ML",
-"location": "New York, United States",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "greenhouse",
-"id": "gh:earlycareers-px:5083341101",
-"_ts": 1797531156
-},
-{
 "role_title": "Intern, Total Rewards",
 "company": "Planet",
 "posted_at": "2026-12-17 13:13 ET",
@@ -51849,5 +51811,24 @@
 "source": "workday",
 "id": "wd:selfhelp:SELF_HELP_CAREERS:R-100589",
 "_ts": 1798740302
+},
+{
+"role_title": "Strategic Funding & Patient Access Intern",
+"company": "Intuitive",
+"posted_at": "2026-12-31 13:14 ET (first seen)",
+"link": "https://jobs.smartrecruiters.com/Intuitive/744000169536417?utm_source=zapply",
+"detected_at": "2026-12-31 13:14 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B-",
+"category": "General",
+"location": "Sunnyvale, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 82,
+"source": "feed:zapply",
+"id": "fd:zapply:https://jobs.smartrecruiters.com/Intuitive/744000169536417",
+"_ts": 1798740868
 }
 ]
