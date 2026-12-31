@@ -6045,7 +6045,7 @@
 "greenhouse:layerzerolabs": 52,
 "greenhouse:lucidbots": 89,
 "greenhouse:omnicomhealth": 39,
-"greenhouse:qgenda": 92,
+"greenhouse:qgenda": 93,
 "greenhouse:shein": 118,
 "greenhouse:speechmatics": 64,
 "greenhouse:tribalscale": 10,
@@ -6312,11 +6312,11 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 89,
+"lever:3pillarglobal": 90,
 "lever:bumbleinc": 97,
 "lever:commonlit": 14,
 "lever:gravie": 90,
-"lever:zushealth": 73,
+"lever:zushealth": 74,
 "rippling:duku-ai": 88,
 "workable:coldquanta": 56,
 "workable:twgai": 103,
@@ -6402,24 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798677007,
 "last_run": {
-"boards": 865,
-"duration_s": 183.5,
+"boards": 4789,
+"duration_s": 364.7,
 "errors": {
-"0": 39,
-"429": 266
+"0": 22,
+"404": 3,
+"429": 807
 },
 "excluded_citizen_only": 0,
-"failed": 305,
-"immediate": 0,
-"interns": 3031,
-"jobs": 55350,
-"new_alerts": 1,
-"ok": 560,
-"ran_at": "2026-12-30 19:46 ET",
-"throttled": 305,
+"failed": 832,
+"immediate": 1,
+"interns": 7505,
+"jobs": 183256,
+"new_alerts": 2,
+"ok": 3957,
+"ran_at": "2026-12-30 19:49 ET",
+"throttled": 829,
 "top_boards": 404,
-"top_ok": 367,
-"tracked_intern_postings": 38697
+"top_ok": 380,
+"tracked_intern_postings": 38714
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8566,6 +8567,7 @@
 "democratic governors association|fundraising": 1796248580,
 "democratic governors association|research": 1796248580,
 "densityai|technical": 1797628506,
+"dentsu|account": 1798678186,
 "denver|control mosquito quality water": 1797267850,
 "denver|fleet mechanic": 1796439111,
 "des moines performing arts|camp costume musical theater": 1798136142,
@@ -9045,7 +9047,6 @@
 "fortive|contracts management": 1796090737,
 "fortive|design industrial": 1797353909,
 "fortive|ehs specialist": 1796088195,
-"fortive|engineer service": 1796086006,
 "fortive|validation verification": 1796850738,
 "fortrea|aiml development rapid studio": 1796739936,
 "fortrea|analytics business durham nc operations": 1796125796,
@@ -11164,6 +11165,7 @@
 "microsoft|engineer future mechanical pathfinding platforms research server solutions thermo": 1796846200,
 "microsoft|engineer opportunities students university ux": 1798050263,
 "microsoft|engineer ux": 1796125052,
+"microsoft|foundations language large model research": 1798678186,
 "microsoft|gliders mind research": 1796177219,
 "microsoft|innovation manager program senior": 1796177219,
 "microsoft|manager mentorship program skilling": 1797560117,
@@ -14744,5 +14746,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2710
+"sweep_n": 2711
 }

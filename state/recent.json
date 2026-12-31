@@ -55459,5 +55459,43 @@
 "source": "feed:vansh",
 "id": "fd:vansh:3c550e6c-200a-41cd-9669-972e924cbea2",
 "_ts": 1798677986
+},
+{
+"role_title": "Research Intern - Large Language Model Foundations",
+"company": "Microsoft",
+"posted_at": "2026-12-30 19:43 ET",
+"link": "https://apply.careers.microsoft.com/careers/job/1970393557168603",
+"detected_at": "2026-12-30 19:49 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "B",
+"category": "AI/ML",
+"location": "United States, Washington, Redmond",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 94,
+"source": "microsoft",
+"id": "msft:1970393557168603",
+"_ts": 1798678186
+},
+{
+"role_title": "Account Intern",
+"company": "Dentsu",
+"posted_at": "2026-12-30 19:49 ET (first seen)",
+"link": "https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/HoChiMinhCity/Account-Intern_R1138824",
+"detected_at": "2026-12-30 19:49 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Ho Chi Minh City",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workday",
+"id": "wd:dentsuaegis:DAN_GLOBAL:R1138824",
+"_ts": 1798678186
 }
 ]
