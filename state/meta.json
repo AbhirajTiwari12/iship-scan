@@ -6015,7 +6015,7 @@
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 31,
 "ashby:ai-bio": 49,
-"ashby:apiphany": 42,
+"ashby:apiphany": 43,
 "ashby:bridger": 56,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 412,
 "ashby:context": 95,
@@ -6031,8 +6031,8 @@
 "greenhouse:60decibelsinc": 67,
 "greenhouse:abnormalsecurity": 109,
 "greenhouse:adelphirealworld": 42,
-"greenhouse:affirmedrxpbc": 4,
-"greenhouse:amca": 100,
+"greenhouse:affirmedrxpbc": 5,
+"greenhouse:amca": 101,
 "greenhouse:apolloio": 120,
 "greenhouse:auctane": 112,
 "greenhouse:breezecash": 52,
@@ -6040,7 +6040,7 @@
 "greenhouse:cribl": 105,
 "greenhouse:defenseunicorns": 52,
 "greenhouse:drivewealth": 86,
-"greenhouse:fschumacherco": 4,
+"greenhouse:fschumacherco": 5,
 "greenhouse:goldenpetbrands": 28,
 "greenhouse:hankooktireamericacorp": 110,
 "greenhouse:interwellhealth": 52,
@@ -6316,7 +6316,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 90,
 "lever:bumbleinc": 97,
-"lever:commonlit": 18,
+"lever:commonlit": 19,
 "lever:gravie": 90,
 "lever:zushealth": 74,
 "rippling:duku-ai": 88,
@@ -6403,25 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798686021,
 "last_run": {
-"boards": 4990,
-"duration_s": 489.7,
+"boards": 862,
+"duration_s": 198.5,
 "errors": {
 "0": 46,
-"404": 5,
-"429": 1114
+"429": 267
 },
 "excluded_citizen_only": 0,
-"failed": 1165,
-"immediate": 0,
-"interns": 7289,
-"jobs": 178981,
-"new_alerts": 0,
-"ok": 3825,
-"ran_at": "2026-12-31 01:49 ET",
-"throttled": 1160,
+"failed": 313,
+"immediate": 1,
+"interns": 2990,
+"jobs": 54941,
+"new_alerts": 1,
+"ok": 549,
+"ran_at": "2026-12-31 02:05 ET",
+"throttled": 313,
 "top_boards": 403,
-"top_ok": 361,
-"tracked_intern_postings": 38798
+"top_ok": 360,
+"tracked_intern_postings": 38800
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7674,6 +7673,7 @@
 "boston scientific|ai engineer engineering equipment vision": 1796157286,
 "boston scientific|arden development hills mn process": 1796146428,
 "boston scientific|assurance design engineer": 1796429146,
+"boston scientific|assurance design engineer quality": 1798700705,
 "boston scientific|biostatistics urology": 1797459392,
 "boston scientific|d data r research science": 1796693761,
 "boston scientific|d electrophysiology engineering r": 1797013148,
@@ -14710,5 +14710,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2736
+"sweep_n": 2737
 }
