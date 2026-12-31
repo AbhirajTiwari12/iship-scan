@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Software Engineer Intern",
-"company": "Clear Lakes Dental Franchise",
-"posted_at": "2026-12-16 19:00 ET",
-"link": "https://go.vansh.nyc/23B",
-"detected_at": "2026-12-17 11:50 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Little Canada, MN",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 40,
-"source": "feed:vansh",
-"id": "fd:vansh:76a42f15-f37e-4f24-845b-8ac0a1fca690",
-"_ts": 1797526244
-},
-{
 "role_title": "Cyber Security Intern",
 "company": "Analytical Mechanics Associates",
 "posted_at": "2026-12-17 11:54 ET (first seen)",
@@ -53312,5 +53293,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002",
 "_ts": 1798735673
+},
+{
+"role_title": "Technical Intern",
+"company": "DXC Technology",
+"posted_at": "2026-12-31 11:51 ET (first seen)",
+"link": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/ESP---VC---VALENCIA/Technical-Intern_51597319",
+"detected_at": "2026-12-31 11:51 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "SWE",
+"location": "ESP - VC - VALENCIA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 78,
+"source": "workday",
+"id": "wd:dxctechnology:dxcjobs:51597319",
+"_ts": 1798735875
 }
 ]
