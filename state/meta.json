@@ -6402,24 +6402,24 @@
 "fails_v": 2,
 "last_digest": 1798686021,
 "last_run": {
-"boards": 863,
-"duration_s": 202.8,
+"boards": 4971,
+"duration_s": 329.5,
 "errors": {
-"0": 51,
-"429": 269
+"0": 40,
+"429": 1049
 },
 "excluded_citizen_only": 0,
-"failed": 320,
+"failed": 1089,
 "immediate": 0,
-"interns": 2975,
-"jobs": 54829,
+"interns": 7271,
+"jobs": 180069,
 "new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-30 22:00 ET",
-"throttled": 320,
+"ok": 3882,
+"ran_at": "2026-12-30 22:06 ET",
+"throttled": 1089,
 "top_boards": 403,
-"top_ok": 357,
-"tracked_intern_postings": 38763
+"top_ok": 359,
+"tracked_intern_postings": 38766
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11793,7 +11793,6 @@
 "nvidia|agentic analysis engineering log software": 1798646464,
 "nvidia|agentic automation management program technical tools workflows": 1797016253,
 "nvidia|agentic cybersecurity phd research": 1797466710,
-"nvidia|ai applications engineer hardware physical": 1796094132,
 "nvidia|ai communications local marketing": 1797390536,
 "nvidia|ai content creation gaming management mba pc product": 1798497786,
 "nvidia|ai developer performance soc technology": 1796305887,
@@ -12349,7 +12348,6 @@
 "racetrac|data governance": 1796424894,
 "racetrac|data science": 1796157647,
 "racetrac|developer software": 1796111941,
-"racetrac|development software": 1796094132,
 "racetrac|gulf trading": 1796319553,
 "racetrac|it operations": 1796156563,
 "racetrac|sourcing strategic": 1797367427,
@@ -14730,7 +14728,6 @@
 "zollmedical|application it": 1796963518,
 "zoll|engineering software": 1798137954,
 "zoox|51658 campaign com data github https internships jobs medium phd readme scientist source swejoblists utm zoox": 1796121641,
-"zoox|data scientist": 1796094132,
 "zoox|experience researcher rider ux": 1796771436,
 "zotec partners|information security": 1796838350,
 "zurich insurance|ai project senior": 1797293276,
@@ -14740,5 +14737,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2719
+"sweep_n": 2720
 }
