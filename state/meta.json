@@ -6020,7 +6020,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 412,
 "ashby:context": 95,
 "ashby:corvus-robotics": 56,
-"ashby:cursor": 434,
+"ashby:cursor": 437,
 "ashby:dittoai": 56,
 "ashby:icon": 31,
 "ashby:lendable": 94,
@@ -6403,24 +6403,24 @@
 "last_digest": 1798677007,
 "last_run": {
 "boards": 864,
-"duration_s": 190.2,
+"duration_s": 193.6,
 "errors": {
-"0": 58,
+"0": 35,
 "404": 1,
-"429": 248
+"429": 275
 },
 "excluded_citizen_only": 0,
-"failed": 307,
-"immediate": 0,
-"interns": 2914,
-"jobs": 54687,
-"new_alerts": 0,
-"ok": 557,
-"ran_at": "2026-12-30 21:11 ET",
-"throttled": 306,
+"failed": 311,
+"immediate": 1,
+"interns": 3051,
+"jobs": 55086,
+"new_alerts": 1,
+"ok": 553,
+"ran_at": "2026-12-30 21:23 ET",
+"throttled": 310,
 "top_boards": 404,
-"top_ok": 381,
-"tracked_intern_postings": 38731
+"top_ok": 362,
+"tracked_intern_postings": 38733
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6724,6 +6724,7 @@
 "ally financial|engineering software technology": 1796693761,
 "ally|engineering software technology": 1796666069,
 "altar d state|design": 1796849058,
+"altera|architecture graduate network": 1798683836,
 "altera|embedded solutions": 1796427640,
 "altis|engineering software": 1798573204,
 "altren ai|ai data learning optimization reinforcement science simulation": 1798510471,
@@ -9848,7 +9849,6 @@
 "idaho national laboratory|awareness cybersecurity program": 1797049694,
 "idaho national laboratory|case cyber development engineering informed model use": 1797049694,
 "idaho national laboratory|data science": 1796963518,
-"idaho national laboratory|development digital twin": 1796091281,
 "idaho national laboratory|electronics hardened radiation simulation": 1798675391,
 "idaho national laboratory|embedded engineer software": 1798675391,
 "idaho national laboratory|embedded engineering software": 1797966982,
@@ -12062,7 +12062,6 @@
 "philips|all fulfillment genders order": 1796343124,
 "philips|all genders pay purchase to": 1797624399,
 "philips|all genders planning site": 1796725941,
-"philips|apprentice d r": 1796091630,
 "philips|at ct ra suzhou": 1796283117,
 "philips|automated molding vision": 1796811255,
 "philips|automation system test": 1797861066,
@@ -14728,5 +14727,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2716
+"sweep_n": 2717
 }
