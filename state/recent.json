@@ -49037,5 +49037,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:9601e6bf-bf1b-4efb-8ec3-006daba7d1ec",
 "_ts": 1798801519
+},
+{
+"role_title": "Westerly Engineering Intern RI 02891",
+"company": "AMETEK",
+"posted_at": "2027-01-01 06:56 ET (first seen)",
+"link": "https://jobs.ametek.com/job/Westerly-Engineering-Intern-RI-02891/1455744200/?utm_source=zapply",
+"detected_at": "2027-01-01 06:56 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C",
+"category": "Other Eng",
+"location": "Westerly, US",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 68,
+"source": "feed:zapply",
+"id": "fd:zapply:https://jobs.ametek.com/job/Westerly-Engineering-Intern-RI-02891/1455744200/",
+"_ts": 1798804605
 }
 ]

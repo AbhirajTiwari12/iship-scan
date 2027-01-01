@@ -6023,7 +6023,7 @@
 "ashby:cursor": 457,
 "ashby:dittoai": 60,
 "ashby:icon": 39,
-"ashby:kirin": 9,
+"ashby:kirin": 10,
 "ashby:lendable": 98,
 "ashby:limble": 121,
 "ashby:oligo": 59,
@@ -6043,7 +6043,7 @@
 "greenhouse:drivewealth": 90,
 "greenhouse:fschumacherco": 10,
 "greenhouse:goldenpetbrands": 31,
-"greenhouse:hankooktireamericacorp": 117,
+"greenhouse:hankooktireamericacorp": 118,
 "greenhouse:interwellhealth": 56,
 "greenhouse:layerzerolabs": 60,
 "greenhouse:lucidbots": 89,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 4977,
-"duration_s": 534.7,
+"boards": 4787,
+"duration_s": 355.6,
 "errors": {
-"0": 31,
+"0": 33,
 "404": 2,
-"429": 1053
+"429": 854
 },
 "excluded_citizen_only": 0,
-"failed": 1086,
-"immediate": 0,
-"interns": 7057,
-"jobs": 179371,
-"new_alerts": 0,
-"ok": 3891,
-"ran_at": "2027-01-01 06:47 ET",
-"throttled": 1084,
+"failed": 889,
+"immediate": 1,
+"interns": 7160,
+"jobs": 181109,
+"new_alerts": 1,
+"ok": 3898,
+"ran_at": "2027-01-01 06:56 ET",
+"throttled": 887,
 "top_boards": 404,
-"top_ok": 378,
-"tracked_intern_postings": 39093
+"top_ok": 377,
+"tracked_intern_postings": 39094
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6818,7 +6818,7 @@
 "ames construction|engineering": 1796415094,
 "ametek|02038 electrical engineering franklin ma": 1797394938,
 "ametek|02038 engineering franklin ma mechanical": 1797394938,
-"ametek|02891 engineering ri westerly": 1796445192,
+"ametek|02891 engineering ri westerly": 1798804605,
 "ametek|03055 cnc milford nh student": 1797117771,
 "ametek|03055 milford nh omni student": 1797926256,
 "ametek|07645 coining engineering montvale nj": 1798242522,
@@ -14202,5 +14202,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2842
+"sweep_n": 2843
 }
