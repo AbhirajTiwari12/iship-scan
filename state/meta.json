@@ -6029,9 +6029,9 @@
 "ashby:oligo": 59,
 "ashby:parabola-io": 96,
 "ashby:the-robotics-company": 121,
-"greenhouse:60decibelsinc": 68,
+"greenhouse:60decibelsinc": 70,
 "greenhouse:abnormalsecurity": 111,
-"greenhouse:adelphirealworld": 43,
+"greenhouse:adelphirealworld": 45,
 "greenhouse:affirmedrxpbc": 11,
 "greenhouse:amca": 101,
 "greenhouse:apolloio": 124,
@@ -6403,24 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 870,
-"duration_s": 212.0,
+"boards": 4983,
+"duration_s": 495.5,
 "errors": {
-"0": 65,
-"429": 269
+"0": 55,
+"404": 2,
+"429": 1107
 },
 "excluded_citizen_only": 0,
-"failed": 334,
+"failed": 1164,
 "immediate": 0,
-"interns": 2825,
-"jobs": 54364,
+"interns": 7060,
+"jobs": 178577,
 "new_alerts": 0,
-"ok": 536,
-"ran_at": "2027-01-01 00:08 ET",
-"throttled": 334,
+"ok": 3819,
+"ran_at": "2027-01-01 00:32 ET",
+"throttled": 1162,
 "top_boards": 403,
-"top_ok": 344,
-"tracked_intern_postings": 39047
+"top_ok": 352,
+"tracked_intern_postings": 39049
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8933,7 +8934,6 @@
 "forward networks|engineering productivity": 1796837396,
 "forwardnetworks|ai engineering": 1796963518,
 "forwardnetworks|apps engineer java software team": 1796963518,
-"four seasons|": 1796188840,
 "four seasons|culture people": 1796642123,
 "fox|angeles ca corporation fox los program": 1796662801,
 "fox|angeles ca fox los program technology": 1796668891,
@@ -14268,5 +14268,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2814
+"sweep_n": 2816
 }
