@@ -6403,25 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 4988,
-"duration_s": 447.7,
+"boards": 863,
+"duration_s": 197.3,
 "errors": {
-"0": 45,
-"404": 3,
-"429": 1039
+"0": 40,
+"429": 259
 },
 "excluded_citizen_only": 0,
-"failed": 1087,
-"immediate": 0,
-"interns": 7214,
-"jobs": 179802,
-"new_alerts": 3,
-"ok": 3901,
-"ran_at": "2027-01-01 01:57 ET",
-"throttled": 1084,
+"failed": 299,
+"immediate": 1,
+"interns": 2914,
+"jobs": 55235,
+"new_alerts": 1,
+"ok": 564,
+"ran_at": "2027-01-01 02:04 ET",
+"throttled": 299,
 "top_boards": 403,
-"top_ok": 362,
-"tracked_intern_postings": 39065
+"top_ok": 368,
+"tracked_intern_postings": 39066
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7625,6 +7624,7 @@
 "boston scientific|d electrophysiology engineering r": 1797013148,
 "boston scientific|d engineering r software urology": 1796749624,
 "boston scientific|data engineering science": 1797355368,
+"boston scientific|engineer quality supplier": 1798787086,
 "boston scientific|engineer software": 1796751006,
 "boston scientific|engineer software test": 1797529999,
 "boston scientific|engineering supplier": 1797370854,

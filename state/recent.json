@@ -50044,5 +50044,24 @@
 "source": "workday",
 "id": "wd:cibc:campus:2626131",
 "_ts": 1798786635
+},
+{
+"role_title": "Supplier Quality Engineer Intern",
+"company": "Boston Scientific",
+"posted_at": "2027-01-01 02:04 ET (first seen)",
+"link": "https://bostonscientific.eightfold.ai/careers/job/563602814109950?utm_source=zapply",
+"detected_at": "2027-01-01 02:04 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "Arden Hills US-MN, United...",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 74,
+"source": "feed:zapply",
+"id": "fd:zapply:https://bostonscientific.eightfold.ai/careers/job/563602814109950",
+"_ts": 1798787086
 }
 ]
