@@ -6026,7 +6026,7 @@
 "ashby:kirin": 10,
 "ashby:lendable": 98,
 "ashby:limble": 121,
-"ashby:oligo": 62,
+"ashby:oligo": 63,
 "ashby:parabola-io": 101,
 "ashby:the-robotics-company": 121,
 "greenhouse:60decibelsinc": 72,
@@ -6053,7 +6053,7 @@
 "greenhouse:speechmatics": 68,
 "greenhouse:tribalscale": 14,
 "greenhouse:udemy": 445,
-"greenhouse:xai": 442,
+"greenhouse:xai": 445,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6316,7 +6316,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 94,
-"lever:bumbleinc": 97,
+"lever:bumbleinc": 98,
 "lever:commonlit": 23,
 "lever:gravie": 98,
 "lever:zushealth": 78,
@@ -6401,26 +6401,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798810340,
+"last_digest": 1798815726,
 "last_run": {
-"boards": 4973,
-"duration_s": 547.5,
+"boards": 863,
+"duration_s": 196.9,
 "errors": {
-"0": 35,
-"404": 2,
-"429": 1105
+"0": 54,
+"404": 1,
+"429": 258
 },
 "excluded_citizen_only": 0,
-"failed": 1142,
+"failed": 313,
 "immediate": 0,
-"interns": 6986,
-"jobs": 178480,
+"interns": 2849,
+"jobs": 54131,
 "new_alerts": 0,
-"ok": 3831,
-"ran_at": "2027-01-01 09:40 ET",
-"throttled": 1140,
+"ok": 550,
+"ran_at": "2027-01-01 10:02 ET",
+"throttled": 312,
 "top_boards": 404,
-"top_ok": 367,
+"top_ok": 372,
 "tracked_intern_postings": 39103
 },
 "sigs": {
@@ -8895,7 +8895,6 @@
 "forj medical|engineering software": 1798658367,
 "formfactor|automation engineer software": 1797267850,
 "formfactor|engineering semiconductor": 1797267850,
-"formlabsinternships|build team": 1796223159,
 "formlabs|design industrial": 1797016941,
 "formlabs|hardware integration systems": 1796507293,
 "formlabs|pipeline print software": 1797614773,
@@ -12314,7 +12313,6 @@
 "rocket mortgage|nfx philanthropic": 1796318833,
 "rocket mortgage|philanthropy research": 1796318833,
 "rocket mortgage|post production": 1796929284,
-"rocket mortgage|print technician": 1796223662,
 "rocket mortgage|securitization": 1797433984,
 "rocketdyne|electrical engineer": 1798299297,
 "rockwell automation|ai august engineering june software": 1797400355,
@@ -13488,7 +13486,6 @@
 "tkfc lc|design ux": 1797400163,
 "tkfc lc|management product": 1797400163,
 "tkms estaleiro brasil sul|design solutions": 1798655895,
-"tmeic|ai applications et26075 learning machine": 1796223159,
 "tmeic|ai applications learning machine": 1796247509,
 "tmeic|college et26156 is roanoke scholar": 1798476169,
 "tmna services|application bala cynwyd development engineering hybrid pa software": 1797785001,
@@ -14196,5 +14193,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2854
+"sweep_n": 2855
 }

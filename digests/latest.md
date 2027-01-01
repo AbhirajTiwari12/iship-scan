@@ -1,20 +1,11 @@
-# Internship digest — Fri Jan 01, 08:32 AM ET
+# Internship digest — Fri Jan 01, 10:02 AM ET
 
-**4 new** since the last digest · 27 more from the past 12h still worth applying to.
+**1 new** since the last digest · 30 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 2 new
+## Group 4 · Big-name non-tech companies with software teams — 1 new
 
-- **The Church of Jesus Christ of Latter-day Saints** — [Product Management Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290)  
-  Riverton, UT · posted 2027-01-01 06:29 ET · SWE · ❔ eligibility unverified
-- **The Church of Jesus Christ of Latter-day Saints** — [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280)  
-  Riverton, UT | Lehi, UT · posted 2027-01-01 06:29 ET · SWE · ❔ eligibility unverified
-
-## Group 4 · Big-name non-tech companies with software teams — 2 new
-
-- **Dollar Tree** — [Merchandising Intern Co-op - Advanced Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878)  
-  Chesapeake, VA · posted 2026-12-31 19:00 ET · G4 · SWE · 📍VA/MD · ❔ eligibility unverified
-- **Dollar Tree** — [Supply Chain Intern - Engineering & Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958)  
-  Chesapeake, VA · posted 2026-12-31 19:00 ET · G4 · SWE · 📍VA/MD · ❔ eligibility unverified
+- **Mayo Clinic** — [Intern Graduate - MSRF- Temporary](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/394711)  
+  Rochester, MN, United States · posted 2027-01-01 · G4 · General · ✅ US Person (PR ok)
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -50,8 +41,10 @@
 
 - **Oregon State University** — [Student Technical Assistant](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Aurora/Student-Technical-Assistant_JR0002289)  
   location n/a · posted 2027-01-01 03:35 ET (first seen) · SWE
-- **Setpoint Medical Corporation** — [Quality, Software Validation Internship/Co-Op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746207)  
-  Valencia, CA · posted 2026-12-31 · Hardware/Chips
+- **The Church of Jesus Christ of Latter-day Saints** — [Product Management Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290)  
+  Riverton, UT · posted 2027-01-01 06:29 ET · SWE · ❔ eligibility unverified
+- **The Church of Jesus Christ of Latter-day Saints** — [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280)  
+  Riverton, UT | Lehi, UT · posted 2027-01-01 06:29 ET · SWE · ❔ eligibility unverified
 - **Pasco County** — [GIS Intern - GIS, Utilities](https://www.governmentjobs.com/careers/pasco/jobs/5593927-0)  
   Land O' Lakes, FL · posted 2027-01-01 00:00 ET · General
 - **CIBC** — [2028 Corporate Banking Summer Analyst](https://cibc.wd3.myworkdayjobs.com/search/job/New-York-NY/XMLNAME-2028-Corporate-Banking-Summer-Analyst_2625547-1)  
@@ -77,6 +70,10 @@
 
 ### Group 4 · Big-name non-tech companies with software teams
 
+- **Dollar Tree** — [Merchandising Intern Co-op - Advanced Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878)  
+  Chesapeake, VA · posted 2026-12-31 19:00 ET · G4 · SWE · 📍VA/MD · ❔ eligibility unverified
+- **Dollar Tree** — [Supply Chain Intern - Engineering & Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958)  
+  Chesapeake, VA · posted 2026-12-31 19:00 ET · G4 · SWE · 📍VA/MD · ❔ eligibility unverified
 - **Adidas** — [AI & Automation Engineering Intern - Software Engineering](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors)  
   Portland, OR · posted 2027-01-01 05:20 ET · G4 · AI/ML
 - **Vertex Pharmaceuticals** — [Summer Intern 2027, Formulation Development](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-Intern-2027--Formulation-Development_REQ-31427-2)  
