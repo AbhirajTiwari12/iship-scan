@@ -6026,7 +6026,7 @@
 "ashby:kirin": 10,
 "ashby:lendable": 98,
 "ashby:limble": 121,
-"ashby:oligo": 60,
+"ashby:oligo": 62,
 "ashby:parabola-io": 101,
 "ashby:the-robotics-company": 121,
 "greenhouse:60decibelsinc": 72,
@@ -6053,7 +6053,7 @@
 "greenhouse:speechmatics": 68,
 "greenhouse:tribalscale": 14,
 "greenhouse:udemy": 445,
-"greenhouse:xai": 436,
+"greenhouse:xai": 442,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798810340,
 "last_run": {
-"boards": 864,
-"duration_s": 193.1,
+"boards": 4973,
+"duration_s": 547.5,
 "errors": {
-"0": 53,
-"404": 1,
-"429": 284
+"0": 35,
+"404": 2,
+"429": 1105
 },
 "excluded_citizen_only": 0,
-"failed": 338,
+"failed": 1142,
 "immediate": 0,
-"interns": 2752,
-"jobs": 53859,
+"interns": 6986,
+"jobs": 178480,
 "new_alerts": 0,
-"ok": 526,
-"ran_at": "2027-01-01 09:18 ET",
-"throttled": 337,
+"ok": 3831,
+"ran_at": "2027-01-01 09:40 ET",
+"throttled": 1140,
 "top_boards": 404,
-"top_ok": 356,
+"top_ok": 367,
 "tracked_intern_postings": 39103
 },
 "sigs": {
@@ -6546,7 +6546,6 @@
 "aecom|engineering environment": 1797442408,
 "aecom|engineering environment sustainability": 1796906253,
 "aecom|engineering fire protection": 1798039798,
-"aecom|engineering highway": 1796222439,
 "aecom|engineering ii": 1797009331,
 "aecom|engineering iii": 1798606682,
 "aecom|engineering mechanical": 1796241567,
@@ -14197,5 +14196,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2852
+"sweep_n": 2854
 }
