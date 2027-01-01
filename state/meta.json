@@ -6016,7 +6016,7 @@
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 35,
 "ashby:ai-bio": 49,
 "ashby:apiphany": 47,
-"ashby:bridger": 62,
+"ashby:bridger": 63,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 425,
 "ashby:context": 100,
 "ashby:corvus-robotics": 60,
@@ -6027,7 +6027,7 @@
 "ashby:lendable": 98,
 "ashby:limble": 121,
 "ashby:oligo": 59,
-"ashby:parabola-io": 98,
+"ashby:parabola-io": 99,
 "ashby:the-robotics-company": 121,
 "greenhouse:60decibelsinc": 72,
 "greenhouse:abnormalsecurity": 111,
@@ -6045,7 +6045,7 @@
 "greenhouse:goldenpetbrands": 31,
 "greenhouse:hankooktireamericacorp": 114,
 "greenhouse:interwellhealth": 56,
-"greenhouse:layerzerolabs": 57,
+"greenhouse:layerzerolabs": 58,
 "greenhouse:lucidbots": 89,
 "greenhouse:omnicomhealth": 47,
 "greenhouse:qgenda": 97,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 4975,
-"duration_s": 494.1,
+"boards": 4785,
+"duration_s": 323.3,
 "errors": {
-"0": 45,
+"0": 54,
 "404": 3,
-"429": 1114
+"429": 869
 },
 "excluded_citizen_only": 0,
-"failed": 1162,
-"immediate": 0,
-"interns": 6948,
-"jobs": 177647,
-"new_alerts": 0,
-"ok": 3813,
-"ran_at": "2027-01-01 04:22 ET",
-"throttled": 1159,
+"failed": 926,
+"immediate": 2,
+"interns": 7081,
+"jobs": 179858,
+"new_alerts": 2,
+"ok": 3859,
+"ran_at": "2027-01-01 04:30 ET",
+"throttled": 923,
 "top_boards": 403,
-"top_ok": 354,
-"tracked_intern_postings": 39079
+"top_ok": 350,
+"tracked_intern_postings": 39081
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11357,6 +11357,7 @@
 "northrop grumman|baltimore engineer facilities industrial md": 1796844149,
 "northrop grumman|baltimore engineer md software": 1797266637,
 "northrop grumman|beach ca engineer material process redondo": 1796780065,
+"northrop grumman|beach ca engineer process product redondo": 1798795854,
 "northrop grumman|buffalo digital ny s w": 1797588536,
 "northrop grumman|buffalo electronics engineering h ny w": 1797588536,
 "northrop grumman|buffalo embedded engineering ny s w": 1797588536,
@@ -11371,6 +11372,7 @@
 "northrop grumman|ca electrical engineer mcclellan": 1797266637,
 "northrop grumman|ca engineer environmental health safety sunnyvale": 1796705501,
 "northrop grumman|ca engineer hills mechanical woodland": 1797414104,
+"northrop grumman|ca engineering quality sunnyvale": 1798795854,
 "northrop grumman|chantilly engineer software va": 1797000433,
 "northrop grumman|charlottesville engineering systems va": 1798010468,
 "northrop grumman|control dulles guidance navigation va": 1796775881,
@@ -14211,5 +14213,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2832
+"sweep_n": 2833
 }

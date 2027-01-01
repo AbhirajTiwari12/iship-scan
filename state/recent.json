@@ -49227,5 +49227,43 @@
 "source": "workday",
 "id": "wd:oregonstate:OSU_Careers_Site:Aurora",
 "_ts": 1798792537
+},
+{
+"role_title": "2027 Process & Product Engineer Intern - Redondo Beach CA",
+"company": "Northrop Grumman",
+"posted_at": "2027-01-01 04:30 ET (first seen)",
+"link": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623",
+"detected_at": "2027-01-01 04:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Hardware/Chips",
+"location": "United States-California-Manhattan Beach",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 82,
+"source": "workday",
+"id": "wd:ngc:Northrop_Grumman_External_Site:R10264623",
+"_ts": 1798795854
+},
+{
+"role_title": "2027 Quality Engineering Intern - Sunnyvale CA",
+"company": "Northrop Grumman",
+"posted_at": "2027-01-01 04:30 ET (first seen)",
+"link": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071",
+"detected_at": "2027-01-01 04:30 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "Other Eng",
+"location": "United States-California-Sunnyvale",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 72,
+"source": "workday",
+"id": "wd:ngc:Northrop_Grumman_External_Site:R10264071",
+"_ts": 1798795854
 }
 ]
