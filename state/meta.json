@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798842766,
 "last_run": {
-"boards": 4784,
-"duration_s": 414.4,
+"boards": 4976,
+"duration_s": 520.7,
 "errors": {
 "0": 39,
-"429": 888
+"429": 1100
 },
 "excluded_citizen_only": 0,
-"failed": 927,
+"failed": 1139,
 "immediate": 0,
-"interns": 7151,
-"jobs": 179782,
+"interns": 7082,
+"jobs": 179314,
 "new_alerts": 0,
-"ok": 3857,
-"ran_at": "2027-01-01 17:32 ET",
-"throttled": 927,
+"ok": 3837,
+"ran_at": "2027-01-01 17:52 ET",
+"throttled": 1139,
 "top_boards": 404,
-"top_ok": 362,
-"tracked_intern_postings": 39187
+"top_ok": 366,
+"tracked_intern_postings": 39188
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6585,7 +6585,6 @@
 "aerospace|engineering graduate learning machine": 1796846200,
 "aerospace|engineering graduate power systems": 1797038337,
 "aerospace|enterprise graduate modeling performance simulation": 1797262071,
-"aerospace|formal graduate methods researcher": 1796251788,
 "aerospace|graduate structural technologies": 1796296711,
 "aerospace|manufacturing operations process undergraduate": 1797984632,
 "aerovironment|ai analytics data generative": 1796693761,
@@ -8269,7 +8268,6 @@
 "crane|engineer mechanical": 1797616414,
 "crane|engineer software": 1796429146,
 "crane|engineer test": 1796871708,
-"crane|engineering": 1796251788,
 "crane|engineering industrial": 1797877387,
 "crane|engineering manufacturing": 1798669505,
 "crane|engineering mechanical": 1796263393,
@@ -8916,7 +8914,6 @@
 "gallo|data geospatial science": 1797964686,
 "gannett fleming|electrical engineering": 1797347343,
 "gannett fleming|engineering roadway": 1797353231,
-"garmin|engineer software": 1796251037,
 "gd ais|cross crypto domain engineer software solutions": 1796836860,
 "gd ais|engineer software": 1797359139,
 "gd ais|engineering software": 1796858413,
@@ -9178,7 +9175,6 @@
 "general motors|acceleration ai engineering": 1796401864,
 "general motors|agentic connected development experience research systems": 1796832663,
 "general motors|ai av engineer platform software": 1797178073,
-"general motors|architecture fellow platform principal robotics": 1796250846,
 "general motors|autonomous learning machine master s software validation vehicles": 1797582211,
 "general motors|autonomous learning machine phd software validation vehicles": 1797582211,
 "general motors|autonomy management mba ms or product vehicle": 1797582211,
@@ -9446,7 +9442,6 @@
 "hntb|architect": 1798831130,
 "hntb|architecture high school": 1798831130,
 "hntb|atlanta current engineer hntb interns office only part previous returning time": 1796268549,
-"hntb|atlanta current engineer hntb office part previous returning time": 1796251788,
 "hntb|build design engineer": 1798831130,
 "hntb|build design technician": 1798831130,
 "hntb|central current digital division former hntb infrastructure interns only returning solutions": 1798831130,
@@ -11708,7 +11703,6 @@
 "planet|engineer spacecraft systems": 1796770521,
 "planet|engineering spacecraft systems": 1796770521,
 "planet|rewards total": 1797531598,
-"plante moran|go market to": 1796251037,
 "plexus|analog engineer": 1797879173,
 "plexus|assurance design": 1796866562,
 "plexus|assurance design engineer": 1798743142,
@@ -11733,7 +11727,6 @@
 "pnc|analytics data modeling undergraduate": 1796770521,
 "podium automation|engineer software": 1796313864,
 "podium|engineer software": 1796258097,
-"podium|engineering software": 1796251788,
 "pods|analytics application data integration it": 1798643697,
 "pods|analytics business intelligence marketing": 1797610104,
 "poet|engineering plant": 1796439111,
@@ -12075,7 +12068,6 @@
 "riot games|engineering learning machine masters phd": 1796803213,
 "riotinto|data engineer": 1797974320,
 "riverside research|cyber scientist": 1797435035,
-"rivian and volkswagen technologies|applications december engineering june may software": 1796251427,
 "rivian and volkswagen technologies|applications engineer infotainment mobile software": 1796294435,
 "rivian and volkswagen technologies|applications engineering infotainment mobile software": 1796260251,
 "rivian and volkswagen technologies|connected december engineering june may software systems": 1796257518,
@@ -14095,5 +14087,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2887
+"sweep_n": 2888
 }
