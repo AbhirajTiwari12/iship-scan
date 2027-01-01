@@ -6039,9 +6039,9 @@
 "greenhouse:breezecash": 56,
 "greenhouse:coursera": 136,
 "greenhouse:cribl": 109,
-"greenhouse:defenseunicorns": 58,
+"greenhouse:defenseunicorns": 60,
 "greenhouse:drivewealth": 94,
-"greenhouse:fschumacherco": 12,
+"greenhouse:fschumacherco": 14,
 "greenhouse:goldenpetbrands": 35,
 "greenhouse:hankooktireamericacorp": 118,
 "greenhouse:interwellhealth": 60,
@@ -6404,23 +6404,23 @@
 "last_digest": 1798837618,
 "last_run": {
 "boards": 4973,
-"duration_s": 481.8,
+"duration_s": 523.0,
 "errors": {
-"0": 39,
+"0": 30,
 "404": 2,
-"429": 1064
+"429": 1067
 },
 "excluded_citizen_only": 0,
-"failed": 1105,
+"failed": 1099,
 "immediate": 0,
-"interns": 7048,
-"jobs": 177973,
+"interns": 6965,
+"jobs": 179341,
 "new_alerts": 0,
-"ok": 3868,
-"ran_at": "2027-01-01 16:26 ET",
-"throttled": 1103,
+"ok": 3874,
+"ran_at": "2027-01-01 16:53 ET",
+"throttled": 1097,
 "top_boards": 403,
-"top_ok": 365,
+"top_ok": 372,
 "tracked_intern_postings": 39187
 },
 "sigs": {
@@ -8668,7 +8668,6 @@
 "equipmentsharecom|design mechanical": 1797217009,
 "equitable|analytics insights marketing": 1797478441,
 "erickson senior living|billing central": 1798054977,
-"ericsson|cybersecurity": 1796247509,
 "ericsson|engineer integration": 1796818312,
 "ericsson|verification": 1797332977,
 "erm|a analyst environmental health m safety team": 1797849141,
@@ -11812,7 +11811,6 @@
 "prime healthcare|pharmacy": 1796759442,
 "primordiant|robot software": 1798158914,
 "prior labs|associate new visiting york": 1796275559,
-"prizepicks|data science": 1796247509,
 "proarch|consulting cybersecurity security": 1796586270,
 "proconex|december": 1796999659,
 "procter and gamble|analytics data engineering it program": 1796738622,
@@ -12091,7 +12089,6 @@
 "riot games|engineering learning machine masters phd": 1796803213,
 "riotinto|data engineer": 1797974320,
 "riverside research|cyber scientist": 1797435035,
-"rivian and volkswagen technologies|ai analytics data december engineering june may": 1796247860,
 "rivian and volkswagen technologies|applications december engineering june may software": 1796251427,
 "rivian and volkswagen technologies|applications engineer infotainment mobile software": 1796294435,
 "rivian and volkswagen technologies|applications engineering infotainment mobile software": 1796260251,
@@ -13425,7 +13422,6 @@
 "tkfc lc|design ux": 1797400163,
 "tkfc lc|management product": 1797400163,
 "tkms estaleiro brasil sul|design solutions": 1798655895,
-"tmeic|ai applications learning machine": 1796247509,
 "tmeic|college et26156 is roanoke scholar": 1798476169,
 "tmna services|application bala cynwyd development engineering hybrid pa software": 1797785001,
 "tmna services|bala cynwyd full hybrid information pa technology time": 1796305108,
@@ -14115,5 +14111,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2882
+"sweep_n": 2884
 }
