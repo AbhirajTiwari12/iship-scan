@@ -50576,5 +50576,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:6ad29600-4b23-4ec1-9c26-8a41dbc7b90e",
 "_ts": 1798763682
+},
+{
+"role_title": "Quality, Software Validation Internship/Co-Op",
+"company": "Setpoint Medical Corporation",
+"posted_at": "2026-12-31",
+"link": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746207",
+"detected_at": "2026-12-31 20:53 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Hardware/Chips",
+"location": "Valencia, CA",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "feed:applyguy",
+"id": "fd:applyguy:298ff0db-9d16-4bec-9619-bff937ee263e",
+"_ts": 1798768423
 }
 ]

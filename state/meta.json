@@ -6013,7 +6013,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 34,
+"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 35,
 "ashby:ai-bio": 49,
 "ashby:apiphany": 43,
 "ashby:bridger": 60,
@@ -6028,13 +6028,13 @@
 "ashby:limble": 121,
 "ashby:oligo": 59,
 "ashby:parabola-io": 96,
-"ashby:the-robotics-company": 120,
+"ashby:the-robotics-company": 121,
 "greenhouse:60decibelsinc": 67,
 "greenhouse:abnormalsecurity": 111,
 "greenhouse:adelphirealworld": 42,
 "greenhouse:affirmedrxpbc": 11,
 "greenhouse:amca": 101,
-"greenhouse:apolloio": 123,
+"greenhouse:apolloio": 124,
 "greenhouse:auctane": 116,
 "greenhouse:breezecash": 52,
 "greenhouse:coursera": 123,
@@ -6352,7 +6352,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
-"workday:huntelec|wd501|HuntElectric_Careers": 27,
+"workday:huntelec|wd501|HuntElectric_Careers": 28,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6403,25 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798763494,
 "last_run": {
-"boards": 4978,
-"duration_s": 541.4,
+"boards": 865,
+"duration_s": 199.3,
 "errors": {
-"0": 64,
-"404": 3,
-"429": 1089
+"0": 40,
+"429": 260
 },
 "excluded_citizen_only": 0,
-"failed": 1156,
+"failed": 300,
 "immediate": 0,
-"interns": 7114,
-"jobs": 178542,
-"new_alerts": 0,
-"ok": 3822,
-"ran_at": "2026-12-31 20:38 ET",
-"throttled": 1153,
+"interns": 3010,
+"jobs": 55381,
+"new_alerts": 1,
+"ok": 565,
+"ran_at": "2026-12-31 20:53 ET",
+"throttled": 300,
 "top_boards": 404,
-"top_ok": 341,
-"tracked_intern_postings": 39024
+"top_ok": 367,
+"tracked_intern_postings": 39026
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8459,7 +8458,6 @@
 "dc water|gis": 1798628587,
 "dc water|infrastructure water": 1798628587,
 "dc water|innovation": 1798628587,
-"deckers brands|ecommerce hoka na": 1796175612,
 "dedicated computing|bom change component engineering lifecycle": 1798157018,
 "defenseunicorns|engineer platform skillbridge": 1797964686,
 "dell technologies|engineering oem sales solutions undergraduate": 1796665147,
@@ -10285,7 +10283,6 @@
 "lam research|computational engineering software": 1798283343,
 "lamb weston|capital engineering global projects": 1797345546,
 "lamb weston|engineering global": 1796439111,
-"lamb weston|engineering global sustainability": 1796175612,
 "lamb weston|inventory planning": 1797345546,
 "landis+gyr|analytics data device engineering iot software": 1798283343,
 "landis+gyr|engineer engineering general lab test": 1798283343,
@@ -12779,6 +12776,7 @@
 "sephora|ecommerce engineer": 1798283343,
 "setpoint medical|assurance design quality": 1797886179,
 "setpoint medical|engineering firmware software": 1797708791,
+"setpoint medical|quality software validation": 1798768423,
 "seven research|engineer learning machine": 1796468245,
 "sevenresearch|engineer learning machine": 1796507293,
 "shamrock foods|analytics business commercial sales": 1796772828,
@@ -14297,5 +14295,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2800
+"sweep_n": 2801
 }
