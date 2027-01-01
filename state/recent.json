@@ -50994,5 +50994,24 @@
 "source": "workday",
 "id": "wd:imerys:imerys-careers:REQ - 12418",
 "_ts": 1798762278
+},
+{
+"role_title": "Design Technologist Intern",
+"company": "Stuller",
+"posted_at": "2026-12-31 19:12 ET",
+"link": "https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US",
+"detected_at": "2026-12-31 19:34 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Lafayette, LA",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:simplify",
+"id": "fd:simplify:6ad29600-4b23-4ec1-9c26-8a41dbc7b90e",
+"_ts": 1798763682
 }
 ]

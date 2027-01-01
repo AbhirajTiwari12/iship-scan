@@ -6404,24 +6404,23 @@
 "last_digest": 1798763494,
 "last_run": {
 "boards": 867,
-"duration_s": 185.1,
+"duration_s": 203.8,
 "errors": {
-"0": 274,
-"401": 1,
-"429": 88
+"0": 29,
+"429": 256
 },
 "excluded_citizen_only": 0,
-"failed": 363,
+"failed": 285,
 "immediate": 0,
-"interns": 2046,
-"jobs": 51603,
-"new_alerts": 0,
-"ok": 504,
-"ran_at": "2026-12-31 19:31 ET",
-"throttled": 362,
+"interns": 3090,
+"jobs": 56033,
+"new_alerts": 1,
+"ok": 582,
+"ran_at": "2026-12-31 19:34 ET",
+"throttled": 285,
 "top_boards": 404,
-"top_ok": 365,
-"tracked_intern_postings": 39014
+"top_ok": 380,
+"tracked_intern_postings": 39015
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13275,6 +13274,7 @@
 "stryker|city columbia d engineer r": 1796342045,
 "stryker|d engineering r": 1796331405,
 "stryker|engineering manufacturing michigan": 1796411618,
+"stuller|design technologist": 1798763682,
 "stvinc|analyst data": 1796770521,
 "stv|analyst data": 1796739936,
 "stv|engineering rail transit": 1797345546,
