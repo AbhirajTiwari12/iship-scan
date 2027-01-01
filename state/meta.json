@@ -6047,7 +6047,7 @@
 "greenhouse:interwellhealth": 56,
 "greenhouse:layerzerolabs": 55,
 "greenhouse:lucidbots": 89,
-"greenhouse:omnicomhealth": 43,
+"greenhouse:omnicomhealth": 44,
 "greenhouse:qgenda": 97,
 "greenhouse:shein": 122,
 "greenhouse:speechmatics": 68,
@@ -6320,7 +6320,7 @@
 "lever:commonlit": 23,
 "lever:gravie": 94,
 "lever:zushealth": 78,
-"rippling:duku-ai": 92,
+"rippling:duku-ai": 93,
 "workable:coldquanta": 59,
 "workable:twgai": 106,
 "workday:23andme|wd5|23": 9,
@@ -6403,25 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 4984,
-"duration_s": 483.3,
+"boards": 866,
+"duration_s": 187.4,
 "errors": {
-"0": 51,
-"404": 2,
-"429": 1053
+"0": 57,
+"429": 278
 },
 "excluded_citizen_only": 0,
-"failed": 1106,
-"immediate": 0,
-"interns": 7134,
-"jobs": 179943,
-"new_alerts": 0,
-"ok": 3878,
-"ran_at": "2027-01-01 02:58 ET",
-"throttled": 1104,
+"failed": 335,
+"immediate": 1,
+"interns": 2811,
+"jobs": 54156,
+"new_alerts": 1,
+"ok": 531,
+"ran_at": "2027-01-01 03:17 ET",
+"throttled": 335,
 "top_boards": 403,
-"top_ok": 359,
-"tracked_intern_postings": 39067
+"top_ok": 355,
+"tracked_intern_postings": 39073
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7839,8 +7838,6 @@
 "caterpillar|data engine": 1798656324,
 "caterpillar|engineering": 1796398350,
 "caterpillar|quality": 1797488367,
-"caterpillar|recruitment": 1796198495,
-"caterpillar|software": 1796198495,
 "catholic charities of the archdiocese|analytics development fund": 1797400163,
 "cboe|designer ux": 1797025610,
 "cboe|equities program rotational": 1796768302,
@@ -9817,7 +9814,6 @@
 "insulet|analytics product": 1797885646,
 "insulet|engineering quality supplier": 1797038730,
 "insulet|january june lifecycle mechanical onsite": 1796838350,
-"insulet|management product": 1796198855,
 "insulet|operations quality": 1797928248,
 "insulet|quality supplier": 1796789505,
 "intact insurance specialty solutions|cybersecurity": 1796548796,
@@ -11523,7 +11519,6 @@
 "nvidia|cosmos engineering software": 1797385980,
 "nvidia|csp developer manager relations team": 1798595080,
 "nvidia|d engineering internships nvidia ph": 1796359300,
-"nvidia|deep engineer learning software": 1796198855,
 "nvidia|design engineer methodology rdss soc team": 1798587936,
 "nvidia|design engineer mixed rdss signal": 1797385980,
 "nvidia|design methodology soc team": 1798595080,
@@ -14029,6 +14024,7 @@
 "weld county|pretrial services student unc": 1796738812,
 "wellmark|analyst security": 1798586604,
 "wells enterprises|it": 1798743142,
+"wells fargo|banking careers corporate early houston": 1798791470,
 "west monroe|cloud consulting cybersecurity infrastructure": 1798139649,
 "western alliance|az cre phoenix residential": 1797266831,
 "western alliance|cre houston residential tx": 1796241747,
@@ -14261,5 +14257,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2826
+"sweep_n": 2827
 }
