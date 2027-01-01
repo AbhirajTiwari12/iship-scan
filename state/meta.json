@@ -6015,7 +6015,7 @@
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 35,
 "ashby:ai-bio": 49,
-"ashby:apiphany": 45,
+"ashby:apiphany": 47,
 "ashby:bridger": 60,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 425,
 "ashby:context": 100,
@@ -6033,7 +6033,7 @@
 "greenhouse:abnormalsecurity": 111,
 "greenhouse:adelphirealworld": 47,
 "greenhouse:affirmedrxpbc": 11,
-"greenhouse:amca": 103,
+"greenhouse:amca": 105,
 "greenhouse:apolloio": 124,
 "greenhouse:auctane": 116,
 "greenhouse:breezecash": 56,
@@ -6317,7 +6317,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 94,
 "lever:bumbleinc": 97,
-"lever:commonlit": 21,
+"lever:commonlit": 23,
 "lever:gravie": 94,
 "lever:zushealth": 78,
 "rippling:duku-ai": 92,
@@ -6404,24 +6404,24 @@
 "last_digest": 1798772443,
 "last_run": {
 "boards": 4988,
-"duration_s": 552.0,
+"duration_s": 447.7,
 "errors": {
-"0": 29,
+"0": 45,
 "404": 3,
-"429": 1087
+"429": 1039
 },
 "excluded_citizen_only": 0,
-"failed": 1119,
-"immediate": 1,
-"interns": 7026,
-"jobs": 179303,
-"new_alerts": 1,
-"ok": 3869,
-"ran_at": "2027-01-01 01:29 ET",
-"throttled": 1116,
+"failed": 1087,
+"immediate": 0,
+"interns": 7214,
+"jobs": 179802,
+"new_alerts": 3,
+"ok": 3901,
+"ran_at": "2027-01-01 01:57 ET",
+"throttled": 1084,
 "top_boards": 403,
-"top_ok": 378,
-"tracked_intern_postings": 39057
+"top_ok": 362,
+"tracked_intern_postings": 39065
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7970,8 +7970,11 @@
 "church of jesus christ of latter day saints|management product": 1796867566,
 "church|analytics data facilities meetinghouse paid": 1797529266,
 "church|data paid scientist": 1797454410,
+"cibc|analyst banking corporate": 1798786635,
 "cibc|analyst banking energy houston infrastructure investment": 1797581655,
 "cibc|analyst banking energy infrastructure investment": 1797581655,
+"cibc|analyst equity group solutions": 1798786635,
+"cibc|analyst global markets": 1798786635,
 "cibc|buy chicago equity research side": 1797894291,
 "cibc|data reporting science": 1797278357,
 "cibc|engineering software": 1796320191,
@@ -14271,5 +14274,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2820
+"sweep_n": 2822
 }
