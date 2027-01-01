@@ -6403,23 +6403,23 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 865,
-"duration_s": 187.9,
+"boards": 4970,
+"duration_s": 552.7,
 "errors": {
-"0": 57,
-"429": 275
+"0": 38,
+"429": 1117
 },
 "excluded_citizen_only": 0,
-"failed": 332,
+"failed": 1155,
 "immediate": 0,
-"interns": 2893,
-"jobs": 54236,
+"interns": 7087,
+"jobs": 177376,
 "new_alerts": 0,
-"ok": 533,
-"ran_at": "2026-12-31 22:13 ET",
-"throttled": 332,
+"ok": 3815,
+"ran_at": "2026-12-31 22:36 ET",
+"throttled": 1155,
 "top_boards": 403,
-"top_ok": 350,
+"top_ok": 359,
 "tracked_intern_postings": 39042
 },
 "sigs": {
@@ -9822,7 +9822,6 @@
 "institute of nuclear power operations|analyst application programmer services": 1798195103,
 "insulet|analytics august hybrid june product": 1797881864,
 "insulet|analytics product": 1797885646,
-"insulet|august hybrid june management product": 1796182490,
 "insulet|engineering quality supplier": 1797038730,
 "insulet|january june lifecycle mechanical onsite": 1796838350,
 "insulet|management product": 1796198855,
@@ -14276,5 +14275,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2806
+"sweep_n": 2808
 }
