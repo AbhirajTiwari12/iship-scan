@@ -6039,9 +6039,9 @@
 "greenhouse:breezecash": 56,
 "greenhouse:coursera": 136,
 "greenhouse:cribl": 109,
-"greenhouse:defenseunicorns": 56,
+"greenhouse:defenseunicorns": 57,
 "greenhouse:drivewealth": 94,
-"greenhouse:fschumacherco": 10,
+"greenhouse:fschumacherco": 11,
 "greenhouse:goldenpetbrands": 35,
 "greenhouse:hankooktireamericacorp": 118,
 "greenhouse:interwellhealth": 60,
@@ -6401,28 +6401,28 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798831909,
+"last_digest": 1798837618,
 "last_run": {
-"boards": 4975,
-"duration_s": 488.7,
+"boards": 4782,
+"duration_s": 390.9,
 "errors": {
-"0": 26,
-"404": 3,
-"429": 1038,
+"0": 35,
+"404": 2,
+"429": 863,
 "503": 3
 },
 "excluded_citizen_only": 0,
-"failed": 1070,
+"failed": 903,
 "immediate": 0,
-"interns": 7176,
-"jobs": 181180,
+"interns": 7168,
+"jobs": 180737,
 "new_alerts": 0,
-"ok": 3905,
-"ran_at": "2027-01-01 15:58 ET",
-"throttled": 1067,
-"top_boards": 405,
-"top_ok": 376,
-"tracked_intern_postings": 39186
+"ok": 3879,
+"ran_at": "2027-01-01 16:06 ET",
+"throttled": 901,
+"top_boards": 403,
+"top_ok": 367,
+"tracked_intern_postings": 39187
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9641,7 +9641,6 @@
 "icapital network|investments pre technology": 1796307701,
 "icapital|analytics data engineering governance": 1796867566,
 "iccu|development software": 1798748285,
-"icd|corporate": 1796245137,
 "icf|atlanta carolina ga operations program south": 1797380765,
 "icf|biologist tx wildlife": 1796696205,
 "icf|ca designer landscape": 1797506542,
@@ -9989,7 +9988,6 @@
 "johnson and johnson|engineering gto manufacturing": 1798475371,
 "johnson and johnson|engineering materials": 1797453227,
 "johnson and johnson|engineering production": 1797406897,
-"johnson and johnson|j manufacturing": 1796245137,
 "johnson and johnson|jjt": 1796900684,
 "johnson controls|air chiller cooled engineering": 1797276217,
 "johnson controls|air engineering handling management product": 1797381192,
@@ -14123,5 +14121,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2880
+"sweep_n": 2881
 }
