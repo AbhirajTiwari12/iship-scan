@@ -6403,23 +6403,23 @@
 "fails_v": 2,
 "last_digest": 1798821145,
 "last_run": {
-"boards": 862,
-"duration_s": 185.7,
+"boards": 4969,
+"duration_s": 518.7,
 "errors": {
-"0": 67,
-"429": 287
+"0": 55,
+"429": 1104
 },
 "excluded_citizen_only": 0,
-"failed": 354,
+"failed": 1159,
 "immediate": 0,
-"interns": 2649,
-"jobs": 53255,
+"interns": 6865,
+"jobs": 177332,
 "new_alerts": 0,
-"ok": 508,
-"ran_at": "2027-01-01 11:32 ET",
-"throttled": 354,
+"ok": 3810,
+"ran_at": "2027-01-01 11:35 ET",
+"throttled": 1159,
 "top_boards": 403,
-"top_ok": 344,
+"top_ok": 345,
 "tracked_intern_postings": 39104
 },
 "sigs": {
@@ -6444,7 +6444,6 @@
 "abbvie|acceleration advanced ai capabilities global patient safety": 1797363279,
 "abbvie|adme phd qtas quantitative sciences translational": 1796842869,
 "abbvie|agentic ai phd": 1796325346,
-"abbvie|ai analytical applications biologics d data ml r science": 1796229164,
 "abbvie|ai rdqa tools": 1796758502,
 "abbvie|aims analytical biologics development research": 1796241026,
 "abbvie|all chemistry genders medicinal organic technology": 1796974710,
@@ -14166,5 +14165,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2861
+"sweep_n": 2862
 }
