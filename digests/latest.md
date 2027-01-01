@@ -1,8 +1,11 @@
-# Internship digest — Fri Jan 01, 11:32 AM ET
+# Internship digest — Fri Jan 01, 01:01 PM ET
 
-**0 new** since the last digest · 31 more from the past 12h still worth applying to.
+**1 new** since the last digest · 30 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 0 · Reach (A+ to B+) — 1 new
+
+- **NVIDIA** — [Technical Program Management Intern](https://go.vansh.nyc/2e5)  
+  Santa Clara, CA · posted 2026-12-31 19:00 ET · A · SWE · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -75,6 +78,4 @@ _No new postings since the last digest._
   Portland, OR · posted 2027-01-01 05:20 ET · G4 · AI/ML
 - **Mayo Clinic** — [Intern Graduate - MSRF- Temporary](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/394711)  
   Rochester, MN, United States · posted 2027-01-01 · G4 · General · ✅ US Person (PR ok)
-- **Vertex Pharmaceuticals** — [Summer Intern 2027, Formulation Development](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-Intern-2027--Formulation-Development_REQ-31427-2)  
-  Boston, MA · posted 2027-01-01 00:02 ET (first seen) · G4 · General
 
