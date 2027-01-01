@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798821145,
 "last_run": {
-"boards": 4969,
-"duration_s": 518.7,
+"boards": 4778,
+"duration_s": 405.3,
 "errors": {
-"0": 55,
-"429": 1104
+"0": 29,
+"429": 890
 },
 "excluded_citizen_only": 0,
-"failed": 1159,
-"immediate": 0,
-"interns": 6865,
-"jobs": 177332,
-"new_alerts": 0,
-"ok": 3810,
-"ran_at": "2027-01-01 11:35 ET",
-"throttled": 1159,
+"failed": 919,
+"immediate": 1,
+"interns": 7057,
+"jobs": 179948,
+"new_alerts": 1,
+"ok": 3859,
+"ran_at": "2027-01-01 11:44 ET",
+"throttled": 919,
 "top_boards": 403,
-"top_ok": 345,
-"tracked_intern_postings": 39104
+"top_ok": 372,
+"tracked_intern_postings": 39106
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11460,7 +11460,7 @@
 "nvidia|engineer marketing technical": 1797478441,
 "nvidia|engineering jetson marketing on openshell robotics technical": 1797466710,
 "nvidia|management nemotron program technical": 1797602106,
-"nvidia|management program technical": 1796331585,
+"nvidia|management program technical": 1798821864,
 "nvidia|monai physio research": 1796752170,
 "nwis|developer software": 1797443540,
 "nw|developer software": 1797454410,
@@ -12117,7 +12117,6 @@
 "riot games|engineering learning machine masters phd": 1796803213,
 "riotinto|data engineer": 1797974320,
 "riverside research|cyber scientist": 1797435035,
-"rivet industries|engineer hardware": 1796229524,
 "rivian and volkswagen technologies|ai analytics data december engineering june may": 1796247860,
 "rivian and volkswagen technologies|applications december engineering june may software": 1796251427,
 "rivian and volkswagen technologies|applications engineer infotainment mobile software": 1796294435,
@@ -12417,7 +12416,6 @@
 "rtx|engineering onsite operations specialist": 1796693761,
 "rtx|engineering onsite systems": 1796235446,
 "rtx|engineering plant": 1797282139,
-"rtx|engineering quality": 1796229344,
 "rtx|engineering system": 1797351208,
 "rtx|engineering systems": 1797470486,
 "rtx|excellence january onsite operational opex": 1797525653,
@@ -14165,5 +14163,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2862
+"sweep_n": 2863
 }
