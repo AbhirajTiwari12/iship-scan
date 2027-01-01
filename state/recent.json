@@ -49284,5 +49284,24 @@
 "source": "feed:zapply",
 "id": "fd:zapply:N-TX/XMLNAME-2028-Corporate-Banking-Summer-Internship---Early-Careers--Houston-_R-592623-1",
 "_ts": 1798791470
+},
+{
+"role_title": "Student Technical Assistant",
+"company": "Oregon State University",
+"posted_at": "2027-01-01 03:35 ET (first seen)",
+"link": "https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Aurora/Student-Technical-Assistant_JR0002289",
+"detected_at": "2027-01-01 03:35 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 40,
+"source": "workday",
+"id": "wd:oregonstate:OSU_Careers_Site:Aurora",
+"_ts": 1798792537
 }
 ]
