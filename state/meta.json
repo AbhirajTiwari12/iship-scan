@@ -6029,9 +6029,9 @@
 "ashby:oligo": 59,
 "ashby:parabola-io": 96,
 "ashby:the-robotics-company": 121,
-"greenhouse:60decibelsinc": 70,
+"greenhouse:60decibelsinc": 71,
 "greenhouse:abnormalsecurity": 111,
-"greenhouse:adelphirealworld": 45,
+"greenhouse:adelphirealworld": 46,
 "greenhouse:affirmedrxpbc": 11,
 "greenhouse:amca": 101,
 "greenhouse:apolloio": 124,
@@ -6403,25 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 4983,
-"duration_s": 495.5,
+"boards": 870,
+"duration_s": 202.4,
 "errors": {
-"0": 55,
-"404": 2,
-"429": 1107
+"0": 274,
+"429": 85
 },
-"excluded_citizen_only": 0,
-"failed": 1164,
+"excluded_citizen_only": 1,
+"failed": 359,
 "immediate": 0,
-"interns": 7060,
-"jobs": 178577,
+"interns": 2066,
+"jobs": 51753,
 "new_alerts": 0,
-"ok": 3819,
-"ran_at": "2027-01-01 00:32 ET",
-"throttled": 1162,
+"ok": 511,
+"ran_at": "2027-01-01 00:56 ET",
+"throttled": 359,
 "top_boards": 403,
-"top_ok": 352,
-"tracked_intern_postings": 39049
+"top_ok": 384,
+"tracked_intern_postings": 39050
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6515,7 +6514,6 @@
 "adobe|ai gtm management product": 1798059607,
 "adobe|design engineer": 1796960529,
 "adobe|design manager program": 1796954887,
-"adobe|design product": 1796190731,
 "adobe|design research": 1797480936,
 "adobe|designer product": 1797570230,
 "adobe|engineer research scientist": 1797369892,
@@ -10768,7 +10766,6 @@
 "meta|advanced ai embodied manufacturing": 1796693761,
 "meta|agentic phd policy research robot scientist": 1796376761,
 "meta|agentic policy research robot scientist": 1796340908,
-"meta|applied perception phd research science scientist": 1796190731,
 "meta|ar display engineer engines optical": 1797363508,
 "meta|ar display engineering engines optical phd": 1797388766,
 "meta|beam chip display laser on phd research scanning sensing": 1797388766,
@@ -11424,6 +11421,7 @@
 "northrop grumman|cyber engineer fl systems tampa": 1796238325,
 "northrop grumman|cyber engineer roy systems ut": 1797356169,
 "northrop grumman|digital engineering software": 1797592065,
+"northrop grumman|electrical engineer linthicum md": 1798782962,
 "northrop grumman|electronics engineer hardware": 1797599104,
 "northrop grumman|electronics engineering hardware": 1796889896,
 "northrop grumman|elkridge engineering industrial md": 1796847192,
@@ -13524,8 +13522,6 @@
 "tiffany and|global production": 1797317852,
 "tiffany and|prototyping rapid": 1797317852,
 "tihinsurance|crc": 1797344556,
-"tiktok|agent ai arch engineer generalized phd project research start tiktok": 1796190731,
-"tiktok|agent ai arch engineer generalized project research start tiktok": 1796190731,
 "tiktok|ai manager product": 1797031911,
 "tiktok|algorithm demand engineer on software video": 1797439516,
 "tiktok|creation eco project social": 1796355372,
@@ -14268,5 +14264,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2816
+"sweep_n": 2817
 }
