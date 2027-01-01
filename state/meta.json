@@ -6014,7 +6014,7 @@
 },
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 35,
-"ashby:ai-bio": 49,
+"ashby:ai-bio": 50,
 "ashby:apiphany": 47,
 "ashby:bridger": 65,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 425,
@@ -6046,7 +6046,7 @@
 "greenhouse:hankooktireamericacorp": 118,
 "greenhouse:interwellhealth": 56,
 "greenhouse:layerzerolabs": 60,
-"greenhouse:lucidbots": 89,
+"greenhouse:lucidbots": 90,
 "greenhouse:omnicomhealth": 47,
 "greenhouse:qgenda": 97,
 "greenhouse:shein": 122,
@@ -6316,7 +6316,7 @@
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 94,
-"lever:bumbleinc": 98,
+"lever:bumbleinc": 101,
 "lever:commonlit": 23,
 "lever:gravie": 98,
 "lever:zushealth": 78,
@@ -6404,23 +6404,23 @@
 "last_digest": 1798815726,
 "last_run": {
 "boards": 863,
-"duration_s": 196.9,
+"duration_s": 188.5,
 "errors": {
-"0": 54,
+"0": 37,
 "404": 1,
-"429": 258
+"429": 264
 },
 "excluded_citizen_only": 0,
-"failed": 313,
+"failed": 302,
 "immediate": 0,
-"interns": 2849,
-"jobs": 54131,
+"interns": 2814,
+"jobs": 55098,
 "new_alerts": 0,
-"ok": 550,
-"ran_at": "2027-01-01 10:02 ET",
-"throttled": 312,
+"ok": 561,
+"ran_at": "2027-01-01 10:14 ET",
+"throttled": 301,
 "top_boards": 404,
-"top_ok": 372,
+"top_ok": 380,
 "tracked_intern_postings": 39103
 },
 "sigs": {
@@ -9201,13 +9201,11 @@
 "general dynamics mission systems|engineer": 1797521482,
 "general dynamics mission systems|engineer guidance": 1797012008,
 "general dynamics mission systems|engineer installation production support": 1797440872,
-"general dynamics mission systems|engineer mechanical": 1796224178,
 "general dynamics mission systems|engineer servicenow sre": 1796754765,
 "general dynamics mission systems|engineer software": 1797521257,
 "general dynamics mission systems|engineer systems": 1797274458,
 "general dynamics mission systems|engineering": 1796759232,
 "general dynamics mission systems|engineering full software stack": 1796967558,
-"general dynamics mission systems|engineering manufacturing": 1796224178,
 "general dynamics mission systems|engineering mechanical": 1797362851,
 "general dynamics mission systems|engineering software": 1796851776,
 "general dynamics mission systems|engineering software test": 1796937369,
@@ -11211,7 +11209,6 @@
 "nevada national security sites|associate i information iv levels technology undergraduate": 1797614773,
 "new balance|gtm": 1796320191,
 "new jersey manufacturers|analyst insurance management product": 1797217009,
-"new school|3 assistant design student": 1796223853,
 "new school|alumni assistant engagement student": 1797266831,
 "new school|assistant cooper hewitt library student": 1797266831,
 "new school|assistant digital site specialist student support": 1797266831,
@@ -13931,7 +13928,6 @@
 "water technologies|engineer manufacturing software": 1796507293,
 "waters|ai center excellence it": 1796342597,
 "waters|development engineer it platform software": 1797099998,
-"watts water|buyer january june mrp": 1796223853,
 "watts water|engineering": 1796319553,
 "wavestone1|ai data level undergraduate": 1798136142,
 "wavestone|6 consultant cybersecurity months": 1797503404,
@@ -14193,5 +14189,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2855
+"sweep_n": 2856
 }
