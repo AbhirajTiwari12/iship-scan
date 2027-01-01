@@ -6021,7 +6021,7 @@
 "ashby:context": 100,
 "ashby:corvus-robotics": 60,
 "ashby:cursor": 457,
-"ashby:dittoai": 60,
+"ashby:dittoai": 61,
 "ashby:icon": 39,
 "ashby:kirin": 10,
 "ashby:lendable": 102,
@@ -6051,7 +6051,7 @@
 "greenhouse:qgenda": 97,
 "greenhouse:shein": 126,
 "greenhouse:speechmatics": 68,
-"greenhouse:tribalscale": 14,
+"greenhouse:tribalscale": 15,
 "greenhouse:udemy": 445,
 "greenhouse:xai": 445,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6404,22 +6404,22 @@
 "last_digest": 1798826463,
 "last_run": {
 "boards": 862,
-"duration_s": 201.7,
+"duration_s": 210.8,
 "errors": {
-"0": 46,
-"429": 271
+"0": 48,
+"429": 269
 },
 "excluded_citizen_only": 0,
 "failed": 317,
 "immediate": 0,
-"interns": 2791,
-"jobs": 54564,
+"interns": 2760,
+"jobs": 54609,
 "new_alerts": 0,
 "ok": 545,
-"ran_at": "2027-01-01 13:01 ET",
+"ran_at": "2027-01-01 13:10 ET",
 "throttled": 317,
 "top_boards": 403,
-"top_ok": 359,
+"top_ok": 361,
 "tracked_intern_postings": 39107
 },
 "sigs": {
@@ -7564,7 +7564,6 @@
 "bosch|agentic ai engineering platform software": 1797952633,
 "bosch|ai embedded system": 1796693761,
 "bosch|ai foundation ml models": 1797902288,
-"bosch|ai research": 1796234599,
 "bosch|design engineering mechanical": 1796760218,
 "bosch|diablo marketing npd technical tools": 1796758708,
 "bosch|engineering manufacturing operations": 1796417967,
@@ -7784,7 +7783,6 @@
 "cariad|data engineer": 1796340908,
 "cariad|data engineer i vla": 1796323440,
 "cariad|engineer infrastructure optimization triage vla": 1796340908,
-"carlisle companies|analytical d r semester": 1796234959,
 "carlisle companies|building energy modeling science": 1796851450,
 "carmax|ai engineering software": 1797020932,
 "carmax|auto credit finance technology": 1797148217,
@@ -11483,7 +11481,6 @@
 "olsson|autocad drafting student telecommunications": 1797357852,
 "olsson|civil design engineering site": 1796917355,
 "olsson|civil engineering rail traffic": 1797352762,
-"olsson|environmental sciences student": 1796234959,
 "olsson|geotechnical student": 1797361185,
 "omnicom|": 1796331585,
 "onedigital|benefits": 1798041895,
@@ -12926,7 +12923,6 @@
 "stanley black and decker|cae engineering materials": 1796331405,
 "stanleygroup|design student transportation": 1798306036,
 "stantec|applied research water": 1796304179,
-"stantec|architectural": 1796234959,
 "stantec|buildings electrical engineering": 1798465677,
 "stantec|buildings engineering mechanical": 1798465677,
 "stantec|buildings engineering process": 1797868874,
@@ -14136,5 +14132,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2867
+"sweep_n": 2868
 }
