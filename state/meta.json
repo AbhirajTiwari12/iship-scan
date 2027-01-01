@@ -6023,7 +6023,7 @@
 "ashby:cursor": 457,
 "ashby:dittoai": 60,
 "ashby:icon": 39,
-"ashby:kirin": 7,
+"ashby:kirin": 9,
 "ashby:lendable": 98,
 "ashby:limble": 121,
 "ashby:oligo": 59,
@@ -6043,7 +6043,7 @@
 "greenhouse:drivewealth": 90,
 "greenhouse:fschumacherco": 10,
 "greenhouse:goldenpetbrands": 31,
-"greenhouse:hankooktireamericacorp": 115,
+"greenhouse:hankooktireamericacorp": 117,
 "greenhouse:interwellhealth": 56,
 "greenhouse:layerzerolabs": 60,
 "greenhouse:lucidbots": 89,
@@ -6404,23 +6404,23 @@
 "last_digest": 1798772443,
 "last_run": {
 "boards": 4977,
-"duration_s": 542.5,
+"duration_s": 534.7,
 "errors": {
-"0": 50,
+"0": 31,
 "404": 2,
-"429": 1094
+"429": 1053
 },
 "excluded_citizen_only": 0,
-"failed": 1146,
+"failed": 1086,
 "immediate": 0,
-"interns": 7077,
-"jobs": 178839,
+"interns": 7057,
+"jobs": 179371,
 "new_alerts": 0,
-"ok": 3831,
-"ran_at": "2027-01-01 06:18 ET",
-"throttled": 1144,
+"ok": 3891,
+"ran_at": "2027-01-01 06:47 ET",
+"throttled": 1084,
 "top_boards": 404,
-"top_ok": 356,
+"top_ok": 378,
 "tracked_intern_postings": 39093
 },
 "sigs": {
@@ -6818,7 +6818,6 @@
 "ames construction|engineering": 1796415094,
 "ametek|02038 electrical engineering franklin ma": 1797394938,
 "ametek|02038 engineering franklin ma mechanical": 1797394938,
-"ametek|02745 bedford engineering ma new": 1796210988,
 "ametek|02891 engineering ri westerly": 1796445192,
 "ametek|03055 cnc milford nh student": 1797117771,
 "ametek|03055 milford nh omni student": 1797926256,
@@ -6834,7 +6833,6 @@
 "ametek|46562 engineering pierceton": 1797513829,
 "ametek|60504 aurora engineer il manufacturing": 1797679560,
 "ametek|60504 aurora excellence il operational": 1796635079,
-"ametek|77064 ai analytics houston tx": 1796210988,
 "ametek|91107 ca design integrated pasadena production services": 1797895633,
 "ametek|92121 ai automation ca diego engineering san": 1796970824,
 "ametek|92121 ca diego electrical electronics engineer power san": 1797926256,
@@ -8462,9 +8460,7 @@
 "design ready controls|automation test": 1798301102,
 "design ready controls|developer software": 1798301102,
 "detroit lions|equipment": 1798036667,
-"deutsche bank|bangalore bits": 1796210448,
 "deutsche bank|bank corporate coverage local tianjin": 1797495945,
-"deutsche bank|bits pune": 1796210448,
 "dewberry|analyst gis": 1796917355,
 "dewberry|architect landscape": 1797277194,
 "dewberry|civil engineering": 1797433984,
@@ -14206,5 +14202,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2840
+"sweep_n": 2842
 }
