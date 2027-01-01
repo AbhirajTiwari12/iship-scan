@@ -6020,7 +6020,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 425,
 "ashby:context": 100,
 "ashby:corvus-robotics": 60,
-"ashby:cursor": 447,
+"ashby:cursor": 454,
 "ashby:dittoai": 60,
 "ashby:icon": 35,
 "ashby:kirin": 6,
@@ -6404,24 +6404,24 @@
 "last_digest": 1798763494,
 "last_run": {
 "boards": 866,
-"duration_s": 195.3,
+"duration_s": 198.2,
 "errors": {
-"0": 40,
+"0": 46,
 "404": 1,
-"429": 275
+"429": 287
 },
 "excluded_citizen_only": 0,
-"failed": 316,
+"failed": 334,
 "immediate": 0,
-"interns": 2906,
-"jobs": 54862,
+"interns": 2851,
+"jobs": 54180,
 "new_alerts": 0,
-"ok": 550,
-"ran_at": "2026-12-31 21:13 ET",
-"throttled": 315,
+"ok": 532,
+"ran_at": "2026-12-31 21:44 ET",
+"throttled": 333,
 "top_boards": 404,
-"top_ok": 366,
-"tracked_intern_postings": 39026
+"top_ok": 356,
+"tracked_intern_postings": 39042
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9894,17 +9894,14 @@
 "intersystems|affairs government": 1797523265,
 "intuitive machines|flight software": 1798213150,
 "intuitive surgical|access funding patient strategic": 1798737272,
-"intuitive surgical|ai engineer global operations solutions": 1796178661,
 "intuitive surgical|ai research": 1798072493,
 "intuitive surgical|biological device medical reprocessing safety sterilization": 1797533334,
 "intuitive surgical|computer engineer software vision": 1797969977,
 "intuitive surgical|computer engineer vision": 1796693761,
 "intuitive surgical|computer engineering software vision": 1797957024,
 "intuitive surgical|computer engineering vision": 1796693761,
-"intuitive surgical|embedded engineer software": 1796178661,
 "intuitive surgical|engineer learning reinforcement": 1798487292,
 "intuitive surgical|engineer manufacturing software": 1797388362,
-"intuitive surgical|engineer software": 1796178661,
 "intuitive surgical|engineering foundation intuitive mechanical": 1796753169,
 "intuitive surgical|engineering manufacturing": 1796746482,
 "intuitive surgical|engineering manufacturing software": 1797384476,
@@ -11943,7 +11940,6 @@
 "progress rail|3 student support": 1798510471,
 "progress rail|management product student support": 1798510471,
 "proofpoint|account manager technical": 1798583114,
-"proofpoint|agentic engineer security software": 1796178661,
 "proofpoint|ai education": 1797000026,
 "proofpoint|ai enablement engineer enterprise platform": 1796699998,
 "proofpoint|ai engineer": 1797655354,
@@ -12976,7 +12972,6 @@
 "snap|research": 1796437931,
 "snap|research umap": 1796435208,
 "snc|ai": 1798050263,
-"snorkel ai|research": 1796178661,
 "societe generale de surveillance sgs|helpdesk it": 1797491107,
 "societe generale de surveillance sgs|national student uae": 1797921743,
 "socotec|building envelope": 1798129865,
@@ -14288,5 +14283,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2802
+"sweep_n": 2804
 }
