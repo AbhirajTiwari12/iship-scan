@@ -6029,9 +6029,9 @@
 "ashby:oligo": 59,
 "ashby:parabola-io": 96,
 "ashby:the-robotics-company": 121,
-"greenhouse:60decibelsinc": 71,
+"greenhouse:60decibelsinc": 72,
 "greenhouse:abnormalsecurity": 111,
-"greenhouse:adelphirealworld": 46,
+"greenhouse:adelphirealworld": 47,
 "greenhouse:affirmedrxpbc": 11,
 "greenhouse:amca": 101,
 "greenhouse:apolloio": 124,
@@ -6403,24 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 870,
-"duration_s": 202.4,
+"boards": 871,
+"duration_s": 191.1,
 "errors": {
-"0": 274,
-"429": 85
+"0": 40,
+"429": 265
 },
-"excluded_citizen_only": 1,
-"failed": 359,
-"immediate": 0,
-"interns": 2066,
-"jobs": 51753,
-"new_alerts": 0,
-"ok": 511,
-"ran_at": "2027-01-01 00:56 ET",
-"throttled": 359,
+"excluded_citizen_only": 0,
+"failed": 305,
+"immediate": 6,
+"interns": 2912,
+"jobs": 55290,
+"new_alerts": 6,
+"ok": 566,
+"ran_at": "2027-01-01 01:07 ET",
+"throttled": 305,
 "top_boards": 403,
-"top_ok": 384,
-"tracked_intern_postings": 39050
+"top_ok": 377,
+"tracked_intern_postings": 39056
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13480,13 +13480,19 @@
 "texas instruments|applications engineering": 1797346623,
 "texas instruments|atd engineer product test": 1796311273,
 "texas instruments|austin engineering sales tx": 1796414868,
+"texas instruments|dallas dow equipment richardson skillbridge technician tx": 1798783641,
+"texas instruments|dallas manufacturing richardson technician tx": 1798783641,
 "texas instruments|developer end front marketing web": 1798655895,
 "texas instruments|digital experience marketing operations web": 1798476733,
+"texas instruments|dow equipment lehi skillbridge technician ut": 1798783641,
+"texas instruments|dow equipment me portland skillbridge south technician": 1798783641,
 "texas instruments|eng product test": 1796748858,
 "texas instruments|engineer magnetics systems": 1796429146,
 "texas instruments|engineer mems systems": 1796254462,
 "texas instruments|engineering magnetics systems": 1797485374,
 "texas instruments|engineering mems systems": 1796237605,
+"texas instruments|lehi manufacturing technician ut": 1798783641,
+"texas instruments|manufacturing me portland south technician": 1798783641,
 "texas rangers|photography": 1798050263,
 "textron|1 electrical engineer": 1796693761,
 "textron|1 engineer software": 1796661254,
@@ -14264,5 +14270,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2817
+"sweep_n": 2818
 }
