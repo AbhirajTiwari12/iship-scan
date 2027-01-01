@@ -1,23 +1,14 @@
-# Internship digest — Fri Jan 01, 04:06 PM ET
+# Internship digest — Fri Jan 01, 05:32 PM ET
 
-**2 new** since the last digest · 61 more from the past 12h still worth applying to.
+**0 new** since the last digest · 58 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 2 new
-
-- **Applied Technical Services** — [Cyber Security Intern](https://go.vansh.nyc/2e9)  
-  Colorado Springs, CO · posted 2026-12-31 06:39 ET · SWE · ❔ eligibility unverified
-- **Asbury Automotive Group** — [Software Development Intern](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983)  
-  Sandy Springs, GA · posted 2027-01-01 00:00 ET · SWE · ❔ eligibility unverified
+_No new postings since the last digest._
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
-- **Northrop Grumman** — [2027 Process & Product Engineer Intern - Redondo Beach CA](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Manhattan-Beach/XMLNAME-2027-Process---Product-Engineer-Intern---Redondo-Beach-CA_R10264623)  
-  United States-California-Manhattan Beach · posted 2027-01-01 04:30 ET (first seen) · C+ · Hardware/Chips · ❔ eligibility unverified
-- **Northrop Grumman** — [2027 Quality Engineering Intern - Sunnyvale CA](https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-California-Sunnyvale/XMLNAME-2027-Quality-Engineering-Intern---Sunnyvale-CA_R10264071)  
-  United States-California-Sunnyvale · posted 2027-01-01 04:30 ET (first seen) · C+ · Other Eng · ❔ eligibility unverified
 - **AMETEK** — [Westerly Engineering Intern RI 02891](https://jobs.ametek.com/job/Westerly-Engineering-Intern-RI-02891/1455744200/?utm_source=zapply)  
   Westerly, US · posted 2027-01-01 06:56 ET (first seen) · C · Other Eng
 
@@ -66,6 +57,10 @@
   4628 NORTHPARK DR COLORADO SPRINGS, Colorado, 80918 United States · posted 2026-12-31 21:34 ET · SWE · ✅ US Person (PR ok)
 - **NYPA** — [AI Engineer Intern](https://www.dreamworkhq.com/job/dcee46c2-a865-4eb4-bdcb-57200f4764f1?utm_source=github&utm_campaign=gh-tech-internships)  
   location n/a · posted 2026-12-31 20:00 ET · AI/ML
+- **Applied Technical Services** — [Cyber Security Intern](https://go.vansh.nyc/2e9)  
+  Colorado Springs, CO · posted 2026-12-31 06:39 ET · SWE · ❔ eligibility unverified
+- **Asbury Automotive Group** — [Software Development Intern](https://jobs.dayforcehcm.com/en-US/asburyauto/ASBURYCAREERSITE/jobs/88983)  
+  Sandy Springs, GA · posted 2027-01-01 00:00 ET · SWE · ❔ eligibility unverified
 - **Pollen** — [Software Engineering Intern](https://go.vansh.nyc/2e8)  
   New York, NY · posted 2027-01-01 14:27 ET · SWE · ❔ eligibility unverified
 - **The Church of Jesus Christ of Latter-day Saints** — [Product Management Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290)  
@@ -104,10 +99,6 @@
   location n/a · posted 2026-12-31 20:00 ET · General
 - **Hormel Foods** — [Live Production Intern-Feedmill -Atwater, MN; Medford, MN; or Barron, WI](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/37045)  
   Atwater, MN, United States | Barron, WI, United States | Medford, MN,  · posted 2027-01-01 · General
-- **Pasco County** — [GIS Intern - GIS, Utilities](https://www.governmentjobs.com/careers/pasco/jobs/5593927-0)  
-  Land O' Lakes, FL · posted 2027-01-01 00:00 ET · General
-- **CIBC** — [2028 Corporate Banking Summer Analyst](https://cibc.wd3.myworkdayjobs.com/search/job/New-York-NY/XMLNAME-2028-Corporate-Banking-Summer-Analyst_2625547-1)  
-  New York, NY · posted 2027-01-01 05:28 ET (first seen) · General
 
 ### Group 4 · Big-name non-tech companies with software teams
 
