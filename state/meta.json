@@ -6036,9 +6036,9 @@
 "greenhouse:amca": 101,
 "greenhouse:apolloio": 124,
 "greenhouse:auctane": 116,
-"greenhouse:breezecash": 53,
+"greenhouse:breezecash": 55,
 "greenhouse:coursera": 123,
-"greenhouse:cribl": 106,
+"greenhouse:cribl": 108,
 "greenhouse:defenseunicorns": 56,
 "greenhouse:drivewealth": 90,
 "greenhouse:fschumacherco": 10,
@@ -6052,7 +6052,7 @@
 "greenhouse:shein": 122,
 "greenhouse:speechmatics": 68,
 "greenhouse:tribalscale": 14,
-"greenhouse:udemy": 434,
+"greenhouse:udemy": 440,
 "greenhouse:xai": 431,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 869,
-"duration_s": 204.0,
+"boards": 4981,
+"duration_s": 501.1,
 "errors": {
-"0": 60,
-"404": 1,
-"429": 265
+"0": 41,
+"404": 3,
+"429": 1045
 },
 "excluded_citizen_only": 0,
-"failed": 326,
+"failed": 1089,
 "immediate": 0,
-"interns": 2918,
-"jobs": 54653,
+"interns": 7219,
+"jobs": 179963,
 "new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-31 23:10 ET",
-"throttled": 325,
+"ok": 3892,
+"ran_at": "2026-12-31 23:33 ET",
+"throttled": 1086,
 "top_boards": 404,
-"top_ok": 353,
-"tracked_intern_postings": 39044
+"top_ok": 362,
+"tracked_intern_postings": 39045
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7988,8 +7988,6 @@
 "circle logistics|": 1797371650,
 "cisco|1 backend engineer full software stack": 1797636935,
 "cisco|ai data engineer i software": 1796867566,
-"cisco|ai data engineer phd software": 1796185884,
-"cisco|antenna engineer hardware phd": 1796185884,
 "cisco|backend engineer full i software stack": 1796867566,
 "cisco|consulting engineer i software": 1796994642,
 "cisco|engineer firmware ii": 1797026706,
@@ -10178,7 +10176,6 @@
 "kla|chain network optimization supply": 1796491001,
 "kla|conditioning high research testing voltage": 1797928248,
 "kla|design engineer mechanical": 1797018774,
-"kla|development engineer product": 1796185524,
 "kla|development engineering product": 1797541782,
 "kla|development lks npi products training": 1796781823,
 "kla|digital electron microscopy scanning twin": 1796347215,
@@ -14274,5 +14271,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2810
+"sweep_n": 2812
 }
