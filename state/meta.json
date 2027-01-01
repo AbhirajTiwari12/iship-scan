@@ -6013,7 +6013,7 @@
 "workdaysite:wf|wd1|WellsFargoJobs": 1795995225
 },
 "fails": {
-"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 32,
+"ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 34,
 "ashby:ai-bio": 49,
 "ashby:apiphany": 43,
 "ashby:bridger": 60,
@@ -6028,13 +6028,13 @@
 "ashby:limble": 121,
 "ashby:oligo": 59,
 "ashby:parabola-io": 96,
-"ashby:the-robotics-company": 118,
+"ashby:the-robotics-company": 120,
 "greenhouse:60decibelsinc": 67,
 "greenhouse:abnormalsecurity": 111,
 "greenhouse:adelphirealworld": 42,
 "greenhouse:affirmedrxpbc": 11,
 "greenhouse:amca": 101,
-"greenhouse:apolloio": 121,
+"greenhouse:apolloio": 123,
 "greenhouse:auctane": 116,
 "greenhouse:breezecash": 52,
 "greenhouse:coursera": 123,
@@ -6352,7 +6352,7 @@
 "workday:heinz|wd1|KraftHeinz_Careers_UR": 6,
 "workday:homedepot|wd5|CareerDepot": 6,
 "workday:humana|wd5|humana_external_career_site": 6,
-"workday:huntelec|wd501|HuntElectric_Careers": 26,
+"workday:huntelec|wd501|HuntElectric_Careers": 27,
 "workday:icon|wd3|broadbean_external": 6,
 "workday:imf|wd5|IMF": 6,
 "workday:itw|wd5|external": 6,
@@ -6403,24 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798763494,
 "last_run": {
-"boards": 865,
-"duration_s": 208.1,
+"boards": 4978,
+"duration_s": 541.4,
 "errors": {
-"0": 211,
-"429": 124
+"0": 64,
+"404": 3,
+"429": 1089
 },
 "excluded_citizen_only": 0,
-"failed": 335,
+"failed": 1156,
 "immediate": 0,
-"interns": 2834,
-"jobs": 52993,
+"interns": 7114,
+"jobs": 178542,
 "new_alerts": 0,
-"ok": 530,
-"ran_at": "2026-12-31 20:15 ET",
-"throttled": 335,
+"ok": 3822,
+"ran_at": "2026-12-31 20:38 ET",
+"throttled": 1153,
 "top_boards": 404,
-"top_ok": 376,
-"tracked_intern_postings": 39017
+"top_ok": 341,
+"tracked_intern_postings": 39024
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -14296,5 +14297,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2798
+"sweep_n": 2800
 }
