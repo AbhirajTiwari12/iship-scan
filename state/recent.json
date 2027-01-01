@@ -1,24 +1,5 @@
 [
 {
-"role_title": "Summer Internship 2027 - Trondheim",
-"company": "Accenture",
-"posted_at": "2026-12-18 05:34 ET (first seen)",
-"link": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Trondheim/Summer-Internship-2027---Trondheim_R00382939",
-"detected_at": "2026-12-18 05:34 ET",
-"priority": "DIGEST",
-"group": 2,
-"tier": "C-",
-"category": "General",
-"location": "",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 55,
-"source": "workday",
-"id": "wd:accenture:AccentureCareers:R00382939",
-"_ts": 1797590095
-},
-{
 "role_title": "Software Engineer Intern: Web Platform",
 "company": "Corsair",
 "posted_at": "2026-12-18 05:13 ET",
@@ -49265,5 +49246,24 @@
 "source": "workday",
 "id": "wd:cibc:search:2625302",
 "_ts": 1798799313
+},
+{
+"role_title": "AI & Automation Engineering Intern - Software Engineering",
+"company": "Adidas",
+"posted_at": "2027-01-01 05:20 ET",
+"link": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors",
+"detected_at": "2027-01-01 05:35 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "AI/ML",
+"location": "Portland, OR",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "feed:simplify",
+"id": "fd:simplify:c593c83f-767e-418e-a4c1-2099e353db44",
+"_ts": 1798799738
 }
 ]
