@@ -6053,7 +6053,7 @@
 "greenhouse:speechmatics": 68,
 "greenhouse:tribalscale": 14,
 "greenhouse:udemy": 445,
-"greenhouse:xai": 431,
+"greenhouse:xai": 433,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
 "icims:careers-affiniuscapital.icims.com": 18,
@@ -6366,7 +6366,7 @@
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 55,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 56,
 "workday:mastercard|wd1|Public_Posting_Site": 9,
 "workday:mgmresorts|wd5|MGMCareers": 7,
 "workday:montrose|wd1|meg": 6,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798810340,
 "last_run": {
-"boards": 862,
-"duration_s": 187.1,
+"boards": 864,
+"duration_s": 195.7,
 "errors": {
-"0": 279,
-"403": 1,
-"429": 85
+"0": 57,
+"404": 1,
+"429": 278
 },
 "excluded_citizen_only": 0,
-"failed": 365,
+"failed": 336,
 "immediate": 0,
-"interns": 1992,
-"jobs": 51318,
-"new_alerts": 0,
-"ok": 497,
-"ran_at": "2027-01-01 08:47 ET",
-"throttled": 364,
-"top_boards": 403,
-"top_ok": 371,
-"tracked_intern_postings": 39101
+"interns": 2757,
+"jobs": 53982,
+"new_alerts": 1,
+"ok": 528,
+"ran_at": "2027-01-01 09:05 ET",
+"throttled": 335,
+"top_boards": 404,
+"top_ok": 352,
+"tracked_intern_postings": 39103
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10656,6 +10656,7 @@
 "mayo clinic|crosse htm la": 1796243530,
 "mayo clinic|design engineering mechanical undergraduate": 1796693761,
 "mayo clinic|graduate": 1797427552,
+"mayo clinic|graduate msrf temporary": 1798812351,
 "mayo clinic|htm": 1796658810,
 "mayo clinic|htm mankato": 1796243170,
 "mayo clinic|htm rochester": 1796243350,
@@ -13959,7 +13960,6 @@
 "waymo|learning machine ms phd": 1797967713,
 "wayne county|098000 1 3 student": 1796839132,
 "wayve|ai spatial": 1798103380,
-"wayve|forge": 1796219640,
 "wcirb california|analytics data research": 1798677597,
 "weave|data engineer": 1798063025,
 "wec energy|gis mapping survey": 1798489917,
@@ -14199,5 +14199,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2850
+"sweep_n": 2851
 }
