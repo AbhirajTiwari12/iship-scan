@@ -6022,7 +6022,7 @@
 "ashby:corvus-robotics": 60,
 "ashby:cursor": 457,
 "ashby:dittoai": 60,
-"ashby:icon": 37,
+"ashby:icon": 39,
 "ashby:kirin": 6,
 "ashby:lendable": 98,
 "ashby:limble": 121,
@@ -6035,7 +6035,7 @@
 "greenhouse:affirmedrxpbc": 11,
 "greenhouse:amca": 105,
 "greenhouse:apolloio": 124,
-"greenhouse:auctane": 118,
+"greenhouse:auctane": 120,
 "greenhouse:breezecash": 56,
 "greenhouse:coursera": 123,
 "greenhouse:cribl": 109,
@@ -6403,23 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 863,
-"duration_s": 187.4,
+"boards": 4984,
+"duration_s": 483.3,
 "errors": {
-"0": 65,
-"429": 268
+"0": 51,
+"404": 2,
+"429": 1053
 },
 "excluded_citizen_only": 0,
-"failed": 333,
+"failed": 1106,
 "immediate": 0,
-"interns": 2802,
-"jobs": 54169,
+"interns": 7134,
+"jobs": 179943,
 "new_alerts": 0,
-"ok": 530,
-"ran_at": "2027-01-01 02:35 ET",
-"throttled": 333,
+"ok": 3878,
+"ran_at": "2027-01-01 02:58 ET",
+"throttled": 1104,
 "top_boards": 403,
-"top_ok": 348,
+"top_ok": 359,
 "tracked_intern_postings": 39067
 },
 "sigs": {
@@ -12260,7 +12261,6 @@
 "robert bosch venture capital|control engineer systems": 1796946921,
 "robert bosch venture capital|controller junior": 1798537471,
 "robert bosch venture capital|d eng5 engineer engineering gh laboratory ps r software test th": 1796884884,
-"robert bosch venture capital|data engineer": 1796198115,
 "robert bosch venture capital|delivery direct transport": 1798537471,
 "robert bosch venture capital|design div ebike engineer extracurricular f m mechanical": 1797593175,
 "robert bosch venture capital|design engineering mechanical": 1796756127,
@@ -14261,5 +14261,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2824
+"sweep_n": 2826
 }
