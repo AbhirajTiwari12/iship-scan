@@ -6015,7 +6015,7 @@
 "fails": {
 "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": 35,
 "ashby:ai-bio": 49,
-"ashby:apiphany": 43,
+"ashby:apiphany": 45,
 "ashby:bridger": 60,
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 425,
 "ashby:context": 100,
@@ -6033,7 +6033,7 @@
 "greenhouse:abnormalsecurity": 111,
 "greenhouse:adelphirealworld": 47,
 "greenhouse:affirmedrxpbc": 11,
-"greenhouse:amca": 101,
+"greenhouse:amca": 103,
 "greenhouse:apolloio": 124,
 "greenhouse:auctane": 116,
 "greenhouse:breezecash": 56,
@@ -6317,7 +6317,7 @@
 "icims:careersus-shure.icims.com": 18,
 "lever:3pillarglobal": 94,
 "lever:bumbleinc": 97,
-"lever:commonlit": 19,
+"lever:commonlit": 21,
 "lever:gravie": 94,
 "lever:zushealth": 78,
 "rippling:duku-ai": 92,
@@ -6403,24 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 871,
-"duration_s": 191.1,
+"boards": 4988,
+"duration_s": 552.0,
 "errors": {
-"0": 40,
-"429": 265
+"0": 29,
+"404": 3,
+"429": 1087
 },
 "excluded_citizen_only": 0,
-"failed": 305,
-"immediate": 6,
-"interns": 2912,
-"jobs": 55290,
-"new_alerts": 6,
-"ok": 566,
-"ran_at": "2027-01-01 01:07 ET",
-"throttled": 305,
+"failed": 1119,
+"immediate": 1,
+"interns": 7026,
+"jobs": 179303,
+"new_alerts": 1,
+"ok": 3869,
+"ran_at": "2027-01-01 01:29 ET",
+"throttled": 1116,
 "top_boards": 403,
-"top_ok": 377,
-"tracked_intern_postings": 39056
+"top_ok": 378,
+"tracked_intern_postings": 39057
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -13177,7 +13178,7 @@
 "state street|america asset management manager north relationship state street": 1796798912,
 "state street|analyst center cyber full jan june operations security time": 1798250922,
 "state street|crd manager project": 1797625185,
-"state street|data engineering full jan june product technology time": 1797457152,
+"state street|data engineering full jan june product technology time": 1798784981,
 "state street|data intelligence product": 1797529266,
 "state street|data intelligence product state street team": 1797517862,
 "state street|design full jan june time ui ux": 1797457152,
@@ -14270,5 +14271,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2818
+"sweep_n": 2820
 }

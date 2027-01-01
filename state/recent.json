@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Software Engineer Intern",
-"company": "Spscommerce",
-"posted_at": "2026-12-18",
-"link": "https://spscommerce.wd108.myworkdayjobs.com/sps/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001621",
-"detected_at": "2026-12-18 01:15 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Minneapolis, MN",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "feed:applyguy",
-"id": "fd:applyguy:450f3256-6e2a-49f4-9019-ef222a7d315e",
-"_ts": 1797574508
-},
-{
-"role_title": "IT Software Development Intern",
-"company": "Myhrabc",
-"posted_at": "2026-12-17",
-"link": "https://myhrabc.wd5.myworkdayjobs.com/global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039",
-"detected_at": "2026-12-18 01:15 ET",
-"priority": "DIGEST",
-"group": 3,
-"tier": "-",
-"category": "SWE",
-"location": "Conshohocken, PA",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 38,
-"source": "feed:applyguy",
-"id": "fd:applyguy:7b49fff3-087b-48cf-a3f8-7c3a4ebaff99",
-"_ts": 1797574508
-},
-{
 "role_title": "2027 S/W Embedded Engineering Intern – Buffalo NY",
 "company": "Northrop Grumman",
 "posted_at": "2026-12-18 01:30 ET (first seen)",
@@ -50082,5 +50044,24 @@
 "source": "oracle",
 "id": "or:edbz:CX:25020941",
 "_ts": 1798783641
+},
+{
+"role_title": "Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027)",
+"company": "State Street",
+"posted_at": "2027-01-01 01:29 ET (first seen)",
+"link": "https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276",
+"detected_at": "2027-01-01 01:29 ET",
+"priority": "IMMEDIATE",
+"group": 1,
+"tier": "C+",
+"category": "SWE",
+"location": "Quincy, Massachusetts",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 84,
+"source": "workday",
+"id": "wd:statestreet:global:R-801276",
+"_ts": 1798784981
 }
 ]
