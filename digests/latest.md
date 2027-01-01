@@ -1,16 +1,22 @@
-# Internship digest — Thu Dec 31, 05:30 PM ET
+# Internship digest — Thu Dec 31, 07:31 PM ET
 
-**2 new** since the last digest · 86 more from the past 12h still worth applying to.
+**5 new** since the last digest · 88 more from the past 12h still worth applying to.
+
+## Group 1 · Prestigious / high-signal (B to C) — 4 new
+
+- **AWS** — [Cloud Hardware Development Engineer intern, Summer 2027](https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027)  
+  Seattle, Denver +1 · posted 2026-12-31 · B · Hardware/Chips
+- **MITRE** — [Internships in Cybersecurity and Information Security](https://careers.mitre.org/us/en/job/R117314/Internships-in-Cybersecurity-and-Information-Security?utm_source=zapply)  
+  McLean, Virginia · posted 2026-12-30 · C · SWE · 📍DC
+- **MITRE** — [Internships in Electrical or Computer Engineering](https://careers.mitre.org/us/en/job/R117311/Internships-in-Electrical-or-Computer-Engineering?utm_source=zapply)  
+  McLean, Virginia · posted 2026-12-31 17:51 ET (first seen) · C · EE/ECE · 📍DC
+- **IBM** — [AI Native Hardware & Software Codesign Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488)  
+  San Jose, CA | Yorktown Heights, NY · posted 2026-12-31 18:41 ET · C · Hardware/Chips · ❔ eligibility unverified
 
 ## Group 3 · Smaller / lesser-known companies — 1 new
 
-- **Ttmtech** — [Front End Engineering Apprentice - 1st Shift](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Santa-Ana-CA/Front-End-Engineering-Apprentice---1st-Shift_R20019)  
-  Santa Ana, CA · posted 2026-12-31 · SWE · ❔ eligibility unverified
-
-## Group 4 · Big-name non-tech companies with software teams — 1 new
-
-- **Walmart** — [(USA) Pharmacy Grad Intern (Hrly)](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-UT-SALT-LAKE-CITY-03589-WM-SUPERCENTER/XMLNAME--USA--Pharmacy-Grad-Intern--Hrly-_R-2750354)  
-  (USA) UT SALT LAKE CITY 03589 WM SUPERCENTER · posted 2026-12-31 17:05 ET (first seen) · G4 · General
+- **Imerys** — [Engineering Intern](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12418)  
+  Johns Creek, Georgia, USA · posted 2026-12-31 19:11 ET (first seen) · Other Eng
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -127,6 +133,8 @@
   Oak Brook, IL · posted 2026-12-31 11:17 ET · Embedded/Firmware
 - **FedEx Freight** — [Driver Apprentice-Road](https://freight.wd108.myworkdayjobs.com/FXF_External_Career_Site/job/FXF-USUSAFXFLAFLafayette-IN/Driver-Apprentice-Road_RC6568)  
   FXF-US/USA/FXFLAF/Lafayette IN · posted 2026-12-31 11:27 ET (first seen) · Embedded/Firmware
+- **Ttmtech** — [Front End Engineering Apprentice - 1st Shift](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Santa-Ana-CA/Front-End-Engineering-Apprentice---1st-Shift_R20019)  
+  Santa Ana, CA · posted 2026-12-31 · SWE · ❔ eligibility unverified
 - **Overwatch Imaging** — [Computer Vision Intern - Computer Vision/AI](https://overwatchimaging.bamboohr.com/careers/102/)  
   Hood River, OR · posted 2026-12-31 15:15 ET · AI/ML · ❔ eligibility unverified
 - **Great West Casualty Company** — [Data Science Intern](https://myjobs.adp.com/greatwestcareers/cx/job-details?reqId=5001222290906)  
@@ -149,8 +157,6 @@
   United States · posted 2026-12-30 20:00 ET · General
 - **The TJX Companies, Inc** — [Product Development Business Internship](https://www.dreamworkhq.com/job/3e2df4f6-54ed-4e69-8423-a31f8047f902?utm_source=github&utm_campaign=gh-tech-internships)  
   Framingham, MA 01701 · posted 2026-12-29 23:52 ET · General
-- **The TJX Companies, Inc** — [Product Development Design Internship](https://www.dreamworkhq.com/job/cc3d7de8-faa7-4c0d-94e8-06226b4f3090?utm_source=github&utm_campaign=gh-tech-internships)  
-  Framingham, MA 01701 · posted 2026-12-29 23:52 ET · General
 
 ### Group 4 · Big-name non-tech companies with software teams
 
@@ -158,6 +164,8 @@
   Springfield, IL, USA · posted 2026-12-31 15:30 ET (first seen) · G4 · AI/ML
 - **Mayo Clinic** — [Intern- Computational Pathology and AI](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/388028)  
   Rochester, MN, United States · posted 2026-12-31 · G4 · AI/ML
+- **Walmart** — [(USA) Pharmacy Grad Intern (Hrly)](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/USA-UT-SALT-LAKE-CITY-03589-WM-SUPERCENTER/XMLNAME--USA--Pharmacy-Grad-Intern--Hrly-_R-2750354)  
+  (USA) UT SALT LAKE CITY 03589 WM SUPERCENTER · posted 2026-12-31 17:05 ET (first seen) · G4 · General
 - **Walmart** — [Pharmacy Pre-Grad Intern - WM](https://walmart.wd504.myworkdayjobs.com/Non-WorkdayInternal/job/Madison-MS/Pharmacy-Pre-Grad-Intern---WM_R-2745955-1)  
   Madison, MS · posted 2026-12-31 14:44 ET (first seen) · G4 · General
 - **Marriott International** — [US University Intern](https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26167033)  
