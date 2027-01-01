@@ -6021,7 +6021,7 @@
 "ashby:context": 100,
 "ashby:corvus-robotics": 60,
 "ashby:cursor": 457,
-"ashby:dittoai": 62,
+"ashby:dittoai": 63,
 "ashby:icon": 39,
 "ashby:kirin": 10,
 "ashby:lendable": 102,
@@ -6051,7 +6051,7 @@
 "greenhouse:qgenda": 97,
 "greenhouse:shein": 126,
 "greenhouse:speechmatics": 68,
-"greenhouse:tribalscale": 16,
+"greenhouse:tribalscale": 17,
 "greenhouse:udemy": 445,
 "greenhouse:xai": 445,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6403,23 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798826463,
 "last_run": {
-"boards": 862,
-"duration_s": 194.2,
+"boards": 4976,
+"duration_s": 490.3,
 "errors": {
-"0": 46,
-"429": 260
+"0": 48,
+"404": 2,
+"429": 1098
 },
 "excluded_citizen_only": 0,
-"failed": 306,
+"failed": 1148,
 "immediate": 0,
-"interns": 2802,
-"jobs": 54828,
-"new_alerts": 1,
-"ok": 556,
-"ran_at": "2027-01-01 13:31 ET",
-"throttled": 306,
+"interns": 6923,
+"jobs": 177723,
+"new_alerts": 0,
+"ok": 3828,
+"ran_at": "2027-01-01 13:34 ET",
+"throttled": 1146,
 "top_boards": 403,
-"top_ok": 370,
+"top_ok": 358,
 "tracked_intern_postings": 39109
 },
 "sigs": {
@@ -14130,5 +14131,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2869
+"sweep_n": 2870
 }
