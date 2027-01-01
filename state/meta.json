@@ -6318,7 +6318,7 @@
 "lever:3pillarglobal": 94,
 "lever:bumbleinc": 97,
 "lever:commonlit": 23,
-"lever:gravie": 97,
+"lever:gravie": 98,
 "lever:zushealth": 78,
 "rippling:duku-ai": 96,
 "workable:coldquanta": 59,
@@ -6403,25 +6403,24 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 4969,
-"duration_s": 498.0,
+"boards": 864,
+"duration_s": 191.0,
 "errors": {
-"0": 35,
-"404": 1,
-"429": 1089
+"0": 61,
+"429": 269
 },
 "excluded_citizen_only": 0,
-"failed": 1125,
+"failed": 330,
 "immediate": 0,
-"interns": 7027,
-"jobs": 178543,
-"new_alerts": 0,
-"ok": 3844,
-"ran_at": "2027-01-01 05:48 ET",
-"throttled": 1124,
-"top_boards": 403,
-"top_ok": 370,
-"tracked_intern_postings": 39087
+"interns": 2820,
+"jobs": 54118,
+"new_alerts": 5,
+"ok": 534,
+"ran_at": "2027-01-01 06:05 ET",
+"throttled": 330,
+"top_boards": 404,
+"top_ok": 349,
+"tracked_intern_postings": 39092
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7141,6 +7140,10 @@
 "astera labs|applications custom engineer silicon": 1798245335,
 "astera labs|engineer integrity signal": 1797710905,
 "astera|research": 1797962428,
+"astm|additive analyst data manufacturing": 1798801519,
+"astm|additive data manufacturing materials": 1798801519,
+"astm|analyst publishing": 1798801519,
+"astm|management product": 1798801519,
 "astranis|associate it support technician": 1797620312,
 "astranis|avionics": 1797983499,
 "astrazeneca|3d assay cell development engagers models oncology t tumor": 1797002547,
@@ -11437,7 +11440,6 @@
 "nuro|embedded engineer software": 1798678937,
 "nuro|ms phd reconstruction scenario": 1797890866,
 "nuro|reconstruction scenario": 1797899520,
-"nvent|buyer": 1796209196,
 "nvent|engineering mechanical": 1796331585,
 "nvidia|acceleration ai optimization": 1797385980,
 "nvidia|accounting ai engineer solution treasury": 1797888361,
@@ -11644,6 +11646,7 @@
 "partners|it l2 retail support": 1797345546,
 "partners|it networking": 1797345546,
 "partners|national wholesale": 1797267850,
+"pasco county|gis utilities": 1798801519,
 "passive logic|embedded engineer product system wireless": 1797225378,
 "passive logic|embedded engineer product systems wireless": 1797004886,
 "passivelogic|embedded engineer product system wireless": 1797217009,
@@ -14202,5 +14205,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2838
+"sweep_n": 2839
 }
