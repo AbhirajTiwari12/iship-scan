@@ -6318,7 +6318,7 @@
 "lever:3pillarglobal": 94,
 "lever:bumbleinc": 97,
 "lever:commonlit": 23,
-"lever:gravie": 95,
+"lever:gravie": 96,
 "lever:zushealth": 78,
 "rippling:duku-ai": 96,
 "workable:coldquanta": 59,
@@ -6403,25 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798772443,
 "last_run": {
-"boards": 4969,
-"duration_s": 523.2,
+"boards": 4778,
+"duration_s": 422.2,
 "errors": {
-"0": 24,
+"0": 23,
 "404": 1,
-"429": 1037
+"429": 838
 },
 "excluded_citizen_only": 0,
-"failed": 1062,
+"failed": 862,
 "immediate": 0,
-"interns": 7113,
-"jobs": 179667,
-"new_alerts": 0,
-"ok": 3907,
-"ran_at": "2027-01-01 05:19 ET",
-"throttled": 1061,
+"interns": 7147,
+"jobs": 181257,
+"new_alerts": 3,
+"ok": 3916,
+"ran_at": "2027-01-01 05:28 ET",
+"throttled": 861,
 "top_boards": 403,
-"top_ok": 376,
-"tracked_intern_postings": 39081
+"top_ok": 377,
+"tracked_intern_postings": 39086
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -7958,11 +7958,11 @@
 "church of jesus christ of latter day saints|management product": 1796867566,
 "church|analytics data facilities meetinghouse paid": 1797529266,
 "church|data paid scientist": 1797454410,
-"cibc|analyst banking corporate": 1798786635,
+"cibc|analyst banking corporate": 1798799313,
 "cibc|analyst banking energy houston infrastructure investment": 1797581655,
 "cibc|analyst banking energy infrastructure investment": 1797581655,
-"cibc|analyst equity group solutions": 1798786635,
-"cibc|analyst global markets": 1798786635,
+"cibc|analyst equity group solutions": 1798799313,
+"cibc|analyst global markets": 1798799313,
 "cibc|buy chicago equity research side": 1797894291,
 "cibc|data reporting science": 1797278357,
 "cibc|engineering software": 1796320191,
@@ -14208,5 +14208,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2836
+"sweep_n": 2837
 }
