@@ -1,8 +1,25 @@
-# Internship digest — Fri Jan 01, 07:02 AM ET
+# Internship digest — Fri Jan 01, 08:32 AM ET
 
-**26 new** since the last digest · 4 more from the past 12h still worth applying to.
+**4 new** since the last digest · 27 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 12 new
+## Group 3 · Smaller / lesser-known companies — 2 new
+
+- **The Church of Jesus Christ of Latter-day Saints** — [Product Management Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290)  
+  Riverton, UT · posted 2027-01-01 06:29 ET · SWE · ❔ eligibility unverified
+- **The Church of Jesus Christ of Latter-day Saints** — [Software Engineer Technical Intern](https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280)  
+  Riverton, UT | Lehi, UT · posted 2027-01-01 06:29 ET · SWE · ❔ eligibility unverified
+
+## Group 4 · Big-name non-tech companies with software teams — 2 new
+
+- **Dollar Tree** — [Merchandising Intern Co-op - Advanced Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Merchandising-Intern---Co-op---Advanced-Analytics_R-379878)  
+  Chesapeake, VA · posted 2026-12-31 19:00 ET · G4 · SWE · 📍VA/MD · ❔ eligibility unverified
+- **Dollar Tree** — [Supply Chain Intern - Engineering & Analytics](https://dollartree.wd5.myworkdayjobs.com/dollartreeus/job/VA-Chesapeake/Supply-Chain-Intern---Engineering---Analytics_R-379958)  
+  Chesapeake, VA · posted 2026-12-31 19:00 ET · G4 · SWE · 📍VA/MD · ❔ eligibility unverified
+
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
 
 - **State Street** — [Data Engineering & Product, Technology Intern - Full-time Internship (Jan - June 2027)](https://statestreet.wd1.myworkdayjobs.com/global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276)  
   Quincy, Massachusetts · posted 2027-01-01 01:29 ET (first seen) · C+ · SWE
@@ -29,10 +46,12 @@
 - **AMETEK** — [Westerly Engineering Intern RI 02891](https://jobs.ametek.com/job/Westerly-Engineering-Intern-RI-02891/1455744200/?utm_source=zapply)  
   Westerly, US · posted 2027-01-01 06:56 ET (first seen) · C · Other Eng
 
-## Group 3 · Smaller / lesser-known companies — 12 new
+### Group 3 · Smaller / lesser-known companies
 
 - **Oregon State University** — [Student Technical Assistant](https://oregonstate.wd501.myworkdayjobs.com/OSU_Careers_Site/job/Aurora/Student-Technical-Assistant_JR0002289)  
   location n/a · posted 2027-01-01 03:35 ET (first seen) · SWE
+- **Setpoint Medical Corporation** — [Quality, Software Validation Internship/Co-Op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746207)  
+  Valencia, CA · posted 2026-12-31 · Hardware/Chips
 - **Pasco County** — [GIS Intern - GIS, Utilities](https://www.governmentjobs.com/careers/pasco/jobs/5593927-0)  
   Land O' Lakes, FL · posted 2027-01-01 00:00 ET · General
 - **CIBC** — [2028 Corporate Banking Summer Analyst](https://cibc.wd3.myworkdayjobs.com/search/job/New-York-NY/XMLNAME-2028-Corporate-Banking-Summer-Analyst_2625547-1)  
@@ -56,27 +75,10 @@
 - **ASTM International** — [Additive Manufacturing Materials Data Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099523990_42&requisitionId=9202099523990_42)  
   West Conshohocken, PA | United States · posted 2027-01-01 05:54 ET · Other Eng · ❔ eligibility unverified
 
-## Group 4 · Big-name non-tech companies with software teams — 2 new
+### Group 4 · Big-name non-tech companies with software teams
 
 - **Adidas** — [AI & Automation Engineering Intern - Software Engineering](https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors)  
   Portland, OR · posted 2027-01-01 05:20 ET · G4 · AI/ML
 - **Vertex Pharmaceuticals** — [Summer Intern 2027, Formulation Development](https://vrtx.wd501.myworkdayjobs.com/vertex_intern/job/Boston-MA/Summer-Intern-2027--Formulation-Development_REQ-31427-2)  
   Boston, MA · posted 2027-01-01 00:02 ET (first seen) · G4 · General
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 1 · Prestigious / high-signal (B to C)
-
-- **IBM** — [AI Native Hardware & Software Codesign Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488)  
-  San Jose, CA | Yorktown Heights, NY · posted 2026-12-31 18:41 ET · C · Hardware/Chips · ❔ eligibility unverified
-
-### Group 3 · Smaller / lesser-known companies
-
-- **Setpoint Medical Corporation** — [Quality, Software Validation Internship/Co-Op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746207)  
-  Valencia, CA · posted 2026-12-31 · Hardware/Chips
-- **Stuller** — [Design Technologist Intern](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US)  
-  Lafayette, LA · posted 2026-12-31 19:12 ET · General · ❔ eligibility unverified
-- **Imerys** — [Engineering Intern](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12418)  
-  Johns Creek, Georgia, USA · posted 2026-12-31 19:11 ET (first seen) · Other Eng
 

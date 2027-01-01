@@ -6366,7 +6366,7 @@
 "workday:littelfuse|wd1|Littelfuse-Careers": 6,
 "workday:liveramp|wd5|LiveRampCareers": 6,
 "workday:lowes|wd5|LWS_External_CS": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 54,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 55,
 "workday:mastercard|wd1|Public_Posting_Site": 9,
 "workday:mgmresorts|wd5|MGMCareers": 7,
 "workday:montrose|wd1|meg": 6,
@@ -6401,25 +6401,25 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798804965,
+"last_digest": 1798810340,
 "last_run": {
 "boards": 862,
-"duration_s": 213.1,
+"duration_s": 196.6,
 "errors": {
-"0": 56,
+"0": 47,
 "429": 263
 },
 "excluded_citizen_only": 0,
-"failed": 319,
+"failed": 310,
 "immediate": 0,
-"interns": 2772,
-"jobs": 54387,
+"interns": 2823,
+"jobs": 54813,
 "new_alerts": 0,
-"ok": 543,
-"ran_at": "2027-01-01 08:18 ET",
-"throttled": 319,
+"ok": 552,
+"ran_at": "2027-01-01 08:32 ET",
+"throttled": 310,
 "top_boards": 403,
-"top_ok": 359,
+"top_ok": 366,
 "tracked_intern_postings": 39101
 },
 "sigs": {
@@ -10663,7 +10663,6 @@
 "mayo clinic|undergraduate": 1797975960,
 "mayo|ai computational pathology": 1796305108,
 "mbda|6 apprenticeship degree engineering level software": 1796737092,
-"mbda|engineer placement software undergraduate": 1796217902,
 "mccormick uk|bu development food product": 1797964686,
 "mcgill university|302 assistant comp computer course school science undergraduate": 1797878649,
 "mcgill university|317 assistant e f f26 graduate math student": 1797878649,
@@ -14199,5 +14198,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2848
+"sweep_n": 2849
 }
