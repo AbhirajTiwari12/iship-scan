@@ -1,36 +1,33 @@
-# Internship digest — Thu Dec 31, 07:31 PM ET
+# Internship digest — Thu Dec 31, 10:00 PM ET
 
-**5 new** since the last digest · 88 more from the past 12h still worth applying to.
+**2 new** since the last digest · 93 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 4 new
+## Group 3 · Smaller / lesser-known companies — 2 new
 
-- **AWS** — [Cloud Hardware Development Engineer intern, Summer 2027](https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027)  
-  Seattle, Denver +1 · posted 2026-12-31 · B · Hardware/Chips
-- **MITRE** — [Internships in Cybersecurity and Information Security](https://careers.mitre.org/us/en/job/R117314/Internships-in-Cybersecurity-and-Information-Security?utm_source=zapply)  
-  McLean, Virginia · posted 2026-12-30 · C · SWE · 📍DC
-- **MITRE** — [Internships in Electrical or Computer Engineering](https://careers.mitre.org/us/en/job/R117311/Internships-in-Electrical-or-Computer-Engineering?utm_source=zapply)  
-  McLean, Virginia · posted 2026-12-31 17:51 ET (first seen) · C · EE/ECE · 📍DC
-- **IBM** — [AI Native Hardware & Software Codesign Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488)  
-  San Jose, CA | Yorktown Heights, NY · posted 2026-12-31 18:41 ET · C · Hardware/Chips · ❔ eligibility unverified
-
-## Group 3 · Smaller / lesser-known companies — 1 new
-
-- **Imerys** — [Engineering Intern](https://imerys.wd3.myworkdayjobs.com/imerys-careers/job/Johns-Creek-Georgia-USA/Engineering-Intern_REQ-12418)  
-  Johns Creek, Georgia, USA · posted 2026-12-31 19:11 ET (first seen) · Other Eng
+- **Setpoint Medical Corporation** — [Quality, Software Validation Internship/Co-Op](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746207)  
+  Valencia, CA · posted 2026-12-31 · Hardware/Chips
+- **Stuller** — [Design Technologist Intern](https://secure4.saashr.com/ta/6052029.careers?ShowJob=1090821504&lang=en-US)  
+  Lafayette, LA · posted 2026-12-31 19:12 ET · General · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
 
 ### Group 1 · Prestigious / high-signal (B to C)
 
+- **AWS** — [Cloud Hardware Development Engineer intern, Summer 2027](https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027)  
+  Seattle, Denver +1 · posted 2026-12-31 · B · Hardware/Chips
 - **Amazon** — [Cloud Hardware Development Engineer intern, Summer 2027](https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027)  
   Seattle, Washington, USA · posted 2026-12-31 · B · Hardware/Chips
 - **Microsoft** — [Research Intern - Azure Research - Systems](https://apply.careers.microsoft.com/careers/job/1970393557168499)  
   United States, Washington, Redmond · posted 2026-12-31 09:54 ET · B · AI/ML
+- **MITRE** — [Internships in Cybersecurity and Information Security](https://careers.mitre.org/us/en/job/R117314/Internships-in-Cybersecurity-and-Information-Security?utm_source=zapply)  
+  McLean, Virginia · posted 2026-12-30 · C · SWE · 📍DC
 - **Synopsys** — [Technical-Engineering Intern](https://synopsys.avature.net/careers/JobDetail/20046)  
   Morrisville, NC · posted 2026-12-31 14:37 ET · B- · SWE
 - **Intel** — [HR IT Software Engineer Intern](https://intel.wd1.myworkdayjobs.com/External/job/Costa-Rica-San-Jose/HR-IT-Software-Engineer-Intern_JR0288637)  
   Costa Rica, San Jose · posted 2026-12-31 11:17 ET (first seen) · B- · SWE
+- **MITRE** — [Internships in Electrical or Computer Engineering](https://careers.mitre.org/us/en/job/R117311/Internships-in-Electrical-or-Computer-Engineering?utm_source=zapply)  
+  McLean, Virginia · posted 2026-12-31 17:51 ET (first seen) · C · EE/ECE · 📍DC
 - **Marvell** — [Analog Design Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/VN---Da-Nang/Analog-Design-Intern_2604583)  
   VN - Da Nang · posted 2026-12-31 12:07 ET (first seen) · B- · Hardware/Chips · ❔ eligibility unverified
 - **Marvell** — [Analog Layout Intern](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/VN---Da-Nang/Analog-Layout-Intern_2604594)  
@@ -61,6 +58,8 @@
   9 PEAKVIEW WAY:HALIFAX · posted 2026-12-31 11:37 ET (first seen) · C+ · General
 - **Samsung Research America** — [2027 Summer Intern, Information-Theoretic Foundations of On-Device Intelligence](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993715002)  
   6105 Tennyson Pkwy, Suite 300, Plano TX 75024 · posted 2026-12-31 10:34 ET · C+ · General
+- **IBM** — [AI Native Hardware & Software Codesign Intern](https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488)  
+  San Jose, CA | Yorktown Heights, NY · posted 2026-12-31 18:41 ET · C · Hardware/Chips · ❔ eligibility unverified
 - **Teledyne** — [College Intern - Technical](https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Woodridge-IL/College-Intern---Technical_REQ38433)  
   US - Woodridge, IL · posted 2026-12-31 14:01 ET (first seen) · C · SWE · ❔ eligibility unverified
 - **American Electric Power** — [Customer Design Technician Intern](https://www.dreamworkhq.com/job/40b63a3b-1817-4739-9d74-237700faf66d?utm_source=github&utm_campaign=gh-tech-internships)  
