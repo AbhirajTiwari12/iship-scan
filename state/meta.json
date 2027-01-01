@@ -6021,7 +6021,7 @@
 "ashby:context": 100,
 "ashby:corvus-robotics": 60,
 "ashby:cursor": 457,
-"ashby:dittoai": 61,
+"ashby:dittoai": 62,
 "ashby:icon": 39,
 "ashby:kirin": 10,
 "ashby:lendable": 102,
@@ -6051,7 +6051,7 @@
 "greenhouse:qgenda": 97,
 "greenhouse:shein": 126,
 "greenhouse:speechmatics": 68,
-"greenhouse:tribalscale": 15,
+"greenhouse:tribalscale": 16,
 "greenhouse:udemy": 445,
 "greenhouse:xai": 445,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
@@ -6403,24 +6403,25 @@
 "fails_v": 2,
 "last_digest": 1798826463,
 "last_run": {
-"boards": 862,
-"duration_s": 210.8,
+"boards": 4785,
+"duration_s": 424.1,
 "errors": {
-"0": 48,
-"429": 269
+"0": 35,
+"404": 2,
+"429": 867
 },
 "excluded_citizen_only": 0,
-"failed": 317,
+"failed": 904,
 "immediate": 0,
-"interns": 2760,
-"jobs": 54609,
-"new_alerts": 0,
-"ok": 545,
-"ran_at": "2027-01-01 13:10 ET",
-"throttled": 317,
+"interns": 7036,
+"jobs": 180406,
+"new_alerts": 1,
+"ok": 3881,
+"ran_at": "2027-01-01 13:14 ET",
+"throttled": 902,
 "top_boards": 403,
-"top_ok": 361,
-"tracked_intern_postings": 39107
+"top_ok": 374,
+"tracked_intern_postings": 39108
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9503,6 +9504,7 @@
 "honeywell|sourcing specialist strategic": 1796263393,
 "horiba|technical": 1798416415,
 "horizonmedia|operations product": 1796415094,
+"hormel foods|atwater barron feedmill live medford mn or production wi": 1798827264,
 "hormel foods|campus locations management multiple production recruiting": 1798472214,
 "houston engineering|it support": 1796305108,
 "howmet aerospace|automation engineering program": 1796333162,
@@ -14132,5 +14134,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2868
+"sweep_n": 2869
 }
