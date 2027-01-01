@@ -6404,22 +6404,22 @@
 "last_digest": 1798772443,
 "last_run": {
 "boards": 865,
-"duration_s": 198.8,
+"duration_s": 187.9,
 "errors": {
-"0": 48,
-"429": 274
+"0": 57,
+"429": 275
 },
 "excluded_citizen_only": 0,
-"failed": 322,
+"failed": 332,
 "immediate": 0,
-"interns": 2887,
-"jobs": 54624,
+"interns": 2893,
+"jobs": 54236,
 "new_alerts": 0,
-"ok": 543,
-"ran_at": "2026-12-31 22:00 ET",
-"throttled": 322,
+"ok": 533,
+"ran_at": "2026-12-31 22:13 ET",
+"throttled": 332,
 "top_boards": 403,
-"top_ok": 361,
+"top_ok": 350,
 "tracked_intern_postings": 39042
 },
 "sigs": {
@@ -6974,7 +6974,6 @@
 "applied materials|doctorate engineering film gloucester ma materials modeling thin": 1798326068,
 "applied materials|doctorate engineering film gloucester ma materials thin": 1797284695,
 "applied materials|engineer integration start student university up": 1796814087,
-"applied materials|engineer quantum technology": 1796180777,
 "applied materials|engineering optics systems": 1796429146,
 "applied materials|line management product": 1796437931,
 "applied research associates|computational science": 1797869331,
@@ -10208,7 +10207,6 @@
 "knights of columbus|ai analytics data": 1798488226,
 "knitwell|denim design sportswear": 1797345546,
 "knitwell|design haven well within": 1797345546,
-"koch industries|digital molex": 1796180967,
 "koch industries|engineer software": 1797163981,
 "koch|data engineering": 1797547916,
 "kodiak robotics|application general hardware internships": 1797884426,
@@ -12469,7 +12467,6 @@
 "royal bank of canada|national office operations pco technical": 1797224679,
 "royal bank of canada|o quest rbc student t": 1796882882,
 "royal bank of canada|pcg": 1797355958,
-"royal electric|cybersecurity": 1796180967,
 "rr donnelley|engineer it support": 1797370529,
 "rr donnelley|it production specialist support": 1796925783,
 "rsm|associate consulting controls process risk": 1797344365,
@@ -12696,7 +12693,6 @@
 "schaeffler|pricing": 1798286765,
 "schneider electric|ai engineer ml phd": 1797464439,
 "schneider electric|analyst security": 1796824681,
-"schneider electric|digital security": 1796180967,
 "schneider electric|electrical engineer": 1796830711,
 "schneider electric|engineer firmware software": 1796830711,
 "schneider electric|engineer software": 1797464439,
@@ -13463,10 +13459,8 @@
 "tesla|engineer engineering firmware new programs": 1796774741,
 "tesla|engineer engineering product service support": 1796427284,
 "tesla|engineer engineering service software team toolbox": 1797474987,
-"tesla|engineer engineering test vehicle": 1796180777,
 "tesla|engineer experience robotaxi software": 1797636935,
 "tesla|engineer hardware optimus validation": 1798079737,
-"tesla|engineer hardware validation": 1796180777,
 "tesla|engineer information learning machine security software": 1797474987,
 "tesla|engineer infrastructure module software terafab": 1797563292,
 "tesla|engineer infrastructure si software": 1797366871,
@@ -14282,5 +14276,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2805
+"sweep_n": 2806
 }
