@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Upstream Weekend Bioprocess Associate Co-Op (Part-Time)",
-"company": "Bristol Myers Squibb",
-"posted_at": "2026-12-19 04:06 ET (first seen)",
-"link": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Devens---MA---US/Upstream-Weekend-Bioprocess-Associate-Co-Op--Part-Time-_R1609741",
-"detected_at": "2026-12-19 04:06 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Devens - MA - US",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:bristolmyerssquibb:bms:R1609741",
-"_ts": 1797671177
-},
-{
-"role_title": "Summer 2027 Intern, Cell Therapy Drug Product Process Development",
-"company": "Bristol Myers Squibb",
-"posted_at": "2026-12-19 04:06 ET (first seen)",
-"link": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Seattle-400-Dexter---WA---US/Summer-2027-Intern--Cell-Therapy-Drug-Product-Process-Development_R1609738",
-"detected_at": "2026-12-19 04:06 ET",
-"priority": "DIGEST",
-"group": 4,
-"tier": "G4",
-"category": "General",
-"location": "Seattle 400 Dexter - WA - US",
-"dc_area": "",
-"eligibility": "OK",
-"level": "",
-"score": 41,
-"source": "workday",
-"id": "wd:bristolmyerssquibb:bms:R1609738",
-"_ts": 1797671177
-},
-{
 "role_title": "2027 Data & Analytics Summer Intern",
 "company": "Santander",
 "posted_at": "2026-12-19 04:24 ET (first seen)",
@@ -43945,5 +43907,24 @@
 "source": "workdaysite",
 "id": "wd:rabobank:jobs:JR_00149656",
 "_ts": 1798880144
+},
+{
+"role_title": "Summer 2027 Industrial Engineering Co-Op",
+"company": "UPS",
+"posted_at": "2027-01-02 04:17 ET (first seen)",
+"link": "https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047221EXTERNALENGLOBAL/Summer-2027-Industrial-Engineering-Co-Op?utm_source=zapply",
+"detected_at": "2027-01-02 04:17 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "Other Eng",
+"location": "LOUISVILLE, Kentucky",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 38,
+"source": "feed:zapply",
+"id": "fd:zapply:obal/en/job/UPBUPSGLOBALR26047221EXTERNALENGLOBAL/Summer-2027-Industrial-Engineering-Co-Op",
+"_ts": 1798881454
 }
 ]
