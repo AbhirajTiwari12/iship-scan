@@ -1,8 +1,15 @@
-# Internship digest — Sat Jan 02, 02:33 PM ET
+# Internship digest — Sat Jan 02, 04:06 PM ET
 
-**0 new** since the last digest · 43 more from the past 12h still worth applying to.
+**3 new** since the last digest · 38 more from the past 12h still worth applying to.
 
-_No new postings since the last digest._
+## Group 3 · Smaller / lesser-known companies — 3 new
+
+- **Elhe** — [Embedded Software Engineering Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2517)  
+  Idaho Falls, ID, United States · posted 2027-01-02 14:41 ET · Embedded/Firmware · ❔ eligibility unverified
+- **Elhe** — [Cyber Security Research Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2093)  
+  Idaho Falls, ID, United States · posted 2027-01-02 14:41 ET · AI/ML · ❔ eligibility unverified
+- **Elhe** — [Cybersecurity Awareness Program Intern - Summer 2027](https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/2502)  
+  Idaho Falls, ID, United States · posted 2027-01-02 14:41 ET · General · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -73,14 +80,10 @@ _No new postings since the last digest._
   99000 - Kingsbury Corporate Office · posted 2027-01-01 16:47 ET · General
 - **The Kendall Group** — [Learning Experience Design Intern](https://www.dreamworkhq.com/job/7b9da4f4-a197-405e-91c2-2b829a5cb6f1?utm_source=github&utm_campaign=gh-tech-internships)  
   Portage, MI · posted 2026-12-30 20:20 ET · General
-- **Rabobank** — [Market Data & Curve Governance Intern](https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/Utrecht-Croeselaan-18/Market-Data---Curve-Governance-Intern_JR_00149656)  
-  Utrecht Croeselaan 18 · posted 2027-01-02 03:55 ET (first seen) · General
 - **Hormel Foods** — [Production Supervisor/Team Leader - Summer 2027 Start Dates - Campus Recruiting](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/36990?utm_source=zapply)  
   Austin, MN, United States · posted 2027-01-02 08:23 ET (first seen) · General · ❔ eligibility unverified
 - **WoodmenLife** — [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3050)  
   Omaha, NE · posted 2027-01-02 01:00 ET · General · ❔ eligibility unverified
-- **Brown & Brown Insurance** — [Summer 2027 Intern](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Sandy-Springs-Atlanta-GA-USA/Summer-2027-Intern_R26_0000003354?utm_source=zapply)  
-  Sandy Springs ("Atlanta"), GA, USA · posted 2027-01-02 03:05 ET (first seen) · General · ❔ eligibility unverified
 - **PCC Talent Acquisition Portal** — [Product Engineering Co-Op](https://www.dreamworkhq.com/job/1240d48f-eb6c-48af-a73d-490b5ee7f969?utm_source=github&utm_campaign=gh-tech-internships)  
   San Leandro, California, United States · posted 2027-01-01 21:41 ET · Other Eng
 
@@ -90,18 +93,12 @@ _No new postings since the last digest._
   Bethesda, MD · posted 2027-01-01 15:36 ET · G4 · SWE · 📍DC
 - **Aflac** — [2027 Summer Global Security Intern](https://www.dreamworkhq.com/job/09d2e129-ec0e-49aa-acb7-7dd4f7914386?utm_source=github&utm_campaign=gh-tech-internships)  
   location n/a · posted 2027-01-01 19:47 ET · G4 · SWE
-- **Elevance Health** — [Technology Sourcing & Vendor Management Intern – Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/CT-WALLINGFORD-108-LEIGUS-RD-1ST-FL/Technology-Sourcing---Vendor-Management-Intern---Summer-2027_JR209083)  
-  2 Locations · posted 2027-01-02 03:49 ET (first seen) · G4 · SWE
 - **Unum** — [Unum Scholar Intern - Columbia, SC](https://unum.wd1.myworkdayjobs.com/external/job/Columbia-South-Carolina-USA/Unum-Scholar-Intern---Columbia--SC_837023-1)  
   Columbia, South Carolina, USA · posted 2027-01-02 05:22 ET (first seen) · G4 · General
 - **Unum** — [Unum Scholar Intern - Portland, ME](https://unum.wd1.myworkdayjobs.com/external/job/Portland-Maine-USA/Unum-Scholar-Intern---Portland--ME_837021)  
   Portland, Maine, USA · posted 2027-01-02 05:22 ET (first seen) · G4 · General
 - **Unum** — [Unum Scholar Intern - Chattanooga, TN](https://unum.wd1.myworkdayjobs.com/external/job/Chattanooga-Tennessee-USA/Unum-Scholar-Intern---Chattanooga--TN_837020-1)  
   Chattanooga, Tennessee, USA · posted 2027-01-02 05:22 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern - Grad](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/01039---South-Carolina-CVS-Pharmacy-LLC/Pharmacy-Intern---Grad_R0996101)  
-  01039 - South Carolina CVS Pharmacy, L.L.C. · posted 2027-01-02 03:25 ET (first seen) · G4 · General
-- **CVS Health** — [Pharmacy Intern](https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/CA---Los-Angeles/Pharmacy-Intern_R0966995)  
-  CA - Los Angeles · posted 2027-01-02 03:25 ET (first seen) · G4 · General
 - **UPS** — [Summer 2027 Industrial Engineering Co-Op](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047221EXTERNALENGLOBAL/Summer-2027-Industrial-Engineering-Co-Op?utm_source=zapply)  
   LOUISVILLE, Kentucky · posted 2027-01-02 04:17 ET (first seen) · G4 · Other Eng
 
