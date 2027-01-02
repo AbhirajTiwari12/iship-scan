@@ -1,43 +1,5 @@
 [
 {
-"role_title": "Electrical Engineering Intern - Automation",
-"company": "Schweitzer Engineering Laboratories",
-"posted_at": "2026-12-19 03:43 ET (first seen)",
-"link": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Georgia---Alpharetta/Electrical-Engineering-Intern---Automation_2026-22686",
-"detected_at": "2026-12-19 03:43 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "SWE",
-"location": "Georgia - Alpharetta",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 76,
-"source": "workday",
-"id": "wd:selinc:SEL:2026-22686",
-"_ts": 1797669788
-},
-{
-"role_title": "Engineering Intern",
-"company": "Schweitzer Engineering Laboratories",
-"posted_at": "2026-12-19 03:43 ET (first seen)",
-"link": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Colorado---Lakewood/Engineering-Intern_2026-26075-1",
-"detected_at": "2026-12-19 03:43 ET",
-"priority": "IMMEDIATE",
-"group": 1,
-"tier": "C",
-"category": "Other Eng",
-"location": "3 Locations",
-"dc_area": "",
-"eligibility": "UNVERIFIED (description not available)",
-"level": "",
-"score": 66,
-"source": "workday",
-"id": "wd:selinc:SEL:2026-26075",
-"_ts": 1797669788
-},
-{
 "role_title": "Upstream Weekend Bioprocess Associate Co-Op (Part-Time)",
 "company": "Bristol Myers Squibb",
 "posted_at": "2026-12-19 04:06 ET (first seen)",
@@ -43945,5 +43907,24 @@
 "source": "workday",
 "id": "wd:cvshealth:cvs_health_careers:R0966995",
 "_ts": 1798878356
+},
+{
+"role_title": "Technology Sourcing & Vendor Management Intern – Summer 2027",
+"company": "Elevance Health",
+"posted_at": "2027-01-02 03:49 ET (first seen)",
+"link": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/CT-WALLINGFORD-108-LEIGUS-RD-1ST-FL/Technology-Sourcing---Vendor-Management-Intern---Summer-2027_JR209083",
+"detected_at": "2027-01-02 03:49 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "SWE",
+"location": "2 Locations",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 48,
+"source": "workday",
+"id": "wd:elevancehealth:ELV-ET:JR209083",
+"_ts": 1798879784
 }
 ]
