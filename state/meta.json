@@ -6042,7 +6042,7 @@
 "greenhouse:defenseunicorns": 60,
 "greenhouse:drivewealth": 94,
 "greenhouse:fschumacherco": 14,
-"greenhouse:goldenpetbrands": 36,
+"greenhouse:goldenpetbrands": 38,
 "greenhouse:hankooktireamericacorp": 123,
 "greenhouse:intellidyne": 6,
 "greenhouse:interwellhealth": 60,
@@ -6322,8 +6322,8 @@
 "lever:gravie": 102,
 "lever:zushealth": 82,
 "rippling:duku-ai": 100,
-"workable:coldquanta": 63,
-"workable:twgai": 111,
+"workable:coldquanta": 65,
+"workable:twgai": 113,
 "workday:23andme|wd5|23": 9,
 "workday:3m|wd1|Search": 6,
 "workday:aaamidatlantic|wd5|aaamidatlantic": 1,
@@ -6597,24 +6597,23 @@
 "last_digest": 1798891532,
 "last_run": {
 "boards": 4831,
-"duration_s": 507.7,
+"duration_s": 587.8,
 "errors": {
 "0": 13,
 "404": 3,
-"429": 952,
-"503": 3
+"429": 1001
 },
 "excluded_citizen_only": 0,
-"failed": 971,
+"failed": 1017,
 "immediate": 0,
-"interns": 6870,
-"jobs": 178825,
+"interns": 6818,
+"jobs": 178152,
 "new_alerts": 0,
-"ok": 3860,
-"ran_at": "2027-01-02 07:17 ET",
-"throttled": 968,
+"ok": 3814,
+"ran_at": "2027-01-02 07:43 ET",
+"throttled": 1014,
 "top_boards": 337,
-"top_ok": 337,
+"top_ok": 336,
 "tracked_intern_postings": 39230
 },
 "sigs": {
@@ -12206,7 +12205,6 @@
 "robert bosch venture capital|bosch hcp metallurgical quality": 1797211304,
 "robert bosch venture capital|bosch hcp production": 1798444420,
 "robert bosch venture capital|bosch hcp project quality": 1797385260,
-"robert bosch venture capital|care contract customer fixed term": 1796300709,
 "robert bosch venture capital|chassis management product": 1797249134,
 "robert bosch venture capital|compliance control export f m trade": 1796652451,
 "robert bosch venture capital|consultant eit mm sap sx": 1798189491,
@@ -14133,5 +14131,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2944
+"sweep_n": 2946
 }
