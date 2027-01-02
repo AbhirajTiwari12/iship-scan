@@ -6403,23 +6403,23 @@
 "last_digest": 1798858977,
 "last_run": {
 "boards": 866,
-"duration_s": 201.8,
+"duration_s": 202.7,
 "errors": {
-"0": 262,
-"429": 114,
+"0": 202,
+"429": 118,
 "503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 377,
+"failed": 321,
 "immediate": 0,
-"interns": 1975,
-"jobs": 50849,
+"interns": 2717,
+"jobs": 53908,
 "new_alerts": 0,
-"ok": 489,
-"ran_at": "2027-01-01 22:02 ET",
-"throttled": 377,
+"ok": 545,
+"ran_at": "2027-01-01 22:18 ET",
+"throttled": 321,
 "top_boards": 403,
-"top_ok": 358,
+"top_ok": 374,
 "tracked_intern_postings": 39196
 },
 "sigs": {
@@ -9111,7 +9111,6 @@
 "general dynamics information technology|seasonal technical": 1797999091,
 "general dynamics information technology|security technical": 1796447571,
 "general dynamics information technology|technical": 1797366871,
-"general dynamics mission systems|analytics data engineering": 1796267502,
 "general dynamics mission systems|application development full stack": 1796967558,
 "general dynamics mission systems|automation engineering test": 1796834252,
 "general dynamics mission systems|conversion electrical engineer entry level": 1797437780,
@@ -9120,7 +9119,6 @@
 "general dynamics mission systems|cybersecurity engineering": 1797355766,
 "general dynamics mission systems|digital engineering": 1797282713,
 "general dynamics mission systems|electrical engineer": 1796327415,
-"general dynamics mission systems|electrical engineering": 1796267323,
 "general dynamics mission systems|engineer": 1797521482,
 "general dynamics mission systems|engineer guidance": 1797012008,
 "general dynamics mission systems|engineer installation production support": 1797440872,
@@ -9349,7 +9347,6 @@
 "herschend corporate career|analytics insights": 1798655895,
 "herschend|analytics insights": 1798489917,
 "hewlett packard enterprise|ai efficiency": 1796929284,
-"hewlett packard enterprise|ai hpc sales specialist": 1796267323,
 "hewlett packard enterprise|analytics planning supply": 1796780065,
 "hewlett packard enterprise|apprentice engineer software": 1797429079,
 "hewlett packard enterprise|associate computing hpe labs quantum research": 1797455796,
@@ -13044,7 +13041,6 @@
 "synopsys|development research": 1796344658,
 "synopsys|dme": 1796774741,
 "synopsys|engineering technical": 1798747645,
-"synthomer|engineering": 1796267862,
 "sysco|": 1797551222,
 "sysco|dev engineer software": 1797286606,
 "syska hennessy|engineering plumbing": 1798567456,
@@ -13227,7 +13223,6 @@
 "texas a and m university|ibts student worker": 1797344556,
 "texas a and m university|institutional recruitment student worker": 1796320191,
 "texas a and m university|recruitment student worker": 1796320191,
-"texas a and m university|recs student tennis worker": 1796267862,
 "texas capital bank|analyst class ib": 1796281910,
 "texas capital bank|technology": 1796281910,
 "texas instruments|ai analog design engineer ic ml": 1796947619,
@@ -13994,5 +13989,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2905
+"sweep_n": 2906
 }
