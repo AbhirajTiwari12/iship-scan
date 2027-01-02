@@ -6048,7 +6048,7 @@
 "greenhouse:layerzerolabs": 60,
 "greenhouse:lucidbots": 93,
 "greenhouse:omnicomhealth": 47,
-"greenhouse:qgenda": 98,
+"greenhouse:qgenda": 99,
 "greenhouse:shein": 126,
 "greenhouse:speechmatics": 73,
 "greenhouse:tribalscale": 18,
@@ -6315,11 +6315,11 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 95,
+"lever:3pillarglobal": 96,
 "lever:bumbleinc": 111,
 "lever:commonlit": 23,
 "lever:gravie": 98,
-"lever:zushealth": 79,
+"lever:zushealth": 80,
 "rippling:duku-ai": 96,
 "workable:coldquanta": 62,
 "workable:twgai": 110,
@@ -6400,26 +6400,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798842766,
+"last_digest": 1798849811,
 "last_run": {
-"boards": 4980,
-"duration_s": 544.5,
+"boards": 4789,
+"duration_s": 376.7,
 "errors": {
-"0": 36,
+"0": 28,
 "404": 3,
-"429": 1036
+"429": 867
 },
 "excluded_citizen_only": 0,
-"failed": 1075,
+"failed": 898,
 "immediate": 0,
-"interns": 7148,
-"jobs": 179978,
+"interns": 7106,
+"jobs": 181312,
 "new_alerts": 0,
-"ok": 3905,
-"ran_at": "2027-01-01 19:20 ET",
-"throttled": 1072,
+"ok": 3891,
+"ran_at": "2027-01-01 19:30 ET",
+"throttled": 895,
 "top_boards": 404,
-"top_ok": 368,
+"top_ok": 380,
 "tracked_intern_postings": 39192
 },
 "sigs": {
@@ -12037,7 +12037,6 @@
 "riverside research|cyber scientist": 1797435035,
 "rivian and volkswagen technologies|applications engineer infotainment mobile software": 1796294435,
 "rivian and volkswagen technologies|applications engineering infotainment mobile software": 1796260251,
-"rivian and volkswagen technologies|connected december engineering june may software systems": 1796257518,
 "rivian and volkswagen technologies|connected engineer software systems": 1796266751,
 "rivian and volkswagen technologies|controls december engineering june may software vehicle": 1796258097,
 "rivian and volkswagen technologies|december engineering june lab may mechanical": 1796422514,
@@ -14041,5 +14040,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2894
+"sweep_n": 2895
 }
