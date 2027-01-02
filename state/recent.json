@@ -43907,5 +43907,43 @@
 "source": "feed:zapply",
 "id": "fd:zapply:workdayjobs.com/careers/job/Sandy-Springs-Atlanta-GA-USA/Summer-2027-Intern_R26_0000003354",
 "_ts": 1798877158
+},
+{
+"role_title": "Pharmacy Intern - Grad",
+"company": "CVS Health",
+"posted_at": "2027-01-02 03:25 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/01039---South-Carolina-CVS-Pharmacy-LLC/Pharmacy-Intern---Grad_R0996101",
+"detected_at": "2027-01-02 03:25 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "01039 - South Carolina CVS Pharmacy, L.L.C.",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R0996101",
+"_ts": 1798878356
+},
+{
+"role_title": "Pharmacy Intern",
+"company": "CVS Health",
+"posted_at": "2027-01-02 03:25 ET (first seen)",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/cvs_health_careers/job/CA---Los-Angeles/Pharmacy-Intern_R0966995",
+"detected_at": "2027-01-02 03:25 ET",
+"priority": "DIGEST",
+"group": 4,
+"tier": "G4",
+"category": "General",
+"location": "CA - Los Angeles",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 41,
+"source": "workday",
+"id": "wd:cvshealth:cvs_health_careers:R0966995",
+"_ts": 1798878356
 }
 ]
