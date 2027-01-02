@@ -6393,7 +6393,6 @@
 "workday:cboe|wd1|External_Career_CBOE": 6,
 "workday:cdw|wd5|careers": 6,
 "workday:chewy|wd5|External": 6,
-"workday:circle|wd1|Circle": 6,
 "workday:cisco|wd5|Cisco_Careers": 6,
 "workday:citjpl|wd5|Jobs": 6,
 "workday:cloudera|wd5|external_career": 6,
@@ -6554,25 +6553,25 @@
 "workdaysite:snapchat|wd1|snap": 6
 },
 "fails_v": 2,
-"last_digest": 1798902059,
+"last_digest": 1798907570,
 "last_run": {
-"boards": 747,
-"duration_s": 156.5,
+"boards": 4854,
+"duration_s": 526.2,
 "errors": {
-"0": 2,
-"429": 189
+"0": 16,
+"429": 1056
 },
 "excluded_citizen_only": 0,
-"failed": 191,
+"failed": 1072,
 "immediate": 0,
-"interns": 2693,
-"jobs": 54894,
+"interns": 6651,
+"jobs": 175990,
 "new_alerts": 0,
-"ok": 556,
-"ran_at": "2027-01-02 11:10 ET",
-"throttled": 191,
+"ok": 3782,
+"ran_at": "2027-01-02 11:32 ET",
+"throttled": 1072,
 "top_boards": 351,
-"top_ok": 348,
+"top_ok": 333,
 "tracked_intern_postings": 39238
 },
 "sigs": {
@@ -10850,8 +10849,6 @@
 "milwaukee bucks|analytics business strategy": 1797785001,
 "milwaukee bucks|developer digital platforms": 1797785001,
 "milwaukee bucks|insights research": 1798418119,
-"mission critical|continuous improvement": 1796314465,
-"mission critical|engineering": 1796314465,
 "mistral ai|applied scientist": 1797272623,
 "mit lincoln laboratory|09 97 applied group program research space systems": 1797643108,
 "mit lincoln laboratory|11 80 ai applied engineer group student": 1798028366,
@@ -10933,7 +10930,6 @@
 "modernatx|focus m maintenance o operations software": 1796415094,
 "moderna|assurance quality": 1798276460,
 "moderna|biometrics": 1797983499,
-"moderna|design engineering mrna": 1796314932,
 "moderna|development technical": 1797036575,
 "moderna|disease epidemiology global infectious rare safety": 1797964686,
 "moderna|disease epidemiology infectious": 1797983499,
@@ -10948,7 +10944,6 @@
 "molina healthcare|analytics healthcare massachusetts quality undergraduate": 1796396368,
 "molina healthcare|data electronic interchange undergraduate": 1796395128,
 "molina healthcare|freshman network operations provider sophomore": 1796693761,
-"mom s meals|coordinator project": 1796314932,
 "momentive|management product": 1797267850,
 "monarch quantum|monarch program quantum technology track": 1797619347,
 "monarch quantum|technology track": 1797624399,
@@ -11294,7 +11289,6 @@
 "northrop grumman|administration city contract ok oklahoma": 1797106475,
 "northrop grumman|ai analyst church data falls va": 1796694302,
 "northrop grumman|ai analyst data": 1796693761,
-"northrop grumman|analyst computer systems": 1796315526,
 "northrop grumman|apopka electronics engineering fl h w": 1796880922,
 "northrop grumman|apopka engineering fl h mechanical w": 1796880922,
 "northrop grumman|apopka engineering fl quality": 1796862724,
@@ -12764,7 +12758,6 @@
 "solar turbines|ehs": 1797266831,
 "solar turbines|engineering": 1796411618,
 "solenis|": 1797267850,
-"solidigm|ai engineer software": 1796314932,
 "solventum|data science": 1796628941,
 "solventum|data science solventum": 1796867566,
 "sompo|cyber underwriting": 1797613069,
@@ -13358,7 +13351,6 @@
 "toyota research institute|ai centered computer human interaction research": 1797001971,
 "toyota research institute|learning postdoctoral researcher robotics trustworthy uncertainty under": 1796342597,
 "toyota research institute|operations research robotics transfer": 1796342934,
-"toyota research institute|robotics sensing tactile": 1796314932,
 "trace3|engineer software": 1796693761,
 "tractian|engineering robotics tractian": 1798743142,
 "trane technologies|applied mechanics": 1796352886,
@@ -14003,5 +13995,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2960
+"sweep_n": 2962
 }
