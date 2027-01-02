@@ -6497,7 +6497,7 @@
 "workday:lowes|wd5|LWS_External_CS": 6,
 "workday:lumentum|wd5|LITE": 6,
 "workday:magna|wd3|Magna": 6,
-"workday:marmon|wd501|Marmon_MSIP_Internships": 56,
+"workday:marmon|wd501|Marmon_MSIP_Internships": 57,
 "workday:marvell|wd1|MarvellCareers2": 8,
 "workday:meijer|wd5|Meijer": 1,
 "workday:mgmresorts|wd5|MGMCareers": 7,
@@ -6590,24 +6590,25 @@
 "fails_v": 2,
 "last_digest": 1798891532,
 "last_run": {
-"boards": 716,
-"duration_s": 163.6,
+"boards": 4634,
+"duration_s": 432.8,
 "errors": {
-"0": 4,
-"429": 168
+"0": 7,
+"403": 1,
+"429": 763
 },
 "excluded_citizen_only": 0,
-"failed": 172,
+"failed": 771,
 "immediate": 0,
-"interns": 2625,
-"jobs": 54535,
-"new_alerts": 0,
-"ok": 544,
-"ran_at": "2027-01-02 08:19 ET",
-"throttled": 172,
+"interns": 6932,
+"jobs": 179039,
+"new_alerts": 1,
+"ok": 3863,
+"ran_at": "2027-01-02 08:23 ET",
+"throttled": 770,
 "top_boards": 340,
-"top_ok": 339,
-"tracked_intern_postings": 39230
+"top_ok": 337,
+"tracked_intern_postings": 39231
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -9614,6 +9615,7 @@
 "horiba|technical": 1798416415,
 "horizonmedia|operations product": 1796415094,
 "hormel foods|atwater barron feedmill live medford mn or production wi": 1798827264,
+"hormel foods|campus dates leader production recruiting start supervisor team": 1798896189,
 "hormel foods|campus locations management multiple production recruiting": 1798472214,
 "houston engineering|it support": 1796305108,
 "howmet aerospace|automation engineering program": 1796333162,
@@ -12943,7 +12945,6 @@
 "stanley black and decker|analyst bi data": 1796411618,
 "stanley black and decker|cae engineering materials": 1796331405,
 "stanleygroup|design student transportation": 1798306036,
-"stantec|applied research water": 1796304179,
 "stantec|buildings electrical engineering": 1798465677,
 "stantec|buildings engineering mechanical": 1798465677,
 "stantec|buildings engineering process": 1797868874,
@@ -14123,5 +14124,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2948
+"sweep_n": 2949
 }

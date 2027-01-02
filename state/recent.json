@@ -43527,5 +43527,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:ba08cf53-e50c-4428-95e0-c01382f86415",
 "_ts": 1798891532
+},
+{
+"role_title": "Production Supervisor/Team Leader - Summer 2027 Start Dates - Campus Recruiting",
+"company": "Hormel Foods",
+"posted_at": "2027-01-02 08:23 ET (first seen)",
+"link": "https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/36990?utm_source=zapply",
+"detected_at": "2027-01-02 08:23 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Austin, MN, United States",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:zapply",
+"id": "fd:zapply:https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/36990",
+"_ts": 1798896189
 }
 ]
