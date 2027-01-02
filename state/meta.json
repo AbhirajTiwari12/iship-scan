@@ -6319,7 +6319,7 @@
 "lever:3pillarglobal": 98,
 "lever:bumbleinc": 111,
 "lever:commonlit": 27,
-"lever:gravie": 100,
+"lever:gravie": 102,
 "lever:zushealth": 82,
 "rippling:duku-ai": 100,
 "workable:coldquanta": 62,
@@ -6551,7 +6551,6 @@
 "workday:resmed|wd3|ResMed_External_Careers": 6,
 "workday:roberthalf|wd1|roberthalfcareers": 6,
 "workday:rockwellautomation|wd1|External-Rockwell-Automation-Early-Careers": 6,
-"workday:rockwoolgroup|wd3|ROCKWOOL": 1,
 "workday:rollsroyce|wd3|Intern_Graduate": 6,
 "workday:rollsroyce|wd3|professional": 10,
 "workday:ryder|wd5|rydercareers": 1,
@@ -6584,7 +6583,6 @@
 "workday:transamerica|wd5|AEGONAM": 1,
 "workday:transamerica|wd5|AUK_JobSite": 1,
 "workday:transamerica|wd5|US": 1,
-"workday:travelers|wd5|External": 1,
 "workday:trellix|wd1|EnterpriseCareers": 6,
 "workday:trimble|wd1|TrimbleCareers": 6,
 "workday:truist|wd1|careers": 6,
@@ -6616,23 +6614,23 @@
 "last_digest": 1798858977,
 "last_run": {
 "boards": 697,
-"duration_s": 151.9,
+"duration_s": 141.9,
 "errors": {
-"0": 48,
-"429": 107
+"0": 2,
+"429": 162
 },
 "excluded_citizen_only": 0,
-"failed": 155,
+"failed": 164,
 "immediate": 0,
-"interns": 2619,
-"jobs": 54368,
+"interns": 2642,
+"jobs": 54141,
 "new_alerts": 0,
-"ok": 542,
-"ran_at": "2027-01-02 05:30 ET",
-"throttled": 155,
+"ok": 533,
+"ran_at": "2027-01-02 05:59 ET",
+"throttled": 164,
 "top_boards": 333,
-"top_ok": 332,
-"tracked_intern_postings": 39226
+"top_ok": 330,
+"tracked_intern_postings": 39227
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -10644,7 +10642,6 @@
 "manulife financial|6 months placement program tech": 1796320191,
 "manulife financial|engineering operations security software": 1796320191,
 "manulife financial|fixed income": 1797368227,
-"manulife|engineering operations security software": 1796295103,
 "manulife|fixed income": 1797368732,
 "mapei|analytics specialist": 1798229272,
 "mapei|automation engineer": 1798571316,
@@ -12183,7 +12180,6 @@
 "riot games|engineering learning machine masters phd": 1796803213,
 "riotinto|data engineer": 1797974320,
 "riverside research|cyber scientist": 1797435035,
-"rivian and volkswagen technologies|applications engineer infotainment mobile software": 1796294435,
 "rivian and volkswagen technologies|december engineering june lab may mechanical": 1796422514,
 "rivian and volkswagen technologies|engineering lab mechanical": 1796429146,
 "rivianvw tech|ai analytics data december engineering june may": 1796415094,
@@ -14159,5 +14155,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2936
+"sweep_n": 2938
 }
