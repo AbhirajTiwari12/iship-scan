@@ -1,11 +1,11 @@
-# Internship digest — Fri Jan 01, 07:30 PM ET
+# Internship digest — Fri Jan 01, 10:02 PM ET
 
 **1 new** since the last digest · 47 more from the past 12h still worth applying to.
 
 ## Group 3 · Smaller / lesser-known companies — 1 new
 
-- **CLO Virtual Fashion** — [R&D, Summer Intern (2027) - Madrid (On-Site)](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731)  
-  United States · posted 2027-01-01 18:13 ET · Other Eng
+- **WingSwept** — [Full Stack Web Developer Intern](https://wingswept.bamboohr.com/careers/10/)  
+  Garner, NC · posted 2027-01-01 19:07 ET · SWE · ❔ eligibility unverified
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -93,15 +93,13 @@
   location n/a · posted 2026-12-31 20:00 ET · General
 - **Hormel Foods** — [Live Production Intern-Feedmill -Atwater, MN; Medford, MN; or Barron, WI](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/37045)  
   Atwater, MN, United States | Barron, WI, United States | Medford, MN,  · posted 2027-01-01 · General
+- **CLO Virtual Fashion** — [R&D, Summer Intern (2027) - Madrid (On-Site)](https://jobs.lever.co/clovirtualfashion/1e8133b5-68e8-422e-b9b2-696d29f24731)  
+  United States · posted 2027-01-01 18:13 ET · Other Eng
 - **Camping World** — [Data Engineering Intern](https://www.dreamworkhq.com/job/f5489d29-f6e0-4d9f-8fe7-7b759d3dc68b?utm_source=github&utm_campaign=gh-tech-internships)  
   Chicago, IL · posted 2027-01-01 05:36 ET · Other Eng
-- **HNTB** — [Design Build Intern Technician - Summer 2027](https://www.dreamworkhq.com/job/2355bd8d-39eb-42f6-8535-7363bef9e5db?utm_source=github&utm_campaign=gh-tech-internships)  
-  Kansas City, MO · posted 2027-01-01 03:04 ET · Other Eng
 
 ### Group 4 · Big-name non-tech companies with software teams
 
 - **US Foods** — [Intern – Application Developer (Hybrid: Onsite & Remote)](https://www.dreamworkhq.com/job/7a15ef38-6947-4689-8f67-fc28f05e686e?utm_source=github&utm_campaign=gh-tech-internships)  
   Rosemont IL · posted 2027-01-01 01:44 ET · G4 · SWE
-- **Mayo Clinic** — [Intern Graduate - MSRF- Temporary](https://fa-euwp-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/394711)  
-  Rochester, MN, United States · posted 2027-01-01 · G4 · General · ✅ US Person (PR ok)
 

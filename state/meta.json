@@ -6020,7 +6020,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 439,
 "ashby:context": 105,
 "ashby:corvus-robotics": 64,
-"ashby:cursor": 468,
+"ashby:cursor": 470,
 "ashby:dittoai": 64,
 "ashby:icon": 39,
 "ashby:kirin": 10,
@@ -6400,26 +6400,26 @@
 "workday:viavisolutions|wd1|careers": 6
 },
 "fails_v": 2,
-"last_digest": 1798849811,
+"last_digest": 1798858977,
 "last_run": {
-"boards": 4977,
-"duration_s": 570.1,
+"boards": 866,
+"duration_s": 201.8,
 "errors": {
-"0": 36,
-"404": 1,
-"429": 1077
+"0": 262,
+"429": 114,
+"503": 1
 },
 "excluded_citizen_only": 0,
-"failed": 1114,
+"failed": 377,
 "immediate": 0,
-"interns": 6922,
-"jobs": 178659,
+"interns": 1975,
+"jobs": 50849,
 "new_alerts": 0,
-"ok": 3863,
-"ran_at": "2027-01-01 21:43 ET",
-"throttled": 1113,
-"top_boards": 404,
-"top_ok": 365,
+"ok": 489,
+"ran_at": "2027-01-01 22:02 ET",
+"throttled": 377,
+"top_boards": 403,
+"top_ok": 358,
 "tracked_intern_postings": 39196
 },
 "sigs": {
@@ -11598,7 +11598,6 @@
 "philips|mechatronics": 1796897543,
 "philips|quality": 1798544076,
 "philips|training": 1796695995,
-"phinia|environmental global security": 1796266751,
 "phlux technologies|engineer software": 1798185029,
 "phoenix contact|business intelligence": 1797958850,
 "phoenix contact|engineering facilities": 1797960062,
@@ -12002,7 +12001,6 @@
 "riotinto|data engineer": 1797974320,
 "riverside research|cyber scientist": 1797435035,
 "rivian and volkswagen technologies|applications engineer infotainment mobile software": 1796294435,
-"rivian and volkswagen technologies|connected engineer software systems": 1796266751,
 "rivian and volkswagen technologies|december engineering june lab may mechanical": 1796422514,
 "rivian and volkswagen technologies|engineering lab mechanical": 1796429146,
 "rivian vw tech|applications december engineering infotainment june may mobile software": 1796269617,
@@ -12127,7 +12125,6 @@
 "roche|data enterprise management master": 1797586313,
 "roche|data optimization science strategies workforce": 1797243884,
 "roche|data science": 1797850923,
-"roche|definition multiple product teams": 1796266751,
 "roche|department development diseases donor early infectious molecular research screening within": 1797468753,
 "roche|development early lab molecular research": 1798651939,
 "roche|development early lab pathology research scientist": 1798648292,
@@ -13997,5 +13994,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2904
+"sweep_n": 2905
 }
