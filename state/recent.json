@@ -43641,5 +43641,43 @@
 "source": "workday",
 "id": "wd:unum:external:837020",
 "_ts": 1798885347
+},
+{
+"role_title": "Software Engineer Intern",
+"company": "WoodmenLife",
+"posted_at": "2027-01-02 01:00 ET",
+"link": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048",
+"detected_at": "2027-01-02 07:05 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "SWE",
+"location": "Omaha, NE",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 38,
+"source": "feed:simplify",
+"id": "fd:simplify:c2785b3c-760f-4e24-a3bc-e7dc1a90638f",
+"_ts": 1798891532
+},
+{
+"role_title": "Product Owner Intern",
+"company": "WoodmenLife",
+"posted_at": "2027-01-02 01:00 ET",
+"link": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3050",
+"detected_at": "2027-01-02 07:05 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Omaha, NE",
+"dc_area": "",
+"eligibility": "UNVERIFIED (description not available)",
+"level": "",
+"score": 31,
+"source": "feed:simplify",
+"id": "fd:simplify:ba08cf53-e50c-4428-95e0-c01382f86415",
+"_ts": 1798891532
 }
 ]
