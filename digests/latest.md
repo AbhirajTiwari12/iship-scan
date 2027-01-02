@@ -1,11 +1,8 @@
-# Internship digest — Sat Jan 02, 08:30 AM ET
+# Internship digest — Sat Jan 02, 10:00 AM ET
 
-**1 new** since the last digest · 16 more from the past 12h still worth applying to.
+**0 new** since the last digest · 17 more from the past 12h still worth applying to.
 
-## Group 3 · Smaller / lesser-known companies — 1 new
-
-- **Hormel Foods** — [Production Supervisor/Team Leader - Summer 2027 Start Dates - Campus Recruiting](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/36990?utm_source=zapply)  
-  Austin, MN, United States · posted 2027-01-02 08:23 ET (first seen) · General · ❔ eligibility unverified
+_No new postings since the last digest._
 
 ---
 ## Still fresh (detected in the last 12 hours)
@@ -27,6 +24,8 @@
   Omaha, NE · posted 2027-01-02 01:00 ET · SWE · ❔ eligibility unverified
 - **Rabobank** — [Market Data & Curve Governance Intern](https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/Utrecht-Croeselaan-18/Market-Data---Curve-Governance-Intern_JR_00149656)  
   Utrecht Croeselaan 18 · posted 2027-01-02 03:55 ET (first seen) · General
+- **Hormel Foods** — [Production Supervisor/Team Leader - Summer 2027 Start Dates - Campus Recruiting](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/36990?utm_source=zapply)  
+  Austin, MN, United States · posted 2027-01-02 08:23 ET (first seen) · General · ❔ eligibility unverified
 - **WoodmenLife** — [Product Owner Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3050)  
   Omaha, NE · posted 2027-01-02 01:00 ET · General · ❔ eligibility unverified
 - **Brown & Brown Insurance** — [Summer 2027 Intern](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Sandy-Springs-Atlanta-GA-USA/Summer-2027-Intern_R26_0000003354?utm_source=zapply)  
