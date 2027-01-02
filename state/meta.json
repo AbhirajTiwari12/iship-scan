@@ -6588,26 +6588,25 @@
 "workdaysite:snapchat|wd1|snap": 6
 },
 "fails_v": 2,
-"last_digest": 1798891532,
+"last_digest": 1798896625,
 "last_run": {
-"boards": 4634,
-"duration_s": 432.8,
+"boards": 716,
+"duration_s": 180.9,
 "errors": {
-"0": 7,
-"403": 1,
-"429": 763
+"0": 102,
+"429": 86
 },
 "excluded_citizen_only": 0,
-"failed": 771,
+"failed": 188,
 "immediate": 0,
-"interns": 6932,
-"jobs": 179039,
-"new_alerts": 1,
-"ok": 3863,
-"ran_at": "2027-01-02 08:23 ET",
-"throttled": 770,
+"interns": 2539,
+"jobs": 53940,
+"new_alerts": 0,
+"ok": 528,
+"ran_at": "2027-01-02 08:30 ET",
+"throttled": 188,
 "top_boards": 340,
-"top_ok": 337,
+"top_ok": 336,
 "tracked_intern_postings": 39231
 },
 "sigs": {

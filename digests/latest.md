@@ -1,8 +1,16 @@
-# Internship digest — Sat Jan 02, 07:05 AM ET
+# Internship digest — Sat Jan 02, 08:30 AM ET
 
-**16 new** since the last digest · 1 more from the past 12h still worth applying to.
+**1 new** since the last digest · 16 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 4 new
+## Group 3 · Smaller / lesser-known companies — 1 new
+
+- **Hormel Foods** — [Production Supervisor/Team Leader - Summer 2027 Start Dates - Campus Recruiting](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/36990?utm_source=zapply)  
+  Austin, MN, United States · posted 2027-01-02 08:23 ET (first seen) · General · ❔ eligibility unverified
+
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
 
 - **Wells Fargo** — [2028 Markets Summer Analyst Program CA - Early Careers](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/LOS-ANGELES-CA/XMLNAME-2028-Markets-Summer-Analyst-Program-CA---Early-Careers_R-592839)  
   LOS ANGELES, CA · posted 2027-01-02 04:49 ET (first seen) · C+ · General
@@ -13,7 +21,7 @@
 - **Wells Fargo** — [2028 Markets Summer Analyst Program - Early Careers](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Markets-Summer-Analyst-Program---Early-Careers_R-592833)  
   3 Locations · posted 2027-01-02 04:49 ET (first seen) · C+ · General
 
-## Group 3 · Smaller / lesser-known companies — 5 new
+### Group 3 · Smaller / lesser-known companies
 
 - **WoodmenLife** — [Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048)  
   Omaha, NE · posted 2027-01-02 01:00 ET · SWE · ❔ eligibility unverified
@@ -26,7 +34,7 @@
 - **Relling** — [Manufacturing Engineering Intern](https://jobs.ashbyhq.com/Relling/a87ee9bf-1080-4793-afb9-052b54230e88)  
   San Francisco · posted 2027-01-02 02:06 ET · Other Eng
 
-## Group 4 · Big-name non-tech companies with software teams — 7 new
+### Group 4 · Big-name non-tech companies with software teams
 
 - **Elevance Health** — [Technology Sourcing & Vendor Management Intern – Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/CT-WALLINGFORD-108-LEIGUS-RD-1ST-FL/Technology-Sourcing---Vendor-Management-Intern---Summer-2027_JR209083)  
   2 Locations · posted 2027-01-02 03:49 ET (first seen) · G4 · SWE
@@ -42,12 +50,4 @@
   CA - Los Angeles · posted 2027-01-02 03:25 ET (first seen) · G4 · General
 - **UPS** — [Summer 2027 Industrial Engineering Co-Op](https://www.jobs-ups.com/global/en/job/UPBUPSGLOBALR26047221EXTERNALENGLOBAL/Summer-2027-Industrial-Engineering-Co-Op?utm_source=zapply)  
   LOUISVILLE, Kentucky · posted 2027-01-02 04:17 ET (first seen) · G4 · Other Eng
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 3 · Smaller / lesser-known companies
-
-- **WingSwept** — [Full Stack Web Developer Intern](https://wingswept.bamboohr.com/careers/10/)  
-  Garner, NC · posted 2027-01-01 19:07 ET · SWE · ❔ eligibility unverified
 
