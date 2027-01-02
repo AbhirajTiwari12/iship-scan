@@ -1,20 +1,33 @@
-# Internship digest — Sat Jan 02, 01:05 PM ET
+# Internship digest — Sat Jan 02, 02:33 PM ET
 
-**27 new** since the last digest · 17 more from the past 12h still worth applying to.
+**0 new** since the last digest · 43 more from the past 12h still worth applying to.
 
-## Group 1 · Prestigious / high-signal (B to C) — 2 new
+_No new postings since the last digest._
+
+---
+## Still fresh (detected in the last 12 hours)
+
+### Group 1 · Prestigious / high-signal (B to C)
 
 - **PSEG** — [Summer 2027 Technical Intern - Customer Technology Team](https://www.dreamworkhq.com/job/89b06065-f22a-4ddf-8e47-99aeaf635304?utm_source=github&utm_campaign=gh-tech-internships)  
   United States · posted 2027-01-01 21:39 ET · C · SWE · ✅ US Person (PR ok)
+- **Wells Fargo** — [2028 Markets Summer Analyst Program CA - Early Careers](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/LOS-ANGELES-CA/XMLNAME-2028-Markets-Summer-Analyst-Program-CA---Early-Careers_R-592839)  
+  LOS ANGELES, CA · posted 2027-01-02 04:49 ET (first seen) · C+ · General
+- **Wells Fargo** — [2028 Corporate Banking Summer Internship – Early Careers (Houston)](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/HOUSTON-TX/XMLNAME-2028-Corporate-Banking-Summer-Internship---Early-Careers--Houston-_R-592623-1)  
+  HOUSTON, TX · posted 2027-01-02 04:49 ET (first seen) · C+ · General
+- **Wells Fargo** — [2028 Corporate Banking Summer Internship – Early Careers](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Corporate-Banking-Summer-Internship---Early-Careers_R-592632-1)  
+  2 Locations · posted 2027-01-02 04:49 ET (first seen) · C+ · General
+- **Wells Fargo** — [2028 Markets Summer Analyst Program - Early Careers](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Markets-Summer-Analyst-Program---Early-Careers_R-592833)  
+  3 Locations · posted 2027-01-02 04:49 ET (first seen) · C+ · General
 - **Schweitzer Engineering Laboratories** — [Designer Intern](https://www.dreamworkhq.com/job/656c3bb7-eec2-4b3b-ac24-55a4145f0466?utm_source=github&utm_campaign=gh-tech-internships)  
   Texas - Plano · posted 2027-01-01 18:47 ET · C · General
 
-## Group 0 · Reach (A+ to B+) — 1 new
+### Group 0 · Reach (A+ to B+)
 
 - **Tower Research Capital** — [Quantitative Trader/Researcher Intern - Summer 2027](https://www.dreamworkhq.com/job/3df9b374-c20c-432e-9263-59d14477d975?utm_source=github&utm_campaign=gh-tech-internships)  
   New York, Chicago · posted 2027-01-01 23:30 ET · B+ · Quant
 
-## Group 3 · Smaller / lesser-known companies — 22 new
+### Group 3 · Smaller / lesser-known companies
 
 - **Udig** — [Design Intern](https://www.dreamworkhq.com/job/8652aee0-3758-482b-9f16-c9398b969936?utm_source=github&utm_campaign=gh-tech-internships)  
   Nashville, TN or Richmond, VA (Hybrid) · posted 2027-01-02 08:01 ET · General · 📍VA/MD
@@ -44,6 +57,8 @@
   Riverton, UT, United States · posted 2027-01-01 15:31 ET · SWE
 - **The Church of Jesus Christ of Latter-day Saints** — [2027 UX Design Technical Intern (May & August hires)](https://www.dreamworkhq.com/job/f891813b-7608-4774-b713-5f87fc4bcb58?utm_source=github&utm_campaign=gh-tech-internships)  
   Riverton, UT, United States · posted 2027-01-01 15:31 ET · SWE
+- **WoodmenLife** — [Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048)  
+  Omaha, NE · posted 2027-01-02 01:00 ET · SWE · ❔ eligibility unverified
 - **Workshop** — [Product Design Intern (Summer 2027)](https://www.dreamworkhq.com/job/d7f97a1d-dca5-4637-8d64-a21ee0ff0e94?utm_source=github&utm_campaign=gh-tech-internships)  
   Omaha, Nebraska, United States · posted 2027-01-02 07:32 ET · General
 - **Doji** — [Intern](https://www.dreamworkhq.com/job/737f9c14-0423-43f7-bdc6-9b61ad20e1b7?utm_source=github&utm_campaign=gh-tech-internships)  
@@ -58,34 +73,6 @@
   99000 - Kingsbury Corporate Office · posted 2027-01-01 16:47 ET · General
 - **The Kendall Group** — [Learning Experience Design Intern](https://www.dreamworkhq.com/job/7b9da4f4-a197-405e-91c2-2b829a5cb6f1?utm_source=github&utm_campaign=gh-tech-internships)  
   Portage, MI · posted 2026-12-30 20:20 ET · General
-- **PCC Talent Acquisition Portal** — [Product Engineering Co-Op](https://www.dreamworkhq.com/job/1240d48f-eb6c-48af-a73d-490b5ee7f969?utm_source=github&utm_campaign=gh-tech-internships)  
-  San Leandro, California, United States · posted 2027-01-01 21:41 ET · Other Eng
-
-## Group 4 · Big-name non-tech companies with software teams — 2 new
-
-- **Geico** — [Insurance Product & Pricing Internship Program - Analytics Track](https://www.dreamworkhq.com/job/2bfd3bd7-16a3-430a-88c4-28cc43357139?utm_source=github&utm_campaign=gh-tech-internships)  
-  Bethesda, MD · posted 2027-01-01 15:36 ET · G4 · SWE · 📍DC
-- **Aflac** — [2027 Summer Global Security Intern](https://www.dreamworkhq.com/job/09d2e129-ec0e-49aa-acb7-7dd4f7914386?utm_source=github&utm_campaign=gh-tech-internships)  
-  location n/a · posted 2027-01-01 19:47 ET · G4 · SWE
-
----
-## Still fresh (detected in the last 12 hours)
-
-### Group 1 · Prestigious / high-signal (B to C)
-
-- **Wells Fargo** — [2028 Markets Summer Analyst Program CA - Early Careers](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/LOS-ANGELES-CA/XMLNAME-2028-Markets-Summer-Analyst-Program-CA---Early-Careers_R-592839)  
-  LOS ANGELES, CA · posted 2027-01-02 04:49 ET (first seen) · C+ · General
-- **Wells Fargo** — [2028 Corporate Banking Summer Internship – Early Careers (Houston)](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/HOUSTON-TX/XMLNAME-2028-Corporate-Banking-Summer-Internship---Early-Careers--Houston-_R-592623-1)  
-  HOUSTON, TX · posted 2027-01-02 04:49 ET (first seen) · C+ · General
-- **Wells Fargo** — [2028 Corporate Banking Summer Internship – Early Careers](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Corporate-Banking-Summer-Internship---Early-Careers_R-592632-1)  
-  2 Locations · posted 2027-01-02 04:49 ET (first seen) · C+ · General
-- **Wells Fargo** — [2028 Markets Summer Analyst Program - Early Careers](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/NEW-YORK-NY/XMLNAME-2028-Markets-Summer-Analyst-Program---Early-Careers_R-592833)  
-  3 Locations · posted 2027-01-02 04:49 ET (first seen) · C+ · General
-
-### Group 3 · Smaller / lesser-known companies
-
-- **WoodmenLife** — [Software Engineer Intern](https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3048)  
-  Omaha, NE · posted 2027-01-02 01:00 ET · SWE · ❔ eligibility unverified
 - **Rabobank** — [Market Data & Curve Governance Intern](https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/Utrecht-Croeselaan-18/Market-Data---Curve-Governance-Intern_JR_00149656)  
   Utrecht Croeselaan 18 · posted 2027-01-02 03:55 ET (first seen) · General
 - **Hormel Foods** — [Production Supervisor/Team Leader - Summer 2027 Start Dates - Campus Recruiting](https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/36990?utm_source=zapply)  
@@ -94,11 +81,15 @@
   Omaha, NE · posted 2027-01-02 01:00 ET · General · ❔ eligibility unverified
 - **Brown & Brown Insurance** — [Summer 2027 Intern](https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Sandy-Springs-Atlanta-GA-USA/Summer-2027-Intern_R26_0000003354?utm_source=zapply)  
   Sandy Springs ("Atlanta"), GA, USA · posted 2027-01-02 03:05 ET (first seen) · General · ❔ eligibility unverified
-- **Relling** — [Manufacturing Engineering Intern](https://jobs.ashbyhq.com/Relling/a87ee9bf-1080-4793-afb9-052b54230e88)  
-  San Francisco · posted 2027-01-02 02:06 ET · Other Eng
+- **PCC Talent Acquisition Portal** — [Product Engineering Co-Op](https://www.dreamworkhq.com/job/1240d48f-eb6c-48af-a73d-490b5ee7f969?utm_source=github&utm_campaign=gh-tech-internships)  
+  San Leandro, California, United States · posted 2027-01-01 21:41 ET · Other Eng
 
 ### Group 4 · Big-name non-tech companies with software teams
 
+- **Geico** — [Insurance Product & Pricing Internship Program - Analytics Track](https://www.dreamworkhq.com/job/2bfd3bd7-16a3-430a-88c4-28cc43357139?utm_source=github&utm_campaign=gh-tech-internships)  
+  Bethesda, MD · posted 2027-01-01 15:36 ET · G4 · SWE · 📍DC
+- **Aflac** — [2027 Summer Global Security Intern](https://www.dreamworkhq.com/job/09d2e129-ec0e-49aa-acb7-7dd4f7914386?utm_source=github&utm_campaign=gh-tech-internships)  
+  location n/a · posted 2027-01-01 19:47 ET · G4 · SWE
 - **Elevance Health** — [Technology Sourcing & Vendor Management Intern – Summer 2027](https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/CT-WALLINGFORD-108-LEIGUS-RD-1ST-FL/Technology-Sourcing---Vendor-Management-Intern---Summer-2027_JR209083)  
   2 Locations · posted 2027-01-02 03:49 ET (first seen) · G4 · SWE
 - **Unum** — [Unum Scholar Intern - Columbia, SC](https://unum.wd1.myworkdayjobs.com/external/job/Columbia-South-Carolina-USA/Unum-Scholar-Intern---Columbia--SC_837023-1)  
