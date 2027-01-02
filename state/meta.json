@@ -6048,7 +6048,7 @@
 "greenhouse:layerzerolabs": 60,
 "greenhouse:lucidbots": 93,
 "greenhouse:omnicomhealth": 47,
-"greenhouse:qgenda": 99,
+"greenhouse:qgenda": 100,
 "greenhouse:shein": 126,
 "greenhouse:speechmatics": 73,
 "greenhouse:tribalscale": 18,
@@ -6315,11 +6315,11 @@
 "icims:careers-yusen-logistics.icims.com": 18,
 "icims:careersus-maxlinear.icims.com": 50,
 "icims:careersus-shure.icims.com": 18,
-"lever:3pillarglobal": 96,
+"lever:3pillarglobal": 97,
 "lever:bumbleinc": 111,
 "lever:commonlit": 23,
 "lever:gravie": 98,
-"lever:zushealth": 80,
+"lever:zushealth": 81,
 "rippling:duku-ai": 96,
 "workable:coldquanta": 62,
 "workable:twgai": 110,
@@ -6402,24 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798849811,
 "last_run": {
-"boards": 868,
-"duration_s": 198.7,
+"boards": 4980,
+"duration_s": 554.9,
 "errors": {
-"0": 216,
-"429": 126
+"0": 27,
+"404": 3,
+"429": 1080
 },
 "excluded_citizen_only": 0,
-"failed": 342,
+"failed": 1110,
 "immediate": 0,
-"interns": 2405,
-"jobs": 52429,
-"new_alerts": 1,
-"ok": 526,
-"ran_at": "2027-01-01 19:39 ET",
-"throttled": 342,
+"interns": 7005,
+"jobs": 178190,
+"new_alerts": 0,
+"ok": 3870,
+"ran_at": "2027-01-01 19:49 ET",
+"throttled": 1107,
 "top_boards": 404,
-"top_ok": 381,
-"tracked_intern_postings": 39193
+"top_ok": 377,
+"tracked_intern_postings": 39194
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -11994,7 +11995,6 @@
 "reyes beverage|data science": 1796424156,
 "reyes coca cola bottling|data science": 1796507293,
 "reyes coca cola|data science": 1796340908,
-"rfa engineering dubuque office|engineering software": 1796258646,
 "rfa engineering|engineer software": 1797349039,
 "rga reinsurance|global operations valuation": 1796319553,
 "rga reinsurance|global technology": 1796548796,
@@ -14033,5 +14033,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2895
+"sweep_n": 2896
 }
