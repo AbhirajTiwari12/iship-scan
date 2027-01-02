@@ -6023,7 +6023,7 @@
 "ashby:cursor": 470,
 "ashby:dittoai": 64,
 "ashby:icon": 44,
-"ashby:kirin": 12,
+"ashby:kirin": 14,
 "ashby:lendable": 102,
 "ashby:limble": 126,
 "ashby:oligo": 63,
@@ -6043,7 +6043,7 @@
 "greenhouse:drivewealth": 94,
 "greenhouse:fschumacherco": 14,
 "greenhouse:goldenpetbrands": 35,
-"greenhouse:hankooktireamericacorp": 120,
+"greenhouse:hankooktireamericacorp": 122,
 "greenhouse:intellidyne": 6,
 "greenhouse:interwellhealth": 60,
 "greenhouse:layerzerolabs": 63,
@@ -6352,7 +6352,6 @@
 "workday:ally|wd1|Ally": 2,
 "workday:altera|wd1|altera": 6,
 "workday:amat|wd1|External": 6,
-"workday:ameren|wd1|collegiate": 6,
 "workday:ameriprise|wd5|Ameriprise": 6,
 "workday:amfam|wd1|AmFamGroupInternCareers": 6,
 "workday:amplify|wd1|Amplify_Careers": 6,
@@ -6606,24 +6605,23 @@
 "fails_v": 2,
 "last_digest": 1798858977,
 "last_run": {
-"boards": 4821,
-"duration_s": 488.2,
+"boards": 708,
+"duration_s": 129.7,
 "errors": {
-"0": 13,
-"404": 2,
-"429": 972
+"0": 2,
+"429": 191
 },
 "excluded_citizen_only": 0,
-"failed": 987,
+"failed": 193,
 "immediate": 0,
-"interns": 6843,
-"jobs": 177081,
+"interns": 2615,
+"jobs": 53526,
 "new_alerts": 0,
-"ok": 3834,
-"ran_at": "2027-01-02 06:21 ET",
-"throttled": 985,
+"ok": 515,
+"ran_at": "2027-01-02 06:55 ET",
+"throttled": 193,
 "top_boards": 337,
-"top_ok": 330,
+"top_ok": 334,
 "tracked_intern_postings": 39227
 },
 "sigs": {
@@ -7127,7 +7125,6 @@
 "apex|engineering fpga software": 1797626837,
 "apm terminals|landside": 1797320257,
 "apm terminals|planning": 1797363508,
-"apm terminals|training transformation": 1796297915,
 "apple|agentic data evaluation methods science siri": 1797629109,
 "apple|design esci manufacturing safer": 1797891258,
 "applied fluid power|": 1797519692,
@@ -10289,7 +10286,6 @@
 "kroll bond rating agency|modeling quantitative": 1796745706,
 "kroll|go market to": 1797200178,
 "kroll|opinions transaction": 1796693761,
-"kroll|portfolio valuation": 1796297305,
 "kroll|services valuation": 1797269604,
 "kulicke and soffa|bb engineering process": 1796936077,
 "kulicke and soffa|electrical": 1796936077,
@@ -12561,7 +12557,6 @@
 "sanofi|analytics digital excellence operational": 1796834252,
 "sanofi|associate lab sciences scientist": 1797339318,
 "sanofi|biopharmaceutics development drug framingham ma product": 1797622830,
-"sanofi|calibration metrology": 1796297305,
 "sanofi|cambridge consumer design experience ma product": 1797008355,
 "sanofi|cambridge evidence generation ma medical": 1797347869,
 "sanofi|cambridge large ma molecule research": 1797257736,
@@ -14147,5 +14142,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2940
+"sweep_n": 2942
 }
