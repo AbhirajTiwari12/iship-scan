@@ -43907,5 +43907,24 @@
 "source": "feed:simplify",
 "id": "fd:simplify:c88207df-b92b-4bd8-b016-d13902b74c27",
 "_ts": 1798850394
+},
+{
+"role_title": "Manufacturing Engineering Intern",
+"company": "Relling",
+"posted_at": "2027-01-02 02:06 ET",
+"link": "https://jobs.ashbyhq.com/Relling/a87ee9bf-1080-4793-afb9-052b54230e88",
+"detected_at": "2027-01-02 02:09 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "Other Eng",
+"location": "San Francisco",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 30,
+"source": "ashby",
+"id": "ab:relling:a87ee9bf-1080-4793-afb9-052b54230e88",
+"_ts": 1798873755
 }
 ]
