@@ -6020,7 +6020,7 @@
 "ashby:c898d712-c4ab-4157-954a-5df226a781e2": 439,
 "ashby:context": 105,
 "ashby:corvus-robotics": 64,
-"ashby:cursor": 462,
+"ashby:cursor": 468,
 "ashby:dittoai": 64,
 "ashby:icon": 39,
 "ashby:kirin": 10,
@@ -6403,24 +6403,24 @@
 "last_digest": 1798849811,
 "last_run": {
 "boards": 4977,
-"duration_s": 542.6,
+"duration_s": 570.1,
 "errors": {
-"0": 49,
+"0": 36,
 "404": 1,
-"429": 1062
+"429": 1077
 },
 "excluded_citizen_only": 0,
-"failed": 1112,
+"failed": 1114,
 "immediate": 0,
-"interns": 7082,
-"jobs": 179939,
+"interns": 6922,
+"jobs": 178659,
 "new_alerts": 0,
-"ok": 3865,
-"ran_at": "2027-01-01 21:15 ET",
-"throttled": 1111,
+"ok": 3863,
+"ran_at": "2027-01-01 21:43 ET",
+"throttled": 1113,
 "top_boards": 404,
-"top_ok": 351,
-"tracked_intern_postings": 39195
+"top_ok": 365,
+"tracked_intern_postings": 39196
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -6882,8 +6882,6 @@
 "analog devices|engineering mechanical": 1797510814,
 "analog devices|engineering test": 1796659408,
 "analysis|boston data date master s science start": 1796415094,
-"analysis|data science": 1796265476,
-"analysis|data science senior": 1796265476,
 "analytical mechanics associates|cyber security": 1797526445,
 "analytical mechanics associates|engineering safety systems": 1796411042,
 "ancestry|agentic ai applied personalization science": 1796947619,
@@ -8330,7 +8328,6 @@
 "cuyahoga community college|computer science": 1798329926,
 "cvs health|accredited foreign graduate": 1796402224,
 "cvs health|analytics business corporate medicare undergraduate": 1797028133,
-"cvs health|applications engineering innovation platform software summer2027 technology undergrad": 1796265105,
 "cvs health|corporate undergraduate underwriting": 1797679560,
 "cvs health|data engineer": 1797291452,
 "cvs health|data engineering innovation technology undergraduate": 1797346235,
@@ -10859,7 +10856,6 @@
 "moderna|development technical": 1797036575,
 "moderna|disease epidemiology global infectious rare safety": 1797964686,
 "moderna|disease epidemiology infectious": 1797983499,
-"moderna|focus m maintenance o operations software": 1796265105,
 "moderna|manufacturing ms sciences t technology": 1796669883,
 "moderna|operations systems tmf": 1797978039,
 "moderna|pte": 1796769951,
@@ -11240,7 +11236,6 @@
 "northrop grumman|ca design engineer mechanical sunnyvale": 1796331405,
 "northrop grumman|ca diego engineering industrial san": 1796694511,
 "northrop grumman|ca diego engineering manufacturing san": 1796694511,
-"northrop grumman|ca diego engineering process san": 1796265105,
 "northrop grumman|ca diego engineering quality san supplier": 1796862724,
 "northrop grumman|ca electrical engineer mcclellan": 1797266637,
 "northrop grumman|ca engineer environmental health safety sunnyvale": 1796705501,
@@ -11258,7 +11253,6 @@
 "northrop grumman|embedded engineer software": 1797592065,
 "northrop grumman|engineer il meadows rolling test": 1796401670,
 "northrop grumman|engineer linthicum maryland software": 1796936967,
-"northrop grumman|engineer md sykesville test": 1796265105,
 "northrop grumman|engineer software": 1797106475,
 "northrop grumman|engineer tooling": 1796270135,
 "northrop grumman|engineering il manufacturing meadows process rolling": 1796694511,
@@ -13585,8 +13579,6 @@
 "vallourec|analytics business data development": 1798070478,
 "vallourec|intelligence market product technical": 1798050263,
 "valmont|engineering structural": 1796738812,
-"valstad|3d applications engineering manufacturing software": 1796264549,
-"valstad|manipulation robotics simulation software": 1796264549,
 "vanasse hangen brustlin vhb|architect landscape": 1796826958,
 "vanasse hangen brustlin vhb|design landscape": 1796826958,
 "vanasse hangen brustlin vhb|development land": 1796931055,
@@ -14005,5 +13997,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2902
+"sweep_n": 2904
 }
