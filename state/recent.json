@@ -43926,5 +43926,24 @@
 "source": "workday",
 "id": "wd:elevancehealth:ELV-ET:JR209083",
 "_ts": 1798879784
+},
+{
+"role_title": "Market Data & Curve Governance Intern",
+"company": "Rabobank",
+"posted_at": "2027-01-02 03:55 ET (first seen)",
+"link": "https://wd3.myworkdaysite.com/recruiting/rabobank/jobs/job/Utrecht-Croeselaan-18/Market-Data---Curve-Governance-Intern_JR_00149656",
+"detected_at": "2027-01-02 03:55 ET",
+"priority": "DIGEST",
+"group": 3,
+"tier": "-",
+"category": "General",
+"location": "Utrecht Croeselaan 18",
+"dc_area": "",
+"eligibility": "OK",
+"level": "",
+"score": 33,
+"source": "workdaysite",
+"id": "wd:rabobank:jobs:JR_00149656",
+"_ts": 1798880144
 }
 ]
