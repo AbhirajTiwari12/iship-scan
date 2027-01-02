@@ -6402,22 +6402,21 @@
 "fails_v": 2,
 "last_digest": 1798858977,
 "last_run": {
-"boards": 866,
-"duration_s": 202.7,
+"boards": 4971,
+"duration_s": 524.6,
 "errors": {
-"0": 202,
-"429": 118,
-"503": 1
+"0": 23,
+"429": 1091
 },
 "excluded_citizen_only": 0,
-"failed": 321,
+"failed": 1114,
 "immediate": 0,
-"interns": 2717,
-"jobs": 53908,
+"interns": 7013,
+"jobs": 179542,
 "new_alerts": 0,
-"ok": 545,
-"ran_at": "2027-01-01 22:18 ET",
-"throttled": 321,
+"ok": 3857,
+"ran_at": "2027-01-01 22:41 ET",
+"throttled": 1114,
 "top_boards": 403,
 "top_ok": 374,
 "tracked_intern_postings": 39196
@@ -9402,7 +9401,6 @@
 "hmh|engineering mechanical": 1796844372,
 "hntb|architect": 1798831130,
 "hntb|architecture high school": 1798831130,
-"hntb|atlanta current engineer hntb interns office only part previous returning time": 1796268549,
 "hntb|build design engineer": 1798831130,
 "hntb|build design technician": 1798831130,
 "hntb|central current digital division former hntb infrastructure interns only returning solutions": 1798831130,
@@ -12557,7 +12555,6 @@
 "shield ai|6381 engineer hardware june software test": 1797354960,
 "shield ai|6426 engineering hardware mechanical test": 1798050263,
 "shield ai|6463 development engineer supplier": 1797615723,
-"shield ai|electrical engineering hardware test": 1796269078,
 "shield ai|engineer hardware software test": 1797365090,
 "shield ai|engineer june software": 1798050263,
 "shield ai|engineer software": 1798050263,
@@ -13989,5 +13986,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2906
+"sweep_n": 2908
 }
