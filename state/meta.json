@@ -6036,9 +6036,9 @@
 "greenhouse:amca": 105,
 "greenhouse:apolloio": 128,
 "greenhouse:auctane": 120,
-"greenhouse:breezecash": 57,
+"greenhouse:breezecash": 59,
 "greenhouse:coursera": 136,
-"greenhouse:cribl": 110,
+"greenhouse:cribl": 112,
 "greenhouse:defenseunicorns": 60,
 "greenhouse:drivewealth": 94,
 "greenhouse:fschumacherco": 14,
@@ -6052,7 +6052,7 @@
 "greenhouse:shein": 126,
 "greenhouse:speechmatics": 73,
 "greenhouse:tribalscale": 18,
-"greenhouse:udemy": 449,
+"greenhouse:udemy": 455,
 "greenhouse:xai": 445,
 "icims:careers-additionalrovisysopportunities.icims.com": 19,
 "icims:careers-aeieng.icims.com": 19,
@@ -6402,25 +6402,25 @@
 "fails_v": 2,
 "last_digest": 1798858977,
 "last_run": {
-"boards": 870,
-"duration_s": 193.9,
+"boards": 4982,
+"duration_s": 571.1,
 "errors": {
-"0": 42,
-"404": 1,
-"429": 279
+"0": 35,
+"404": 3,
+"429": 1099
 },
 "excluded_citizen_only": 0,
-"failed": 322,
+"failed": 1137,
 "immediate": 0,
-"interns": 2791,
-"jobs": 54572,
+"interns": 6974,
+"jobs": 178626,
 "new_alerts": 0,
-"ok": 548,
-"ran_at": "2027-01-01 23:15 ET",
-"throttled": 321,
+"ok": 3845,
+"ran_at": "2027-01-01 23:37 ET",
+"throttled": 1134,
 "top_boards": 404,
-"top_ok": 363,
-"tracked_intern_postings": 39197
+"top_ok": 368,
+"tracked_intern_postings": 39198
 },
 "sigs": {
 "1001|analysis quantitative": 1797624399,
@@ -8806,7 +8806,6 @@
 "firstpremier|indirect lending premier": 1797960062,
 "firstpremier|information premier security": 1797349039,
 "fishbeck|ai data learning machine science": 1798328249,
-"florida atlantic university|analyst data": 1796272127,
 "flowserve|development engineering product": 1796662982,
 "fluor|engineering part structural time": 1796947619,
 "fnbo|": 1796393550,
@@ -13980,5 +13979,5 @@
 "|data science": 1797400163,
 "|engineer": 1796859104
 },
-"sweep_n": 2910
+"sweep_n": 2912
 }
